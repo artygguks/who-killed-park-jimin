@@ -20,6 +20,14 @@ replace("(ms.length ? out.join('') : '<div class=\"sys\">No messages in this bac
 replace("(sms ? 'Text Message' : 'iMessage') + '</button>')","(conv.live&&devId===NS.mainDev()?NS.composerMarkup(conv.live,sms?'Text Message':'iMessage'):(sms?'Text Message':'iMessage')) + '</button>')")
 replace("esc(chips ? 'Choose a reply above' : 'Waiting for the investigation…')","NS.composerMarkup(r.id,chips ? 'Choose a reply above' : 'Waiting for the investigation…')")
 replace("if (th) { var t = NS.typingFor(th); if (t !== lastTyping) { lastTyping = t; ui.rerender(); } }\n    }, 700);","if (th) { var t = th+':'+NS.typingFor(th); if (t !== lastTyping) { lastTyping = t; ui.rerender(); } NS.updateComposer(); } else lastTyping=null;\n    }, 120);")
+# French interface fixes: lock screen wording, mail recipient label, contact card action.
+replace('"Swipe up to open": "Faites glisser jusqu\'à ouvrir",','"Swipe up to open": "Balayez vers le haut pour ouvrir",')
+replace('"Swipe up to unlock": "Faites glisser vers le haut pour déverrouiller",','"Swipe up to unlock": "Balayez vers le haut pour déverrouiller",')
+replace('"To:": "Pour :",','"To:": "À :",\n  "Open Messages": "Ouvrir dans Messages",')
+replace("'To: ' + (m.toName || m.to)","NS.tr('To:') + ' ' + NS.tr(m.toName || m.to)")
+replace('"Sent": "Envoyé",','"Sent": "Envoyés",')
+replace("""<div class="mt">To: ' + esc(m.toName || m.to || '') + (m.cc ? ' · Cc: ' + esc(m.cc) : '')""","""<div class="mt">' + esc(NS.tr('To:')) + ' ' + esc(NS.tr(m.toName || m.to || '')) + (m.cc ? ' · Cc: ' + esc(m.cc) : '')""")
+replace('"Office of the Principal": "Bureau du Directeur général",','"Office of the Principal": "Bureau du proviseur",')
 # Restore timed captions on close/pagehide and pace the actual Evidence follow-ups.
 replace("window.addEventListener('pagehide',P.stop);","window.addEventListener('pagehide',()=>P.stop());")
 replace("function push(s, lines) { (lines || []).forEach(function (l) { s.log.push({ w: l.w, x: l.x, k: l.k }); }); }","function push(s, lines) { NS.ivQueue(s,lines); }")
