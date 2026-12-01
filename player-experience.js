@@ -198,3 +198,72 @@
   css.textContent=".wkpj-iv-compose{min-height:44px;margin:6px 6px 0;gap:8px}.wkpj-iv-draft{color:var(--label);text-align:left;overflow-wrap:anywhere;white-space:pre-wrap;min-width:0;flex:1}.ivchat .typing.wkpj-outgoing{margin-left:auto}";
   document.head.append(css);
 })();
+
+
+/* Manual clue collection, discovery tracking, and non-spoiling evidence navigation. */
+(()=>{
+"use strict";
+const NS=window.NS,ui=NS.ui;
+NS.ensureManualPins=()=>{
+ const S=NS.S;if(!S||S.manualPinsV1)return;
+ S.poiAdded=S.poiAdded||{};
+ for(const id of Object.keys(S.board?.links||{})){
+  const l=NS.rec("board",id);if(!l)continue;
+  for(const c of [l.a,l.b])if(c&&c!=="jimin")S.poiAdded[c]=S.poiAdded[c]||Date.now();
+ }
+ S.manualPinsV1=true;NS.save();
+};
+NS.togglePersonPin=id=>{
+ NS.ensureManualPins();
+ if(NS.S.poiAdded[id])delete NS.S.poiAdded[id];
+ else if(NS.char(id).known&&NS.okReal(NS.char(id).known)){NS.S.poiAdded[id]=Date.now();NS.flag("flagged:"+id);}
+ NS.save();
+};
+const mark=k=>{if(NS.S&&!NS.has("seen:"+k))NS.flag("seen:"+k);};
+const timers=new WeakMap();
+let observer;
+if("IntersectionObserver" in window){
+ observer=new IntersectionObserver(entries=>{
+  for(const e of entries){
+   const el=e.target,k=el.dataset.lp;
+   clearTimeout(timers.get(el));
+   if(e.isIntersecting&&e.intersectionRatio>=.45&&k){
+    timers.set(el,setTimeout(()=>{if(el.isConnected&&document.visibilityState==="visible")mark(k);},450));
+   }
+  }
+ },{threshold:[0,.45,.8]});
+}
+let watched=[];
+function observe(){
+ if(!NS.S||!observer)return;
+ for(const el of watched)observer.unobserve(el);watched=[];
+ const nodes=document.querySelectorAll('.bub[data-lp],.draft[data-lp],article.post[data-lp],.tw[data-lp],.press-entry[data-lp]');
+ for(const el of nodes){
+  const k=el.dataset.lp;
+  if(!k||NS.has("seen:"+k)||!(/^(m:|t:|posts:)/.test(k)))continue;
+  observer.observe(el);watched.push(el);
+ }
+}
+NS.on("view",()=>requestAnimationFrame(observe));
+document.addEventListener("visibilitychange",()=>{if(!document.hidden)observe();});
+NS.watchTranscript=(root,a)=>{
+ const entries=[...root.querySelectorAll(".tx [data-i]")];if(!entries.length)return;
+ const seen=new Set();let obs;
+ obs=new IntersectionObserver(es=>{
+  for(const e of es)if(e.isIntersecting&&e.intersectionRatio>=.55)seen.add(e.target.dataset.i);
+  if(seen.size===entries.length){NS.flag("heard:"+a.id);obs.disconnect();}
+ },{threshold:.55});
+ entries.forEach(e=>obs.observe(e));
+ setTimeout(()=>obs.disconnect(),180000);
+};
+// Unheard audio cannot be submitted as evidence merely because its file is listed.
+const oldSave=NS.saveItem;
+NS.saveItem=function(k,n){
+ if(k.startsWith("audio:")&&!NS.has("heard:"+k.slice(6))){
+  ui.toast(NS.language()==="fr"?"Lisez ou écoutez d’abord l’enregistrement.":"Play or read the recording first.");return false;
+ }
+ return oldSave(k,n);
+};
+const oldOpen=NS.openItem;
+NS.openItem=function(k){if(k.startsWith("audio:"))return oldOpen(k);return oldOpen(k);};
+})();

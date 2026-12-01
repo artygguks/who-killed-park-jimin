@@ -51,6 +51,8 @@ for row in rows:
     row['x']=base64.b64encode(bytes(v^key[i%len(key)] for i,v in enumerate(raw))).decode()
     count+=1
 assert count>=21, count
+exec(Path('progression.py').read_text())
+match=re.search(pattern,s)
 s=s[:match.start(1)]+json.dumps(rows,ensure_ascii=False,separators=(',',':'))+s[match.end(1):]
 replace("</body>",'<script src="player-experience.js"></script>\n</body>')
 out=Path("_site");out.mkdir(exist_ok=True)
