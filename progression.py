@@ -161,7 +161,8 @@ for a in story['events']['e_nj_file']['do']:
 # Source-level guards on opening a lead or submitting a stale attachment screen.
 replace("var q = NS.rec('requests', r.id); if (!q) return view(h.nav({ back: '' }) + NS.h.empty('Request unavailable'));","var q = NS.rec('requests', r.id); if (!q || (!NS.S.reqDone[q.id] && !NS.okReal(q.req))) return view(h.nav({ back: '' }) + NS.h.empty('Request unavailable'));")
 replace("var r = NS.rec('requests', rid); if (!r) return { ok: false };","var r = NS.rec('requests', rid); if (!r || !NS.okReal(r.req) || NS.S.reqDone[rid]) return { ok: false }; keys=keys.filter(k=>NS.isSaved(k)&&(!k.startsWith('audio:')||NS.has('heard:'+k.slice(6))));")
-replace("var keys = NS.S.savedOrder.slice().reverse();","var keys = NS.S.savedOrder.slice().reverse().filter(k=>!k.startsWith('audio:')||NS.has('heard:'+k.slice(6)));")
+assert s.count("var keys = NS.S.savedOrder.slice().reverse();")==4
+s=s.replace("var keys = NS.S.savedOrder.slice().reverse();","var keys = NS.S.savedOrder.slice().reverse().filter(k=>!k.startsWith('audio:')||NS.has('heard:'+k.slice(6)));")
 replace("return NS.itemInfo(k); }); }\n  function pickRows","return NS.itemInfo(k)&&(!k.startsWith('audio:')||NS.has('heard:'+k.slice(6))); }); }\n  function pickRows")
 # Board only shows explicitly pinned people, plus the victim. Old explicit links imply a prior manual selection.
 replace("function pins() { return NS.list('board', function (b) { return b.type === 'pin' && NS.okReal(b.req); }); }","function pins() { NS.ensureManualPins();return NS.list('board', function (b) { return b.type === 'pin' && NS.okReal(b.req) && (b.char==='jimin'||NS.S.poiAdded[b.char]); }); }")
