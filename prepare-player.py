@@ -62,6 +62,12 @@ shutil.copyfile("player-experience.js",out/"player-experience.js")
 shutil.copytree("media",out/"media",dirs_exist_ok=True,ignore=shutil.ignore_patterns("*.mp3","*.wav","*.m4a","*.ogg"))
 assert not list(out.rglob("*.mp3"))
 assert "audio-preview.js" not in s
+# Allow the shared pacing queue to rebase overdue live messages before the original tick.
+# Apply to the generated release HTML; all narrative and progression gates stay intact.
+release=out/"index.html"
+s=release.read_text()
+replace("var now = Date.now(), ran = false;\n    NS.S.pending.sort","var now = Date.now(), ran = false;\n    if(NS.pacePending)NS.pacePending(now);\n    NS.S.pending.sort")
+release.write_text(s)
 # Check all modified inline JS plus the new player script.
 for i, m in enumerate(re.finditer(r'<script(?:\s[^>]*)?>(.*?)</script>',s,re.S)):
     if not m.group(1).strip():continue
@@ -71,3 +77,5 @@ subprocess.run(["node","--check",str(out/"player-experience.js")],check=True)
 print(f"Prepared {count} silent timed recording records; all inline scripts passed syntax checks.")
 
 subprocess.run(['node','validate-progression.cjs'],check=True)
+
+subprocess.run(['node','validate-pacing.cjs'],check=True)

@@ -80,33 +80,67 @@
   NS.audioUrl=()=>null;
   const oldChoose=NS.choose;
   const originalRun=NS.runActions;
-  const typingDuration=(a)=>{
-    const count=[...NS.tr(a.x||"")].length;
-    return a.me?Math.max(1.1,Math.min(7, .6+count/17)):Math.max(1.7,Math.min(11,1+count/14));
+  // One queue per live conversation, including messages from separate story events.
+  const threadOf=a=>a.me||a.msg||null;
+  const typingDuration=a=>{
+    const count=[...String(NS.tr(a.x||""))].length;
+    return a.me?Math.max(1.0,Math.min(7,.5+count/19)):Math.max(1.25,Math.min(10,.65+count/16));
   };
+  const pauseBefore=a=>a.me?.32:.8;
+  const isFast=()=>window.NS_FAST&&window.NS_FAST!==1;
+  let batchSeq=0;
   NS.runActions=function(acts,srcId){
     if(!acts?.length)return;
-    if(window.NS_FAST&&window.NS_FAST!==1)return originalRun(acts,srcId);
+    if(isFast())return originalRun(acts,srcId);
     let due=Date.now();
+    const batch=due+":"+(++batchSeq)+":"+Math.random().toString(36).slice(2,8);
+    const tails=new Map();
+    for(const p of NS.S.pending){
+      const thread=threadOf(p.a);if(thread)tails.set(thread,Math.max(tails.get(thread)||0,p.due));
+    }
     acts.forEach((a,i)=>{
-      const originalDelay=Math.max(0,Number(a.d)||0);
-      const isMessage=!!(a.msg||a.me);
-      const typing=isMessage?typingDuration(a):0;
-      const reaction=a.msg?1.1:a.me?.15:0;
-      const gap=Math.max(originalDelay,reaction+typing);
-      due+=gap*1000;
-      NS.S.pending.push({src:srcId||"x",i,a,due,typingStart:isMessage?due-typing*1000:null});
+      const delay=Math.max(0,Number(a.d)||0)*1000,thread=threadOf(a);
+      let typingStart=null;
+      if(thread){
+        const typing=typingDuration(a)*1000;
+        due=Math.max(due+delay,Math.max(due,tails.get(thread)||0)+pauseBefore(a)*1000+typing);
+        typingStart=due-typing;
+        tails.set(thread,due);
+      }else due+=delay;
+      NS.S.pending.push({src:srcId||"x",batch,i,a,due,typingStart});
     });
     NS.save();NS.tick();
+  };
+  // If a reader returns to an active chat after a suspension, do not dump the
+  // backlog at the engine's 450 ms tick rate. Preserve order and trailing flags.
+  NS.pacePending=function(now){
+    if(!NS.S||isFast())return;
+    const thread=ui.viewingThread?.();
+    if(!thread||document.hidden)return;
+    const pending=NS.S.pending;
+    const next=pending.filter(p=>threadOf(p.a)===thread).sort((a,b)=>a.due-b.due)[0];
+    if(!next||next.due>=now-900)return;
+    const ordered=[...pending].sort((a,b)=>a.due-b.due);
+    const typing=typingDuration(next.a)*1000,shift=now+pauseBefore(next.a)*1000+typing-next.due;
+    const moved=new Set();
+    for(const q of ordered){
+      if(q===next||q.due>=next.due&&(threadOf(q.a)===thread||q.batch&&moved.has(q.batch)||!q.batch&&q.src===next.src&&q.i>=next.i)){
+        q.due+=shift;
+        if(threadOf(q.a))q.typingStart=(q.typingStart??(q.due-shift-typingDuration(q.a)*1000))+shift;
+        if(q.batch)moved.add(q.batch);
+      }
+    }
+    next.typingStart=next.due-typing;
+    NS.save();
   };
   NS.typingInfo=function(thread){
     if(!NS.S||!thread)return null;
     const now=Date.now();
-    const p=NS.S.pending.filter(p=>p.a.msg===thread||p.a.me===thread).sort((a,b)=>a.due-b.due)[0];
+    const p=NS.S.pending.filter(p=>threadOf(p.a)===thread).sort((a,b)=>a.due-b.due)[0];
     if(!p||p.due<=now)return null;
     const start=p.typingStart??p.due-3500;
     if(now<start)return null;
-    return {side:p.a.me?"me":"them",draft:NS.tr(p.a.x||""),progress:Math.max(0,Math.min(1,(now-start)/Math.max(1,p.due-start)))};
+    return {side:p.a.me?"me":"them",draft:String(NS.tr(p.a.x||"")),sender:p.a.from||p.a.msg,progress:Math.max(0,Math.min(1,(now-start)/Math.max(1,p.due-start)))};
   };
   NS.typingFor=thread=>NS.typingInfo(thread)?.side||false;
   NS.composingFor=thread=>!!NS.S?.pending.some(p=>p.a.me===thread&&p.src?.startsWith("dlg:"));
@@ -184,6 +218,11 @@
     let changed=false,save=false;
     for(const [id,s] of Object.entries(NS.S.iv||{})){
       const p=s.pace?.[0];if(!p||p.due>Date.now())continue;
+      if(viewing===id&&!document.hidden&&p.due<Date.now()-900&&!p.line.flag&&!["sys","ev"].includes(p.line.w)){
+        const shift=Date.now()+650-p.start;
+        for(const q of s.pace){q.start+=shift;q.due+=shift;}
+        save=true;changed=true;continue;
+      }
       s.pace.shift();
       if(p.line.flag)NS.flag(p.line.flag);
       else s.log.push(p.line);
