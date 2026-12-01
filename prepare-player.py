@@ -93,6 +93,9 @@ replace("var v = els.stack.querySelector('.view');\n    if (v && !v.querySelecto
 replace("ui.rerender = function () { if (NS.D().app) { saveScroll(); renderView(); } };","var queuedChatFrame=0;\n  ui.rerender = function () { if (!NS.D().app)return; var current=els.stack.querySelector('.view'),route=ui.route(),app=NS.D().app,routeKey=NS.S.active+':'+rkey(app,route); if(current&&current.dataset.chatKey===routeKey&&NS.isLiveView&&NS.isLiveView(current)){if(queuedChatFrame)return;queuedChatFrame=requestAnimationFrame(function(){queuedChatFrame=0;if(!NS.S||!NS.D().app||routeKey!==NS.S.active+':'+rkey(NS.D().app,ui.route()))return;saveScroll();renderView();});return;} saveScroll();renderView(); };")
 
 release.write_text(s)
+# Keep typing visible until the scheduled delivery, then process promptly.
+replace("setInterval(function () { try { tick(); } catch (e) { console.error(e); } }, 450);","setInterval(function () { try { tick(); } catch (e) { console.error(e); } }, 100);")
+release.write_text(s)
 # Check all modified inline JS plus the new player script.
 for i, m in enumerate(re.finditer(r'<script(?:\s[^>]*)?>(.*?)</script>',s,re.S)):
     if not m.group(1).strip():continue

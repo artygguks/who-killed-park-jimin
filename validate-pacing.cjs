@@ -37,3 +37,7 @@ assert.equal(bubbles[4].a.flag,"after");
 assert(!bubbles[3].a.flag);
 assert(NS.S.pending.find(p=>p.a.clock).due>=bubbles[6].due);
 console.log("PASS: actual first-lead conversation sends seven separate bubbles in order; evidence identity and clock transition preserved.");
+
+// A completed typing cycle remains visible while waiting for the delivery tick.
+const lastBubble=bubbles[bubbles.length-1];now=lastBubble.due+1;NS.S.pending=[lastBubble];assert.equal(NS.typingInfo("namjoon").side,"them");assert.equal(NS.typingInfo("namjoon").progress,1);
+console.log("PASS: typing indicator remains until the actual message is delivered.");

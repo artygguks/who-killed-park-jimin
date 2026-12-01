@@ -171,7 +171,7 @@
     if(!NS.S||!thread)return null;
     const now=Date.now();
     const p=NS.S.pending.filter(p=>threadOf(p.a)===thread).sort((a,b)=>a.due-b.due)[0];
-    if(!p||p.due<=now)return null;
+    if(!p)return null;
     const start=p.typingStart??p.due-3500;
     if(now<start)return null;
     return {side:p.a.me?"me":"them",draft:NS.chatText(p.a),sender:p.a.from||p.a.msg,key:p.batch+":"+p.i,progress:Math.max(0,Math.min(1,(now-start)/Math.max(1,p.due-start)))};
@@ -234,7 +234,7 @@
   NS.ivFlag=(s,flag)=>NS.ivQueue(s,[{flag}]);
   function info(s){
     const p=s?.pace?.[0],now=Date.now();
-    if(!p||now<p.start||now>=p.due||p.line.flag||["sys","ev"].includes(p.line.w))return null;
+    if(!p||now<p.start||p.line.flag||["sys","ev"].includes(p.line.w))return null;
     return {side:p.line.w==="me"?"me":"them",draft:String(NS.tr(p.line.x||"")),key:String(p.start)+":"+String(p.due),progress:Math.max(0,Math.min(1,(now-p.start)/(p.due-p.start)))};
   }
   NS.ivPacingMarkup=s=>{
@@ -412,11 +412,11 @@ function reconcile(a,b){
  if(a.nodeType!==b.nodeType||a.nodeName!==b.nodeName||(a.id&&b.id&&a.id!==b.id)){a.replaceWith(b.cloneNode(true));return true;}
  if(a.nodeType===3||a.nodeType===8){a.nodeValue=b.nodeValue;return true;}
  if(a.nodeType!==1){a.replaceWith(b.cloneNode(true));return true;}
+ const sameDraft=(a.classList.contains("wkpj-compose")||a.classList.contains("wkpj-iv-draft"))&&a.dataset.typingKey&&a.dataset.typingKey===b.dataset.typingKey;
  attributes(a,b);
- // CSS typing dots should keep their animation phase, and the draft text is
- // controlled by the 120 ms typing tick rather than reset on a story refresh.
+ // Keep the typing animation and draft stable only while the same message is active.
  if(a.classList.contains("typing"))return true;
- if((a.classList.contains("wkpj-compose")||a.classList.contains("wkpj-iv-draft"))&&a.dataset.typingKey&&a.dataset.typingKey===b.dataset.typingKey)return true;
+ if(sameDraft)return true;
  const previous=Array.from(a.childNodes),next=Array.from(b.childNodes);
  for(let i=0;i<next.length;i++){
    if(i<previous.length)reconcile(previous[i],next[i]);
@@ -429,7 +429,7 @@ NS.updateLiveView=(old,html)=>{
  if(!NS.isLiveView(old))return false;
  const template=document.createElement("template");template.innerHTML=html;
  const fresh=template.content.querySelector(".view");
- if(!fresh||fresh.className!==old.className)return false;
+ if(!fresh||["chatv","ivv"].some(c=>fresh.classList.contains(c)!==old.classList.contains(c)))return false;
  const chat=old.querySelector(".chat"),nextChat=fresh.querySelector(".chat");
  const sc=old.querySelector(".scroll"),input=old.querySelector(".inputbar"),nextInput=fresh.querySelector(".inputbar");
  if(!chat||!nextChat||!sc||!input||!nextInput)return false;
