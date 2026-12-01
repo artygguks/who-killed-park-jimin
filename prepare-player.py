@@ -86,6 +86,13 @@ replace("m.t = m.t || NS.caseNow();\n    arr.push(m);","m.t = m.t || NS.caseNow(
 replace("</body>",'<style>.wkpj-compose{min-height:1em}.fld:has(.wkpj-compose){display:flex;align-items:flex-end;min-height:38px;max-height:108px;overflow:auto}.typing{flex-shrink:0}.chat{overflow-anchor:none}</style>\n</body>')
 
 release.write_text(s)
+
+# Preserve the mounted live conversation, including its scroll container, media and typing dots.
+replace("var old = els.stack.querySelector('.view');\n    NS.player?.stopWithin(els.stack);","var old = els.stack.querySelector('.view');\n    var chatKey=NS.S.active+':'+rkey(app,r);\n    if(!anim&&old&&old.dataset.chatKey===chatKey&&NS.updateLiveView&&NS.updateLiveView(old,html)){renderStatus();NS.emit('view',app,r);return;}\n    NS.player?.stopWithin(els.stack);")
+replace("var v = els.stack.querySelector('.view');\n    if (v && !v.querySelector", "var v = els.stack.querySelector('.view');\n    if(v)v.dataset.chatKey=chatKey;\n    if (v && !v.querySelector")
+replace("ui.rerender = function () { if (NS.D().app) { saveScroll(); renderView(); } };","var queuedChatFrame=0;\n  ui.rerender = function () { if (!NS.D().app)return; var current=els.stack.querySelector('.view'),route=ui.route(),app=NS.D().app,routeKey=NS.S.active+':'+rkey(app,route); if(current&&current.dataset.chatKey===routeKey&&NS.isLiveView&&NS.isLiveView(current)){if(queuedChatFrame)return;queuedChatFrame=requestAnimationFrame(function(){queuedChatFrame=0;if(!NS.S||!NS.D().app||routeKey!==NS.S.active+':'+rkey(NS.D().app,ui.route()))return;saveScroll();renderView();});return;} saveScroll();renderView(); };")
+
+release.write_text(s)
 # Check all modified inline JS plus the new player script.
 for i, m in enumerate(re.finditer(r'<script(?:\s[^>]*)?>(.*?)</script>',s,re.S)):
     if not m.group(1).strip():continue

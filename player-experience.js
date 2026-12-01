@@ -196,7 +196,7 @@
   NS.composerMarkup=(thread,fallback)=>{
     const info=NS.typingInfo(thread);
     if(info?.side!=="me")return esc(fallback);
-    return '<span class="wkpj-compose" data-thread="'+esc(thread)+'">'+esc([...info.draft].slice(0,Math.floor(info.progress*[...info.draft].length)).join(""))+'</span><span class="wkpj-send" aria-hidden="true">↑</span>';
+    return '<span class="wkpj-compose" data-thread="'+esc(thread)+'" data-typing-key="'+esc(info.key)+'">'+esc([...info.draft].slice(0,Math.floor(info.progress*[...info.draft].length)).join(""))+'</span><span class="wkpj-send" aria-hidden="true">↑</span>';
   };
   NS.updateComposer=()=>{
     document.querySelectorAll(".wkpj-compose").forEach(el=>{
@@ -235,7 +235,7 @@
   function info(s){
     const p=s?.pace?.[0],now=Date.now();
     if(!p||now<p.start||now>=p.due||p.line.flag||["sys","ev"].includes(p.line.w))return null;
-    return {side:p.line.w==="me"?"me":"them",draft:String(NS.tr(p.line.x||"")),progress:Math.max(0,Math.min(1,(now-p.start)/(p.due-p.start)))};
+    return {side:p.line.w==="me"?"me":"them",draft:String(NS.tr(p.line.x||"")),key:String(p.start)+":"+String(p.due),progress:Math.max(0,Math.min(1,(now-p.start)/(p.due-p.start)))};
   }
   NS.ivPacingMarkup=s=>{
     const i=info(s);if(i?.side!=="them")return "";
@@ -244,7 +244,7 @@
   NS.ivComposeMarkup=(s,id)=>{
     if(!NS.ivBusy(s))return "";
     const i=info(s),draft=i?.side==="me"?[...i.draft].slice(0,Math.floor(i.progress*[...i.draft].length)).join(""):"";
-    return '<div class="fld glass wkpj-iv-compose"><span class="wkpj-iv-draft" data-iv="'+esc(id)+'">'+esc(draft||(i?.side==="them"?tr("Waiting for reply…","En attente de réponse…"):tr("Message…","Message…")))+'</span>'+(i?.side==="me"?'<span class="wkpj-send" aria-hidden="true">↑</span>':"")+'</div>';
+    return '<div class="fld glass wkpj-iv-compose"><span class="wkpj-iv-draft" data-iv="'+esc(id)+'" data-typing-key="'+esc(i?.key||"waiting")+'">'+esc(draft||(i?.side==="them"?tr("Waiting for reply…","En attente de réponse…"):tr("Message…","Message…")))+'</span>'+(i?.side==="me"?'<span class="wkpj-send" aria-hidden="true">↑</span>':"")+'</div>';
   };
   setInterval(()=>{
     if(!NS.S)return;
@@ -313,12 +313,12 @@ if("IntersectionObserver" in window){
 let watched=[];
 function observe(){
  if(!NS.S||!observer)return;
- for(const el of watched)observer.unobserve(el);watched=[];
+ watched=watched.filter(el=>{if(!el.isConnected||NS.has("seen:"+el.dataset.lp)){observer.unobserve(el);clearTimeout(timers.get(el));return false;}return true;});
  const nodes=document.querySelectorAll('.bub[data-lp],.draft[data-lp],article.post[data-lp],.tw[data-lp],.press-entry[data-lp]');
  for(const el of nodes){
   const k=el.dataset.lp;
   if(!k||NS.has("seen:"+k)||!(/^(m:|t:|posts:)/.test(k)))continue;
-  observer.observe(el);watched.push(el);
+  if(!watched.includes(el)){observer.observe(el);watched.push(el);}
  }
 }
 NS.on("view",()=>requestAnimationFrame(observe));
@@ -390,4 +390,63 @@ NS.releaseLiveHistory=()=>{
 setInterval(()=>{if(NS.S!==lastState){lastState=NS.S;if(NS.S&&!NS.S.liveHistoryV2)init(false);}NS.releaseLiveHistory();},1000);
 NS.on("clock",()=>NS.releaseLiveHistory());
 NS.on("flag",()=>NS.releaseLiveHistory());
+})();
+
+/* Live chat DOM reconciliation. Keep existing nodes mounted, even if a new
+   message changes the previous bubble's tail or delivery receipt. */
+(()=>{
+"use strict";
+const NS=window.NS;
+NS.isLiveView=v=>!!(v&&v.querySelector(".chat")&&(NS.ui.viewingThread?.()||v.classList.contains("ivv")));
+function sameAttributes(a,b){
+ if(a.attributes.length!==b.attributes.length)return false;
+ return Array.from(b.attributes).every(x=>a.getAttribute(x.name)===x.value);
+}
+function attributes(a,b){
+ if(sameAttributes(a,b))return;
+ for(const x of Array.from(a.attributes))if(!b.hasAttribute(x.name))a.removeAttribute(x.name);
+ for(const x of Array.from(b.attributes))if(a.getAttribute(x.name)!==x.value)a.setAttribute(x.name,x.value);
+}
+function reconcile(a,b){
+ if(a.isEqualNode(b))return false;
+ if(a.nodeType!==b.nodeType||a.nodeName!==b.nodeName||(a.id&&b.id&&a.id!==b.id)){a.replaceWith(b.cloneNode(true));return true;}
+ if(a.nodeType===3||a.nodeType===8){a.nodeValue=b.nodeValue;return true;}
+ if(a.nodeType!==1){a.replaceWith(b.cloneNode(true));return true;}
+ attributes(a,b);
+ // CSS typing dots should keep their animation phase, and the draft text is
+ // controlled by the 120 ms typing tick rather than reset on a story refresh.
+ if(a.classList.contains("typing"))return true;
+ if((a.classList.contains("wkpj-compose")||a.classList.contains("wkpj-iv-draft"))&&a.dataset.typingKey&&a.dataset.typingKey===b.dataset.typingKey)return true;
+ const previous=Array.from(a.childNodes),next=Array.from(b.childNodes);
+ for(let i=0;i<next.length;i++){
+   if(i<previous.length)reconcile(previous[i],next[i]);
+   else a.append(next[i].cloneNode(true));
+ }
+ for(let i=next.length;i<previous.length;i++)previous[i].remove();
+ return true;
+}
+NS.updateLiveView=(old,html)=>{
+ if(!NS.isLiveView(old))return false;
+ const template=document.createElement("template");template.innerHTML=html;
+ const fresh=template.content.querySelector(".view");
+ if(!fresh||fresh.className!==old.className)return false;
+ const chat=old.querySelector(".chat"),nextChat=fresh.querySelector(".chat");
+ const sc=old.querySelector(".scroll"),input=old.querySelector(".inputbar"),nextInput=fresh.querySelector(".inputbar");
+ if(!chat||!nextChat||!sc||!input||!nextInput)return false;
+ // Capture the anchor once. Layout is measured only after the combined mutation.
+ const top=sc.scrollTop,bottom=sc.scrollHeight-top-sc.clientHeight<=90;
+ const oldRows=chat.querySelectorAll(".mrow").length;
+ const changedChat=reconcile(chat,nextChat),changedInput=reconcile(input,nextInput);
+ if(changedChat||changedInput){
+   if(bottom)sc.scrollTop=sc.scrollHeight;
+   else sc.scrollTop=top;
+   if(bottom&&chat.querySelectorAll(".mrow").length>oldRows){
+     for(const img of chat.querySelectorAll("img"))if(!img.complete)img.addEventListener("load",()=>{if(sc.isConnected&&sc.scrollHeight-sc.scrollTop-sc.clientHeight<240)sc.scrollTop=sc.scrollHeight;},{once:true});
+   }
+ }
+ return true;
+};
+const style=document.createElement("style");
+style.textContent=".chatv .chatfade,.ivv .chatfade{-webkit-backdrop-filter:none;backdrop-filter:none}.chatv .inputbar .glass,.ivv .inputbar .glass{-webkit-backdrop-filter:blur(8px) saturate(130%);backdrop-filter:blur(8px) saturate(130%)}.chat .typing i{will-change:transform,opacity}.chat .mrow{flex-shrink:0}.chatv .scroll,.ivv .scroll{overflow-anchor:none}";
+document.head.append(style);
 })();
