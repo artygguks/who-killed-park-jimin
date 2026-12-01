@@ -9,7 +9,7 @@
   P.stop=function(){
     const s=P.cur;if(!s)return;
     P.cur=null;cancelAnimationFrame(s.frame||0);
-    label(s.root,false);ui.island(null);
+    label(s.root,false);ui.island(null);if(NS.S)NS.save();
   };
   ui.stopAudio=P.stop;
   P.stopWithin=function(container){if(P.cur&&container.contains(P.cur.root))P.stop();};
@@ -19,6 +19,10 @@
     root._silentBound=true;
     const wave=root.querySelector(".wave"),speed=root.querySelector(".memo-speed select"),bars=wave.querySelectorAll("i");
     const duration=Math.max(.1,P.dur(a)),lines=a.lines||[];
+    const review=()=>NS.S.recordingCoverage||(NS.S.recordingCoverage={});
+    const ranges=()=>review()[a.id]||(review()[a.id]=[]);
+    function addCoverage(from,to){const next=[...ranges(),[from,to]].sort((a,b)=>a[0]-b[0]),merged=[];for(const r of next){const prev=merged[merged.length-1];if(prev&&r[0]<=prev[1]+.03)prev[1]=Math.max(prev[1],r[1]);else merged.push(r.slice());}review()[a.id]=merged;}
+    function complete(){return ranges().length===1&&ranges()[0][0]<=.05&&ranges()[0][1]>=duration-.05;}
     const spoken=l=>l.x==="The true one."?text(l.x,"La vraie."):NS.tr(l.x);
     const pages=lines.map((l,i)=>window.NSCaptions.schedule(l.s,lines[i+1]?.s??duration,spoken(l)));
     const who=root.querySelector(".who"),sub=root.querySelector(".sx"),tx=root.querySelectorAll(".tx [data-i]");
@@ -60,8 +64,8 @@
         if(P.cur!==s)return;
         if(!root.isConnected){P.stop();return;}
         const delta=Math.min(.25,Math.max(0,(now-s.last)/1000));s.last=now;
-        paint(root._pos+delta*rate(),true);
-        if(root._pos>=duration){P.stop();NS.flag("heard:"+a.id);return;}
+        const from=root._pos;paint(from+delta*rate(),true);if(!document.hidden){addCoverage(from,root._pos);}
+        if(root._pos>=duration){P.stop();NS.save();if(complete())NS.flag("heard:"+a.id);else ui.toast(text("Review the skipped sections to finish this recording.","Lisez les passages sautés pour terminer cet enregistrement."));return;}
         s.frame=requestAnimationFrame(tick);
       }
       s.frame=requestAnimationFrame(tick);
@@ -264,6 +268,5 @@ NS.saveItem=function(k,n){
  }
  return oldSave(k,n);
 };
-const oldOpen=NS.openItem;
-NS.openItem=function(k){if(k.startsWith("audio:"))return oldOpen(k);return oldOpen(k);};
+
 })();

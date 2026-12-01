@@ -69,3 +69,5 @@ for i, m in enumerate(re.finditer(r'<script(?:\s[^>]*)?>(.*?)</script>',s,re.S))
     p.write_text(m.group(1));subprocess.run(["node","--check",str(p)],check=True,capture_output=True)
 subprocess.run(["node","--check",str(out/"player-experience.js")],check=True)
 print(f"Prepared {count} silent timed recording records; all inline scripts passed syntax checks.")
+
+subprocess.run(['node','validate-progression.cjs'],check=True)
