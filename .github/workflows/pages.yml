@@ -21,19 +21,7 @@ jobs:
       - uses: actions/configure-pages@v5
       - name: Prepare player files
         run: |
-          mkdir -p _site
-          cp index.html .nojekyll audio-preview.js _site/
-          cp -R media _site/media
-          node --check _site/audio-preview.js
-          python3 - <<'PY'
-          from pathlib import Path
-          p=Path('_site/index.html')
-          s=p.read_text()
-          anchor='</body>'
-          assert s.count(anchor)==1
-          assert 'audio-preview.js' not in s
-          p.write_text(s.replace(anchor,'<script src="audio-preview.js"></script>\n'+anchor))
-          PY
+          python3 prepare-player.py
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site

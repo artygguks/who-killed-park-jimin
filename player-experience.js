@@ -1,0 +1,139 @@
+/* Player-only experience: silent live captions and paced investigation chat. */
+(() => {
+  "use strict";
+  const NS=window.NS, P=NS.player, ui=NS.ui;
+  const text=(en,fr)=>NS.language()==="fr"?fr:en;
+  const esc=NS.esc;
+  const label=(root,on)=>{const b=root.querySelector(".pp");b.innerHTML=on?NS.ic.pause:NS.ic.play;b.setAttribute("aria-label",NS.tr(on?"Pause":"Play"));};
+  P.syncVolume=()=>{};
+  P.stop=function(){
+    const s=P.cur;if(!s)return;
+    P.cur=null;cancelAnimationFrame(s.frame||0);
+    label(s.root,false);ui.island(null);
+  };
+  ui.stopAudio=P.stop;
+  P.stopWithin=function(container){if(P.cur&&container.contains(P.cur.root))P.stop();};
+  P.bind=function(root){
+    if(!root||root._silentBound)return;
+    const a=NS.rec("audio",root.dataset.aid);if(!a)return;
+    root._silentBound=true;
+    const wave=root.querySelector(".wave"),speed=root.querySelector(".memo-speed select"),bars=wave.querySelectorAll("i");
+    const duration=Math.max(.1,P.dur(a)),lines=a.lines||[];
+    const spoken=l=>l.x==="The true one."?text(l.x,"La vraie."):NS.tr(l.x);
+    const pages=lines.map((l,i)=>window.NSCaptions.schedule(l.s,lines[i+1]?.s??duration,spoken(l)));
+    const who=root.querySelector(".who"),sub=root.querySelector(".sx"),tx=root.querySelectorAll(".tx [data-i]");
+    let lastCue=-2,lastPage=-2;
+    const rate=()=>[1,.85,.75].includes(Number(NS.S.settings.playbackRate))?Number(NS.S.settings.playbackRate):1;
+    root._pos=0;root._duration=()=>duration;
+    // Keep the decorative waveform even when the case file has no recorded waveform.
+    if(!(a.waveform||[]).length)bars.forEach((b,i)=>b.style.height=(12+((i*37+i*i*11)%72))+"%");
+    speed.value=String(rate());
+    speed.addEventListener("change",()=>{
+      NS.S.settings.playbackRate=Number(speed.value);NS.save();
+      document.querySelectorAll(".player .memo-speed select").forEach(s=>s.value=String(rate()));
+    });
+    function paint(value,caption){
+      const sec=Math.max(0,Math.min(duration,value)),p=sec/duration;
+      root._pos=sec;
+      root.querySelector(".pc").textContent=NS.dur(sec);
+      root.querySelector(".pr").textContent="-"+NS.dur(duration-sec);
+      wave.querySelector(".ph").style.left=(p*100)+"%";
+      wave.setAttribute("aria-valuenow",String(Math.round(sec)));
+      wave.setAttribute("aria-valuetext",NS.dur(sec)+" / "+NS.dur(duration));
+      bars.forEach((b,i)=>b.classList.toggle("p",i/bars.length<p));
+      if(!caption)return;
+      let i=-1;while(i+1<lines.length&&lines[i+1].s<=sec+.025)i++;
+      const all=pages[i]||[];let j=0;while(j+1<all.length&&all[j+1].time<=sec+.025)j++;
+      if(i===lastCue&&j===lastPage)return;
+      lastCue=i;lastPage=j;
+      who.textContent=i<0?NS.tr("SUBTITLES"):(NS.char(lines[i].who).name||lines[i].who||"");
+      sub.textContent=all[j]?.text||"";
+      tx.forEach((r,k)=>r.classList.toggle("cur",i===k));
+    }
+    root._seek=sec=>paint(sec,true);
+    root._play=()=>{
+      P.stop();if(root._pos>=duration-.05)paint(0,true);
+      const s=P.cur={root,last:performance.now(),frame:0};
+      label(root,true);ui.island({kind:"audio"});NS.viewed("audio",a.id);
+      paint(root._pos,true);
+      function tick(now){
+        if(P.cur!==s)return;
+        if(!root.isConnected){P.stop();return;}
+        const delta=Math.min(.25,Math.max(0,(now-s.last)/1000));s.last=now;
+        paint(root._pos+delta*rate(),true);
+        if(root._pos>=duration){P.stop();NS.flag("heard:"+a.id);return;}
+        s.frame=requestAnimationFrame(tick);
+      }
+      s.frame=requestAnimationFrame(tick);
+    };
+    wave.addEventListener("keydown",e=>{
+      if(!["ArrowLeft","ArrowRight","Home","End"].includes(e.key))return;
+      e.preventDefault();root._seek(e.key==="Home"?0:e.key==="End"?duration:root._pos+(e.key==="ArrowRight"?5:-5));
+    });
+    paint(0,false);
+  };
+  // Do not load or play recordings, even when an older save contains their references.
+  NS.audioUrl=()=>null;
+  const oldChoose=NS.choose;
+  const originalRun=NS.runActions;
+  const typingDuration=(a)=>{
+    const count=[...NS.tr(a.x||"")].length;
+    return a.me?Math.max(1.1,Math.min(7, .6+count/17)):Math.max(1.7,Math.min(11,1+count/14));
+  };
+  NS.runActions=function(acts,srcId){
+    if(!acts?.length)return;
+    if(window.NS_FAST&&window.NS_FAST!==1)return originalRun(acts,srcId);
+    let due=Date.now();
+    acts.forEach((a,i)=>{
+      const originalDelay=Math.max(0,Number(a.d)||0);
+      const isMessage=!!(a.msg||a.me);
+      const typing=isMessage?typingDuration(a):0;
+      const reaction=a.msg?1.1:a.me?.15:0;
+      const gap=Math.max(originalDelay,reaction+typing);
+      due+=gap*1000;
+      NS.S.pending.push({src:srcId||"x",i,a,due,typingStart:isMessage?due-typing*1000:null});
+    });
+    NS.save();NS.tick();
+  };
+  NS.typingInfo=function(thread){
+    if(!NS.S||!thread)return null;
+    const now=Date.now();
+    const p=NS.S.pending.filter(p=>p.a.msg===thread||p.a.me===thread).sort((a,b)=>a.due-b.due)[0];
+    if(!p||p.due<=now)return null;
+    const start=p.typingStart??p.due-3500;
+    if(now<start)return null;
+    return {side:p.a.me?"me":"them",draft:NS.tr(p.a.x||""),progress:Math.max(0,Math.min(1,(now-start)/Math.max(1,p.due-start)))};
+  };
+  NS.typingFor=thread=>NS.typingInfo(thread)?.side||false;
+  NS.composingFor=thread=>!!NS.S?.pending.some(p=>p.a.me===thread&&p.src?.startsWith("dlg:"));
+  NS.choose=function(did,idx){
+    const d=NS.rec("dialogues",did),o=d?.opts?.[idx];
+    if(!d||!o||NS.S.chosen[did]!==undefined||(o.req&&!NS.okReal(o.req)))return;
+    if(o.silent)return oldChoose(did,idx);
+    const thread=d.thread||"namjoon";
+    if(NS.composingFor(thread))return;
+    NS.S.chosen[did]=idx;
+    const flags=["c:"+did,"c:"+did+":"+idx].concat(o.flag||[]);
+    NS.runActions([{me:thread,x:o.say||o.label,flag:flags},...(o.then||[])],"dlg:"+did);
+    NS.save();
+  };
+  NS.typingMarkup=thread=>{
+    const side=NS.typingFor(thread);
+    return side?'<div class="typing '+(side==="me"?"wkpj-outgoing":"")+'" aria-label="'+esc(side==="me"?text("You are typing","Vous écrivez"):text("Typing","Écrit"))+'"><i></i><i></i><i></i></div>':"";
+  };
+  NS.composerMarkup=(thread,fallback)=>{
+    const info=NS.typingInfo(thread);
+    if(info?.side!=="me")return esc(fallback);
+    return '<span class="wkpj-compose" data-thread="'+esc(thread)+'">'+esc([...info.draft].slice(0,Math.floor(info.progress*[...info.draft].length)).join(""))+'</span><span class="wkpj-send" aria-hidden="true">↑</span>';
+  };
+  NS.updateComposer=()=>{
+    document.querySelectorAll(".wkpj-compose").forEach(el=>{
+      const info=NS.typingInfo(el.dataset.thread);
+      if(info?.side!=="me")return;
+      const chars=[...info.draft];el.textContent=chars.slice(0,Math.floor(info.progress*chars.length)).join("");
+    });
+  };
+  const style=document.createElement("style");
+  style.textContent=".typing.wkpj-outgoing{margin:6px 0 0 auto;background:var(--blue)}.typing.wkpj-outgoing i{background:white}.wkpj-compose{color:var(--label);text-align:left;overflow-wrap:anywhere;white-space:pre-wrap;min-width:0;flex:1}.wkpj-send{flex:none;background:var(--blue);color:white;border-radius:50%;width:26px;height:26px;font:bold 22px/25px system-ui;text-align:center;margin-left:6px}";
+  document.head.append(style);
+})();
