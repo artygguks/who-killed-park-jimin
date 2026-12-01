@@ -24,3 +24,16 @@ NS.S.pending=[];NS.runActions([{me:"namjoon",x:"What happened?"},{msg:"namjoon",
 const [a,b]=NS.S.pending;
 now=a.typingStart+250;assert.equal(NS.typingInfo("namjoon").side,"me");assert(b.typingStart>a.due);
 console.log("PASS: consecutive and overlapping message batches, outgoing typing, and resumed-chat pacing.");
+
+
+NS.S.pending=[];now=300000;
+NS.runActions([{me:"namjoon",x:"Library until nine. His last post is from there."},{me:"namjoon",id:"t_alone",x:"He left a little after nine. Alone. Nothing on the phone after that.",flag:"after"},{msg:"namjoon",x:"Hoseok Jung says the same. He went to meet him just after nine and Jimin was already gone."},{clock:"2026-02-13T23:10"}],"req:r_last");
+const bubbles=NS.S.pending.filter(p=>p.a.me||p.a.msg);
+assert.equal(bubbles.length,7);
+for(let i=1;i<bubbles.length;i++)assert(bubbles[i].typingStart>=bubbles[i-1].due+300,"One visible bubble at a time");
+assert.equal(bubbles[4].a.id,"t_alone");
+assert.equal(bubbles[4].a.chatFull,"He left a little after nine. Alone. Nothing on the phone after that.");
+assert.equal(bubbles[4].a.flag,"after");
+assert(!bubbles[3].a.flag);
+assert(NS.S.pending.find(p=>p.a.clock).due>=bubbles[6].due);
+console.log("PASS: actual first-lead conversation sends seven separate bubbles in order; evidence identity and clock transition preserved.");

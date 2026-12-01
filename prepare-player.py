@@ -68,6 +68,24 @@ release=out/"index.html"
 s=release.read_text()
 replace("var now = Date.now(), ran = false;\n    NS.S.pending.sort","var now = Date.now(), ran = false;\n    if(NS.pacePending)NS.pacePending(now);\n    NS.S.pending.sort")
 release.write_text(s)
+
+# Fix live bubble delivery rather than injecting entire multi-line messages at once.
+replace("if (!NS.preview.all && !NS.timeOk(m.t, devId)) return false;\n      return true;", "if (!NS.preview.all && !NS.timeOk(m.t, devId)) return false;\n      if(c.live&&devId===NS.mainDev()&&NS.liveStaticVisible&&!NS.liveStaticVisible(c,m))return false;\n      return true;")
+replace("aud: a.aud, silent: a.silent });", "aud: a.aud, silent: a.silent, paced:true, chatFull:a.chatFull,chatIndex:a.chatIndex,chatCount:a.chatCount,chatFinal:a.chatFinal,sourceKey:a.sourceKey });")
+replace("from: 'me', x: a.x, img: a.img, doc: a.doc });","from: 'me', x: a.x, img: a.img, doc: a.doc, aud:a.aud,paced:true,chatFull:a.chatFull,chatIndex:a.chatIndex,chatCount:a.chatCount,chatFinal:a.chatFinal,sourceKey:a.sourceKey });")
+replace("var f = tm.from === 'me' ? owner : tm.from, tk = 't:' + tm.id, docs", "var f = tm.from === 'me' ? owner : tm.from, tk = tm.sourceKey || 't:' + tm.id, docs")
+replace("lv.push({ id: tm.id, f: f, t: tm.t, x: tm.x, aud: tm.aud, tkey: tk, live: true });", "lv.push({ id: tm.sourceKey?tm.sourceKey.split(':').pop():tm.id, f: f, t: tm.t, x: tm.paced&&NS.chatText?NS.chatText(tm):tm.x, aud: tm.aud, tkey: tk, live: true, paced:tm.paced });")
+replace("if (!m.x || m.f === 'sys') return [m];","if (!m.x || m.f === 'sys' || m.paced) return [m];")
+replace("if (!m.x || m.from === 'sys') return [m];","if (!m.x || m.from === 'sys') return [m];\n      if(m.paced)return [Object.assign({},m,{x:NS.chatText?NS.chatText(m):m.x})];")
+replace("text: tm.x || (tm.img ? '[Photo]' : tm.doc ? '[Attachment]' : '')","text: (tm.chatFinal&&tm.chatFull?tm.chatFull:tm.x) || (tm.img ? '[Photo]' : tm.doc ? '[Attachment]' : '')")
+replace("sub: 'Investigation channel', text: tm.x, app: 'evidence'","sub: 'Investigation channel', text: tm.chatFinal&&tm.chatFull?tm.chatFull:tm.x, app: 'evidence'")
+replace("if (th) { var t = th+':'+NS.typingFor(th);", "if (th) { var info=NS.typingInfo(th);var t = th+':'+(info?info.side+':'+info.key:'idle');")
+# Keep the timeline of delivered bubbles stable if the story changes the clock.
+replace("m.t = m.t || NS.caseNow();\n    arr.push(m);","m.t = m.t || NS.caseNow();\n    if(m.paced&&arr.length&&arr[arr.length-1].t>m.t)m.t=arr[arr.length-1].t;\n    arr.push(m);")
+# A stable composer and realistic no-double-indicator rendering.
+replace("</body>",'<style>.wkpj-compose{min-height:1em}.fld:has(.wkpj-compose){display:flex;align-items:flex-end;min-height:38px;max-height:108px;overflow:auto}.typing{flex-shrink:0}.chat{overflow-anchor:none}</style>\n</body>')
+
+release.write_text(s)
 # Check all modified inline JS plus the new player script.
 for i, m in enumerate(re.finditer(r'<script(?:\s[^>]*)?>(.*?)</script>',s,re.S)):
     if not m.group(1).strip():continue

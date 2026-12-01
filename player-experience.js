@@ -82,8 +82,42 @@
   const originalRun=NS.runActions;
   // One queue per live conversation, including messages from separate story events.
   const threadOf=a=>a.me||a.msg||null;
+  // Story actions may contain several separate sentences. Deliver each as its own
+  // bubble, but retain the canonical evidence ID and all effects on the last one.
+  const splitCanonical=value=>String(value||"").trim().replace(/\.{2,}/g,"…")
+    .replace(/\b(Mr|Mrs|Ms|Dr|Det|Supt|Sr|Sra|Dra|Mme|Mlle|M)\.(?=\s)/gi,"$1")
+    .replace(/\b([A-Z])\.(?=\s+[A-Z])/g,"$1")
+    .replace(/\.(?=[”"’']?(?:\s|$))/g,"\v")
+    .replace(/([?!])\s+(?=[\p{L}¿¡])/gu,"$1\v")
+    .split(/[\v\n]+/).map(x=>x.trim()).filter(x=>x&&!/^[”"’']$/.test(x));
+  NS.chatText=a=>{
+    if(!a.chatFull||!a.chatCount)return String(NS.tr(a.x||""));
+    const parts=splitCanonical(NS.tr(a.chatFull));
+    if(parts.length>=a.chatCount){
+      const start=Math.floor(a.chatIndex*parts.length/a.chatCount),end=Math.floor((a.chatIndex+1)*parts.length/a.chatCount);
+      return parts.slice(start,end).join(". ");
+    }
+    // A changed language may have fewer sentences: split into nonempty word groups.
+    const words=String(NS.tr(a.chatFull)).trim().split(/\s+/);
+    const start=Math.floor(a.chatIndex*words.length/a.chatCount),end=Math.floor((a.chatIndex+1)*words.length/a.chatCount);
+    return words.slice(start,end).join(" ");
+  };
+  function expandMessages(acts){
+    return acts.flatMap(a=>{
+      if(!threadOf(a)||!a.x||a.chatCount||a.img||a.doc||a.aud||a.att)return [a];
+      const en=splitCanonical(a.x),fr=splitCanonical(window.NS_LOCALES?.fr?.[a.x]||a.x);
+      const n=Math.min(en.length,fr.length,4);
+      if(n<2)return [a];
+      const id=a.id||("tm_"+Date.now()+"_"+Math.random().toString(36).slice(2,10));
+      return Array.from({length:n},(_,i)=>{
+        const last=i===n-1;
+        const part=last?{...a}:{d:i===0?a.d:.15,...(a.me?{me:a.me}:{msg:a.msg}),silent:a.silent};
+        return {...part,d:i===0?a.d:.15,id:last?id:id+"__p"+(i+1),x:en.slice(Math.floor(i*en.length/n),Math.floor((i+1)*en.length/n)).join(". "),chatFull:a.x,chatIndex:i,chatCount:n,chatFinal:last,sourceKey:last?a.sourceKey:undefined};
+      });
+    });
+  }
   const typingDuration=a=>{
-    const count=[...String(NS.tr(a.x||""))].length;
+    const count=[...NS.chatText(a)].length;
     return a.me?Math.max(1.0,Math.min(7,.5+count/19)):Math.max(1.25,Math.min(10,.65+count/16));
   };
   const pauseBefore=a=>a.me?.32:.8;
@@ -98,7 +132,7 @@
     for(const p of NS.S.pending){
       const thread=threadOf(p.a);if(thread)tails.set(thread,Math.max(tails.get(thread)||0,p.due));
     }
-    acts.forEach((a,i)=>{
+    expandMessages(acts).forEach((a,i)=>{
       const delay=Math.max(0,Number(a.d)||0)*1000,thread=threadOf(a);
       let typingStart=null;
       if(thread){
@@ -140,10 +174,10 @@
     if(!p||p.due<=now)return null;
     const start=p.typingStart??p.due-3500;
     if(now<start)return null;
-    return {side:p.a.me?"me":"them",draft:String(NS.tr(p.a.x||"")),sender:p.a.from||p.a.msg,progress:Math.max(0,Math.min(1,(now-start)/Math.max(1,p.due-start)))};
+    return {side:p.a.me?"me":"them",draft:NS.chatText(p.a),sender:p.a.from||p.a.msg,key:p.batch+":"+p.i,progress:Math.max(0,Math.min(1,(now-start)/Math.max(1,p.due-start)))};
   };
   NS.typingFor=thread=>NS.typingInfo(thread)?.side||false;
-  NS.composingFor=thread=>!!NS.S?.pending.some(p=>p.a.me===thread&&p.src?.startsWith("dlg:"));
+  NS.composingFor=thread=>!!NS.S?.pending.some(p=>threadOf(p.a)===thread);
   NS.choose=function(did,idx){
     const d=NS.rec("dialogues",did),o=d?.opts?.[idx];
     if(!d||!o||NS.S.chosen[did]!==undefined||(o.req&&!NS.okReal(o.req)))return;
@@ -157,7 +191,7 @@
   };
   NS.typingMarkup=thread=>{
     const side=NS.typingFor(thread);
-    return side?'<div class="typing '+(side==="me"?"wkpj-outgoing":"")+'" aria-label="'+esc(side==="me"?text("You are typing","Vous écrivez"):text("Typing","Écrit"))+'"><i></i><i></i><i></i></div>':"";
+    return side==="them"?'<div class="typing" aria-label="'+esc(text("Typing","Écrit"))+'"><i></i><i></i><i></i></div>':"";
   };
   NS.composerMarkup=(thread,fallback)=>{
     const info=NS.typingInfo(thread);
@@ -204,8 +238,8 @@
     return {side:p.line.w==="me"?"me":"them",draft:String(NS.tr(p.line.x||"")),progress:Math.max(0,Math.min(1,(now-p.start)/(p.due-p.start)))};
   }
   NS.ivPacingMarkup=s=>{
-    const i=info(s);if(!i)return "";
-    return '<div class="typing '+(i.side==="me"?"wkpj-outgoing":"")+'" aria-label="'+esc(i.side==="me"?tr("You are typing","Vous écrivez"):tr("Typing","Écrit"))+'"><i></i><i></i><i></i></div>';
+    const i=info(s);if(i?.side!=="them")return "";
+    return '<div class="typing" aria-label="'+esc(tr("Typing","Écrit"))+'"><i></i><i></i><i></i></div>';
   };
   NS.ivComposeMarkup=(s,id)=>{
     if(!NS.ivBusy(s))return "";
@@ -308,4 +342,52 @@ NS.saveItem=function(k,n){
  return oldSave(k,n);
 };
 
+})();
+
+/* Future messages on the investigator's live phone are not forensic history.
+   Queue them as real deliveries instead of injecting them when the case clock jumps. */
+(()=>{
+"use strict";
+const NS=window.NS;
+const convs=()=>NS.list("convs",c=>!!c.live&&(c.devices||[]).includes(NS.mainDev()));
+const key=(c,m)=>"m:"+c.id+":"+m.id;
+const future=(m)=>m.t>(NS.M.caseStart||"2026-02-11T14:14");
+function init(hadSave){
+ if(!NS.S||NS.S.liveHistoryV2)return;
+ const S=NS.S;S.liveHistoryV2={};
+ // Existing saves keep rows that were already visible under the old renderer.
+ const cutoff=hadSave?NS.caseNow():(NS.M.caseStart||"2026-02-11T14:14");
+ for(const c of convs())for(const m of c.msgs||[])if(future(m)&&m.t<=cutoff)S.liveHistoryV2[key(c,m)]="historical";
+ NS.save();
+}
+const oldLoad=NS.load;
+NS.load=function(){const had=oldLoad();init(had);return had;};
+NS.liveStaticVisible=(c,m)=>{
+ if(!NS.S||NS.preview.all||!c.live||!future(m))return true;
+ if(!NS.S.liveHistoryV2)init(true);
+ return NS.S.liveHistoryV2[key(c,m)]==="historical";
+};
+let lastState;
+NS.releaseLiveHistory=()=>{
+ if(!NS.S||!NS.ST||NS.preview.all||!NS.S.introDone)return;
+ if(!NS.S.liveHistoryV2)init(false);
+ const S=NS.S,now=NS.caseNow(),owner=NS.dev(NS.mainDev()).owner;
+ const map=S.liveHistoryV2;
+ for(const c of convs()){
+   const actions=[];
+   for(const m of (c.msgs||[])){
+     const k=key(c,m);
+     if(!future(m)||map[k]||m.t>now||m.draft||!NS.okReal(m.req))continue;
+     // Keep the detective from claiming he read a report he has not opened.
+     if(c.id==="c_sjw_nj"&&m.id==="n6"&&!NS.has("view:d_autopsy"))continue;
+     if(c.id==="c_sjw_nj"&&["n7","n8"].includes(m.id)&&!NS.has("heard:a_int_hoseok"))continue;
+     map[k]="queued";
+     actions.push({d:.6,...(m.f===owner?{me:c.live}:{msg:c.live}),id:"hist_"+c.id+"_"+m.id,x:m.x,img:m.img,doc:m.doc,aud:m.aud,sourceKey:k,chatFinal:true});
+   }
+   if(actions.length)NS.runActions(actions,"live-history:"+c.id);
+ }
+};
+setInterval(()=>{if(NS.S!==lastState){lastState=NS.S;if(NS.S&&!NS.S.liveHistoryV2)init(false);}NS.releaseLiveHistory();},1000);
+NS.on("clock",()=>NS.releaseLiveHistory());
+NS.on("flag",()=>NS.releaseLiveHistory());
 })();
