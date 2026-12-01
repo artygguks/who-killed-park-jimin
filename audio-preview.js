@@ -1,6 +1,8 @@
 /* WKPJ: optional local-only review audio. No audio is uploaded or transmitted. */
 (() => {
   "use strict";
+  // Ordinary readers must never see review UI or load browser-local draft audio.
+  if (new URLSearchParams(window.location.search).get("audio-preview") !== "1") return;
   const NS=window.NS;
   if (!NS || !NS.player || !NS.apps?.voicememos || NS.privateAudioPreview) return;
   NS.privateAudioPreview=true;
