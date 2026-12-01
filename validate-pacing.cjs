@@ -41,3 +41,17 @@ console.log("PASS: actual first-lead conversation sends seven separate bubbles i
 // A completed typing cycle remains visible while waiting for the delivery tick.
 const lastBubble=bubbles[bubbles.length-1];now=lastBubble.due+1;NS.S.pending=[lastBubble];assert.equal(NS.typingInfo("namjoon").side,"them");assert.equal(NS.typingInfo("namjoon").progress,1);
 console.log("PASS: typing indicator remains until the actual message is delivered.");
+
+
+// The real reconciler must exchange distinct chat roles instead of accidentally
+// retaining a message bubble's children when the node becomes a typing bubble.
+const reconcileStart=source.indexOf("function sameAttributes(a,b){");
+const reconcileEnd=source.indexOf("NS.updateLiveView=",reconcileStart);
+assert(reconcileStart>=0&&reconcileEnd>reconcileStart);
+const reconcile=vm.runInNewContext(source.slice(reconcileStart,reconcileEnd)+"\nreconcile;");
+function fakeRole(cls){
+ return {nodeType:1,nodeName:"DIV",id:"",classList:{contains:c=>cls.split(" ").includes(c)},isEqualNode(){return false;},cloneNode(){return fakeRole(cls);},replaceWith(other){this.replacement=other;},role:cls};
+}
+let previous=fakeRole("receipt");reconcile(previous,fakeRole("typing"));assert.equal(previous.replacement.role,"typing");
+previous=fakeRole("typing");reconcile(previous,fakeRole("mrow last"));assert.equal(previous.replacement.role,"mrow last");
+console.log("PASS: receipt, typing indicator and delivered bubble swap without stale content.");

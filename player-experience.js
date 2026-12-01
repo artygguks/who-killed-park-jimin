@@ -409,7 +409,8 @@ function attributes(a,b){
 }
 function reconcile(a,b){
  if(a.isEqualNode(b))return false;
- if(a.nodeType!==b.nodeType||a.nodeName!==b.nodeName||(a.id&&b.id&&a.id!==b.id)){a.replaceWith(b.cloneNode(true));return true;}
+ const differentRole=a.nodeType===1&&b.nodeType===1&&["mrow","typing","receipt","stamp","sys","sender","recovered-tag","wkpj-compose","wkpj-iv-draft","chips"].some(c=>a.classList.contains(c)!==b.classList.contains(c));
+ if(a.nodeType!==b.nodeType||a.nodeName!==b.nodeName||(a.nodeType===1&&b.nodeType===1&&(a.id!==b.id||differentRole))){a.replaceWith(b.cloneNode(true));return true;}
  if(a.nodeType===3||a.nodeType===8){a.nodeValue=b.nodeValue;return true;}
  if(a.nodeType!==1){a.replaceWith(b.cloneNode(true));return true;}
  const sameDraft=(a.classList.contains("wkpj-compose")||a.classList.contains("wkpj-iv-draft"))&&a.dataset.typingKey&&a.dataset.typingKey===b.dataset.typingKey;
