@@ -137,3 +137,64 @@
   style.textContent=".typing.wkpj-outgoing{margin:6px 0 0 auto;background:var(--blue)}.typing.wkpj-outgoing i{background:white}.wkpj-compose{color:var(--label);text-align:left;overflow-wrap:anywhere;white-space:pre-wrap;min-width:0;flex:1}.wkpj-send{flex:none;background:var(--blue);color:white;border-radius:50%;width:26px;height:26px;font:bold 22px/25px system-ui;text-align:center;margin-left:6px}";
   document.head.append(style);
 })();
+
+/* Follow-up interviews: sequential, persistent two-sided typing. */
+(() => {
+  "use strict";
+  const NS=window.NS,ui=NS.ui,esc=NS.esc;
+  const tr=(en,fr)=>NS.language()==="fr"?fr:en;
+  let previous="";
+  function queue(s){return s.pace||(s.pace=[]);}
+  NS.ivBusy=s=>!!s?.pace?.length;
+  NS.ivQueue=(s,lines)=>{
+    const q=queue(s);
+    let at=Math.max(Date.now(),q[q.length-1]?.due||0);
+    for(const l of lines||[]){
+      const speaking=l.w!=="sys"&&l.w!=="ev"&&!l.flag;
+      const len=[...String(NS.tr(l.x||""))].length;
+      const reaction=speaking?(l.w==="me"?.18:.85):.3;
+      const duration=speaking?Math.max(l.w==="me"?1.2:1.6,Math.min(l.w==="me"?7:10,.6+len/(l.w==="me"?17:14))):.2;
+      const start=at+reaction*1000,due=start+duration*1000;
+      q.push({line:{w:l.w,x:l.x,k:l.k,flag:l.flag},start,due});
+      at=due;
+    }
+  };
+  NS.ivFlag=(s,flag)=>NS.ivQueue(s,[{flag}]);
+  function info(s){
+    const p=s?.pace?.[0],now=Date.now();
+    if(!p||now<p.start||now>=p.due||p.line.flag||["sys","ev"].includes(p.line.w))return null;
+    return {side:p.line.w==="me"?"me":"them",draft:String(NS.tr(p.line.x||"")),progress:Math.max(0,Math.min(1,(now-p.start)/(p.due-p.start)))};
+  }
+  NS.ivPacingMarkup=s=>{
+    const i=info(s);if(!i)return "";
+    return '<div class="typing '+(i.side==="me"?"wkpj-outgoing":"")+'" aria-label="'+esc(i.side==="me"?tr("You are typing","Vous écrivez"):tr("Typing","Écrit"))+'"><i></i><i></i><i></i></div>';
+  };
+  NS.ivComposeMarkup=(s,id)=>{
+    if(!NS.ivBusy(s))return "";
+    const i=info(s),draft=i?.side==="me"?[...i.draft].slice(0,Math.floor(i.progress*[...i.draft].length)).join(""):"";
+    return '<div class="fld glass wkpj-iv-compose"><span class="wkpj-iv-draft" data-iv="'+esc(id)+'">'+esc(draft||(i?.side==="them"?tr("Waiting for reply…","En attente de réponse…"):tr("Message…","Message…")))+'</span>'+(i?.side==="me"?'<span class="wkpj-send" aria-hidden="true">↑</span>':"")+'</div>';
+  };
+  setInterval(()=>{
+    if(!NS.S)return;
+    const route=ui.route?.(),viewing=NS.D().app==="evidence"&&route?.v==="interview"?route.id:null;
+    let changed=false,save=false;
+    for(const [id,s] of Object.entries(NS.S.iv||{})){
+      const p=s.pace?.[0];if(!p||p.due>Date.now())continue;
+      s.pace.shift();
+      if(p.line.flag)NS.flag(p.line.flag);
+      else s.log.push(p.line);
+      save=true;if(viewing===id)changed=true;
+    }
+    if(save)NS.save();
+    if(!viewing){previous="";return;}
+    const s=NS.S.iv?.[viewing],i=info(s),state=viewing+":"+(i?.side||"waiting")+":"+NS.ivBusy(s);
+    if(changed||state!==previous){previous=state;ui.rerender();}
+    if(i?.side==="me"){
+      const el=document.querySelector(".wkpj-iv-draft");
+      if(el&&el.dataset.iv===viewing){const chars=[...i.draft];el.textContent=chars.slice(0,Math.floor(i.progress*chars.length)).join("");}
+    }
+  },120);
+  const css=document.createElement("style");
+  css.textContent=".wkpj-iv-compose{min-height:44px;margin:6px 6px 0;gap:8px}.wkpj-iv-draft{color:var(--label);text-align:left;overflow-wrap:anywhere;white-space:pre-wrap;min-width:0;flex:1}.ivchat .typing.wkpj-outgoing{margin-left:auto}";
+  document.head.append(css);
+})();

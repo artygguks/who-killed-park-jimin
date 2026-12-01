@@ -20,6 +20,23 @@ replace("(ms.length ? out.join('') : '<div class=\"sys\">No messages in this bac
 replace("(sms ? 'Text Message' : 'iMessage') + '</button>')","(conv.live&&devId===NS.mainDev()?NS.composerMarkup(conv.live,sms?'Text Message':'iMessage'):(sms?'Text Message':'iMessage')) + '</button>')")
 replace("esc(chips ? 'Choose a reply above' : 'Waiting for the investigation…')","NS.composerMarkup(r.id,chips ? 'Choose a reply above' : 'Waiting for the investigation…')")
 replace("if (th) { var t = NS.typingFor(th); if (t !== lastTyping) { lastTyping = t; ui.rerender(); } }\n    }, 700);","if (th) { var t = th+':'+NS.typingFor(th); if (t !== lastTyping) { lastTyping = t; ui.rerender(); } NS.updateComposer(); } else lastTyping=null;\n    }, 120);")
+# Restore timed captions on close/pagehide and pace the actual Evidence follow-ups.
+replace("window.addEventListener('pagehide',P.stop);","window.addEventListener('pagehide',()=>P.stop());")
+replace("function push(s, lines) { (lines || []).forEach(function (l) { s.log.push({ w: l.w, x: l.x, k: l.k }); }); }","function push(s, lines) { NS.ivQueue(s,lines); }")
+replace("NS.flag('iv:' + iv.id);","NS.ivFlag(s,'iv:' + iv.id);")
+replace("s.log.push({ w: 'sys', x: 'Statement added to Case Files.' });","push(s,[{w:'sys',x:'Statement added to Case Files.'}]);")
+replace("s.log.push({ w: 'sys', x: 'The interview ended before you caught every lie. Start over to try again.' });","push(s,[{w:'sys',x:'The interview ended before you caught every lie. Start over to try again.'}]);")
+replace("s.log.push({ w: 'me', x: q.q }); push(s, q.a);","push(s,[{w:'me',x:q.q}]); push(s, q.a);")
+replace("s.log.push({ w: 'sys', x: 'You let it go. He looks relieved.' });","push(s,[{w:'sys',x:'You let it go. He looks relieved.'}]);")
+replace("s.log.push({ w: 'ev', k: k });","push(s,[{w:'ev',k:k}]);")
+replace("s.log.push({ w: 'sys', x: step.bad || 'That doesn\\'t prove anything.' });","push(s,[{w:'sys',x:step.bad || 'That doesn\\'t prove anything.'}]);")
+replace("s.log.push({ w: 'sys', x: '💡 ' + NS.tr('Pointer') + ': ' + NS.tr(helps[s.help]) });","push(s,[{w:'sys',x:'💡 '+NS.tr('Pointer')+': '+NS.tr(helps[s.help])}]);")
+replace("var s = ivState(iv.id); fn(iv, s, el); rerenderBottom();","var s = ivState(iv.id); if(NS.ivBusy(s))return; fn(iv, s, el); rerenderBottom();")
+replace("var s = ivState(iv.id), step = iv.steps[s.s], k = el.dataset.k;","var s = ivState(iv.id), step = iv.steps[s.s], k = el.dataset.k; if(NS.ivBusy(s)){ui.closeLayer();return;}")
+replace("var html = h.nav({ back: 'Interviews', right: '' })","if(NS.ivBusy(s))chips='';\n    var html = h.nav({ back: 'Interviews', right: '' })")
+replace("s.log.map(function (l) { return bubble(l); }).join('') + '</div></div>'","s.log.map(function (l) { return bubble(l); }).join('') + NS.ivPacingMarkup(s) + '</div></div>'")
+replace("'<div class=\"inputbar ivbar\" style=\"flex-direction:column;align-items:stretch\"><div class=\"chips\">' + chips + '</div></div>'","'<div class=\"inputbar ivbar\" style=\"flex-direction:column;align-items:stretch\"><div class=\"chips\">' + chips + '</div>'+NS.ivComposeMarkup(s,iv.id)+'</div>'")
+
 # Remove actual recording sources from the deployed story, but preserve every cue and record.
 pattern=r'window\.NS_STORY_ROWS=(\[.*?\]);</script>'
 match=re.search(pattern,s)
