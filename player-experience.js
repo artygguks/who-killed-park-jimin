@@ -155,10 +155,10 @@
     const next=pending.filter(p=>threadOf(p.a)===thread).sort((a,b)=>a.due-b.due)[0];
     if(!next||next.due>=now-900)return;
     const ordered=[...pending].sort((a,b)=>a.due-b.due);
-    const typing=typingDuration(next.a)*1000,shift=now+pauseBefore(next.a)*1000+typing-next.due;
+    const originalDue=next.due,typing=typingDuration(next.a)*1000,shift=now+pauseBefore(next.a)*1000+typing-originalDue;
     const moved=new Set();
     for(const q of ordered){
-      if(q===next||q.due>=next.due&&(threadOf(q.a)===thread||q.batch&&moved.has(q.batch)||!q.batch&&q.src===next.src&&q.i>=next.i)){
+      if(q===next||q.due>=originalDue&&(threadOf(q.a)===thread||q.batch&&moved.has(q.batch)||!q.batch&&q.src===next.src&&q.i>=next.i)){
         q.due+=shift;
         if(threadOf(q.a))q.typingStart=(q.typingStart??(q.due-shift-typingDuration(q.a)*1000))+shift;
         if(q.batch)moved.add(q.batch);
