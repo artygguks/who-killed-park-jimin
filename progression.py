@@ -177,7 +177,7 @@ replace("function onBoard(charId) { var p = NS.list('poi', function (x) { return
 replace("var board = recs.filter(function (p) { return p.section !== 'inv'; }).map(function (p) { return p.char; });","NS.ensureManualPins();var board = [];")
 replace("'People appear here as the case brings them in. You can also flag anyone with +.'","'Discover people in the case, then use + to add them yourself.'")
 replace("h.nav({ back: 'Evidence', title: 'Board' })","h.nav({ back: 'Evidence', title: 'Board', right:h.icbtn(NS.ic.plus,'poiAdd','','Flag a person') })")
-replace("esc(x.label) + '</b>' + (info ?","esc(k?x.label:NS.tr('What happened at')+' '+x.t+'?') + '</b>' + (info ?")
+replace("esc(x.label) + '</b>' + (info ?","esc(k?x.label:NS.tr('What happened at')+' '+x.t+(NS.language()==='fr'?'\\u202f?':'?')) + '</b>' + (info ?")
 replace("var known = NS.list('characters', function (ch) { return ch.known && NS.okReal(ch.known); });","var known = NS.list('characters', function (ch) { return ch.id!=='jimin'&&ch.known && NS.okReal(ch.known); });")
 old_toggle="if (NS.S.poiAdded[id]) delete NS.S.poiAdded[id]; else { NS.S.poiAdded[id] = Date.now(); NS.flag('flagged:' + id); }"
 assert s.count(old_toggle)==2
