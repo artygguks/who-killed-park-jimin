@@ -71,6 +71,21 @@ const url = process.env.BASE_URL || 'http://127.0.0.1:13049/';
       NS.isSaved(music), NS.isSaved(forum), NS.itemInfo(music)?.optional, NS.itemInfo(forum)?.optional,
       NS.has('saved:' + music), NS.has('saved:' + forum)
     ], keys), [true, true, true, true, false, false]);
+    // Long notifications must remain readable inside compact phones in both languages.
+    for (const [lang, message] of [
+      ['en', 'You can’t message this person right now. Keep investigating.'],
+      ['fr', 'Tu ne peux pas contacter cette personne pour le moment. Poursuis ton enquête.']
+    ]) {
+      await page.evaluate(({lang,message}) => { NS.setLanguage(lang); NS.ui.toast(message); }, {lang,message});
+      const toast = page.locator('#os .toast.on');
+      await toast.waitFor();
+      await page.waitForTimeout(350);
+      assert.equal(await toast.innerText(), message);
+      assert.ok(await toast.evaluate(el => {
+        const a=el.getBoundingClientRect(), b=document.querySelector('#os').getBoundingClientRect();
+        return a.left >= b.left + 15 && a.right <= b.right - 15 && el.scrollWidth <= el.clientWidth && getComputedStyle(el).whiteSpace !== 'nowrap';
+      }), 'long notification must wrap inside the phone');
+    }
     assert.deepEqual(errors, []);
     console.log('PASS ' + engine.name() + ' legacy Spotify and Reddit routes, switcher, compact scroll, refresh and evidence keys');
   } finally { await browser.close(); }

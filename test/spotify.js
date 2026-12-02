@@ -11,7 +11,7 @@ let lastRoute;N.ui={appName:a=>a,go:r=>{lastRoute=r;},toast:()=>{},rerender:()=>
 N.h={nav:()=>'<div class="nav"></div>',lp:k=>' data-lp="'+N.esc(k)+'"',empty:x=>'<p>'+N.esc(x)+'</p>'};N.apps={};N.appIconSvg=()=>'';N.openItem=()=>{};
 vm.runInContext(fs.readFileSync(path.join(root,'src/app-spotify.js'),'utf8'),ctx,{filename:'app-spotify.js'});
 const enabled=Object.values(story.devices).filter(d=>d.apps.includes('spotify')).map(d=>d.id).sort();
-assert.deepEqual(enabled,['hoseok','jimin','sehyun','taehyung']);
+assert.deepEqual(enabled,['jimin','sehyun','taehyung']);
 for(const d of Object.values(story.devices))assert.equal(d.home.flat().includes('spotify'),enabled.includes(d.id));
 const trackIds=new Set(),entryIds=new Set();
 for(const p of Object.values(story.playlists)){
@@ -28,7 +28,7 @@ for(const p of Object.values(story.playlists)){
   }
 }
 for(const l of Object.values(story.listening)){
-  assert.ok(enabled.includes(l.device));if(l.partial){assert.equal(l.device,'hoseok');assert.equal(l.recent.length,0);assert.equal(l.liked.length,0);}else assert.ok(l.recent.length>=8,l.id+' history');
+  assert.ok(enabled.includes(l.device));assert.ok(l.recent.length>=8,l.id+' history');
   for(const e of [...l.liked,...l.recent]){
     assert.ok(!entryIds.has(e.id),e.id);entryIds.add(e.id);
     const p=story.playlists[e.playlist],t=p?.tracks.find(x=>x.id===e.track);
@@ -58,25 +58,25 @@ N.openItem(entry);assert.equal(lastRoute.stack[1].entry,l.recent[0].id);
 for(const lang of ['en','fr']){
   N.setLanguage(lang);
   const c={devId:'jimin'};
-  const home=N.apps.spotify.render({v:'root',tab:'home'},c);assert.ok(home.includes(lang==='fr'?'Retour à l’entraînement':'Back to practice'));assert.ok(home.includes(lang==='fr'?'Titres likés':'Liked Songs'));assert.ok(home.includes('data-a="spHomeChip"'));assert.ok(home.includes('Tinashe'));assert.ok(!home.includes(lang==='fr'?'Tes disques du dimanche':'Your Sunday records'),'Jimin must not get Taehyung\'s Home');
+  const home=N.apps.spotify.render({v:'root',tab:'home'},c);assert.ok(home.includes(lang==='fr'?'Pour la bibli':'For the library'));assert.ok(home.includes(lang==='fr'?'Titres likés':'Liked Songs'));assert.ok(home.includes('data-a="spHomeChip"'));assert.ok(home.includes('Tinashe'));assert.ok(!home.includes(lang==='fr'?'Tes disques du dimanche':'Your Sunday records'),'Jimin must not get Taehyung\'s Home');
   const detail=N.apps.spotify.render({v:'track',id:p.id,track:t.id},c);assert.ok(detail.includes(t.title)&&detail.includes(t.artist));assert.ok(!detail.includes('<audio'));
   const e=l.recent[0],played=N.apps.spotify.render({v:'track',id:e.playlist,track:e.track,entryKey:entry},c);assert.ok(played.includes(lang==='fr'?'Écouté le':'Played on'));assert.ok(played.includes(lang==='fr'?'Retirer des preuves':'Remove from Evidence'));
   const forged=N.apps.spotify.render({v:'track',id:p.id,track:t.id,entryKey:entry},c);assert.ok(!forged.includes('sp-listen-stamp'));
   const search=N.apps.spotify.render({v:'root',tab:'search',q:'Tinashe'},c);assert.ok(search.includes('value="Tinashe"')&&search.includes('sp-no-results'));
   const other=N.apps.spotify.render({v:'playlist',id:'pl_s_study'},c);assert.ok(!other.includes('Take Five'),'wrong-phone route must not expose tracks');
 }
-const shared=N.rec('playlists','pl_h_practice');
-assert.deepEqual(JSON.parse(JSON.stringify(shared.collaborators)),['jimin']);
-assert.deepEqual(JSON.parse(JSON.stringify(shared.tracks.map(({id,...track})=>track))),JSON.parse(JSON.stringify(p.tracks.map(({id,...track})=>track))));
-assert.equal(N.itemInfo('playlists:'+shared.id),null);
+assert.equal(p.title,'library');
+assert.equal(p.collaborators.length,0);
+assert.ok(p.tracks.every(track=>track.addedBy==='jimin'));
+assert.ok(!story.playlists.pl_h_practice&&!story.listening.listen_hoseok);
 N.S.flags['dev:hoseok']=1;N.D('hoseok').unlocked=true;N.S.active='hoseok';
-assert.ok(N.itemInfo('playlists:'+shared.id));
 assert.equal(N.spotify.visible(p,'hoseok'),false);
+assert.equal(N.itemInfo('playlists:pl_h_practice'),null);
 for(const lang of ['en','fr']){
   N.setLanguage(lang);
-  const c={devId:'hoseok'};
-  const home=N.apps.spotify.render({v:'root',tab:'home'},c);assert.ok(home.includes(lang==='fr'?'Playlist de répétition partagée':'Shared practice playlist'));
-  const detail=N.apps.spotify.render({v:'playlist',id:shared.id},c);assert.ok(detail.includes(lang==='fr'?'Playlist collaborative':'Collaborative playlist'));assert.ok(detail.includes('Tinashe'));
-  const history=N.apps.spotify.render({v:'history'},c);assert.ok(history.includes(lang==='fr'?'Ces informations n’ont pas été récupérées':'This information was not recovered'));
+  const c={devId:'jimin'};
+  const detail=N.apps.spotify.render({v:'playlist',id:p.id},c);
+  assert.ok(detail.includes(lang==='fr'?'pour tenir jusqu’à la fin de l’étude':'for getting through senior study'));
+  assert.ok(!detail.includes('Hoseok'));
 }
 console.log('Spotify data, snapshot/ownership gates, bilingual routes and optional bookmarks passed.');

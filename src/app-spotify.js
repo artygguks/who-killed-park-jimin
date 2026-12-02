@@ -230,15 +230,11 @@
   /* Each character's Home is built from their own habits: different shelves, names and order. */
   const HOME_PLANS = {
     jimin: [
-      ['tracks', 'pl_j_practice', ['Back to practice', 'Retour à l’entraînement']],
+      ['tracks', 'pl_j_practice', ['For the library', 'Pour la bibli']],
       ['artists', null, ['Your top artists', 'Tes artistes préférés']],
       ['tracks', 'pl_j_repeat', ['On repeat', 'En boucle']],
       ['history', null, ['Recently played', 'Écoutés récemment']],
       ['tracks', 'pl_j_commute', ['For the commute', 'Pour le trajet']],
-    ],
-    hoseok: [
-      ['tracks', 'pl_h_practice', ['Shared practice playlist', 'Playlist de répétition partagée']],
-      ['artists', null, ['Artists in this playlist', 'Artistes de cette playlist']],
     ],
     taehyung: [
       ['albums', 'pl_t_jazz', ['Your Sunday records', 'Tes disques du dimanche']],

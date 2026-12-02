@@ -2,17 +2,15 @@
   "pl_j_practice": {
     "id": "pl_j_practice",
     "device": "jimin",
-    "title": "practice",
-    "description": "stuff for the studio · shared with Hoseok",
+    "title": "library",
+    "description": "for getting through senior study",
     "fr": {
-      "title": "entraînement",
-      "description": "pour les répétitions · partagée avec Hoseok"
+      "title": "bibli",
+      "description": "pour tenir jusqu’à la fin de l’étude"
     },
     "t": "2025-08-03T17:00",
     "color": "#7e475a",
-    "collaborators": [
-      "hoseok"
-    ],
+    "collaborators": [],
     "tracks": [
       {
         "id": "pl_j_practice_t1",
@@ -30,7 +28,7 @@
         "album": "Aquarius",
         "year": 2014,
         "added": "2025-08-03T17:02",
-        "addedBy": "hoseok"
+        "addedBy": "jimin"
       },
       {
         "id": "pl_j_practice_t3",
@@ -48,7 +46,7 @@
         "album": "After Hours",
         "year": 2020,
         "added": "2025-08-03T17:07",
-        "addedBy": "hoseok"
+        "addedBy": "jimin"
       },
       {
         "id": "pl_j_practice_t5",
@@ -66,7 +64,7 @@
         "album": "PCD",
         "year": 2005,
         "added": "2025-08-03T17:14",
-        "addedBy": "hoseok"
+        "addedBy": "jimin"
       },
       {
         "id": "pl_j_practice_t7",
@@ -93,7 +91,7 @@
         "album": "Future Nostalgia",
         "year": 2020,
         "added": "2025-10-19T13:22",
-        "addedBy": "hoseok"
+        "addedBy": "jimin"
       },
       {
         "id": "pl_j_practice_t10",
@@ -120,7 +118,7 @@
         "album": "Dangerously in Love",
         "year": 2003,
         "added": "2026-01-19T17:56",
-        "addedBy": "hoseok"
+        "addedBy": "jimin"
       }
     ]
   },
@@ -754,131 +752,6 @@
         "year": 2017,
         "added": "2026-01-11T17:03",
         "addedBy": "taehyung"
-      }
-    ]
-  },
-  "pl_h_practice": {
-    "id": "pl_h_practice",
-    "device": "hoseok",
-    "title": "practice",
-    "description": "stuff for the studio · shared with Jimin",
-    "fr": {
-      "title": "entraînement",
-      "description": "pour les répétitions · partagée avec Jimin"
-    },
-    "t": "2025-08-03T17:00",
-    "color": "#7e475a",
-    "collaborators": [
-      "jimin"
-    ],
-    "tracks": [
-      {
-        "id": "pl_h_practice_t1",
-        "title": "Into You",
-        "artist": "Ariana Grande",
-        "album": "Dangerous Woman",
-        "year": 2016,
-        "added": "2025-08-03T17:00",
-        "addedBy": "jimin"
-      },
-      {
-        "id": "pl_h_practice_t2",
-        "title": "2 On (feat. ScHoolboy Q)",
-        "artist": "Tinashe",
-        "album": "Aquarius",
-        "year": 2014,
-        "added": "2025-08-03T17:02",
-        "addedBy": "hoseok"
-      },
-      {
-        "id": "pl_h_practice_t3",
-        "title": "ALIEN SUPERSTAR",
-        "artist": "Beyoncé",
-        "album": "RENAISSANCE",
-        "year": 2022,
-        "added": "2025-08-03T17:04",
-        "addedBy": "jimin"
-      },
-      {
-        "id": "pl_h_practice_t4",
-        "title": "Blinding Lights",
-        "artist": "The Weeknd",
-        "album": "After Hours",
-        "year": 2020,
-        "added": "2025-08-03T17:07",
-        "addedBy": "hoseok"
-      },
-      {
-        "id": "pl_h_practice_t5",
-        "title": "Houdini",
-        "artist": "Dua Lipa",
-        "album": "Radical Optimism",
-        "year": 2024,
-        "added": "2025-08-03T17:10",
-        "addedBy": "jimin"
-      },
-      {
-        "id": "pl_h_practice_t6",
-        "title": "Buttons",
-        "artist": "The Pussycat Dolls",
-        "album": "PCD",
-        "year": 2005,
-        "added": "2025-08-03T17:14",
-        "addedBy": "hoseok"
-      },
-      {
-        "id": "pl_h_practice_t7",
-        "title": "Run the World (Girls)",
-        "artist": "Beyoncé",
-        "album": "4",
-        "year": 2011,
-        "added": "2025-08-12T19:41",
-        "addedBy": "jimin"
-      },
-      {
-        "id": "pl_h_practice_t8",
-        "title": "Woman",
-        "artist": "Doja Cat",
-        "album": "Planet Her",
-        "year": 2021,
-        "added": "2025-09-04T20:08",
-        "addedBy": "jimin"
-      },
-      {
-        "id": "pl_h_practice_t9",
-        "title": "Don't Start Now",
-        "artist": "Dua Lipa",
-        "album": "Future Nostalgia",
-        "year": 2020,
-        "added": "2025-10-19T13:22",
-        "addedBy": "hoseok"
-      },
-      {
-        "id": "pl_h_practice_t10",
-        "title": "Nasty",
-        "artist": "Tinashe",
-        "album": "Quantum Baby",
-        "year": 2024,
-        "added": "2025-11-03T16:47",
-        "addedBy": "jimin"
-      },
-      {
-        "id": "pl_h_practice_t11",
-        "title": "HUMBLE.",
-        "artist": "Kendrick Lamar",
-        "album": "DAMN.",
-        "year": 2017,
-        "added": "2025-12-05T18:12",
-        "addedBy": "jimin"
-      },
-      {
-        "id": "pl_h_practice_t12",
-        "title": "Crazy in Love",
-        "artist": "Beyoncé",
-        "album": "Dangerously in Love",
-        "year": 2003,
-        "added": "2026-01-19T17:56",
-        "addedBy": "hoseok"
       }
     ]
   }
