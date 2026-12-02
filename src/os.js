@@ -240,6 +240,7 @@
     els.pass.classList.remove('on');
   }
   ui.unlockAttempt = function () {
+    if (NS.preview.all) { ui.renderAll(); ui.home(); return; }
     if (needsCode()) { renderPass(); els.pass.classList.add('on'); els.lock.classList.add('out'); els.wall.classList.add('dim'); return; }
     finishUnlock();
   };
