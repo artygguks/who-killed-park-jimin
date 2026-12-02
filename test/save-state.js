@@ -36,12 +36,17 @@ assert.equal(N.S.dev.jimin.nav.messages,undefined);assert.equal(N.S.dev.jimin.na
 assert.equal(N.S.dev.jimin.nav.notes[1].id,'n_j');assert.equal(N.S.evNav[0].v,'root');assert.equal(N.S.evNav.length,1);
 assert.equal(N.S.settings.language,'fr');assert.equal(N.S.settings.text,1);assert.equal(N.S.board.slots.one,'docs:example');assert.equal(Object.keys(N.S.board.links).length,0);
 assert.equal(N.S.clock.t,'2026-02-11T14:14');assert.equal(N.S.saved['docs:test'].note,'keep me');assert.ok(N.S.savedOrder.includes('docs:test'));
+// A damaged individual message must not prevent future story deliveries.
+N.S.threads.namjoon=[null,{}, {id:'good',from:'namjoon',t:'2026-02-11T14:14',x:'existing',silent:true}];
+N.save(true);assert.equal(N.load(),true);assert.equal(N.S.threads.namjoon.length,1);assert.equal(N.S.threads.namjoon[0].id,'good');
+N.pushThread('namjoon',{id:'new',from:'sys',x:'new delivery',silent:true});assert.equal(N.S.threads.namjoon.length,2);
 const exported=N.exportSave(), old=N.S;
 assert.throws(()=>N.importSave('NSFP1.'+Buffer.from(JSON.stringify({v:2,flags:[]}), 'utf8').toString('base64')));assert.equal(N.S,old);
 N.resetGame();assert.equal(N.S.redditAlertSeen,undefined);assert.equal(N.S.flags['in:jimin'],undefined);assert.equal(N.importSave(exported),true);assert.equal(N.S.settings.language,'fr');assert.equal(N.S.redditAlertSeen,true);
 // Invalid save is retained as a recovery copy; the replacement is a clean, usable state.
 const malformed='{"v":2,"pending":[null]}';store.set(key,malformed);assert.equal(N.load(),false);assert.equal(store.get(key+'_recovery'),malformed);assert.equal(N.S.pending.length,0);
 assert.equal(Buffer.from(N.recoveryCode().slice(6),'base64').toString('utf8'),malformed);
+const brokenUnicode='bad'+String.fromCharCode(0xd800);store.set(key+'_recovery',brokenUnicode);assert.equal(JSON.parse(N.recoveryCode().slice('NSFPRAW.'.length)),brokenUnicode);
 N.S.flags.stale=1;N.save();N.resetGame();events.pagehide();assert.equal(read().flags.stale,undefined);assert.equal(N.recoveryCode(),null);assert.equal(timers.size,0);
 // Writer no-save preview must never overwrite the existing reader save.
 const before=store.get(key);N.preview.studio=true;N.preview.noSave=true;N.S.flags.preview=1;N.save();events.pagehide();assert.equal(store.get(key),before);N.preview.studio=false;N.preview.noSave=false;
