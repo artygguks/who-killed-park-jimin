@@ -32,14 +32,20 @@ for(const [id,rec] of Object.entries(story.audio)){
     });
   }
   for(const [i,l] of rec.lines.entries()) assert.ok(i?l.s>rec.lines[i-1].s:l.s===0,id+' line order');
-  if(rec.kind==='interview'){
+  if(rec.kind==='interview' && Object.hasOwn(original,id)){
     const dialogue=rec.lines.map(line=>[line.who,line.x,phrase(line,'fr')]);
     assert.equal(crypto.createHash('sha256').update(JSON.stringify(dialogue)).digest('hex'),original[id],id+' differs from the original bilingual script');
     turns+=rec.lines.length;
+  } else if(rec.kind==='interview') {
+    assert.ok(['a_int_jaehyun','a_int_mingyu'].includes(id),id+' unapproved supplemental interview');
+    assert.equal(rec.req,'req:r_last');
+    assert.ok(!rec.src,id+' must remain silent');
   }
 }
 assert.equal(Object.keys(original).length,6);
 assert.equal(turns,102);
+assert.ok(Object.keys(original).every(id=>story.audio[id]?.kind==='interview'));
+assert.ok(['a_int_jaehyun','a_int_mingyu'].every(id=>story.audio[id]?.kind==='interview'));
 assert.equal(story.audio.a_int_tae.lines[0].x,'How would you describe your friendship with Jimin now?');
 const media=fs.readdirSync(path.join(root,'media'));
 assert.ok(!media.some(f=>/^live-.*\.mp3$/.test(f)),'livestream mixes still in media/');

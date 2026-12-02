@@ -6178,3 +6178,44 @@ Object.assign(window.NS_LOCALES.fr, {
   "Wash practice kit": "Laver la tenue de sport"
 });
 /* fr:witness-phones end */
+
+/* fr:witness-recordings begin */
+Object.assign(window.NS_LOCALES.fr, {
+  "Lee Jaehyun — interview": "Lee Jaehyun — audition",
+  "How long have you and Jimin been friends?": "Depuis combien de temps êtes-vous amis, Jimin et toi ?",
+  "Since we started here, I guess. We sit at the same table.": "Depuis qu’on est arrivés ici, je crois. On mange à la même table.",
+  "What was he like with the people at that table?": "Comment était-il avec les gens de cette table ?",
+  "Funny. He could be a bit much, but everybody wanted to sit with us. You know how school is.": "Drôle. Il en faisait un peu trop parfois, mais tout le monde voulait manger avec nous. Vous savez comment c’est, au lycée.",
+  "Do you know the account called hanseong.unfiltered?": "Tu connais le compte hanseong.unfiltered ?",
+  "Everyone does. It's just school stuff. People send things in.": "Tout le monde le connaît. C’est juste des trucs du lycée. Les gens envoient des trucs.",
+  "Do you have access to it?": "Tu y as accès ?",
+  "No. I follow it. That's different.": "Non. Je le suis. C’est différent.",
+  "A photograph of a student at lunch was posted on January twenty-seventh. Do you remember that?": "Une photo d’un élève à la cantine a été publiée le 27 janvier. Tu t’en souviens ?",
+  "Yeah. People were talking about it. It got taken down.": "Ouais. Tout le monde en parlait. Elle a été supprimée.",
+  "Why was it taken down?": "Pourquoi a-t-elle été supprimée ?",
+  "I don't know. Somebody complained, probably.": "Je sais pas. Quelqu’un s’est plaint, sûrement.",
+  "Where were you on Tuesday evening?": "Où étais-tu mardi soir ?",
+  "In my room. Gaming. Till about two, maybe.": "Dans ma chambre. Je jouais. Jusqu’à deux heures, à peu près.",
+  "When did you hear what had happened to Jimin?": "Quand as-tu appris ce qui était arrivé à Jimin ?",
+  "The group chat. I kept thinking someone would send another message saying it wasn't him.": "Sur le groupe. J’attendais que quelqu’un renvoie un message pour dire que c’était pas lui.",
+  "All right. If you remember anything else, let us know.": "D’accord. Si tu te souviens d’autre chose, préviens-nous.",
+  "Kim Mingyu — interview": "Kim Mingyu — audition",
+  "How would you describe your relationship with Jimin?": "Comment décrirais-tu ta relation avec Jimin ?",
+  "He was my friend. We were in the same group.": "C’était mon ami. On était dans le même groupe.",
+  "Did you often spend time together outside class?": "Vous passiez souvent du temps ensemble en dehors des cours ?",
+  "At lunch, mostly. I have basketball. He's got his council stuff.": "À la cantine, surtout. Moi j’ai le basket. Lui, il a le conseil des élèves.",
+  "Were you with him on the evening of February tenth?": "Tu étais avec lui le soir du 10 février ?",
+  "No. Court till eight, then I showered and went to my room.": "Non. J’étais au gymnase jusqu’à huit heures, puis je me suis douché et je suis rentré dans ma chambre.",
+  "Was anybody else in your room?": "Il y avait quelqu’un d’autre dans ta chambre ?",
+  "My roommate. He was there all night. You can ask him.": "Mon coloc. Il était là toute la nuit. Vous pouvez lui demander.",
+  "We have been told about a picture of a student at lunch. What do you remember about it?": "On nous a parlé d’une photo d’un élève à la cantine. Qu’est-ce que tu en sais ?",
+  "The one from January? I saw it in the chat. I don't remember who put it online.": "Celle de janvier ? Je l’ai vue dans le groupe. Je sais plus qui l’a mise en ligne.",
+  "How did the student react?": "Comment cet élève a réagi ?",
+  "I don't know. I didn't ask him.": "Je sais pas. Je lui ai pas demandé.",
+  "Did Jimin seem worried about anything recently?": "Jimin semblait inquiet à propos de quelque chose ces derniers temps ?",
+  "He was always busy. I didn't really think about it.": "Il était toujours occupé. Je me suis pas vraiment posé la question.",
+  "Is there anything else you want to tell us?": "Il y a autre chose que tu veux nous dire ?",
+  "No. Sorry. I just keep thinking I'm going to see him at lunch.": "Non. Désolé. J’ai juste l’impression que je vais encore le voir à la cantine.",
+  "Take your time. We can stop here.": "Prends ton temps. On peut s’arrêter là."
+});
+/* fr:witness-recordings end */
