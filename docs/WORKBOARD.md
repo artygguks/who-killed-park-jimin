@@ -15,6 +15,7 @@ Order of work, from the author's priorities: story faithfulness → chronology �
 
 | Issue | Owner | Branch | Files touched |
 |---|---|---|---|
+| #57 Witness phones and recordings | ChatGPT | `chatgpt/witness-phones` | Optional records and new recordings; Claude/Codex review |
 | #15 Independent whole-game audit | Codex | `codex/qa-audit` | `docs/QA-AUDIT.md`, `docs/QA-COMPREHENSION.md`, independent browser and Writer regressions |
 | #8 iPhone interface and usability | Codex | `codex/…` | Phone shell and browser QA. Coordinate shared app changes with ChatGPT |
 | #71 Story progress and optional theories in Evidence | Codex | `codex/evidence-progress` | Evidence notebook, player save, French interface and browser checks |

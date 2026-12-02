@@ -242,3 +242,6 @@ Context that the phones establish. Dates from `timeline` records are the author'
 - Interview scripts (`interviews`, `audio` lines) are used only for their stated times and weekdays. Within-recording seconds are not charted.
 - Most of the 143 photos are scenery or props with no story event; only photos that carry or evidence an event are listed.
 - Gates for records that no row cites: run `node test/chronology.js --release --all` for the live-phone stage list, or read `progression.py`.
+
+### Supplemental witness records (#57)
+See [WITNESS-PHONES.md](WITNESS-PHONES.md) for the new first-interview dates, limited extraction snapshots and late-release gate. These are author-requested additions, separate from the original chronology.

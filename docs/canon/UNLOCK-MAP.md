@@ -257,3 +257,6 @@ flowchart TD
 5. **Dead ends are intentional:** `r_photo_date`, `r_duty_copy` (no success actions), `ev_*` calendar clues, and `c_s_hyung` conversation messages that are only evidence for the deduction.
 
 Verified by running: `scripts/check.sh` passes; `NS.solve({path:'canon'|'alt'})` on the release rows reaches every lead, every follow-up, all 7 devices, and both endings; per-device and per-lead flag order in sections 2-4 comes from an instrumented copy of the solver (flag order `introDone`, `dev:jimin`, `in:jimin`, `req:r_last`, `dev:hoseok`, ..., `in:namjoon`).
+
+### Optional supplemental phones (#57)
+See [WITNESS-PHONES.md](WITNESS-PHONES.md). Two limited images follow the archived footage and both existing witness follow-ups; no required lead depends on them. Two additional initial recordings appear after r_last without adding heard gates to the main path.

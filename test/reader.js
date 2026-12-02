@@ -47,7 +47,7 @@ for (const p of Object.values(story.posts)) {
   for(const c of p.cmts||[])assert.equal(story.profiles[c.by].app,p.app,p.id+' reply');
 }
 const interviews=Object.values(story.audio).filter(a=>a.kind==='interview');
-assert.equal(interviews.length,6);
+assert.equal(interviews.length,8);
 for(const a of interviews) {
   assert.ok(a.lines.filter(l=>['seokjin','namjoon'].includes(l.who)&&l.x.includes('?')).length>=5,a.id);
   assert.ok(a.lines.every((l,i)=>l.s<a.dur&&(!i||a.lines[i-1].s<l.s)),a.id);

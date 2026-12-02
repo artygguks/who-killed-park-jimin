@@ -375,3 +375,6 @@ The deduction (`deduction/main`) gate is `req:r_night`, `req:r_family`, `req:r_c
 - "Reachable when" = release `req` of the record, its conversation (`req`, `withheld`, `recoverReq`), the message (`req`, `delReq`, `hide`), the device `in:` flag, deleted/hidden album rules and, on the live work phone, the case-clock time gate. Cross-checked against a trace of flag order from an instrumented copy of `NS.solve` (canon path).
 - "REQUIRED" = result of re-running the instrumented solver with that single key made unreachable (its `saved:`/`view:`/`heard:` flags blocked): 20 of 171 keys fail, all other keys are interchangeable.
 - Not verified by playing: the IntersectionObserver `seen:` timing and the recording-coverage widget were read (`player-experience.js`), not driven in a browser; the solver sets `heard:`/`view:` directly.
+
+### Optional supplemental witness material (#57)
+The two new Voice Memos interviews and private witness conversation described in [WITNESS-PHONES.md](WITNESS-PHONES.md) are not accepted as required proof. The six original recordings and five follow-ups remain unchanged.
