@@ -570,4 +570,27 @@
     ],
     "id": "e_doubt3"
   }
+,
+  "e_witness_phones": {
+    "id": "e_witness_phones",
+    "order": 19,
+    "when": [
+      "req:r_social",
+      "view:d_cctv_2025",
+      "iv:iv_jaehyun",
+      "iv:iv_mingyu"
+    ],
+    "do": [
+      {
+        "d": 1,
+        "device": "jaehyun",
+        "x": "Lee Jaehyun’s iPhone: limited extraction added to the case."
+      },
+      {
+        "d": 2,
+        "device": "mingyu",
+        "x": "Kim Mingyu’s iPhone: limited extraction added to the case."
+      }
+    ]
+  }
 }
