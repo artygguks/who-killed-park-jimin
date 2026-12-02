@@ -69,6 +69,7 @@ body.mobile #deskLabel,body.mobile #sideCtl{display:none}
 .homebar{position:absolute;bottom:8px;left:50%;transform:translateX(-50%);width:139px;height:5px;border-radius:3px;background:var(--hbc,rgba(255,255,255,.9));z-index:80;cursor:pointer;transition:background .25s}
 .homebar.dark{--hbc:rgba(0,0,0,.85)}
 .homezone{position:absolute;left:0;right:0;bottom:0;height:30px;z-index:79;cursor:grab}
+/* Custom swipes belong to the shell. The lock notification list has its own native scroll area. */
 .homezone,.lock,.tzL,.tzR{touch-action:none}
 
 /* ---------- lock screen ---------- */
