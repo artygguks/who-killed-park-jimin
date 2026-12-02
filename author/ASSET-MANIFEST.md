@@ -15,7 +15,7 @@ Every media file in `media/`, the game records that use it, and where it came fr
 | beach.webp | p_real_beach | Hamdeok Beach May 2026 04.jpg | Grapesurgeon | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Hamdeok_Beach_May_2026_04.jpg |
 | books.webp | p_real_books | Korean school books.jpg | kallerna | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Korean_school_books.jpg |
 | coffee.webp | p_real_coffee | Iced americano.jpg | Debbie Tingzon | CC BY 2.0 | https://commons.wikimedia.org/wiki/File:Iced_americano.jpg |
-| film.webp | p_real_film; profile pf_tae_ch | Undeveloped 35 mm film.jpg | Unknown author Unknown author | CC0 | https://commons.wikimedia.org/wiki/File:Undeveloped_35_mm_film.jpg |
+| film.webp | p_real_film; profile pf_tae_ch; playlist pl_t_film | Undeveloped 35 mm film.jpg | Unknown author Unknown author | CC0 | https://commons.wikimedia.org/wiki/File:Undeveloped_35_mm_film.jpg |
 | flowers.webp | p_real_flowers; profile pf_i_eunji | White Chrysanthemum Flower.jpg | VinetVas17 | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:White_Chrysanthemum_Flower.jpg |
 | gimbap.webp | p_s_lunchbox; p_real_gimbap | Gimbap (pixabay).jpg | changupn | CC0 | https://commons.wikimedia.org/wiki/File:Gimbap_(pixabay).jpg |
 | hoseok.webp | p_real_hoseok; profile pf_hoseok | J-Hope at an fansign on July 14, 2013.jpg | BulletProof7BTS | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:J-Hope_at_an_fansign_on_July_14,_2013.jpg |
@@ -40,16 +40,21 @@ Every media file in `media/`, the game records that use it, and where it came fr
 | lunch.webp | p_real_lunch | A South Korean school lunch.jpg | 570cjk | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:A_South_Korean_school_lunch.jpg |
 | milk.webp | p_real_milk; profile pf_i_yuna | Bananamilk.jpg | Jocelyndurrey | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Bananamilk.jpg |
 | ricecakes.webp | p_real_ricecakes; profile pf_i_bora | Korean snack-Tteokbokki-02.jpg | john wilbanks | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Korean_snack-Tteokbokki-02.jpg |
-| river.webp | p_real_river; profile pf_dahye | Han River, Seoul.jpg | Brit in Seoul | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Han_River,_Seoul.jpg |
+| river.webp | p_real_river; profile pf_dahye; playlist pl_t_walk | Han River, Seoul.jpg | Brit in Seoul | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Han_River,_Seoul.jpg |
 | rosin.webp | p_real_rosin; profile pf_i_nari | Violin rosin.jpg | Kaensu | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Violin_rosin.jpg |
-| shelves.webp | p_real_shelves; profile pf_i_library | Library and books Korean.jpg | Hankook12 | CC0 | https://commons.wikimedia.org/wiki/File:Library_and_books_Korean.jpg |
+| shelves.webp | p_real_shelves; profile pf_i_library; playlist pl_s_study | Library and books Korean.jpg | Hankook12 | CC0 | https://commons.wikimedia.org/wiki/File:Library_and_books_Korean.jpg |
 | snow.webp | p_snow; p_real_snow | Winter snow in Seoul, South Korea.png | KennethHan | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Winter_snow_in_Seoul,_South_Korea.png |
 | stream.webp | p_real_stream; contact k_nj_wife | Cheonggyecheon stream at sunrise with trees in Seoul.jpg | Basile Morin | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Cheonggyecheon_stream_at_sunrise_with_trees_in_Seoul.jpg |
 | taehyung.webp | p_real_taehyung; profile pf_tae | Kim Tae-hyung at an fansign on July 14, 2013.jpg | BulletProof7BTS | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Kim_Tae-hyung_at_an_fansign_on_July_14,_2013.jpg |
-| train.webp | p_real_train | Seoul Metro Line 2 train arriving at Guro Digital Complex (2-14 new).jpg | Mtattrain | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Seoul_Metro_Line_2_train_arriving_at_Guro_Digital_Complex_(2-14_new).jpg |
+| train.webp | p_real_train; playlist pl_j_commute | Seoul Metro Line 2 train arriving at Guro Digital Complex (2-14 new).jpg | Mtattrain | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Seoul_Metro_Line_2_train_arriving_at_Guro_Digital_Complex_(2-14_new).jpg |
 | violin.webp | p_real_violin | Classicviolin.jpg | Sarahginny | Public domain | https://commons.wikimedia.org/wiki/File:Classicviolin.jpg |
 | (inline SVG) Hanseong crest | profile pf_i_school; profile pf_x_school; school website | Hanseong Academy crest | Drawn for the game (vector, no AI) | Original artwork for this game |  |
 | (inline SVG) Courier monogram | profile pf_courier_g; profile pf_courier_ch | Seoul Courier “SC” monogram | Drawn for the game (vector, no AI) | Original artwork for this game |  |
+| music-dua-lipa.webp | artist profile: pl_j_practice_t5; pl_j_practice_t9; pl_j_commute_t5 | Dua Lipa 2025 1.jpg | ManoSolo13241324 | CC0 1.0; resized to WebP | https://commons.wikimedia.org/wiki/File:Dua_Lipa_2025_1.jpg |
+| music-miles-davis.webp | artist profile: pl_t_film_t1; pl_t_film_t6 | MilesDavisNorthSeaJazz1984.jpg | Rob Bogaerts (ANEFO), Nationaal Archief 933-0324 | CC0 1.0; resized to WebP | https://commons.wikimedia.org/wiki/File:MilesDavisNorthSeaJazz1984.jpg |
+| music-somethin-else.webp | album cover: pl_t_jazz_t1 | Somethin’ Else.jpg (original Blue Note 1595 sleeve) | Blue Note Records / Cannonball Adderley | Commons public-domain text-logo marking for this sleeve; converted to WebP | https://commons.wikimedia.org/wiki/File:Somethin%E2%80%99_Else.jpg |
+
+Blue Note’s [catalog listing](https://store.bluenote.com/products/cannonball-adderley-somethin-else) verifies the sleeve and recording for `pl_t_jazz_t1`. The other commercial sleeves need a separate permission source. The local artwork registry matches the cleared sleeve by recording and release, so a track changed under an existing ID cannot inherit the wrong cover.
 
 ## Removed in this pass
 
