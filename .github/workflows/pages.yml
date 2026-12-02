@@ -15,7 +15,7 @@ jobs:
     runs-on: ubuntu-latest
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      url: ${{ steps.deployment.outputs.page_url || steps.deployment_retry.outputs.page_url }}
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
       - uses: actions/setup-node@v4
@@ -34,11 +34,35 @@ jobs:
           ! grep -q 'id="writer-inline"' _site/index.html
           ! grep -q 'id="writer-github"' _site/index.html
           ! grep -q 'api.github.com' _site/index.html
+      - name: Check that the release is still current
+        id: release
+        shell: bash
+        run: |
+          main_ref=$(git ls-remote --exit-code origin refs/heads/main)
+          main_sha=${main_ref%%$'\t'*}
+          if [[ "$GITHUB_SHA" == "$main_sha" ]]; then
+            echo 'current=true' >> "$GITHUB_OUTPUT"
+          else
+            echo "Skipping Pages for $GITHUB_SHA because main is now $main_sha."
+            echo 'current=false' >> "$GITHUB_OUTPUT"
+          fi
       - uses: actions/upload-pages-artifact@v3
+        if: steps.release.outputs.current == 'true'
         with:
           path: _site
+      # deploy-pages sometimes can't see the artifact uploaded seconds earlier ("No artifacts named
+      # github-pages"). The build and checks have already passed, so wait and try once more.
       - name: Deploy
         id: deployment
+        if: steps.release.outputs.current == 'true'
+        continue-on-error: true
+        uses: actions/deploy-pages@v4
+      - name: Wait before retrying the deploy
+        if: steps.deployment.outcome == 'failure'
+        run: sleep 45
+      - name: Deploy (retry)
+        id: deployment_retry
+        if: steps.deployment.outcome == 'failure'
         uses: actions/deploy-pages@v4
       # Uploaded after the deploy: deploy-pages must see only the github-pages artifact in this run.
       - name: Keep the private Writer as a download (not part of the site)
