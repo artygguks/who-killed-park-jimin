@@ -1,0 +1,764 @@
+{
+  "r_last": {
+    "order": 1,
+    "req": "ev:e_unlock",
+    "title": "His last evening",
+    "ask": "Where Jimin spent the evening of the 10th, and who he was last in contact with.",
+    "brief": "Namjoon wants a starting point, and so do you: **where Jimin was** on the evening of Tuesday 10 February, and **who he was last in touch with** before his phone went quiet.",
+    "groups": [
+      {
+        "label": "Where he spent the evening",
+        "any": [
+          "m:c_jh:lib",
+          "posts:po_j_lib",
+          "photos:p_lib",
+          "cal:ev_j_lib3",
+          "cal:ev_slip",
+          "m:c_sms_jersey:booking"
+        ]
+      },
+      {
+        "label": "The last person he was in contact with",
+        "any": [
+          "m:c_jh:lib",
+          "m:c_jh:here",
+          "m:c_jh:sleep",
+          "m:c_jh:sayingyou",
+          "cal:ev_h_lib",
+          "cal:ev_speaker",
+          "m:c_sms_warmup:library",
+          "docs:d_iv_hoseok"
+        ]
+      }
+    ],
+    "success": [
+      {
+        "d": 2,
+        "me": "namjoon",
+        "x": "Library until nine. His last post is from there."
+      },
+      {
+        "d": 3,
+        "me": "namjoon",
+        "id": "t_alone",
+        "x": "He left a little after nine. Alone. Nothing on the phone after that."
+      },
+      {
+        "d": 4,
+        "msg": "namjoon",
+        "x": "Hoseok Jung says the same. He went to meet him just after nine and Jimin was already gone."
+      },
+      {
+        "d": 3,
+        "msg": "namjoon",
+        "x": "He’s given us a backup of his phone. He wants to help."
+      },
+      {
+        "d": 1,
+        "clock": "2026-02-13T23:10",
+        "phase": 2
+      },
+      {
+        "d": 2,
+        "device": "hoseok",
+        "x": "Jung Hoseok’s partial backup has been added to the case."
+      },
+      {
+        "d": 4,
+        "msg": "namjoon",
+        "doc": [
+          "d_stmt_tae",
+          "d_stmt_jk",
+          "d_stmt_hoseok",
+          "d_stmt_yoongi"
+        ],
+        "x": "Interview summaries are in Case Files. Four people. They don’t agree on who Jimin was."
+      },
+      {
+        "d": 5,
+        "msg": "namjoon",
+        "x": "Two things I keep coming back to. Jungkook says someone posted a photo of him on 27 January, eating alone. And Yoongi calls Jimin “a customer”."
+      },
+      {
+        "d": 3,
+        "flag": "ask_leads"
+      }
+    ],
+    "id": "r_last"
+  },
+  "r_photo": {
+    "order": 2,
+    "req": "phase:2",
+    "title": "The cafeteria photo",
+    "ask": "Jungkook says someone photographed him eating alone on 27 January and posted it with a cruel caption.",
+    "brief": "On **27 January** Jeon Jungkook was photographed eating alone and the photo was posted with the caption “even charity has limits”. It came down about twenty minutes later.\n\nShow **who posted it**, **who wrote the caption**, and **who made them take it down**.",
+    "groups": [
+      {
+        "label": "Who posted it",
+        "any": [
+          "m:c_center:post",
+          "m:c_j_jaehyun_dm:n1",
+          "docs:d_iv_jaehyun"
+        ]
+      },
+      {
+        "label": "Who wrote the caption",
+        "any": [
+          "m:c_center:cap",
+          "docs:d_iv_jaehyun"
+        ]
+      },
+      {
+        "label": "Who made them take it down",
+        "any": [
+          "m:c_center:down",
+          "m:c_tk:tookdown",
+          "docs:d_stmt_jk",
+          "m:c_sms_contactsheet:take_down"
+        ]
+      }
+    ],
+    "success": [
+      {
+        "d": 2,
+        "me": "namjoon",
+        "x": "Jaehyun posted it. Jimin wrote the caption. Taehyung made them take it down."
+      },
+      {
+        "d": 3,
+        "msg": "namjoon",
+        "x": "Taehyung again."
+      },
+      {
+        "d": 3,
+        "notify": {
+          "app": "evidence",
+          "title": "Evidence",
+          "x": "The lab has opened the Hidden album on Park Jimin’s iPhone.",
+          "go": {
+            "dev": "jimin",
+            "app": "photos",
+            "r": {
+              "v": "album",
+              "id": "Hidden"
+            }
+          },
+          "kind": "device"
+        }
+      },
+      {
+        "d": 4,
+        "msg": "namjoon",
+        "x": "He told us Jimin “got what he deserved.” He’s angry about something older than a photo. I asked him for his phone."
+      },
+      {
+        "d": 3,
+        "msg": "namjoon",
+        "x": "He handed it over, but he wouldn’t say the passcode out loud. He said: “You’ll find it. It’s the day I stopped being his friend.”"
+      },
+      {
+        "d": 1,
+        "clock": "2026-02-14T15:20",
+        "phase": 3
+      },
+      {
+        "d": 2,
+        "device": "taehyung",
+        "x": "Kim Taehyung’s iPhone has been added to the case. No passcode given."
+      }
+    ],
+    "id": "r_photo"
+  },
+  "r_yoongi": {
+    "order": 3,
+    "req": "phase:2",
+    "title": "Min Yoongi’s part",
+    "ask": "What Yoongi supplied, and his last contact with Jimin before the 10th.",
+    "brief": "Yoongi calls Jimin “a customer”. Find **what he supplied**, and **their last contact before the 10th**.",
+    "groups": [
+      {
+        "label": "What he supplied to Jimin",
+        "any": [
+          "m:c_yoongi:favors",
+          "m:c_yoongi:lucky",
+          "m:c_yoongi:decisions",
+          "audio:a_int_yoongi",
+          "docs:d_stmt_yoongi",
+          "docs:d_iv_yoongi"
+        ]
+      },
+      {
+        "label": "Their last contact before the 10th",
+        "any": [
+          "m:c_yoongi:wait",
+          "m:c_yoongi:dont",
+          "calls:k_j5"
+        ]
+      }
+    ],
+    "success": [
+      {
+        "d": 2,
+        "me": "namjoon",
+        "x": "He sold to a party crowd and Jimin turned it into a currency. It’s ugly. It isn’t this."
+      },
+      {
+        "d": 4,
+        "me": "namjoon",
+        "x": "His alibi holds. His father’s company dinner in Gangnam, seven until after midnight. Forty guests, a photographer and a valet log."
+      },
+      {
+        "d": 3,
+        "msg": "namjoon",
+        "x": "You checked fast."
+      }
+    ],
+    "id": "r_yoongi"
+  },
+  "r_alibi": {
+    "order": 4,
+    "req": "in:taehyung",
+    "title": "The night of February 10",
+    "ask": "Taehyung hated him and doesn’t hide it. Where were he and Jungkook between nine and ten?",
+    "brief": "Taehyung is the most openly hostile witness. Show **what he was doing between 9 and 10 p.m.** on the 10th, and **where Jungkook was**.",
+    "groups": [
+      {
+        "label": "What Taehyung was doing between 9 and 10 p.m.",
+        "any": [
+          "m:c_tk:calc1",
+          "m:c_tk:calc2",
+          "m:c_tk:calc3",
+          "m:c_tk:minho",
+          "m:c_tk:extra_end_call",
+          "docs:d_iv_taehyung"
+        ]
+      },
+      {
+        "label": "Where Jungkook was",
+        "any": [
+          "m:c_tk:curfew"
+        ]
+      }
+    ],
+    "success": [
+      {
+        "d": 2,
+        "msg": "namjoon",
+        "x": "Keycards agree. Taehyung badged into Hall B at 18:41 and didn’t come out until 07:12. Jungkook signed in at Building C at 20:58."
+      },
+      {
+        "d": 3,
+        "me": "namjoon",
+        "x": "Then neither of them was on that roof."
+      },
+      {
+        "d": 4,
+        "msg": "namjoon",
+        "x": "No. But Taehyung keeps writing to someone called Sehyun. In his notes. In his drafts."
+      },
+      {
+        "d": 3,
+        "msg": "namjoon",
+        "x": "Jungkook said the name too. “The last scholarship student.”"
+      }
+    ],
+    "id": "r_alibi"
+  },
+  "r_sehyun": {
+    "order": 5,
+    "req": [
+      "req:r_photo",
+      "read:c_jt|view:d_stmt_jk|view:n_tae_letter|search:sehyun|heard:a_int_jk"
+    ],
+    "title": "Kim Sehyun",
+    "ask": "A name keeps coming up. Find out what happened to him, and what links him to Jimin.",
+    "brief": "The name **Kim Sehyun** keeps coming up. Find a record of **what happened to him**, and something that **ties Jimin to him**.",
+    "groups": [
+      {
+        "label": "What happened to Kim Sehyun",
+        "any": [
+          "web:w_courier_2025",
+          "web:w_hanseong_stmt25",
+          "web:w_bamboo"
+        ]
+      },
+      {
+        "label": "Something that ties Jimin to him",
+        "any": [
+          "m:c_jt:saw",
+          "m:c_jt:name",
+          "notes:n_tae_letter",
+          "m:c_center:partytrick",
+          "m:c_center:respectful",
+          "m:c_center:ambulances",
+          "posts:ch_j3",
+          "notes:n_j_eco",
+          "docs:d_iv_mingyu"
+        ]
+      }
+    ],
+    "success": [
+      {
+        "clock": "2026-02-15T21:40",
+        "phase": 4
+      },
+      {
+        "d": 2,
+        "msg": "namjoon",
+        "x": "Kim Sehyun. Do you remember that one?"
+      },
+      {
+        "d": 4,
+        "me": "namjoon",
+        "x": "Seventeen. The fifteenth of February last year. Same roof."
+      },
+      {
+        "d": 3,
+        "me": "namjoon",
+        "x": "A year ago tonight, actually."
+      },
+      {
+        "d": 5,
+        "me": "namjoon",
+        "id": "t_transfer",
+        "x": "Scholarship student, top of his year in mathematics, wanted to be an engineer. He asked to transfer out six weeks before he died. The school told him to wait until the end of the year."
+      },
+      {
+        "d": 3,
+        "me": "namjoon",
+        "x": "It was closed in three days."
+      },
+      {
+        "d": 5,
+        "msg": "namjoon",
+        "x": "How do you remember all that?"
+      },
+      {
+        "d": 6,
+        "me": "namjoon",
+        "x": "It was our district. The archive still has the image of his phone. I’ll release it to the case."
+      },
+      {
+        "d": 8,
+        "device": "sehyun",
+        "x": "Archived device KSH-2025-0215 (Kim Sehyun, 2025) released to the case by Det. Kim Seokjin."
+      },
+      {
+        "d": 4,
+        "msg": "namjoon",
+        "x": "Did you work that case?"
+      },
+      {
+        "d": 1,
+        "flag": "ask_sehyun"
+      }
+    ],
+    "id": "r_sehyun"
+  },
+  "r_inst": {
+    "order": 6,
+    "req": "in:sehyun",
+    "title": "What the school knew",
+    "ask": "Did Sehyun ask anyone for help? What did the school do?",
+    "brief": "Show that **he asked for help**, and **what the school answered**.",
+    "groups": [
+      {
+        "label": "He asked for help",
+        "any": [
+          "mails:ml_s_counsel1",
+          "mails:ml_s_counsel2",
+          "mails:ml_s_transfer",
+          "notes:n_s_transfer",
+          "photos:p_s_transfer",
+          "cal:ev_returncopy"
+        ]
+      },
+      {
+        "label": "What the school answered",
+        "any": [
+          "mails:ml_s_denial",
+          "mails:ml_s_counsel_auto"
+        ]
+      }
+    ],
+    "success": [
+      {
+        "d": 2,
+        "msg": "namjoon",
+        "x": "He asked the counsellor for help in December and got an auto-reply. He asked to leave in January and was told to wait."
+      },
+      {
+        "d": 3,
+        "msg": "namjoon",
+        "x": "Two weeks after the refusal he was dead, and Kang’s statement at the time says “academic pressure”."
+      },
+      {
+        "d": 4,
+        "msg": "namjoon",
+        "x": "I’m pulling the original 2025 file."
+      },
+      {
+        "d": 5,
+        "me": "namjoon",
+        "x": "Leave it. It’s closed."
+      },
+      {
+        "d": 4,
+        "msg": "namjoon",
+        "x": "I know. I’m pulling it anyway."
+      },
+      {
+        "d": 1,
+        "clock": "2026-02-18T15:10",
+        "phase": 5
+      }
+    ],
+    "id": "r_inst"
+  },
+  "r_social": {
+    "order": 7,
+    "req": "ev:e_nj_file",
+    "title": "What the 2025 file missed",
+    "ask": "If Sehyun was being bullied, show it. And show who was behind it.",
+    "brief": "The 2025 file never mentions bullying. Show **the bullying it missed**, and **Jimin’s part in it**.",
+    "groups": [
+      {
+        "label": "Bullying the file never mentions",
+        "any": [
+          "photos:p_s_unfilt_shot",
+          "photos:p_s_unfilt_shot2",
+          "posts:po_s5",
+          "m:c_s_anon:n1",
+          "m:c_s_anon:n2",
+          "m:c_s_anon:n3",
+          "m:c_s_anon:n4",
+          "posts:po_u_2024",
+          "web:w_bamboo"
+        ]
+      },
+      {
+        "label": "Jimin’s part in it",
+        "any": [
+          "photos:p_s_unfilt_shot",
+          "photos:p_s_unfilt_shot2",
+          "photos:p_hidden_sehyun",
+          "m:c_center:partytrick",
+          "posts:po_u_2024",
+          "posts:ch_j1",
+          "posts:ch_j2"
+        ]
+      }
+    ],
+    "success": [
+      {
+        "d": 2,
+        "msg": "namjoon",
+        "x": "This should have been in the file a year ago."
+      },
+      {
+        "d": 3,
+        "msg": "namjoon",
+        "x": "I asked the school’s security contractor for anything archived from that night. They said it had been overwritten. I asked them to look again, harder."
+      },
+      {
+        "d": 1,
+        "clock": "2026-02-21T02:58",
+        "phase": 6
+      },
+      {
+        "d": 7,
+        "msg": "namjoon",
+        "img": "p_cctv2",
+        "x": "They found it. A deep backup of camera 04, the east entrance."
+      },
+      {
+        "d": 3,
+        "msg": "namjoon",
+        "x": "22:52, he goes in alone. 22:57, three more follow. 23:15, the three leave, laughing. 23:23, he falls."
+      },
+      {
+        "d": 3,
+        "msg": "namjoon",
+        "doc": "d_cctv_2025",
+        "x": "Enhanced, it’s probably Kim Mingyu, Lee Jaehyun and Park Jimin. Eight minutes after they left, he fell."
+      },
+      {
+        "d": 5,
+        "msg": "namjoon",
+        "x": "Something else. The school has a record of him asking to transfer. It was never in the police file. The first time anyone asked for his student records was me, two days ago."
+      },
+      {
+        "d": 2,
+        "msg": "namjoon",
+        "doc": "d_access_log",
+        "x": "Access log."
+      },
+      {
+        "d": 7,
+        "me": "namjoon",
+        "x": "Good work."
+      },
+      {
+        "d": 4,
+        "me": "namjoon",
+        "x": "It changes what Jimin was. It doesn’t change how he died."
+      },
+      {
+        "d": 9,
+        "msg": "namjoon",
+        "x": "Maybe."
+      }
+    ],
+    "id": "r_social"
+  },
+  "r_contra": {
+    "order": 8,
+    "req": "req:r_social",
+    "title": "Something doesn’t add up",
+    "ask": "Something Seokjin knew before any record did, and the record that shows he couldn’t have known it then.",
+    "brief": "Go back over his phone: what he wrote, what he kept, when he kept it.\n\nShow **something Seokjin knew before any record did**, and **a record that shows he couldn’t have known it then**.",
+    "groups": [
+      {
+        "label": "Something Seokjin knew before any record did",
+        "any": [
+          "t:t_transfer",
+          "t:t_alone",
+          "notes:n_sjw_roof"
+        ]
+      },
+      {
+        "label": "A record showing he couldn’t have known it then",
+        "any": [
+          "docs:d_access_log",
+          "docs:d_file2025",
+          "docs:d_stmt_librarian",
+          "notes:n_sjw_roof"
+        ]
+      }
+    ],
+    "success": [
+      {
+        "d": 1,
+        "clock": "2026-03-03T17:40",
+        "phase": 7
+      },
+      {
+        "d": 4,
+        "msg": "namjoon",
+        "doc": "d_tae_conf",
+        "x": "Taehyung walked into the station on his own today and gave a statement. It’s in Case Files, with the recording."
+      },
+      {
+        "d": 6,
+        "msg": "namjoon",
+        "x": "And your scene photos from the first morning. The ones you took on your personal phone before the unit camera arrived."
+      },
+      {
+        "d": 3,
+        "msg": "namjoon",
+        "x": "Policy says they get imaged into the file. The lab is picking your phone up tonight."
+      },
+      {
+        "d": 6,
+        "me": "namjoon",
+        "x": "Fine. It’s on my desk."
+      },
+      {
+        "d": 4,
+        "me": "namjoon",
+        "x": "Is there anything I should know?"
+      },
+      {
+        "d": 8,
+        "msg": "namjoon",
+        "x": "It’s procedure."
+      },
+      {
+        "d": 1,
+        "clock": "2026-03-03T23:40"
+      },
+      {
+        "d": 6,
+        "device": "seokjin",
+        "title": "Evidence",
+        "x": "Forensic image added to 2026-HS-0211 by Det. Kim Namjoon: Kim Seokjin · personal iPhone."
+      },
+      {
+        "d": 5,
+        "msg": "namjoon",
+        "x": "Why did you take the first photos on your own phone?"
+      },
+      {
+        "d": 1,
+        "flag": "ask_photos"
+      }
+    ],
+    "id": "r_contra"
+  },
+  "r_family": {
+    "order": 9,
+    "req": "in:seokjin",
+    "title": "Who was “Hyung”?",
+    "ask": "Sehyun called someone saved as “Hyung” (what a younger brother calls an older one) for fourteen minutes, three nights before he died. Who was on the other end?",
+    "brief": "On Sehyun’s phone there’s a contact saved as **Hyung**, “older brother”. Show **Sehyun’s side of their contact**, and **the other end of it**.",
+    "groups": [
+      {
+        "label": "Sehyun’s side",
+        "any": [
+          "calls:k_s_0212",
+          "calls:k_s_0215",
+          "calls:k_s_0104",
+          "notes:n_s_3days",
+          "cal:ev_s_hyung",
+          "contacts:k_s_hyung",
+          "mails:ml_s_schol"
+        ]
+      },
+      {
+        "label": "The other end",
+        "any": [
+          "calls:k_sj_0212",
+          "calls:k_sj_0215",
+          "calls:k_sj_0104",
+          "m:c_s_hyung:3days",
+          "m:c_s_hyung:promise",
+          "m:c_s_hyung:gotin",
+          "m:c_s_hyung:got1",
+          "m:c_s_hyung:lasthyung",
+          "m:c_s_hyung:mybrother",
+          "m:c_s_hyung:transfer",
+          "m:c_s_hyung:done",
+          "audio:a_sj_vm_s",
+          "contacts:k_sj_s",
+          "contacts:k_sj_mom",
+          "cal:ev_sj_visit",
+          "mails:ml_sjw_hr"
+        ]
+      }
+    ],
+    "success": [
+      {
+        "d": 2,
+        "notify": {
+          "app": "evidence",
+          "title": "Evidence",
+          "x": "Family records for KSH-2025-0215 released at the request of Det. Kim Namjoon. A family relation certificate was added to Case Files.",
+          "go": {
+            "dev": "sehyun",
+            "app": "messages",
+            "r": {
+              "v": "conv",
+              "id": "c_s_hyung"
+            }
+          },
+          "kind": "device"
+        }
+      },
+      {
+        "d": 3,
+        "flag": "fullext_go"
+      },
+      {
+        "d": 9,
+        "me": "namjoon",
+        "x": "Why did you ask for Sehyun’s family records?"
+      },
+      {
+        "d": 12,
+        "me": "namjoon",
+        "x": "Namjoon."
+      }
+    ],
+    "id": "r_family"
+  },
+  "r_night": {
+    "order": 10,
+    "req": "fullext",
+    "title": "February 10",
+    "ask": "Put him at Hanseong that night, with Jimin, and show he knew where Jimin would be.",
+    "brief": "Show **Seokjin at Hanseong that evening**, **something that puts him with Jimin**, and that **he knew where Jimin would be**.",
+    "groups": [
+      {
+        "label": "Seokjin at Hanseong that evening",
+        "any": [
+          "audio:a_sj_parking",
+          "docs:d_parking",
+          "docs:d_guard2"
+        ]
+      },
+      {
+        "label": "Something that puts him with Jimin",
+        "any": [
+          "m:c_jh:draft",
+          "docs:d_guard2"
+        ]
+      },
+      {
+        "label": "He knew where Jimin would be",
+        "any": [
+          "notes:n_sj_s",
+          "t:t_alone",
+          "notes:n_sjw_roof",
+          "photos:p_sj_lot",
+          "web:w_hanseong_lib"
+        ]
+      }
+    ],
+    "success": [
+      {
+        "d": 1,
+        "phase": 8
+      }
+    ],
+    "id": "r_night"
+  },
+  "r_photo_date": {
+    "order": 11,
+    "req": "in:taehyung",
+    "title": "The date on the car photo",
+    "ask": "Does the picture circulating outside school belong to February?",
+    "brief": "An account on X is circulating a car photo as if it were taken on the night of **10 February**. Find who recognised something in it, and a dated original.",
+    "groups": [
+      {
+        "label": "Someone who recognised it",
+        "any": [
+          "posts:ch_carcorr",
+          "posts:ch_carsalllook"
+        ]
+      },
+      {
+        "label": "The original, with its date",
+        "any": [
+          "web:w_auction"
+        ]
+      }
+    ],
+    "success": [],
+    "id": "r_photo_date"
+  },
+  "r_duty_copy": {
+    "order": 12,
+    "req": "in:seokjin",
+    "title": "Two versions of a rota",
+    "ask": "Who was on duty on the tenth? Check the amendment against a second source.",
+    "brief": "The Chief had a different printout. Compare the approved calendar entry with the exchange about which sheet the duty desk was using.",
+    "groups": [
+      {
+        "label": "The calendar amendment",
+        "any": [
+          "cal:ev_sjw_off",
+          "cal:ev_desk_rota",
+          "cal:ev_sj_off"
+        ]
+      },
+      {
+        "label": "The duty desk exchange",
+        "any": [
+          "m:c_sjw_chief:extra_rota"
+        ]
+      }
+    ],
+    "success": [],
+    "id": "r_duty_copy"
+  }
+}

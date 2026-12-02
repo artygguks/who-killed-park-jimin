@@ -1,0 +1,418 @@
+
+/* evidence.js — the secure investigation app shared by every device */
+'use strict';
+(function () {
+  var NS = window.NS, esc = NS.esc, h = NS.h, ui = NS.ui, $$ = NS.$$;
+  var view = NS.view, big = NS.big;
+  var sel = { pick: null, items: [] };
+
+  function threads() { return ((NS.M && NS.M.threads) || []).filter(function (t) { return NS.okReal(t.req); }); }
+  function unreadTotal() { var n = 0; for (var k in NS.S.unread) n += NS.S.unread[k]; return n; }
+  function phaseLabel() { var p = (NS.M.phases || [])[NS.S.phase || 0]; return p || ''; }
+  function itemThumb(info) {
+    if (!info) return '<span class="it">?</span>';
+    if (info.img) return '<span class="it" style="background-image:url(\'' + h.photoUrl(info.img) + '\')"></span>';
+    var icon = { messages: NS.ic.comment, mail: NS.ic.mail, notes: NS.ic.doc, files: NS.ic.doc, safari: NS.ic.globe, photos: NS.ic.grid, voicememos: NS.ic.wave, phone: NS.ic.phone, calendar: NS.ic.clock, evidence: NS.ic.shield, glimpse: NS.ic.grid, chirp: NS.ic.comment }[info.app] || NS.ic.doc;
+    return '<span class="it">' + icon + '</span>';
+  }
+  function itemRow(key, opts) {
+    opts = opts || {};
+    var info = NS.itemInfo(key); if (!info) return '';
+    var s = NS.S.saved[key] || {};
+    var dv = info.dev && NS.dev(info.dev);
+    var src = [dv && dv.label, NS.ui.appName(info.app), info.t ? NS.fullDate(info.t) : ''].filter(Boolean).join(' · ');
+    return '<button class="item' + (opts.sel ? ' sel' : '') + '" data-a="' + (opts.act || 'evOpen') + '" data-k="' + esc(key) + '"' + (opts.noLp ? '' : h.lp(key)) + '>' + itemThumb(info) + '<span class="ib"><b>' + esc(info.title || '') + '</b><p>' + esc(info.text || '') + '</p><small>' + esc(src) + '</small>' + (s.note ? '<small style="display:block;color:var(--blue)">✎ ' + esc(s.note) + '</small>' : '') + '</span>' + (opts.check ? '<span class="ck">' + (opts.sel ? NS.ic.check : '') + '</span>' : '') + '</button>';
+  }
+
+  var A = NS.apps.evidence = {
+    render: function (r, c) {
+      switch (r.v) {
+        case 'thread': return threadView(r);
+        case 'devices': return devicesView();
+        case 'saved': return savedView(r);
+        case 'requests': return requestsView();
+        case 'request': return requestView(r);
+        case 'attach': return attachView(r);
+        case 'poi': return poiView(r);
+        case 'person': return personView(r);
+        case 'timeline': return timelineView(r);
+        case 'files': return filesView();
+        case 'doc': return NS.docView(r, c, 'Case Files');
+        case 'web': return NS.pageView(r, c).replace('<div class="urlbar glass">', '<div class="urlbar glass" style="display:none">').replace('<div class="view">', '<div class="view">' + h.nav({ back: 'Back' }));
+        case 'notes': return notesView();
+        case 'compare': return compareView(r);
+        case 'deduce': return deduceView(r);
+        case 'threads': return threadsView();
+        default: return rootView();
+      }
+    },
+    after: function (v, r) {
+      if (r.v === 'thread') {
+        NS.S.unread[r.id] = 0; NS.S.lastThread = r.id; NS.save();
+        var sc = v.querySelector('.scroll'); if (sc) sc.scrollTop = sc.scrollHeight;
+      }
+      if (r.v === 'doc') { NS.viewed('docs', r.id); NS.bindZoom(v); }
+      if (r.v === 'web') NS.viewed('web', r.id);
+      if (r.v === 'person') {
+        var ta = v.querySelector('#poiNote'); if (ta) ta.addEventListener('input', function () { NS.S.poiNotes[r.id] = ta.value; NS.save(); });
+      }
+      if (r.v === 'notes') {
+        $$('textarea[data-pn]', v).forEach(function (ta) { ta.addEventListener('input', function () { var n = NS.S.pnotes.filter(function (x) { return x.id === ta.dataset.pn; })[0]; if (n) { n.x = ta.value; n.t2 = Date.now(); NS.save(); } }); });
+      }
+      if (r.v === 'deduce') bindDeduce(v);
+      var f = v.querySelector('[data-efilter]'); if (f) f.addEventListener('input', function () { var q = NS.norm(f.value); $$('.item', v).forEach(function (row) { row.style.display = !q || NS.norm(row.textContent).indexOf(q) >= 0 ? '' : 'none'; }); });
+    },
+    act: {
+      go: function (el) { ui.push({ v: el.dataset.v, id: el.dataset.id }); },
+      thread: function (el) { ui.push({ v: 'thread', id: el.dataset.id }); },
+      evOpen: function (el) { NS.openItem(el.dataset.k); },
+      swDev: function (el) { ui.switchDevice(el.dataset.d, function () { NS.D().app = null; ui.renderAll(); }); },
+      choose: function (el) { NS.choose(el.dataset.d, +el.dataset.i); ui.rerender(); },
+      hint: function () { showHint(false); },
+      openReqs: function (el) { ui.push({ v: 'requests' }); },
+      req: function (el) { ui.push({ v: 'request', id: el.dataset.id }); },
+      attach: function (el) { sel.items = []; ui.push({ v: 'attach', id: el.dataset.id }); },
+      toggleSel: function (el) { var k = el.dataset.k, i = sel.items.indexOf(k); if (i >= 0) sel.items.splice(i, 1); else sel.items.push(k); el.classList.toggle('sel', i < 0); el.querySelector('.ck').innerHTML = i < 0 ? NS.ic.check : ''; var b = document.querySelector('#sendReq'); if (b) { b.disabled = !sel.items.length; b.textContent = sel.items.length ? 'Check ' + sel.items.length + ' item' + (sel.items.length > 1 ? 's' : '') : 'Select evidence'; } },
+      sendReq: function (el) {
+        var rid = el.dataset.id, rq = NS.rec('requests', rid);
+        var res = NS.submitRequest(rid, sel.items.slice()); sel.items = [];
+        var st = ui.navOf('evidence');
+        if (res.ok) {
+          st.length = 1; st.push({ v: 'requests' }); NS.save(); ui.rerender();
+          ui.sound('unlock');
+          ui.dialog({ title: 'Lead closed', text: '“' + rq.title + '” holds up. Keep an eye on his phone: something is about to come in.', buttons: [{ label: 'OK', pri: true }] });
+        } else { st.pop(); NS.save(); ui.rerender(); ui.sound('err'); ui.toast('Not everything holds up yet'); }
+      },
+      attItem: function (el) { NS.openItem(el.dataset.k); },
+      tmImg: function (el) { ui.openPhoto(el.dataset.id); },
+      tmAud: function (el) { ui.openAudioSheet(el.dataset.id); },
+      tmDoc: function (el) { ui.push({ v: 'doc', id: el.dataset.id }); },
+      poiLevel: function (el) { NS.S.poiMark[el.dataset.id] = el.dataset.l; NS.save(); ui.rerender(); },
+      poiFlag: function (el) { var id = el.dataset.id; if (NS.S.poiAdded[id]) delete NS.S.poiAdded[id]; else { NS.S.poiAdded[id] = Date.now(); NS.flag('flagged:' + id); } NS.save(); ui.rerender(); },
+      poiAdd: function () {
+        var known = NS.list('characters', function (ch) { return ch.known && NS.okReal(ch.known); });
+        ui.sheet({ title: 'Flag a person', html: '<p style="color:var(--label2);font-size:14px;margin:0 4px 10px">Anyone you have encountered in the case can be added to your board.</p><div class="grp" style="margin:0;background:var(--fill2)">' + known.map(function (ch) { return '<button class="row" data-a="poiFlagSheet" data-id="' + esc(ch.id) + '">' + h.av(ch.id, 36) + '<span class="rb"><span class="rt">' + esc(ch.full || ch.name) + '</span><span class="rs">' + esc(ch.role || '') + '</span></span><span class="rv">' + (onBoard(ch.id) ? NS.ic.check : '') + '</span></button>'; }).join('') + '</div>' });
+      },
+      poiFlagSheet: function (el) { var id = el.dataset.id; if (NS.S.poiAdded[id]) delete NS.S.poiAdded[id]; else { NS.S.poiAdded[id] = Date.now(); NS.flag('flagged:' + id); } NS.save(); ui.closeLayer(); ui.rerender(); },
+      seg: function (el) { var r = ui.route(); r.sub = el.dataset.s; NS.save(); ui.rerender(); },
+      newNote: function () { NS.S.pnotes.unshift({ id: NS.uid('pn'), x: '', t: NS.caseNow() }); NS.save(); ui.rerender(); setTimeout(function () { var t = document.querySelector('textarea[data-pn]'); if (t) t.focus(); }, 60); },
+      delNote: function (el) { NS.S.pnotes = NS.S.pnotes.filter(function (n) { return n.id !== el.dataset.id; }); NS.save(); ui.rerender(); },
+      cmpPick: function (el) { var r = ui.route(); if (!r.id) r.id = el.dataset.k; else if (!r.id2 && el.dataset.k !== r.id) r.id2 = el.dataset.k; NS.save(); ui.rerender(); if (r.id && r.id2) NS.flag('compared:' + r.id + '|' + r.id2); },
+      cmpReset: function () { var r = ui.route(); r.id = null; r.id2 = null; NS.save(); ui.rerender(); },
+      cmpSwap: function () { var r = ui.route(); r.id2 = null; NS.save(); ui.rerender(); },
+      dedText: function () { }, dedOpt: function (el) { var a = NS.S.deduction.answers; a[el.dataset.q] = +el.dataset.i; NS.save(); ui.rerender(); },
+      dedCls: function (el) { var a = NS.S.deduction.answers; a[el.dataset.q] = a[el.dataset.q] || {}; a[el.dataset.q][el.dataset.i] = el.dataset.c; NS.save(); ui.rerender(); },
+      dedPick: function (el) { pickEvidence(el.dataset.q); },
+      dedRm: function (el) { var a = NS.S.deduction.answers; a[el.dataset.q] = (a[el.dataset.q] || []).filter(function (k) { return k !== el.dataset.k; }); NS.save(); ui.rerender(); },
+      dedSubmit: function () { submitDeduction(); },
+      replayEnd: function () { if (NS.ui.showEnd) NS.ui.showEnd(true); },
+      savePage: function (el) { var k = 'web:' + el.dataset.id; if (NS.isSaved(k)) NS.unsaveItem(k); else { NS.saveItem(k); ui.sound('save'); ui.toast('Saved to Evidence', NS.ic.bookmarkFill); } ui.rerender(); },
+      noop: function () { }
+    }
+  };
+
+  /* ---------- root ---------- */
+  function rootView() {
+    var reqs = NS.requestsVisible();
+    var saved = NS.S.savedOrder.length;
+    var devs = NS.devList();
+    var ded = NS.rec('deduction', 'main');
+    var dedOn = ded && NS.okReal(ded.req) && !NS.has('deduced');
+    var files = NS.list('docs', function (d) { return d.device === 'evidence' && NS.visible(d); }).length;
+    var M = NS.M;
+    var caseTiles = [
+      ['devices', 'Forensic images', (devs.length - 1) + ' in this case', NS.ic.devices, '#0a84ff', 0],
+      ['files', 'Case Files', files + ' document' + (files === 1 ? '' : 's'), NS.ic.folder, '#64d2ff', 0]
+    ];
+    var noteTiles = [
+      ['requests', 'Leads', reqs.length ? reqs.length + ' open' : 'None open', NS.ic.flag, '#30d158', reqs.length],
+      ['saved', 'Saved', saved + ' item' + (saved === 1 ? '' : 's'), NS.ic.bookmarkFill, '#ff9f0a', 0],
+      ['poi', 'People', 'Who’s who, your suspicions', NS.ic.people, '#bf5af2', 0],
+      ['timeline', 'Timeline', 'What happened when', NS.ic.timeline, '#ff375f', 0],
+      ['compare', 'Compare', 'Side by side', NS.ic.compare, '#5e5ce6', 0],
+      ['notes', 'My Notes', NS.S.pnotes.length + ' note' + (NS.S.pnotes.length === 1 ? '' : 's'), NS.ic.edit, '#8e8e93', 0]
+    ];
+    if (NS.interactTiles) noteTiles = noteTiles.slice(0, 1).concat(NS.interactTiles(), noteTiles.slice(1));
+    var tile = function (t) { return '<button class="evtile" data-a="go" data-v="' + t[0] + '"><span class="ti" style="background:' + t[4] + '">' + t[3] + '</span><b>' + esc(t[1]) + '</b><span>' + esc(t[2]) + '</span>' + (t[5] ? '<span class="badge">' + t[5] + '</span>' : '') + '</button>'; };
+    var html = h.nav({ left: '<span></span>', title: 'Evidence' }) + '<div class="scroll evi">' +
+      '<div class="ltitle"><small>METROPOLITAN POLICE · DIGITAL EVIDENCE</small>Evidence</div>' +
+      '<div class="evcase"><div class="cno">' + esc(M.caseNo || '') + ' · LEAD: DET. KIM SEOKJIN</div><h3>' + esc(M.caseTitle || '') + '</h3><p>' + esc(M.caseLine || '') + '</p><div class="ph"><span>' + esc(phaseLabel() || 'Open') + '</span><span>' + (devs.length - 1) + ' image' + (devs.length === 2 ? '' : 's') + '</span></div></div>' +
+      '<div class="evtiles">' + caseTiles.map(tile).join('') + '</div>' +
+      '<div class="nbhead"><b>Your notebook</b><span>Only you can see this part. It isn’t on his phone.</span></div>' +
+      (dedOn ? '<button class="bigbtn" data-a="go" data-v="deduce">' + NS.ic.flag + ' ' + esc(ded.cta || 'Reconstruct the case') + '</button>' : '') +
+      (NS.S.ending ? '<button class="bigbtn sec" data-a="replayEnd">Case closed · view final summary</button>' : '') +
+      '<div class="evtiles nb">' + noteTiles.map(tile).join('') + '</div>' +
+      '<button class="bigbtn sec" data-a="hint">' + NS.ic.hint.replace(/20/g, '17') + ' Stuck? Get a nudge</button>' +
+      '<div class="gf" style="margin:0 24px 20px">Long-press anything on any phone (a message, photo, note, email, document or page) to save it to your notebook. A lead closes when what you saved proves every point.</div></div>';
+    return view(html, { grouped: true, cls: 'evi' });
+  }
+  function threadsView() { return rootView(); }
+
+  /* ---------- thread ---------- */
+  function threadView(r) {
+    var t = threads().filter(function (x) { return x.id === r.id; })[0] || { id: r.id, label: NS.char(r.id).name };
+    var arr = (NS.S.threads[r.id] || []).flatMap(function (m) {
+      if (!m.x || m.from === 'sys') return [m];
+      var parts = NS.textBubbles(m.x);
+      return parts.map(function (x, i) {
+        var part = Object.assign({}, m, { x: x });
+        if (i < parts.length - 1) { delete part.img; delete part.aud; delete part.doc; delete part.att; }
+        return part;
+      });
+    });
+    var out = [], prevT = null, prevF = null;
+    arr.forEach(function (m, i) {
+      if (m.from === 'sys') { out.push('<div class="sys">' + esc(m.x) + '</div>'); prevF = null; return; }
+      var gap = !prevT || (NS.pd(m.t) - NS.pd(prevT)) > 3600e3;
+      if (gap) out.push('<div class="stamp">' + NS.chatStamp(m.t, NS.caseNow()) + '</div>');
+      var next = arr[i + 1]; var last = !next || next.from !== m.from;
+      var me = m.from === 'me';
+      var key = 't:' + m.id;
+      var inner = esc(m.x || '');
+      if (m.img) inner = '<img src="' + h.photoUrl(m.img) + '" style="border-radius:14px;margin:-2px -6px 4px;max-width:calc(100% + 12px)" data-a="tmImg" data-id="' + esc(m.img) + '" alt="">' + inner;
+      if (m.aud) inner += '<button class="att" data-a="tmAud" data-id="' + esc(m.aud) + '">' + NS.ic.wave + ' ' + esc((NS.rec('audio', m.aud) || {}).title || 'Recording') + '</button>';
+      if (m.doc) [].concat(m.doc).forEach(function (d) { inner += '<button class="att" data-a="tmDoc" data-id="' + esc(d) + '">' + NS.ic.doc + ' ' + esc((NS.rec('docs', d) || {}).title || 'Document') + '</button>'; });
+      if (m.att && !me) [].concat(m.att).forEach(function (k) { var inf = NS.itemInfo(k); if (inf) inner += '<button class="att" data-a="attItem" data-k="' + esc(k) + '">' + NS.ic.link + ' ' + esc(NS.excerpt(inf.title,40)) + '</button>'; });
+      out.push('<div class="mrow' + (me ? ' me' : '') + (last ? ' last' : '') + (prevF !== m.from && !gap ? ' gap' : '') + '">' + (me ? '' : h.av(m.from, 30)) + '<div class="bub' + (NS.isSaved(key) ? ' saved' : '') + '"' + (me ? '' : h.lp(key)) + '>' + inner + '</div></div>');
+      prevT = m.t; prevF = m.from;
+    });
+    if (NS.typingFor(r.id)) out.push('<div class="typing"><i></i><i></i><i></i></div>');
+    var dl = NS.dialoguesFor(r.id).slice(-1);
+    var reqs = NS.requestsVisible().filter(function (q) { return (q.by || 'namjoon') === r.id; });
+    var chips = dl.map(function (d) { return (d.opts || []).filter(function (o) { return !o.req || NS.okReal(o.req); }).map(function (o) { return '<button class="chip glass" data-a="choose" data-d="' + esc(d.id) + '" data-i="' + d.opts.indexOf(o) + '">' + esc(o.label) + '</button>'; }).join(''); }).join('');
+    if (reqs.length) chips = '<button class="chip primary" data-a="openReqs">Send findings (' + reqs.length + ')</button>' + chips;
+    if (t.hints) chips += '<button class="chip glass" data-a="hint">' + NS.ic.hint.replace(/20/g, '15') + ' Ask for a pointer</button>';
+    var html = h.nav({ back: '', right: '' }) + '<div class="chatfade"></div><button class="chathead" data-a="go" data-v="person" data-id="' + esc(r.id) + '">' + h.av(r.id, 52) + '<span class="glass">' + esc(t.label || NS.char(r.id).name) + ' ›</span></button>' +
+      '<div class="scroll notop"><div class="chat" style="padding-bottom:' + (chips ? 130 : 96) + 'px"><div class="sys">' + esc(t.intro || 'End-to-end encrypted investigation channel.') + '</div>' + out.join('') + '</div></div>' +
+      '<div class="inputbar" style="flex-direction:column;align-items:stretch">' + (chips ? '<div class="chips">' + chips + '</div>' : '') + '<div style="display:flex;gap:8px"><button class="fld glass" data-a="noop" style="flex:1">' + esc(chips ? 'Choose a reply above' : 'Waiting for the investigation…') + '</button></div></div>';
+    return view(html, { bottom: true });
+  }
+
+  /* ---------- devices ---------- */
+  function devicesView() {
+    var list = NS.devList();
+    var html = h.nav({ back: 'Evidence', title: 'Devices' }) + '<div class="scroll">' + big('Forensic images', 'Phones added to case 2026-HS-0211. Each one opens on its own. Tap ◀ Evidence at the top left to come back.') + '<div class="grp">' + list.map(function (d) {
+      var w = d.wallpaper || {}, url = NS.wallUrl(w);
+      var D = NS.D(d.id), cur = d.id === NS.S.active;
+      return '<button class="devcard" data-a="swDev" data-d="' + esc(d.id) + '"><span class="mini" style="' + (url ? 'background-image:url(\'' + url + '\')' : 'background:' + (w.css || '#333')) + '"></span><span><b>' + esc(d.label) + '</b><span>' + esc(d.source || '') + '</span><span>' + esc(d.sub || '') + '</span><span class="st' + (cur ? ' cur' : '') + '">' + (d.id === NS.mainDev() ? 'His phone · the one in your hand' : cur ? 'Open now' : (D.unlocked || !d.passcode) ? 'Accessible' : 'Locked · passcode required') + '</span></span></button>';
+    }).join('') + '</div><div class="gf">You can also swipe up and hold from the bottom edge (or double-click the bar) to switch phones.</div></div>';
+    return view(html, { grouped: true });
+  }
+
+  /* ---------- saved ---------- */
+  function savedView(r) {
+    var seg = r.sub || 'all';
+    var keys = NS.S.savedOrder.slice().reverse();
+    var filt = keys.filter(function (k) {
+      var info = NS.itemInfo(k); if (!info) return false;
+      if (seg === 'all') return true;
+      if (seg === 'msg') return ['messages', 'evidence', 'glimpse', 'chirp'].indexOf(info.app) >= 0 && !info.img;
+      if (seg === 'media') return !!info.img || info.app === 'voicememos' || info.app === 'photos';
+      return ['mail', 'files', 'notes', 'safari', 'calendar', 'phone'].indexOf(info.app) >= 0;
+    });
+    var html = h.nav({ back: 'Evidence', title: 'Saved' }) + '<div class="scroll evi">' + big('Saved evidence', keys.length + ' item' + (keys.length === 1 ? '' : 's') + ' · tap to open at the source') +
+      '<div class="seg">' + [['all', 'All'], ['msg', 'Messages'], ['media', 'Media'], ['docs', 'Records']].map(function (s) { return '<button class="' + (seg === s[0] ? 'on' : '') + '" data-a="seg" data-s="' + s[0] + '">' + s[1] + '</button>'; }).join('') + '</div>' +
+      '<div class="searchf">' + NS.ic.search + '<input placeholder="Search saved evidence" data-efilter="1"></div>' +
+      '<div class="grp">' + (filt.length ? filt.map(function (k) { return itemRow(k); }).join('') : NS.h.empty('Nothing saved yet', 'Long-press a message, photo or document on any device and choose “Save to Evidence”.')) + '</div></div>';
+    return view(html, { grouped: true });
+  }
+
+  /* ---------- requests ---------- */
+  function requestsView() {
+    var open = NS.requestsVisible();
+    var done = NS.list('requests', function (q) { return NS.S.reqDone[q.id]; }).sort(function (a, b) { return NS.S.reqDone[b.id] - NS.S.reqDone[a.id]; });
+    var card = function (q, isDone) { return '<button class="req' + (isDone ? ' done' : '') + '" data-a="req" data-id="' + esc(q.id) + '"><span class="rby">' + esc(isDone ? 'Closed' : 'Open lead') + '</span><b>' + esc(q.title) + '</b><p>' + esc(q.ask || '') + '</p>' + (!isDone && q.groups ? '<span class="rg">' + q.groups.map(function (g) { return '<span>' + esc(g.label) + '</span>'; }).join('') + '</span>' : '') + '</button>'; };
+    var html = h.nav({ back: 'Evidence', title: 'Leads' }) + '<div class="scroll evi">' + big('Leads', 'What you need to prove next. Attach saved evidence that covers every point. The story moves when you can show it.') +
+      (open.length ? open.map(function (q) { return card(q); }).join('') : NS.h.empty('No open leads', 'Keep reading his phone. New leads open as the case develops.')) +
+      (done.length ? '<div class="gh">Closed</div>' + done.map(function (q) { return card(q, true); }).join('') : '') + '</div>';
+    return view(html, { grouped: true });
+  }
+  function requestView(r) {
+    var q = NS.rec('requests', r.id); if (!q) return view(h.nav({ back: '' }) + NS.h.empty('Request unavailable'));
+    var isDone = !!NS.S.reqDone[q.id];
+    var fb = (NS.S.reqFb || {})[q.id];
+    var html = h.nav({ back: 'Leads', title: q.title }) + '<div class="scroll evi">' + big(q.title, isDone ? 'Closed' : 'Open lead') +
+      '<div class="pnote" style="white-space:normal">' + NS.md(q.brief || q.ask || '') + '</div>' +
+      '<div class="gh">What the evidence needs to show</div><div class="grp">' + (q.groups || []).map(function (g) { return '<div class="row"><span class="sq" style="background:var(--fill2);color:var(--label2)">' + NS.ic.flag + '</span><span class="rb"><span class="rt" style="white-space:normal">' + esc(g.label) + '</span>' + (g.help ? '<span class="rs">' + esc(g.help) + '</span>' : '') + '</span></div>'; }).join('') + '</div>' +
+      (!isDone && fb ? '<div class="leadfb">' + (fb.x ? '<p>' + esc(fb.x) + '</p>' : '') + (fb.good.length ? '<p class="ok">✓ Holds up: ' + esc(fb.good.join('; ')) + '</p>' : '') + (fb.miss.length ? '<p class="no">Not shown yet: ' + esc(fb.miss.join('; ')) + '</p>' : '') + '</div>' : '') +
+      (isDone ? '<div class="gf" style="margin-top:0">Closed. Watch his phone: the story has moved.</div>' : '<button class="bigbtn" data-a="attach" data-id="' + esc(q.id) + '">Attach evidence…</button>') + '</div>';
+    return view(html, { grouped: true });
+  }
+  function attachView(r) {
+    var q = NS.rec('requests', r.id);
+    var keys = NS.S.savedOrder.slice().reverse();
+    var html = h.nav({ back: 'Request', title: 'Attach' }) + '<div class="scroll evi">' + big('Attach evidence', 'Choose the saved items that make the case. Only what you send is considered.') +
+      '<div class="searchf">' + NS.ic.search + '<input placeholder="Search saved evidence" data-efilter="1"></div>' +
+      '<div class="grp">' + (keys.length ? keys.map(function (k) { return itemRow(k, { act: 'toggleSel', check: true, sel: sel.items.indexOf(k) >= 0, noLp: true }); }).join('') : NS.h.empty('No saved evidence', 'Save items from the devices first.')) + '</div></div>' +
+      '<div style="position:absolute;left:0;right:0;bottom:24px;z-index:30"><button class="bigbtn" id="sendReq" data-a="sendReq" data-id="' + esc(q.id) + '"' + (sel.items.length ? '' : ' disabled') + '>' + (sel.items.length ? 'Check ' + sel.items.length + ' item' + (sel.items.length > 1 ? 's' : '') : 'Select evidence') + '</button></div>';
+    return view(html, { grouped: true });
+  }
+
+  /* ---------- persons of interest ---------- */
+  function poiRecs() { return NS.list('poi', function (p) { return NS.okReal(p.req); }).sort(function (a, b) { return (a.order || 0) - (b.order || 0); }); }
+  function onBoard(charId) { var p = NS.list('poi', function (x) { return x.char === charId && x.section !== 'inv' && NS.okReal(x.req); })[0]; return !!p || !!NS.S.poiAdded[charId]; }
+  var LV = { none: 'Not assessed', l1: 'Low', l2: 'Medium', l3: 'High', cleared: 'Cleared' };
+  function poiCard(p, charId) {
+    var ch = NS.char(charId);
+    var lvl = NS.S.poiMark[charId] || 'none';
+    return '<button class="poi" data-a="go" data-v="person" data-id="' + esc(charId) + '"><span class="ph3">' + h.av(charId, 52) + '<span><b>' + esc(ch.full || ch.name) + '</b><span>' + esc((p && p.rel) || ch.role || '') + '</span></span><span class="lvl ' + lvl + '">' + esc(p && p.section === 'inv' && !NS.S.poiAdded[charId] ? 'Investigator' : LV[lvl]) + '</span></span></button>';
+  }
+  function poiView(r) {
+    var recs = poiRecs();
+    var board = recs.filter(function (p) { return p.section !== 'inv'; }).map(function (p) { return p.char; });
+    Object.keys(NS.S.poiAdded).forEach(function (c) { if (board.indexOf(c) < 0) board.push(c); });
+    var inv = recs.filter(function (p) { return p.section === 'inv'; });
+    var html = h.nav({ back: 'Evidence', title: 'People', right: h.icbtn(NS.ic.plus, 'poiAdd', '', 'Flag a person') }) + '<div class="scroll evi">' + big('Persons of interest', 'Your board. Set your own suspicion level and keep notes on each person.') +
+      (board.length ? board.map(function (c) { var p = recs.filter(function (x) { return x.char === c; })[0]; return poiCard(p, c); }).join('') : NS.h.empty('No one yet', 'People appear here as the case brings them in. You can also flag anyone with +.')) +
+      '<div class="gh" style="margin-top:12px">Assigned investigators</div>' + inv.filter(function (p) { return !NS.S.poiAdded[p.char]; }).map(function (p) { return poiCard(p, p.char); }).join('') + '</div>';
+    return view(html, { grouped: true });
+  }
+  function personView(r) {
+    var id = r.id, ch = NS.char(id);
+    var p = NS.list('poi', function (x) { return x.char === id && NS.okReal(x.req); })[0];
+    var lines = p ? (p.lines || []).filter(function (l) { return NS.okReal(l.req); }) : [];
+    var secs = {}; lines.forEach(function (l) { (secs[l.k] = secs[l.k] || []).push(l); });
+    var lvl = NS.S.poiMark[id] || 'none';
+    var isInv = p && p.section === 'inv';
+    var html = h.nav({ back: '', title: ch.full || ch.name }) + '<div class="scroll evi"><div style="text-align:center;padding:0 0 14px">' + h.av(id, 90) + '<div style="font-size:24px;font-weight:700;margin-top:10px">' + esc(ch.full || ch.name) + '</div><div style="color:var(--label2);font-size:14px">' + esc((p && p.rel) || ch.role || '') + (ch.age ? ' · ' + esc(ch.age) : '') + '</div></div>' +
+      '<div class="gh">Your assessment</div><div class="seg" style="margin-bottom:6px">' + ['none', 'l1', 'l2', 'l3', 'cleared'].map(function (l) { return '<button class="' + (lvl === l ? 'on' : '') + '" data-a="poiLevel" data-id="' + esc(id) + '" data-l="' + l + '">' + (l === 'none' ? '—' : LV[l]) + '</button>'; }).join('') + '</div>' +
+      (isInv ? '<button class="bigbtn sec" data-a="poiFlag" data-id="' + esc(id) + '">' + (NS.S.poiAdded[id] ? 'Remove from my board' : 'Add to persons of interest') + '</button>' : (!p ? '<button class="bigbtn sec" data-a="poiFlag" data-id="' + esc(id) + '">' + (NS.S.poiAdded[id] ? 'Remove from my board' : 'Add to persons of interest') + '</button>' : '')) +
+      '<div class="pnote" style="white-space:normal">' + (Object.keys(secs).length ? Object.keys(secs).map(function (k) { return '<div class="poisec"><h5>' + esc(k) + '</h5>' + secs[k].map(function (l) { return '<div class="ln">' + NS.md(l.x) + '</div>'; }).join('') + '</div>'; }).join('') : '<span style="color:var(--label2)">' + esc(ch.bio || 'Nothing on file yet.') + '</span>') + '</div>' +
+      '<div class="gh">Your notes</div><div class="pnote" style="padding:8px"><textarea id="poiNote" rows="5" placeholder="Theories, questions, contradictions…" style="width:100%;border:0;background:none;outline:none;font-size:15px;color:var(--label);resize:vertical">' + esc(NS.S.poiNotes[id] || '') + '</textarea></div></div>';
+    return view(html, { grouped: true });
+  }
+
+  /* ---------- timeline ---------- */
+  function timelineView(r) {
+    var seg = r.sub || 'all';
+    var ents = NS.list('timeline', function (t) { return NS.okReal(t.req); }).map(function (t) { return { t: t.t, x: t.x, kind: t.kind || 'fact', src: t.src }; });
+    if (seg !== 'facts') NS.S.savedOrder.forEach(function (k) { var i = NS.itemInfo(k); if (i && i.t) ents.push({ t: i.t, x: (i.title ? NS.tr(i.title) + ' · ' : '') + NS.excerpt(i.text,120), kind: 'saved', key: k }); });
+    if (seg === 'facts') ents = ents.filter(function (e) { return e.kind !== 'saved'; });
+    ents.sort(function (a, b) { return a.t < b.t ? -1 : 1; });
+    var lastY = null;
+    var html = h.nav({ back: 'Evidence', title: 'Timeline' }) + '<div class="scroll evi">' + big('Timeline', 'Verified facts, statements and your saved items, in order.') +
+      '<div class="seg">' + [['all', 'Everything'], ['facts', 'Case record only']].map(function (s) { return '<button class="' + (seg === s[0] ? 'on' : '') + '" data-a="seg" data-s="' + s[0] + '">' + s[1] + '</button>'; }).join('') + '</div>' +
+      '<div class="tl">' + ents.map(function (e) {
+        var y = (e.t || '').slice(0, 4), yh = '';
+        if (y !== lastY) { yh = '<div style="font-size:20px;font-weight:800;margin:10px 0 10px -8px">' + esc(y) + '</div>'; lastY = y; }
+        var col = e.kind === 'fact' ? 'var(--green)' : e.kind === 'claim' ? 'var(--orange)' : e.kind === 'speculation' ? 'var(--purple)' : 'var(--blue)';
+        var lab = { fact: 'VERIFIED', claim: 'STATEMENT', saved: 'SAVED', speculation: 'UNVERIFIED' }[e.kind] || e.kind.toUpperCase();
+        return yh + '<div class="tle" style="--c:' + col + '"' + (e.key ? ' data-a="evOpen" data-k="' + esc(e.key) + '" role="button"' : '') + '><small>' + esc(NS.fullDate(e.t).replace(/, \d{4}$/, '')) + ' · ' + esc(NS.hm(e.t)) + '<span class="tg ' + e.kind + '">' + lab + '</span></small><p>' + esc(e.x) + '</p></div>';
+      }).join('') + (ents.length ? '' : NS.h.empty('Nothing yet')) + '</div></div>';
+    return view(html, { grouped: true });
+  }
+
+  /* ---------- files ---------- */
+  function filesView() {
+    var ds = NS.list('docs', function (d) { return d.device === 'evidence' && NS.visible(d); }).sort(function (a, b) { return (b.t || '') > (a.t || '') ? 1 : -1; });
+    var groups = {}; ds.forEach(function (d) { (groups[d.folder || 'Case documents'] = groups[d.folder || 'Case documents'] || []).push(d); });
+    var aud = NS.list('audio', function (a) { return a.device === 'evidence' && NS.visible(a); });
+    var html = h.nav({ back: 'Evidence', title: 'Case Files' }) + '<div class="scroll evi">' + big('Case files', 'Documents released to you by the investigators.') +
+      Object.keys(groups).sort().map(function (g) { return '<div class="gh">' + esc(g) + '</div><div class="grp">' + groups[g].map(function (d) { return '<button class="row" data-a="go" data-v="doc" data-id="' + esc(d.id) + '"' + h.lp('docs:' + d.id) + '><span class="sq" style="background:' + (d.conf ? '#b3261e' : '#5e5ce6') + '">' + NS.ic.doc + '</span><span class="rb"><span class="rt">' + esc(d.title) + '</span><span class="rs">' + esc((d.t ? NS.fullDate(d.t) + ' · ' : '') + (d.kind || 'Document')) + '</span></span></button>'; }).join('') + '</div>'; }).join('') +
+      (aud.length ? '<div class="gh">Recordings</div><div class="grp">' + aud.map(function (a) { return '<button class="row" data-a="tmAud" data-id="' + esc(a.id) + '"' + h.lp('audio:' + a.id) + '><span class="sq" style="background:#ff453a">' + NS.ic.wave + '</span><span class="rb"><span class="rt">' + esc(a.title) + '</span><span class="rs">' + esc(NS.fullDate(a.t)) + '</span></span></button>'; }).join('') + '</div>' : '') +
+      (ds.length || aud.length ? '' : NS.h.empty('No case files yet')) + '</div>';
+    return view(html, { grouped: true });
+  }
+
+  /* ---------- notes ---------- */
+  function notesView() {
+    var withNotes = NS.S.savedOrder.filter(function (k) { return NS.S.saved[k] && NS.S.saved[k].note; });
+    var html = h.nav({ back: 'Evidence', title: 'My Notes', right: h.icbtn(NS.ic.plus, 'newNote', '', 'New note') }) + '<div class="scroll evi">' + big('My notes', 'Theories, questions and contradictions. Only you see these.') +
+      NS.S.pnotes.map(function (n) { return '<div class="pnote"><small>' + esc(NS.fullDate(n.t)) + ' <button data-a="delNote" data-id="' + esc(n.id) + '" style="float:right;color:var(--red);font-size:13px">Delete</button></small><textarea data-pn="' + esc(n.id) + '" rows="4" placeholder="Write a theory…" style="width:100%;border:0;background:none;outline:none;font-size:15px;color:var(--label);resize:vertical">' + esc(n.x) + '</textarea></div>'; }).join('') +
+      (NS.S.pnotes.length ? '' : '<button class="bigbtn sec" data-a="newNote">' + NS.ic.plus + ' New note</button>') +
+      (withNotes.length ? '<div class="gh">Notes on saved items</div><div class="grp">' + withNotes.map(function (k) { return itemRow(k); }).join('') + '</div>' : '') + '</div>';
+    return view(html, { grouped: true });
+  }
+
+  /* ---------- compare ---------- */
+  function cmpCol(k) {
+    var i = NS.itemInfo(k); if (!i) return '<div class="cc">Unavailable</div>';
+    var dv = i.dev && NS.dev(i.dev);
+    var body = i.text || '';
+    if (i.table === 'docs' || i.table === 'notes' || i.table === 'mails' || i.table === 'web') body = (i.rec.body || '').replace(/[#*=|]/g, '');
+    if (i.table === 'audio') body = (i.rec.lines || []).map(function (l) { return (NS.char(l.who).name || '') + ': ' + l.x; }).join('\n');
+    if (i.table === 'calls') body = i.text;
+    return '<div class="cc"><small>' + esc([dv && dv.label, ui.appName(i.app), i.t ? NS.fullDate(i.t) + ' ' + NS.hm(i.t) : ''].filter(Boolean).join(' · ')) + '</small>' + (i.img ? '<img src="' + h.photoUrl(i.img) + '" alt="">' : '') + '<b style="display:block;margin-bottom:4px">' + esc(i.title || '') + '</b><div class="ctext">' + esc(body) + '</div><button class="att" style="margin-top:8px;background:var(--fill2)" data-a="evOpen" data-k="' + esc(k) + '">' + NS.ic.link + ' Open at source</button></div>';
+  }
+  function compareView(r) {
+    var keys = NS.S.savedOrder.slice().reverse();
+    var html = h.nav({ back: 'Evidence', title: 'Compare' }) + '<div class="scroll evi">' + big('Compare', r.id && r.id2 ? 'Side by side' : 'Pick ' + (r.id ? 'a second' : 'the first') + ' saved item');
+    if (r.id && r.id2) html += '<div class="cmp">' + cmpCol(r.id) + cmpCol(r.id2) + '</div><div style="display:flex;gap:8px;padding:14px 16px"><button class="bigbtn sec" style="margin:0;flex:1" data-a="cmpSwap">Change second</button><button class="bigbtn sec" style="margin:0;flex:1" data-a="cmpReset">Start over</button></div>';
+    else html += (r.id ? '<div class="gh">First item</div><div class="grp">' + itemRow(r.id, { act: 'noop', noLp: true }) + '</div><div class="gh">Choose the second</div>' : '') + '<div class="grp">' + (keys.length ? keys.filter(function (k) { return k !== r.id; }).map(function (k) { return itemRow(k, { act: 'cmpPick', noLp: true }); }).join('') : NS.h.empty('Nothing saved yet')) + '</div>';
+    return view(html + '</div>', { grouped: true });
+  }
+
+  /* ---------- deduction ---------- */
+  function deduceView(r) {
+    var d = NS.rec('deduction', 'main'); if (!d) return view(h.nav({ back: '' }) + NS.h.empty('Not available'));
+    var a = NS.S.deduction.answers;
+    var html = h.nav({ back: 'Evidence', title: d.title || 'Reconstruction' }) + '<div class="scroll evi">' + big(d.title || 'Reconstruct the case', d.intro || '') + '<div class="ded">' +
+      (d.steps || []).map(function (s, si) {
+        var out = '<div class="q"><h4>' + (si + 1) + '. ' + esc(s.q) + '</h4>' + (s.help ? '<p>' + esc(s.help) + '</p>' : '');
+        if (s.type === 'text') out += '<input type="text" data-ded="' + esc(s.id) + '" value="' + esc(a[s.id] || '') + '" placeholder="' + esc(s.ph || 'Full name') + '" autocomplete="off">';
+        if (s.type === 'long') out += '<textarea data-ded="' + esc(s.id) + '" rows="3" placeholder="' + esc(s.ph || '') + '">' + esc(a[s.id] || '') + '</textarea>';
+        if (s.type === 'choice') out += (s.opts || []).map(function (o, i) { return '<button class="opt' + (a[s.id] === i ? ' on' : '') + '" data-a="dedOpt" data-q="' + esc(s.id) + '" data-i="' + i + '"><span class="ck"></span><span>' + esc(o) + '</span></button>'; }).join('');
+        if (s.type === 'evidence') { var ks = a[s.id] || []; out += '<div class="slot">' + ks.map(function (k) { var inf = NS.itemInfo(k); return '<div class="sitem">' + NS.ic.bookmarkFill + '<span style="flex:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap">' + esc(inf ? NS.tr(inf.title) + ' · ' + NS.excerpt(inf.text,40) : k) + '</span><button data-a="dedRm" data-q="' + esc(s.id) + '" data-k="' + esc(k) + '">Remove</button></div>'; }).join('') + '<button class="bigbtn sec" style="margin:4px 0 0;width:100%;height:44px;font-size:15px" data-a="dedPick" data-q="' + esc(s.id) + '">' + NS.ic.plus + ' Attach saved evidence</button></div>'; }
+        if (s.type === 'classify') { var cv = a[s.id] || {}; out += '<div class="cls">' + (s.items || []).map(function (it, i) { return '<div class="clr"><p>' + esc(it.x) + '</p><div class="clb">' + (s.opts || []).map(function (o) { return '<button class="' + (cv[i] === o ? 'on' : '') + '" data-a="dedCls" data-q="' + esc(s.id) + '" data-i="' + i + '" data-c="' + esc(o) + '">' + esc(o) + '</button>'; }).join('') + '</div></div>'; }).join('') + '</div>'; }
+        return out + '<div class="dfb" data-fb="' + esc(s.id) + '" style="font-size:14px;margin-top:8px;color:var(--red)"></div></div>';
+      }).join('') + '</div><button class="bigbtn" data-a="dedSubmit">Submit reconstruction</button><div class="gf" style="margin-top:-8px">You can revise and resubmit. Nothing here can lock you out of the ending.</div></div>';
+    return view(html, { grouped: true });
+  }
+  function bindDeduce(v) {
+    $$('[data-ded]', v).forEach(function (inp) { inp.addEventListener('input', function () { NS.S.deduction.answers[inp.dataset.ded] = inp.value; NS.save(); }); });
+    var fb = NS.S.deduction.fb || {};
+    Object.keys(fb).forEach(function (k) { var el = v.querySelector('[data-fb="' + k + '"]'); if (el) { el.textContent = fb[k].x; el.style.color = fb[k].ok ? 'var(--green)' : 'var(--red)'; } });
+  }
+  function pickEvidence(qid) {
+    var keys = NS.S.savedOrder.slice().reverse();
+    var cur = NS.S.deduction.answers[qid] || [];
+    var sh = ui.sheet({ title: 'Attach evidence', html: '<div class="grp evi" style="margin:0;background:var(--fill2)">' + (keys.length ? keys.map(function (k) { return itemRow(k, { act: 'dedToggle', check: true, sel: cur.indexOf(k) >= 0, noLp: true }).replace('data-a="dedToggle"', 'data-a="dedToggle" data-q="' + esc(qid) + '"'); }).join('') : NS.h.empty('Nothing saved')) + '</div><button class="bigbtn" style="margin:14px 0 0;width:100%" data-a="closeLayerRe">Done</button>' });
+  }
+  ui.actions.dedToggle = function (el) { var q = el.dataset.q, k = el.dataset.k; var a = NS.S.deduction.answers; a[q] = a[q] || []; var i = a[q].indexOf(k); if (i >= 0) a[q].splice(i, 1); else a[q].push(k); el.classList.toggle('sel', i < 0); el.querySelector('.ck').innerHTML = i < 0 ? NS.ic.check : ''; NS.save(); };
+  ui.actions.closeLayerRe = function () { ui.closeLayer(); ui.rerender(); };
+  function submitDeduction() {
+    var d = NS.rec('deduction', 'main'); var a = NS.S.deduction.answers; var fb = {}; var allOk = true;
+    NS.S.deduction.tries = (NS.S.deduction.tries || 0) + 1;
+    (d.steps || []).forEach(function (s) {
+      var ok = true, msg = '';
+      if (s.type === 'text') {
+        ok = NS.checkAnswerText(s, a[s.id] || '');
+        if (!ok) { var v = NS.norm(a[s.id] || ''); msg = s.wrongDefault || 'The evidence you have does not point there.'; (s.wrong || []).forEach(function (w) { if (w.m.some(function (m) { return v.indexOf(NS.norm(m)) >= 0; })) msg = w.x; }); if (!v) msg = 'Name the person you believe is responsible.'; }
+      }
+      if (s.type === 'long') { ok = !s.need || (a[s.id] || '').trim().length >= (s.need || 0); if (!ok) msg = 'Write a little more.'; }
+      if (s.type === 'choice') { ok = a[s.id] === s.correct; if (!ok) msg = a[s.id] === undefined ? 'Choose an answer.' : (s.why && s.why[a[s.id]]) || 'That explanation doesn’t hold up against what you have.'; }
+      if (s.type === 'evidence') { var ks = a[s.id] || []; ok = ks.some(function (k) { return (s.any || []).indexOf(k) >= 0; }); if (!ok) msg = ks.length ? (s.weak || 'None of these actually establishes this point.') : 'Attach at least one saved item.'; }
+      if (s.type === 'classify') { var cv = a[s.id] || {}; var wrong = (s.items || []).filter(function (it, i) { return cv[i] !== it.a; }).length; ok = wrong === 0; if (!ok) msg = wrong + ' of ' + (s.items || []).length + ' statements are not classified the way the evidence supports.'; }
+      fb[s.id] = { ok: ok, x: ok ? (s.right || '✓') : msg };
+      if (!ok) allOk = false;
+    });
+    NS.S.deduction.fb = fb; NS.save();
+    if (allOk) {
+      NS.S.deduction.done = true;
+      NS.flag('deduced');
+      NS.runActions(d.success || [], 'deduce');
+      var st = ui.navOf('evidence'); st.length = 1; NS.save();
+      ui.dialog({ title: 'It holds up', text: 'Every point stands. You know whose phone this is now. Keep it close and watch what comes in.', buttons: [{ label: 'OK', pri: true }] });
+    } else { NS.flag('deduceTry'); ui.sound('err'); ui.toast('Not everything holds up yet'); }
+    ui.rerender();
+  }
+
+  NS.on('thread', function (th) { if (NS.D().app === 'evidence') { var r = ui.route(); if (r && (r.v === 'thread' && r.id === th || r.v === 'root')) ui.rerender(); } });
+  NS.on('change', function () { if (NS.D() && NS.D().app === 'evidence') { var r = ui.route(); if (r && (r.v === 'thread' || r.v === 'root')) { ui.rerender(); } } });
+  ui.viewingThread = function () {
+    var D = NS.D(); var r = ui.route();
+    if (D.app === 'evidence') return r && r.v === 'thread' ? r.id : null;
+    if (D.app === 'messages' && NS.S.active === NS.mainDev() && r && r.v === 'conv') { var c = NS.rec('convs', r.id); return (c && c.live) || null; }
+    return null;
+  };
+  function showHint(more) {
+    var res = NS.askHint(more);
+    if (res.none) { ui.sheet({ title: 'Stuck?', html: '<p class="hintp">Nothing is blocking you right now. Read what’s new on his phone, then go back over the older phones with what you know now.</p>' }); return; }
+    var html = res.shown.map(function (x, i) { return '<div class="hintstep"><span>' + (i + 1) + '</span><p>' + esc(x) + '</p></div>'; }).join('') +
+      (res.shown.length < res.total ? '<button class="bigbtn sec" data-a="hintMore" style="margin:14px 0 4px">Show a bigger nudge</button>' : '<p class="hintp" style="opacity:.7">That’s the whole answer.</p>');
+    ui.sheet({ title: 'Stuck?', html: html });
+  }
+  NS.showHint = showHint;
+  ui.actions.hintMore = function () { ui.closeLayer(); setTimeout(function () { showHint(true); }, 280); };
+})();
+

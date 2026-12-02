@@ -1,0 +1,373 @@
+{
+  "ml_j_suspend": {
+    "device": "jimin",
+    "to": "jimin.park@hanseong.ac.kr",
+    "toName": "Park Jimin",
+    "from": "office@hanseong.ac.kr",
+    "fromName": "Hanseong Academy",
+    "fromChar": "school",
+    "subj": "Urgent: classes suspended Wednesday 11 February",
+    "t": "2026-02-11T07:30",
+    "unread": true,
+    "body": "Dear students,\n\nFollowing an incident on campus early this morning, all classes are suspended today, Wednesday 11 February.\n\nPlease remain in your residence halls. Counsellors are available in Hall A from 9:00. Do not speak to members of the press.\n\nWe will share more information as soon as we are able.\n\nOffice of the Principal\nHanseong Academy",
+    "id": "ml_j_suspend"
+  },
+  "ml_j_cam": {
+    "device": "jimin",
+    "to": "jimin.park@hanseong.ac.kr",
+    "toName": "Park Jimin",
+    "from": "facilities@hanseong.ac.kr",
+    "fromName": "Hanseong Facilities",
+    "subj": "Main Building roof access: camera fault",
+    "t": "2026-02-03T09:14",
+    "body": "To the Student Council,\n\nThe cameras covering the Main Building roof access have been reporting faults since the weekend. A technician is scheduled for **Monday 16 February**.\n\nUntil then, please remind students that the roof is closed. The maintenance stairwell door will remain locked outside working hours.\n\nThank you,\nFacilities Office",
+    "id": "ml_j_cam"
+  },
+  "ml_j_snu": {
+    "device": "jimin",
+    "to": "jimin.park@hanseong.ac.kr",
+    "toName": "Park Jimin",
+    "from": "admissions@snu-portal.example",
+    "fromName": "University Admissions Office",
+    "subj": "Early admission interview: Friday 13 February, 10:00",
+    "t": "2026-01-22T14:00",
+    "body": "Dear Park Jimin,\n\nWe are pleased to invite you to an interview for early admission on **Friday 13 February at 10:00**.\n\nPlease bring your student ID and arrive fifteen minutes early.\n\nAdmissions Office",
+    "id": "ml_j_snu"
+  },
+  "ml_j_herald": {
+    "device": "jimin",
+    "to": "jimin.park@hanseong.ac.kr",
+    "toName": "Park Jimin",
+    "from": "comms@mayoroffice.example",
+    "fromName": "Office of the Mayor · Communications",
+    "subj": "Herald profile: talking points for Friday",
+    "t": "2026-02-02T17:30",
+    "body": "Jimin,\n\nTalking points for Friday’s profile, approved by the Mayor:\n\n- Leadership through service\n- Hanseong’s tradition of excellence and inclusion\n- The scholarship programme (“the best of Hanseong is open to all”)\n- Family: say your father taught you that public life is a duty\n\nAvoid: universities, parties, anything about last year.\n\nComms team",
+    "id": "ml_j_herald"
+  },
+  "ml_j_council": {
+    "device": "jimin",
+    "to": "jimin.park@hanseong.ac.kr",
+    "toName": "Park Jimin",
+    "from": "seoyoung.han@hanseong.ac.kr",
+    "fromName": "Han Seoyoung",
+    "fromChar": "seoyoung",
+    "subj": "Council agenda: Thursday 12th",
+    "t": "2026-02-09T21:40",
+    "body": "Hi Jimin,\n\nAgenda for Thursday:\n1. Winter gala budget\n2. Peer support programme review (it’s been a year)\n3. Dining hall seating complaints, again\n\nOn 3: a few of the scholarship students wrote in. I think we should actually talk about it this time.\n\nSeoyoung",
+    "id": "ml_j_council"
+  },
+  "ml_j_wellness": {
+    "device": "jimin",
+    "to": "jimin.park@hanseong.ac.kr",
+    "toName": "Park Jimin",
+    "from": "principal@hanseong.ac.kr",
+    "fromName": "Principal Kang Minho",
+    "fromChar": "kang",
+    "subj": "Introducing our Peer Support Programme",
+    "t": "2025-03-10T08:00",
+    "body": "Dear Hanseong community,\n\nFollowing the recent loss of a member of our community, I am proud to introduce our new Peer Support Programme and expanded counselling hours.\n\nAcademic pressure affects all students, regardless of background. We will continue to set the standard for student wellbeing.\n\nPrincipal Kang Minho",
+    "id": "ml_j_wellness"
+  },
+  "ml_j_lego": {
+    "device": "jimin",
+    "to": "jimin.park@hanseong.ac.kr",
+    "toName": "Park Jimin",
+    "from": "orders@brickstore.example",
+    "fromName": "Brick Store",
+    "subj": "Your order is confirmed",
+    "t": "2026-02-02T22:09",
+    "body": "Thank you for your order!\n\n1 × Technic set 42143\nGift wrap: Yes\nMessage: “happy 14th jihyunie. from your favourite hyung”\n\nDelivery: Hanseong Academy, Hall A",
+    "id": "ml_j_lego"
+  },
+  "ml_s_schol": {
+    "device": "sehyun",
+    "to": "sehyun.kim@hanseong.ac.kr",
+    "toName": "Kim Sehyun",
+    "from": "scholarships@hanseong.ac.kr",
+    "fromName": "Hanseong Scholarship Office",
+    "subj": "Your scholarship agreement",
+    "t": "2023-01-12T10:00",
+    "body": "Dear Kim Sehyun,\n\nCongratulations. Your full scholarship is confirmed, subject to:\n\n- A GPA of 3.7 or above each semester\n- Exemplary conduct\n- Participation in Academy promotional activities when requested\n\nGuardian on file: **Kim Mira** · 010-4471-2208\n\nWe are proud to welcome students of exceptional merit, whatever their background.\n\nScholarship Office",
+    "id": "ml_s_schol"
+  },
+  "ml_s_counsel1": {
+    "device": "sehyun",
+    "to": "counselling@hanseong.ac.kr",
+    "toName": "Counselling Office",
+    "from": "sehyun.kim@hanseong.ac.kr",
+    "fromName": "Kim Sehyun",
+    "box": "sent",
+    "subj": "Can I make an appointment?",
+    "t": "2024-12-03T23:40",
+    "body": "Hello,\n\nCould I make an appointment this week? It’s about some things happening with other students. I don’t want anyone to get in trouble. I just don’t know what to do.\n\nThank you,\nKim Sehyun",
+    "id": "ml_s_counsel1"
+  },
+  "ml_s_counsel_auto": {
+    "device": "sehyun",
+    "to": "sehyun.kim@hanseong.ac.kr",
+    "toName": "Kim Sehyun",
+    "from": "counselling@hanseong.ac.kr",
+    "fromName": "Counselling Office",
+    "subj": "Automatic reply: Can I make an appointment?",
+    "t": "2024-12-03T23:40",
+    "body": "Thank you for your message. The counselling office is fully booked until after the winter break. For urgent matters, please speak to your homeroom teacher.",
+    "id": "ml_s_counsel_auto"
+  },
+  "ml_s_counsel2": {
+    "device": "sehyun",
+    "to": "counselling@hanseong.ac.kr",
+    "toName": "Counselling Office",
+    "from": "sehyun.kim@hanseong.ac.kr",
+    "fromName": "Kim Sehyun",
+    "box": "sent",
+    "subj": "Re: Can I make an appointment?",
+    "t": "2025-01-13T22:10",
+    "body": "Hello again. Is there any time now that the break is over?\n\nKim Sehyun",
+    "id": "ml_s_counsel2"
+  },
+  "ml_s_transfer": {
+    "device": "sehyun",
+    "to": "principal@hanseong.ac.kr",
+    "toName": "Office of the Principal",
+    "from": "sehyun.kim@hanseong.ac.kr",
+    "fromName": "Kim Sehyun",
+    "box": "sent",
+    "subj": "Request for transfer",
+    "t": "2025-01-04T21:45",
+    "att": [
+      "p:p_s_transfer"
+    ],
+    "body": "Dear Principal Kang,\n\nI would like to request a transfer to another school as soon as possible, for personal reasons. My signed request is attached.\n\nI am grateful for the scholarship.\n\nKim Sehyun",
+    "id": "ml_s_transfer"
+  },
+  "ml_s_denial": {
+    "device": "sehyun",
+    "to": "sehyun.kim@hanseong.ac.kr",
+    "toName": "Kim Sehyun",
+    "from": "principal@hanseong.ac.kr",
+    "fromName": "Office of the Principal",
+    "fromChar": "kang",
+    "subj": "Re: Request for transfer",
+    "t": "2025-02-01T16:55",
+    "body": "Dear Kim Sehyun,\n\nThank you for your request. Mid-semester transfers cannot be processed under Academy policy. Your request may be resubmitted at the end of the academic year.\n\nWe remind scholarship students that withdrawing mid-year may affect the terms of their award.\n\nFor wellbeing support, please see our Peer Mentors.\n\nOn behalf of Principal Kang Minho",
+    "id": "ml_s_denial"
+  },
+  "ml_s_kaist": {
+    "device": "sehyun",
+    "to": "sehyun.kim@hanseong.ac.kr",
+    "toName": "Kim Sehyun",
+    "from": "camp@kaist-summer.example",
+    "fromName": "KAIST Summer Camp",
+    "subj": "Accepted: Structures & Robotics",
+    "t": "2024-08-20T12:55",
+    "body": "Congratulations, Kim Sehyun! You have been accepted to the Structures & Robotics summer camp.",
+    "id": "ml_s_kaist"
+  },
+  "ml_s_olymp": {
+    "device": "sehyun",
+    "to": "sehyun.kim@hanseong.ac.kr",
+    "toName": "Kim Sehyun",
+    "from": "olympiad@math-seoul.example",
+    "fromName": "Seoul Mathematics Olympiad",
+    "subj": "Preliminary results: national round",
+    "t": "2024-11-24T09:00",
+    "body": "Dear Kim Sehyun, you have qualified for the national round. Congratulations.",
+    "id": "ml_s_olymp"
+  },
+  "ml_sjw_chief": {
+    "device": "seokjin_work",
+    "to": "kim.seokjin@metro-police.example",
+    "toName": "Kim Seokjin",
+    "from": "oh.taesik@metro-police.example",
+    "fromName": "Chief Supt. Oh Taesik",
+    "fromChar": "chief",
+    "subj": "Hanseong — mayor’s office",
+    "t": "2026-02-11T08:38",
+    "body": "Seokjin,\n\nThe Mayor’s office wants a holding statement by noon. Confirm a death, confirm an investigation, nothing else.\n\nYou’re lead. Namjoon assists. Do this one by the book.\n\nOh",
+    "id": "ml_sjw_chief"
+  },
+  "ml_sjw_lab": {
+    "device": "seokjin_work",
+    "to": "kim.seokjin@metro-police.example",
+    "toName": "Kim Seokjin",
+    "from": "lab@metro-police.example",
+    "fromName": "Evidence Lab",
+    "fromChar": "lab",
+    "subj": "Preliminary post-mortem summary · 2026-HS-0211",
+    "t": "2026-02-11T22:10",
+    "att": [
+      "d:d_autopsy"
+    ],
+    "body": "Preliminary summary attached. Full report to follow in 10–14 days.",
+    "id": "ml_sjw_lab"
+  },
+  "ml_sjw_kang": {
+    "device": "seokjin_work",
+    "to": "kim.seokjin@metro-police.example",
+    "toName": "Kim Seokjin",
+    "from": "principal@hanseong.ac.kr",
+    "fromName": "Office of the Principal",
+    "fromChar": "kang",
+    "subj": "Records for Park Jimin",
+    "t": "2026-02-11T13:15",
+    "body": "Detective Kim,\n\nAs requested, Park Jimin’s academic and disciplinary records are enclosed. There are no disciplinary entries. He did not attend counselling.\n\nWe trust these will be handled with the discretion the family has asked for.\n\nKang Minho",
+    "id": "ml_sjw_kang"
+  },
+  "ml_sjw_hr": {
+    "device": "seokjin_work",
+    "to": "kim.seokjin@metro-police.example",
+    "toName": "Kim Seokjin",
+    "from": "personnel@metro-police.example",
+    "fromName": "Personnel Office",
+    "subj": "Annual personnel data confirmation",
+    "t": "2026-01-12T09:00",
+    "body": "Please confirm the following details are correct. No reply is needed if nothing has changed.\n\n**Officer:** Kim Seokjin · Detective · Badge 4417\n**Date of birth:** 8 January 1991\n**Address:** 7F, Seongbuk-dong\n**Emergency contact:** Kim M. (mother) · 010-4471-2208\n**Vehicle (on-duty parking):** 12가 3456\n\nPersonnel Office",
+    "id": "ml_sjw_hr"
+  },
+  "ml_sjw_nj": {
+    "device": "seokjin_work",
+    "to": "kim.seokjin@metro-police.example",
+    "toName": "Kim Seokjin",
+    "from": "kim.namjoon@metro-police.example",
+    "fromName": "Kim Namjoon",
+    "fromChar": "namjoon",
+    "subj": "KSH-2025-0215 (the 2025 file)",
+    "t": "2026-02-19T23:55",
+    "att": [
+      "d:d_file2025"
+    ],
+    "body": "Attached. Read it and tell me I’m wrong.\n\nNo student interviews. No social media. Nobody looked at his phone. Closed in three days.\n\nN.",
+    "id": "ml_sjw_nj"
+  },
+  "ml_sjw_press": {
+    "device": "seokjin_work",
+    "to": "kim.seokjin@metro-police.example",
+    "toName": "Kim Seokjin",
+    "from": "press@metro-police.example",
+    "fromName": "Press Office",
+    "subj": "Approved holding statement",
+    "t": "2026-02-11T11:50",
+    "body": "“Police are investigating the death of a 17-year-old student at a private school in Seoul. There is no further information at this time.”",
+    "id": "ml_sjw_press"
+  },
+  "ml_sj_contractor": {
+    "device": "seokjin",
+    "to": "seokjin.kim.private@mailbox.example",
+    "toName": "Kim Seokjin",
+    "from": "support@daeil-security.example",
+    "fromName": "Daeil Security (contractor)",
+    "subj": "Re: footage request, Hanseong cam 04",
+    "t": "2025-03-06T17:20",
+    "att": [
+      "p:p_sj_cctv"
+    ],
+    "body": "Detective,\n\nAs requested, attached is the cam 04 clip from 15/02, 22:40–23:30. The system overwrites after 30 days, so this is the only remaining copy.\n\nThe roof camera recorded to the school’s backup server, which we don’t administer.\n\nDaeil Security",
+    "id": "ml_sj_contractor"
+  },
+  "ml_sj_chief1": {
+    "device": "seokjin",
+    "to": "oh.taesik@metro-police.example",
+    "toName": "Chief Supt. Oh Taesik",
+    "from": "seokjin.kim.private@mailbox.example",
+    "fromName": "Kim Seokjin",
+    "box": "sent",
+    "subj": "Request to reopen KSH-2025-0215",
+    "t": "2025-11-14T23:10",
+    "att": [
+      "p:p_sj_cctv"
+    ],
+    "body": "Sir,\n\nI’m asking you to reopen the Kim Sehyun case.\n\nI have footage of three students entering the building five minutes after him and leaving eight minutes before he fell. I have screenshots of a months-long harassment campaign. I have a denied transfer request. One of the three is Park Jimin.\n\nI know who his father is. That’s why I’m sending this to you personally.\n\nKim Seokjin",
+    "id": "ml_sj_chief1"
+  },
+  "ml_sj_chief2": {
+    "device": "seokjin",
+    "to": "seokjin.kim.private@mailbox.example",
+    "toName": "Kim Seokjin",
+    "from": "oh.taesik@metro-police.example",
+    "fromName": "Chief Supt. Oh Taesik",
+    "fromChar": "chief",
+    "subj": "Re: Request to reopen KSH-2025-0215",
+    "t": "2025-11-17T08:02",
+    "body": "The case is closed, Seokjin.\n\nThe mayor’s son can’t be investigated without concrete proof of a crime. Bullying isn’t murder.\n\nYou’re too close to this. I don’t know why and I don’t want to. Take some leave.\n\nOh",
+    "id": "ml_sj_chief2"
+  },
+  "ml_sjw_reports": {
+    "device": "seokjin_work",
+    "to": "kim.seokjin@metro-police.example",
+    "toName": "Kim Seokjin",
+    "from": "kim.namjoon@metro-police.example",
+    "fromName": "Kim Namjoon",
+    "fromChar": "namjoon",
+    "subj": "Final report — 2026-HS-0211",
+    "t": "2026-03-13T22:58",
+    "req": "ev:e_confront",
+    "att": [
+      "d:d_nj_official",
+      "d:d_nj_conf"
+    ],
+    "body": "Both drafts.\n\nOne of them goes to the Chief at nine tomorrow.",
+    "id": "ml_sjw_reports"
+  },
+  "ml_sjw_closed": {
+    "device": "seokjin_work",
+    "to": "kim.seokjin@metro-police.example",
+    "toName": "Kim Seokjin",
+    "from": "oh.taesik@metro-police.example",
+    "fromName": "Chief Supt. Oh Taesik",
+    "fromChar": "chief",
+    "subj": "Re: Final report — 2026-HS-0211",
+    "t": "2026-03-14T09:02",
+    "req": "ending:canon",
+    "body": "Received. Clean work, both of you.\n\nThe Mayor’s office has been informed. The case is closed as of today.\n\nTake a few days.\n\nOh",
+    "id": "ml_sjw_closed"
+  },
+  "ml_nj_leave": {
+    "device": "namjoon",
+    "to": "kim.namjoon@metro-police.example",
+    "toName": "Kim Namjoon",
+    "from": "personnel@metro-police.example",
+    "fromName": "Personnel · Major Crimes",
+    "subj": "Annual leave approved: 13–17 February 2025",
+    "t": "2025-02-10T11:05",
+    "body": "Det. Kim Namjoon,\n\nYour annual leave from **Thursday 13 February** to **Monday 17 February 2025** (family, Busan) has been approved.\n\nOpen files will be covered by Det. Park Insoo during your absence. Please countersign any closures on your return.\n\nPersonnel Office",
+    "id": "ml_nj_leave"
+  },
+  "ml_nj_chief1": {
+    "device": "namjoon",
+    "to": "kim.namjoon@metro-police.example",
+    "toName": "Kim Namjoon",
+    "from": "oh.taesik@metro-police.example",
+    "fromName": "Chief Supt. Oh Taesik",
+    "fromChar": "chief",
+    "subj": "2026-HS-0211 · deadline",
+    "t": "2026-03-02T08:10",
+    "body": "Namjoon,\n\nThe Mayor’s office calls me twice a day. I need the final report on my desk by **Friday 13 March**.\n\nKeep it tight. The family has been through enough.\n\nOh",
+    "id": "ml_nj_chief1"
+  },
+  "ml_nj_records": {
+    "device": "namjoon",
+    "to": "kim.namjoon@metro-police.example",
+    "toName": "Kim Namjoon",
+    "from": "records-noreply@metro-police.example",
+    "fromName": "Case Records System",
+    "subj": "Document removed from case 2026-HS-0211",
+    "t": "2026-03-13T23:19",
+    "req": "ending:canon",
+    "body": "The following document was deleted by **KIM NAMJOON** and will not be attached to the case record:\n\n- Final report — 2026-HS-0211 (confidential) · draft\n\nDeleted drafts can be restored by a records administrator for 30 days.",
+    "id": "ml_nj_records"
+  },
+  "ml_nj_chief2": {
+    "device": "namjoon",
+    "to": "kim.namjoon@metro-police.example",
+    "toName": "Kim Namjoon",
+    "from": "oh.taesik@metro-police.example",
+    "fromName": "Chief Supt. Oh Taesik",
+    "fromChar": "chief",
+    "subj": "Re: Final report — 2026-HS-0211",
+    "t": "2026-03-14T09:02",
+    "req": "ending:canon",
+    "body": "Received. Clean work, both of you.\n\nThe Mayor’s office has been informed. The case is closed as of today.\n\nTake a few days.\n\nOh",
+    "id": "ml_nj_chief2"
+  }
+}

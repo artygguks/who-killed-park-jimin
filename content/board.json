@@ -1,0 +1,381 @@
+{
+  "pin_jimin": {
+    "type": "pin",
+    "char": "jimin",
+    "x": 50,
+    "y": 46,
+    "id": "pin_jimin"
+  },
+  "pin_hoseok": {
+    "type": "pin",
+    "char": "hoseok",
+    "x": 18,
+    "y": 18,
+    "req": "phase:2",
+    "id": "pin_hoseok"
+  },
+  "pin_taehyung": {
+    "type": "pin",
+    "char": "taehyung",
+    "x": 82,
+    "y": 18,
+    "req": "phase:2",
+    "id": "pin_taehyung"
+  },
+  "pin_jungkook": {
+    "type": "pin",
+    "char": "jungkook",
+    "x": 84,
+    "y": 50,
+    "req": "phase:2",
+    "id": "pin_jungkook"
+  },
+  "pin_yoongi": {
+    "type": "pin",
+    "char": "yoongi",
+    "x": 16,
+    "y": 50,
+    "req": "phase:2",
+    "id": "pin_yoongi"
+  },
+  "pin_jaehyun": {
+    "type": "pin",
+    "char": "jaehyun",
+    "x": 68,
+    "y": 80,
+    "req": "read:c_center|phase:3",
+    "id": "pin_jaehyun"
+  },
+  "pin_mingyu": {
+    "type": "pin",
+    "char": "mingyu",
+    "x": 32,
+    "y": 80,
+    "req": "read:c_center|phase:3",
+    "id": "pin_mingyu"
+  },
+  "pin_sehyun": {
+    "type": "pin",
+    "char": "sehyun",
+    "x": 50,
+    "y": 12,
+    "req": "req:r_sehyun|read:c_jt|view:d_stmt_jk",
+    "id": "pin_sehyun"
+  },
+  "pin_seokjin": {
+    "type": "pin",
+    "char": "seokjin",
+    "x": 50,
+    "y": 88,
+    "req": "in:seokjin",
+    "id": "pin_seokjin"
+  },
+  "ln_library": {
+    "type": "link",
+    "a": "jimin",
+    "b": "hoseok",
+    "label": "Asked him to come to the library",
+    "accept": [
+      "m:c_jh:lib",
+      "m:c_jh:here",
+      "m:c_jh:sleep",
+      "m:c_jh:n36",
+      "m:c_sms_warmup:library",
+      "docs:d_iv_hoseok"
+    ],
+    "id": "ln_library"
+  },
+  "ln_caption": {
+    "type": "link",
+    "a": "jimin",
+    "b": "jungkook",
+    "label": "Wrote the caption under his photo",
+    "accept": [
+      "m:c_center:cap",
+      "docs:d_iv_jaehyun"
+    ],
+    "id": "ln_caption"
+  },
+  "ln_posted": {
+    "type": "link",
+    "a": "jaehyun",
+    "b": "jungkook",
+    "label": "Posted his photo on unfiltered",
+    "accept": [
+      "m:c_center:post",
+      "m:c_j_jaehyun_dm:n1",
+      "docs:d_iv_jaehyun"
+    ],
+    "id": "ln_posted"
+  },
+  "ln_shot": {
+    "type": "link",
+    "a": "mingyu",
+    "b": "jungkook",
+    "label": "Took the photo at lunch",
+    "accept": [
+      "m:c_center:n32",
+      "docs:d_iv_mingyu"
+    ],
+    "id": "ln_shot"
+  },
+  "ln_calc": {
+    "type": "link",
+    "a": "taehyung",
+    "b": "jungkook",
+    "label": "Calculus by message, 21:06–21:52",
+    "accept": [
+      "m:c_tk:calc1",
+      "m:c_tk:n17",
+      "m:c_tk:calc2",
+      "m:c_tk:n22",
+      "m:c_tk:minho",
+      "m:c_tk:calc3",
+      "m:c_tk:extra_end_call",
+      "docs:d_iv_taehyung"
+    ],
+    "id": "ln_calc"
+  },
+  "ln_takedown": {
+    "type": "link",
+    "a": "taehyung",
+    "b": "jaehyun",
+    "label": "Made him take the photo down",
+    "accept": [
+      "m:c_center:down",
+      "m:c_tk:tookdown",
+      "m:c_sms_contactsheet:take_down"
+    ],
+    "id": "ln_takedown"
+  },
+  "ln_supply": {
+    "type": "link",
+    "a": "jimin",
+    "b": "yoongi",
+    "label": "Supplied his parties",
+    "accept": [
+      "m:c_yoongi:favors",
+      "m:c_yoongi:n2",
+      "m:c_yoongi:n3",
+      "m:c_yoongi:lucky",
+      "m:c_yoongi:decisions",
+      "docs:d_stmt_yoongi",
+      "docs:d_iv_yoongi"
+    ],
+    "id": "ln_supply"
+  },
+  "ln_hospital": {
+    "type": "link",
+    "a": "taehyung",
+    "b": "yoongi",
+    "label": "Both knew about the girl in July 2024",
+    "accept": [
+      "m:c_ty:n1",
+      "m:c_ty:n2",
+      "m:c_ty:n3",
+      "docs:d_iv_yoongi"
+    ],
+    "id": "ln_hospital"
+  },
+  "ln_saw": {
+    "type": "link",
+    "a": "taehyung",
+    "b": "jimin",
+    "label": "Saw him go into the main building, 15 Feb 2025",
+    "accept": [
+      "m:c_jt:saw",
+      "m:c_jt:name",
+      "notes:n_tae_letter",
+      "docs:d_tae_conf"
+    ],
+    "id": "ln_saw"
+  },
+  "ln_mocked": {
+    "type": "link",
+    "a": "jimin",
+    "b": "sehyun",
+    "label": "Mocked him for a year",
+    "accept": [
+      "m:c_center:partytrick",
+      "m:c_center:n11",
+      "m:c_center:n14",
+      "posts:ch_j1",
+      "posts:ch_j2",
+      "posts:ch_j3",
+      "photos:p_hidden_sehyun",
+      "posts:po_u_2024",
+      "photos:p_s_unfilt_shot",
+      "photos:p_s_unfilt_shot2",
+      "notes:n_j_eco"
+    ],
+    "id": "ln_mocked"
+  },
+  "ln_2025": {
+    "type": "link",
+    "a": "mingyu",
+    "b": "sehyun",
+    "label": "Followed him into the main building",
+    "accept": [
+      "m:c_jt:saw",
+      "docs:d_cctv_2025",
+      "photos:p_hidden_list",
+      "m:c_center:roof1",
+      "m:c_center:roof2",
+      "m:c_center:insane",
+      "m:c_center:deletethat",
+      "docs:d_iv_mingyu"
+    ],
+    "id": "ln_2025"
+  },
+  "ln_brother": {
+    "type": "link",
+    "a": "seokjin",
+    "b": "sehyun",
+    "label": "“Hyung”",
+    "req": "in:seokjin",
+    "accept": [
+      "m:c_s_hyung:got1",
+      "m:c_s_hyung:gotin",
+      "m:c_s_hyung:mybrother",
+      "m:c_s_hyung:3days",
+      "m:c_s_hyung:promise",
+      "m:c_s_hyung:transfer",
+      "m:c_s_hyung:lasthyung",
+      "m:c_s_hyung:done",
+      "calls:k_sj_0212",
+      "calls:k_s_0212",
+      "audio:a_sj_vm_s",
+      "contacts:k_sj_s",
+      "mails:ml_sjw_hr",
+      "docs:d_registry"
+    ],
+    "id": "ln_brother"
+  },
+  "ln_thatnight": {
+    "type": "link",
+    "a": "seokjin",
+    "b": "jimin",
+    "label": "At Hanseong that night",
+    "req": "in:seokjin",
+    "accept": [
+      "m:c_jh:draft",
+      "docs:d_guard2",
+      "docs:d_parking",
+      "audio:a_sj_parking",
+      "notes:n_sj_s",
+      "photos:p_sj_lot"
+    ],
+    "id": "ln_thatnight"
+  },
+  "sl_1941": {
+    "type": "slot",
+    "t": "19:41",
+    "label": "A car enters the east visitor lot",
+    "req": "fullext",
+    "accept": [
+      "docs:d_parking",
+      "audio:a_sj_parking"
+    ],
+    "id": "sl_1941"
+  },
+  "sl_2047": {
+    "type": "slot",
+    "t": "20:47",
+    "label": "Jimin asks Hoseok to come by after nine",
+    "accept": [
+      "m:c_jh:lib"
+    ],
+    "id": "sl_2047"
+  },
+  "sl_2058a": {
+    "type": "slot",
+    "t": "20:58",
+    "label": "Jimin posts from the library",
+    "accept": [
+      "posts:po_j_lib",
+      "photos:p_lib"
+    ],
+    "id": "sl_2058a"
+  },
+  "sl_2058b": {
+    "type": "slot",
+    "t": "20:58",
+    "label": "Jungkook signs in at Building C",
+    "req": "phase:3",
+    "accept": [
+      "m:c_tk:curfew"
+    ],
+    "id": "sl_2058b"
+  },
+  "sl_2100": {
+    "type": "slot",
+    "t": "≈ 21:00",
+    "label": "A man with a badge walks a student in",
+    "req": "fullext",
+    "accept": [
+      "docs:d_guard2"
+    ],
+    "id": "sl_2100"
+  },
+  "sl_2106": {
+    "type": "slot",
+    "t": "21:06",
+    "label": "Taehyung starts helping Jungkook",
+    "req": "phase:3",
+    "accept": [
+      "m:c_tk:n14",
+      "m:c_tk:calc1"
+    ],
+    "id": "sl_2106"
+  },
+  "sl_2109": {
+    "type": "slot",
+    "t": "21:09",
+    "label": "Jimin starts a message he never sends",
+    "req": "fullext",
+    "accept": [
+      "m:c_jh:draft"
+    ],
+    "id": "sl_2109"
+  },
+  "sl_2112": {
+    "type": "slot",
+    "t": "21:12",
+    "label": "Hoseok arrives. Jimin is gone",
+    "accept": [
+      "m:c_jh:here",
+      "m:c_jh:n34"
+    ],
+    "id": "sl_2112"
+  },
+  "sl_2147": {
+    "type": "slot",
+    "t": "21:47",
+    "label": "The same car leaves",
+    "req": "fullext",
+    "accept": [
+      "docs:d_parking"
+    ],
+    "id": "sl_2147"
+  },
+  "sl_2152": {
+    "type": "slot",
+    "t": "21:52",
+    "label": "Taehyung says goodnight to Jungkook",
+    "req": "phase:3",
+    "accept": [
+      "m:c_tk:calc3",
+      "m:c_tk:n27"
+    ],
+    "id": "sl_2152"
+  },
+  "sl_2248": {
+    "type": "slot",
+    "t": "22:48",
+    "label": "Hoseok knocks on Jimin's door",
+    "accept": [
+      "m:c_jh:n36"
+    ],
+    "id": "sl_2248"
+  }
+}

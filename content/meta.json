@@ -1,0 +1,396 @@
+{
+  "main": {
+    "title": "No Signs of Foul Play",
+    "caseNo": "CASE 2026-HS-0211",
+    "caseTitle": "Park Jimin, 17 · Hanseong Academy",
+    "caseLine": "Found in the main courtyard at 05:20, Wednesday 11 February. Fall from height. Digital material under examination.",
+    "caseStart": "2026-02-11T14:14",
+    "startDevice": "seokjin_work",
+    "phases": [
+      "Status · unexplained death",
+      "Status · active investigation",
+      "Status · active investigation",
+      "Status · active investigation",
+      "Status · linked inquiry opened (2025)",
+      "Status · linked inquiry opened (2025)",
+      "Status · under review",
+      "Status · under review",
+      "Status · under review",
+      "Status · decision pending",
+      "Status · closed"
+    ],
+    "appNames": {
+      "glimpse": "Instagram",
+      "chirp": "X"
+    },
+    "threads": [
+      {
+        "id": "seokjin",
+        "label": "Det. Kim Seokjin",
+        "role": "Lead investigator",
+        "intro": "Secure investigation channel · Det. Kim Seokjin (lead). Messages here are part of the case record."
+      },
+      {
+        "id": "namjoon",
+        "label": "Det. Kim Namjoon",
+        "role": "Investigator",
+        "intro": "Secure investigation channel · Det. Kim Namjoon. Ask here when you’re stuck.",
+        "hints": true
+      }
+    ],
+    "brief": [
+      {
+        "from": "narrator",
+        "x": "Wednesday 11 February 2026, 2:14 p.m."
+      },
+      {
+        "from": "narrator",
+        "x": "This is Detective Kim Seokjin’s phone. He is the lead investigator on the death of Park Jimin, seventeen, found this morning in the courtyard of Hanseong Academy."
+      },
+      {
+        "from": "narrator",
+        "x": "For the next month, everything that reaches this phone reaches you. So does every phone he is given access to."
+      },
+      {
+        "from": "narrator",
+        "x": "You can read anything. Now and then, you’ll choose what he says. Save what matters, and work out what happened to Park Jimin."
+      }
+    ],
+    "briefTitle": "Det. Kim Seokjin’s iPhone",
+    "briefCta": "Pick up the phone",
+    "warnIntro": "This is an interactive mystery about the death of a teenager at an elite school. It deals seriously with:",
+    "warnings": [
+      "Murder, and a death presented as suicide",
+      "References to suicide (nothing is shown or described in detail)",
+      "Bullying, psychological abuse and manipulation",
+      "Grief, guilt, trauma and complicity",
+      "Drug use at parties, including an overdose",
+      "Institutional corruption"
+    ],
+    "fictionNote": "This is a fictional adaptation of No Signs of Foul Play (Or, Why Park Jimin Had to Die). The case, characters, accounts and posts belong to this story. The photographs and archival voice clips are credited in Settings.",
+    "supportNote": "If any of this touches something in your own life, please reach out to someone you trust or to a local helpline. Your progress saves automatically in this browser.",
+    "credits": "Adapted from No Signs of Foul Play (Or, Why Park Jimin Had to Die). The case takes place in a fictional Seoul. All social accounts and messages belong to the fictional case. The AO3 bookshelf includes original BTS fanfiction and a link to the author’s profile.",
+    "spoilerWords": [
+      "half-brother",
+      "half brother",
+      "Choi Sehyun",
+      "same mother"
+    ],
+    "searchKeywords": [
+      "sehyun",
+      "kim sehyun",
+      "hanseong",
+      "scholarship",
+      "bamboo forest",
+      "unfiltered"
+    ],
+    "id": "main",
+    "appIcons": {
+      "messages": "media/icon-messages.webp",
+      "phone": "media/icon-phone.webp",
+      "photos": "media/icon-photos.webp",
+      "calendar": "media/icon-calendar.webp",
+      "notes": "media/icon-notes.webp",
+      "mail": "media/icon-mail.webp",
+      "files": "media/icon-files.webp",
+      "safari": "media/icon-safari.webp",
+      "settings": "media/icon-settings.webp",
+      "voicememos": "media/icon-voicememos.webp",
+      "contacts": "media/icon-contacts.webp",
+      "glimpse": "media/icon-instagram.webp",
+      "chirp": "media/icon-x.webp"
+    },
+    "mediaCredits": [
+      {
+        "asset": "basket",
+        "title": "Details of basketball hoop.jpg",
+        "artist": "dejankrsmanovic",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Details_of_basketball_hoop.jpg"
+      },
+      {
+        "asset": "beach",
+        "title": "Hamdeok Beach May 2026 04.jpg",
+        "artist": "Grapesurgeon",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Hamdeok_Beach_May_2026_04.jpg"
+      },
+      {
+        "asset": "books",
+        "title": "Korean school books.jpg",
+        "artist": "kallerna",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Korean_school_books.jpg"
+      },
+      {
+        "asset": "coffee",
+        "title": "Iced americano.jpg",
+        "artist": "Debbie Tingzon",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Iced_americano.jpg"
+      },
+      {
+        "asset": "film",
+        "title": "Undeveloped 35 mm film.jpg",
+        "artist": "Unknown author Unknown author",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Undeveloped_35_mm_film.jpg"
+      },
+      {
+        "asset": "flowers",
+        "title": "White Chrysanthemum Flower.jpg",
+        "artist": "VinetVas17",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:White_Chrysanthemum_Flower.jpg"
+      },
+      {
+        "asset": "gimbap",
+        "title": "Gimbap (pixabay).jpg",
+        "artist": "changupn",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Gimbap_(pixabay).jpg"
+      },
+      {
+        "asset": "hoseok",
+        "title": "J-Hope at an fansign on July 14, 2013.jpg",
+        "artist": "BulletProof7BTS",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:J-Hope_at_an_fansign_on_July_14,_2013.jpg"
+      },
+      {
+        "asset": "hotteok",
+        "title": "Hotteok.jpg",
+        "artist": "Korea.net / Korean Culture and Information Service",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Hotteok.jpg"
+      },
+      {
+        "asset": "ice",
+        "title": "Patbingsu.jpg",
+        "artist": "국립국어원",
+        "license": "CC BY-SA 2.0 kr",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/kr/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Patbingsu.jpg"
+      },
+      {
+        "asset": "icon-calendar",
+        "title": "Calendar",
+        "artist": "Apple",
+        "license": "Official app artwork",
+        "source": "https://apps.apple.com/us/app/calendar/id1108185179"
+      },
+      {
+        "asset": "icon-contacts",
+        "title": "Contacts",
+        "artist": "Apple",
+        "license": "Official app artwork",
+        "source": "https://apps.apple.com/us/app/contacts/id1069512615"
+      },
+      {
+        "asset": "icon-files",
+        "title": "Files",
+        "artist": "Apple",
+        "license": "Official app artwork",
+        "source": "https://apps.apple.com/us/app/files/id1232058109"
+      },
+      {
+        "asset": "icon-instagram",
+        "title": "Instagram",
+        "artist": "Instagram, Inc.",
+        "license": "Official app artwork",
+        "source": "https://apps.apple.com/us/app/instagram/id389801252"
+      },
+      {
+        "asset": "icon-mail",
+        "title": "Mail",
+        "artist": "Apple",
+        "license": "Official app artwork",
+        "source": "https://apps.apple.com/us/app/mail/id1108187098"
+      },
+      {
+        "asset": "icon-messages",
+        "title": "Messages",
+        "artist": "Apple",
+        "license": "Official app artwork",
+        "source": "https://apps.apple.com/us/app/messages/id1146560473"
+      },
+      {
+        "asset": "icon-notes",
+        "title": "Notes",
+        "artist": "Apple",
+        "license": "Official app artwork",
+        "source": "https://apps.apple.com/us/app/notes/id1110145109"
+      },
+      {
+        "asset": "icon-phone",
+        "title": "Phone",
+        "artist": "Apple",
+        "license": "Official app artwork",
+        "source": "https://apps.apple.com/us/app/phone/id1146562108"
+      },
+      {
+        "asset": "icon-photos",
+        "title": "Photos",
+        "artist": "Apple",
+        "license": "Official app artwork",
+        "source": "https://apps.apple.com/us/app/photos/id1584215428"
+      },
+      {
+        "asset": "icon-safari",
+        "title": "Safari",
+        "artist": "Apple",
+        "license": "Official app artwork",
+        "source": "https://apps.apple.com/us/app/safari/id1146562112"
+      },
+      {
+        "asset": "icon-voicememos",
+        "title": "Voice Memos",
+        "artist": "Apple",
+        "license": "Official app artwork",
+        "source": "https://apps.apple.com/us/app/voice-memos/id1069512134"
+      },
+      {
+        "asset": "icon-x",
+        "title": "X",
+        "artist": "X Corp.",
+        "license": "Official app artwork",
+        "source": "https://apps.apple.com/us/app/x/id333903271"
+      },
+      {
+        "asset": "jimin-busan",
+        "title": "Park Ji-min at an fansign in Busan on July 27, 2013.jpg",
+        "artist": "BulletProof7BTS",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Park_Ji-min_at_an_fansign_in_Busan_on_July_27,_2013.jpg"
+      },
+      {
+        "asset": "jimin",
+        "title": "Park Ji-min at an fansign on July 14, 2013.jpg",
+        "artist": "BulletProof7BTS",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Park_Ji-min_at_an_fansign_on_July_14,_2013.jpg"
+      },
+      {
+        "asset": "jungkook",
+        "title": "Jeon Jung-kook at an fansign on July 28, 2013.jpg",
+        "artist": "BulletProof7BTS",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Jeon_Jung-kook_at_an_fansign_on_July_28,_2013.jpg"
+      },
+      {
+        "asset": "lunch",
+        "title": "A South Korean school lunch.jpg",
+        "artist": "570cjk",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:A_South_Korean_school_lunch.jpg"
+      },
+      {
+        "asset": "milk",
+        "title": "Bananamilk.jpg",
+        "artist": "Jocelyndurrey",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Bananamilk.jpg"
+      },
+      {
+        "asset": "ricecakes",
+        "title": "Korean snack-Tteokbokki-02.jpg",
+        "artist": "john wilbanks",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Korean_snack-Tteokbokki-02.jpg"
+      },
+      {
+        "asset": "river",
+        "title": "Han River, Seoul.jpg",
+        "artist": "Brit in Seoul",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Han_River,_Seoul.jpg"
+      },
+      {
+        "asset": "rosin",
+        "title": "Violin rosin.jpg",
+        "artist": "Kaensu",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Violin_rosin.jpg"
+      },
+      {
+        "asset": "shelves",
+        "title": "Library and books Korean.jpg",
+        "artist": "Hankook12",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "source": "https://commons.wikimedia.org/wiki/File:Library_and_books_Korean.jpg"
+      },
+      {
+        "asset": "snow",
+        "title": "Winter snow in Seoul, South Korea.png",
+        "artist": "KennethHan",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Winter_snow_in_Seoul,_South_Korea.png"
+      },
+      {
+        "asset": "stream",
+        "title": "Cheonggyecheon stream at sunrise with trees in Seoul.jpg",
+        "artist": "Basile Morin",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Cheonggyecheon_stream_at_sunrise_with_trees_in_Seoul.jpg"
+      },
+      {
+        "asset": "taehyung",
+        "title": "Kim Tae-hyung at an fansign on July 14, 2013.jpg",
+        "artist": "BulletProof7BTS",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Kim_Tae-hyung_at_an_fansign_on_July_14,_2013.jpg"
+      },
+      {
+        "asset": "train",
+        "title": "Seoul Metro Line 2 train arriving at Guro Digital Complex (2-14 new).jpg",
+        "artist": "Mtattrain",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "source": "https://commons.wikimedia.org/wiki/File:Seoul_Metro_Line_2_train_arriving_at_Guro_Digital_Complex_(2-14_new).jpg"
+      },
+      {
+        "asset": "violin",
+        "title": "Classicviolin.jpg",
+        "artist": "Sarahginny",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "source": "https://commons.wikimedia.org/wiki/File:Classicviolin.jpg"
+      },
+      {
+        "asset": "icon-settings",
+        "title": "Settings icon",
+        "artist": "Apple",
+        "license": "Official iPhone User Guide artwork, cropped",
+        "source": "https://support.apple.com/en-us/guide/iphone/iph079e1fe9d/ios"
+      },
+      {
+        "asset": "portraits",
+        "title": "BTS at the White House · 31 May 2022",
+        "artist": "White House Communications Agency",
+        "license": "Public domain. Three contact portraits cropped from the recording.",
+        "source": "https://www.dvidshub.net/video/845691/press-briefing-press-secretary-karine-jean-pierre-featuring-bts"
+      }
+    ]
+  }
+}

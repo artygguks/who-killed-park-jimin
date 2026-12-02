@@ -1,0 +1,252 @@
+{
+  "dl_final": {
+    "order": 1,
+    "thread": "namjoon",
+    "req": "askwhich",
+    "opts": [
+      {
+        "label": "Say nothing",
+        "silent": true,
+        "canon": true,
+        "then": [
+          {
+            "d": 9,
+            "clock": "2026-03-13T23:58"
+          },
+          {
+            "d": 1,
+            "msg": "namjoon",
+            "x": "Okay."
+          },
+          {
+            "d": 3,
+            "ending": "canon"
+          },
+          {
+            "d": 2,
+            "flag": "epi1"
+          }
+        ]
+      },
+      {
+        "label": "The true one.",
+        "alt": true,
+        "then": [
+          {
+            "d": 5,
+            "msg": "namjoon",
+            "x": "You mean that."
+          },
+          {
+            "d": 4,
+            "me": "namjoon",
+            "x": "I’ll be at my desk at nine. I’d rather it was you than anyone else."
+          },
+          {
+            "d": 4,
+            "me": "namjoon",
+            "x": "Tell my mother before the press does."
+          },
+          {
+            "d": 6,
+            "msg": "namjoon",
+            "x": "Okay."
+          },
+          {
+            "d": 2,
+            "ending": "alt"
+          },
+          {
+            "d": 2,
+            "clock": "2026-03-14T09:40"
+          },
+          {
+            "d": 2,
+            "flag": "epiA1"
+          }
+        ]
+      }
+    ],
+    "id": "dl_final",
+    "head": "This time, his answer decides the case."
+  },
+  "dl_start": {
+    "order": 0,
+    "thread": "namjoon",
+    "req": "ask_start",
+    "head": "Choose what he says",
+    "opts": [
+      {
+        "label": "On it.",
+        "canon": true,
+        "alt": true,
+        "then": [
+          {
+            "d": 3,
+            "msg": "namjoon",
+            "x": "Thanks. Messages first. Then whatever he posted."
+          }
+        ]
+      },
+      {
+        "label": "Already on it. The library, I'd guess. He studied there most nights.",
+        "flag": "nj_doubt1",
+        "then": [
+          {
+            "d": 4,
+            "msg": "namjoon",
+            "x": "You know his habits already?"
+          },
+          {
+            "d": 4,
+            "me": "namjoon",
+            "x": "It’s in his calendar."
+          },
+          {
+            "d": 3,
+            "msg": "namjoon",
+            "x": "Right. Of course."
+          }
+        ]
+      },
+      {
+        "label": "How's his mother?",
+        "then": [
+          {
+            "d": 4,
+            "msg": "namjoon",
+            "x": "Not good. She kept asking if he suffered. I didn’t know what to tell her."
+          }
+        ]
+      }
+    ],
+    "id": "dl_start"
+  },
+  "dl_leads": {
+    "order": 1,
+    "thread": "namjoon",
+    "req": "ask_leads",
+    "head": "Choose what he says",
+    "opts": [
+      {
+        "label": "Start with the photo.",
+        "canon": true,
+        "alt": true,
+        "then": [
+          {
+            "d": 3,
+            "msg": "namjoon",
+            "x": "Agreed. Jungkook was shaking when he talked about it."
+          },
+          {
+            "d": 4,
+            "msg": "namjoon",
+            "x": "If you want to question any of them again, the follow-up room is yours. It’s in the Evidence app under Interviews."
+          }
+        ]
+      },
+      {
+        "label": "Start with Yoongi. Follow the money.",
+        "then": [
+          {
+            "d": 3,
+            "msg": "namjoon",
+            "x": "Fine. But the photo bothers me more."
+          },
+          {
+            "d": 4,
+            "msg": "namjoon",
+            "x": "If you want to question any of them again, the follow-up room is yours. It’s in the Evidence app under Interviews."
+          }
+        ]
+      }
+    ],
+    "id": "dl_leads"
+  },
+  "dl_sehyun": {
+    "order": 2,
+    "thread": "namjoon",
+    "req": "ask_sehyun",
+    "head": "Choose what he says",
+    "opts": [
+      {
+        "label": "No. Park had it. Three days, then he closed it.",
+        "canon": true,
+        "alt": true,
+        "then": [
+          {
+            "d": 4,
+            "msg": "namjoon",
+            "x": "Three days for a dead kid. I’d remember that too."
+          }
+        ]
+      },
+      {
+        "label": "Everyone at the station remembers that one.",
+        "then": [
+          {
+            "d": 4,
+            "msg": "namjoon",
+            "x": "I don’t. I was in Busan that month."
+          }
+        ]
+      },
+      {
+        "label": "Say nothing",
+        "silent": true,
+        "flag": "nj_doubt2",
+        "then": [
+          {
+            "d": 6,
+            "msg": "namjoon",
+            "x": "Okay."
+          }
+        ]
+      }
+    ],
+    "id": "dl_sehyun"
+  },
+  "dl_photos": {
+    "order": 3,
+    "thread": "namjoon",
+    "req": "ask_photos",
+    "head": "Choose what he says",
+    "opts": [
+      {
+        "label": "The unit camera was late. I didn't want to lose the light.",
+        "canon": true,
+        "alt": true,
+        "then": [
+          {
+            "d": 4,
+            "msg": "namjoon",
+            "x": "That’s what I told the Chief."
+          }
+        ]
+      },
+      {
+        "label": "Habit. I always do.",
+        "flag": "nj_doubt3",
+        "then": [
+          {
+            "d": 5,
+            "msg": "namjoon",
+            "x": "You never have before."
+          }
+        ]
+      },
+      {
+        "label": "Say nothing",
+        "silent": true,
+        "then": [
+          {
+            "d": 6,
+            "msg": "namjoon",
+            "x": "Okay. Goodnight, Seokjin."
+          }
+        ]
+      }
+    ],
+    "id": "dl_photos"
+  }
+}

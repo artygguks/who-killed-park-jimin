@@ -1,0 +1,7 @@
+# Built by `node build.js --studio` (and in CI). The source of truth is content/ and src/.
+/index.html
+/studio.html
+/test/story.plain.json
+/_site/
+/writer-preview/
+node_modules/

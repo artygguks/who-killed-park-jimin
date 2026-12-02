@@ -1,0 +1,287 @@
+{
+  "main": {
+    "req": "req:r_night",
+    "title": "Reconstruct the case",
+    "cta": "Reconstruct the case",
+    "intro": "Say what happened and back every point with what you saved. Only what holds up counts.",
+    "steps": [
+      {
+        "id": "who",
+        "type": "text",
+        "q": "Who is responsible for Park Jimin’s death?",
+        "help": "Type a full name.",
+        "ph": "Full name",
+        "answers": [
+          "kim seokjin",
+          "seokjin",
+          "detective kim seokjin",
+          "det kim seokjin",
+          "kim seok jin",
+          "seok jin",
+          "jin",
+          "kim jin"
+        ],
+        "right": "That’s who the evidence points to.",
+        "wrongDefault": "Nothing you’ve saved places that person at Hanseong on the night of the 10th.",
+        "wrong": [
+          {
+            "m": [
+              "taehyung",
+              "tae"
+            ],
+            "x": "Taehyung was in Hall B messaging Jungkook from 21:06 to 21:52, and his keycard never left the building. Hostility isn’t presence."
+          },
+          {
+            "m": [
+              "jungkook"
+            ],
+            "x": "Jungkook signed in at Building C at 20:58 and was doing calculus with Taehyung until nearly ten."
+          },
+          {
+            "m": [
+              "hoseok"
+            ],
+            "x": "Hoseok was at the library just after nine, then knocking on Jimin’s door. Everything he did that night is in his own messages."
+          },
+          {
+            "m": [
+              "yoongi"
+            ],
+            "x": "Yoongi was at a company dinner in Gangnam with forty witnesses."
+          },
+          {
+            "m": [
+              "kang",
+              "principal"
+            ],
+            "x": "Kang protected the school’s reputation. Nothing places him on campus that night."
+          },
+          {
+            "m": [
+              "namjoon"
+            ],
+            "x": "Namjoon is the one pulling every record. Nothing places him at Hanseong on the tenth."
+          },
+          {
+            "m": [
+              "mingyu",
+              "jaehyun"
+            ],
+            "x": "They were in the building with Sehyun in 2025. Nothing places either of them there in 2026."
+          },
+          {
+            "m": [
+              "suicide",
+              "nobody",
+              "no one",
+              "himself",
+              "park jimin"
+            ],
+            "x": "The evidence says someone was with him on that roof. Name them."
+          }
+        ]
+      },
+      {
+        "id": "link",
+        "type": "choice",
+        "q": "How are the two deaths connected?",
+        "opts": [
+          "They aren’t. Two students, one dangerous roof.",
+          "Jimin was in the building minutes before Sehyun died, and Sehyun’s older half-brother was the detective investigating Jimin’s death.",
+          "Jimin pushed Sehyun, and Taehyung avenged him.",
+          "The school covered up both deaths to protect its reputation, and that is all."
+        ],
+        "correct": 1,
+        "why": {
+          "0": "The footage and the registry say otherwise.",
+          "2": "Nothing shows Jimin physically pushed Sehyun, and Taehyung never left Hall B.",
+          "3": "The school did cover things up. That explains the silence, not the second fall."
+        },
+        "right": "Yes."
+      },
+      {
+        "id": "motive",
+        "type": "choice",
+        "q": "Why?",
+        "opts": [
+          "Money and leverage over the mayor’s family.",
+          "Revenge for his brother, after the system refused to act on the evidence he had gathered.",
+          "To protect his own career from an old mistake.",
+          "Jimin was about to expose him."
+        ],
+        "correct": 1,
+        "why": {
+          "0": "Nothing points to money.",
+          "2": "His career was the thing he risked, not the thing he protected.",
+          "3": "Jimin didn’t know who he was until the roof."
+        },
+        "right": "Yes."
+      },
+      {
+        "id": "ev_rel",
+        "type": "evidence",
+        "q": "Evidence of the relationship",
+        "help": "Something that shows who Sehyun was to him.",
+        "any": [
+          "docs:d_registry",
+          "calls:k_sj_0212",
+          "calls:k_s_0212",
+          "calls:k_sj_0215",
+          "m:c_s_hyung:gotin",
+          "m:c_s_hyung:got1",
+          "m:c_s_hyung:3days",
+          "m:c_s_hyung:promise",
+          "m:c_s_hyung:mybrother",
+          "m:c_s_hyung:lasthyung",
+          "m:c_s_hyung:transfer",
+          "audio:a_sj_vm_s",
+          "contacts:k_sj_s",
+          "photos:p_sj_s1",
+          "cal:ev_sj_visit",
+          "m:c_sj_mom:iknow"
+        ],
+        "weak": "None of these shows how the two of them were related.",
+        "right": "Established."
+      },
+      {
+        "id": "ev_opp",
+        "type": "evidence",
+        "q": "Evidence he was there that night",
+        "help": "Something that puts him at Hanseong on 10 February.",
+        "any": [
+          "docs:d_parking",
+          "docs:d_guard2",
+          "audio:a_sj_parking",
+          "m:c_jh:draft"
+        ],
+        "weak": "That doesn’t place him at Hanseong on the night of the tenth.",
+        "right": "Placed at the scene."
+      },
+      {
+        "id": "ev_mot",
+        "type": "evidence",
+        "q": "Evidence of motive",
+        "help": "Something that shows what Jimin did to Sehyun, or what the system refused to do about it.",
+        "any": [
+          "docs:d_cctv_2025",
+          "photos:p_cctv2",
+          "notes:n_sj_s",
+          "mails:ml_sj_chief2",
+          "mails:ml_sj_chief1",
+          "m:c_s_hyung:3days",
+          "m:c_s_hyung:promise",
+          "docs:d_tae_conf",
+          "photos:p_s_unfilt_shot",
+          "photos:p_hidden_sehyun",
+          "mails:ml_s_denial"
+        ],
+        "weak": "That doesn’t show why he would do it.",
+        "right": "Motive shown."
+      },
+      {
+        "id": "ev_after",
+        "type": "evidence",
+        "q": "Evidence of what he did afterwards",
+        "help": "How the scene or the record was shaped, or what he did once it was over.",
+        "any": [
+          "m:c_s_hyung:done",
+          "docs:d_autopsy",
+          "docs:d_summary_sj",
+          "docs:d_guard1",
+          "docs:d_guard2",
+          "m:c_sj_mom:justacase"
+        ],
+        "weak": "That doesn’t show anything he did after the fall.",
+        "right": "Shown."
+      },
+      {
+        "id": "cls",
+        "type": "classify",
+        "q": "Separate what is established from what is not",
+        "help": "For each statement, choose how far the evidence actually goes.",
+        "opts": [
+          "Established",
+          "Inference",
+          "Speculation",
+          "Unsupported"
+        ],
+        "items": [
+          {
+            "x": "Park Jimin entered the Main Building five minutes after Kim Sehyun on the night Sehyun died.",
+            "a": "Established"
+          },
+          {
+            "x": "Kim Seokjin and Kim Sehyun were half-brothers.",
+            "a": "Established"
+          },
+          {
+            "x": "Kim Seokjin’s car was at Hanseong from 19:41 to 21:47 on 10 February.",
+            "a": "Established"
+          },
+          {
+            "x": "Kim Seokjin pushed Park Jimin from the roof.",
+            "a": "Inference"
+          },
+          {
+            "x": "On the roof in 2025, Jimin told Sehyun to jump.",
+            "a": "Speculation"
+          },
+          {
+            "x": "Taehyung killed Jimin to avenge Sehyun.",
+            "a": "Unsupported"
+          },
+          {
+            "x": "Drugs from Yoongi caused Jimin’s fall.",
+            "a": "Unsupported"
+          }
+        ],
+        "right": "Every statement is where the evidence puts it."
+      }
+    ],
+    "success": [
+      {
+        "d": 6,
+        "clock": "2026-03-04T02:51"
+      },
+      {
+        "d": 1,
+        "msg": "namjoon",
+        "x": "Are you awake?"
+      },
+      {
+        "d": 6,
+        "msg": "namjoon",
+        "x": "I’m outside your door."
+      },
+      {
+        "d": 6,
+        "msg": "namjoon",
+        "x": "Open it, Seokjin."
+      },
+      {
+        "d": 16,
+        "clock": "2026-03-04T03:58"
+      },
+      {
+        "d": 1,
+        "msg": "namjoon",
+        "x": "I need time."
+      },
+      {
+        "d": 6,
+        "me": "namjoon",
+        "id": "t_notgoing",
+        "x": "Take all the time you need. I’m not going anywhere."
+      },
+      {
+        "d": 3,
+        "clock": "2026-03-04T04:20"
+      },
+      {
+        "d": 3,
+        "flag": "confronted"
+      }
+    ],
+    "id": "main"
+  }
+}

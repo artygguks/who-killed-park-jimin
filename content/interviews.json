@@ -1,0 +1,654 @@
+{
+  "iv_hoseok": {
+    "order": 1,
+    "who": "hoseok",
+    "title": "Follow-up · Jung Hoseok",
+    "sub": "Interview room 2",
+    "req": "req:r_last",
+    "doc": "d_iv_hoseok",
+    "intro": [
+      {
+        "w": "sys",
+        "x": "Jung Hoseok has agreed to talk again. Det. Kim Seokjin leads. You choose his questions."
+      },
+      {
+        "w": "hoseok",
+        "x": "I already told the other detective everything."
+      }
+    ],
+    "steps": [
+      {
+        "type": "ask",
+        "min": 1,
+        "qs": [
+          {
+            "q": "Walk me through Tuesday night again.",
+            "a": [
+              {
+                "w": "hoseok",
+                "x": "He texted me at quarter to nine. Library till nine, come by after."
+              },
+              {
+                "w": "hoseok",
+                "x": "I got there at twelve past. His chair was empty. I texted him, I waited, then I went to his room. Quarter to eleven I was knocking on his door. Then I went to bed."
+              }
+            ]
+          },
+          {
+            "q": "Who else knew where he'd be?",
+            "a": [
+              {
+                "w": "hoseok",
+                "x": "Everyone? He posted from the library right before nine. And Seoyoung was supposed to pick up a folder from him."
+              }
+            ]
+          },
+          {
+            "q": "How did you two become friends?",
+            "a": [
+              {
+                "w": "hoseok",
+                "x": "We were twelve. Some boys had me against a wall and he made them stop. Then he sat with me at lunch. Every day after that."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "press",
+        "id": "kind",
+        "claim": [
+          {
+            "w": "me",
+            "x": "What was he like to you?"
+          },
+          {
+            "w": "hoseok",
+            "x": "He was perfect. He never treated me badly. Not once."
+          }
+        ],
+        "accept": [
+          "m:c_center:bitmuch",
+          "m:c_center:n42",
+          "m:c_center:n43",
+          "m:c_jh:n13",
+          "m:c_jh:n17",
+          "m:c_jh:n23",
+          "m:c_jh:n24",
+          "notes:n_h_night",
+          "notes:n_h_memorial",
+          "notes:n_j_eco"
+        ],
+        "ok": [
+          {
+            "w": "hoseok",
+            "x": "…"
+          },
+          {
+            "w": "hoseok",
+            "x": "He'd say things in front of everyone. Little things. Then he'd text me sorry after, like nothing happened."
+          },
+          {
+            "w": "hoseok",
+            "x": "And I'd say it was fine. I always said it was fine."
+          }
+        ],
+        "press": [
+          {
+            "w": "me",
+            "x": "Not once?"
+          },
+          {
+            "w": "hoseok",
+            "x": "Not once. You didn't know him."
+          }
+        ],
+        "bad": "Hoseok looks at it and shakes his head. “That's not about me.”",
+        "skip": [
+          {
+            "w": "hoseok",
+            "x": "Can I go now?"
+          }
+        ],
+        "help": [
+          "Look for a moment where Jimin shut Hoseok down in front of the others.",
+          "Jimin's phone, Messages, “center table”, 27 January: Hoseok says the photo was “a bit much”. Save Jimin's answer."
+        ]
+      }
+    ],
+    "outro": [
+      {
+        "w": "hoseok",
+        "x": "If you find out what happened, will you tell me? Before it's on the news?"
+      }
+    ],
+    "id": "iv_hoseok"
+  },
+  "iv_jaehyun": {
+    "order": 2,
+    "who": "jaehyun",
+    "title": "Follow-up · Lee Jaehyun",
+    "sub": "Interview room 2 · father present",
+    "req": "phase:2",
+    "doc": "d_iv_jaehyun",
+    "intro": [
+      {
+        "w": "sys",
+        "x": "Lee Jaehyun came in with his father, who sits in the corner checking his phone."
+      },
+      {
+        "w": "jaehyun",
+        "x": "Is this about the picture? It was up for like twenty minutes."
+      }
+    ],
+    "steps": [
+      {
+        "type": "ask",
+        "min": 1,
+        "qs": [
+          {
+            "q": "Tell me about hanseong.unfiltered.",
+            "a": [
+              {
+                "w": "jaehyun",
+                "x": "It's a gossip account. Everyone follows it. Teachers follow it."
+              },
+              {
+                "w": "jaehyun",
+                "x": "Doesn't mean I run it."
+              }
+            ]
+          },
+          {
+            "q": "Where were you on Tuesday night?",
+            "a": [
+              {
+                "w": "jaehyun",
+                "x": "My room. Gaming till like two. Ask anyone on my floor, I was loud."
+              }
+            ]
+          },
+          {
+            "q": "How did you hear about Jimin?",
+            "a": [
+              {
+                "w": "jaehyun",
+                "x": "The group chat. Mingyu just kept typing his name."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "press",
+        "id": "posted",
+        "claim": [
+          {
+            "w": "me",
+            "x": "Who posted the photo of Jeon Jungkook?"
+          },
+          {
+            "w": "jaehyun",
+            "x": "Not me. I saw it like everyone else."
+          }
+        ],
+        "accept": [
+          "m:c_center:post",
+          "m:c_center:n38",
+          "m:c_center:down",
+          "m:c_j_jaehyun_dm:n1",
+          "m:c_j_jaehyun_dm:n3"
+        ],
+        "ok": [
+          {
+            "w": "jaehyun",
+            "x": "…Okay. I posted it. Mingyu sent it to the chat and I put it up."
+          },
+          {
+            "w": "jaehyun",
+            "x": "It's a joke account. That's the whole point of it."
+          }
+        ],
+        "press": [
+          {
+            "w": "me",
+            "x": "You're sure?"
+          },
+          {
+            "w": "jaehyun",
+            "x": "You can't prove anything. It's anonymous."
+          }
+        ],
+        "bad": "“That's not even me,” he says, and leans back.",
+        "skip": [
+          {
+            "w": "jaehyun",
+            "x": "Are we done?"
+          }
+        ],
+        "help": [
+          "Find the moment the photo went up, in the chat where Jimin's friends talk.",
+          "Jimin's phone, Messages, “center table”, 27 January at 12:34: “putting it on unfiltered lol. caption?” Save it."
+        ]
+      },
+      {
+        "type": "press",
+        "id": "caption",
+        "claim": [
+          {
+            "w": "me",
+            "x": "And the caption?"
+          },
+          {
+            "w": "jaehyun",
+            "x": "Mine. Obviously. I write all of them."
+          }
+        ],
+        "accept": [
+          "m:c_center:cap"
+        ],
+        "ok": [
+          {
+            "w": "jaehyun",
+            "x": "Fine. Jimin wrote it. I copied it word for word."
+          },
+          {
+            "w": "jaehyun",
+            "x": "He always wrote the good ones. He just never wanted his name on them."
+          }
+        ],
+        "press": [
+          {
+            "w": "me",
+            "x": "Every word?"
+          },
+          {
+            "w": "jaehyun",
+            "x": "What, you think someone dictated it to me?"
+          }
+        ],
+        "bad": "He reads it and shrugs. “So?”",
+        "skip": [
+          {
+            "w": "jaehyun",
+            "x": "Can we go? My dad has a meeting."
+          }
+        ],
+        "help": [
+          "Someone suggested those exact words a minute after Jaehyun asked for a caption.",
+          "Same chat, 12:35: Jimin's message is the caption word for word. Save it."
+        ]
+      }
+    ],
+    "outro": [
+      {
+        "w": "jaehyun",
+        "x": "Are we done? My dad has a meeting."
+      }
+    ],
+    "id": "iv_jaehyun"
+  },
+  "iv_yoongi": {
+    "order": 3,
+    "who": "yoongi",
+    "title": "Follow-up · Min Yoongi",
+    "sub": "Interview room 1",
+    "req": "phase:2",
+    "doc": "d_iv_yoongi",
+    "intro": [
+      {
+        "w": "sys",
+        "x": "Min Yoongi came back on his own. No lawyer. He says he doesn't need one."
+      },
+      {
+        "w": "yoongi",
+        "x": "Again? I already gave you my whole Tuesday."
+      }
+    ],
+    "steps": [
+      {
+        "type": "ask",
+        "min": 1,
+        "qs": [
+          {
+            "q": "How did you know Jimin?",
+            "a": [
+              {
+                "w": "yoongi",
+                "x": "Same school, two years apart. Then he found out what I could get."
+              }
+            ]
+          },
+          {
+            "q": "When did you last see him?",
+            "a": [
+              {
+                "w": "yoongi",
+                "x": "Saturday. The seventh. He wanted stuff for a party on the twentieth. I told him I was out."
+              }
+            ]
+          },
+          {
+            "q": "Why tell Hoseok someone killed him?",
+            "a": [
+              {
+                "w": "yoongi",
+                "x": "Because Hoseok was going to spend his whole life thinking he should have stopped him jumping."
+              },
+              {
+                "w": "yoongi",
+                "x": "He didn't jump."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "press",
+        "id": "july",
+        "claim": [
+          {
+            "w": "me",
+            "x": "Did anyone ever get hurt at those parties?"
+          },
+          {
+            "w": "yoongi",
+            "x": "No. Nobody. It was a party, not a crime scene."
+          }
+        ],
+        "accept": [
+          "m:c_yoongi:n5",
+          "m:c_yoongi:n6",
+          "m:c_yoongi:lucky",
+          "m:c_yoongi:decisions",
+          "m:c_ht:hosp",
+          "m:c_ht:n2",
+          "m:c_ht:callone",
+          "m:c_ht:icant",
+          "m:c_jt:couldhave",
+          "m:c_jt:n11",
+          "m:c_jt:scares",
+          "m:c_ty:n1",
+          "m:c_ty:n2"
+        ],
+        "ok": [
+          {
+            "w": "yoongi",
+            "x": "…July. The sea house. A sophomore. She took too much and couldn't stay awake."
+          },
+          {
+            "w": "yoongi",
+            "x": "Taehyung said hospital. Jimin said no. He put her in a car and sent her home."
+          },
+          {
+            "w": "yoongi",
+            "x": "I should have called someone myself. I didn't."
+          }
+        ],
+        "press": [
+          {
+            "w": "me",
+            "x": "Nobody?"
+          },
+          {
+            "w": "yoongi",
+            "x": "Nobody you can put in a file."
+          }
+        ],
+        "bad": "Yoongi glances at it. “That's not what you think it is.”",
+        "skip": [
+          {
+            "w": "yoongi",
+            "x": "Are we finished?"
+          }
+        ],
+        "help": [
+          "Something happened at the sea house party in July 2024. Three different people texted about it the next morning.",
+          "Jimin's phone, Messages, Min Yoongi, 20 July 2024: “the sophomore girl from last night. she ok?” Save it."
+        ]
+      }
+    ],
+    "outro": [
+      {
+        "w": "yoongi",
+        "x": "Write down that I came in on my own. Not that it'll matter."
+      }
+    ],
+    "id": "iv_yoongi"
+  },
+  "iv_taehyung": {
+    "order": 4,
+    "who": "taehyung",
+    "title": "Follow-up · Kim Taehyung",
+    "sub": "Interview room 2",
+    "req": "in:taehyung",
+    "doc": "d_iv_taehyung",
+    "intro": [
+      {
+        "w": "sys",
+        "x": "Kim Taehyung answers every question looking at the window."
+      },
+      {
+        "w": "taehyung",
+        "x": "I didn't kill him. I just didn't like him. Those are different things."
+      }
+    ],
+    "steps": [
+      {
+        "type": "ask",
+        "min": 1,
+        "qs": [
+          {
+            "q": "Why did you stop being friends?",
+            "a": [
+              {
+                "w": "taehyung",
+                "x": "He did something I couldn't keep watching. Ask me about it another time."
+              }
+            ]
+          },
+          {
+            "q": "Why did you get the photo taken down?",
+            "a": [
+              {
+                "w": "taehyung",
+                "x": "Because I'd watched it happen once already and done nothing."
+              }
+            ]
+          },
+          {
+            "q": "What's Jungkook to you?",
+            "a": [
+              {
+                "w": "taehyung",
+                "x": "Someone who deserved one person at this school on his side."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "press",
+        "id": "alibi",
+        "claim": [
+          {
+            "w": "me",
+            "x": "Where were you between nine and ten on Tuesday night?"
+          },
+          {
+            "w": "taehyung",
+            "x": "In my room. Alone. You'll have to take my word for it."
+          }
+        ],
+        "accept": [
+          "m:c_tk:calc1",
+          "m:c_tk:n17",
+          "m:c_tk:calc2",
+          "m:c_tk:n22",
+          "m:c_tk:n24",
+          "m:c_tk:minho",
+          "m:c_tk:calc3",
+          "m:c_tk:extra_call_desk",
+          "m:c_tk:extra_end_call"
+        ],
+        "ok": [
+          {
+            "w": "taehyung",
+            "x": "…Fine. I was helping Jungkook with calculus. Problem seven, then eight."
+          },
+          {
+            "w": "taehyung",
+            "x": "I didn't say because I didn't want his name anywhere near this. He's sixteen."
+          }
+        ],
+        "press": [
+          {
+            "w": "me",
+            "x": "Alone the whole time?"
+          },
+          {
+            "w": "taehyung",
+            "x": "Is that a crime?"
+          }
+        ],
+        "bad": "“That doesn't say where I was,” he says.",
+        "skip": [
+          {
+            "w": "taehyung",
+            "x": "Are we done?"
+          }
+        ],
+        "help": [
+          "Taehyung wasn't alone that evening. He was messaging someone the whole hour.",
+          "Taehyung's phone, Messages, Jeon Jungkook, 10 February from 21:06: “yeah. send it”. Save it."
+        ]
+      }
+    ],
+    "outro": [
+      {
+        "w": "taehyung",
+        "x": "Leave Jungkook out of whatever you write."
+      }
+    ],
+    "id": "iv_taehyung"
+  },
+  "iv_mingyu": {
+    "order": 5,
+    "who": "mingyu",
+    "title": "Follow-up · Kim Mingyu",
+    "sub": "Interview room 1",
+    "req": "req:r_sehyun",
+    "doc": "d_iv_mingyu",
+    "intro": [
+      {
+        "w": "sys",
+        "x": "Kim Mingyu, Jimin's teammate. He keeps his jacket zipped the whole time."
+      },
+      {
+        "w": "mingyu",
+        "x": "I don't know anything about the roof. I swear."
+      }
+    ],
+    "steps": [
+      {
+        "type": "ask",
+        "min": 1,
+        "qs": [
+          {
+            "q": "Where were you on Tuesday night?",
+            "a": [
+              {
+                "w": "mingyu",
+                "x": "Court till eight, shower, my room. My roommate was there all night."
+              }
+            ]
+          },
+          {
+            "q": "Who took the lunch photo of Jungkook?",
+            "a": [
+              {
+                "w": "mingyu",
+                "x": "…Me. I sent it to the chat. I didn't think Jae would actually post it."
+              }
+            ]
+          },
+          {
+            "q": "Did you know Kim Sehyun?",
+            "a": [
+              {
+                "w": "mingyu",
+                "x": "Not really. The scholarship guy. He used to correct Mr Lee in calc."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "press",
+        "id": "night2025",
+        "claim": [
+          {
+            "w": "me",
+            "x": "Where were you on 15 February last year, around eleven at night?"
+          },
+          {
+            "w": "mingyu",
+            "x": "At Jimin's. We watched a movie. Pizza. I left at twelve."
+          }
+        ],
+        "accept": [
+          "m:c_jt:saw",
+          "m:c_center:roof1",
+          "m:c_center:roof2",
+          "m:c_center:insane",
+          "m:c_center:deletethat",
+          "docs:d_cctv_2025",
+          "photos:p_hidden_list",
+          "docs:d_tae_conf"
+        ],
+        "ok": [
+          {
+            "w": "mingyu",
+            "x": "…"
+          },
+          {
+            "w": "mingyu",
+            "x": "We weren't at Jimin's. We went to the main building. It was Jimin's idea. I stayed on the stairs, I swear."
+          },
+          {
+            "w": "mingyu",
+            "x": "I want my dad here. I'm not saying anything else."
+          }
+        ],
+        "press": [
+          {
+            "w": "me",
+            "x": "What movie?"
+          },
+          {
+            "w": "mingyu",
+            "x": "I don't remember. It was a year ago. Movie, pizza, I left at twelve."
+          }
+        ],
+        "bad": "Mingyu doesn't even look at it. “I left at twelve.”",
+        "skip": [
+          {
+            "w": "mingyu",
+            "x": "Can I call my dad?"
+          }
+        ],
+        "help": [
+          "Someone saw Jimin, Mingyu and Jaehyun that night, and wrote to Jimin about it a few hours later.",
+          "Taehyung's chat with Jimin (Jimin's phone, Messages → Archived), 16 February 2025: “i saw you”. Save the next message."
+        ]
+      }
+    ],
+    "outro": [
+      {
+        "w": "sys",
+        "x": "Mingyu's father arrives. The interview ends."
+      }
+    ],
+    "id": "iv_mingyu"
+  }
+}
