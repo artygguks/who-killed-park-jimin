@@ -307,9 +307,13 @@
   /* ---------- files ---------- */
   function awaitingInterviewReview() {
     var work = NS.mainDev();
-    return NS.has('req:r_last') && NS.list('audio', function (a) {
-      return a.kind === 'interview' && a.device === work && NS.visible(a, work) && !NS.has('heard:' + a.id);
-    }).length > 0;
+    return NS.has('req:r_last') && NS.list('docs').some(function (d) {
+      if (d.device !== 'evidence' || !d.req || (d.t && !NS.timeOk(d.t, work))) return false;
+      var missing = [].concat(d.req).filter(function (condition) { return !NS.okReal(condition); });
+      if (missing.length !== 1 || !missing[0].startsWith('heard:')) return false;
+      var recording = NS.rec('audio', missing[0].slice(6));
+      return recording && recording.device === work && NS.visible(recording, work);
+    });
   }
   function interviewReviewPrompt() {
     var french = NS.language() === 'fr';
@@ -320,6 +324,7 @@
       (french ? 'Ouvrir Dictaphone' : 'Open Voice Memos') + '</button>';
   }
   ui.actions.reviewCaseRecordings = function () {
+    ui.closeLayer();
     ui.go({ dev: NS.mainDev(), app: 'voicememos', r: { v: 'root' } });
   };
   function filesView() {

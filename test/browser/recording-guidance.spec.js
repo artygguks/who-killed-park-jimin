@@ -43,6 +43,11 @@ const engine = process.env.BROWSER === 'webkit' ? webkit : chromium;
         NS.ui.openEvidence({ v: 'files' });
       });
       await page.locator('[data-id=d_stmt_jk]').waitFor();
+      await page.evaluate(() => {
+        for (const id of ['a_int_jk', 'a_int_tae', 'a_int_hoseok', 'a_int_yoongi']) NS.S.flags['heard:' + id] = true;
+        NS.ui.rerender();
+      });
+      assert.equal(await prompt.count(), 0, 'interviews without a matching summary must not keep the prompt open');
       assert.deepEqual(errors, []);
       console.log('PASS ' + engine.name() + ' ' + language + ' recording guidance and existing summary gate');
       await page.close();
