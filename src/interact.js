@@ -63,7 +63,8 @@
         var s = NS.S.iv && NS.S.iv[iv.id], won = NS.has('iv:' + iv.id);
         var stat = won ? 'Statement in Case Files' : s && s.done ? 'Done' : s && s.s >= 0 ? 'In progress' : 'New';
         return '<button class="row ivrow" data-a="ivOpen" data-id="' + esc(iv.id) + '">' + h.av(iv.who, 44) + '<span class="rb"><span class="rt">' + esc(iv.title) + '</span><span class="rs">' + esc(iv.sub || '') + '</span></span><span class="ivst' + (won ? ' won' : stat === 'New' ? ' new' : '') + '">' + (won ? NS.ic.check : '') + esc(stat) + '</span></button>';
-      }).join('') : NS.h.empty('No follow-ups yet', 'They open as the case moves on.')) + '</div></div>';
+      }).join('') : NS.h.empty('No follow-ups yet', 'Review the recordings on Seokjin’s work phone, collect evidence and complete the available leads. Follow-up interviews will appear here when you have enough information.')) + '</div>' +
+      '<button class="bigbtn sec" data-a="reviewCaseRecordings">' + NS.ic.wave + ' Open Voice Memos</button></div>';
     return view(html, { grouped: true, cls: 'evi' });
   }
   function bubble(l, who) {
@@ -252,7 +253,8 @@
   NS.interactTiles = function () {
     var out = [];
     var ivs = ivList();
-    if (ivs.length) { var fresh = ivs.filter(function (iv) { return !(NS.S.iv && NS.S.iv[iv.id]); }).length; out.push(['interviews', 'Interviews', fresh ? fresh + ' ' + NS.tr('New').toLowerCase() : 'Follow-up questions', NS.ic.comment, '#ff9f0a', fresh]); }
+    var fresh = ivs.filter(function (iv) { return !(NS.S.iv && NS.S.iv[iv.id]); }).length;
+    out.push(['interviews', 'Interviews', !ivs.length ? 'Not yet available' : fresh ? fresh + ' ' + NS.tr('New').toLowerCase() : 'Follow-up questions', NS.ic.comment, '#ff9f0a', fresh]);
     if (NS.okReal('phase:1')) out.push(['board', 'Board', 'Pins and strings', NS.ic.people, '#d4a373', 0]);
     return out;
   };
