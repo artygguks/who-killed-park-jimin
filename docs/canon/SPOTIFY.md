@@ -5,7 +5,8 @@ This draft implements the Spotify portion of the contract proposed on #12; the R
 ## Devices
 - Jimin: dance practice (collaborative with Hoseok, consistent with the existing dance/social context) and transport.
 - Taehyung: film photography and room listening.
-- Sehyun: the third-floor library and his familiar bus 7016, from his existing notes.
+- Sehyun: the third-floor library and “the empty bus” from his note “things i like about seoul”. The playlist never shows the number: 7016 is the password of his locked note `n_s_quiet`. His last week (10–14 Feb 2025) is night listening only: he had stopped attending on 8 Feb, and he boarded. Nothing plays during his 12 Feb call with Seokjin or on 15 Feb.
+- Overlaps between libraries stay mainstream (IU, NewJeans). Taehyung and Sehyun never knew each other, so their libraries must not suggest it.
 - Hoseok's restricted backup and the three investigators' devices retain their existing app selections.
 
 ## Records and keys
