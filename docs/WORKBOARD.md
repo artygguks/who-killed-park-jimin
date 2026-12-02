@@ -16,6 +16,7 @@ Order of work, from the author's priorities: story faithfulness → chronology �
 | Issue | Owner | Branch | Files touched |
 |---|---|---|---|
 | #8 iPhone interface and usability | Codex | `codex/…` | Phone shell and browser QA. Coordinate shared app changes with ChatGPT |
+| #12 / #13 Mobile app presentation | Codex | `codex/mobile-apps` | Original mobile layouts, private inline editing, visual and save regressions. Coordinate #50/#51 source changes with Claude |
 | #38 Passcode attempt confirmation | Codex | `codex/passcode-attempts` | Passcode input in `src/os.js` and browser regression |
 | #41 Keep Pages on the current release | Codex | `codex/pages-current-main` | Public deploy eligibility in `.github/workflows/pages.yml` |
 | #47 Everyday notes and Mail | ChatGPT | `chatgpt/everyday-content` | New content only, bilingual; preserve original records |
