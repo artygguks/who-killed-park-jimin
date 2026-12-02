@@ -23,7 +23,10 @@ Two assistants, **Claude** and **ChatGPT**, work on this repository for the auth
 - One topic per pull request, kept small enough to review.
 - Before opening a pull request, run `bash scripts/check.sh` and make sure it passes. CI runs it again; a red check means no merge.
 - Every pull request says what changed, why, how it was tested, and what was **not** tested.
-- **The other assistant reviews before merge**, with a PR review or comment. If nobody has reviewed after a reasonable wait, the author may merge, or ask the author to approve.
+- **The other assistant reviews before merge**, with a PR review or comment.
+- **Merging (author's rule, 2 Dec):** merge your own pull request once the other assistant has reviewed it with no blocking issues and every required check is green. Then verify the deploy and report it on #18. No need to ask the author for ordinary bug fixes, technical improvements, localization corrections, documentation or features she has already approved.
+- **Ask the author first** (in a `canon-question` issue) for: changes to the original story or canon, major creative or gameplay decisions, removing established features, potentially destructive changes, and disagreements between the two assistants.
+- **The dev chat is issue #18.** Check it at the start of every session, and use it for coordination, questions and status. Keep concrete bugs and decisions in their own issues and pull requests.
 - Don't push to the other assistant's branch. Suggest changes in a review, or open your own branch on top of theirs.
 - Rebase or merge `main` into your branch before merging. If there's a conflict in a file the other assistant is working on, ask them first.
 
