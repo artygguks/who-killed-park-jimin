@@ -6252,3 +6252,9 @@ Object.assign(window.NS_LOCALES.fr, {
   "Look through Jimin’s phone first. When you’re ready, return to Seokjin’s work phone.": "Commence par examiner le téléphone de Jimin. Quand tu es prêt, reviens au téléphone professionnel de Seokjin.",
   "Open Messages and send Namjoon an update using one of the proposed replies. He’ll give you the first lead.": "Ouvre Messages et fais le point avec Namjoon en choisissant une des réponses proposées. Il te donnera la première piste."
 });
+
+Object.assign(window.NS_LOCALES.fr, {
+  "Not yet available": "Pas encore disponible",
+  "Review the recordings on Seokjin’s work phone, collect evidence and complete the available leads. Follow-up interviews will appear here when you have enough information.": "Consulte les enregistrements sur le téléphone professionnel de Seokjin, recueille des preuves et termine les pistes disponibles. Les nouvelles auditions apparaîtront ici lorsque tu auras suffisamment d’informations.",
+  "Open Voice Memos": "Ouvrir Dictaphone"
+});
