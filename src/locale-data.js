@@ -5161,7 +5161,7 @@ Object.assign(window.NS_LOCALES.fr,{
  "don't make it weird": "en fais pas tout un truc",
  "sorry for bugging u about uni apps today. i know u have ur own stuff": "désolé de t’avoir saoulé avec les dossiers de fac aujourd’hui. je sais que t’as tes trucs",
  "it's fine. later ok": "c’est pas grave. plus tard ok",
- "vans for the 20th are booked!! 3 of them, leaving the station at 7": "les vans pour le 20 sont réservés !! 3 vans, départ de la gare à 7",
+ "vans for the 20th are booked!! 3 of them, leaving the station at 7": "les vans pour le 20 sont réservés !! 3 vans, départ de la gare à 19h",
  "perfect. ur the best": "parfait. t’es le meilleur",
  "at the library till 9. still coming by after? wanna go over the 20th": "je suis à la bibli jusqu’à 21h. tu passes toujours après ? faut qu’on parle du 20",
  "yes!! i'll bring snacks 🍙": "oui !! j’apporte à grignoter 🍙",
