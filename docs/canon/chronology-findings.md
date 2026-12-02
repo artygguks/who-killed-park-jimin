@@ -137,7 +137,7 @@ Confidence: high. `devices:jimin.lock[5]` (phone, 07:41) "Dad · 1 min 4 sec" ve
 Confidence: medium. `convs:c_center:n32` is 2026-01-27T12:31 and carries `photos:p_jk_lunch` dated 12:33. A photo cannot be sent before it is taken. Fix: `p_jk_lunch.t` to 12:30 (and keep Mingyu's 12:31 send) or move the message to 12:33 and shift the 12:32-12:36 messages.
 
 ### F-13 Texting during the call **[read]**
-**RESOLVED.** `calls:k_sjw1.t` 2026-02-11T05:30 → 05:32 (94 s, ends 05:33:34). Now the Chief's "Call me when you're up" (05:29), Seokjin's "I'm up" (05:31), the call, Namjoon's "On my way" (05:33) and call k_sjw2 (05:36) run in a natural order with no overlap. New test: calls on one phone may not overlap, and a phone's owner may not text inside an answered call of that phone.
+**RESOLVED.** `calls:k_sjw1.t` 2026-02-11T05:30 → 05:32 (94 s, ends 05:33:34). Now the Chief's "Call me when you're up" (05:29), Seokjin's "I'm up" (05:31), the call and call k_sjw2 (05:36) run in a natural order with no overlap. Namjoon's incoming "On my way" (05:33) lands during the call's last seconds, which is fine (Seokjin only answers at 05:34). New test: calls on one phone may not overlap, and a phone's owner may not text inside an answered call of that phone (intentional exceptions go in `TEXT_DURING_CALL_OK`).
 
 Confidence: low-medium. `c_sjw_chief:extra_n4` (Chief, 05:29 "Call me when you're up"), `calls:k_sjw1` (Chief calls, 05:30, 94 s), `c_sjw_chief:extra_n5` (Seokjin, 05:31 "I'm up"). Reply-by-text after a call that has started makes little sense. Fix: `extra_n5` at 05:29-05:30 or the call at 05:32 (Namjoon's "Chief called you too?" at 05:33 still holds).
 
