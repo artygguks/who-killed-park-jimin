@@ -225,7 +225,7 @@
     var done = NS.list('requests', function (q) { return NS.S.reqDone[q.id]; }).sort(function (a, b) { return NS.S.reqDone[b.id] - NS.S.reqDone[a.id]; });
     var card = function (q, isDone) { return '<button class="req' + (isDone ? ' done' : '') + '" data-a="req" data-id="' + esc(q.id) + '"><span class="rby">' + esc(isDone ? 'Closed' : 'Open lead') + '</span><b>' + esc(q.title) + '</b><p>' + esc(q.ask || '') + '</p>' + (!isDone && q.groups ? '<span class="rg">' + q.groups.map(function (g) { return '<span>' + esc(g.label) + '</span>'; }).join('') + '</span>' : '') + '</button>'; };
     var html = h.nav({ back: 'Evidence', title: 'Leads' }) + '<div class="scroll evi">' + big('Leads', 'What you need to prove next. Attach saved evidence that covers every point. The story moves when you can show it.') +
-      (open.length ? open.map(function (q) { return card(q); }).join('') : NS.h.empty('No open leads', 'Keep reading his phone. New leads open as the case develops.')) +
+      (open.length ? open.map(function (q) { return card(q); }).join('') : NS.h.empty('No open leads', NS.has('in:jimin') && !NS.has('ask_start') && !NS.has('req:r_last') ? 'Open Messages and send Namjoon an update using one of the proposed replies. He’ll give you the first lead.' : 'Keep reading his phone. New leads open as the case develops.')) +
       (done.length ? '<div class="gh">Closed</div>' + done.map(function (q) { return card(q, true); }).join('') : '') + '</div>';
     return view(html, { grouped: true });
   }
