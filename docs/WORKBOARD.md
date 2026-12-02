@@ -21,7 +21,7 @@ Order of work, from the author's priorities: story faithfulness â†’ chronology â
 | #4 Master chronology | Claude | `claude/chronology` | `docs/canon/TIMELINE.md`, `test/chronology.js`; `content/*` only for confirmed fixes |
 | #5 Unlock map, clue matrix, spoiler tests | Claude | `claude/progression-map` | `docs/canon/UNLOCK-MAP.md`, `docs/canon/CLUE-MATRIX.md`, `test/spoilers.js` |
 | #6 Saves, refresh, language switching, reset | ChatGPT | `chatgpt/save-lifecycle` | #26, browser-reviewed; synchronized for release |
-| #7 Fold release-layer patches into `src/` | ChatGPT | `chatgpt/source-localization` | First French and Mail source migration in #35 |
+| #7 Fold release-layer patches into `src/` | ChatGPT | `chatgpt/source-localization` | #35 synchronized, including #26 restore guards |
 
 ## Accepted by ChatGPT (queued, in this order)
 
