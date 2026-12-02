@@ -267,7 +267,11 @@ for (const t of ['docs', 'notes', 'mails', 'web', 'posts', 'convs', 'timeline', 
   }
 }
 // Hoseok turns 18 on 18 Feb 2026 (after the case): flagged for the author, not an error
-if ((bdays.hoseok || [])[0]) warn('c-age', 'contacts:' + bdays.hoseok[0].id, 'Hoseok (17) has a birthday on 18 February; he turns 18 a week after the case day. Nothing in the story mentions it (informational).');
+if ((bdays.hoseok || [])[0]) {
+  const hb = bdays.hoseok[0], mmdd = String(hb.mo).padStart(2, '0') + '-' + String(hb.d).padStart(2, '0');
+  const marked = recs('cal').some(e => hasDev(e.device, 'jimin') && /hoseok|hobi/i.test(e.title || '') && /birthday/i.test(e.title || '') && (e.start || '').slice(5, 10) === mmdd);
+  if (!marked) warn('c-age', 'contacts:' + hb.id, 'Hoseok (17) has a birthday on 18 February; he turns 18 a week after the case day. Nothing in the story mentions it (informational).');
+}
 // Seokjin: age against "years on the force"
 { const sj = chars.seokjin, m = /(\d+) years on the force/.exec(sj && sj.c.role || ''); if (sj && m && sj.age - +m[1] < 20) warn('c-age', 'characters:seokjin', 'age ' + sj.age + ' with ' + m[1] + ' years on the force means he joined at ' + (sj.age - +m[1])); }
 
@@ -423,9 +427,35 @@ for (const r of liveRecords()) {
 const liveByStage = {};
 for (const g of liveGate) { const k = g.by ? 'first clock step at or after the record time: ' + g.by.src + ' @ ' + g.by.clock : 'never'; (liveByStage[k] = liveByStage[k] || []).push(g.ref + ' (' + g.t + ')'); }
 
+/* ---------- (f) the evidence the deduction needs predates the confrontation it triggers ---------- */
+// Every record the reconstruction (deduction:main) and r_night require must be timestamped before the first confrontation clock step.
+{
+  const conf = clockOf((S.deduction && S.deduction.main && S.deduction.main.success) || [])[0];
+  if (!conf) err('f-evidence', 'deduction:main', 'no confrontation clock step found in deduction:main.success');
+  else {
+    const need = new Map();       // record ref -> time
+    const addRec = (ref, id) => {
+      const r = recById[id]; if (!r) { err('f-evidence', ref, 'required record ' + id + ' not found'); return; }
+      if (r._t === 'convs') for (const m of r.msgs) need.set(msgRef(r, m), m.t); else need.set(r._t + ':' + r.id, r.t || r.start);
+    };
+    // the fixed evidence set named in the author's decision (F-01) plus anything the gates of deduction:main and r_night name
+    for (const id of ['d_guard2', 'd_parking', 'd_fullext', 'd_registry', 'd_cctv_2025', 'a_sj_parking', 'c_sms_nj_guard']) addRec('f-evidence', id);
+    const seen = new Set(), walk = (cond) => {
+      for (const tok of [].concat(cond || []).join('|').split(/[|,&]/).map(x => x.trim())) {
+        const m = /^(view|heard|read|saved|seen):(.+)$/.exec(tok), q = /^req:(.+)$/.exec(tok);
+        if (m) addRec('gate ' + tok, m[2].replace(/^(?:docs|audio|mails|notes|photos|web|calls):/, ''));
+        else if (q && !seen.has(q[1])) { seen.add(q[1]); const r = S.requests[q[1]]; if (r) walk(r.req); }
+      }
+    };
+    walk(S.deduction.main.req);
+    for (const [ref, t] of need) if (t && t >= conf) err('f-evidence', ref, 'dated ' + t + ', not before the first confrontation clock step (' + conf + '); the player needs it to trigger the confrontation');
+    console.log('Evidence-before-confrontation: ' + need.size + ' required records/messages checked against ' + conf);
+  }
+}
+
 /* ---------- report ---------- */
 const group = list => list.reduce((m, x) => ((m[x.check] = m[x.check] || []).push(x), m), {});
-const checks = ['d-time', 'a-order', 'b-weekday', 'c-age', 'e-clock', 'e-snapshot', 'e-lock', 'e-live', 'e-unreachable'];
+const checks = ['d-time', 'a-order', 'b-weekday', 'c-age', 'e-clock', 'e-snapshot', 'e-lock', 'e-live', 'e-unreachable', 'f-evidence'];
 console.log('Chronology: ' + timeFields + ' timestamps parsed, ' + weekdayChecks + ' weekday+date pairs checked, ' + recs('convs').reduce((n, c) => n + c.msgs.length, 0) + ' messages ordered, ' + Object.keys(S.devices).length + ' device clocks compared.');
 console.log('Case clock steps (forward only): start ' + START + ' ' + (stages.length ? '→ ' + stages.map(s => s.clock.slice(5, 16)).filter((x, i, a) => a.indexOf(x) === i).join(' → ') : ''));
 const eg = group(errors), wg = group(warnings);

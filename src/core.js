@@ -481,7 +481,7 @@
     var realS = NS.S, realPrev = NS.preview.all;
     NS.preview.all = false;
     var S = NS.freshState(); NS.S = S;
-    var log = [], seen = {};
+    var log = [], seen = {}, seenAt = {};
     var keysAvail = {};
     var stopped = false;
     function f(x) { if (stopped) return false; if (!S.flags[x]) { S.flags[x] = 1; if (opts.stopAt && x === opts.stopAt) stopped = true; return true; } return false; }
@@ -525,6 +525,7 @@
             if (!NS.visible(r)) return;
             if (t === 'posts' && r.deleted && !(r.delReq && okR(r.delReq))) return;
             if (t === 'web' && r.kw && r.kw.length && r.hidden) { r.kw.forEach(function (k) { if (f('search:' + NS.norm(k))) changed = true; }); }
+            if (!seen[t + '/' + r.id]) seenAt[t + '/' + r.id] = S.clock.t;
             seen[t + '/' + r.id] = 1;
             if (f('view:' + r.id)) changed = true;
             if (t === 'audio' && f('heard:' + r.id)) changed = true;
@@ -579,7 +580,7 @@
         if (a.clock && a.clock > S.clock.t) S.clock = { t: a.clock, at: Date.now() };
       });
     }
-    return { flags: S.flags, log: log, seen: seen, keys: keysAvail, steps: steps };
+    return { flags: S.flags, log: log, seen: seen, seenAt: seenAt, keys: keysAvail, steps: steps };
   };
 
   /* ---------- obfuscated story payload ---------- */

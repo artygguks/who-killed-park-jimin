@@ -1,6 +1,6 @@
 # Clue matrix: evidence the leads and interviews accept
 
-Status: analysis document for issue #5. No game content was changed to produce it.
+Status: analysis document for issue #5. Updated on `claude/spoiler-fixes` for the SP-01, SP-02, SP-04 and SP-05 fixes (see `spoiler-audit.md`): the two 2025 web pages now also need a discovery flag, `tl_note` waits for `r_contra`, and the `r_contra` card wording is neutral. Section 3b (solver-required versus ending-required keys) and section 4b (original recordings versus follow-up interviews) were added.
 Source: branch `claude/progression-map-draft` at `e816bcf`. The **reachability conditions are those of the release build** (`_site/index.html`, decoded), not the raw `content/*.json`: `progression.py` adds the `found(...)`, `heard:` and `view:` gates quoted below.
 
 Counts: **171 distinct evidence keys** are accepted somewhere (111 by leads, 46 by follow-up-interview press steps, 80 by board slots/links, 34 by deduction steps; keys overlap). By table: 8 audio, 10 cal, 7 calls, 3 contacts, 18 docs, 84 m, 9 mails, 8 notes, 9 photos, 8 posts, 2 t, 5 web. Plus **15 hard-gate items** that must be opened or heard but are not necessarily attached (section 2). 20 keys are the **only** route for their group (section 3), so they are mandatory for the game to be completable.
@@ -14,7 +14,7 @@ Counts: **171 distinct evidence keys** are accepted somewhere (111 by leads, 46 
 | Document, photo, note, mail, web page, calendar event, call, contact | `view:<id>`, `saved:<table>:<id>` | Open it (the app calls `NS.viewed`) or bookmark it. Calendar: open the event card. Hidden or deleted items must first be visible (section 5 column "Reachable when") |
 | Recording (`audio:<id>`) | `heard:<id>` | Release build only (`player-experience.js`): recordings are silent with live subtitles. `heard` is set when the played ranges, merged, cover the whole duration (seeking over a section leaves a gap and shows "Review the skipped sections"; time with the page hidden does not count), **or** when the transcript is opened and every line has been ≥55% visible within 180 s (`NS.watchTranscript`). Opening the transcript alone does not set it. `NS.saveItem` refuses to save a recording that has not been heard, and the Evidence list hides unheard audio |
 | Post / feed item (`posts:<id>`) | `seen:`, `view:` (direct profile posts), `saved:` | Scroll it into view or open it |
-| Safari search results | `search:<keyword>` | Typing a query that contains a registered keyword (`NS.searched`, called from Safari search and Spotlight result taps) sets the flag that unlocks hidden pages (`w_courier_2025`, `w_hanseong_stmt25`) |
+| Safari search results | `search:<keyword>` | Typing a query that contains a registered keyword (`NS.searched`, called from Safari search and Spotlight result taps) sets the flag that unlocks hidden pages (`w_courier_2025`, `w_hanseong_stmt25`). Since SP-02 those two pages also need a discovery of Sehyun (`heard:a_int_jk`, `saved:`/`seen:m:c_jt:name`, `saved:`/`seen:m:c_jt:saw`, `saved:`/`seen:notes:n_tae_letter` or `view:n_tae_letter`); before that the search behaves as an ordinary search with no result and no "locked" message |
 | Note with a lock (`n_tae_letter` and others) | `solved:<note>` | Enter its password; opening a locked note alone shows nothing |
 | Passcode-locked phone | `solved:pass:<device>`, `in:<device>` | See UNLOCK-MAP.md |
 
@@ -63,8 +63,8 @@ These come from single-term `view:`/`heard:` entries in lead, interview and dedu
 | `r_inst` | g2 What the school answered | 2 | 2 | `mails:ml_s_denial`, `mails:ml_s_counsel_auto` | — |
 | `r_social` | g1 Bullying the file never mentions | 9 | 8 | `photos:p_s_unfilt_shot`, `photos:p_s_unfilt_shot2`, `posts:po_s5`, `m:c_s_anon:n1`, `m:c_s_anon:n2`, `m:c_s_anon:n3`, `m:c_s_anon:n4`, `posts:po_u_2024`, `web:w_bamboo` | — |
 | `r_social` | g2 Jimin’s part in it | 7 | 6 | `photos:p_s_unfilt_shot`, `photos:p_s_unfilt_shot2`, `photos:p_hidden_sehyun`, `m:c_center:partytrick`, `posts:po_u_2024`, `posts:ch_j1`, `posts:ch_j2` | — |
-| `r_contra` | g1 Something Seokjin knew before any record did | 3 | 3 | `t:t_transfer`, `t:t_alone`, `notes:n_sjw_roof` | — |
-| `r_contra` | g2 A record showing he couldn’t have known it then | 4 | 4 | `docs:d_access_log`, `docs:d_file2025`, `docs:d_stmt_librarian`, `notes:n_sjw_roof` | `docs:d_access_log`, `docs:d_file2025` |
+| `r_contra` | g1 Something known before any record of it | 3 | 3 | `t:t_transfer`, `t:t_alone`, `notes:n_sjw_roof` | — |
+| `r_contra` | g2 A record showing it couldn’t have been known then | 4 | 4 | `docs:d_access_log`, `docs:d_file2025`, `docs:d_stmt_librarian`, `notes:n_sjw_roof` | `docs:d_access_log`, `docs:d_file2025` |
 | `r_family` | g1 Sehyun’s side | 7 | 7 | `calls:k_s_0212`, `calls:k_s_0215`, `calls:k_s_0104`, `notes:n_s_3days`, `cal:ev_s_hyung`, `contacts:k_s_hyung`, `mails:ml_s_schol` | — |
 | `r_family` | g2 The other end | 16 | 8 | `calls:k_sj_0212`, `calls:k_sj_0215`, `calls:k_sj_0104`, `m:c_s_hyung:3days`, `m:c_s_hyung:promise`, `m:c_s_hyung:gotin`, `m:c_s_hyung:got1`, `m:c_s_hyung:lasthyung`, `m:c_s_hyung:mybrother`, `m:c_s_hyung:transfer`, `m:c_s_hyung:done`, `audio:a_sj_vm_s`, `contacts:k_sj_s`, `contacts:k_sj_mom`, `cal:ev_sj_visit`, `mails:ml_sjw_hr` | `audio:a_sj_vm_s` |
 | `r_night` | g1 Seokjin at Hanseong that evening | 3 | 3 | `audio:a_sj_parking`, `docs:d_parking`, `docs:d_guard2` | `audio:a_sj_parking`, `docs:d_parking`, `docs:d_guard2` |
@@ -77,10 +77,38 @@ These come from single-term `view:`/`heard:` entries in lead, interview and dedu
 
 Sole routes found by ablation: `m:c_center:cap`, `audio:a_int_yoongi`, `m:c_tk:curfew`, `docs:d_access_log`, `docs:d_file2025`, `audio:a_sj_vm_s`, `audio:a_sj_parking`, `docs:d_parking`, `docs:d_guard2`, `m:c_jh:draft`, `web:w_auction`, `m:c_sjw_chief:extra_rota`, `docs:d_cctv_2025`, `docs:d_tae_conf`, `docs:d_registry`, `audio:a_int_jk`, `audio:a_int_tae`, `audio:a_int_kang`, `audio:a_int_hoseok`, `audio:a_tae_conf`.
 
-Reading the sole routes: most are expected hard gates (the five first recordings, `d_cctv_2025`, `d_access_log`, `d_file2025`, `d_registry`, `d_parking`, `d_guard2`, `d_tae_conf`/`a_tae_conf`, `a_sj_vm_s`, `a_sj_parking`, `m:c_jh:draft`). Four are **single points of failure inside a lead's group**, not obvious from the lead text (the two side-lead ones only matter because `validate-progression.cjs` requires every lead to be solvable):
+Reading the sole routes: most are expected hard gates (the first recordings, `d_cctv_2025`, `d_access_log`, `d_file2025`, `d_registry`, `d_parking`, `d_guard2`, `d_tae_conf`/`a_tae_conf`, `a_sj_vm_s`, `a_sj_parking`, `m:c_jh:draft`). Four are **single points of failure inside a lead's group**, not obvious from the lead text (the two side-lead ones only matter because `validate-progression.cjs` requires every lead to be solvable):
 - `m:c_center:cap` (Jimin: "scholarship student aesthetic: eating alone because even charity has limits", `c_center`, 27 Jan 12:35) is the only non-interview source for "Who wrote the caption" in `r_photo` (the alternative `docs:d_iv_jaehyun` itself needs this message to unlock `iv_jaehyun`), so it blocks `r_photo`, `iv_jaehyun` and everything downstream.
 - `m:c_tk:curfew` (Jungkook signing in at Building C, Taehyung's phone) is the only key for "Where Jungkook was" in `r_alibi`.
 - `web:w_auction` and `m:c_sjw_chief:extra_rota` are sole routes only inside the side leads `r_photo_date` and `r_duty_copy`.
+
+## 3b. Which keys are needed for what: solver/validator versus the two endings
+
+The 20-key "sole route" list above mixes two different questions. They were re-run on `claude/spoiler-fixes` by making one key unreachable (its record gets `req: never`) in the release story and calling `NS.solve({path})` for `canon` and `alt`, the same solver `validate-progression.cjs` uses. Baseline: both endings reached, no lead or follow-up missing.
+
+**A. Needed for both endings** (without the key neither `ending:canon` nor `ending:alt` is reached; 17 keys):
+
+| Key | What stops without it |
+|---|---|
+| `audio:a_int_jk`, `audio:a_int_tae` | `r_photo` / `r_alibi` and every lead after them; `iv_jaehyun`, `iv_taehyung`, `iv_mingyu` |
+| `audio:a_int_yoongi`, `audio:a_int_kang`, `audio:a_int_hoseok` | `r_contra`, `r_family`, `r_night` (and `r_yoongi` / `iv_hoseok` / `iv_yoongi` for their own recording) |
+| `audio:a_tae_conf`, `docs:d_tae_conf` | `r_family`, `r_night` |
+| `m:c_center:cap` | `r_photo`, `iv_jaehyun`, everything downstream |
+| `m:c_tk:curfew` | `r_alibi`, so every lead after it |
+| `docs:d_cctv_2025`, `docs:d_access_log` | `r_contra`, `r_family`, `r_night` (`d_cctv_2025` also `iv_mingyu`) |
+| `audio:a_sj_vm_s` | `r_family`, `r_night` |
+| `audio:a_sj_parking`, `docs:d_parking`, `docs:d_guard2`, `docs:d_registry`, `m:c_jh:draft` | `r_night` |
+
+**B. Needed only by the solver/validator** (both endings are still reached without the key, but a lead is left unsolved, so `validate-progression.cjs` fails; 2 keys):
+
+| Key | Lead left unsolved |
+|---|---|
+| `web:w_auction` | `r_photo_date` |
+| `m:c_sjw_chief:extra_rota` | `r_duty_copy` |
+
+**C. No longer a sole route.** `docs:d_file2025` was listed as sole in the first run. In this re-run the solver still reaches it through the mail that attaches it (`d:d_file2025` in `content/mails.json`), so removing the record alone does not break either ending. It remains a hard gate for `r_social` for a player who opens it (section 2).
+
+Note the ablation method differs slightly from the earlier run (a `req: never` on the record, not removing the key from the solver's key set), which is why C differs. Side leads `r_photo_date` and `r_duty_copy` (list B) do not gate `deduction.main`, so a player could skip them without losing an ending; the validator still requires them.
 
 ## 4. Follow-up interviews: press steps
 
@@ -96,6 +124,20 @@ Each interview has an `ask` step (free questions) and one or more `press` steps.
 | `iv_mingyu` | `night2025` | Seokjin: “Where were you on 15 February last year, around eleven at night?” Kim Mingyu: “At Jimin's. We watched a movie. Pizza. I left at twelve.” | We weren't at Jimin's. We went to the main building. It was Jimin's idea. I stayed on the stairs, I swear. I want my dad here. I'm not saying anything else. | `m:c_jt:saw`, `m:c_center:roof1`, `m:c_center:roof2`, `m:c_center:insane`, `m:c_center:deletethat`, `docs:d_cctv_2025`, `photos:p_hidden_list`, `docs:d_tae_conf` | `docs:d_cctv_2025`, `docs:d_tae_conf` | Mingyu doesn't even look at it. “I left at twelve.” |
 
 Interview gates (what must already be found before the interview even appears) are in UNLOCK-MAP.md, section 4.1. Note that each interview's gate is satisfied by **any one** of a list of messages that is mostly the same list as the press step accepts, so reaching the interview already implies the player holds a valid presentable item (with the exception noted for `iv_jaehyun`, whose caption step has the single accepted key `m:c_center:cap`).
+
+## 4b. The 6 original recordings are not the 5 follow-up interviews
+
+Two sets are easy to confuse because both are called interviews.
+
+| | Original recordings (6) | Follow-up interviews (5) |
+|---|---|---|
+| Records | `audio` rows with `kind: interview`: `a_int_jk` (Jungkook), `a_int_tae` (Taehyung), `a_int_hoseok` (Hoseok), `a_int_yoongi` (Yoongi), `a_int_kang` (Principal Kang), `a_tae_conf` (Taehyung's voluntary statement) | `interviews` rows: `iv_hoseok`, `iv_jaehyun`, `iv_yoongi`, `iv_taehyung`, `iv_mingyu` |
+| What the player does | Plays or reads the whole silent recording with live subtitles (`heard:<id>`) | Opens the interview in the Interview app and presents saved evidence at each press step (`iv:<id>` when every step is broken) |
+| Fixed by the author | Yes: the six original interviews, their dialogue and French. Do not edit | No: the follow-ups are Seokjin's second round and are built on the first |
+| Flags | `heard:a_int_*` | `iv:iv_*` (the validator's "Missing follow-ups") |
+| Needed for both endings | all six (section 3b, list A) | `iv_mingyu` through `d_cctv_2025` and `d_tae_conf`; the others only through their lead gates. `r_contra` needs all five `iv:*` flags plus five `heard:` gates |
+
+The first five recordings (`a_int_jk`, `a_int_tae`, `a_int_hoseok`, `a_int_yoongi`, `a_int_kang`) are the `heard:` gates of `r_contra`; `a_tae_conf` is the sixth, delivered at phase 7 and required by `r_family`.
 
 ## 5. Master table: one row per accepted key
 
@@ -271,9 +313,9 @@ Column "Role": **REQUIRED** = sole route (ablation); "alt: 1 of N" = interchange
 | `posts:po_u_2024` | **@hanseong.unfiltered** · spotted: scholarship boy studying alone AGAIN. does he ever go home 😭 (2024-10-08) | Safari / social apps (any phone with the app) | `recovered once req:r_social` | Scroll it into view in the feed or open it (`seen:`/`view:`), or long-press to save. | r_social g1, r_social g2, board ln_mocked | alt: 1 of 7 |
 | `web:w_auction` | **Hanseong’s winter fundraiser, in pictures** · More than four hundred parents, pupils and former students crowded outside the w (2025-12-13) | Safari / social apps (any phone with the app) | always (start) | Open the page in Safari (`view:<id>`) or use the save button. Hidden pages first need a matching search. | r_photo_date g2 | **REQUIRED** (sole route; without it `r_photo_date` and everything after it is unreachable) |
 | `web:w_bamboo` | **Hanseong Bamboo Forest — anonymous board** · **#1184 · 2026-02-11** — is anyone else just… relieved. i’m not proud of it **#1 (2026-02-12) | Safari / social apps (any phone with the app) | always (start) | Open the page in Safari (`view:<id>`) or use the save button. Hidden pages first need a matching search. | r_sehyun g1, r_social g1 | alt: 1 of 3 |
-| `web:w_courier_2025` | **Student, 17, dies in fall at Gangnam private school** · A 17-year-old student died after a fall from a building at Hanseong Academy late (2025-02-17) | Safari / social apps (any phone with the app) | `search:sehyun OR search:kim sehyun OR search:hanseong 2025 OR search:scholarship student death OR search:hanseong fall OR search:student died 2025 OR search:2025 hanseong` AND exact keyword search | Open the page in Safari (`view:<id>`) or use the save button. Hidden pages first need a matching search. | r_sehyun g1 | alt: 1 of 3 |
+| `web:w_courier_2025` | **Student, 17, dies in fall at Gangnam private school** · A 17-year-old student died after a fall from a building at Hanseong Academy late (2025-02-17) | Safari / social apps (any phone with the app) | (`search:sehyun OR search:kim sehyun OR search:hanseong 2025 OR search:scholarship student death OR search:hanseong fall OR search:student died 2025 OR search:2025 hanseong`) AND (`heard:a_int_jk` OR `saved:`/`seen:m:c_jt:name` OR `saved:`/`seen:m:c_jt:saw` OR `saved:`/`seen:notes:n_tae_letter` OR `view:n_tae_letter`) AND exact keyword search | Open the page in Safari (`view:<id>`) or use the save button. Hidden pages first need a matching search. | r_sehyun g1 | alt: 1 of 3 |
 | `web:w_hanseong_lib` | **Library: opening hours and evening study** · **Term-time hours** Monday to Friday, 08:00–22:00 · Saturday, 10:00–17:00 **Seni (2025-09-01) | Safari / social apps (any phone with the app) | always (start) | Open the page in Safari (`view:<id>`) or use the save button. Hidden pages first need a matching search. | r_night g3 | alt: 1 of 5 |
-| `web:w_hanseong_stmt25` | **A statement from Principal Kang Minho** · This is a devastating loss for our school community. Sehyun was a promising stud (2025-02-16) | Safari / social apps (any phone with the app) | `search:sehyun OR search:kim sehyun OR search:hanseong 2025 OR search:scholarship student death` AND exact keyword search | Open the page in Safari (`view:<id>`) or use the save button. Hidden pages first need a matching search. | r_sehyun g1 | alt: 1 of 3 |
+| `web:w_hanseong_stmt25` | **A statement from Principal Kang Minho** · This is a devastating loss for our school community. Sehyun was a promising stud (2025-02-16) | Safari / social apps (any phone with the app) | (`search:sehyun OR search:kim sehyun OR search:hanseong 2025 OR search:scholarship student death`) AND (`heard:a_int_jk` OR `saved:`/`seen:m:c_jt:name` OR `saved:`/`seen:m:c_jt:saw` OR `saved:`/`seen:notes:n_tae_letter` OR `view:n_tae_letter`) AND exact keyword search | Open the page in Safari (`view:<id>`) or use the save button. Hidden pages first need a matching search. | r_sehyun g1 | alt: 1 of 3 |
 
 ## 6. Board slots, links and pins
 

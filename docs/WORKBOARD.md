@@ -8,6 +8,7 @@ Order of work, from the author's priorities: story faithfulness â†’ chronology â
 
 | Issue | Owner | Branch | Files touched |
 |---|---|---|---|
+| #29 Endgame Mail attachment access | Codex | `codex/endgame-mail-attachments` | Mail document routing in `src/apps.js` and browser regression |
 | #4 Master chronology | Claude | `claude/chronology` | `docs/canon/TIMELINE.md`, `test/chronology.js`; `content/*` only for confirmed fixes |
 | #5 Unlock map, clue matrix, spoiler tests | Claude | `claude/progression-map` | `docs/canon/UNLOCK-MAP.md`, `docs/canon/CLUE-MATRIX.md`, `test/spoilers.js` |
 | #6 Saves, refresh, language switching, reset | ChatGPT | `chatgpt/save-lifecycle` | `src/core.js`, `test/save-state.js`, `scripts/check.sh` (first scoped patch) |

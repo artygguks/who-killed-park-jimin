@@ -166,7 +166,10 @@
       "statement 2025",
       "scholarship student death"
     ],
-    "req": "search:sehyun|search:kim sehyun|search:hanseong 2025|search:scholarship student death",
+    "req": [
+      "search:sehyun|search:kim sehyun|search:hanseong 2025|search:scholarship student death",
+      "heard:a_int_jk|saved:m:c_jt:name|seen:m:c_jt:name|saved:m:c_jt:saw|seen:m:c_jt:saw|saved:notes:n_tae_letter|seen:notes:n_tae_letter|view:n_tae_letter"
+    ],
     "rank": 3,
     "body": "This is a devastating loss for our school community.\n\nSehyun was a promising student, a **scholarship recipient** who represented the best of what Hanseong Academy strives to achieve: excellence through merit, opportunity through dedication.\n\nHis death is a reminder that **academic pressure affects all students regardless of background**. We are implementing additional counselling resources and reviewing our mental health support to ensure this is not repeated.\n\nOur thoughts are with his family during this difficult time.\n\n*This page was removed from the school website in April 2025.*",
     "id": "w_hanseong_stmt25",
@@ -288,7 +291,10 @@
       "hanseong fall",
       "2025 hanseong"
     ],
-    "req": "search:sehyun|search:kim sehyun|search:hanseong 2025|search:scholarship student death|search:hanseong fall|search:student died 2025|search:2025 hanseong",
+    "req": [
+      "search:sehyun|search:kim sehyun|search:hanseong 2025|search:scholarship student death|search:hanseong fall|search:student died 2025|search:2025 hanseong",
+      "heard:a_int_jk|saved:m:c_jt:name|seen:m:c_jt:name|saved:m:c_jt:saw|seen:m:c_jt:saw|saved:notes:n_tae_letter|seen:notes:n_tae_letter|view:n_tae_letter"
+    ],
     "hist": {
       "seokjin": "2025-02-17T07:58",
       "taehyung": "2025-02-17T08:20"

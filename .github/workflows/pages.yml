@@ -42,9 +42,10 @@ jobs:
         uses: actions/deploy-pages@v4
       # Uploaded after the deploy: deploy-pages must see only the github-pages artifact in this run.
       - name: Keep the private Writer as a download (not part of the site)
-        if: success() || failure()
+        if: (success() || failure()) && hashFiles('writer-preview/index.html') != ''
         uses: actions/upload-artifact@v4
         with:
           name: writer-preview
           path: writer-preview
           retention-days: 30
+          overwrite: true
