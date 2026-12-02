@@ -121,3 +121,7 @@ body.studio-on .st-floater{display:flex}
 .st-lines li.set{color:#1b1c1f}
 .st-lines li.on{background:#eef0f6;border-radius:4px}
 .st-lines .tt{font-family:ui-monospace,Menlo,monospace;color:#3a5bd9}
+
+/* Private author phone-first view, on desktop as well as mobile. */
+body.studio-on.st-phone #studio{display:none}
+body.studio-on.st-phone #stage{left:0}
