@@ -51,7 +51,7 @@
         NS.S.unread[r.id] = 0; NS.S.lastThread = r.id; NS.save();
         var sc = v.querySelector('.scroll'); if (sc) sc.scrollTop = sc.scrollHeight;
       }
-      if (r.v === 'doc') { NS.viewed('docs', r.id); NS.bindZoom(v); }
+      if (r.v === 'doc' && v && v.querySelector('.docwrap > .paper')) { NS.viewed('docs', r.id); NS.bindZoom(v); }
       if (r.v === 'web') NS.viewed('web', r.id);
       if (r.v === 'person') {
         var ta = v.querySelector('#poiNote'); if (ta) ta.addEventListener('input', function () { NS.S.poiNotes[r.id] = ta.value; NS.save(); });
