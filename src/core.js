@@ -61,6 +61,13 @@
   };
   NS.S = null;
   var saveT = null, saveOwner = null;
+  var savedSnapshot = null, staleSave = false, staleSaveNotice = false;
+  function refreshSaveSnapshot() {
+    savedSnapshot = NS.lsGet(SAVE_KEY);
+    staleSave = false;
+    staleSaveNotice = false;
+    return savedSnapshot;
+  }
   function cancelSave() {
     clearTimeout(saveT);
     saveT = null;
@@ -120,7 +127,7 @@
   }
   NS.load = function () {
     cancelSave();
-    var raw = NS.lsGet(SAVE_KEY);
+    var raw = refreshSaveSnapshot();
     if (raw) {
       try { NS.S = normalizeSave(JSON.parse(raw)); return true; }
       catch (e) {
@@ -131,11 +138,24 @@
     NS.S = NS.freshState();
     return false;
   };
+  function showSaveConflict() {
+    if (!staleSave || staleSaveNotice || typeof document === 'undefined' || document.visibilityState !== 'visible') return;
+    staleSaveNotice = true;
+    NS.emit('saveConflict');
+  }
   function flushSave() {
     var owner = saveOwner;
     cancelSave();
     if (!owner || owner !== NS.S || (NS.preview.studio && NS.preview.noSave)) return;
-    NS.lsSet(SAVE_KEY, JSON.stringify(owner));
+    var next = JSON.stringify(owner), current = NS.lsGet(SAVE_KEY);
+    // Compare with the last snapshot this tab read or wrote. An older tab
+    // must not replace newer progress when it only changes a screen or setting.
+    if (current !== savedSnapshot && current !== next) {
+      staleSave = true;
+      showSaveConflict();
+      return;
+    }
+    if (current === next || NS.lsSet(SAVE_KEY, next)) savedSnapshot = next;
   }
   NS.save = function (now) {
     if (!NS.S || (NS.preview.studio && NS.preview.noSave)) return;
@@ -146,9 +166,15 @@
   // Mobile Safari and quick reloads can terminate the page before the debounce fires.
   if (typeof window.addEventListener === 'function') window.addEventListener('pagehide', flushSave);
   if (typeof document !== 'undefined' && typeof document.addEventListener === 'function') document.addEventListener('visibilitychange', function () {
-    if (document.visibilityState === 'hidden') flushSave();
+    if (document.visibilityState === 'hidden') flushSave(); else showSaveConflict();
   });
-  NS.resetGame = function () { cancelSave(); NS.lsDel(SAVE_KEY); NS.lsDel(SAVE_KEY + '_recovery'); NS.S = NS.freshState(); NS.save(true); };
+  NS.resetGame = function () {
+    cancelSave();
+    NS.lsDel(SAVE_KEY);
+    NS.lsDel(SAVE_KEY + '_recovery');
+    refreshSaveSnapshot();
+    NS.S = NS.freshState(); NS.save(true);
+  };
   NS.exportSave = function () { return 'NSFP1.' + btoa(unescape(encodeURIComponent(JSON.stringify(NS.S)))); };
   NS.recoveryCode = function () {
     var raw = NS.lsGet(SAVE_KEY + '_recovery');
@@ -165,6 +191,7 @@
     if (code.indexOf('NSFP1.') !== 0) throw new Error('This is not a save code from this game.');
     var s = normalizeSave(JSON.parse(decodeURIComponent(escape(atob(code.slice(6))))));
     cancelSave();
+    refreshSaveSnapshot();
     NS.S = s; NS.save(true); return true;
   };
 

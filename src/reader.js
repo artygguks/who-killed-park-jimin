@@ -43,6 +43,23 @@
   function set(code){if(!labels[code])return;lang=code;refreshDictionary();document.documentElement.lang=code;if(NS.S){NS.S.settings.language=code;NS.save(true);}NS.lsSet('nsfp_language',code);display(document.body);if(NS.ui&&NS.ui.rerender&&NS.S&&NS.D&&NS.D().app)NS.ui.rerender();}
   NS.setLanguage=set;
   function panel(cls){const el=document.createElement('section');el.className='reader-panel '+cls;el.setAttribute('role','dialog');el.setAttribute('aria-modal','true');document.querySelector('#os').appendChild(el);return el;}
+  NS.on('saveConflict', () => {
+    const french = lang === 'fr';
+    const el = panel('save-conflict-panel');
+    el.setAttribute('aria-labelledby', 'save-conflict-title');
+    el.innerHTML = '<div class="reader-inner" data-verbatim><h1 id="save-conflict-title"></h1><p></p>' +
+      '<button class="guide-next" data-save-reload></button><button class="guide-link" data-save-stay></button></div>';
+    el.querySelector('h1').textContent = french ? 'La sauvegarde a changé dans un autre onglet' : 'Another tab saved this investigation';
+    el.querySelector('p').textContent = french
+      ? 'Les changements dans cet onglet ne sont plus enregistrés. Rechargez la dernière sauvegarde ou gardez cet onglet ouvert pour exporter une copie dans Réglages.'
+      : 'Changes in this tab are no longer being saved. Reload the latest save, or keep this tab open to export your copy in Settings.';
+    const reload = el.querySelector('[data-save-reload]'), stay = el.querySelector('[data-save-stay]');
+    reload.textContent = french ? 'Charger la dernière sauvegarde' : 'Reload latest save';
+    stay.textContent = french ? 'Garder cet onglet ouvert' : 'Keep this tab open';
+    reload.onclick = () => location.reload();
+    stay.onclick = () => el.remove();
+    reload.focus();
+  });
   function picker(done){const el=panel('language-panel');el.innerHTML='<div class="reader-inner"><h1 data-verbatim>Choose your language</h1><div class="language-list">'+Object.entries(labels).map(([k,v])=>'<button data-lang="'+k+'" lang="'+k+'" data-verbatim>'+v+'<span>›</span></button>').join('')+'</div></div>';el.querySelector('button').focus();el.onclick=e=>{const b=e.target.closest('[data-lang]');if(!b)return;el.remove();set(b.dataset.lang);done();};}
   NS.pickLanguage=picker;
   NS.readerStart=done=>{const saved=NS.S.settings.language||NS.lsGet('nsfp_language');if(!labels[saved]){picker(done);return;}set(saved);done();};
