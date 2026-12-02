@@ -19,3 +19,13 @@ const later=N.apps.evidence.render({v:'interviews'},{});
 assert.ok(later.includes('data-id="iv_hoseok"'));
 assert.ok(!later.includes('data-id="iv_mingyu"'),'later witnesses remain gated');
 console.log('Interviews tile is always visible; follow-up content remains gated.');
+
+const interview=N.apps.evidence.render({v:'interview',id:'iv_hoseok'},{});
+assert.ok(interview.includes('ivtranscript')&&interview.includes('iv-meta')&&interview.includes('iv-actions'));
+assert.ok(interview.includes('INTERVIEW TRANSCRIPT')&&interview.includes('REC'));
+assert.ok(interview.includes('iv-speaker')&&interview.includes('iv-text'));
+assert.ok(!/class="(?:chat|bub|mrow|inputbar|chathead)/.test(interview));
+assert.ok(!interview.includes('iv-file-icon'));
+assert.ok(interview.includes('data-a="ivAsk"'));
+assert.ok(!/data-a="ivAsk"/.test(N.apps.evidence.render({v:'interview',id:'iv_mingyu'},{})));
+console.log('Transcript layout retains interactive questions without chat UI or exposing locked interviews.');

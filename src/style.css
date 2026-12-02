@@ -1224,3 +1224,39 @@ mark.find{background:#ffd60a}
 .ivbar{background:linear-gradient(transparent,var(--bg) 22%);left:0;right:0;bottom:0;padding:22px 10px 30px}
 .ivbar .chips{flex-wrap:wrap;justify-content:center;overflow:visible}
 .ivbar .chips .chiphead{flex-basis:100%;text-align:center}
+
+/* Follow-up interviews — a live official transcript, not Messages. */
+.ivv{--iv-ink:#202a38;--iv-muted:#626e7c;--iv-officer:#315a83;--iv-witness:#7d4d3e;--iv-paper:#fffefa;--iv-rule:#d9dce1;background:var(--bg2);overflow:hidden}
+.os.dark .ivv{--iv-ink:#e7e5df;--iv-muted:#a1a7b0;--iv-officer:#8cb7e1;--iv-witness:#dfac92;--iv-paper:#202124;--iv-rule:#41434a}
+.ivv>.nav{background:var(--bg2)}
+.iv-meta{flex:0 0 auto;margin:108px 16px 10px;padding:0 2px;color:var(--label)}
+.iv-kicker,.iv-paper-head{display:flex;justify-content:space-between;align-items:center;gap:6px;flex-wrap:wrap;font:600 10px/1.35 ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.045em;color:var(--iv-muted)}
+.iv-meta h2{margin:8px 0 3px;font-size:25px;line-height:1.13;font-weight:700;letter-spacing:-.7px;overflow-wrap:anywhere}
+.iv-meta p{margin:0 0 7px;font-size:13px;color:var(--label2)}
+.iv-metadata{display:flex;flex-wrap:wrap;gap:3px 12px;color:var(--label2);font-size:11px;line-height:1.4}
+.ivv>.iv-scroll{padding:0 12px 12px;min-height:0;flex:1 1 0;overflow-anchor:none}
+.ivtranscript{background:var(--iv-paper);color:var(--iv-ink);padding:16px 15px 20px;min-height:100%;border:1px solid var(--iv-rule);border-radius:14px;box-shadow:0 2px 6px #00000008;box-sizing:border-box}
+.iv-paper-head{padding-bottom:10px;border-bottom:1px solid var(--iv-rule);margin-bottom:18px}
+.iv-line{display:grid;grid-template-columns:1fr;gap:4px;padding:0 0 15px;min-width:0}
+.iv-speaker{font:700 10px/1.4 ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.045em;color:var(--iv-witness)}
+.iv-officer .iv-speaker{color:var(--iv-officer)}
+.iv-text{font:400 13px/1.62 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;white-space:pre-wrap;overflow-wrap:anywhere;margin:0;color:var(--iv-ink)}
+.iv-active{border-left:2px solid var(--iv-officer);padding-left:9px;margin-left:-10px}
+.iv-caret{display:inline-block;width:2px;height:1em;background:var(--iv-officer);vertical-align:-2px;margin-left:2px;animation:iv-blink 1s step-end infinite}
+@keyframes iv-blink{50%{opacity:0}}
+.iv-note{margin:0 0 14px;padding:9px 10px;border-left:2px solid var(--orange);background:var(--fill2);border-radius:0 7px 7px 0}
+.iv-note small,.iv-exhibit small{font-size:10px;font-weight:700;color:var(--iv-muted);text-transform:uppercase;letter-spacing:.04em}
+.iv-note p{font-size:12px;line-height:1.45;margin:4px 0 0;overflow-wrap:anywhere}
+.iv-exhibit{display:flex;align-items:center;gap:9px;text-align:left;width:100%;padding:10px;margin:0 0 15px;border:1px solid var(--iv-rule);border-radius:9px;background:var(--fill2);color:var(--iv-ink)}
+.iv-exhibit svg{flex:none;color:var(--iv-officer)}.iv-exhibit span{min-width:0}.iv-exhibit b,.iv-exhibit small{display:block;overflow-wrap:anywhere}.iv-exhibit b{font-size:12px;margin-top:3px}
+.iv-actions{position:relative;flex:0 0 auto;max-height:43%;display:flex;flex-direction:column;min-height:0;gap:7px;padding:9px 13px 27px;background:var(--bg3);border-top:1px solid var(--sep);box-sizing:border-box}
+.iv-status{display:flex;align-items:center;gap:7px;font-size:11px;font-weight:600;color:var(--label2);min-height:18px}
+.iv-status-dot{width:7px;height:7px;border-radius:50%;background:var(--label3);flex:none}.iv-status-dot.live{background:var(--red);box-shadow:0 0 0 3px color-mix(in srgb,var(--red) 12%,transparent)}
+.iv-choices{overflow-y:auto;min-height:0;display:flex;flex-direction:column;gap:5px;overscroll-behavior:contain}
+.iv-choices .chip{flex:none;width:100%;min-height:40px;padding:10px 12px;border-radius:10px;text-align:left;white-space:normal;overflow-wrap:anywhere;font-size:13px;line-height:1.35;font-weight:500;box-shadow:none;background:var(--fill2);color:var(--blue)}
+.iv-choices .chip.primary{background:var(--blue)!important;color:white}.iv-choices .chip.quiet{color:var(--label2);font-style:normal}
+.iv-choices .chiphead{align-self:stretch;text-align:left;white-space:normal;font-size:12px;line-height:1.4;color:var(--label2);padding:3px 0}
+.iv-file-icon{display:grid;place-items:center;width:40px;height:44px;background:var(--fill2);color:var(--blue);border-radius:9px;flex:none}
+@media (prefers-reduced-motion:reduce){.iv-caret{animation:none}}
+
+.iv-rec{color:var(--red);font:700 11px/1 ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.08em}.iv-status>span:last-child{overflow-wrap:anywhere}.ivrow .ivst{white-space:normal;text-align:right;max-width:36%}

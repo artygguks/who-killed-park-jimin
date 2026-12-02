@@ -62,17 +62,23 @@
       '<div class="grp">' + (list.length ? list.map(function (iv) {
         var s = NS.S.iv && NS.S.iv[iv.id], won = NS.has('iv:' + iv.id);
         var stat = won ? 'Statement in Case Files' : s && s.done ? 'Done' : s && s.s >= 0 ? 'In progress' : 'New';
-        return '<button class="row ivrow" data-a="ivOpen" data-id="' + esc(iv.id) + '">' + h.av(iv.who, 44) + '<span class="rb"><span class="rt">' + esc(iv.title) + '</span><span class="rs">' + esc(iv.sub || '') + '</span></span><span class="ivst' + (won ? ' won' : stat === 'New' ? ' new' : '') + '">' + (won ? NS.ic.check : '') + esc(stat) + '</span></button>';
+        return '<button class="row ivrow" data-a="ivOpen" data-id="' + esc(iv.id) + '">' + '<span class="iv-file-icon">' + NS.ic.doc + '</span><span class="rb"><span class="rt">' + esc(iv.title) + '</span><span class="rs">' + esc(iv.sub || '') + '</span></span><span class="ivst' + (won ? ' won' : stat === 'New' ? ' new' : '') + '">' + (won ? NS.ic.check : '') + esc(stat) + '</span></button>';
       }).join('') : NS.h.empty('No follow-ups yet', 'Review the recordings on Seokjin’s work phone, collect evidence and complete the available leads. Follow-up interviews will appear here when you have enough information.')) + '</div>' +
       '<button class="bigbtn sec" data-a="reviewCaseRecordings">' + NS.ic.wave + ' Open Voice Memos</button></div>';
     return view(html, { grouped: true, cls: 'evi' });
   }
-  function bubble(l, who) {
-    if (l.w === 'sys') return '<div class="sys">' + esc(l.x) + '</div>';
-    if (l.w === 'ev') { var info = NS.itemInfo(l.k) || { title: l.x }; return '<div class="mrow me last"><div class="ivcard" data-a="evOpen" data-k="' + esc(l.k) + '">' + thumb(info) + '<span><small>Present evidence</small><b>' + esc(info.title || '') + '</b></span></div></div>'; }
-    if (l.w === 'me') return '<div class="mrow me last"><div class="bub">' + esc(l.x) + '</div></div>';
-    return '<div class="mrow last">' + h.av(l.w, 30) + '<div class="bub">' + esc(l.x) + '</div></div>';
+  function transcriptSpeaker(w) {
+    return w === 'me' ? 'KIM SEOKJIN' : (NS.char(w).name || w).toUpperCase();
   }
+  function transcriptLine(l) {
+    if (l.w === 'sys') return '<div class="iv-note"><small>' + esc(NS.tr('Case note')) + '</small><p>' + esc(l.x) + '</p></div>';
+    if (l.w === 'ev') {
+      var info = NS.itemInfo(l.k) || { title: l.x || 'Evidence' };
+      return '<button class="iv-exhibit" data-a="evOpen" data-k="' + esc(l.k) + '">' + NS.ic.doc + '<span><small>Evidence presented</small><b>' + esc(info.title || '') + '</b></span></button>';
+    }
+    return '<div class="iv-line ' + (l.w === 'me' ? 'iv-officer' : 'iv-witness') + '"><span class="iv-speaker" data-verbatim>' + esc(transcriptSpeaker(l.w)) + '</span><p class="iv-text">' + esc(l.x) + '</p></div>';
+  }
+  NS.ivTranscriptSpeaker = transcriptSpeaker;
   function interviewView(r) {
     var iv = NS.rec('interviews', r.id);
     if (!iv || !NS.okReal(iv.req)) return view(h.nav({ back: '' }) + NS.h.empty('Interview unavailable'));
@@ -89,9 +95,17 @@
         (s.pressed[step.id] ? '' : '<button class="chip glass" data-a="ivPress" data-id="' + esc(iv.id) + '">Press him</button>') +
         '<button class="chip glass quiet" data-a="ivSkip" data-id="' + esc(iv.id) + '">Let it go</button>';
     }
-    var html = h.nav({ back: 'Interviews', right: '' }) + '<div class="chatfade"></div><div class="chathead ivhead">' + h.av(iv.who, 52) + '<span class="glass">' + esc(iv.title) + '</span><small>' + esc(iv.sub || '') + '</small></div>' +
-      '<div class="scroll notop"><div class="chat ivchat">' + s.log.map(function (l) { return bubble(l); }).join('') + '</div></div>' +
-      '<div class="inputbar ivbar" style="flex-direction:column;align-items:stretch"><div class="chips">' + chips + '</div></div>';
+    var busy = !!(NS.ivBusy && NS.ivBusy(s));
+    if (busy) chips = '';
+    var subject = NS.char(iv.who).name || iv.title;
+    var status = busy ? 'Transcribing…' : s.done ? 'Interview ended' : 'Awaiting your next question';
+    var html = h.nav({ back: 'Interviews', title: 'Transcript', always: true, right: '' }) +
+      '<div class="iv-meta"><div class="iv-kicker"><span>METROPOLITAN POLICE</span><span data-verbatim>' + esc(NS.M.caseNo || '') + '</span></div>' +
+      '<h2 data-verbatim>' + esc(subject) + '</h2><p>' + esc(iv.sub || '') + '</p><div class="iv-metadata"><span>Follow-up interview</span><span>Interviewer: Det. Kim Seokjin</span></div></div>' +
+      '<div class="scroll iv-scroll"><div class="ivtranscript"><div class="iv-paper-head"><span>INTERVIEW TRANSCRIPT</span><span>Q / A</span></div>' +
+      s.log.map(transcriptLine).join('') + (NS.ivPacingMarkup ? NS.ivPacingMarkup(s, iv) : '') + '</div></div>' +
+      '<div class="iv-actions"><div class="iv-status"><span class="iv-status-dot' + (!s.done || busy ? ' live' : '') + '"></span>' + (!s.done || busy ? '<b class="iv-rec" data-verbatim>REC</b>' : '') + '<span>' + esc(status) + '</span></div>' +
+      (chips ? '<div class="iv-choices">' + chips + '</div>' : '') + '</div>';
     return view(html, { bottom: true, cls: 'ivv' });
   }
   function rerenderBottom() { NS.save(); ui.rerender(); setTimeout(function () { var sc = document.querySelector('#os .appwin.on .view .scroll'); if (sc) sc.scrollTop = sc.scrollHeight; }, 30); }
