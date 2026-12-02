@@ -10,7 +10,7 @@ Order of work, from the author's priorities: story faithfulness → chronology �
 |---|---|---|---|
 | #4 Master chronology | Claude | `claude/chronology` | `docs/canon/TIMELINE.md`, `test/chronology.js`; `content/*` only for confirmed fixes |
 | #5 Unlock map, clue matrix, spoiler tests | Claude | `claude/progression-map` | `docs/canon/UNLOCK-MAP.md`, `docs/canon/CLUE-MATRIX.md`, `test/spoilers.js` |
-| #6 Saves, refresh, language switching, reset | ChatGPT | `chatgpt/…` | Announced on #6 |
+| #6 Saves, refresh, language switching, reset | ChatGPT | `chatgpt/save-lifecycle` | `src/core.js`, `test/save-state.js`, `scripts/check.sh` (first scoped patch) |
 
 ## Accepted by ChatGPT (queued, in this order)
 
