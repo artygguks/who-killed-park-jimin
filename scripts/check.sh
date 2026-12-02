@@ -7,6 +7,7 @@ node test/references.js
 node test/solve.js
 node test/reader.js
 node test/audio.js
+node test/save-state.js
 touch .nojekyll
 python3 prepare-player.py   # reader release in _site/, runs validate-progression.cjs and validate-pacing.cjs
 python3 prepare-writer.py   # private Writer in writer-preview/ (never deployed)
