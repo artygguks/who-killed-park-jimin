@@ -15,15 +15,27 @@ function rootRecord(t){return rec(t.table,t.id)||t.seed;}
 function objectAt(o,path){return path.reduce((v,k)=>v?.[k],o);}
 function contact(who){const dev=NS.S.active;const existing=NS.list('contacts',c=>c.device===dev&&c.char===who)[0];if(existing)return ref('contacts',existing.id,[],'avatar');const c=rec('characters',who);if(!c)return null;const id='k_'+dev+'_'+who;return {table:'contacts',id,path:[],field:'avatar',seed:{id,device:dev,char:who,name:NS.contactName(dev,who)||c.name}};}
 function keyTarget(k){if(!k)return null;const [t,id,...rest]=k.split(':');if(t==='m'){const c=rec('convs',id),i=c?.msgs?.findIndex(m=>m.id===rest.join(':'));return i>=0?{...ref('convs',id,['msgs',i]),messageId:rest.join(':')}:null;}
+if(t==='reddit'&&rest.length){
+  const handle=rest.join(':');
+  if(!handle||['__proto__','constructor','prototype'].includes(handle))return null;
+  const community=ref(t,id,['users',handle]);
+  return community&&{...community,forumUser:handle};
+}
 if(t==='rposts'&&rest.length){const commentId=rest.join(':');const i=rec(t,id)?.comments?.findIndex(c=>c.id===commentId);return i>=0?{...ref(t,id,['comments',i]),commentId}:null;}
 if((t==='playlists'||t==='listening')&&rest.length){const root=rec(t,id),fields=t==='playlists'?['tracks']:['liked','recent'];for(const field of fields){const index=(root?.[field]||[]).findIndex(item=>item.id===rest.join(':'));if(index>=0)return {...ref(t,id,[field,index]),musicId:rest.join(':'),musicField:field};}return null;}
 return ref(t,id);}
-function current(){const a=NS.D().app;if(!a)return ref('devices',NS.S.active);const r=NS.ui.route();if(a==='spotify'){if(r?.v==='track')return keyTarget('playlists:'+r.id+':'+r.track);if(r?.v==='playlist')return ref('playlists',r.id);const l=NS.list('listening',x=>x.device===NS.S.active)[0];if(l)return ref('listening',l.id);}if(a==='reddit')return r?.v==='post'?ref('rposts',r.id):ref('reddit','main');const map={messages:{conv:'convs',info:'convs'},glimpse:{post:'posts',profile:'profiles',dm:'convs'},chirp:{post:'posts',profile:'profiles',dm:'convs'},notes:{note:'notes'},mail:{mail:'mails'},files:{doc:'docs'},safari:{page:'web'},voicememos:{memo:'audio'},phone:{contact:'contacts',call:'calls',vm:'audio'},evidence:{interview:'interviews',request:'requests',doc:'docs',web:'web'},calendar:{event:'cal'}};
+function current(){const a=NS.D().app;if(!a)return ref('devices',NS.S.active);const r=NS.ui.route();if(a==='spotify'){if(r?.v==='track')return keyTarget(r.entryKey||'playlists:'+r.id+':'+r.track);if(r?.v==='playlist')return ref('playlists',r.id);const l=NS.list('listening',x=>x.device===NS.S.active)[0];if(l)return ref('listening',l.id);}if(a==='reddit')return r?.v==='post'?ref('rposts',r.id):ref('reddit','main');const map={messages:{conv:'convs',info:'convs'},glimpse:{post:'posts',profile:'profiles',dm:'convs'},chirp:{post:'posts',profile:'profiles',dm:'convs'},notes:{note:'notes'},mail:{mail:'mails'},files:{doc:'docs'},safari:{page:'web'},voicememos:{memo:'audio'},phone:{contact:'contacts',call:'calls',vm:'audio'},evidence:{interview:'interviews',request:'requests',doc:'docs',web:'web'},calendar:{event:'cal'}};
 return r?.id&&map[a]?.[r.v]?ref(map[a][r.v],r.id):null;}
 function fromImage(el){const img=el.closest('img');if(!img)return null;const post=el.closest('[data-lp^="posts:"]');let t=post&&keyTarget(post.dataset.lp);const action=el.closest('[data-a="glOpen"],[data-a="chOpen"],[data-a="sharedPost"]');if(!t&&action)t=ref('posts',action.dataset.id);if(!t&&current()?.table==='posts')t=current();const src=img.getAttribute('src');if(t?.table==='posts'){const p=rootRecord(t), matches=(p.imgs||[]).map((id,i)=>({id,i})).filter(x=>h.photoUrl(x.id)===src);if(matches.length===1)return {...t,field:'postImage',index:matches[0].i,photo:matches[0].id};}
 const direct=el.closest('[data-a="openPhoto"]');if(direct&&rec('photos',direct.dataset.id))return ref('photos',direct.dataset.id,[],'src');
 const photos=NS.list('photos').filter(p=>h.photoUrl(p.id)===src);if(photos.length===1)return ref('photos',photos[0].id,[],'src');return null;}
-function target(el){let n=el.closest('[data-w-profile]');if(n)return ref('profiles',n.dataset.wProfile,[],'avatar');n=el.closest('[data-w-group]');if(n&&(!el.closest('[data-w-contact]')||el===n))return ref('convs',n.dataset.wGroup,[],'avatar');n=el.closest('[data-w-contact]');if(n)return contact(n.dataset.wContact);n=el.closest('.x-banner');if(n&&current()?.table==='profiles')return {...current(),field:'banner'};
+function target(el){
+let n=el.closest('[data-w-record]');
+if(n){
+  const item=keyTarget(n.dataset.wRecord);
+  if(item)return {...item,appImage:n.dataset.wImage||null};
+}
+n=el.closest('[data-w-profile]');if(n)return ref('profiles',n.dataset.wProfile,[],'avatar');n=el.closest('[data-w-group]');if(n&&(!el.closest('[data-w-contact]')||el===n))return ref('convs',n.dataset.wGroup,[],'avatar');n=el.closest('[data-w-contact]');if(n)return contact(n.dataset.wContact);n=el.closest('.x-banner');if(n&&current()?.table==='profiles')return {...current(),field:'banner'};
 n=el.closest('[data-a="choose"][data-d][data-i]');if(n)return ref('dialogues',n.dataset.d,['opts',Number(n.dataset.i)]);
 n=el.closest('[data-lp^="playlists:"],[data-lp^="listening:"]');if(n){const music=keyTarget(n.dataset.lp);if(music)return music;}
 const image=fromImage(el);if(image)return image;
@@ -34,13 +46,138 @@ function notify(s){NS.ui.toast(s);}
 function commit(records){if(!NS.canEdit||!NS.author.local)return;const before={};for(const k of Object.keys(records))before[k]=Object.prototype.hasOwnProperty.call(NS.DRAFT,k)?clone(NS.DRAFT[k]):null;undo.push(before);if(undo.length>60)undo.shift();redo=[];apply(records);}
 function apply(records){ST.inlineApply(records);update();}
 function history(from,to){const p=from.pop();if(!p)return;const inverse={};for(const k of Object.keys(p))inverse[k]=Object.prototype.hasOwnProperty.call(NS.DRAFT,k)?clone(NS.DRAFT[k]):null;to.push(inverse);apply(p);}
-const fieldSets={posts:['x','t','place','likes','reposts','views'],profiles:['name','handle','bio','loc','url','followers','followingCount'],contacts:['name','phone','email','birthday','company','note'],characters:['name','full','bio','role'],convs:['name'],notes:['title','body'],docs:['title','body'],web:['title','body','by','section'],mails:['subj','body','fromName','toName'],cal:['title','start','end','place','notes'],audio:['title','desc','subHead'],requests:['title','ask','brief','sendText','fail'],interviews:['title','sub'],devices:['label','short','passHint'],calls:['note','number'],playlists:['title','description','t','color'],listening:[],reddit:['description'],rposts:['by','title','body','t','score','flair','rel','authorNote']};
-const names={x:'Text / caption',f:'Sender ID',t:'Timestamp',label:'Reply text',body:'Body',avatar:'Profile picture',src:'Picture',banner:'Header picture',cover:'Cover artwork',description:'Description',added:'Date added'};
-function open(t){if(document.getElementById('wi-dialog'))return;if(!t)return notify('Open the item you want to edit first');selected=t;const base=rootRecord(t),obj=objectAt(base,t.path);if(!obj)return notify('This item is no longer available');const isMsg=t.table==='convs'&&t.path.length, isOpt=t.table==='dialogues'&&t.path.length;const musicTrack=t.table==='playlists'&&!!t.musicId,musicEntry=t.table==='listening'&&!!t.musicId,musicPlaylist=t.table==='playlists'&&!t.path.length;const inlineFr=musicPlaylist||t.table==='rposts'||t.table==='reddit';const fields=t.commentId?['by','body','t','score','rel','authorNote']:isMsg?['x','f','t']:isOpt?['label']:musicTrack?['title','artist','album','year','added','addedBy']:musicEntry?['playlist','track','t']:fieldSets[t.table]||[];const imageFields=musicPlaylist||musicTrack?['cover']:t.field==='postImage'?['postImage']:t.field?['avatar','banner','src'].includes(t.field)?[t.field]:[]:({contacts:['avatar'],characters:['avatar'],profiles:['avatar','banner'],convs:isMsg?[]:['avatar'],photos:['src'],devices:['wallpaper']}[t.table]||[]);
+const fieldSets={posts:['x','t','place','likes','reposts','views'],profiles:['name','handle','bio','loc','url','followers','followingCount'],contacts:['name','phone','email','birthday','company','note'],characters:['name','full','bio','role'],convs:['name'],notes:['title','body'],docs:['title','body'],web:['title','body','by','section'],mails:['subj','body','fromName','toName'],cal:['title','start','end','place','notes'],audio:['title','desc','subHead'],requests:['title','ask','brief','sendText','fail'],interviews:['title','sub'],devices:['label','short','passHint'],calls:['note','number'],playlists:['title','description','t','color','collaborators'],listening:['profileName'],reddit:['name','description'],rposts:['by','title','body','t','score','flair','mod','cites','rel','authorNote']};
+const names={x:'Text / caption',f:'Sender ID',t:'Timestamp',label:'Reply text',body:'Body',avatar:'Profile picture',src:'Picture',banner:'Header picture',cover:'Cover artwork',description:'Description',added:'Date added',artistImage:'Artist picture',profileName:'Profile display name',cites:'Public sources',mod:'Moderator',parent:'Parent comment ID',about:'About',collaborators:'Collaborator IDs'};
+const listFields=new Set(['collaborators','cites']);
+const textAreas=new Set(['body','x','bio','note','notes','brief','ask','desc','description','authorNote','about']);
+function recordListEditor(field, records, candidates, labelFor, onChange){
+  const fieldset=document.createElement('fieldset');
+  fieldset.className='wi-order';
+  const legend=document.createElement('legend');
+  legend.textContent={tracks:'Playlist tracks',liked:'Liked songs',recent:'Listening history'}[field];
+  fieldset.append(legend);
+  const list=document.createElement('div');
+  fieldset.append(list);
+  let rows=records.slice();
+  function updateRows(){
+    list.replaceChildren();
+    rows.forEach((row,index)=>{
+      const item=document.createElement('div');
+      item.className='wi-order-row';
+      const label=document.createElement('span');
+      label.textContent=labelFor(row);
+      item.append(label);
+      for(const [text,offset] of [['Move up',-1],['Move down',1]]){
+        const button=document.createElement('button');
+        button.type='button';
+        button.textContent=offset<0?'↑':'↓';
+        button.setAttribute('aria-label',text+' '+label.textContent);
+        const destination=index+offset;
+        button.disabled=destination<0||destination>=rows.length;
+        button.onclick=()=>{
+          [rows[index],rows[destination]]=[rows[destination],rows[index]];
+          onChange(rows);
+          updateRows();
+        };
+        item.append(button);
+      }
+      const visibility=document.createElement('button');
+      visibility.type='button';
+      visibility.textContent=row.hiddenFromList?'Show':'Hide';
+      visibility.setAttribute('aria-label',visibility.textContent+' '+label.textContent);
+      visibility.onclick=()=>{
+        // Keep the record and saved-item key intact when changing library membership.
+        const entry={...row,hiddenFromList:!row.hiddenFromList};
+        rows[index]=entry;
+        onChange(rows);
+        updateRows();
+      };
+      item.append(visibility);list.append(item);
+    });
+  }
+  updateRows();
+  if(!candidates.length)return fieldset;
+  const select=document.createElement('select');
+  select.setAttribute('aria-label','Track to add');
+  for(const [index,candidate] of candidates.entries()){
+    const option=document.createElement('option');
+    option.value=index;
+    option.textContent=candidate.track.title+' · '+candidate.track.artist;
+    select.append(option);
+  }
+  const add=document.createElement('button');
+  add.type='button';
+  add.textContent='Add track';
+  add.onclick=()=>{
+    const choice=candidates[Number(select.value)];
+    if(!choice)return;
+    const id=NS.uid(field==='tracks'?'studio_track':'studio_listen');
+    const entry=field==='tracks'?{...clone(choice.track),id}:{id,playlist:choice.playlist.id,track:choice.track.id,t:NS.devNow(choice.playlist.device)};
+    rows=[...rows,entry];
+    onChange(rows);
+    updateRows();
+  };
+  fieldset.append(select,add);
+  return fieldset;
+}
+function validateComment(comments,id,parent){
+  if(!parent)return true;
+  const byId=new Map(comments.map(comment=>[comment.id,comment]));
+  const visited=new Set([id]);
+  for(let key=parent;key;key=byId.get(key).parent){
+    if(visited.has(key)||!byId.has(key))return false;
+    visited.add(key);
+  }
+  return true;
+}
+function open(t){
+if(document.getElementById('wi-dialog'))return;
+if(!t)return notify('Open the item you want to edit first');
+selected=t;
+const base=rootRecord(t),obj=objectAt(base,t.path)||(t.forumUser?{}:null);
+if(!obj)return notify('This item is no longer available');
+const isMsg=t.table==='convs'&&t.path.length, isOpt=t.table==='dialogues'&&t.path.length;
+const musicTrack=t.table==='playlists'&&!!t.musicId,musicEntry=t.table==='listening'&&!!t.musicId,musicPlaylist=t.table==='playlists'&&!t.path.length;
+const musicProfile=t.table==='listening'&&!t.musicId, forumCommunity=t.table==='reddit'&&!t.forumUser, forumPost=t.table==='rposts';
+const inlineFr=musicPlaylist||forumPost||t.table==='reddit';
+const fields=t.forumUser?['name','about']:t.commentId?['by','body','t','score','parent','mod','removed','cites','rel','authorNote']:isMsg?['x','f','t']:isOpt?['label']:musicTrack?['title','artist','album','year','added','addedBy']:musicEntry?['playlist','track','t']:fieldSets[t.table]||[];
+const appImages=musicTrack?['cover','artistImage']:musicPlaylist?['cover']:musicProfile||t.forumUser?['avatar']:forumCommunity?['banner','avatar']:forumPost?['image']:[];
+const imageFields=t.appImage&&appImages.includes(t.appImage)?[t.appImage]:appImages.length?appImages:t.field==='postImage'?['postImage']:t.field?['avatar','banner','src'].includes(t.field)?[t.field]:[]:({contacts:['avatar'],characters:['avatar'],profiles:['avatar','banner'],convs:isMsg?[]:['avatar'],photos:['src'],devices:['wallpaper']}[t.table]||[]);
 const modal=document.createElement('div');modal.id='wi-dialog';modal.innerHTML='<section role="dialog" aria-modal="true"><header><b>Edit here</b><button type="button" data-close aria-label="Close">×</button></header><div class="wi-info">'+esc(t.table+' / '+t.id+(isMsg?' / '+t.messageId:''))+'</div><div class="wi-fields"></div><div class="wi-images"></div><div class="wi-status" aria-live="polite"></div><footer><button type="button" data-more>Full record</button><button type="button" data-close>Cancel</button><button type="button" data-save>Save changes</button></footer></section>';
 document.body.append(modal);const fieldsBox=modal.querySelector('.wi-fields'),images=modal.querySelector('.wi-images'),status=modal.querySelector('.wi-status');const changes={};let pending=false;
-for(const f of fields){const label=document.createElement('label');label.textContent=names[f]||f;let input=document.createElement(['body','x','bio','note','notes','brief','ask','desc','description','authorNote'].includes(f)?'textarea':'input');input.value=obj[f]??'';if(input.tagName==='TEXTAREA')input.rows=4;if(typeof obj[f]==='number')input.type='number';label.append(input);fieldsBox.append(label);input.oninput=()=>{changes[f]=input.type==='number'?Number(input.value):input.value;};}
-let french=[];for(const f of fields.filter(f=>['x','label','body','title','bio','name','subj','notes','note','ask','brief','desc','description'].includes(f)&&typeof obj[f]==='string'&&(obj[f]||musicPlaylist)&&!musicTrack&&!musicEntry)){let label=document.createElement('label');label.textContent='French — '+(names[f]||f);let input=document.createElement('textarea');input.rows=3;input.value=inlineFr?(obj.fr?.[f]??obj[f]):(NS.M.frenchEdits?.[obj[f]]??window.NS_LOCALES?.fr?.[obj[f]]??obj[f]);label.append(input);fieldsBox.append(label);input.oninput=()=>{const hit=french.find(x=>x.f===f);if(hit)hit.value=input.value;else french.push({f,value:input.value});};}
+for(const f of fields){
+  const label=document.createElement('label');
+  label.textContent=names[f]||f;
+  const input=document.createElement(textAreas.has(f)?'textarea':'input');
+  if(input.tagName==='TEXTAREA')input.rows=4;
+  if(f==='mod'||f==='removed'){
+    input.type='checkbox';
+    input.checked=!!obj[f];
+  }else{
+    if(typeof obj[f]==='number')input.type='number';
+    input.value=listFields.has(f)?(obj[f]||[]).join(', '):obj[f]??'';
+  }
+  label.append(input);
+  fieldsBox.append(label);
+  input.oninput=()=>{
+    if(input.type==='checkbox')changes[f]=input.checked;
+    else if(input.type==='number')changes[f]=Number(input.value);
+    else if(listFields.has(f))changes[f]=input.value.split(',').map(s=>s.trim()).filter(Boolean);
+    else changes[f]=input.value;
+  };
+}
+if(musicPlaylist||musicProfile){
+  const catalog=NS.list('playlists',item=>item.device===base.device)
+    .flatMap(playlist=>(playlist.tracks||[]).map(track=>({playlist,track})));
+  const labelFor=row=>{
+    const song=musicPlaylist?row:catalog.find(({playlist,track})=>playlist.id===row.playlist&&track.id===row.track)?.track;
+    return song?song.title+' · '+song.artist:row.id;
+  };
+  for(const field of musicPlaylist?['tracks']:['liked','recent']){
+    fieldsBox.append(recordListEditor(field,obj[field]||[],catalog,labelFor,rows=>{changes[field]=rows;}));
+  }
+}
+let french=[];for(const f of fields.filter(f=>['x','label','body','title','bio','name','subj','notes','note','ask','brief','desc','description','about'].includes(f)&&(typeof obj[f]==='string'||f==='about'&&t.forumUser)&&(obj[f]||musicPlaylist||t.forumUser)&&!musicTrack&&!musicEntry&&!(forumCommunity&&f==='name')&&!(t.forumUser&&f==='name'))){let label=document.createElement('label');label.textContent='French — '+(names[f]||f);let input=document.createElement('textarea');input.rows=3;input.value=inlineFr?(obj.fr?.[f]??obj[f]??''):(NS.M.frenchEdits?.[obj[f]]??window.NS_LOCALES?.fr?.[obj[f]]??obj[f]);label.append(input);fieldsBox.append(label);input.oninput=()=>{const hit=french.find(x=>x.f===f);if(hit)hit.value=input.value;else french.push({f,value:input.value});};}
 if(!fields.length&&!imageFields.length)fieldsBox.textContent='Open the full record to edit this item.';
 let uploaded={};for(const f of imageFields){const label=document.createElement('label');label.textContent=names[f]||'Replace '+f;const inp=document.createElement('input');inp.type='file';inp.accept='image/*';label.append(inp);images.append(label);inp.onchange=async()=>{if(!inp.files[0])return;pending=true;modal.querySelector('[data-save]').disabled=true;status.textContent='Reading picture…';try{uploaded[f]=await NS.author.imageFile(inp.files[0]);status.textContent='Picture ready to save';}catch(e){status.textContent='Could not read the image. Try JPEG or PNG.';}finally{pending=false;modal.querySelector('[data-save]').disabled=false;}};}
 const close=()=>modal.remove();modal.querySelectorAll('[data-close]').forEach(b=>b.onclick=close);modal.querySelector('[data-more]').onclick=()=>{close();ST.editKey(t.table+':'+t.id);document.body.classList.remove('st-phone');};
@@ -50,8 +187,21 @@ add.onclick=()=>{const c=clone(rootRecord(t));const old=c.msgs||[];const m=isMsg
 if(isMsg){const del=document.createElement('button');del.type='button';del.textContent='Delete message';fieldsBox.append(del);del.onclick=()=>{const key='m:'+t.id+':'+t.messageId;const c=clone(rootRecord(t));if(JSON.stringify(NS.ST).includes(JSON.stringify(key))||c.msgs.some(m=>m.re===t.messageId)){status.textContent='This message may be referenced by evidence or replies. Keep its ID and edit its text instead.';return;}if(!window.confirm('Delete this message from the draft?'))return;c.msgs=c.msgs.filter(m=>m.id!==t.messageId);commit({['convs/'+c.id]:c});close();};}
 }
 modal.querySelector('[data-save]').onclick=()=>{if(pending)return;const fresh=clone(rootRecord(t));let dest=objectAt(fresh,t.path);if(t.messageId){dest=fresh.msgs.find(m=>m.id===t.messageId);if(!dest){status.textContent='Message changed; reopen it.';return;}}
-if(t.commentId){dest=fresh.comments?.find(comment=>comment.id===t.commentId);if(!dest){status.textContent='Comment changed; reopen it.';return;}}
+if(t.commentId){
+  dest=fresh.comments?.find(comment=>comment.id===t.commentId);
+  if(!dest){status.textContent='Comment changed; reopen it.';return;}
+  if(Object.hasOwn(changes,'parent')&&!validateComment(fresh.comments,t.commentId,changes.parent)){status.textContent='Choose an existing parent outside this reply’s branch.';return;}
+}
+if(t.forumUser){
+  fresh.users={...fresh.users};
+  dest=Object.assign({},Object.hasOwn(fresh.users,t.forumUser)?fresh.users[t.forumUser]:null);
+  fresh.users[t.forumUser]=dest;
+}
 if(t.musicId){dest=(fresh[t.musicField]||[]).find(m=>m.id===t.musicId);if(!dest){status.textContent='Music item changed; reopen it.';return;}}
+if(forumCommunity&&Object.hasOwn(changes,'name')&&!/^[a-zA-Z0-9_]{3,21}$/.test(changes.name)){
+  status.textContent='Use 3–21 letters, digits or underscores for the community name.';
+  return;
+}
 Object.assign(dest,changes);const records={};if(inlineFr&&french.length){dest.fr={...dest.fr};for(const item of french)dest.fr[item.f]=item.value;records[t.table+'/'+t.id]=fresh;}for(const [f,url] of Object.entries(uploaded)){if(f==='postImage'){const p=clone(rec('photos',t.photo));if(!p)continue;p.id='p_studio_'+t.id+'_'+t.index;p.device='world';p.src=url;delete p.pending;p.studioReplaced=true;fresh.imgs[t.index]=p.id;records['photos/'+p.id]=p;}else if(f==='wallpaper'){fresh.wallpaper={...fresh.wallpaper,img:url};}else{dest[f]=url;if(t.table==='photos'){delete dest.pending;dest.studioReplaced=true;}}}
 if(Object.keys(changes).length||Object.keys(uploaded).length)records[t.table+'/'+t.id]=fresh;
 if(!inlineFr&&!musicTrack&&!musicEntry&&(french.length||Object.keys(changes).some(f=>typeof obj[f]==='string'&&(NS.M.frenchEdits?.[obj[f]]!==undefined||window.NS_LOCALES?.fr?.[obj[f]]!==undefined)))){const meta=clone(NS.M);meta.frenchEdits={...meta.frenchEdits};for(const f of Object.keys(changes)){const original=obj[f];if(typeof original==='string'&&typeof changes[f]==='string'&&changes[f]!==original){const translation=meta.frenchEdits[original]??window.NS_LOCALES?.fr?.[original];if(translation!==undefined)meta.frenchEdits[changes[f]]=translation;}}for(const item of french)meta.frenchEdits[changes[item.f]??obj[item.f]]=item.value;records['meta/'+meta.id]=meta;}
@@ -62,6 +212,6 @@ function update(){if(!bar)return;bar.querySelector('[data-mode]').textContent=ed
 function toggle(){editing=!editing;update();if(editing){NS.preview.all=true;document.body.classList.add('st-phone');if(NS.D().app)NS.ui.rerender();else NS.ui.renderAll();NS.ui.fit();notify('Tap the item you want to edit');}}
 const init=ST.init;ST.init=function(){init.apply(this,arguments);if(bar||!NS.canEdit)return;bar=document.createElement('div');bar.id='wi-bar';bar.innerHTML='<button data-mode>Edit on phone</button><button data-undo>Undo</button><button data-redo>Redo</button><button data-screen>Edit screen</button>';document.body.append(bar);bar.querySelector('[data-mode]').onclick=toggle;bar.querySelector('[data-undo]').onclick=()=>history(undo,redo);bar.querySelector('[data-redo]').onclick=()=>history(redo,undo);bar.querySelector('[data-screen]').onclick=()=>open(current());update();};
 document.addEventListener('click',e=>{if(document.getElementById('wi-dialog')||!editing||!NS.preview.studio||!e.target.closest('#os')||e.target.closest('.nav,.phone-back,.socbar,.homebar,[data-a="back"],[data-a="phoneBack"],[data-a="tab"],[data-a="openApp"],[data-a="switcher"]'))return;const t=target(e.target);if(!t)return;e.preventDefault();e.stopImmediatePropagation();open(t);},true);
-const style=document.createElement('style');style.id='writer-inline-style';style.textContent='#wi-bar{display:none;position:fixed;z-index:10001;left:50%;bottom:max(8px,env(safe-area-inset-bottom));transform:translateX(-50%);gap:5px;padding:6px;border:1px solid #ffffff35;border-radius:16px;background:#202124ed;color:white;box-shadow:0 6px 25px #0005;white-space:nowrap}body.studio-on #wi-bar{display:flex}#wi-bar button,#wi-dialog button{border:0;border-radius:10px;padding:10px;background:#43454b;color:white;font:600 13px system-ui;cursor:pointer}#wi-bar button:disabled{opacity:.35}#wi-bar [data-mode],#wi-dialog [data-save]{background:#1967d2}#wi-dialog{position:fixed;inset:0;z-index:10002;background:#0006;display:grid;place-items:center;padding:12px;font:15px system-ui;color:#eee}#wi-dialog section{width:min(440px,100%);max-height:85dvh;overflow:auto;background:#202124;border:1px solid #53565b;border-radius:20px;padding:15px;box-shadow:0 15px 60px #0008}#wi-dialog header,#wi-dialog footer{display:flex;gap:8px;align-items:center;justify-content:space-between}#wi-dialog .wi-info{font-size:12px;color:#aab1bb;margin:6px 0 12px;overflow-wrap:anywhere}#wi-dialog label{display:block;font-size:13px;font-weight:600;margin:12px 0}#wi-dialog input,#wi-dialog textarea{display:block;width:100%;margin-top:5px;padding:10px;border:1px solid #666;background:#303238;color:white;border-radius:9px;font:16px system-ui;box-sizing:border-box}#wi-dialog .wi-status{font-size:13px;margin:9px 0;color:#a8cdfb}.wi-editing #os [data-lp],.wi-editing #os [data-w-contact],.wi-editing #os [data-w-profile]{cursor:crosshair}';
+const style=document.createElement('style');style.id='writer-inline-style';style.textContent='#wi-bar{display:none;position:fixed;z-index:10001;left:50%;bottom:max(8px,env(safe-area-inset-bottom));transform:translateX(-50%);gap:5px;padding:6px;border:1px solid #ffffff35;border-radius:16px;background:#202124ed;color:white;box-shadow:0 6px 25px #0005;white-space:nowrap}body.studio-on #wi-bar{display:flex}#wi-bar button,#wi-dialog button{border:0;border-radius:10px;padding:10px;background:#43454b;color:white;font:600 13px system-ui;cursor:pointer}#wi-bar button:disabled{opacity:.35}#wi-bar [data-mode],#wi-dialog [data-save]{background:#1967d2}#wi-dialog{position:fixed;inset:0;z-index:10002;background:#0006;display:grid;place-items:center;padding:12px;font:15px system-ui;color:#eee}#wi-dialog section{width:min(440px,100%);max-height:85dvh;overflow:auto;background:#202124;border:1px solid #53565b;border-radius:20px;padding:15px;box-shadow:0 15px 60px #0008}#wi-dialog header,#wi-dialog footer{display:flex;gap:8px;align-items:center;justify-content:space-between}#wi-dialog .wi-info{font-size:12px;color:#aab1bb;margin:6px 0 12px;overflow-wrap:anywhere}#wi-dialog label{display:block;font-size:13px;font-weight:600;margin:12px 0}#wi-dialog input,#wi-dialog textarea{display:block;width:100%;margin-top:5px;padding:10px;border:1px solid #666;background:#303238;color:white;border-radius:9px;font:16px system-ui;box-sizing:border-box}#wi-dialog .wi-status{font-size:13px;margin:9px 0;color:#a8cdfb}#wi-dialog .wi-order{border:1px solid #666;border-radius:8px;margin:12px 0;padding:8px}#wi-dialog .wi-order-row{display:flex;align-items:center;gap:4px;padding:4px 0}#wi-dialog .wi-order-row span{flex:1;min-width:0;overflow-wrap:anywhere}#wi-dialog .wi-order-row button:disabled{opacity:.35}#wi-dialog input[type=checkbox]{width:auto;margin:8px 0}#wi-dialog select{max-width:100%;margin:8px 5px 8px 0}.wi-editing #os [data-w-record],.wi-editing #os [data-lp],.wi-editing #os [data-w-contact],.wi-editing #os [data-w-profile]{cursor:crosshair}';
 document.head.append(style);
 })(window.NS);
