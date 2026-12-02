@@ -1,0 +1,21 @@
+/* Check Evidence's Interviews navigation independently of unlock progress. */
+'use strict';
+const fs=require('node:fs'),vm=require('node:vm'),path=require('node:path'),assert=require('node:assert/strict');
+const root=path.join(__dirname,'..');
+const ctx={console,Date,setTimeout:()=>0,clearTimeout:()=>0,setInterval:()=>0,localStorage:{getItem:()=>null,setItem:()=>{},removeItem:()=>{}}};ctx.window=ctx;vm.createContext(ctx);
+for(const f of ['util','core'])vm.runInContext(fs.readFileSync(path.join(root,'src',f+'.js'),'utf8'),ctx);
+const N=ctx.NS;N.BASE=JSON.parse(fs.readFileSync(path.join(root,'test/story.plain.json'),'utf8'));N.mergeStory();N.S=N.freshState();
+N.ui={actions:{}};N.apps={evidence:{act:{},render:()=>'',after:()=>{}}};
+N.h={nav:()=>'',empty:(a,b)=>a+' '+b,av:()=>''};N.view=x=>x;N.big=(a,b)=>a+' '+b;N.tr=x=>x;
+vm.runInContext(fs.readFileSync(path.join(root,'src/interact.js'),'utf8'),ctx);
+const tile=()=>N.interactTiles().find(t=>t[0]==='interviews');
+assert.equal(tile()[2],'Not yet available');
+const early=N.apps.evidence.render({v:'interviews'},{});
+assert.ok(early.includes('No follow-ups yet')&&early.includes('reviewCaseRecordings'));
+assert.ok(!early.includes('data-a="ivOpen"'),'no early witness names');
+N.S.flags['req:r_last']=1;N.S.flags['in:hoseok']=1;N.S.flags['heard:a_int_hoseok']=1;
+assert.ok(tile()[5]>0);
+const later=N.apps.evidence.render({v:'interviews'},{});
+assert.ok(later.includes('data-id="iv_hoseok"'));
+assert.ok(!later.includes('data-id="iv_mingyu"'),'later witnesses remain gated');
+console.log('Interviews tile is always visible; follow-up content remains gated.');
