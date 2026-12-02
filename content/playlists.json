@@ -1,0 +1,381 @@
+{
+  "pl_j_practice": {
+    "id": "pl_j_practice",
+    "device": "jimin",
+    "title": "practice",
+    "description": "stuff for the studio",
+    "fr": {
+      "title": "entraînement",
+      "description": "pour les répétitions"
+    },
+    "t": "2025-08-03T17:00",
+    "color": "#7e475a",
+    "collaborators": [
+      "hoseok"
+    ],
+    "tracks": [
+      {
+        "id": "pl_j_practice_t1",
+        "title": "Into You",
+        "artist": "Ariana Grande",
+        "album": "Dangerous Woman",
+        "year": 2016,
+        "added": "2025-08-03T17:00",
+        "addedBy": "jimin"
+      },
+      {
+        "id": "pl_j_practice_t2",
+        "title": "2 On",
+        "artist": "Tinashe",
+        "album": "Aquarius",
+        "year": 2014,
+        "added": "2025-08-03T17:00",
+        "addedBy": "hoseok"
+      },
+      {
+        "id": "pl_j_practice_t3",
+        "title": "ALIEN SUPERSTAR",
+        "artist": "Beyoncé",
+        "album": "RENAISSANCE",
+        "year": 2022,
+        "added": "2025-08-03T17:00",
+        "addedBy": "jimin"
+      },
+      {
+        "id": "pl_j_practice_t4",
+        "title": "Blinding Lights",
+        "artist": "The Weeknd",
+        "album": "After Hours",
+        "year": 2020,
+        "added": "2025-08-03T17:00",
+        "addedBy": "hoseok"
+      },
+      {
+        "id": "pl_j_practice_t5",
+        "title": "Houdini",
+        "artist": "Dua Lipa",
+        "album": "Radical Optimism",
+        "year": 2024,
+        "added": "2025-08-03T17:00",
+        "addedBy": "jimin"
+      }
+    ]
+  },
+  "pl_j_commute": {
+    "id": "pl_j_commute",
+    "device": "jimin",
+    "title": "on the way",
+    "description": "anything that makes the bus less boring",
+    "fr": {
+      "title": "dans les transports",
+      "description": "tout ce qui rend le trajet moins interminable"
+    },
+    "t": "2025-09-10T08:00",
+    "color": "#355f63",
+    "collaborators": [],
+    "tracks": [
+      {
+        "id": "pl_j_commute_t1",
+        "title": "Good Days",
+        "artist": "SZA",
+        "album": "SOS",
+        "year": 2022,
+        "added": "2025-09-10T08:00",
+        "addedBy": "jimin"
+      },
+      {
+        "id": "pl_j_commute_t2",
+        "title": "Pink + White",
+        "artist": "Frank Ocean",
+        "album": "Blonde",
+        "year": 2016,
+        "added": "2025-09-10T08:00",
+        "addedBy": "jimin"
+      },
+      {
+        "id": "pl_j_commute_t3",
+        "title": "Ditto",
+        "artist": "NewJeans",
+        "album": "OMG",
+        "year": 2023,
+        "added": "2025-09-10T08:00",
+        "addedBy": "jimin"
+      },
+      {
+        "id": "pl_j_commute_t4",
+        "title": "Snooze",
+        "artist": "SZA",
+        "album": "SOS",
+        "year": 2022,
+        "added": "2025-09-10T08:00",
+        "addedBy": "jimin"
+      },
+      {
+        "id": "pl_j_commute_t5",
+        "title": "Levitating",
+        "artist": "Dua Lipa",
+        "album": "Future Nostalgia",
+        "year": 2020,
+        "added": "2025-09-10T08:00",
+        "addedBy": "jimin"
+      }
+    ]
+  },
+  "pl_t_film": {
+    "id": "pl_t_film",
+    "device": "taehyung",
+    "title": "film rolls",
+    "description": "for walking around with my camera",
+    "fr": {
+      "title": "pellicules",
+      "description": "pour mes balades avec l’appareil"
+    },
+    "t": "2024-12-01T15:00",
+    "color": "#5b5241",
+    "collaborators": [],
+    "tracks": [
+      {
+        "id": "pl_t_film_t1",
+        "title": "Blue in Green",
+        "artist": "Miles Davis",
+        "album": "Kind of Blue",
+        "year": 1959,
+        "added": "2024-12-01T15:00",
+        "addedBy": "taehyung"
+      },
+      {
+        "id": "pl_t_film_t2",
+        "title": "From The Start",
+        "artist": "Laufey",
+        "album": "Bewitched",
+        "year": 2023,
+        "added": "2024-12-01T15:00",
+        "addedBy": "taehyung"
+      },
+      {
+        "id": "pl_t_film_t3",
+        "title": "Pink + White",
+        "artist": "Frank Ocean",
+        "album": "Blonde",
+        "year": 2016,
+        "added": "2024-12-01T15:00",
+        "addedBy": "taehyung"
+      },
+      {
+        "id": "pl_t_film_t4",
+        "title": "seasons",
+        "artist": "wave to earth",
+        "album": "summer flows 0.02",
+        "year": 2020,
+        "added": "2024-12-01T15:00",
+        "addedBy": "taehyung"
+      },
+      {
+        "id": "pl_t_film_t5",
+        "title": "TOMBOY",
+        "artist": "HYUKOH",
+        "album": "23",
+        "year": 2017,
+        "added": "2024-12-01T15:00",
+        "addedBy": "taehyung"
+      }
+    ]
+  },
+  "pl_t_home": {
+    "id": "pl_t_home",
+    "device": "taehyung",
+    "title": "room",
+    "description": "",
+    "fr": {
+      "title": "ma chambre",
+      "description": ""
+    },
+    "t": "2025-06-02T22:00",
+    "color": "#4b536b",
+    "collaborators": [],
+    "tracks": [
+      {
+        "id": "pl_t_home_t1",
+        "title": "Through the Night",
+        "artist": "IU",
+        "album": "Palette",
+        "year": 2017,
+        "added": "2025-06-02T22:00",
+        "addedBy": "taehyung"
+      },
+      {
+        "id": "pl_t_home_t2",
+        "title": "Let You Break My Heart Again",
+        "artist": "Laufey",
+        "album": "Let You Break My Heart Again - Single",
+        "year": 2021,
+        "added": "2025-06-02T22:00",
+        "addedBy": "taehyung"
+      },
+      {
+        "id": "pl_t_home_t3",
+        "title": "Bags",
+        "artist": "Clairo",
+        "album": "Immunity",
+        "year": 2019,
+        "added": "2025-06-02T22:00",
+        "addedBy": "taehyung"
+      },
+      {
+        "id": "pl_t_home_t4",
+        "title": "Self Control",
+        "artist": "Frank Ocean",
+        "album": "Blonde",
+        "year": 2016,
+        "added": "2025-06-02T22:00",
+        "addedBy": "taehyung"
+      },
+      {
+        "id": "pl_t_home_t5",
+        "title": "Moon Song",
+        "artist": "Phoebe Bridgers",
+        "album": "Punisher",
+        "year": 2020,
+        "added": "2025-06-02T22:00",
+        "addedBy": "taehyung"
+      }
+    ]
+  },
+  "pl_s_study": {
+    "id": "pl_s_study",
+    "device": "sehyun",
+    "title": "3f",
+    "description": "for working in the library",
+    "fr": {
+      "title": "3e étage",
+      "description": "pour travailler à la bibliothèque"
+    },
+    "t": "2024-09-04T20:00",
+    "color": "#385968",
+    "collaborators": [
+      [
+        "Take Five",
+        "The Dave Brubeck Quartet",
+        "Time Out",
+        1959
+      ]
+    ],
+    "tracks": [
+      {
+        "id": "pl_s_study_t1",
+        "title": "Clair de lune",
+        "artist": "Claude Debussy",
+        "album": "Suite bergamasque",
+        "year": 1905,
+        "added": "2024-09-04T20:00",
+        "addedBy": "sehyun"
+      },
+      {
+        "id": "pl_s_study_t2",
+        "title": "Blue in Green",
+        "artist": "Miles Davis",
+        "album": "Kind of Blue",
+        "year": 1959,
+        "added": "2024-09-04T20:00",
+        "addedBy": [
+          "Take Five",
+          "The Dave Brubeck Quartet",
+          "Time Out",
+          1959
+        ]
+      },
+      {
+        "id": "pl_s_study_t3",
+        "title": "Through the Night",
+        "artist": "IU",
+        "album": "Palette",
+        "year": 2017,
+        "added": "2024-09-04T20:00",
+        "addedBy": "sehyun"
+      },
+      {
+        "id": "pl_s_study_t4",
+        "title": "seasons",
+        "artist": "wave to earth",
+        "album": "summer flows 0.02",
+        "year": 2020,
+        "added": "2024-09-04T20:00",
+        "addedBy": [
+          "Take Five",
+          "The Dave Brubeck Quartet",
+          "Time Out",
+          1959
+        ]
+      },
+      {
+        "id": "pl_s_study_t5",
+        "title": "From The Start",
+        "artist": "Laufey",
+        "album": "Bewitched",
+        "year": 2023,
+        "added": "2024-09-04T20:00",
+        "addedBy": "sehyun"
+      }
+    ]
+  },
+  "pl_s_bus": {
+    "id": "pl_s_bus",
+    "device": "sehyun",
+    "title": "7016",
+    "description": "morning bus",
+    "fr": {
+      "title": "7016",
+      "description": "le bus du matin"
+    },
+    "t": "2024-10-12T08:00",
+    "color": "#56735a",
+    "collaborators": [],
+    "tracks": [
+      {
+        "id": "pl_s_bus_t1",
+        "title": "Time of Our Life",
+        "artist": "DAY6",
+        "album": "The Book of Us : Gravity",
+        "year": 2019,
+        "added": "2024-10-12T08:00",
+        "addedBy": "sehyun"
+      },
+      {
+        "id": "pl_s_bus_t2",
+        "title": "TOMBOY",
+        "artist": "HYUKOH",
+        "album": "23",
+        "year": 2017,
+        "added": "2024-10-12T08:00",
+        "addedBy": "sehyun"
+      },
+      {
+        "id": "pl_s_bus_t3",
+        "title": "Ditto",
+        "artist": "NewJeans",
+        "album": "OMG",
+        "year": 2023,
+        "added": "2024-10-12T08:00",
+        "addedBy": "sehyun"
+      },
+      {
+        "id": "pl_s_bus_t4",
+        "title": "Through the Night",
+        "artist": "IU",
+        "album": "Palette",
+        "year": 2017,
+        "added": "2024-10-12T08:00",
+        "addedBy": "sehyun"
+      },
+      {
+        "id": "pl_s_bus_t5",
+        "title": "Love wins all",
+        "artist": "IU",
+        "album": "The Winning",
+        "year": 2024,
+        "added": "2024-10-12T08:00",
+        "addedBy": "sehyun"
+      }
+    ]
+  }
+}
