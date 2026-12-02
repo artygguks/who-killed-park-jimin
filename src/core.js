@@ -106,6 +106,14 @@
     if (s.evScroll !== undefined && !isMap(s.evScroll)) s.evScroll = {};
     if (s.pending.some(function (p) { return !isMap(p) || !isMap(p.a) || !Number.isFinite(p.due); })) throw new Error('Invalid pending actions.');
     if (Object.keys(s.threads).some(function (id) { return !Array.isArray(s.threads[id]); })) throw new Error('Invalid message threads.');
+    // Drop only unusable entries; otherwise one corrupt bubble can block the whole thread
+    // and cause the action runner to consume a new message without delivering it.
+    Object.keys(s.threads).forEach(function (id) {
+      s.threads[id] = s.threads[id].filter(function (m) {
+        return isMap(m) && typeof m.id === 'string' && m.id.length > 0 &&
+          typeof m.from === 'string' && m.from.length > 0;
+      });
+    });
     // Preserve bookmarks when their display ordering is damaged or missing.
     s.savedOrder = Array.from(new Set(s.savedOrder.filter(function (k) { return typeof k === 'string' && Object.prototype.hasOwnProperty.call(s.saved, k); }).concat(Object.keys(s.saved))));
     return s;
@@ -144,7 +152,13 @@
   NS.exportSave = function () { return 'NSFP1.' + btoa(unescape(encodeURIComponent(JSON.stringify(NS.S)))); };
   NS.recoveryCode = function () {
     var raw = NS.lsGet(SAVE_KEY + '_recovery');
-    return raw === null ? null : 'NSFP1.' + btoa(unescape(encodeURIComponent(raw)));
+    if (raw === null) return null;
+    try { return 'NSFP1.' + btoa(unescape(encodeURIComponent(raw))); }
+    catch (e) {
+      // A damaged localStorage string can contain isolated UTF-16 surrogates.
+      // JSON quoting preserves those exact code units as escaped text for manual recovery.
+      return 'NSFPRAW.' + JSON.stringify(raw);
+    }
   };
   NS.importSave = function (code) {
     code = String(code || '').trim();
