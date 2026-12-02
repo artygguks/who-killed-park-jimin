@@ -107,7 +107,8 @@
             "msg": "namjoon",
             "x": "Right. Of course."
           }
-        ]
+        ],
+        "req": "view:ev_j_lib3|read:c_jh|view:po_j_lib"
       },
       {
         "label": "How's his mother?",
@@ -248,5 +249,58 @@
       }
     ],
     "id": "dl_photos"
+  },
+  "dl_report_jimin": {
+    "id": "dl_report_jimin",
+    "order": -1,
+    "thread": "namjoon",
+    "req": [
+      "ask_report_jimin",
+      "!ask_start",
+      "!req:r_last"
+    ],
+    "head": "Send an update to Namjoon",
+    "opts": [
+      {
+        "label": "I got into Jimin’s phone.",
+        "canon": true,
+        "alt": true,
+        "then": [
+          {
+            "d": 4,
+            "msg": "namjoon",
+            "x": "Fast. The lab’s been at it since eight."
+          },
+          {
+            "d": 4,
+            "msg": "namjoon",
+            "x": "I’m in interviews until five. Can you start on it? His last evening: where he was, who he was talking to."
+          },
+          {
+            "d": 2,
+            "flag": "ask_start"
+          }
+        ]
+      },
+      {
+        "label": "I’ve started looking through Jimin’s phone.",
+        "then": [
+          {
+            "d": 4,
+            "msg": "namjoon",
+            "x": "Fast. The lab’s been at it since eight."
+          },
+          {
+            "d": 4,
+            "msg": "namjoon",
+            "x": "I’m in interviews until five. Can you start on it? His last evening: where he was, who he was talking to."
+          },
+          {
+            "d": 2,
+            "flag": "ask_start"
+          }
+        ]
+      }
+    ]
   }
 }
