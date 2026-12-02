@@ -158,6 +158,8 @@ for h,r in hints.items():H[h]['req']=R[r]['req']
 H['h_deduce']['req']=story['deduction']['main']['req']
 # The early four witness recordings must be reviewed before the personal phone.
 gate(R['r_contra'],*heard('a_int_kang','a_int_hoseok','a_int_tae','a_int_jk','a_int_yoongi'))
+# The roof note's VERIFIED timeline reading waits until the r_contra lead is available (not completed: that would be circular).
+T['tl_note']['req']=['view:n_sjw_roof']+list(R['r_contra']['req'])
 # Avoid spoiling report text in the first notice; readers can inspect the real document.
 for a in story['events']['e_nj_file']['do']:
     if a.get('x','').startswith('Three days. No student interviews'):

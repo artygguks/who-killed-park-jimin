@@ -515,11 +515,11 @@
     "order": 8,
     "req": "req:r_social",
     "title": "Something doesn’t add up",
-    "ask": "Something Seokjin knew before any record did, and the record that shows he couldn’t have known it then.",
-    "brief": "Go back over his phone: what he wrote, what he kept, when he kept it.\n\nShow **something Seokjin knew before any record did**, and **a record that shows he couldn’t have known it then**.",
+    "ask": "Find where what was recorded and when it could have been known don’t line up.",
+    "brief": "Go back over what you’ve found: what was written, what was kept, and when.\n\nShow **something that was known before any record of it**, and **a record that shows it couldn’t have been known then**.",
     "groups": [
       {
-        "label": "Something Seokjin knew before any record did",
+        "label": "Something known before any record of it",
         "any": [
           "t:t_transfer",
           "t:t_alone",
@@ -527,7 +527,7 @@
         ]
       },
       {
-        "label": "A record showing he couldn’t have known it then",
+        "label": "A record showing it couldn’t have been known then",
         "any": [
           "docs:d_access_log",
           "docs:d_file2025",
