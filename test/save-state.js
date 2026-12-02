@@ -25,6 +25,17 @@ assert.equal(N.S.settings.language,'fr');assert.equal(N.S.saved['m:test:1'].note
 // Older v2 save with absent newer fields and app-specific state.
 store.set(key,JSON.stringify({v:2,flags:{'in:jimin':1},dev:{jimin:{auth:true,app:'messages'}},active:'jimin',settings:{language:'fr'},liveHistoryV2:{'m:test:1':'queued'},redditAlertSeen:true}));
 assert.equal(N.load(),true);assert.equal(N.S.flags['in:jimin'],1);assert.equal(N.S.dev.jimin.auth,true);assert.equal(N.S.dev.jimin.app,'messages');assert.ok(N.S.dev.jimin.nav);assert.ok(Array.isArray(N.S.pending));assert.equal(N.S.settings.language,'fr');assert.equal(N.S.settings.haptics,true);assert.equal(N.S.liveHistoryV2['m:test:1'],'queued');assert.equal(N.S.redditAlertSeen,true);
+// A broken app stack or preferences must not reset a valid case.
+N.S.dev.jimin.nav={messages:100,mail:[],photos:[null],notes:[{v:'root'},{v:'note',id:'n_j'}]};
+N.S.evNav=[{v:'root'},null];N.S.evScroll=7;
+N.S.settings.text='broken';N.S.stats=null;N.S.board={links:7,slots:{one:'docs:example'}};
+N.S.clock.t='2026-02-11T14:14:30';N.S.saved['docs:test']={note:'keep me'};N.S.savedOrder=null;
+N.save(true);assert.equal(N.load(),true);
+assert.equal(N.S.flags['in:jimin'],1);assert.equal(N.S.dev.jimin.auth,true);
+assert.equal(N.S.dev.jimin.nav.messages,undefined);assert.equal(N.S.dev.jimin.nav.mail,undefined);assert.equal(N.S.dev.jimin.nav.photos,undefined);
+assert.equal(N.S.dev.jimin.nav.notes[1].id,'n_j');assert.equal(N.S.evNav[0].v,'root');assert.equal(N.S.evNav.length,1);
+assert.equal(N.S.settings.language,'fr');assert.equal(N.S.settings.text,1);assert.equal(N.S.board.slots.one,'docs:example');assert.equal(Object.keys(N.S.board.links).length,0);
+assert.equal(N.S.clock.t,'2026-02-11T14:14');assert.equal(N.S.saved['docs:test'].note,'keep me');assert.ok(N.S.savedOrder.includes('docs:test'));
 const exported=N.exportSave(), old=N.S;
 assert.throws(()=>N.importSave('NSFP1.'+Buffer.from(JSON.stringify({v:2,flags:[]}), 'utf8').toString('base64')));assert.equal(N.S,old);
 N.resetGame();assert.equal(N.S.redditAlertSeen,undefined);assert.equal(N.S.flags['in:jimin'],undefined);assert.equal(N.importSave(exported),true);assert.equal(N.S.settings.language,'fr');assert.equal(N.S.redditAlertSeen,true);
