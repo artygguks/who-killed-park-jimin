@@ -319,7 +319,7 @@ input[type=range].sl::-webkit-slider-thumb{-webkit-appearance:none;width:26px;he
 .sheet .sh h3{margin:0;font-size:17px;font-weight:600}
 .sheet .sb{overflow-y:auto;padding:4px 16px 24px;flex:1}
 .circbtn{width:36px;height:36px;border-radius:18px;background:var(--fill2);display:flex;align-items:center;justify-content:center;color:var(--label2)}
-.dlg{position:absolute;inset:0;z-index:120;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,.3);opacity:0;transition:opacity .2s;pointer-events:none}
+.dlg{position:absolute;inset:0;z-index:180;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,.3);opacity:0;transition:opacity .2s;pointer-events:none}
 .dlg.on{opacity:1;pointer-events:auto}
 .dlg .db{width:290px;border-radius:30px;padding:20px 18px 14px;text-align:center;color:var(--label);transform:scale(1.12);transition:transform .25s cubic-bezier(.3,1.3,.5,1)}
 .dlg.on .db{transform:none}
@@ -329,6 +329,7 @@ input[type=range].sl::-webkit-slider-thumb{-webkit-appearance:none;width:26px;he
 .dlg .db .bts{display:flex;gap:10px}
 .dlg .db .bts button{flex:1;height:46px;border-radius:23px;background:var(--fill2);font-size:17px;font-weight:500}
 .dlg .db .bts button.pri{background:var(--blue);color:#fff;font-weight:600}
+.dlg .db .bts button.destructive{background:var(--red);color:#fff}
 .toast{pointer-events:none;position:absolute;top:62px;left:50%;transform:translate(-50%,-20px);z-index:130;padding:10px 16px;border-radius:22px;font-size:14px;font-weight:600;opacity:0;transition:all .3s;box-sizing:border-box;width:max-content;max-width:calc(100% - 32px);white-space:normal;overflow-wrap:anywhere;line-height:1.35;text-align:center;display:flex;justify-content:center;gap:8px;align-items:center;color:var(--label)}
 .toast.on{opacity:1;transform:translate(-50%,0)}
 
