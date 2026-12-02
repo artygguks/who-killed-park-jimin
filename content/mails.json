@@ -369,5 +369,170 @@
     "req": "ending:canon",
     "body": "Received. Clean work, both of you.\n\nThe Mayor’s office has been informed. The case is closed as of today.\n\nTake a few days.\n\nOh",
     "id": "ml_nj_chief2"
+  },
+  "ml_daily_j_library": {
+    "id": "ml_daily_j_library",
+    "device": "jimin",
+    "t": "2026-01-26T08:15",
+    "from": "library@hanseong.ac.kr",
+    "fromName": "Hanseong Library",
+    "to": "jimin.park@hanseong.ac.kr",
+    "toName": "Park Jimin",
+    "subj": "Library reminder: renewal available",
+    "body": "Dear Park Jimin,\n\nYou have one item approaching its return date. If nobody has reserved it, you may renew it through the student portal.\n\nThank you,\nLibrary Services"
+  },
+  "ml_daily_j_portal": {
+    "id": "ml_daily_j_portal",
+    "device": "jimin",
+    "t": "2026-02-02T08:45",
+    "from": "it@hanseong.ac.kr",
+    "fromName": "Hanseong IT",
+    "to": "jimin.park@hanseong.ac.kr",
+    "toName": "Park Jimin",
+    "subj": "Student portal maintenance",
+    "body": "Dear students,\n\nWe have scheduled routine maintenance of the student portal. Please download any materials you need before the next maintenance window. Your existing account credentials will remain unchanged.\n\nIT Services"
+  },
+  "ml_daily_j_tailor": {
+    "id": "ml_daily_j_tailor",
+    "device": "jimin",
+    "t": "2026-02-06T16:32",
+    "from": "receipts@seoul-tailor.example",
+    "fromName": "Atelier Receipt",
+    "to": "jimin.park@hanseong.ac.kr",
+    "toName": "Park Jimin",
+    "subj": "Your alterations receipt",
+    "body": "Thank you for visiting our atelier. Your receipt is available in your customer account. Please keep this email for your records.\n\nWe hope to see you again."
+  },
+  "ml_daily_j_lunch": {
+    "id": "ml_daily_j_lunch",
+    "device": "jimin",
+    "t": "2026-01-30T12:00",
+    "from": "dining@hanseong.ac.kr",
+    "fromName": "Hanseong Dining",
+    "to": "jimin.park@hanseong.ac.kr",
+    "toName": "Park Jimin",
+    "subj": "February dining menu",
+    "body": "Dear students,\n\nThe February dining menu is now available on the student portal. Please contact Dining Services about any dietary requirements.\n\nDining Services"
+  },
+  "ml_daily_s_library": {
+    "id": "ml_daily_s_library",
+    "device": "sehyun",
+    "t": "2025-01-20T08:15",
+    "from": "library@hanseong.ac.kr",
+    "fromName": "Hanseong Library",
+    "to": "sehyun.kim@hanseong.ac.kr",
+    "toName": "Kim Sehyun",
+    "subj": "Your library loan has been renewed",
+    "body": "Dear Kim Sehyun,\n\nYour online renewal has been processed successfully. You can view the updated return date in your library account.\n\nLibrary Services"
+  },
+  "ml_daily_s_worksheet": {
+    "id": "ml_daily_s_worksheet",
+    "device": "sehyun",
+    "t": "2024-11-19T15:45",
+    "from": "maths@hanseong.ac.kr",
+    "fromName": "Mathematics Department",
+    "to": "sehyun.kim@hanseong.ac.kr",
+    "toName": "Kim Sehyun",
+    "subj": "Practice worksheet uploaded",
+    "body": "Dear students,\n\nThe additional practice worksheet is available in the course folder. It is optional and will not be graded. Solutions will be added to the same folder.\n\nMathematics Department"
+  },
+  "ml_daily_s_portal": {
+    "id": "ml_daily_s_portal",
+    "device": "sehyun",
+    "t": "2025-01-09T08:42",
+    "from": "it@hanseong.ac.kr",
+    "fromName": "Hanseong IT",
+    "to": "sehyun.kim@hanseong.ac.kr",
+    "toName": "Kim Sehyun",
+    "subj": "Storage quota reminder",
+    "body": "Dear student,\n\nPlease remove duplicate or obsolete files from your school storage account before the end of term. You can check your remaining storage in the portal settings.\n\nIT Services"
+  },
+  "ml_daily_sjw_training": {
+    "id": "ml_daily_sjw_training",
+    "device": "seokjin_work",
+    "t": "2026-01-28T09:00",
+    "from": "training@metro-police.example",
+    "fromName": "Training Office",
+    "to": "kim.seokjin@metro-police.example",
+    "toName": "Kim Seokjin",
+    "subj": "Annual information security refresher",
+    "body": "Colleagues,\n\nThe annual information security refresher is available on the internal learning portal. Staff who have already completed it do not need to register again.\n\nTraining Office"
+  },
+  "ml_daily_sjw_printer": {
+    "id": "ml_daily_sjw_printer",
+    "device": "seokjin_work",
+    "t": "2026-02-05T11:20",
+    "from": "it@metro-police.example",
+    "fromName": "IT Helpdesk",
+    "to": "kim.seokjin@metro-police.example",
+    "toName": "Kim Seokjin",
+    "subj": "Printer service completed",
+    "body": "The shared office printer has been serviced. If print jobs continue to stall, remove them from the queue and submit a support ticket.\n\nIT Helpdesk"
+  },
+  "ml_daily_sjw_canteen": {
+    "id": "ml_daily_sjw_canteen",
+    "device": "seokjin_work",
+    "t": "2026-02-02T09:15",
+    "from": "admin@metro-police.example",
+    "fromName": "Administration",
+    "to": "kim.seokjin@metro-police.example",
+    "toName": "Kim Seokjin",
+    "subj": "Staff cafeteria notice",
+    "body": "The staff cafeteria has updated its payment terminals. Existing staff cards remain valid. Contact Administration if your card does not scan.\n\nThank you."
+  },
+  "ml_daily_sj_building": {
+    "id": "ml_daily_sj_building",
+    "device": "seokjin",
+    "t": "2026-01-23T09:06",
+    "from": "management@seoul-residence.example",
+    "fromName": "Building Management",
+    "to": "seokjin.kim.private@mailbox.example",
+    "toName": "Kim Seokjin",
+    "subj": "Reminder: common areas",
+    "body": "Dear residents,\n\nPlease keep the shared corridors clear of delivery boxes and umbrellas. Items should be stored inside your apartment.\n\nBuilding Management"
+  },
+  "ml_daily_sj_bill": {
+    "id": "ml_daily_sj_bill",
+    "device": "seokjin",
+    "t": "2026-02-02T10:30",
+    "from": "billing@home-services.example",
+    "fromName": "Home Services",
+    "to": "seokjin.kim.private@mailbox.example",
+    "toName": "Kim Seokjin",
+    "subj": "Your monthly statement is ready",
+    "body": "Your latest monthly statement is available in your account. No action is required if automatic payment is enabled.\n\nThis is an automated message."
+  },
+  "ml_daily_nj_training": {
+    "id": "ml_daily_nj_training",
+    "device": "namjoon",
+    "t": "2026-02-03T08:32",
+    "from": "training@metro-police.example",
+    "fromName": "Training Office",
+    "to": "kim.namjoon@metro-police.example",
+    "toName": "Kim Namjoon",
+    "subj": "Training materials: report writing",
+    "body": "The updated report-writing reference materials have been added to the internal learning portal. Previous versions remain available in the archive.\n\nTraining Office"
+  },
+  "ml_daily_nj_newsletter": {
+    "id": "ml_daily_nj_newsletter",
+    "device": "namjoon",
+    "t": "2026-07-08T12:30",
+    "from": "newsletter@seoul-books.example",
+    "fromName": "Seoul Books",
+    "to": "kim.namjoon@metro-police.example",
+    "toName": "Kim Namjoon",
+    "subj": "July reading list",
+    "body": "Our July reading selection is available in store: architecture, essays, translated fiction and new paperbacks.\n\nHappy reading,\nSeoul Books"
+  },
+  "ml_daily_nj_admin": {
+    "id": "ml_daily_nj_admin",
+    "device": "namjoon",
+    "t": "2026-08-21T09:10",
+    "from": "personnel@metro-police.example",
+    "fromName": "Personnel Office",
+    "to": "kim.namjoon@metro-police.example",
+    "toName": "Kim Namjoon",
+    "subj": "Staff contact information review",
+    "body": "Please review your emergency contact information in the personnel portal and update it if necessary. No response is required if your details are current.\n\nPersonnel Office"
   }
 }

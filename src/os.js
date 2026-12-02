@@ -6,7 +6,7 @@
   var ui = NS.ui = {};
   NS.apps = NS.apps || {};
   var root, els = {};
-  var APPNAMES = { messages: 'Messages', phone: 'Phone', photos: 'Photos', notes: 'Notes', mail: 'Mail', safari: 'Safari', files: 'Files', calendar: 'Calendar', voicememos: 'Voice Memos', settings: 'Settings', contacts: 'Contacts', glimpse: 'Instagram', chirp: 'X', evidence: 'Evidence' };
+  var APPNAMES = { messages: 'Messages', phone: 'Phone', photos: 'Photos', notes: 'Notes', mail: 'Mail', safari: 'Safari', files: 'Files', calendar: 'Calendar', voicememos: 'Voice Memos', settings: 'Settings', contacts: 'Contacts', glimpse: 'Instagram', chirp: 'X', reddit: 'Reddit', evidence: 'Evidence' };
   ui.appName = function (a) { var n = NS.M && NS.M.appNames && NS.M.appNames[a]; return n || APPNAMES[a] || a; };
 
   /* ---------------- helpers for apps ---------------- */

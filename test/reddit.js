@@ -1,0 +1,123 @@
+/* Reddit contract and privacy checks. Run after building the release and Studio. */
+'use strict';
+const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const vm = require('node:vm');
+const story = require('./story.plain.json');
+const clauses = req => [].concat(req || []).map(group => group.split('|'));
+const gates = (post, reply) => [...clauses(post.req), ...clauses(reply?.req)];
+const privateFields = new Set(['rel', 'verifiedBy', 'disprovedBy', 'authorNote']);
+const flair = new Set(['News', 'Discussion', 'Theory', 'Megathread', 'Mod']);
+const keyPrefix = /^(?:(?:saved|seen|view):)?rposts:/;
+const formatTime = /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}$/;
+const phone = 'seokjin_work';
+const posts = Object.values(story.rposts);
+
+assert.deepEqual(Object.values(story.devices).filter(device => device.apps.includes('reddit')).map(device => device.id), [phone]);
+assert.ok(story.devices[phone].home.flat().includes('reddit'));
+assert.equal(story.reddit.main.name, 'WhatHappenedToJimin');
+assert.match(story.reddit.main.name, /^[A-Za-z0-9_]{3,21}$/);
+assert.ok(story.reddit.main.description && story.reddit.main.fr.description);
+assert.equal(story.reddit.main.rules.length, story.reddit.main.fr.rules.length);
+for (const post of posts) {
+  assert.ok(post.title && post.fr?.title && flair.has(post.flair), post.id);
+  assert.ok(post.cites?.length, post.id + ' missing public sources');
+  const replies = new Map((post.comments || []).map(reply => [reply.id, reply]));
+  assert.equal(replies.size, (post.comments || []).length, post.id + ' duplicate comment ID');
+  for (const row of [post, ...replies.values()]) {
+    assert.ok(row.by && row.body && row.fr?.body && formatTime.test(row.t), row.id);
+    const req = gates(post, row === post ? null : row);
+    for (const citation of row.cites || []) {
+      assert.match(citation, /^web:[a-z0-9_]+$/);
+      const source = story.web[citation.slice(4)];
+      assert.ok(source && !source.hidden && source.t <= row.t, `${row.id}: citation unavailable at publication`);
+      for (const clause of clauses(source.req)) {
+        assert.ok(req.some(group => group.every(flag => clause.includes(flag))), `${row.id}: publication gate must imply source gate`);
+      }
+    }
+    if (row === post) continue;
+    assert.ok(post.t <= row.t, row.id + ' is older than its post');
+    const seen = new Set([row.id]);
+    for (let parent = row.parent; parent; parent = replies.get(parent).parent) {
+      assert.ok(replies.has(parent) && !seen.has(parent), row.id + ' has an invalid reply chain');
+      assert.ok(replies.get(parent).t <= row.t, row.id + ' predates a parent');
+      seen.add(parent);
+    }
+  }
+}
+function scan(value, reject) {
+  if (!value || typeof value !== 'object') { reject(null, value); return; }
+  for (const [field, child] of Object.entries(value)) {
+    reject(field, child);
+    scan(child, reject);
+  }
+}
+for (const table of ['requests', 'events', 'interviews', 'deduction', 'dialogues', 'hints', 'board']) {
+  scan(story[table], (_, value) => assert.ok(typeof value !== 'string' || !keyPrefix.test(value), table + ' requires Reddit evidence'));
+}
+const ctx = { console, Date, Intl, atob, btoa, TextDecoder, TextEncoder, setTimeout: () => 0, setInterval: () => 0, clearTimeout() {}, localStorage: { getItem: () => null } };
+ctx.window = ctx;
+vm.createContext(ctx);
+for (const file of ['util', 'core']) vm.runInContext(fs.readFileSync(`src/${file}.js`, 'utf8'), ctx);
+const NS = ctx.NS;
+function decoded(path) {
+  const payload = fs.readFileSync(path, 'utf8').match(/<script id="ns-story-rows">([\s\S]*?)<\/script>/)[1];
+  vm.runInContext(payload, ctx);
+  return NS.decodeStory(ctx.NS_STORY_ROWS);
+}
+NS.BASE = decoded('_site/index.html');
+NS.mergeStory();
+const writer = decoded('studio.html');
+scan(NS.BASE.rposts, field => assert.ok(!privateFields.has(field), 'Public build contains Writer-only Reddit field ' + field));
+assert.deepEqual(JSON.parse(JSON.stringify(writer.rposts)), story.rposts);
+NS.language = () => 'en';
+NS.apps = {};
+let route;
+NS.ui = { go: data => { route = data; }, toast() {} };
+NS.openItem = () => {};
+vm.runInContext(fs.readFileSync('src/app-reddit.js', 'utf8'), ctx);
+function checkpoint(t, flags = {}) {
+  NS.S = NS.freshState();
+  NS.S.clock = { t, at: Date.now() };
+  NS.S.flags = flags;
+  NS.S.dev[phone] = { unlocked: true };
+}
+checkpoint('2026-02-11T14:14');
+assert.deepEqual(posts.filter(post => NS.itemInfo('rposts:' + post.id)).map(post => post.id), ['rp_first_reports', 'rp_school_statement']);
+const id = 'rposts:rp_first_reports';
+const before = JSON.stringify(NS.S.flags);
+assert.equal(NS.saveItem(id), true);
+assert.equal(JSON.stringify(NS.S.flags), before);
+NS.openItem(id);
+assert.equal(route.dev, phone);
+assert.equal(route.app, 'reddit');
+NS.S.dev[phone].unlocked = false;
+assert.equal(NS.itemInfo(id), null);
+checkpoint('2026-02-11T15:01');
+assert.equal(NS.itemInfo('rposts:rp_hall_a_update'), null);
+checkpoint('2026-02-11T15:02');
+assert.ok(NS.itemInfo('rposts:rp_hall_a_update'));
+assert.equal(NS.itemInfo('rposts:rp_hall_a_update:hall_a_query'), null);
+checkpoint('2026-02-13T23:10');
+assert.ok(NS.itemInfo('rposts:rp_camera_gap'));
+assert.ok(NS.itemInfo('rposts:rp_photo_correction'));
+assert.equal(NS.itemInfo('rposts:rp_footage_report'), null);
+checkpoint('2026-03-16T08:17', { epi1: 1, 'ending:canon': 1 });
+assert.equal(NS.itemInfo('rposts:rp_footage_report'), null);
+checkpoint('2026-03-16T08:20', { epi1: 1, 'ending:canon': 1 });
+assert.ok(NS.itemInfo('rposts:rp_footage_report:footage_source'));
+assert.equal(NS.itemInfo('rposts:rp_school_review'), null);
+checkpoint('2026-09-14T22:00', { epi1: 1, 'ending:canon': 1 });
+assert.ok(NS.itemInfo('rposts:rp_resignation'));
+assert.ok(NS.itemInfo('rposts:rp_school_review'));
+assert.ok(NS.itemInfo('rposts:rp_memorial_plaque'));
+assert.equal(NS.itemInfo('rposts:rp_october_trial'), null);
+assert.equal(NS.itemInfo('rposts:rp_arrest'), null);
+checkpoint('2026-09-14T22:00', { epiA1: 1, 'ending:alt': 1 });
+assert.ok(NS.itemInfo('rposts:rp_arrest'));
+assert.ok(NS.itemInfo('rposts:rp_footage_report'));
+assert.ok(NS.itemInfo('rposts:rp_school_review'));
+assert.ok(NS.itemInfo('rposts:rp_october_trial'));
+assert.equal(NS.itemInfo('rposts:rp_memorial_plaque'), null);
+assert.equal(NS.itemInfo('rposts:rp_resignation'), null);
+console.log('PASS Reddit public-source timing, branch isolation, optional saves, ownership and Writer privacy.');

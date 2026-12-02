@@ -3,7 +3,7 @@
 'use strict';
 (function () {
   var NS = window.NS;
-  var TABLES = ['meta', 'characters', 'devices', 'convs', 'calls', 'audio', 'photos', 'notes', 'mails', 'docs', 'web', 'cal', 'profiles', 'posts', 'contacts', 'requests', 'events', 'dialogues', 'hints', 'poi', 'timeline', 'deduction', 'endings', 'bible', 'interviews', 'board'];
+  var TABLES = ['meta', 'characters', 'devices', 'convs', 'calls', 'audio', 'photos', 'notes', 'mails', 'docs', 'web', 'cal', 'profiles', 'posts', 'contacts', 'requests', 'events', 'dialogues', 'hints', 'poi', 'timeline', 'deduction', 'endings', 'bible', 'interviews', 'board', 'playlists', 'listening', 'reddit', 'rposts'];
   NS.TABLES = TABLES;
   NS.BASE = null;        // story shipped with the page
   NS.PUB = {};           // published overrides from the shared database  {"table/id": record|{__deleted:true}}
@@ -303,14 +303,14 @@
     var info = NS.itemInfo(key); if (!info) return false;
     NS.S.saved[key] = { t: Date.now(), note: note || '', dev: info.dev || NS.S.active };
     NS.S.savedOrder.push(key);
-    NS.flag('saved:' + key);
-    NS.save(); NS.emit('saved', key);
+    if (!info.optional) NS.flag('saved:' + key);
+    NS.save(!!info.optional); NS.emit('saved', key);
     return true;
   };
   NS.unsaveItem = function (key) {
     delete NS.S.saved[key];
     NS.S.savedOrder = NS.S.savedOrder.filter(function (k) { return k !== key; });
-    NS.save(); NS.emit('saved', key);
+    NS.save(!!NS.itemInfo(key)?.optional); NS.emit('saved', key);
   };
 
   /* ---------- threads (Evidence channel) ---------- */
