@@ -114,6 +114,18 @@ body.mobile #deskLabel,body.mobile #sideCtl{display:none}
 .pass .pbot{position:absolute;bottom:44px;left:56px;right:56px;display:flex;justify-content:space-between;font-size:17px}
 .pass .phint{font-size:13px;opacity:.7;margin-top:-30px;margin-bottom:24px;max-width:280px;text-align:center}
 
+/* Reflow the keypad when browser chrome shortens the phone. */
+@container (max-height:640px){
+  .pass{--pass-key-size:clamp(44px,10cqh,64px);padding:56px 0 44px;overflow-y:auto;justify-content:safe center}
+  .pass>*{flex:none}
+  .pass .dots{margin:10px 0 12px}
+  .pass .phint{margin:0 12px 8px}
+  .pass .pad{grid-template-columns:repeat(3,var(--pass-key-size));gap:8px 24px}
+  .pass .pad button{width:var(--pass-key-size);height:var(--pass-key-size);font-size:clamp(25px,5.2cqh,32px)}
+  .pass .pbot{position:static;width:min(80%,300px);margin-top:6px}
+  .pass .pbot button{min-width:44px;min-height:44px}
+}
+
 /* ---------- home ---------- */
 .home{position:absolute;inset:0;z-index:10;transition:transform .4s cubic-bezier(.2,.9,.25,1),opacity .3s,filter .3s}
 .home.behind{transform:scale(.92);opacity:.0;filter:blur(8px);pointer-events:none}
