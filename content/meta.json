@@ -98,7 +98,9 @@
       "voicememos": "media/icon-voicememos.webp",
       "contacts": "media/icon-contacts.webp",
       "glimpse": "media/icon-instagram.webp",
-      "chirp": "media/icon-x.webp"
+      "chirp": "media/icon-x.webp",
+      "spotify": "media/icon-spotify.png",
+      "reddit": "media/icon-reddit.png"
     },
     "mediaCredits": [
       {
@@ -390,6 +392,20 @@
         "artist": "White House Communications Agency",
         "license": "Public domain. Three contact portraits cropped from the recording.",
         "source": "https://www.dvidshub.net/video/845691/press-briefing-press-secretary-karine-jean-pierre-featuring-bts"
+      },
+      {
+        "asset": "icon-spotify",
+        "title": "Spotify app icon",
+        "artist": "Spotify AB (archived by SysAdminDoc)",
+        "license": "Third-party archived brand artwork; trademark/copyright remains with respective owner; reuse permission not independently established",
+        "source": "https://github.com/SysAdminDoc/iOSIconPack/blob/master/app/src/main/res/drawable-xxxhdpi/tp_spotify.png"
+      },
+      {
+        "asset": "icon-reddit",
+        "title": "Reddit app icon",
+        "artist": "Reddit, Inc. (archived by SysAdminDoc)",
+        "license": "Third-party archived brand artwork; trademark/copyright remains with respective owner; reuse permission not independently established",
+        "source": "https://github.com/SysAdminDoc/iOSIconPack/blob/master/app/src/main/res/drawable-xxxhdpi/tp_reddit.png"
       }
     ]
   }

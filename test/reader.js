@@ -18,6 +18,15 @@ assert.deepEqual(Object.keys(ctx.NS_LOCALES).sort(), ['fr']);
 // Tutorial content is bilingual, generic and deliberately separate from story/evidence.
 assert.equal(NS.guideCopy.length,11);
 for(const pair of NS.guideCopy){assert.equal(pair.length,2);assert.ok(pair.every(x=>typeof x==='string'&&x.trim().length>0));assert.ok(pair.every(x=>!/(Sehyun|Seokjin|Jimin|Namjoon|\b20\d\d\b)/i.test(x)));}
+// Bundled app icon images (rather than generated placeholder SVGs).
+for (const app of ['spotify','reddit']) {
+  const expected='media/icon-'+app+'.png';
+  assert.equal(story.meta.main.appIcons[app],expected);
+  const png=fs.readFileSync(path.join(root,expected));
+  assert.equal(png.subarray(0,8).toString('hex'),'89504e470d0a1a0a');
+  assert.equal(png.readUInt32BE(16),192);
+  assert.equal(png.readUInt32BE(20),192);
+}
 const devices = Object.values(story.devices);
 assert.equal(new Set(devices.map(d=>d.recentSearches.map(s=>s.q).join('|'))).size, devices.length);
 assert.ok(devices.every(d=>d.apps.includes('safari') && d.apps.includes('calendar')));

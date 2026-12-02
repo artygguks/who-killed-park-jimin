@@ -61,3 +61,10 @@ Blue Note’s [catalog listing](https://store.bluenote.com/products/cannonball-a
 - All livestream-based recordings (`media/live-*.mp3`), the seven `a_clip_*` clips and their source banks in `audio/sources/` (V LIVE / Weverse replays and Zeroth-Korean excerpts). They are no longer in the game.
 - Duplicate uses of one real photo for different people’s photos (snow, coffee, Han River, gimbap, violin, hotteok, books, flowers): each real photo now belongs to one moment only. The other moments are listed in UNRESOLVED-ASSETS.md.
 - Minor characters no longer use object photos (rosin, books, a basketball hoop…) as portraits. They show initials until a real photo is supplied.
+
+## Spotify and Reddit home-screen icons
+
+- `icon-spotify.png`: [retrieved image from the iOS Icon Pack archive](https://github.com/SysAdminDoc/iOSIconPack/blob/master/app/src/main/res/drawable-xxxhdpi/tp_spotify.png); 192×192 PNG, unchanged. Third-party archived brand artwork; trademark/copyright remains with respective owner; reuse permission not independently established. Not claimed to be a direct App Store download.
+- `icon-reddit.png`: [retrieved image from the iOS Icon Pack archive](https://github.com/SysAdminDoc/iOSIconPack/blob/master/app/src/main/res/drawable-xxxhdpi/tp_reddit.png); 192×192 PNG, unchanged. Third-party archived brand artwork; trademark/copyright remains with respective owner; reuse permission not independently established. Not claimed to be a direct App Store download.
+
+These are local, replaceable, fictional-phone UI assets. The game is not affiliated with Spotify or Reddit. The archive's software license does not establish a license for the third-party trademarks or artwork. Review permissions before commercial distribution.
