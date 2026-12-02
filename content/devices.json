@@ -201,8 +201,7 @@
       "calendar",
       "settings",
       "safari",
-      "voicememos",
-      "spotify"
+      "voicememos"
     ],
     "home": [
       [
@@ -216,8 +215,7 @@
         "calendar",
         "settings",
         "safari",
-        "voicememos",
-        "spotify"
+        "voicememos"
       ]
     ],
     "dock": [
@@ -235,7 +233,7 @@
       "jaehyun": "Jaehyun"
     },
     "restricted": {},
-    "backup": "Partial backup · Messages, Photos, Notes, Calendar, Safari history, Voice Memos and saved Spotify playlist",
+    "backup": "Partial backup · Messages, Photos, Notes, Calendar, Safari history and Voice Memos",
     "lock": [
       {
         "app": "messages",
