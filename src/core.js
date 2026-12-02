@@ -3,7 +3,7 @@
 'use strict';
 (function () {
   var NS = window.NS;
-  var TABLES = ['meta', 'characters', 'devices', 'convs', 'calls', 'audio', 'photos', 'notes', 'mails', 'docs', 'web', 'cal', 'profiles', 'posts', 'contacts', 'requests', 'events', 'dialogues', 'hints', 'poi', 'timeline', 'deduction', 'endings', 'bible', 'interviews', 'board'];
+  var TABLES = ['meta', 'characters', 'devices', 'convs', 'calls', 'audio', 'photos', 'notes', 'mails', 'docs', 'web', 'cal', 'profiles', 'posts', 'contacts', 'requests', 'events', 'dialogues', 'hints', 'poi', 'timeline', 'deduction', 'endings', 'bible', 'interviews', 'board', 'playlists', 'listening'];
   NS.TABLES = TABLES;
   NS.BASE = null;        // story shipped with the page
   NS.PUB = {};           // published overrides from the shared database  {"table/id": record|{__deleted:true}}
