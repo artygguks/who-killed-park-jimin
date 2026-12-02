@@ -15,6 +15,9 @@ for (const file of ['util','core','locale-data','reader']) {
 const NS = ctx.NS, story = JSON.parse(fs.readFileSync(path.join(root,'test/story.plain.json')));
 NS.BASE = story; NS.mergeStory(); NS.S = NS.freshState();
 assert.deepEqual(Object.keys(ctx.NS_LOCALES).sort(), ['fr']);
+// Tutorial content is bilingual, generic and deliberately separate from story/evidence.
+assert.equal(NS.guideCopy.length,11);
+for(const pair of NS.guideCopy){assert.equal(pair.length,2);assert.ok(pair.every(x=>typeof x==='string'&&x.trim().length>0));assert.ok(pair.every(x=>!/(Sehyun|Seokjin|Jimin|Namjoon|\b20\d\d\b)/i.test(x)));}
 const devices = Object.values(story.devices);
 assert.equal(new Set(devices.map(d=>d.recentSearches.map(s=>s.q).join('|'))).size, devices.length);
 assert.ok(devices.every(d=>d.apps.includes('safari') && d.apps.includes('calendar')));
@@ -80,6 +83,10 @@ for (const lang of ['en','fr']) {
   }
 }
 NS.setLanguage('fr');
+// The source and Writer must have the same native interface strings as the release.
+for(const [en,fr] of Object.entries({'Swipe up to open':'Balayez vers le haut pour ouvrir','Swipe up to unlock':'Balayez vers le haut pour déverrouiller','To:':'À :','Open Messages':'Ouvrir dans Messages','Sent':'Envoyés','Office of the Principal':'Bureau du proviseur'})){
+  assert.equal(ctx.NS_LOCALES.fr[en],fr,'source localization: '+en);
+}
 for(const table of ['web','docs','notes','mails']) for(const r of Object.values(story[table])) {
   if(!r.body||r.archive)continue;
   assert.ok(ctx.NS_LOCALES.fr[r.body],table+'/'+r.id+' complete French text');

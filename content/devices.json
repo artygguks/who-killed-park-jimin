@@ -34,7 +34,8 @@
       "voicememos",
       "glimpse",
       "chirp",
-      "settings"
+      "settings",
+      "spotify"
     ],
     "home": [
       [
@@ -55,7 +56,8 @@
         "glimpse",
         "chirp",
         "voicememos",
-        "settings"
+        "settings",
+        "spotify"
       ]
     ],
     "dock": [
@@ -114,7 +116,7 @@
       {
         "app": "phone",
         "title": "Voicemail",
-        "x": "Dad · 1 min 4 sec",
+        "x": "Dad · 35 sec",
         "t": "2026-02-11T07:41"
       },
       {
@@ -301,7 +303,8 @@
       "glimpse",
       "settings",
       "chirp",
-      "calendar"
+      "calendar",
+      "spotify"
     ],
     "home": [
       [
@@ -318,7 +321,8 @@
         "glimpse",
         "settings",
         "chirp",
-        "calendar"
+        "calendar",
+        "spotify"
       ]
     ],
     "dock": [
@@ -405,7 +409,8 @@
       "voicememos",
       "glimpse",
       "settings",
-      "safari"
+      "safari",
+      "spotify"
     ],
     "home": [
       [
@@ -422,7 +427,8 @@
         "voicememos",
         "glimpse",
         "settings",
-        "safari"
+        "safari",
+        "spotify"
       ]
     ],
     "dock": [
@@ -516,7 +522,8 @@
       "phone",
       "safari",
       "settings",
-      "evidence"
+      "evidence",
+      "reddit"
     ],
     "home": [
       [
@@ -530,7 +537,8 @@
         "voicememos",
         "calendar",
         "safari",
-        "settings"
+        "settings",
+        "reddit"
       ]
     ],
     "dock": [

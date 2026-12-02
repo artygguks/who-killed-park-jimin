@@ -115,7 +115,7 @@ for (const c of recs('convs')) { msgById[c.id] = {}; for (const m of c.msgs) msg
 for (const c of recs('convs')) for (const m of c.msgs) {
   if (m.re) { const o = msgById[c.id][m.re]; if (!o) err('a-order', msgRef(c, m), 're=' + m.re + ' not found'); else if (o.t > m.t) err('a-order', msgRef(c, m), 'replies to ' + m.re + ' which is later (' + o.t + ')'); }
   if (m.post) { const p = S.posts[m.post]; if (!p) err('a-order', msgRef(c, m), 'shares missing post ' + m.post); else if (p.t > m.t) err('a-order', msgRef(c, m), 'shares post ' + p.id + ' (' + p.t + ') before it was posted'); }
-  if (m.img && S.photos[m.img]) { const p = S.photos[m.img]; if (p.t && p.t > m.t) warn('a-order', msgRef(c, m), 'sends photo ' + p.id + ' dated ' + p.t + ', later than the message (' + m.t + ')'); }
+  if (m.img && S.photos[m.img]) { const p = S.photos[m.img]; if (p.t && p.t > m.t) err('a-order', msgRef(c, m), 'sends photo ' + p.id + ' dated ' + p.t + ', later than the message (' + m.t + ')'); }
   if (m.aud && S.audio[m.aud] && S.audio[m.aud].t > m.t) warn('a-order', msgRef(c, m), 'sends audio ' + m.aud + ' dated ' + S.audio[m.aud].t + ' after the message');
 }
 for (const p of recs('posts')) {
@@ -124,6 +124,32 @@ for (const p of recs('posts')) {
   if (p.quote && S.posts[p.quote] && S.posts[p.quote].t > p.t) err('a-order', 'posts:' + p.id, 'quotes ' + p.quote + ' which is later');
 }
 for (const k of recs('calls')) if (k.vm && S.audio[k.vm] && S.audio[k.vm].t < k.t) err('a-order', 'calls:' + k.id, 'voicemail ' + k.vm + ' is dated before the call');
+
+/* calls on one phone must not overlap each other, and the phone's owner does not text during one of their own calls (answered calls only).
+   Texting mid-call is possible on a real phone, so if the author wants it somewhere, list the message here: */
+const TEXT_DURING_CALL_OK = new Set([]); /* 'conv:msg' */
+{
+  const byDev = {};
+  for (const k of recs('calls')) if (k.dur && k.dir !== 'missed') (byDev[k.device] = byDev[k.device] || []).push({ k, s: msOf(k.t), e: msOf(k.t) + k.dur * 1000 });
+  for (const [dev, list] of Object.entries(byDev)) {
+    list.sort((a, b) => a.s - b.s);
+    let run = null; /* the call ending last so far (max-end sweep, so nested calls are caught too) */
+    for (const x of list) {
+      if (run && x.s < run.e) err('a-order', 'calls:' + x.k.id, 'starts at ' + x.k.t + ' while calls:' + run.k.id + ' (' + run.k.t + ', ' + run.k.dur + ' s) is still running on ' + dev);
+      if (!run || x.e > run.e) run = x;
+    }
+    const owner = S.devices[dev] && S.devices[dev].owner;
+    if (!owner) continue;
+    for (const c of recs('convs')) {
+      if (!hasDev(c.devices, dev)) continue;
+      for (const m of c.msgs) {
+        if (m.f !== owner || m.draft || TEXT_DURING_CALL_OK.has(c.id + ':' + m.id)) continue;
+        const ms = msOf(m.t);
+        for (const x of list) if (ms >= x.s && ms < x.e) err('a-order', msgRef(c, m), owner + ' texts at ' + m.t + ' during the call calls:' + x.k.id + ' (' + x.k.t + ', ' + x.k.dur + ' s)');
+      }
+    }
+  }
+}
 
 /* ---------- (b) weekdays next to explicit dates ---------- */
 const MON = '(Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|June?|July?|Aug(?:ust)?|Sept?(?:ember)?|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?)\\.?';

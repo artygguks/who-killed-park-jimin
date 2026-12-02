@@ -23,12 +23,14 @@ if (args.length > 1 || (args.length && args[0] !== '--studio')) {
 const key = Buffer.from('hanseong-roof-0211');
 /* The story bible holds the solution: it goes into the editor only, never into the players' copy. */
 const AUTHOR_ONLY = new Set(['bible']);
+const REDDIT_PRIVATE = new Set(['rel', 'verifiedBy', 'disprovedBy', 'authorNote']);
 function encodeRows(includeAuthor) {
   const out = [];
   for (const [table, records] of Object.entries(story)) {
     if (!includeAuthor && AUTHOR_ONLY.has(table)) continue;
     for (const [id, record] of Object.entries(records)) {
-      const bytes = Buffer.from(JSON.stringify(record));
+      const omitPrivate = !includeAuthor && (table === 'rposts' || table === 'reddit');
+      const bytes = Buffer.from(JSON.stringify(record, (field, value) => omitPrivate && REDDIT_PRIVATE.has(field) ? undefined : value));
       for (let i=0; i<bytes.length; i++) bytes[i] ^= key[i % key.length];
       out.push({k:table+'/'+id, x:bytes.toString('base64')});
     }

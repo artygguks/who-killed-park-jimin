@@ -51,7 +51,7 @@
         NS.S.unread[r.id] = 0; NS.S.lastThread = r.id; NS.save();
         var sc = v.querySelector('.scroll'); if (sc) sc.scrollTop = sc.scrollHeight;
       }
-      if (r.v === 'doc') { NS.viewed('docs', r.id); NS.bindZoom(v); }
+      if (r.v === 'doc' && v && v.querySelector('.docwrap > .paper')) { NS.viewed('docs', r.id); NS.bindZoom(v); }
       if (r.v === 'web') NS.viewed('web', r.id);
       if (r.v === 'person') {
         var ta = v.querySelector('#poiNote'); if (ta) ta.addEventListener('input', function () { NS.S.poiNotes[r.id] = ta.value; NS.save(); });
@@ -75,7 +75,9 @@
       toggleSel: function (el) { var k = el.dataset.k, i = sel.items.indexOf(k); if (i >= 0) sel.items.splice(i, 1); else sel.items.push(k); el.classList.toggle('sel', i < 0); el.querySelector('.ck').innerHTML = i < 0 ? NS.ic.check : ''; var b = document.querySelector('#sendReq'); if (b) { b.disabled = !sel.items.length; b.textContent = sel.items.length ? 'Check ' + sel.items.length + ' item' + (sel.items.length > 1 ? 's' : '') : 'Select evidence'; } },
       sendReq: function (el) {
         var rid = el.dataset.id, rq = NS.rec('requests', rid);
-        var res = NS.submitRequest(rid, sel.items.slice()); sel.items = [];
+        var proof = sel.items.filter(function (key) { return !NS.itemInfo(key)?.optional; });
+        if (!proof.length && sel.items.length) { ui.toast(NS.optionalEvidenceResponse(NS.itemInfo(sel.items[0]))); return; }
+        var res = NS.submitRequest(rid, proof); sel.items = [];
         var st = ui.navOf('evidence');
         if (res.ok) {
           st.length = 1; st.push({ v: 'requests' }); NS.save(); ui.rerender();

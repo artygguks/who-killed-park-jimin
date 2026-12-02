@@ -119,6 +119,8 @@
     var s = ivState(iv.id), step = iv.steps[s.s], k = el.dataset.k;
     ui.closeLayer();
     if (!step || step.type !== 'press') return;
+    var info = NS.itemInfo(k);
+    if (info?.optional) { ui.toast(NS.optionalEvidenceResponse(info)); return; }
     s.log.push({ w: 'ev', k: k });
     if ((step.accept || []).indexOf(k) >= 0) {
       s.broke[step.id] = 1; push(s, step.ok);
