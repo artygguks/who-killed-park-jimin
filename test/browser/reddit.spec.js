@@ -35,7 +35,11 @@ const url = process.env.BASE_URL || 'http://127.0.0.1:8765/';
     await page.getByText('Unverified Information', { exact: true }).waitFor();
     assert.equal(await page.locator('.rd-post').count(), 0);
     await page.getByRole('button', { name: 'I understand' }).tap();
+    await page.getByRole('heading', { name: 'r/WhatHappenedToJimin', exact: true }).waitFor();
     assert.equal(await page.locator('.rd-post').count(), 2);
+    await page.setViewportSize({ width: 320, height: 500 });
+    assert.ok(await page.locator('.rd-scroll').evaluate(feed => feed.scrollWidth <= feed.clientWidth));
+    await page.setViewportSize({ width: 375, height: 548 });
     await page.locator('[data-a=rdSort][data-id=new]').tap();
     assert.equal(await page.locator('.rd-post [data-a=rdOpen]').first().getAttribute('data-id'), 'rp_school_statement');
     const search = page.locator('.rd-search input');
@@ -67,6 +71,24 @@ const url = process.env.BASE_URL || 'http://127.0.0.1:8765/';
     await page.getByText('Ça vient d’où, d’un forum ? Il nous faut du solide.', { exact: true }).waitFor();
     assert.equal(await page.evaluate(() => NS.S.reqTries.r_last || 0), 0);
     assert.equal(await page.evaluate(() => NS.has('req:r_last')), false);
+
+    for (const ending of ['canon', 'alt']) {
+      await page.evaluate(ending => {
+        delete NS.S.flags['ending:canon'];
+        delete NS.S.flags['ending:alt'];
+        delete NS.S.flags.epi1;
+        delete NS.S.flags.epiA1;
+        NS.S.flags['ending:' + ending] = true;
+        NS.S.flags[ending === 'canon' ? 'epi1' : 'epiA1'] = true;
+        NS.S.clock = { t: '2026-09-14T22:00', at: Date.now() };
+        NS.ui.openApp('reddit', { v: 'root', reset: true });
+      }, ending);
+      await page.locator('[data-a=rdOpen][data-id=rp_school_review]').waitFor();
+      const unique = ending === 'canon' ? 'rp_memorial_plaque' : 'rp_october_trial';
+      const other = ending === 'canon' ? 'rp_october_trial' : 'rp_memorial_plaque';
+      assert.equal(await page.locator(`[data-a=rdOpen][data-id=${unique}]`).count(), 1);
+      assert.equal(await page.locator(`[data-a=rdOpen][data-id=${other}]`).count(), 0);
+    }
     await page.evaluate(() => { NS.resetGame(); NS.S.dev.seokjin_work = { unlocked: true, nav: {}, scroll: {} }; NS.ui.openApp('reddit'); });
     await page.getByText('Informations non vérifiées', { exact: true }).waitFor();
     assert.deepEqual(errors, []);

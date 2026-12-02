@@ -3,7 +3,7 @@
 .rd-scroll button:focus-visible,.rd-scroll summary:focus-visible,.rd-scroll input:focus-visible{outline:2px solid #ffc8a7;outline-offset:2px}
 .rd-header{margin:8px 0 16px;padding:18px;border-radius:20px;background:linear-gradient(145deg,#45372e,#24272f 70%)}
 .rd-emblem{display:grid;place-items:center;width:42px;height:42px;border-radius:14px;background:#ffb18e;color:#29201c;font-size:26px;font-weight:750}
-.rd-header h1,.rd-post h1{font-size:23px;line-height:1.16;margin:9px 0;color:var(--label)}
+.rd-header h1,.rd-post h1{font-size:23px;line-height:1.16;margin:9px 0;color:var(--label);overflow-wrap:anywhere}
 .rd-header p,.rd-post p,.rd-comment p{margin:8px 0;font-size:15px;line-height:1.45;overflow-wrap:anywhere;white-space:pre-line}
 .rd-about,.rd-source{min-height:44px;color:#ffc1a8;text-align:left;font-size:14px}
 .rd-search{display:grid;gap:6px;color:var(--label2);font-size:13px}
