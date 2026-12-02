@@ -79,7 +79,10 @@
   "tl_note": {
     "t": "2025-11-03T14:20",
     "kind": "fact",
-    "req": "view:n_sjw_roof",
+    "req": [
+      "view:n_sjw_roof",
+      "req:r_social"
+    ],
     "x": "A note on the Hanseong roof’s camera blind spot is created on Seokjin’s work phone.",
     "id": "tl_note"
   },

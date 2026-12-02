@@ -1,6 +1,6 @@
 # Spoiler audit: routes that show information before the player should know it
 
-Status: analysis document for issue #5. No game content was changed to produce it.
+Status: analysis document for issue #5. The original audit changed no game content. The fixes the author approved (SP-01, SP-02, SP-04, SP-05 and the French line of SP-10) were applied on `claude/spoiler-fixes`; section 7 gives the status of every finding. Sections 1 to 6 are kept as written at the time of the audit.
 Source: branch `claude/progression-map-draft` at `e816bcf`, release build (`_site/index.html` after `progression.py` / `prepare-player.py`).
 Companion documents: `UNLOCK-MAP.md` (when things open) and `CLUE-MATRIX.md` (what the leads accept).
 
@@ -159,3 +159,25 @@ Not covered: French strings that exist only in the locale table with no matching
 3. Decide SP-05: is phase 6 the intended moment for the card to name Seokjin?
 4. Fix the French line for `poi:inv_namjoon:0`.
 5. If any of SP-01 to SP-04 are changed, `validate-progression.cjs` and `test/solve.js` should be re-run, since several of these records are also solver inputs (see `CLUE-MATRIX.md`).
+
+## 7. Status after the fixes (`claude/spoiler-fixes`)
+
+Regression tests: `test/spoilers.js` (part of `scripts/check.sh`, runs on the release `_site/index.html`) asserts each fix is unavailable just before its trigger and available just after. `test/browser/spoilers.spec.js` is a Playwright check through the normal UI; it is not part of `check.sh` (CI has no Chrome). Run it with:
+
+```
+bash scripts/check.sh
+(cd _site && python3 -m http.server 8765) &
+node test/browser/spoilers.spec.js     # optional env: PLAYWRIGHT, CHROME, BASE_URL
+```
+
+| ID | Status | What changed |
+|---|---|---|
+| SP-01 | Fixed | Note `n_sjw_roof` is unchanged. Timeline entry `tl_note` (deploy-time gate in `progression.py`) now needs `view:n_sjw_roof` plus every condition that makes lead `r_contra` available (not its completion, which would be circular). `content/timeline.json` carries the source-level equivalent `view:n_sjw_roof`, `req:r_social`. |
+| SP-02 | Fixed | `w_courier_2025` and `w_hanseong_stmt25` (the only hidden 2025 pages gated by `search:*`) now need the existing search condition AND a discovery of Sehyun: `heard:a_int_jk`, or `saved:`/`seen:` of `m:c_jt:name` or `m:c_jt:saw`, or `saved:`/`seen:`/`view:` of `n_tae_letter`. Those are the honest sources already used by `r_sehyun` and the people directory, minus the courier page itself and minus the plain search. Before discovery a search for `sehyun` simply finds the same ordinary pages as today (`w_maths`, `w_hanseong_robotics`), no "locked" message. The two name-mention pages and `c_jt` are unchanged. Note: the `search:` flag is still set by the search itself, so a player who searched first sees the article as soon as they discover Sehyun and search again (or re-open the results). |
+| SP-03 | Open, by design | `c_jt` is the accepted honest route into `r_sehyun`. Not changed. |
+| SP-04 | Fixed | Device card `devcard:sehyun` (`content/devices.json`, `sehyun.sub`) no longer names the releasing officer: "Imaged 16 Feb 2025 · released from the archive to this case" / "Copie du 16 févr. 2025 · versée à ce dossier depuis les archives". The "Hyung" call history is untouched. |
+| SP-05 | Fixed | Lead card and first hint step of `r_contra` reworded without naming Seokjin; gate and accepted evidence unchanged (the test checks the accepted keys). Hint steps 2 and 3 are the escalating hints and still refer to the transfer-request message and the roof note without a name. |
+| SP-06 | Open | In-world speculation; not changed. |
+| SP-07 | Open, planned plant | Not changed. |
+| SP-08, SP-09 | Open, as designed | Not changed. |
+| SP-10 | Fixed | `poi:inv_namjoon:0`, "Assisting on 2026-HS-0211.": "Seconde Seokjin sur le dossier 2026-HS-0211." became "Assiste sur le dossier 2026-HS-0211." (it names the case, as the English does, and no longer garbles Seokjin into the phrase). |
