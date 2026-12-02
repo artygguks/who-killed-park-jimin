@@ -8,7 +8,7 @@
   function deviceOK(id){return appOn(id)&&(NS.preview.all||(NS.devAuthorized(id)&&(NS.D(id).unlocked||NS.has('in:'+id))));}
   function timeOK(t,id){return !t||NS.preview.all||t<=NS.devNow(id);}
   function visible(record,id){return !!record&&record.device===id&&deviceOK(id)&&NS.visible(record,id)&&timeOK(record.t,id);}
-  function trackVisible(p,t,id){return visible(p,id)&&!!t&&NS.visible(t,id)&&timeOK(t.added||t.t,id);}
+  function trackVisible(p,t,id){return visible(p,id)&&!!t&&NS.visible(t,id)&&timeOK(t.added,id)&&timeOK(t.t,id);}
   function all(id){return NS.list('playlists',p=>visible(p,id));}
   function songs(p,id){return (p.tracks||[]).filter(t=>trackVisible(p,t,id));}
   function listening(id){return NS.list('listening',l=>visible(l,id))[0];}
