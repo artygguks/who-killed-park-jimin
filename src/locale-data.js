@@ -6258,3 +6258,16 @@ Object.assign(window.NS_LOCALES.fr, {
   "Review the recordings on Seokjin’s work phone, collect evidence and complete the available leads. Follow-up interviews will appear here when you have enough information.": "Consulte les enregistrements sur le téléphone professionnel de Seokjin, recueille des preuves et termine les pistes disponibles. Les nouvelles auditions apparaîtront ici lorsque tu auras suffisamment d’informations.",
   "Open Voice Memos": "Ouvrir Dictaphone"
 });
+
+Object.assign(window.NS_LOCALES.fr, {
+  "Transcript": "Transcription",
+  "Case note": "Note d’enquête",
+  "Evidence presented": "Preuve présentée",
+  "METROPOLITAN POLICE": "POLICE MÉTROPOLITAINE",
+  "Follow-up interview": "Audition complémentaire",
+  "Interviewer: Det. Kim Seokjin": "Enquêteur : inspecteur Kim Seokjin",
+  "INTERVIEW TRANSCRIPT": "TRANSCRIPTION D’AUDITION",
+  "Transcribing…": "Transcription en cours…",
+  "Interview ended": "Audition terminée",
+  "Awaiting your next question": "En attente de ta prochaine question"
+});
