@@ -37,6 +37,9 @@ for(const l of Object.values(story.listening)){
   }
 }
 assert.equal(Object.keys(story.listening).length,enabled.length);
+// These intentionally asymmetric libraries must reflect actual data, not padded counters.
+const librarySizes=enabled.map(id=>Object.values(story.playlists).filter(p=>p.device===id));
+for(const sizes of [librarySizes.map(p=>p.length),librarySizes.map(p=>p.reduce((n,x)=>n+x.tracks.length,0)),enabled.map(id=>story.listening['listen_'+id].recent.length),enabled.map(id=>story.listening['listen_'+id].liked.length)])assert.equal(new Set(sizes).size,enabled.length,'distinct library sizes');
 function walk(v){if(typeof v==='string')assert.ok(!/^(?:saved:|seen:|view:)?(?:playlists|listening):/.test(v),'optional music in required progression: '+v);else if(v&&typeof v==='object')Object.values(v).forEach(walk);}
 for(const table of ['requests','events','interviews','deduction','dialogues','hints','board'])walk(story[table]);
 const p=N.rec('playlists','pl_j_practice'),t=p.tracks[0],key='playlists:'+p.id+':'+t.id,l=N.rec('listening','listen_jimin'),entry='listening:'+l.id+':'+l.recent[0].id;
