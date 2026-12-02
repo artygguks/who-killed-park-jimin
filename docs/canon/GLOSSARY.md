@@ -69,7 +69,7 @@ hyung, oppa, -ah / -ie suffixes (Jimin-ah, jihyunie, hobi), hagwon, Hanseong, So
 | Metropolitan Police · Major Crimes | Police métropolitaine · Crimes graves |
 | Evidence Lab | Laboratoire de police scientifique |
 | Press Office | service de presse |
-| Hall A (residence hall) | Résidence A |
+| Hall A | le hall A (a proper name: the English uses it for a venue, the counsellors’ building and Jimin’s residence, so never « résidence A » or « salle A »). "Residence Hall A" = « Résidence, hall A » |
 | post-mortem summary | synthèse préliminaire de l’autopsie |
 | Q / A (statements) | Q : / R : |
 | Det. (in police paperwork) | Dét. (Dét. Kim S.); full rank "inspecteur" in prose |
