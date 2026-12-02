@@ -79,6 +79,17 @@ hyung, oppa, -ah / -ie suffixes (Jimin-ah, jihyunie, hobi), hagwon, Hanseong, So
 | off (day off) | congé (in the rota chat: "en repos") |
 | Police times | `05 h 22`, `21 h 00` in reports; `5 h`, `22 h` in spoken statements |
 | closed file | dossier classé |
+| roll (of film) | pellicule ("pellicule 11"; never "rouleau", "roulis") |
+| Seoul | Séoul |
+| desk (library) | l’accueil / le bureau (calendar) |
+
+## Taehyung phone pass (third pass)
+
+- Taehyung's notes and posts: lowercase, names lowercase, no hedging. His unsent letter to Sehyun keeps capitals and proper sentences, as in the English.
+- "around 11" (the night of 15 Feb 2025) stays « vers onze heures »; the English never says pm in the note, and Jimin's "at 11pm" reply carries « 23h ».
+- "Taehyung's mother": tu, warm, proper sentences, « Taehyung-ah ».
+- "calc" = « maths » in teen speech; "chain rule" = « dérivée d’une composée ».
+- "lunch" in teen texts = « le déj ».
 
 ## Open (not changed in this pass)
 
