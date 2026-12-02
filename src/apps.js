@@ -734,7 +734,7 @@
         var nm = (BOXES.filter(function (b) { return b[0] === r.id; })[0] || [0, r.id])[1];
         return view(h.nav({ back: 'Mailboxes', title: nm }) + '<div class="scroll">' + big(nm) + '<div class="searchf">' + NS.ic.search + '<input placeholder="Search" data-mfilter="1"></div><div class="grp clist">' + (list.length ? list.map(function (m) {
           var un = m.unread && !c.D.seen['mail:' + m.id];
-          return '<button class="row" data-a="mail" data-id="' + esc(m.id) + '" data-q="' + esc(NS.norm([m.fromName, m.from, m.subj, m.body].join(' ')).slice(0, 3000)) + '"' + h.lp('mails:' + m.id) + ' style="--sepx:28px">' + (un ? '<span class="udot"></span>' : '<span style="width:6px"></span>') + '<span class="rb"><span class="rh"><span class="rt">' + esc(r.id === 'sent' ? 'To: ' + (m.toName || m.to) : (m.fromName || m.from)) + '</span><span>' + esc(NS.rel(m.t, c.now)) + NS.ic.chev + '</span></span><span class="rt" style="font-size:15px;font-weight:400">' + esc(m.subj) + '</span><span class="rs">' + esc(NS.excerpt(m.body,140)) + '</span></span></button>';
+          return '<button class="row" data-a="mail" data-id="' + esc(m.id) + '" data-q="' + esc(NS.norm([m.fromName, m.from, m.subj, m.body].join(' ')).slice(0, 3000)) + '"' + h.lp('mails:' + m.id) + ' style="--sepx:28px">' + (un ? '<span class="udot"></span>' : '<span style="width:6px"></span>') + '<span class="rb"><span class="rh"><span class="rt">' + esc(r.id === 'sent' ? NS.tr('To:') + ' ' + NS.tr(m.toName || m.to) : (m.fromName || m.from)) + '</span><span>' + esc(NS.rel(m.t, c.now)) + NS.ic.chev + '</span></span><span class="rt" style="font-size:15px;font-weight:400">' + esc(m.subj) + '</span><span class="rs">' + esc(NS.excerpt(m.body,140)) + '</span></span></button>';
         }).join('') : h.empty('No Mail')) + '</div></div>');
       }
       return view(h.nav({ title: 'Mailboxes' }) + '<div class="scroll">' + big('Mailboxes') + '<div class="grp">' + BOXES.filter(function (b) { return b[0] === 'inbox' || ms.some(function (m) { return (m.box || 'inbox') === b[0]; }); }).map(function (b) {
@@ -743,7 +743,7 @@
       }).join('') + '</div>' + (NS.dev(devId).mailAccount ? '<div class="gf" style="margin-top:-10px">' + esc(NS.dev(devId).mailAccount) + '</div>' : '') + '</div>', { grouped: true });
     },
     after: function (v, r, c) {
-      if (r.v === 'mail') { c.D.seen['mail:' + r.id] = 1; NS.viewed('mails', r.id); NS.save(); }
+      if (r.v === 'mail' && v && v.querySelector('.mail-h')) { c.D.seen['mail:' + r.id] = 1; NS.viewed('mails', r.id); NS.save(); }
       if (r.v === 'attachment' && v.querySelector('.docwrap > .paper')) { NS.viewed('docs', r.id); bindZoom(v); }
       var f = v.querySelector('[data-mfilter]'); if (f) f.addEventListener('input', function () { var q = NS.norm(f.value); $$('.clist .row', v).forEach(function (row) { row.style.display = !q || (row.dataset.q || '').indexOf(q) >= 0 ? '' : 'none'; }); });
     },
@@ -773,8 +773,8 @@
   }
   NS.attHtml = attHtml;
   function mailView(r, c) {
-    var m = NS.rec('mails', r.id); if (!m) return view(h.nav({ back: '' }) + h.empty('Message unavailable'));
-    var html = h.nav({ back: '', right: h.icbtn(NS.isSaved('mails:' + m.id) ? NS.ic.bookmarkFill : NS.ic.bookmark, 'saveMail', ' data-id="' + esc(m.id) + '"', 'Save to Evidence') }) + '<div class="scroll notop"><div class="mail-h"' + h.lp('mails:' + m.id) + '><div class="fr">' + h.av(m.fromChar || m.fromName || m.from, 40) + '<div><b>' + esc(m.fromName || m.from) + '</b><div class="mt">To: ' + esc(m.toName || m.to || '') + (m.cc ? ' · Cc: ' + esc(m.cc) : '') + '</div></div></div><h2>' + esc(m.subj) + '</h2><div class="mt">' + esc(NS.fullDate(m.t) + ' at ' + NS.hm(m.t)) + (m.box === 'recovered' ? ' · recovered' : '') + '</div></div><div class="mail-b"' + h.lp('mails:' + m.id) + '>' + NS.md(m.body) + attHtml(m.att) + '</div></div>';
+    var m = NS.rec('mails', r.id); if (!m || (!NS.preview.all && (!devHas(c.devId, m) || !NS.visible(m, c.devId)))) return view(h.nav({ back: '' }) + h.empty('Message unavailable'));
+    var html = h.nav({ back: '', right: h.icbtn(NS.isSaved('mails:' + m.id) ? NS.ic.bookmarkFill : NS.ic.bookmark, 'saveMail', ' data-id="' + esc(m.id) + '"', 'Save to Evidence') }) + '<div class="scroll notop"><div class="mail-h"' + h.lp('mails:' + m.id) + '><div class="fr">' + h.av(m.fromChar || m.fromName || m.from, 40) + '<div><b>' + esc(m.fromName || m.from) + '</b><div class="mt">' + esc(NS.tr('To:')) + ' ' + esc(NS.tr(m.toName || m.to || '')) + (m.cc ? ' · Cc: ' + esc(m.cc) : '') + '</div></div></div><h2>' + esc(m.subj) + '</h2><div class="mt">' + esc(NS.fullDate(m.t) + ' at ' + NS.hm(m.t)) + (m.box === 'recovered' ? ' · recovered' : '') + '</div></div><div class="mail-b"' + h.lp('mails:' + m.id) + '>' + NS.md(m.body) + attHtml(m.att) + '</div></div>';
     return view(html);
   }
 
@@ -791,7 +791,11 @@
     else NS.openItem('docs:' + id);
   };
   function docView(r, c, backLabel) {
-    var d = NS.rec('docs', r.id); if (!d) return view(h.nav({ back: '' }) + h.empty('Document unavailable'));
+    var d = NS.rec('docs', r.id);
+    // Restored routes bypass ui.openDoc; the renderer must enforce the same gates.
+    if (!d || (!NS.preview.all && (!NS.visible(d, c.devId) || !NS.visible(d, typeof d.device === 'string' ? d.device : c.devId) || NS.docLocked?.(r.id)))) return view(h.nav({ back: backLabel || '' }) + h.empty('Document unavailable'));
+    if (!NS.preview.all && backLabel === 'Files' && !devHas(c.devId, d)) return view(h.nav({ back: 'Files' }) + h.empty('Document unavailable'));
+    if (!NS.preview.all && backLabel === 'Case Files' && d.device && d.device !== 'evidence' && !devHas(c.devId, d) && ![].concat(d.device).some(function (id) { return NS.devAuthorized(id) && NS.D(id).unlocked; })) return view(h.nav({ back: 'Case Files' }) + h.empty('Document unavailable'));
     return view(h.nav({ back: backLabel || '', title: d.title, right: h.icbtn(NS.ic.search, 'docFind', '', 'Find in document') + h.icbtn(NS.isSaved('docs:' + d.id) ? NS.ic.bookmarkFill : NS.ic.bookmark, 'saveDoc', ' data-id="' + esc(d.id) + '"', 'Save to Evidence') }) +
       '<div class="scroll notop"><div class="docwrap">' + NS.docHtml(d) + '</div></div>');
   }
@@ -828,7 +832,7 @@
       return view(h.nav({ title: 'Browse' }) + '<div class="scroll">' + big('Browse') + '<div class="gh">Locations</div><div class="grp">' + Object.keys(folders).sort().map(function (f) { return rowBtn({ a: 'folder', data: ' data-id="' + esc(f) + '"', lead: '<span style="color:#1e90ff">' + NS.ic.folder + '</span>', title: f, val: String(folders[f]) }); }).join('') + (Object.keys(folders).length ? '' : '<div class="empty">No files on this device</div>') + '</div>' +
         (recent.length ? '<div class="gh">Recents</div><div class="grp">' + recent.map(function (d) { return '<button class="row" data-a="doc" data-id="' + esc(d.id) + '"' + h.lp('docs:' + d.id) + '>' + iconSq(NS.ic.doc, d.conf ? '#b3261e' : '#5e5ce6') + '<span class="rb"><span class="rt">' + esc(d.title) + '</span><span class="rs">' + esc(d.folder || 'Documents') + '</span></span></button>'; }).join('') + '</div>' : '') + '</div>', { grouped: true });
     },
-    after: function (v, r) { if (r.v === 'doc') { NS.viewed('docs', r.id); bindZoom(v); } },
+    after: function (v, r) { if (r.v === 'doc' && v && v.querySelector('.docwrap > .paper')) { NS.viewed('docs', r.id); bindZoom(v); } },
     act: { folder: function (el) { ui.push({ v: 'folder', id: el.dataset.id }); }, doc: function (el) { ui.push({ v: 'doc', id: el.dataset.id }); } }
   };
   function bindZoom(v) {
@@ -931,6 +935,10 @@
       tutorial:function(){NS.showTutorial(function(){ui.rerender();},true);},
       studio: function () { if (NS.studio) NS.studio.open(); },
       exportSave: function () { var code = NS.exportSave(); var box = document.querySelector('#saveCode'); if (box) { box.value = code; box.select(); } try { navigator.clipboard.writeText(code); ui.toast('Save code copied'); } catch (e) { ui.toast('Select and copy the code'); } },
+      exportRecovery: function () {
+        var code = NS.recoveryCode(), box = document.querySelector('#saveCode');
+        if (code && box) { box.value = code; box.focus(); box.select(); }
+      },
       importSave: function () { var box = document.querySelector('#saveCode'); try { NS.importSave(box.value); ui.toast('Investigation restored'); setTimeout(function () { location.reload(); }, 600); } catch (e) { ui.toast(e.message); } },
       restart: function () { ui.dialog({ title: 'Start a new investigation?', text: 'All progress, saved evidence and notes on this browser will be erased. Export a save code first if you want to keep it.', buttons: [{ label: 'Cancel' }, { label: 'Erase', pri: true, fn: function () { NS.resetGame(); location.reload(); } }] }); }
     }
@@ -939,6 +947,7 @@
     var M = NS.M || {};
     return view(h.nav({ back: 'Settings', title: 'Investigation' }) + '<div class="scroll">' + big('Investigation') + '<div class="gh">Progress</div><div class="grp"><div class="row"><span class="rb"><span class="rt">Devices authorized</span></span><span class="rv">' + NS.devList().length + '</span></div><div class="row"><span class="rb"><span class="rt">Evidence saved</span></span><span class="rv">' + NS.S.savedOrder.length + '</span></div><div class="row"><span class="rb"><span class="rt">Autosave</span></span><span class="rv">On · this browser</span></div></div>' +
       '<div class="gh">Save code</div><div class="grp" style="padding:12px"><textarea id="saveCode" style="width:100%;height:80px;border-radius:12px;border:1px solid var(--sep);background:var(--bg);color:var(--label);padding:8px;font-size:12px" placeholder="Paste a save code here to restore, or tap Export"></textarea><div style="display:flex;gap:8px;margin-top:8px"><button class="bigbtn sec" style="margin:0;flex:1" data-a="exportSave">Export</button><button class="bigbtn" style="margin:0;flex:1" data-a="importSave">Restore</button></div></div>' +
+      (NS.recoveryCode() ? '<div class="gh">' + esc(NS.language() === 'fr' ? 'Récupération' : 'Recovery') + '</div><div class="grp">' + rowBtn({ a: 'exportRecovery', title: NS.language() === 'fr' ? 'Exporter la sauvegarde précédente' : 'Export earlier save', chev: false }) + '</div><div class="gf">' + esc(NS.language() === 'fr' ? 'Une sauvegarde illisible a été conservée. Ce code peut servir à la récupération, mais sa restauration n’est pas garantie. Un nouveau départ supprime aussi cette copie.' : 'An unreadable save was retained. This copy may help with recovery, but restoring it is not guaranteed. Starting over also erases this copy.') + '</div>' : '') +
       '<div class="grp">' + rowBtn({ a: 'restart', title: 'Start a New Investigation', cls: 'destructive', chev: false }) + '</div>' +
       '<div class="gh">About this game</div><div class="grp"><div class="row"><span class="rb"><span class="rs" style="-webkit-line-clamp:30">' + esc(M.credits || '') + '</span></span></div></div></div>', { grouped: true });
   }

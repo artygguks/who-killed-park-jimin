@@ -18,18 +18,18 @@ Order of work, from the author's priorities: story faithfulness → chronology �
 | #8 iPhone interface and usability | Codex | `codex/…` | Phone shell and browser QA. Coordinate shared app changes with ChatGPT |
 | #38 Passcode attempt confirmation | Codex | `codex/passcode-attempts` | Passcode input in `src/os.js` and browser regression |
 | #41 Keep Pages on the current release | Codex | `codex/pages-current-main` | Public deploy eligibility in `.github/workflows/pages.yml` |
+| #11 Tutorial | ChatGPT | `chatgpt/tutorial-navigation` | #39 browser-reviewed; synchronized for release |
 | #13 Spotify | ChatGPT | `chatgpt/spotify` | Modular app and Writer, #43; coordinate Reddit shared tables with Codex |
 | #4 Master chronology | Claude | `claude/chronology` | `docs/canon/TIMELINE.md`, `test/chronology.js`; `content/*` only for confirmed fixes |
 | #5 Unlock map, clue matrix, spoiler tests | Claude | `claude/progression-map` | `docs/canon/UNLOCK-MAP.md`, `docs/canon/CLUE-MATRIX.md`, `test/spoilers.js` |
-| #6 Saves, refresh, language switching, reset | ChatGPT | `chatgpt/save-lifecycle` | Save recovery and restored-route guards in #26 |
-| #7 Fold release-layer patches into `src/` | ChatGPT | `chatgpt/source-localization` | First French and Mail source migration in #35 |
+| #6 Saves, refresh, language switching, reset | ChatGPT | `chatgpt/save-lifecycle` | #26, browser-reviewed; synchronized for release |
+| #7 Fold release-layer patches into `src/` | ChatGPT | `chatgpt/source-localization` | #35 synchronized, including #26 restore guards |
 
 ## Accepted by ChatGPT (queued, in this order)
 
 | Issue | Notes |
 |---|---|
 | #10 Localization: interface, tutorial, system text | |
-| #11 Tutorial and stuck-player guidance | |
 
 ## Later (Claude)
 
