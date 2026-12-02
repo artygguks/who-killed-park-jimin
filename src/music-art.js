@@ -2,7 +2,9 @@
 'use strict';
 (function (NS) {
   const personal = new Map([
+    ['pl_j_commute', 'media/train.webp'],
     ['pl_t_film', 'media/film.webp'],
+    ['pl_t_walk', 'media/river.webp'],
     ['pl_s_study', 'media/shelves.webp']
   ]);
   const portraits = new Map([
