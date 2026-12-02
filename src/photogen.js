@@ -422,7 +422,7 @@
     contacts: ['#c4c8cf', '#8e939c', '<circle cx="30" cy="25" r="8" fill="#fff"/><path d="M16 44c1.6-7 7-10 14-10s12.4 3 14 10z" fill="#fff"/>'],
     glimpse: ['#ff8a5c', '#7a3cff', '<rect x="15" y="15" width="30" height="30" rx="9" fill="none" stroke="#fff" stroke-width="3.2"/><circle cx="30" cy="30" r="7" fill="none" stroke="#fff" stroke-width="3.2"/><circle cx="39.5" cy="20.5" r="1.9" fill="#fff"/>'],
     chirp: ['#1f2a44', '#0b0f1a', '<path d="M17 36c8 1 14-3 16-10 1.3-.1 2.6-.7 3.4-1.7l-2.4.4c1-.7 1.6-1.8 1.8-2.9-2.6 1.7-5.6.9-7.5 3.1-1.3-1.8-4.6-1.4-4.9 1.6-3-.3-5.6-1.7-7.4-3.8-1 2.8.6 5 2.2 6-1.2 0-2.2-.4-3-.9.2 2.4 2 4 4.3 4.5-1.4.4-2.6.3-3.6.2.7 1.9 2.5 3.2 4.6 3.3-2.6 1.9-6 2.6-3.5.2z" fill="#7fd1ff"/>'],
-    reddit: ['#b95642', '#653748', '<path d="M16 17h27v19H30l-9 7v-7h-5z" fill="#fbede0"/><path d="M22 29l8-7 8 7m-13-2v5h10v-5" fill="none" stroke="#83473d" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="43" cy="17" r="4" fill="#f3c779"/>'],
+    reddit: ['#c2593f', '#7a3134', '<path d="M13 15.5c0-2.5 2-4.5 4.5-4.5h25c2.5 0 4.5 2 4.5 4.5v18c0 2.5-2 4.5-4.5 4.5H28l-9 7.5V38h-1.5C15 38 13 36 13 33.5z" fill="#fff8f1"/><path d="M30 18l-7 8h4.6v6.5h4.8V26H37z" fill="#a6463a"/>'],
     evidence: ['#2d3340', '#0f1218', '<path d="M30 13 17 18v10c0 8.4 5.6 15 13 17.5C37.4 43 43 36.4 43 28V18z" fill="none" stroke="#e6ecf5" stroke-width="2.6" stroke-linejoin="round"/><circle cx="29" cy="28" r="5.5" fill="none" stroke="#7fd1ff" stroke-width="2.4"/><path d="m33 32 4.5 4.5" stroke="#7fd1ff" stroke-width="2.6" stroke-linecap="round"/>']
   };
   NS.appIconSvg = function (app, opts) {

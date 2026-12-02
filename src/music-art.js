@@ -5,7 +5,8 @@
     ['pl_j_commute', 'media/train.webp'],
     ['pl_t_film', 'media/film.webp'],
     ['pl_t_walk', 'media/river.webp'],
-    ['pl_s_study', 'media/shelves.webp']
+    ['pl_s_study', 'media/shelves.webp'],
+    ['pl_j_repeat', 'media/snow.webp'] /* Jimin's own first-snow photo (p_snow), reused as his cover */
   ]);
   const portraits = new Map([
     ['Dua Lipa', 'media/music-dua-lipa.webp'],

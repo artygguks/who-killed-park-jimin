@@ -1076,7 +1076,8 @@
         ],
         "rel": "accurate"
       }
-    ]
+    ],
+    "pinned": true
   },
   "rp_facilities_notice": {
     "id": "rp_facilities_notice",
@@ -1255,6 +1256,427 @@
           "web:w_courier_budget"
         ],
         "rel": "accurate"
+      }
+    ],
+    "pinned": true
+  },
+  "rp_bamboo_board": {
+    "id": "rp_bamboo_board",
+    "by": "latecommuter",
+    "t": "2026-02-12T08:05",
+    "title": "Hanseong’s anonymous student board, the day he died: “is anyone else just… relieved”",
+    "body": "Hanseong has a Bamboo Forest (anonymous confession board). Post #1184 is from the 11th: “is anyone else just… relieved. i’m not proud of it.”\n\nThe very next post: “delete this before someone screenshots it.”\n\nStudents know something. You don’t write that about an accident.",
+    "fr": {
+      "title": "Le forum anonyme des élèves de Hanseong, le jour de sa mort : « est-ce que quelqu’un d’autre est juste… soulagé »",
+      "body": "Hanseong a une Bamboo Forest (forum de confessions anonymes). Le post #1184 date du 11 : « est-ce que quelqu’un d’autre est juste… soulagé. j’en suis pas fier. »\n\nLe post juste après : « supprime ça avant que quelqu’un fasse une capture. »\n\nLes élèves savent quelque chose. On n’écrit pas ça après un accident."
+    },
+    "score": 1877,
+    "flair": "Discussion",
+    "cites": [
+      "web:w_bamboo"
+    ],
+    "rel": "misleading",
+    "comments": [
+      {
+        "id": "bamboo_pattern",
+        "by": "receiptfolder",
+        "t": "2026-02-12T08:31",
+        "body": "Relief, then a request to delete within minutes. In almost every case I’ve followed, the first anonymous posts come from people closest to it.",
+        "fr": {
+          "body": "Du soulagement, puis une demande de suppression dans la foulée. Dans presque toutes les affaires que j’ai suivies, les premiers posts anonymes viennent des gens les plus proches."
+        },
+        "score": 644,
+        "cites": [],
+        "rel": "misleading"
+      },
+      {
+        "id": "bamboo_not_confession",
+        "by": "sourceorblank",
+        "t": "2026-02-12T08:44",
+        "body": "“Relieved” isn’t a confession. Teenagers post things. Sometimes cruel things.",
+        "fr": {
+          "body": "« Soulagé », ce n’est pas un aveu. Les ados postent des trucs. Parfois des trucs cruels."
+        },
+        "score": 210,
+        "cites": [],
+        "rel": "accurate"
+      },
+      {
+        "id": "bamboo_kind",
+        "by": "greywindowbus",
+        "t": "2026-02-12T09:10",
+        "body": "I think “relieved” can mean many things. Maybe he was not kind to everybody. The board has older posts too, if you scroll.",
+        "fr": {
+          "body": "Je pense que « soulagé » peut vouloir dire beaucoup de choses. Peut-être qu’il n’était pas gentil avec tout le monde. Le forum a aussi des posts plus anciens, si on fait défiler."
+        },
+        "score": 381,
+        "cites": [],
+        "rel": "partial"
+      },
+      {
+        "id": "bamboo_0861",
+        "by": "tinysidetab",
+        "t": "2026-02-12T09:26",
+        "body": "scroll down. #0861 is dated 17 Feb 2025: “he asked for help. he asked the school to let him leave. they said wait. ask them why.” that’s a year ago. who’s “he”?",
+        "fr": {
+          "body": "faites défiler. le #0861 est daté du 17 fév. 2025 : « il a demandé de l’aide. il a demandé à l’école de le laisser partir. ils ont dit d’attendre. demandez-leur pourquoi. » c’était il y a un an. c’est qui « il » ?"
+        },
+        "score": 492,
+        "cites": [
+          "web:w_bamboo"
+        ],
+        "rel": "accurate",
+        "parent": "bamboo_kind"
+      },
+      {
+        "id": "bamboo_0861_dismiss",
+        "by": "latecommuter",
+        "t": "2026-02-12T09:31",
+        "body": "probably unrelated, that’s last year",
+        "fr": {
+          "body": "sûrement rien à voir, c’est l’an dernier"
+        },
+        "score": 22,
+        "cites": [],
+        "rel": "partial",
+        "parent": "bamboo_0861"
+      },
+      {
+        "id": "bamboo_0602",
+        "by": "platformsoft",
+        "t": "2026-02-12T09:58",
+        "body": "There’s also #0602 from October 2024: “the account posting photos of scholarship students needs to stop. we know who runs it.” Grim to read in one go.",
+        "fr": {
+          "body": "Il y a aussi le #0602, d’octobre 2024 : « le compte qui poste des photos des boursiers doit arrêter. on sait qui le gère. » Dur à lire d’une traite."
+        },
+        "score": 265,
+        "cites": [
+          "web:w_bamboo"
+        ],
+        "rel": "accurate"
+      },
+      {
+        "id": "bamboo_bamboo",
+        "by": "stationexitfive",
+        "t": "2026-02-12T10:14",
+        "body": "For context: Bamboo Forest boards are a Korean campus thing. Anyone can post, nobody checks, half of it is jokes. I wouldn’t treat any of it as evidence. I would treat it as a mood.",
+        "fr": {
+          "body": "Pour le contexte : les Bamboo Forest, c’est un truc des campus coréens. Tout le monde peut poster, personne ne vérifie, la moitié c’est des blagues. Je ne prendrais rien de tout ça comme une preuve. Plutôt comme une ambiance."
+        },
+        "score": 333,
+        "cites": [],
+        "rel": "accurate"
+      },
+      {
+        "id": "bamboo_named",
+        "by": "hangangjogger",
+        "t": "2026-02-12T10:30",
+        "body": "[removed]",
+        "fr": {
+          "body": "[supprimé]"
+        },
+        "score": 0,
+        "cites": [],
+        "rel": "rumour",
+        "removed": true
+      },
+      {
+        "id": "bamboo_named_mod",
+        "by": "secondcupmod",
+        "t": "2026-02-12T10:33",
+        "body": "Removed a comment guessing which student wrote #1184. Rule 2. Doesn’t matter how obvious you think it is. — mods",
+        "fr": {
+          "body": "Supprimé un commentaire qui devinait quel élève a écrit le #1184. Règle 2. Peu importe à quel point ça vous semble évident. — la modération"
+        },
+        "score": 187,
+        "cites": [],
+        "rel": "irrelevant",
+        "parent": "bamboo_named",
+        "mod": true
+      },
+      {
+        "id": "bamboo_reread",
+        "by": "latecommuter",
+        "t": "2026-03-16T10:12",
+        "body": "i was so sure #1184 meant a student did it. reading it again after the footage story it sounds like someone who knew about last year. not the same thing at all",
+        "fr": {
+          "body": "j’étais tellement sûr que le #1184 voulait dire qu’un élève l’avait fait. en le relisant après l’histoire de la vidéo, on dirait quelqu’un qui savait pour l’an dernier. c’est pas du tout pareil"
+        },
+        "score": 318,
+        "cites": [],
+        "rel": "partial",
+        "req": "epi1|epiA1"
+      },
+      {
+        "id": "bamboo_0861_again",
+        "by": "greywindowbus",
+        "t": "2026-03-16T10:40",
+        "body": "I come back to #0861. I still don’t know if it is about him. But the date is two days after he died.",
+        "fr": {
+          "body": "Je reviens au #0861. Je ne sais toujours pas si ça parle de lui. Mais la date, c’est deux jours après sa mort."
+        },
+        "score": 201,
+        "cites": [],
+        "rel": "partial",
+        "parent": "bamboo_reread",
+        "req": "epi1|epiA1"
+      }
+    ]
+  },
+  "rp_politics": {
+    "id": "rp_politics",
+    "by": "receiptfolder",
+    "t": "2026-02-13T21:40",
+    "title": "Nobody is talking about the budget hearings. His father was in a public fight over money that same week.",
+    "body": "Courier, 9 Feb: Mayor Park’s 2026 budget is in its second week of hearings. The big item is 120 new scholarship places at private academies. The opposition is asking who picks the schools and who checks on the students.\n\n“Hearings continue on Tuesday.”\n\nTuesday is the 10th. His son died that night.\n\nI’m not saying who. I’m saying follow the money, like you would in any other case.",
+    "fr": {
+      "title": "Personne ne parle des auditions budgétaires. Son père était en plein bras de fer public sur l’argent cette semaine-là.",
+      "body": "Courier, 9 fév. : le budget 2026 du maire Park en est à sa deuxième semaine d’auditions. Le gros morceau, c’est 120 nouvelles places de boursiers dans des lycées privés. L’opposition demande qui choisit les lycées et qui vérifie comment vont les élèves.\n\n« Les auditions reprennent mardi. »\n\nMardi, c’est le 10. Son fils est mort ce soir-là.\n\nJe ne dis pas qui. Je dis : suivez l’argent, comme dans n’importe quelle autre affaire."
+    },
+    "score": 1156,
+    "flair": "Theory",
+    "cites": [
+      "web:w_courier_budget"
+    ],
+    "rel": "misleading",
+    "comments": [
+      {
+        "id": "politics_tuesday",
+        "by": "latecommuter",
+        "t": "2026-02-13T21:52",
+        "body": "wait the hearings were on TUESDAY??",
+        "fr": {
+          "body": "attends les auditions c’était MARDI ??"
+        },
+        "score": 540,
+        "cites": [],
+        "rel": "misleading"
+      },
+      {
+        "id": "politics_schedule",
+        "by": "paperclock",
+        "t": "2026-02-13T22:05",
+        "body": "The article says hearings “continue on Tuesday.” That’s the 10th. It doesn’t connect them to anything else. I’ve added it to the timeline as context, not as a lead.",
+        "fr": {
+          "body": "L’article dit que les auditions « reprennent mardi ». C’est le 10. Il ne les relie à rien d’autre. Je l’ai mis dans la chronologie comme contexte, pas comme une piste."
+        },
+        "score": 233,
+        "cites": [
+          "web:w_courier_budget"
+        ],
+        "rel": "accurate",
+        "parent": "politics_tuesday"
+      },
+      {
+        "id": "politics_council",
+        "by": "stationexitfive",
+        "t": "2026-02-13T22:20",
+        "body": "Seoul council fights are loud, but they are fights about press releases. This is not that kind of city.",
+        "fr": {
+          "body": "Les disputes au conseil de Séoul sont bruyantes, mais ce sont des disputes de communiqués de presse. Ce n’est pas ce genre de ville."
+        },
+        "score": 301,
+        "cites": [],
+        "rel": "partial"
+      },
+      {
+        "id": "politics_removed",
+        "by": "latecommuter",
+        "t": "2026-02-13T22:24",
+        "body": "[removed]",
+        "fr": {
+          "body": "[supprimé]"
+        },
+        "score": 0,
+        "cites": [],
+        "rel": "rumour",
+        "removed": true
+      },
+      {
+        "id": "politics_removed_mod",
+        "by": "secondcupmod",
+        "t": "2026-02-13T22:26",
+        "body": "Removed. Accusing a named councillor of a crime without a source isn’t allowed here either. — mods",
+        "fr": {
+          "body": "Supprimé. Accuser une conseillère nommément d’un crime sans source n’est pas permis ici non plus. — la modération"
+        },
+        "score": 144,
+        "cites": [],
+        "rel": "irrelevant",
+        "parent": "politics_removed",
+        "mod": true
+      },
+      {
+        "id": "politics_scholarships",
+        "by": "greywindowbus",
+        "t": "2026-02-13T22:48",
+        "body": "What I notice is the scholarship part. His father pays for scholarship students to go to schools like his. And the anonymous board talks about scholarship students being photographed.",
+        "fr": {
+          "body": "Ce que je remarque, c’est la partie sur les bourses. Son père paie pour que des boursiers aillent dans des écoles comme la sienne. Et le forum anonyme parle de boursiers pris en photo."
+        },
+        "score": 412,
+        "cites": [],
+        "rel": "partial"
+      },
+      {
+        "id": "politics_motive",
+        "by": "receiptfolder",
+        "t": "2026-02-13T23:02",
+        "body": "Exactly. Motive. Someone didn’t want those 120 places.",
+        "fr": {
+          "body": "Exactement. Le mobile. Quelqu’un ne voulait pas de ces 120 places."
+        },
+        "score": 201,
+        "cites": [],
+        "rel": "misleading",
+        "parent": "politics_scholarships"
+      },
+      {
+        "id": "politics_welcome",
+        "by": "platformsoft",
+        "t": "2026-02-14T00:15",
+        "body": "“A place is not the same as a welcome.” That line from the education committee chair is the thing I keep thinking about. Not as a motive. Just true.",
+        "fr": {
+          "body": "« Une place, ce n’est pas un accueil. » C’est cette phrase de la présidente de la commission de l’éducation qui me reste. Pas comme mobile. Juste parce qu’elle est vraie."
+        },
+        "score": 388,
+        "cites": [
+          "web:w_courier_budget"
+        ],
+        "rel": "accurate"
+      },
+      {
+        "id": "politics_wrong_canon",
+        "by": "receiptfolder",
+        "t": "2026-03-18T11:20",
+        "body": "He resigned and the name in his statement was Kim Sehyun. Not the budget, not the council. I was wrong about the politics angle. Leaving this up so people can see exactly how wrong.",
+        "fr": {
+          "body": "Il a démissionné et le nom dans sa déclaration, c’était Kim Sehyun. Pas le budget, pas le conseil. Je me suis trompé sur l’angle politique. Je laisse le fil pour qu’on voie à quel point."
+        },
+        "score": 590,
+        "cites": [
+          "web:w_courier_resign"
+        ],
+        "rel": "accurate",
+        "req": [
+          "epi1",
+          "ending:canon"
+        ]
+      },
+      {
+        "id": "politics_wrong_alt",
+        "by": "receiptfolder",
+        "t": "2026-03-14T11:05",
+        "body": "Charged: a detective. Not a councillor, not a rival, not anyone in this thread. I built a whole theory on a hearing schedule. Leaving it up.",
+        "fr": {
+          "body": "Inculpé : un inspecteur. Pas une conseillère, pas un rival, personne dans ce fil. J’ai construit toute une théorie sur un calendrier d’auditions. Je laisse le fil."
+        },
+        "score": 702,
+        "cites": [
+          "web:w_courier_arrest"
+        ],
+        "rel": "accurate",
+        "req": "ending:alt"
+      }
+    ]
+  },
+  "rp_2025_student": {
+    "id": "rp_2025_student",
+    "by": "tinysidetab",
+    "t": "2026-02-12T23:05",
+    "req": "search:sehyun|search:kim sehyun|search:hanseong 2025|search:scholarship student death|search:hanseong fall|search:student died 2025|search:2025 hanseong",
+    "title": "A scholarship student died at Hanseong in February 2025",
+    "body": "Found this searching the school’s name. Courier brief, 17 Feb 2025: a 17-year-old scholarship student, Kim Sehyun, died after “a fall from a building” at Hanseong. Police said no suspicious circumstances.\n\nSame school. Same month. One year apart. I don’t know what it means. I just think it should be in here.",
+    "fr": {
+      "title": "Un boursier est mort à Hanseong en février 2025",
+      "body": "Trouvé en cherchant le nom de l’école. Brève du Courier, 17 fév. 2025 : un boursier de 17 ans, Kim Sehyun, est mort après « une chute depuis un bâtiment » à Hanseong. La police a dit qu’il n’y avait rien de suspect.\n\nMême école. Même mois. Un an d’écart. Je ne sais pas ce que ça veut dire. Je pense juste que ça doit être ici."
+    },
+    "score": 734,
+    "flair": "Discussion",
+    "cites": [
+      "web:w_courier_2025"
+    ],
+    "rel": "accurate",
+    "comments": [
+      {
+        "id": "y2025_building",
+        "by": "sourceorblank",
+        "t": "2026-02-12T23:20",
+        "body": "Same school and same month, yes. The brief doesn’t say which building or where he fell from. Don’t add details it doesn’t have.",
+        "fr": {
+          "body": "Même école et même mois, oui. La brève ne dit pas quel bâtiment ni d’où il est tombé. N’ajoutez pas des détails qu’elle ne donne pas."
+        },
+        "score": 288,
+        "cites": [
+          "web:w_courier_2025"
+        ],
+        "rel": "accurate"
+      },
+      {
+        "id": "y2025_pattern",
+        "by": "latecommuter",
+        "t": "2026-02-12T23:31",
+        "body": "this school has a PATTERN",
+        "fr": {
+          "body": "cette école a un SCHÉMA"
+        },
+        "score": 402,
+        "cites": [],
+        "rel": "partial"
+      },
+      {
+        "id": "y2025_bamboo",
+        "by": "platformsoft",
+        "t": "2026-02-13T00:02",
+        "body": "The Bamboo post from 17 Feb 2025 (“he asked for help… they said wait”) is the same week. Is that about him?",
+        "fr": {
+          "body": "Le post de la Bamboo Forest du 17 fév. 2025 (« il a demandé de l’aide… ils ont dit d’attendre ») est de la même semaine. Ça parle de lui ?"
+        },
+        "score": 357,
+        "cites": [
+          "web:w_bamboo"
+        ],
+        "rel": "partial"
+      },
+      {
+        "id": "y2025_bamboo_r",
+        "by": "paperclock",
+        "t": "2026-02-13T00:15",
+        "body": "Could be. The post doesn’t name anyone. Both are in the timeline now, with a question mark.",
+        "fr": {
+          "body": "Peut-être. Le post ne nomme personne. Les deux sont dans la chronologie maintenant, avec un point d’interrogation."
+        },
+        "score": 190,
+        "cites": [],
+        "rel": "accurate",
+        "parent": "y2025_bamboo"
+      },
+      {
+        "id": "y2025_statement",
+        "by": "stationexitfive",
+        "t": "2026-02-13T00:40",
+        "body": "The principal’s 2025 statement is still in the web archive. It talks about “academic pressure,” more counselling, a review. Same principal as now. Schools here close these things fast, and “no suspicious circumstances” is the standard line.",
+        "fr": {
+          "body": "Le communiqué du proviseur de 2025 est encore dans les archives du web. Il parle de « pression scolaire », de plus de soutien psychologique, d’un réexamen. Même proviseur qu’aujourd’hui. Ici, les écoles referment vite ces affaires, et « rien de suspect », c’est la formule habituelle."
+        },
+        "score": 266,
+        "cites": [
+          "web:w_hanseong_stmt25"
+        ],
+        "rel": "partial",
+        "req": "search:sehyun|search:kim sehyun|search:hanseong 2025|search:scholarship student death"
+      },
+      {
+        "id": "y2025_anniversary",
+        "by": "platformsoft",
+        "t": "2026-02-15T23:31",
+        "body": "A year ago today. Whatever happened this week, someone should remember him too.",
+        "fr": {
+          "body": "Il y a un an aujourd’hui. Quoi qu’il se soit passé cette semaine, il faudrait que quelqu’un se souvienne de lui aussi."
+        },
+        "score": 611,
+        "cites": [],
+        "rel": "irrelevant"
       }
     ]
   },

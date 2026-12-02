@@ -620,3 +620,21 @@
   text-align: left;
   border-top: 1px solid #2b3d42;
 }
+
+/* Home: chips, offline note and the compact grid of recent items */
+.sp-home-chips { margin-top: 2px; }
+.sp-offline-note { margin: 2px 0 10px; font-size: 11px; color: var(--sp-muted); }
+.sp-recents { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-bottom: 22px; }
+.sp-recent {
+  display: flex; align-items: center; gap: 8px; min-width: 0; height: 52px; padding: 0 8px 0 0;
+  border-radius: 6px; overflow: hidden; background: var(--sp-panel); color: var(--sp-text); text-align: left;
+}
+.sp-recent > .sp-art, .sp-recent > .sp-shortcut-art, .sp-recent > .sp-mosaic {
+  flex: 0 0 52px; width: 52px; height: 52px; border-radius: 0; margin: 0;
+}
+.sp-recent b {
+  font-size: 12px; font-weight: 700; line-height: 1.25; overflow: hidden;
+  display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical;
+}
+.sp-recent:active { opacity: .75; }
+.sp-visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap; }

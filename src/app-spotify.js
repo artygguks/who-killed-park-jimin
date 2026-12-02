@@ -227,39 +227,82 @@
     return last ? { ...last, l: record } : null;
   }
 
+  /* Each character's Home is built from their own habits: different shelves, names and order. */
+  const HOME_PLANS = {
+    jimin: [
+      ['tracks', 'pl_j_practice', ['Back to practice', 'Retour à l’entraînement']],
+      ['artists', null, ['Your top artists', 'Tes artistes préférés']],
+      ['tracks', 'pl_j_repeat', ['On repeat', 'En boucle']],
+      ['history', null, ['Recently played', 'Écoutés récemment']],
+      ['tracks', 'pl_j_commute', ['For the commute', 'Pour le trajet']],
+    ],
+    taehyung: [
+      ['albums', 'pl_t_jazz', ['Your Sunday records', 'Tes disques du dimanche']],
+      ['tracks', 'pl_t_walk', ['For the walk home', 'Pour rentrer à pied']],
+      ['recentAlbums', null, ['Albums you come back to', 'Les albums que tu réécoutes']],
+      ['artists', null, ['Your top artists', 'Tes artistes préférés']],
+      ['history', null, ['Recently played', 'Écoutés récemment']],
+    ],
+    sehyun: [
+      ['history', null, ['Recently played', 'Écoutés récemment']],
+      ['tracks', 'pl_s_study', ['For studying', 'Pour réviser']],
+      ['artists', null, ['Your top artists', 'Tes artistes préférés']],
+      ['tracks', 'pl_s_bus', ['On the bus', 'Dans le bus']],
+    ],
+  };
+  const HOME_CHIPS = [['all', ['All', 'Tout']], ['music', ['Music', 'Musique']], ['playlists', ['Playlists', 'Playlists']]];
   function home(context) {
-    const { device, playlists, recent, record, account, pageOptions } = context;
-    const preferred = { jimin: 'pl_j_practice', taehyung: 'pl_t_film', sehyun: 'pl_s_study' };
-    const featured = playlists.find((playlist) => playlist.id === preferred[device]) || playlists[0];
-    const artists = unique(recent, ({ t }) => t.artist).slice(0, 6);
-    const albumMatches = unique(recent, albumKey).slice(0, 6);
-    const shelves = {
-      playlists: section(text('Your playlists', 'Tes playlists'),
-        '<div class="sp-rail sp-tile-rail">' + playlists.map((playlist) => playlistRow(playlist, device)).join('') + '</div>',
-        link(text('Library', 'Bibliothèque'), 'spLibrary')),
-      history: section(text('Listening history', 'Historique d’écoute'),
-        recent.slice(0, 3).map((match) => trackRow(match, { key: listeningKey(record, match.entry) })).join(''),
-        link(text('See all', 'Tout voir'), 'spHistory')),
-      artists: section(text('Artists in your rotation', 'Artistes du moment'),
-        artists.length ? '<div class="sp-rail sp-portrait-rail">' + artists.map((match) => catalogRow(match, 'artist')).join('') + '</div>' : ''),
-      albums: section(text('Recently heard albums', 'Albums écoutés récemment'),
-        albumMatches.length ? '<div class="sp-rail sp-tile-rail">' + albumMatches.map((match) => catalogRow(match, 'album')).join('') + '</div>' : ''),
+    const { device, playlists, recent, record, liked, pageOptions } = context;
+    const settings = prefs(device);
+    const chip = HOME_CHIPS.some(([key]) => key === settings.homeChip) ? settings.homeChip : 'all';
+    const byId = new Map(playlists.map((playlist) => [playlist.id, playlist]));
+    const lastHeard = (playlist) => recent.find((item) => item.p.id === playlist.id)?.entry.t || playlist.t || '';
+    const rail = (items, kind = 'sp-tile-rail') => items.length ? '<div class="sp-rail ' + kind + '">' + items.join('') + '</div>' : '';
+    /* top artists: how many of their tracks this person keeps, then how recently they heard them */
+    const tally = new Map();
+    for (const playlist of playlists) for (const track of songs(playlist, device)) {
+      const seen = tally.get(track.artist) || { n: 0, match: { p: playlist, t: track } };
+      seen.n += 1;
+      tally.set(track.artist, seen);
+    }
+    const topArtists = [...tally.values()].sort((a, b) => b.n - a.n || a.match.t.artist.localeCompare(b.match.t.artist)).slice(0, 6);
+    const shelf = ([kind, id, names]) => {
+      const name = text(names[0], names[1]);
+      const playlist = id && byId.get(id);
+      if (kind === 'tracks' && playlist) {
+        if (chip === 'playlists') return section(name, rail([playlistRow(playlist, device)]));
+        return section(name, rail(songs(playlist, device).slice(0, 8).map((t) => trackRow({ p: playlist, t }))),
+          '<button class="sp-link" data-a="spPlaylist"' + attributes({ id: playlist.id }) + '>' + label(text('Open', 'Ouvrir')) + icon('chevron', 16) + '</button>');
+      }
+      if (chip === 'playlists') return '';
+      if (kind === 'albums' && playlist) {
+        const albums = unique(songs(playlist, device).map((t) => ({ p: playlist, t })), albumKey).slice(0, 8);
+        return section(name, rail(albums.map((match) => catalogRow(match, 'album'))));
+      }
+      if (kind === 'recentAlbums') return section(name, rail(unique(recent, albumKey).slice(0, 6).map((match) => catalogRow(match, 'album'))));
+      if (kind === 'artists') return section(name, rail(topArtists.map(({ match }) => catalogRow(match, 'artist')), 'sp-portrait-rail'));
+      if (kind === 'history') return section(name, recent.slice(0, 3).map((match) => trackRow(match, { key: listeningKey(record, match.entry) })).join(''),
+        link(text('See all', 'Tout voir'), 'spHistory'));
+      return '';
     };
-    const shelvesByDevice = {
-      jimin: ['playlists', 'history', 'artists', 'albums'],
-      taehyung: ['albums', 'playlists', 'artists', 'history'],
-      sehyun: ['history', 'playlists', 'albums', 'artists'],
-    };
-    const intro = '<div class="sp-account-line"><span data-verbatim>' + esc(account.name) + '</span>' +
-      '<span class="sp-offline-state" data-verbatim>' + esc(text('Offline', 'Hors ligne')) + '</span></div>';
-    const feature = featured ? '<button class="sp-feature" data-a="spPlaylist"' + attributes({ id: featured.id }) +
-      h.lp(playlistKey(featured)) + '><span class="sp-feature-copy"><small data-verbatim>' + esc(text('From your library', 'Dans ta bibliothèque')) +
-      '</small><strong data-verbatim>' + esc(title(featured)) + '</strong><span data-verbatim>' +
-      esc(trackCount(songs(featured, device).length)) + '</span></span>' + cover(featured) +
-      '<span class="sp-feature-arrow">' + icon('chevron', 18) + '</span></button>' : '';
-    return page('Spotify', intro + feature + (shelvesByDevice[device] || shelvesByDevice.jimin)
-      .map((key) => shelves[key]).join(''), pageOptions);
+    const chips = '<div class="sp-filters sp-home-chips">' + HOME_CHIPS.map(([key, names]) =>
+      '<button data-a="spHomeChip" data-chip="' + key + '" aria-pressed="' + (key === chip) + '">' + label(text(names[0], names[1])) + '</button>').join('') + '</div>';
+    /* the compact grid at the top: Liked Songs, then what they opened most recently */
+    const tiles = ['<button class="sp-recent" data-a="spLiked"><span class="sp-shortcut-art sp-heart">' + icon('heart', 18) + '</span><b data-verbatim>' +
+      esc(text('Liked Songs', 'Titres likés')) + '</b></button>'];
+    for (const playlist of [...playlists].sort((a, b) => lastHeard(b).localeCompare(lastHeard(a))))
+      tiles.push('<button class="sp-recent" data-a="spPlaylist"' + attributes({ id: playlist.id }) + h.lp(playlistKey(playlist)) + '>' + cover(playlist) + '<b data-verbatim>' + esc(title(playlist)) + '</b></button>');
+    if (chip !== 'playlists') for (const match of unique(recent, albumKey)) {
+      if (tiles.length >= 6) break;
+      tiles.push('<button class="sp-recent" data-a="spAlbum"' + attributes({ id: match.t.album, artist: match.t.artist }) + '>' + trackArt(match.p, match.t, false) + '<b data-verbatim>' + esc(match.t.album) + '</b></button>');
+    }
+    const grid = '<div class="sp-recents">' + tiles.slice(0, 6).join('') + '</div>';
+    const offline = '<p class="sp-offline-note" data-verbatim>' + esc(text('Offline · showing what’s saved on this phone', 'Hors ligne · contenu enregistré sur ce téléphone')) + '</p>';
+    const plan = HOME_PLANS[device] || HOME_PLANS.jimin;
+    const order = chip === 'playlists' ? plan.filter(([kind]) => kind === 'tracks') : plan;
+    return page(null, '<h1 class="sp-visually-hidden" data-verbatim>Spotify</h1>' + chips + offline + grid + order.map(shelf).join(''), pageOptions);
   }
+
 
   function searchField(query, placeholder, action) {
     return '<div class="sp-field">' + icon('search', 20) + '<input class="sp-search" type="search" value="' +
@@ -548,6 +591,11 @@
         if (['home', 'search', 'library'].includes(el.dataset.tab)) openTab(el.dataset.tab);
       },
       spLibrary() { openTab('library'); },
+      spHomeChip(el) {
+        prefs(NS.S.active).homeChip = el.dataset.chip;
+        ui.rerender();
+        NS.save();
+      },
       spBrowse(el) { openTab('library', el.dataset.filter); },
       spFilter(el) {
         const route = ui.route();
@@ -646,8 +694,11 @@
   const oldIcon = NS.appIconSvg;
   NS.appIconSvg = function (app) {
     if (app !== 'spotify' || NS.safeUrl(NS.M?.appIcons?.spotify)) return oldIcon.apply(this, arguments);
-    return '<svg viewBox="0 0 60 60" class="ai-svg"><rect width="60" height="60" fill="#16292f"/>' +
-      '<circle cx="30" cy="30" r="21" fill="none" stroke="#abd3bf" stroke-width="2"/>' +
-      '<path d="M16 31h5l4-9 5 17 4-19 4 11h6" fill="none" stroke="#e9bd7a" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+    return '<svg viewBox="0 0 60 60" class="ai-svg"><defs><linearGradient id="g_sp_ic" x1="0" y1="0" x2="0" y2="1">' +
+      '<stop offset="0" stop-color="#1d3a40"/><stop offset="1" stop-color="#0d1a1e"/></linearGradient></defs>' +
+      '<rect width="60" height="60" fill="url(#g_sp_ic)"/>' +
+      '<g fill="#e9bd7a"><rect x="14" y="27" width="5" height="10" rx="2.5"/><rect x="22" y="19" width="5" height="22" rx="2.5"/>' +
+      '<rect x="30" y="14" width="5" height="32" rx="2.5"/><rect x="38" y="22" width="5" height="18" rx="2.5"/>' +
+      '<rect x="46" y="28" width="5" height="8" rx="2.5" fill="#afdec8"/></g></svg>';
   };
 })(window.NS);

@@ -71,8 +71,14 @@
     const date = NS.pd(row.t), caseDate = NS.pd(NS.caseNow());
     if (!date || !caseDate) return '';
     const minutes = Math.max(0, Math.floor((caseDate - date) / 60000));
-    const [value, unit] = minutes < 60 ? [minutes, 'minute'] : minutes < 1440 ? [Math.floor(minutes / 60), 'hour'] : [Math.floor(minutes / 1440), 'day'];
-    const label = new Intl.RelativeTimeFormat(NS.language(), { style: 'short', numeric: 'auto' }).format(-value, unit);
+    /* compact ages, floored like the real apps do: 12m, 5h, 1d (never "yesterday", which reads as a calendar day) */
+    const hours = Math.floor(minutes / 60), days = Math.floor(minutes / 1440);
+    const label = minutes < 1 ? text('now', 'à l’instant')
+      : minutes < 60 ? text(minutes + 'm', minutes + ' min')
+      : hours < 24 ? text(hours + 'h', hours + ' h')
+      : days < 30 ? text(days + 'd', days + ' j')
+      : days < 365 ? text(Math.floor(days / 30) + 'mo', Math.floor(days / 30) + ' mois')
+      : text(Math.floor(days / 365) + 'y', Math.floor(days / 365) + ' an');
     return `<time datetime="${esc(row.t)}" title="${esc(NS.fullDate(row.t) + ' · ' + NS.hm(row.t, true))}" data-verbatim>${esc(label)}</time>`;
   }
   function flair(row) {
@@ -85,6 +91,22 @@
     return `<span class="rd-community-${field}"${editArt('reddit:main', field)}>${image ? `<img src="${esc(image)}" alt="">` : field === 'avatar' ? emblem : ''}</span>`;
   }
   const author = name => community().users?.[name];
+  /* membership grows with the public story; only steps already reached by the case clock count */
+  function memberCount() {
+    const steps = (community().members || []).filter(([t]) => t <= NS.caseNow());
+    return steps.length ? steps[steps.length - 1][1] : 0;
+  }
+  function compact(n) { return new Intl.NumberFormat(NS.language() === 'fr' ? 'fr-FR' : 'en-US', { notation: 'compact', maximumFractionDigits: 1 }).format(n); }
+  function membership() {
+    const n = memberCount();
+    if (!n) return '';
+    const online = Math.max(3, Math.round(n * 0.027));
+    return text(`${compact(n)} members · ${compact(online)} online`, `${compact(n)} membres · ${compact(online)} en ligne`);
+  }
+  function joined() { return NS.D(PHONE).redditJoined !== false; }
+  function joinButton() {
+    return `<button class="rd-join" data-a="rdJoin" aria-pressed="${joined()}">${esc(joined() ? text('Joined', 'Membre') : text('Join', 'Rejoindre'))}</button>`;
+  }
   function avatar(name) {
     const image = NS.safeUrl(author(name)?.avatar);
     const color = ['clay', 'plum', 'gold', 'fir', 'steel', 'lilac'][NS.hash(name) % 6];
@@ -201,7 +223,8 @@
     const posts = byOrder(order);
     return page('Reddit', `<header class="rd-community">
       ${communityArt('banner')}<div class="rd-community-identity">${communityArt('avatar')}
-      <div><h1 data-verbatim>${esc(communityName())}</h1><p${editRecord('reddit:main')} data-verbatim>${esc(field(community(), 'description'))}</p></div></div>
+      <div><h1 data-verbatim>${esc(communityName())}</h1><p${editRecord('reddit:main')} data-verbatim>${esc(field(community(), 'description'))}</p>
+      <div class="rd-community-stats"><span data-verbatim>${esc(membership())}</span>${joinButton()}</div></div></div>
       </header>
       <div class="rd-toolbar" aria-label="${esc(text('Sort posts', 'Trier les publications'))}">${icon('sort')}${feedSorts.map(([id, en, fr]) => `<button data-a="rdSort" data-id="${id}" aria-pressed="${order === id}">${esc(text(en, fr))}</button>`).join('')}</div>
       ${posts.map(post => postCard(post, false)).join('') || `<p class="rd-empty">${esc(text('No posts yet', 'Aucune publication'))}</p>`}`, route);
@@ -275,6 +298,7 @@
       if (!NS.S.redditNotice) return page('Reddit', '', route);
       if (route.v === 'about') return page('Reddit', `<section class="rd-about"><h1 data-verbatim>${esc(communityName())}</h1>
         <p data-verbatim${editRecord('reddit:main')}>${esc(field(community(), 'description'))}</p>
+        <p class="rd-about-meta" data-verbatim>${esc([community().created ? text('Created ', 'Créée le ') + NS.fullDate(community().created) : '', membership()].filter(Boolean).join(' · '))}</p>
         <h2>${esc(text('Community rules', 'Règles de la communauté'))}</h2><ol data-verbatim${editRecord('reddit:main')}>${field(community(), 'rules').map(rule => `<li>${esc(rule)}</li>`).join('')}</ol></section>`, route);
       if (route.v === 'search') return searchPage(route);
       if (route.v === 'profile') return profilePage(route);
@@ -355,6 +379,7 @@
         const post = el.closest('[data-lp^="rposts:"]')?.dataset.lp.split(':')[1];
         if (sourceVisible(source) && findSource(post, key)) ui.go({ dev: PHONE, app: 'safari', crumb: true, r: { v: 'page', id: source.id } });
       },
+      rdJoin() { const phone = NS.D(PHONE); phone.redditJoined = !joined(); ui.rerender(); NS.save(); },
       rdProfile(el) { ui.push({ v: 'profile', id: el.dataset.id }); },
       rdCollapse(el) {
         const route = ui.route();
