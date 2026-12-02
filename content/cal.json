@@ -327,5 +327,13 @@
     "notes": "She changed it to eight. Ring if you’re still at your desk. She’s stopped setting the table twice.",
     "color": "#5088b0",
     "id": "ev_dinner"
+  },
+  "ev_sjw_mom": {
+    "device": "seokjin_work",
+    "title": "Dinner at Mom's",
+    "start": "2026-02-15T19:00",
+    "end": "2026-02-15T21:00",
+    "color": "#8e8e93",
+    "id": "ev_sjw_mom"
   }
 }

@@ -1,6 +1,6 @@
 # Chronology findings
 
-**Status (after `claude/chronology-remaining`):** F-01 to F-07, F-09, F-11, F-12, F-13, F-14 and the author's decisions 3-8 below are resolved or intended. Only F-08 (separate work) and F-10 are still open. `node test/chronology.js` runs in `scripts/check.sh` and has regressions for F-01 (check `f-evidence`), F-12 (a photo dated after the message that sends it is now an error) and F-13 (overlapping calls, or the phone's owner texting during one of their own calls). Computed "earliest reachable" clock floors quoted in this file and in `TIMELINE.md` are approximations (they ignore the creep with real time).
+**Status (after `claude/chronology-remaining`):** F-01 to F-07 and F-09 to F-14 and the author's decisions 3-8 below are resolved or intended. Only F-08 (the public epilogue, #12) is still open. `node test/chronology.js` runs in `scripts/check.sh` and has regressions for F-01 (check `f-evidence`), F-12 (a photo dated after the message that sends it is now an error) and F-13 (overlapping calls, or the phone's owner texting during one of their own calls). Computed "earliest reachable" clock floors quoted in this file and in `TIMELINE.md` are approximations (they ignore the creep with real time).
 
 Scope: story times, ordering, weekdays, ages and the case clock in `content/*.json` as built on branch `claude/chronology-draft` (main at the time of writing). Nothing was changed in the content; every fix below is a suggestion.
 
@@ -21,13 +21,13 @@ Severity: **High** = the data contradicts itself in a way a careful player or a 
 | F-07 | Medium | **Resolved.** The Courier roof-camera article (09:30) predates the reporter/Seokjin attribution exchange (09:40) |
 | F-08 | Medium | 26 posts are dated after every social-app phone's clock and can never be seen |
 | F-09 | Low | **Resolved.** Hoseok's lock-screen preview of Yoongi's text differs from the real message |
-| F-10 | Low | "I'll go Sunday" is sent on Sunday 15 February |
+| F-10 | Low | **Resolved.** "I'll go Sunday" is sent on Sunday 15 February. Now "I'll go next Sunday." |
 | F-11 | Low | **Resolved.** Jimin's voicemail lock preview says 1 min 4 s; the audio is 35 s |
 | F-12 | Low | **Resolved.** A photo dated 12:33 is sent in a message at 12:31 |
 | F-13 | Low | **Resolved.** Seokjin texts "I'm up" at 05:31 during a 94-second call that started at 05:30 |
 | F-14 | Low | **Resolved.** Hoseok's mother has "seen the news" at 09:40; the first news item in the data is 11:00 |
 
-Counts: 2 High, 6 Medium, 6 Low (14 total). Needs the author: see the last section.
+Counts: 2 High, 6 Medium, 6 Low (14 total); all but F-08 resolved or intended. Needs the author: see the last section.
 
 ---
 
@@ -124,6 +124,8 @@ Confidence: high that the code never shows them; whether it is a bug depends on 
 Confidence: high. `devices:hoseok.lock[0]` (Min Yoongi, 21:58): "I'm sure of it, someone killed him." The real message at that minute is `convs:c_hy:sure`: "the police talked to me for an hour today. i don't think he fell". The bible and `d_stmt_yoongi` use the stronger line. Fix: use the same wording in both places (author's choice which).
 
 ### F-10 "I'll go Sunday" on a Sunday **[read]**
+**RESOLVED.** `convs:c_sj_mom:n12` "I'll go Sunday." → "I'll go next Sunday." (French "J’irai dimanche prochain"). Seokjin's work calendar also gets the ordinary "Dinner at Mom's" that evening (author's idea, `cal:ev_sjw_mom`).
+
 Confidence: medium. `convs:c_sj_mom:n11` (Sunday 2026-02-15 17:00) says "One year today. I went to the columbarium"; `n12` (17:30) Seokjin: "I'll go Sunday." Today is Sunday. Probably meant next Sunday (22 Feb); say so ("next Sunday") or use "tomorrow".
 
 ### F-11 Voicemail length on the lock screen **[test]**
