@@ -51,12 +51,19 @@ body.mobile #deskLabel,body.mobile #sideCtl{display:none}
 .wall.dim{filter:blur(24px) brightness(.72);transform:scale(1.08)}
 
 /* status bar & island */
-.sbar{position:absolute;top:0;left:0;right:0;height:54px;display:flex;align-items:flex-start;justify-content:space-between;padding:17px 32px 0 48px;z-index:60;pointer-events:none;color:var(--sbc,#fff);font-size:17px;font-weight:600;letter-spacing:-.2px;transition:color .25s}
+.sbar{--status-start:48px;--status-end:32px;--status-left-limit:118px;position:absolute;top:0;left:0;right:0;height:54px;display:flex;align-items:flex-start;justify-content:space-between;padding:17px var(--status-end) 0 var(--status-start);z-index:60;pointer-events:none;color:var(--sbc,#fff);font-size:17px;font-weight:600;letter-spacing:-.2px;transition:color .25s}
 .sbar .r{display:flex;align-items:center;gap:6px;padding-top:2px}
 .sbar.dark{--sbc:#000}
+/* Keep the return label clear of both the island and the notification gesture zone at x=118. */
+.sbar:has(.sbback){--status-start:clamp(8px,calc(50cqw - 150px),24px);--status-left-limit:min(118px,calc(50cqw - 66px))}
+@container (max-width:375px){.sbar{--status-end:clamp(8px,calc(50cqw - 146px),32px)}}
+/* While the island is active, leave space for the return label and signal icons on both sides. */
+.sbar:has(+.island.act){--status-start:8px;--status-end:8px;--status-left-limit:91px}
 .sbar .bat{display:flex;align-items:center;gap:1px}
 .island{position:absolute;top:11px;left:50%;transform:translateX(-50%);width:124px;height:36px;border-radius:20px;background:#000;z-index:70;transition:width .45s cubic-bezier(.3,1.4,.5,1),height .45s cubic-bezier(.3,1.4,.5,1),border-radius .4s;display:flex;align-items:center;justify-content:space-between;padding:0 12px;color:#fff;font-size:13px;overflow:hidden}
-.island.act{width:230px}
+.island.act{width:min(230px,calc(100% - 190px))}
+.island .ia2{overflow:hidden}
+.island .ia2 .ia{display:block;overflow:hidden;text-overflow:ellipsis}
 .island.big{width:362px;height:84px;border-radius:42px;padding:0 20px}
 .island .ia{display:flex;align-items:center;gap:7px;font-weight:600;white-space:nowrap;opacity:0;transition:opacity .25s .15s}
 .island.act .ia,.island.big .ia{opacity:1}
@@ -754,7 +761,7 @@ mark.find{background:#ffd60a}
 @media (prefers-reduced-motion:reduce){*{animation-duration:.01s!important;transition-duration:.01s!important}}
 
 /* ---------- Seokjin's phone frame ---------- */
-.sbar .sbback{pointer-events:auto;font-size:13px;font-weight:600;letter-spacing:-.1px;margin-top:1px;padding:2px 6px 2px 0;color:inherit;text-shadow:inherit}
+.sbar .sbback{pointer-events:auto;font-size:13px;font-weight:600;letter-spacing:-.1px;margin-top:-10px;min-height:44px;padding:2px 6px 2px 0;color:inherit;text-shadow:inherit;max-width:calc(var(--status-left-limit) - var(--status-start));white-space:nowrap;overflow:hidden;text-overflow:ellipsis;text-align:left}
 .brief .bm.nar .bb{background:none;padding:0 2px;font-size:17px;line-height:1.5;color:#c9d3e2;max-width:none}
 .brief .bm.nar:first-of-type .bb{color:#fff}
 .nbhead{margin:4px 22px 10px;padding-top:14px;border-top:1px dashed var(--sep);display:flex;flex-direction:column;gap:2px}
