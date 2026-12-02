@@ -26,9 +26,9 @@ async function run(browser,lang,viewport){
     assert.equal(await view.locator('h1').innerText(),'Spotify');
     await view.locator('[data-a="spTab"][data-tab="search"]').click();
     const search=view.locator('.sp-search');
-    await search.fill('Tinashe');assert.equal(await view.locator('.sp-results .sp-row:visible').count(),1);
+    await search.fill('Tinashe');assert.equal(await view.locator('.sp-results .sp-row:visible').count(),2);
     await search.fill('not a real search value');await view.locator('.sp-no-results').waitFor();
-    await search.fill('Tinashe');await view.locator('.sp-results .sp-row:visible').click();
+    await search.fill('Tinashe');await view.locator('.sp-results [data-track="pl_j_practice_t2"]:visible').click();
     await view.locator('[data-a="spSaveTrack"]').click();
     assert.equal(await page.evaluate(()=>NS.isSaved('playlists:pl_j_practice:pl_j_practice_t2')),true);
     assert.equal(await page.evaluate(()=>NS.has('saved:playlists:pl_j_practice:pl_j_practice_t2')),false);
