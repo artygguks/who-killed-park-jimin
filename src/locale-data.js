@@ -374,7 +374,7 @@ window.NS_LOCALES = {
   "Assessment:": "Évaluation:",
   "Assigned investigators": "Enquêteurs désignés",
   "Assignment": "Attribution",
-  "Assisting on 2026-HS-0211.": "Assiste sur le dossier 2026-HS-0211.",
+  "Assisting on 2026-HS-0211.": "En renfort sur le dossier 2026-HS-0211.",
   "At the hearing, the shredder agreed that my instincts had been sound. This appeared to hurt my case.": "À l’audience, la déchiqueteuse a déclaré que j’avais eu le bon réflexe. Son témoignage semble avoir desservi ma cause.",
   "Attach at least one saved item.": "Joindre au moins un élément enregistré.",
   "Attach evidence": "Joindre des preuves",

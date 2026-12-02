@@ -180,4 +180,4 @@ node test/browser/spoilers.spec.js     # optional env: PLAYWRIGHT, CHROME, BASE_
 | SP-06 | Open | In-world speculation; not changed. |
 | SP-07 | Open, planned plant | Not changed. |
 | SP-08, SP-09 | Open, as designed | Not changed. |
-| SP-10 | Fixed | `poi:inv_namjoon:0`, "Assisting on 2026-HS-0211.": "Seconde Seokjin sur le dossier 2026-HS-0211." became "Assiste sur le dossier 2026-HS-0211." (it names the case, as the English does, and no longer garbles Seokjin into the phrase). |
+| SP-10 | Fixed | `poi:inv_namjoon:0`, "Assisting on 2026-HS-0211.": "Seconde Seokjin sur le dossier 2026-HS-0211." became "En renfort sur le dossier 2026-HS-0211." (it names the case, as the English does, and no longer garbles Seokjin into the phrase). |
