@@ -323,8 +323,8 @@
       '<button class="bigbtn sec" data-a="reviewCaseRecordings" data-verbatim>' +
       (french ? 'Ouvrir Dictaphone' : 'Open Voice Memos') + '</button>';
   }
-  ui.actions.reviewCaseRecordings = function () {
-    ui.closeLayer();
+  ui.actions.reviewCaseRecordings = function (button) {
+    if (button.closest('.sheet')) ui.closeLayer();
     ui.go({ dev: NS.mainDev(), app: 'voicememos', r: { v: 'root' } });
   };
   function filesView() {

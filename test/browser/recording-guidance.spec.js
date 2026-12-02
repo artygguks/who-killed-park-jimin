@@ -25,10 +25,12 @@ const engine = process.env.BROWSER === 'webkit' ? webkit : chromium;
         document.querySelectorAll('.language-panel,.intro,.brief').forEach(element => element.remove());
         NS.ui.openEvidence({ v: 'files' });
       }, language);
-      const prompt = page.locator('[data-a=reviewCaseRecordings]');
+      const prompt = page.locator('.view [data-a=reviewCaseRecordings]');
       assert.equal(await prompt.count(), 0, 'guidance must not anticipate the first lead');
       await page.evaluate(() => {
-        NS.S.flags['req:r_last'] = NS.S.flags['phase:2'] = true;
+        for (const flag of ['ev:e_unlock', 'dev:jimin', 'in:jimin', 'req:r_last', 'phase:2', 'dev:hoseok', 'in:hoseok']) {
+          NS.S.flags[flag] = true;
+        }
         NS.S.clock = { t: '2026-02-13T23:10', at: Date.now() };
         NS.ui.rerender();
       });
@@ -38,6 +40,13 @@ const engine = process.env.BROWSER === 'webkit' ? webkit : chromium;
       await page.waitForFunction(() => NS.D().app === 'voicememos');
       await page.locator('[data-a=memo][data-id=a_int_jk]').waitFor();
       assert.equal(await page.evaluate(() => NS.has('heard:a_int_jk')), false, 'navigation does not grant review');
+      await page.evaluate(() => NS.ui.openEvidence({ v: 'root' }));
+      await page.locator('.view [data-a=hint]').tap();
+      const sheet = page.locator('.sheet.on');
+      await sheet.locator('[data-a=reviewCaseRecordings]').tap();
+      await page.waitForFunction(() => NS.D().app === 'voicememos');
+      await sheet.waitFor({ state: 'hidden' });
+      await page.locator('[data-a=memo][data-id=a_int_jk]').waitFor();
       await page.evaluate(() => {
         NS.S.flags['heard:a_int_jk'] = true;
         NS.ui.openEvidence({ v: 'files' });
