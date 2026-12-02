@@ -16,7 +16,6 @@ Order of work, from the author's priorities: story faithfulness â†’ chronology â
 | Issue | Owner | Branch | Files touched |
 |---|---|---|---|
 | #8 iPhone interface and usability | Codex | `codex/â€¦` | Phone shell and browser QA. Coordinate shared app changes with ChatGPT |
-| #31 Compact passcode keypad | Codex | `codex/compact-passcode` | Passcode styles in `src/style.css`, browser regression |
 | #38 Passcode attempt confirmation | Codex | `codex/passcode-attempts` | Passcode input in `src/os.js` and browser regression |
 | #4 Master chronology | Claude | `claude/chronology` | `docs/canon/TIMELINE.md`, `test/chronology.js`; `content/*` only for confirmed fixes |
 | #5 Unlock map, clue matrix, spoiler tests | Claude | `claude/progression-map` | `docs/canon/UNLOCK-MAP.md`, `docs/canon/CLUE-MATRIX.md`, `test/spoilers.js` |
@@ -49,3 +48,4 @@ Order of work, from the author's priorities: story faithfulness â†’ chronology â
 - #2 Source of truth in the repo, checked deploys, Writer publishes to GitHub.
 - #29 Endgame Mail attachment access, merged in #32.
 - #30 Lock and Control Centre gestures, including native notification scrolling, in #36.
+- #31 Compact passcode keypad, including wrong-code and unlock coverage, in #34.
