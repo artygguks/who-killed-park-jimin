@@ -72,6 +72,30 @@ const url = process.env.BASE_URL || 'http://127.0.0.1:8765/';
     assert.equal(await page.evaluate(() => NS.S.reqTries.r_last || 0), 0);
     assert.equal(await page.evaluate(() => NS.has('req:r_last')), false);
 
+    if (await page.evaluate(() => !!NS.apps.spotify)) {
+      const track = 'playlists:pl_j_practice:pl_j_practice_t2';
+      const actualProof = 'm:c_jh:lib';
+      assert.deepEqual(await page.evaluate(({ track, actualProof }) => {
+        NS.S.flags['dev:jimin'] = true;
+        Object.assign(NS.D('jimin'), { auth: true, unlocked: true });
+        const saved = [NS.saveItem(track), NS.saveItem(actualProof)].map(Boolean);
+        NS.ui.rerender();
+        return saved;
+      }, { track, actualProof }), [true, true]);
+      const choose = key => page.locator(`[data-a=toggleSel][data-k="${key}"]`).tap();
+      await choose(key);
+      await choose(track);
+      await page.locator('#sendReq').tap();
+      await page.getByText('L’historique d’écoute ne nous dit pas ce qui s’est passé. Tu as trouvé autre chose ?', { exact: true }).waitFor();
+      assert.equal(await page.evaluate(() => NS.S.reqTries.r_last || 0), 0);
+      assert.equal(await page.evaluate(() => NS.has('req:r_last')), false);
+      await choose(key);
+      await choose(actualProof);
+      await page.locator('#sendReq').tap();
+      await page.waitForFunction(() => NS.has('req:r_last'));
+      await page.locator('#layer .dlg button').first().tap();
+    }
+
     for (const ending of ['canon', 'alt']) {
       await page.evaluate(ending => {
         delete NS.S.flags['ending:canon'];

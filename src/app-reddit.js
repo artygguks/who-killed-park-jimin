@@ -173,5 +173,7 @@
     const [, id, comment] = key.split(':');
     ui.go({ dev: PHONE, app: 'reddit', r: { v: 'post', id, comment } });
   };
-  NS.redditResponse = () => text('Where’s that from, a forum? I need something we can stand on.', 'Ça vient d’où, d’un forum ? Il nous faut du solide.');
+  NS.optionalEvidenceResponse = info => info.app === 'reddit'
+    ? text('Where’s that from, a forum? I need something we can stand on.', 'Ça vient d’où, d’un forum ? Il nous faut du solide.')
+    : text('Listening history doesn’t tell us what happened. What else did you find?', 'L’historique d’écoute ne nous dit pas ce qui s’est passé. Tu as trouvé autre chose ?');
 })();

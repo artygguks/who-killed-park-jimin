@@ -434,6 +434,18 @@
   ST.previewRec = function (t, id) {
     var map = { convs: 'm', photos: 'photos', notes: 'notes', mails: 'mails', docs: 'docs', web: 'web', cal: 'cal', audio: 'audio', calls: 'calls', posts: 'posts', contacts: 'contacts' };
     if (t === 'devices') { NS.preview.all = true; NS.ui.switchDevice(id); return; }
+    if (t === 'playlists' || t === 'listening' || t === 'reddit' || t === 'rposts') {
+      var rec = NS.rec(t, id);
+      if (!rec) return;
+      var music = t === 'playlists' || t === 'listening';
+      NS.preview.all = true;
+      NS.ui.go({
+        dev: music ? rec.device : 'seokjin_work',
+        app: music ? 'spotify' : 'reddit',
+        r: t === 'playlists' ? { v: 'playlist', id: id } : t === 'rposts' ? { v: 'post', id: id } : { v: 'root', tab: 'library' }
+      });
+      return;
+    }
     if (t === 'convs') { var c = NS.rec('convs', id); var dv = (c.devices || [])[0]; NS.preview.all = true; NS.ui.go({ dev: dv, app: c.app && c.app !== 'messages' ? c.app : 'messages', r: c.app && c.app !== 'messages' ? { v: 'dm', id: id } : { v: 'conv', id: id } }); return; }
     if (map[t]) { NS.preview.all = true; var D = NS.D(); D.unlocked = true; NS.openItem(map[t] + ':' + id); return; }
     toast('Nothing to preview for this type');
