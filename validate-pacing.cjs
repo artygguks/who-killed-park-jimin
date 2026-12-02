@@ -55,3 +55,23 @@ function fakeRole(cls){
 let previous=fakeRole("receipt");reconcile(previous,fakeRole("typing"));assert.equal(previous.replacement.role,"typing");
 previous=fakeRole("typing");reconcile(previous,fakeRole("mrow last"));assert.equal(previous.replacement.role,"mrow last");
 console.log("PASS: receipt, typing indicator and delivered bubble swap without stale content.");
+
+/* Follow-up interviews reveal text for both sides on the same transcript. */
+const ivStart=source.indexOf("/* Follow-up interviews:");
+const ivEnd=source.indexOf("/* Manual clue collection",ivStart);
+assert.ok(ivStart>=0&&ivEnd>ivStart);
+let ivNow=100000;
+const IV={tr:x=>x,language:()=>"en",esc:s=>String(s),ivTranscriptSpeaker:w=>w==="me"?"KIM SEOKJIN":"WITNESS",ui:{},S:null};
+vm.runInNewContext(source.slice(ivStart,ivEnd),{window:{NS:IV},Date:{now:()=>ivNow},setInterval:()=>0});
+const session={log:[]},iv={id:"test"};
+IV.ivQueue(session,[{w:"me",x:"Where were you last night?"},{w:"witness",x:"I was at home."}]);
+assert.ok(IV.ivBusy(session));
+assert.equal(IV.ivPacingMarkup(session,iv),"");
+const question=session.pace[0];ivNow=(question.start+question.due)/2;
+let markup=IV.ivPacingMarkup(session,iv);
+assert.ok(markup.includes("KIM SEOKJIN")&&markup.includes("iv-officer")&&markup.includes("Where"));
+assert.ok(!markup.includes(question.line.x),"future words must remain hidden");
+session.pace.shift();const reply=session.pace[0];ivNow=(reply.start+reply.due)/2;markup=IV.ivPacingMarkup(session,iv);
+assert.ok(markup.includes("WITNESS")&&markup.includes("iv-witness")&&markup.includes("I was"));
+assert.ok(!markup.includes(reply.line.x));
+console.log("PASS: live transcript reveals both speakers progressively.");
