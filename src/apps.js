@@ -915,6 +915,10 @@
       tutorial:function(){NS.showTutorial(function(){ui.rerender();},true);},
       studio: function () { if (NS.studio) NS.studio.open(); },
       exportSave: function () { var code = NS.exportSave(); var box = document.querySelector('#saveCode'); if (box) { box.value = code; box.select(); } try { navigator.clipboard.writeText(code); ui.toast('Save code copied'); } catch (e) { ui.toast('Select and copy the code'); } },
+      exportRecovery: function () {
+        var code = NS.recoveryCode(), box = document.querySelector('#saveCode');
+        if (code && box) { box.value = code; box.focus(); box.select(); }
+      },
       importSave: function () { var box = document.querySelector('#saveCode'); try { NS.importSave(box.value); ui.toast('Investigation restored'); setTimeout(function () { location.reload(); }, 600); } catch (e) { ui.toast(e.message); } },
       restart: function () { ui.dialog({ title: 'Start a new investigation?', text: 'All progress, saved evidence and notes on this browser will be erased. Export a save code first if you want to keep it.', buttons: [{ label: 'Cancel' }, { label: 'Erase', pri: true, fn: function () { NS.resetGame(); location.reload(); } }] }); }
     }
@@ -923,6 +927,7 @@
     var M = NS.M || {};
     return view(h.nav({ back: 'Settings', title: 'Investigation' }) + '<div class="scroll">' + big('Investigation') + '<div class="gh">Progress</div><div class="grp"><div class="row"><span class="rb"><span class="rt">Devices authorized</span></span><span class="rv">' + NS.devList().length + '</span></div><div class="row"><span class="rb"><span class="rt">Evidence saved</span></span><span class="rv">' + NS.S.savedOrder.length + '</span></div><div class="row"><span class="rb"><span class="rt">Autosave</span></span><span class="rv">On · this browser</span></div></div>' +
       '<div class="gh">Save code</div><div class="grp" style="padding:12px"><textarea id="saveCode" style="width:100%;height:80px;border-radius:12px;border:1px solid var(--sep);background:var(--bg);color:var(--label);padding:8px;font-size:12px" placeholder="Paste a save code here to restore, or tap Export"></textarea><div style="display:flex;gap:8px;margin-top:8px"><button class="bigbtn sec" style="margin:0;flex:1" data-a="exportSave">Export</button><button class="bigbtn" style="margin:0;flex:1" data-a="importSave">Restore</button></div></div>' +
+      (NS.recoveryCode() ? '<div class="gh">' + esc(NS.language() === 'fr' ? 'Récupération' : 'Recovery') + '</div><div class="grp">' + rowBtn({ a: 'exportRecovery', title: NS.language() === 'fr' ? 'Exporter la sauvegarde précédente' : 'Export earlier save', chev: false }) + '</div><div class="gf">' + esc(NS.language() === 'fr' ? 'Une sauvegarde illisible a été conservée. Ce code peut servir à la récupération, mais sa restauration n’est pas garantie. Un nouveau départ supprime aussi cette copie.' : 'An unreadable save was retained. This copy may help with recovery, but restoring it is not guaranteed. Starting over also erases this copy.') + '</div>' : '') +
       '<div class="grp">' + rowBtn({ a: 'restart', title: 'Start a New Investigation', cls: 'destructive', chev: false }) + '</div>' +
       '<div class="gh">About this game</div><div class="grp"><div class="row"><span class="rb"><span class="rs" style="-webkit-line-clamp:30">' + esc(M.credits || '') + '</span></span></div></div></div>', { grouped: true });
   }
