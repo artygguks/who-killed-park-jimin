@@ -16,8 +16,7 @@ Order of work, from the author's priorities: story faithfulness â†’ chronology â
 | Issue | Owner | Branch | Files touched |
 |---|---|---|---|
 | #8 iPhone interface and usability | Codex | `codex/â€¦` | Phone shell and browser QA. Coordinate shared app changes with ChatGPT |
-| #38 Passcode attempt confirmation | Codex | `codex/passcode-attempts` | Passcode input in `src/os.js` and browser regression |
-| #41 Keep Pages on the current release | Codex | `codex/pages-current-main` | Public deploy eligibility in `.github/workflows/pages.yml` |
+| #44 Cancel keypad validation on phone switch | Codex | `codex/cancel-passcode-on-switch` | Switch transition in `src/os.js` and focused browser regression |
 | #4 Master chronology | Claude | `claude/chronology` | `docs/canon/TIMELINE.md`, `test/chronology.js`; `content/*` only for confirmed fixes |
 | #5 Unlock map, clue matrix, spoiler tests | Claude | `claude/progression-map` | `docs/canon/UNLOCK-MAP.md`, `docs/canon/CLUE-MATRIX.md`, `test/spoilers.js` |
 | #6 Saves, refresh, language switching, reset | ChatGPT | `chatgpt/save-lifecycle` | Save recovery and restored-route guards in #26 |
@@ -45,6 +44,8 @@ Order of work, from the author's priorities: story faithfulness â†’ chronology â
 
 ## Done
 
+- #38 One validation per passcode entry and Cancel during a pending check, in #40.
+- #41 Keep delayed Pages runs from publishing older builds, in #42.
 - #1 Locked interview summaries and French interface fixes.
 - #2 Source of truth in the repo, checked deploys, Writer publishes to GitHub.
 - #29 Endgame Mail attachment access, merged in #32.

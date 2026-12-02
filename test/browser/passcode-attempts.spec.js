@@ -56,10 +56,28 @@ async function checkPasscode(browser) {
     await page.mouse.click(strip.x + 20, strip.y + strip.height / 2);
     assert.equal(await keypad.locator('.dots .on').count(), 0);
     await press('120214');
+    const switchTo = async device => {
+      await page.locator('#sideCtl [data-s=switcher]').click();
+      await page.locator(`.switcher.on [data-a=swDev][data-d=${device}]`).click();
+      await page.clock.runFor(1000);
+      assert.equal(await page.evaluate(() => NS.S.active), device);
+    };
+    await switchTo('seokjin_work');
+    assert.deepEqual(await state(), { tries: 1, unlocked: false, hint: false, solved: false });
+    await switchTo('jimin');
+    await page.mouse.click(strip.x + 20, strip.y + strip.height / 2);
+    await press('000000');
+    await page.clock.runFor(160);
+    await switchTo('seokjin_work');
+    assert.deepEqual(await state(), { tries: 2, unlocked: false, hint: false, solved: false });
+    await switchTo('jimin');
+    await page.mouse.click(strip.x + 20, strip.y + strip.height / 2);
+    assert.equal(await keypad.locator('.dots .on').count(), 0);
+    await press('120214');
     await page.clock.runFor(1000);
-    assert.deepEqual(await state(), { tries: 1, unlocked: true, hint: false, solved: true });
+    assert.deepEqual(await state(), { tries: 2, unlocked: true, hint: false, solved: true });
     assert.deepEqual(errors, []);
-    console.log(`PASS ${browserType.name()} – one failed submission, cancellation and clean retry`);
+    console.log(`PASS ${browserType.name()} – passcode validation, cancellation, phone switching and clean retry`);
   } finally {
     await page.close();
   }
