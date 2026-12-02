@@ -104,7 +104,7 @@
       '<h2 data-verbatim>' + esc(subject) + '</h2><p>' + esc(iv.sub || '') + '</p><div class="iv-metadata"><span>Follow-up interview</span><span>Interviewer: Det. Kim Seokjin</span></div></div>' +
       '<div class="scroll iv-scroll"><div class="ivtranscript"><div class="iv-paper-head"><span>INTERVIEW TRANSCRIPT</span><span>Q / A</span></div>' +
       s.log.map(transcriptLine).join('') + (NS.ivPacingMarkup ? NS.ivPacingMarkup(s, iv) : '') + '</div></div>' +
-      '<div class="iv-actions"><div class="iv-status"><span class="iv-status-dot' + (busy ? ' live' : '') + '"></span><span>' + esc(status) + '</span></div>' +
+      '<div class="iv-actions"><div class="iv-status"><span class="iv-status-dot' + (!s.done || busy ? ' live' : '') + '"></span>' + (!s.done || busy ? '<b class="iv-rec" data-verbatim>REC</b>' : '') + '<span>' + esc(status) + '</span></div>' +
       (chips ? '<div class="iv-choices">' + chips + '</div>' : '') + '</div>';
     return view(html, { bottom: true, cls: 'ivv' });
   }
