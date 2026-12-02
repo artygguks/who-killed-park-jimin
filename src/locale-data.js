@@ -6034,6 +6034,21 @@ Object.assign(window.NS_LOCALES.fr,{
 });
 /* fr:claude-pass-6 end */
 
+Object.assign(window.NS_LOCALES.fr, {
+  "Story progress": "Progression de l’enquête",
+  "Record a theory": "Noter une hypothèse",
+  "Revisit my theory": "Relire mon hypothèse",
+  "My theories": "Mes hypothèses",
+  "First impressions": "Premières impressions",
+  "A second look": "À y regarder de plus près",
+  "Weighing the evidence": "À la lumière des indices",
+  "Checkpoint": "Étape de l’enquête",
+  "Who do you suspect?": "Qui soupçonnez-vous ?",
+  "What makes you think so?": "Qu’est-ce qui vous le fait penser ?",
+  "You can skip or revise any entry without changing the ending.": "Vous pouvez laisser une page vide ou changer d’avis sans modifier la fin de l’histoire.",
+  "Your entries save automatically in your notebook.": "Vos hypothèses s’enregistrent automatiquement dans votre carnet."
+});
+
 /* fr:everyday-content start — only new records; existing translations remain untouched. */
 Object.assign(window.NS_LOCALES.fr, {
   "bag for monday": "sac pour lundi",
