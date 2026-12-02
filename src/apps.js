@@ -733,7 +733,7 @@
       }).join('') + '</div>' + (NS.dev(devId).mailAccount ? '<div class="gf" style="margin-top:-10px">' + esc(NS.dev(devId).mailAccount) + '</div>' : '') + '</div>', { grouped: true });
     },
     after: function (v, r, c) {
-      if (r.v === 'mail') { c.D.seen['mail:' + r.id] = 1; NS.viewed('mails', r.id); NS.save(); }
+      if (r.v === 'mail' && v && v.querySelector('.mail-h')) { c.D.seen['mail:' + r.id] = 1; NS.viewed('mails', r.id); NS.save(); }
       var f = v.querySelector('[data-mfilter]'); if (f) f.addEventListener('input', function () { var q = NS.norm(f.value); $$('.clist .row', v).forEach(function (row) { row.style.display = !q || (row.dataset.q || '').indexOf(q) >= 0 ? '' : 'none'; }); });
     },
     act: {
@@ -753,7 +753,7 @@
   }
   NS.attHtml = attHtml;
   function mailView(r, c) {
-    var m = NS.rec('mails', r.id); if (!m) return view(h.nav({ back: '' }) + h.empty('Message unavailable'));
+    var m = NS.rec('mails', r.id); if (!m || (!NS.preview.all && (!devHas(c.devId, m) || !NS.visible(m, c.devId)))) return view(h.nav({ back: '' }) + h.empty('Message unavailable'));
     var html = h.nav({ back: '', right: h.icbtn(NS.isSaved('mails:' + m.id) ? NS.ic.bookmarkFill : NS.ic.bookmark, 'saveMail', ' data-id="' + esc(m.id) + '"', 'Save to Evidence') }) + '<div class="scroll notop"><div class="mail-h"' + h.lp('mails:' + m.id) + '><div class="fr">' + h.av(m.fromChar || m.fromName || m.from, 40) + '<div><b>' + esc(m.fromName || m.from) + '</b><div class="mt">To: ' + esc(m.toName || m.to || '') + (m.cc ? ' · Cc: ' + esc(m.cc) : '') + '</div></div></div><h2>' + esc(m.subj) + '</h2><div class="mt">' + esc(NS.fullDate(m.t) + ' at ' + NS.hm(m.t)) + (m.box === 'recovered' ? ' · recovered' : '') + '</div></div><div class="mail-b"' + h.lp('mails:' + m.id) + '>' + NS.md(m.body) + attHtml(m.att) + '</div></div>';
     return view(html);
   }
@@ -771,7 +771,11 @@
     else NS.openItem('docs:' + id);
   };
   function docView(r, c, backLabel) {
-    var d = NS.rec('docs', r.id); if (!d) return view(h.nav({ back: '' }) + h.empty('Document unavailable'));
+    var d = NS.rec('docs', r.id);
+    // Restored routes bypass ui.openDoc; the renderer must enforce the same gates.
+    if (!d || (!NS.preview.all && (!NS.visible(d, c.devId) || !NS.visible(d, typeof d.device === 'string' ? d.device : c.devId) || NS.docLocked?.(r.id)))) return view(h.nav({ back: backLabel || '' }) + h.empty('Document unavailable'));
+    if (!NS.preview.all && backLabel === 'Files' && !devHas(c.devId, d)) return view(h.nav({ back: 'Files' }) + h.empty('Document unavailable'));
+    if (!NS.preview.all && backLabel === 'Case Files' && d.device && d.device !== 'evidence' && !devHas(c.devId, d) && ![].concat(d.device).some(function (id) { return NS.devAuthorized(id) && NS.D(id).unlocked; })) return view(h.nav({ back: 'Case Files' }) + h.empty('Document unavailable'));
     return view(h.nav({ back: backLabel || '', title: d.title, right: h.icbtn(NS.ic.search, 'docFind', '', 'Find in document') + h.icbtn(NS.isSaved('docs:' + d.id) ? NS.ic.bookmarkFill : NS.ic.bookmark, 'saveDoc', ' data-id="' + esc(d.id) + '"', 'Save to Evidence') }) +
       '<div class="scroll notop"><div class="docwrap">' + NS.docHtml(d) + '</div></div>');
   }
@@ -808,7 +812,7 @@
       return view(h.nav({ title: 'Browse' }) + '<div class="scroll">' + big('Browse') + '<div class="gh">Locations</div><div class="grp">' + Object.keys(folders).sort().map(function (f) { return rowBtn({ a: 'folder', data: ' data-id="' + esc(f) + '"', lead: '<span style="color:#1e90ff">' + NS.ic.folder + '</span>', title: f, val: String(folders[f]) }); }).join('') + (Object.keys(folders).length ? '' : '<div class="empty">No files on this device</div>') + '</div>' +
         (recent.length ? '<div class="gh">Recents</div><div class="grp">' + recent.map(function (d) { return '<button class="row" data-a="doc" data-id="' + esc(d.id) + '"' + h.lp('docs:' + d.id) + '>' + iconSq(NS.ic.doc, d.conf ? '#b3261e' : '#5e5ce6') + '<span class="rb"><span class="rt">' + esc(d.title) + '</span><span class="rs">' + esc(d.folder || 'Documents') + '</span></span></button>'; }).join('') + '</div>' : '') + '</div>', { grouped: true });
     },
-    after: function (v, r) { if (r.v === 'doc') { NS.viewed('docs', r.id); bindZoom(v); } },
+    after: function (v, r) { if (r.v === 'doc' && v && v.querySelector('.docwrap > .paper')) { NS.viewed('docs', r.id); bindZoom(v); } },
     act: { folder: function (el) { ui.push({ v: 'folder', id: el.dataset.id }); }, doc: function (el) { ui.push({ v: 'doc', id: el.dataset.id }); } }
   };
   function bindZoom(v) {
