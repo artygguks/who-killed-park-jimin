@@ -28,25 +28,6 @@
       {
         "d": 1.5,
         "phase": 1
-      },
-      {
-        "d": 1,
-        "me": "namjoon",
-        "x": "I’m in. 120214. His brother’s birthday."
-      },
-      {
-        "d": 4,
-        "msg": "namjoon",
-        "x": "Fast. The lab’s been at it since eight."
-      },
-      {
-        "d": 4,
-        "msg": "namjoon",
-        "x": "I’m in interviews until five. Can you start on it? His last evening: where he was, who he was talking to."
-      },
-      {
-        "d": 2,
-        "flag": "ask_start"
       }
     ],
     "id": "e_unlock"
@@ -569,8 +550,7 @@
       }
     ],
     "id": "e_doubt3"
-  }
-,
+  },
   "e_witness_phones": {
     "id": "e_witness_phones",
     "order": 19,
@@ -590,6 +570,42 @@
         "d": 2,
         "device": "mingyu",
         "x": "Kim Mingyu’s iPhone: limited extraction added to the case."
+      }
+    ]
+  },
+  "e_return_jimin": {
+    "id": "e_return_jimin",
+    "order": 1.5,
+    "when": [
+      "in:jimin",
+      "returned:jimin",
+      "!ask_start",
+      "!req:r_last",
+      "!c:dl_report_jimin",
+      "!legacy_unlock_report"
+    ],
+    "do": [
+      {
+        "d": 0,
+        "flag": "ask_report_jimin"
+      },
+      {
+        "d": 0.65,
+        "notify": {
+          "id": "prompt_report_jimin",
+          "app": "messages",
+          "title": "Investigation",
+          "x": "Text Namjoon with your progress.",
+          "kind": "prompt",
+          "go": {
+            "dev": "seokjin_work",
+            "app": "messages",
+            "r": {
+              "v": "conv",
+              "id": "c_sjw_nj"
+            }
+          }
+        }
       }
     ]
   }
