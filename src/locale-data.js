@@ -1268,7 +1268,7 @@ window.NS_LOCALES = {
   "Jimin pushed Sehyun, and Taehyung avenged him.": "Jimin a poussé Sehyun et Taehyung l’a vengé.",
   "Jimin starts typing to Hoseok: “some detective just stopped me… roof”. Never sent.": "Jimin commence un message pour Hoseok : « y a un flic qui vient de m’arrêter… le toit ». Il ne l’envoie pas.",
   "Jimin to Hoseok: library till 9": "Jimin à Hoseok: bibliothèque jusqu'à 9",
-  "Jimin to Hoseok: “library till 9. still coming by after?”": "Jimin à Hoseok : « à la biblio jusqu’à 9 h, tu passes toujours après ? »",
+  "Jimin to Hoseok: “library till 9. still coming by after?”": "Jimin à Hoseok : « je suis à la bibli jusqu’à 21h. tu passes toujours après ? »",
   "Jimin was a natural leader and a beloved friend to many. He had everything to live for. This is a tragic loss for our entire community.": "Jimin était un chef naturel et un ami bien-aimé pour beaucoup. Il avait tout pour vivre. C'est une perte tragique pour toute notre communauté.",
   "Jimin was about to expose him.": "Jimin allait le dénoncer.",
   "Jimin was in the building minutes before Sehyun died, and Sehyun’s older half-brother was the detective investigating Jimin’s death.": "Jimin était dans le bâtiment peu avant la mort de Sehyun. Le demi-frère aîné de Sehyun est l’inspecteur chargé d’enquêter sur la mort de Jimin.",
