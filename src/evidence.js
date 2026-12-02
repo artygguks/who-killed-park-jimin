@@ -109,6 +109,14 @@
       dedSubmit: function () { submitDeduction(); },
       replayEnd: function () { if (NS.ui.showEnd) NS.ui.showEnd(true); },
       savePage: function (el) { var k = 'web:' + el.dataset.id; if (NS.isSaved(k)) NS.unsaveItem(k); else { NS.saveItem(k); ui.sound('save'); ui.toast('Saved to Evidence', NS.ic.bookmarkFill); } ui.rerender(); },
+      reportReply: function () {
+        var route = ui.route(), thread = route && route.id, fr = NS.language() === 'fr';
+        if (NS.composingFor && NS.composingFor(thread)) { ui.toast(fr ? 'Attends la fin de l’échange avant de répondre.' : 'Wait for the current exchange to finish.'); return; }
+        var dialogue = NS.dialoguesFor(thread).slice(-1)[0];
+        var canReply = dialogue && (dialogue.opts || []).some(function (o) { return !o.req || NS.okReal(o.req); });
+        var canReport = NS.requestsVisible().some(function (q) { return (q.by || 'namjoon') === thread; });
+        ui.toast(canReply || canReport ? (fr ? 'Choisis l’une des actions proposées.' : 'Choose one of the actions above.') : (fr ? 'Tu ne peux pas contacter cette personne pour le moment. Poursuis ton enquête.' : 'You can’t message this person right now. Keep investigating.'));
+      },
       noop: function () { }
     }
   };
@@ -186,7 +194,7 @@
     if (t.hints) chips += '<button class="chip glass" data-a="hint">' + NS.ic.hint.replace(/20/g, '15') + ' Ask for a pointer</button>';
     var html = h.nav({ back: '', right: '' }) + '<div class="chatfade"></div><button class="chathead" data-a="go" data-v="person" data-id="' + esc(r.id) + '">' + h.av(r.id, 52) + '<span class="glass">' + esc(t.label || NS.char(r.id).name) + ' ›</span></button>' +
       '<div class="scroll notop"><div class="chat" style="padding-bottom:' + (chips ? 130 : 96) + 'px"><div class="sys">' + esc(t.intro || 'End-to-end encrypted investigation channel.') + '</div>' + out.join('') + '</div></div>' +
-      '<div class="inputbar" style="flex-direction:column;align-items:stretch">' + (chips ? '<div class="chips">' + chips + '</div>' : '') + '<div style="display:flex;gap:8px"><button class="fld glass" data-a="noop" style="flex:1">' + esc(chips ? 'Choose a reply above' : 'Waiting for the investigation…') + '</button></div></div>';
+      '<div class="inputbar" style="flex-direction:column;align-items:stretch">' + (chips ? '<div class="chips">' + chips + '</div>' : '') + '<div style="display:flex;gap:8px"><button class="fld glass" data-a="reportReply" style="flex:1">' + esc(chips ? 'Choose a reply above' : 'Waiting for the investigation…') + '</button></div></div>';
     return view(html, { bottom: true });
   }
 
