@@ -51,10 +51,10 @@ Every media file in `media/`, the game records that use it, and where it came fr
 | (inline SVG) Hanseong crest | profile pf_i_school; profile pf_x_school; school website | Hanseong Academy crest | Drawn for the game (vector, no AI) | Original artwork for this game |  |
 | (inline SVG) Courier monogram | profile pf_courier_g; profile pf_courier_ch | Seoul Courier “SC” monogram | Drawn for the game (vector, no AI) | Original artwork for this game |  |
 | music-dua-lipa.webp | artist profile: pl_j_practice_t5; pl_j_practice_t9; pl_j_commute_t5 | Dua Lipa 2025 1.jpg | ManoSolo13241324 | CC0 1.0; resized to WebP | https://commons.wikimedia.org/wiki/File:Dua_Lipa_2025_1.jpg |
-| music-miles-davis.webp | artist profile: pl_t_film_t1; pl_t_film_t6; pl_s_study_t2 | MilesDavisNorthSeaJazz1984.jpg | Rob Bogaerts (ANEFO), Nationaal Archief 933-0324 | CC0 1.0; resized to WebP | https://commons.wikimedia.org/wiki/File:MilesDavisNorthSeaJazz1984.jpg |
+| music-miles-davis.webp | artist profile: pl_t_film_t1; pl_t_film_t6 | MilesDavisNorthSeaJazz1984.jpg | Rob Bogaerts (ANEFO), Nationaal Archief 933-0324 | CC0 1.0; resized to WebP | https://commons.wikimedia.org/wiki/File:MilesDavisNorthSeaJazz1984.jpg |
 | music-somethin-else.webp | album cover: pl_t_jazz_t1 | Somethin’ Else.jpg (original Blue Note 1595 sleeve) | Blue Note Records / Cannonball Adderley | Commons public-domain text-logo marking for this sleeve; converted to WebP | https://commons.wikimedia.org/wiki/File:Somethin%E2%80%99_Else.jpg |
 
-Blue Note’s [catalog listing](https://store.bluenote.com/products/cannonball-adderley-somethin-else) verifies the sleeve and recording for `pl_t_jazz_t1`. The shipped catalog contains 52 distinct releases. The other sleeves need a separate permission source. The local artwork registry matches the cleared sleeve by recording and release, so a track changed under an existing ID cannot inherit the wrong cover.
+Blue Note’s [catalog listing](https://store.bluenote.com/products/cannonball-adderley-somethin-else) verifies the sleeve and recording for `pl_t_jazz_t1`. The other commercial sleeves need a separate permission source. The local artwork registry matches the cleared sleeve by recording and release, so a track changed under an existing ID cannot inherit the wrong cover.
 
 ## Removed in this pass
 

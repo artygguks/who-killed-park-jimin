@@ -75,11 +75,21 @@ const image = {
     await undo.click();
 
     await openPhone('seokjin_work', 'reddit');
-    await screen.click();
+    const banner = page.locator('[data-w-record="reddit:main"][data-w-image=banner]');
+    await banner.click();
     await dialog.getByLabel('Header picture', { exact: true }).setInputFiles(image);
     await dialog.getByText('Picture ready to save', { exact: true }).waitFor();
     await save();
     assert.equal(await page.evaluate(() => NS.DRAFT['reddit/main'].banner), 'data:image/png;base64,' + image.buffer.toString('base64'));
+    assert.equal(await banner.locator('img').count(), 1);
+    await undo.click();
+
+    const author = page.locator('[data-w-record^="reddit:main:"][data-w-image=avatar]').first();
+    const handle = (await author.getAttribute('data-w-record')).split(':').at(-1);
+    await author.click();
+    await dialog.getByLabel('name', { exact: true }).fill('Edited display name');
+    await save();
+    assert.equal(await page.evaluate(handle => NS.DRAFT['reddit/main'].users[handle].name, handle), 'Edited display name');
     await undo.click();
 
     await page.evaluate(() => NS.studio.previewRec('rposts', 'rp_first_reports'));
