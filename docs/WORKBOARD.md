@@ -9,6 +9,7 @@ Order of work, from the author's priorities: story faithfulness â†’ chronology â
 | Issue | Owner | Branch | Files touched |
 |---|---|---|---|
 | #29 Endgame Mail attachment access | Codex | `codex/endgame-mail-attachments` | Mail document routing in `src/apps.js` and browser regression |
+| #7 Source localization extraction | ChatGPT | `chatgpt/source-localization` | Seven existing French/Mail deploy patches, reader tests; no progression changes |
 | #4 Master chronology | Claude | `claude/chronology` | `docs/canon/TIMELINE.md`, `test/chronology.js`; `content/*` only for confirmed fixes |
 | #5 Unlock map, clue matrix, spoiler tests | Claude | `claude/progression-map` | `docs/canon/UNLOCK-MAP.md`, `docs/canon/CLUE-MATRIX.md`, `test/spoilers.js` |
 | #6 Saves, refresh, language switching, reset | ChatGPT | `chatgpt/â€¦` | Announced on #6 |
@@ -17,7 +18,6 @@ Order of work, from the author's priorities: story faithfulness â†’ chronology â
 
 | Issue | Notes |
 |---|---|
-| #7 Fold release-layer patches into `src/` | Coordinated with #4/#5 before moving any progression or content transformation |
 | #8 Interface and usability audit | |
 | #10 Localization: interface, tutorial, system text | |
 | #11 Tutorial and stuck-player guidance | |
