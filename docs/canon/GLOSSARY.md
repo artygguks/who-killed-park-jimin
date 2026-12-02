@@ -44,7 +44,7 @@ hyung, oppa, -ah / -ie suffixes (Jimin-ah, jihyunie, hobi), hagwon, Hanseong, So
 | EN | FR |
 |---|---|
 | detective | inspecteur (abbreviated "Dét.") |
-| principal / headmaster | directeur (Kang: "Directeur Kang") |
+| principal / headmaster | proviseur ("Kang Minho, proviseur" in signatures, "Proviseur Kang" as a name, "Monsieur le Proviseur" in letters) |
 | scholarship student / kid | boursier |
 | student council / council | conseil des élèves / le conseil |
 | council president | président du conseil |
@@ -54,8 +54,8 @@ hyung, oppa, -ah / -ie suffixes (Jimin-ah, jihyunie, hobi), hagwon, Hanseong, So
 | counsellors (school) | équipe d’écoute |
 | sea house | la maison de la mer |
 | yearbook | album de promo (never "annuaire") |
-| sophomore / first year | 2e année / première année (avoid "seconde") |
-| senior study | l’étude des terminales (current convention, see Open) |
+| sophomore / junior / senior | seconde / première / terminale (grade for grade: US 10th–12th = Korean high school years 1–3 = French lycée) |
+| senior study | l’étude des terminales |
 | Facilities | services techniques |
 | mayor's office | cabinet du maire |
 | library (teen) / (formal) | la bibli / la bibliothèque |
@@ -66,6 +66,5 @@ hyung, oppa, -ah / -ie suffixes (Jimin-ah, jihyunie, hobi), hagwon, Hanseong, So
 
 ## Open (not changed in this pass)
 
-- French school grades: "terminale(s)", "première", "seconde" appear in about 18 strings on other phones and in web pages (senior study, dance club). They name French institutions. Decide once, globally (author).
-- "proviseur" (17 strings) and "principal" still appear in documents and statements; Jimin's phone uses "directeur". The shared key "Principal Kang Minho" now reads "Directeur Kang Minho" everywhere.
 - "Académie Hanseong" vs "lycée Hanseong" vs "Hanseong Academy" across other records.
+- Fallback fragment keys: `NS.md` translates a note or mail body as one key, so the whole-body entries are what players see. The older per-line and per-" — " fragments of the same bodies (some are rough machine translations, e.g. Jimin's `n_j_eco` and `n_j_todo` lines) are only a fallback and can be pruned in the #7 source consolidation.
