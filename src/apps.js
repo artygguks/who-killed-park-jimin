@@ -713,11 +713,21 @@
 
   /* ======================== Mail ======================== */
   var BOXES = [['inbox', 'Inbox', NS.ic.inbox, '#0a84ff'], ['sent', 'Sent', NS.ic.send, '#0a84ff'], ['archive', 'Archive', NS.ic.folder, '#0a84ff'], ['recovered', 'Recovered', NS.ic.trash, '#ff9500']];
+  function mailedDocument(mail, id, devId) {
+    var doc = NS.rec('docs', id);
+    return !!(mail && devHas(devId, mail) && NS.visible(mail, devId) &&
+      (mail.att || []).some(function (key) { return key === 'd:' + id || key === id; }) &&
+      NS.visible(doc, devId) && !NS.docLocked?.(id));
+  }
   A.mail = {
     badge: function (devId) { var D = NS.D(devId); return items('mails', devId, function (m) { return m.unread && !D.seen['mail:' + m.id] && (m.box || 'inbox') === 'inbox'; }).length; },
     render: function (r, c) {
       var devId = c.devId;
       if (r.v === 'mail') return mailView(r, c);
+      if (r.v === 'attachment') {
+        if (mailedDocument(NS.rec('mails', r.mail), r.id, devId)) return docView(r, c, 'Mail');
+        return view(h.nav({ back: 'Mail' }) + h.empty('Document unavailable'));
+      }
       var ms = items('mails', devId);
       if (r.v === 'box') {
         var list = ms.filter(function (m) { return (m.box || 'inbox') === r.id; }).sort(byTd);
@@ -734,12 +744,22 @@
     },
     after: function (v, r, c) {
       if (r.v === 'mail') { c.D.seen['mail:' + r.id] = 1; NS.viewed('mails', r.id); NS.save(); }
+      if (r.v === 'attachment' && v.querySelector('.docwrap > .paper')) { NS.viewed('docs', r.id); bindZoom(v); }
       var f = v.querySelector('[data-mfilter]'); if (f) f.addEventListener('input', function () { var q = NS.norm(f.value); $$('.clist .row', v).forEach(function (row) { row.style.display = !q || (row.dataset.q || '').indexOf(q) >= 0 ? '' : 'none'; }); });
     },
     act: {
       box: function (el) { ui.push({ v: 'box', id: el.dataset.id }); },
       mail: function (el) { ui.push({ v: 'mail', id: el.dataset.id }); },
-      att: function (el) { var t = el.dataset.t, id = el.dataset.id; if (t === 'doc') ui.openDoc(id); else if (t === 'photo') ui.openPhoto(id); else if (t === 'audio') ui.openAudioSheet(id); },
+      att: function (el) {
+        var t = el.dataset.t, id = el.dataset.id, route = ui.route();
+        if (t === 'doc') {
+          var doc = NS.rec('docs', id), mail = route.v === 'mail' && NS.rec('mails', route.id);
+          if (doc && doc.device && doc.device !== 'evidence' && !devHas(NS.S.active, doc) && mailedDocument(mail, id, NS.S.active)) {
+            ui.push({ v: 'attachment', id: id, mail: mail.id });
+          } else ui.openDoc(id);
+        } else if (t === 'photo') ui.openPhoto(id);
+        else if (t === 'audio') ui.openAudioSheet(id);
+      },
       saveMail: function (el) { var k = 'mails:' + el.dataset.id; if (NS.isSaved(k)) NS.unsaveItem(k); else { NS.saveItem(k); ui.sound('save'); ui.toast('Saved to Evidence', NS.ic.bookmarkFill); } ui.rerender(); }
     }
   };
@@ -1512,6 +1532,18 @@
     }
     if (t === 't') { if (info.conv) { ui.go({ dev: info.dev, app: 'messages', r: { v: 'conv', id: info.conv, hl: info.id } }); return; } ui.openEvidence({ v: 'thread', id: info.thread }); return; }
     if (t === 'docs' && (!info.rec.device || info.rec.device === 'evidence')) { ui.openEvidence({ v: 'doc', id: info.id }); return; }
+    if (t === 'docs') {
+      var docDev = devFor(info.rec);
+      if (!NS.devAuthorized(docDev) || !NS.D(docDev).unlocked) {
+        for (var phone of NS.devList()) {
+          if (!phone.apps.includes('mail') || !NS.D(phone.id).unlocked) continue;
+          var mail = NS.list('mails').find(function (m) { return mailedDocument(m, info.id, phone.id); });
+          if (!mail) continue;
+          ui.go({ dev: phone.id, app: 'mail', stack: [{ v: 'root' }, { v: 'mail', id: mail.id }, { v: 'attachment', id: info.id, mail: mail.id }] });
+          return;
+        }
+      }
+    }
     if (t === 'posts') {
       var app = info.rec.app || 'glimpse';
       var dvs = NS.devList().filter(function (d) { return (d.apps || []).indexOf(app) >= 0 && directPost(info.rec,d.id); });
