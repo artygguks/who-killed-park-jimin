@@ -79,20 +79,17 @@
     if(table==='playlists'){
       const p=NS.rec(table,id);if(!p||!visible(p,p.device))return null;
       const t=sub&&(p.tracks||[]).find(t=>t.id===sub);if(sub&&!trackVisible(p,t,p.device))return null;
-      return {key:k,table,id,rec:p,dev:p.device,app:'spotify',t:t?t.added:p.t,title:t?t.title:label(p),text:t?t.artist+' · '+t.album:field(p,'description'),sub:t?t.album:label(p),musicRoute:{v:t?'track':'playlist',id,track:t?.id}};
+      return {key:k,table,id,rec:p,dev:p.device,app:'spotify',optional:true,t:t?t.added:p.t,title:t?t.title:label(p),text:t?t.artist+' · '+t.album:field(p,'description'),sub:t?t.album:label(p),musicRoute:{v:t?'track':'playlist',id,track:t?.id}};
     }
     if(table==='listening'){
       const match=entryMatch(k);if(!match)return null;const {l,kind,entry:e}=match;
-      return {key:k,table,id,rec:l,dev:l.device,app:'spotify',t:e.t,title:match.t.title,text:match.t.artist+' · '+match.t.album,sub:kind==='liked'?text('Liked Songs','Titres likés'):text('Recently played','Écoutés récemment'),musicRoute:{v:kind==='liked'?'liked':'history',entry:sub}};
+      return {key:k,table,id,rec:l,dev:l.device,app:'spotify',optional:true,t:e.t,title:match.t.title,text:match.t.artist+' · '+match.t.album,sub:kind==='liked'?text('Liked Songs','Titres likés'):text('Recently played','Écoutés récemment'),musicRoute:{v:kind==='liked'?'liked':'history',entry:sub}};
     }
     return null;
   }
   const own=k=>/^(playlists|listening):/.test(String(k));
   const priorInfo=NS.itemInfo;NS.itemInfo=function(k){return own(k)?musicInfo(k):priorInfo.apply(this,arguments);};
   const priorOpen=NS.openItem;NS.openItem=function(k){if(!own(k))return priorOpen.apply(this,arguments);const inf=musicInfo(k);if(!inf){ui.toast(text('Item no longer available','Élément indisponible'));return;}ui.go({dev:inf.dev,app:'spotify',stack:[{v:'root',tab:'library'},inf.musicRoute]});};
-  // Optional music bookmarks are real saved items, but never emit a progression flag.
-  const priorSave=NS.saveItem;NS.saveItem=function(k,n){if(!own(k))return priorSave.apply(this,arguments);const info=musicInfo(k);if(!info||NS.isSaved(k))return false;
-    NS.S.saved[k]={t:Date.now(),note:n||'',dev:info.dev};NS.S.savedOrder.push(k);NS.save();NS.emit('saved',k);return true;};
   NS.spotify={visible,trackVisible,resolveEntry,itemInfo:musicInfo};
   const oldAppName=ui.appName;ui.appName=function(app){return app==='spotify'?'Spotify':oldAppName.apply(this,arguments);};
   const oldIcon=NS.appIconSvg;NS.appIconSvg=function(app){if(app!=='spotify')return oldIcon.apply(this,arguments);return '<svg viewBox="0 0 60 60" class="ai-svg"><rect width="60" height="60" fill="#121212"/><circle cx="30" cy="30" r="22" fill="#1ed760"/><g stroke="#121212" stroke-linecap="round" fill="none"><path d="M15 24Q30 18 45 26" stroke-width="4"/><path d="M18 31Q30 26 42 32" stroke-width="3.5"/><path d="M21 38Q30 34 39 39" stroke-width="3"/></g></svg>';};
