@@ -18,10 +18,28 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
       - uses: actions/configure-pages@v5
-      - name: Prepare player files
+      # Builds from content/ and src/, runs every test and validator. Any failure stops here,
+      # so a broken build never replaces the site that is already live.
+      - name: Build and check
+        run: bash scripts/check.sh
+      - name: Keep the Writer out of the public site
         run: |
-          python3 prepare-player.py
+          test ! -e _site/studio.html
+          ! grep -q 'id="local-author-mode"' _site/index.html
+          ! grep -qE 'NS_LOCAL_STUDIO ?= ?true' _site/index.html
+          ! grep -q 'id="writer-inline"' _site/index.html
+          ! grep -q 'id="writer-github"' _site/index.html
+          ! grep -q 'api.github.com' _site/index.html
+      - name: Keep the private Writer as a download (not part of the site)
+        uses: actions/upload-artifact@v4
+        with:
+          name: writer-preview
+          path: writer-preview
+          retention-days: 30
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site

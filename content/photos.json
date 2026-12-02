@@ -1,0 +1,1749 @@
+{
+  "p_wall_jeju": {
+    "device": "jimin",
+    "t": "2023-08-04T18:40",
+    "gen": {
+      "s": "jeju"
+    },
+    "cap": "Jeju",
+    "place": "Jeju, Hyeopjae",
+    "albums": [
+      "Jeju 2023"
+    ],
+    "id": "p_wall_jeju",
+    "pending": true
+  },
+  "p_jeju_sunset": {
+    "device": "jimin",
+    "t": "2023-08-05T19:51",
+    "gen": {
+      "s": "sky",
+      "tone": "gold",
+      "sun": true
+    },
+    "cap": "Jeju sunset with hobi",
+    "place": "Jeju, Hyeopjae",
+    "albums": [
+      "Favorites",
+      "Jeju 2023"
+    ],
+    "id": "p_jeju_sunset",
+    "pending": true
+  },
+  "p_jeju_group": {
+    "device": "jimin",
+    "t": "2023-08-05T16:20",
+    "gen": {
+      "s": "people",
+      "n": 2,
+      "place": "beach",
+      "tone": "day",
+      "center": 0
+    },
+    "cap": "me + hobi",
+    "place": "Jeju, Hyeopjae",
+    "albums": [
+      "Jeju 2023"
+    ],
+    "alt": "Two boys on a beach. One stands at the centre of the frame; the other is half out of shot.",
+    "id": "p_jeju_group",
+    "pending": true
+  },
+  "p_tae_2023": {
+    "device": "jimin",
+    "t": "2023-05-20T20:10",
+    "gen": {
+      "s": "people",
+      "n": 2,
+      "place": "night",
+      "tone": "night"
+    },
+    "cap": "tae + me",
+    "place": "Seoul, Hannam-dong",
+    "albums": [
+      "Favorites"
+    ],
+    "alt": "Two fourteen-year-olds laughing on a balcony at night.",
+    "id": "p_tae_2023",
+    "pending": true
+  },
+  "p_wifi": {
+    "device": "jimin",
+    "t": "2024-07-19T19:10",
+    "gen": {
+      "s": "note",
+      "text": "Wi-Fi\nSEAGLASS_2F\n\npw: seaglass1013",
+      "color": "#d7f0ff"
+    },
+    "cap": "house wifi for the guests",
+    "place": "Gangneung, the sea house",
+    "alt": "A sticky note: Wi-Fi SEAGLASS_2F, password seaglass1013.",
+    "id": "p_wifi"
+  },
+  "p_seahouse": {
+    "device": "jimin",
+    "t": "2024-07-19T20:58",
+    "gen": {
+      "s": "house",
+      "tone": "dusk",
+      "party": true
+    },
+    "cap": "the sea house",
+    "place": "Gangneung, the sea house",
+    "albums": [
+      "Summer 24"
+    ],
+    "id": "p_seahouse",
+    "pending": true
+  },
+  "p_seahouse_party": {
+    "device": "jimin",
+    "t": "2024-07-19T23:40",
+    "gen": {
+      "s": "party",
+      "glass": true
+    },
+    "cap": "",
+    "place": "Gangneung, the sea house",
+    "albums": [
+      "Summer 24"
+    ],
+    "alt": "A dark room full of coloured lights and silhouettes.",
+    "id": "p_seahouse_party",
+    "pending": true
+  },
+  "p_seahouse_balcony": {
+    "device": "jimin",
+    "t": "2024-07-19T23:58",
+    "gen": {
+      "s": "ocean",
+      "rail": true,
+      "glass": true
+    },
+    "cap": "the ocean looks like money",
+    "place": "Gangneung, the sea house",
+    "albums": [
+      "Summer 24"
+    ],
+    "id": "p_seahouse_balcony",
+    "pending": true
+  },
+  "p_bday16": {
+    "device": "jimin",
+    "t": "2024-10-13T21:00",
+    "gen": {
+      "s": "cake",
+      "n": 6,
+      "text": "happy 16th jimin"
+    },
+    "cap": "16",
+    "place": "Seoul, Sorae (private room)",
+    "albums": [
+      "Favorites"
+    ],
+    "id": "p_bday16",
+    "pending": true
+  },
+  "p_bday16_grp": {
+    "device": "jimin",
+    "t": "2024-10-13T21:04",
+    "gen": {
+      "s": "people",
+      "n": 5,
+      "place": "restaurant",
+      "tone": "gold",
+      "center": 2
+    },
+    "cap": "16 with everyone",
+    "place": "Seoul, Sorae (private room)",
+    "alt": "A birthday table. Jimin in the centre; Hoseok at the far edge, slightly out of focus.",
+    "id": "p_bday16_grp",
+    "pending": true
+  },
+  "p_council": {
+    "device": "jimin",
+    "t": "2025-09-03T08:12",
+    "gen": {
+      "s": "classroom",
+      "board": "COUNCIL — AGENDA\n1. Welcome week\n2. Peer support (cont.)\n3. Winter gala"
+    },
+    "cap": "first council meeting as president",
+    "place": "Hanseong Academy",
+    "id": "p_council",
+    "pending": true
+  },
+  "p_lunch_center": {
+    "device": "jimin",
+    "t": "2025-10-02T12:44",
+    "gen": {
+      "s": "cafeteria",
+      "crowd": true
+    },
+    "cap": "center table",
+    "place": "Hanseong Academy · Dining hall",
+    "id": "p_lunch_center",
+    "pending": true
+  },
+  "p_bday17": {
+    "device": "jimin",
+    "t": "2025-10-13T20:30",
+    "gen": {
+      "s": "cake",
+      "n": 7,
+      "text": "17"
+    },
+    "cap": "17",
+    "place": "Seoul, Sorae",
+    "albums": [
+      "Favorites"
+    ],
+    "id": "p_bday17",
+    "pending": true
+  },
+  "p_courtyard_sunset": {
+    "device": "jimin",
+    "t": "2025-11-12T17:22",
+    "gen": {
+      "s": "courtyard",
+      "tone": "gold"
+    },
+    "cap": "campus at golden hour",
+    "place": "Hanseong Academy · Main courtyard",
+    "id": "p_courtyard_sunset",
+    "pending": true
+  },
+  "p_gym": {
+    "device": "jimin",
+    "t": "2025-12-05T19:30",
+    "gen": {
+      "s": "gym"
+    },
+    "cap": "mingyu’s game",
+    "place": "Hanseong Academy · Gym",
+    "id": "p_gym",
+    "pending": true
+  },
+  "p_city_night": {
+    "device": "jimin",
+    "t": "2025-12-31T23:58",
+    "gen": {
+      "s": "city",
+      "tone": "night"
+    },
+    "cap": "nye",
+    "place": "Seoul, Namsan",
+    "id": "p_city_night",
+    "pending": true
+  },
+  "p_snow": {
+    "device": "jimin",
+    "t": "2026-01-20T07:40",
+    "gen": {
+      "s": "snow"
+    },
+    "cap": "first snow",
+    "place": "Hanseong Academy",
+    "id": "p_snow",
+    "src": "media/snow.webp"
+  },
+  "p_j_bridge": {
+    "device": "jimin",
+    "t": "2026-01-04T16:58",
+    "gen": {
+      "s": "paper",
+      "title": "TRUSS BRIDGES",
+      "text": "Warren truss — load spreads through triangles.\nPratt truss — diagonals in tension.\nMy design: 40cm, popsicle sticks.",
+      "hand": "by Park Jihyun 7-2"
+    },
+    "cap": "",
+    "place": "",
+    "albums": [],
+    "id": "p_j_bridge"
+  },
+  "p_jk_lunch": {
+    "device": [
+      "jimin",
+      "hoseok"
+    ],
+    "t": "2026-01-27T12:33",
+    "gen": {
+      "s": "cafeteria",
+      "alone": true
+    },
+    "cap": "",
+    "place": "Hanseong Academy · Dining hall",
+    "alt": "A boy eating alone at a corner table, head down.",
+    "deleted": true,
+    "delReq": "fullext",
+    "id": "p_jk_lunch",
+    "pending": true
+  },
+  "p_jk_shot": {
+    "device": "jimin",
+    "t": "2026-01-27T12:51",
+    "shot": true,
+    "gen": {
+      "s": "screenshot",
+      "title": "hanseong.unfiltered",
+      "post": {
+        "by": "hanseong.unfiltered",
+        "likes": "237",
+        "cap": "Scholarship student aesthetic: eating alone because even charity has limits"
+      }
+    },
+    "cap": "Screenshot",
+    "alt": "Screenshot of a Instagram post by hanseong.unfiltered: a boy eating alone, 237 likes, caption “Scholarship student aesthetic: eating alone because even charity has limits”.",
+    "id": "p_jk_shot"
+  },
+  "p_lego": {
+    "device": "jimin",
+    "t": "2026-02-02T22:10",
+    "shot": true,
+    "gen": {
+      "s": "desk",
+      "screen": "Order confirmed\nLEGO Technic 42143\nDeliver to: Hanseong Academy, Hall A\nGift wrap: yes"
+    },
+    "cap": "Screenshot",
+    "id": "p_lego",
+    "pending": true
+  },
+  "p_suit": {
+    "device": "jimin",
+    "t": "2026-02-06T17:40",
+    "gen": {
+      "s": "people",
+      "n": 1,
+      "tone": "grey"
+    },
+    "cap": "navy suit for the herald",
+    "place": "Seoul, Cheongdam",
+    "id": "p_suit",
+    "pending": true
+  },
+  "p_ramen": {
+    "device": "jimin",
+    "t": "2026-01-31T23:20",
+    "gen": {
+      "s": "food",
+      "kind": "ramen"
+    },
+    "cap": "late ramen",
+    "place": "Hanseong Academy · Hall A",
+    "id": "p_ramen",
+    "pending": true
+  },
+  "p_coffee": {
+    "device": "jimin",
+    "t": "2026-02-09T08:05",
+    "gen": {
+      "s": "food",
+      "kind": "coffee",
+      "bg": "#3b2f28"
+    },
+    "cap": "",
+    "place": "Hanseong Academy",
+    "id": "p_coffee",
+    "pending": true,
+    "alt": "An iced coffee on a desk next to a laptop."
+  },
+  "p_lib": {
+    "device": "jimin",
+    "t": "2026-02-10T20:58",
+    "gen": {
+      "s": "library",
+      "time": "20:58"
+    },
+    "cap": "one more chapter and i'm going home",
+    "place": "Hanseong Academy · Library, 2F",
+    "meta": {
+      "extra": [
+        [
+          "Shared",
+          "Instagram, 20:58"
+        ]
+      ]
+    },
+    "id": "p_lib",
+    "pending": true
+  },
+  "p_hidden_sehyun": {
+    "device": "jimin",
+    "t": "2024-10-08T21:14",
+    "hidden": true,
+    "gen": {
+      "s": "library",
+      "time": "21:14"
+    },
+    "cap": "",
+    "place": "Hanseong Academy · Library, 2F",
+    "alt": "A boy studying alone at a library table late at night, photographed from behind a shelf.",
+    "meta": {
+      "file": "IMG_4471.HEIC",
+      "extra": [
+        [
+          "Shared",
+          "Instagram DM → lee.jaehyun, 21:31"
+        ]
+      ]
+    },
+    "id": "p_hidden_sehyun",
+    "pending": true
+  },
+  "p_hidden_list": {
+    "device": "jimin",
+    "t": "2025-02-16T00:40",
+    "hidden": true,
+    "gen": {
+      "s": "text",
+      "text": "if anyone asks:\n\nwe were in my room.\nmovie. pizza.\nmingyu left at 12.\n\nsame story. no extras.",
+      "bg": "#0d0d0d",
+      "size": 19
+    },
+    "cap": "Screenshot",
+    "shot": true,
+    "alt": "A screenshot of white text on black: “if anyone asks: we were in my room. movie. pizza. mingyu left at 12. same story. no extras.”",
+    "id": "p_hidden_list"
+  },
+  "p_h_wall": {
+    "device": "hoseok",
+    "t": "2025-10-18T17:10",
+    "gen": {
+      "s": "city",
+      "tone": "dusk"
+    },
+    "cap": "han river",
+    "place": "Seoul, Ttukseom",
+    "id": "p_h_wall",
+    "pending": true,
+    "alt": "The Han River in autumn, trees turning along the bank."
+  },
+  "p_h_kids": {
+    "device": "hoseok",
+    "t": "2020-05-12T16:02",
+    "gen": {
+      "s": "people",
+      "n": 2,
+      "tone": "day"
+    },
+    "cap": "day one 🥹",
+    "place": "Seoul, middle school courtyard",
+    "albums": [
+      "us 🌞",
+      "Favorites"
+    ],
+    "alt": "Two twelve-year-olds sitting on a bench, shoulders touching.",
+    "id": "p_h_kids",
+    "pending": true
+  },
+  "p_h_jeju": {
+    "device": "hoseok",
+    "t": "2023-08-05T19:52",
+    "gen": {
+      "s": "people",
+      "n": 2,
+      "place": "beach",
+      "tone": "gold",
+      "center": 0
+    },
+    "cap": "jeju (he paid for everything again)",
+    "place": "Jeju, Hyeopjae",
+    "albums": [
+      "us 🌞"
+    ],
+    "alt": "Jimin centred in the frame with arms spread; Hoseok small at the edge.",
+    "id": "p_h_jeju",
+    "pending": true
+  },
+  "p_h_16": {
+    "device": "hoseok",
+    "t": "2024-10-13T21:05",
+    "gen": {
+      "s": "people",
+      "n": 5,
+      "place": "restaurant",
+      "tone": "gold",
+      "center": 2
+    },
+    "cap": "",
+    "place": "Seoul, Sorae",
+    "albums": [
+      "us 🌞"
+    ],
+    "deleted": true,
+    "delReq": "always",
+    "alt": "A birthday table. Jimin in the middle; Hoseok blurred at the far edge, clapping.",
+    "id": "p_h_16",
+    "pending": true
+  },
+  "p_h_gala": {
+    "device": "hoseok",
+    "t": "2025-12-20T21:30",
+    "gen": {
+      "s": "people",
+      "n": 3,
+      "place": "night",
+      "tone": "night",
+      "center": 1
+    },
+    "cap": "winter gala",
+    "place": "Hanseong Academy · Hall",
+    "albums": [
+      "us 🌞"
+    ],
+    "deleted": true,
+    "delReq": "always",
+    "id": "p_h_gala",
+    "pending": true
+  },
+  "p_h_dance": {
+    "device": "hoseok",
+    "t": "2026-02-06T19:40",
+    "gen": {
+      "s": "gym"
+    },
+    "cap": "practice",
+    "place": "Hanseong · Studio B",
+    "id": "p_h_dance",
+    "pending": true
+  },
+  "p_h_snacks": {
+    "device": "hoseok",
+    "t": "2026-02-10T20:55",
+    "gen": {
+      "s": "food",
+      "kind": "kimbap",
+      "bg": "#2b2b2b"
+    },
+    "cap": "snacks for the library",
+    "place": "Hanseong · Hall C convenience store",
+    "alt": "Two triangle kimbap and a banana milk on a convenience store counter.",
+    "id": "p_h_snacks",
+    "pending": true
+  },
+  "p_t_wall": {
+    "device": "taehyung",
+    "t": "2025-11-02T15:40",
+    "gen": {
+      "s": "library",
+      "time": ""
+    },
+    "cap": "roll 11 · library window",
+    "place": "Hanseong · Library",
+    "albums": [
+      "film"
+    ],
+    "id": "p_t_wall",
+    "pending": true
+  },
+  "p_t_film1": {
+    "device": "taehyung",
+    "t": "2025-10-20T17:30",
+    "gen": {
+      "s": "courtyard",
+      "tone": "dusk"
+    },
+    "cap": "roll 11 · courtyard",
+    "place": "Hanseong · Main courtyard",
+    "albums": [
+      "film"
+    ],
+    "id": "p_t_film1",
+    "pending": true
+  },
+  "p_t_film2": {
+    "device": "taehyung",
+    "t": "2025-12-03T16:50",
+    "gen": {
+      "s": "sky",
+      "tone": "winter"
+    },
+    "cap": "roll 12",
+    "place": "Seoul",
+    "albums": [
+      "film"
+    ],
+    "id": "p_t_film2",
+    "pending": true
+  },
+  "p_t_film3": {
+    "device": "taehyung",
+    "t": "2026-02-04T16:10",
+    "gen": {
+      "s": "books",
+      "titles": [
+        "Calculus II",
+        "Physics",
+        "Statics",
+        "Lit. Anthology",
+        "SAT Math",
+        "History"
+      ]
+    },
+    "cap": "roll 12 · his books, my table",
+    "place": "Hanseong · Library",
+    "albums": [
+      "film",
+      "Favorites"
+    ],
+    "id": "p_t_film3",
+    "pending": true
+  },
+  "p_t_problem": {
+    "device": "taehyung",
+    "t": "2026-02-10T21:10",
+    "gen": {
+      "s": "paper",
+      "title": "Set 6 — #7",
+      "text": "f(x) = (2x−5)/(x+2)\nf′(x) = [2(x+2) − (2x−5)] / (x+2)²\n= 9/(x+2)²   at x = …\n\n(where did the negative go??)",
+      "hand": "jk"
+    },
+    "cap": "",
+    "place": "Hanseong · Building C",
+    "meta": {
+      "cam": "Received in Messages from Jungkook, 21:10"
+    },
+    "id": "p_t_problem"
+  },
+  "p_t_ocean": {
+    "device": "taehyung",
+    "t": "2024-07-20T00:30",
+    "gen": {
+      "s": "ocean",
+      "moon": true
+    },
+    "cap": "the night of the sea house",
+    "place": "Gangneung",
+    "albums": [
+      "film"
+    ],
+    "id": "p_t_ocean",
+    "pending": true
+  },
+  "p_t_2023": {
+    "device": "taehyung",
+    "t": "2023-05-20T20:10",
+    "gen": {
+      "s": "people",
+      "n": 2,
+      "place": "night",
+      "tone": "night"
+    },
+    "cap": "old",
+    "place": "Seoul, Hannam-dong",
+    "alt": "The same balcony photo that is on Jimin’s phone.",
+    "id": "p_t_2023",
+    "pending": true
+  },
+  "p_t_black": {
+    "device": "taehyung",
+    "t": "2025-02-16T09:30",
+    "gen": {
+      "s": "text",
+      "text": ".",
+      "bg": "#000"
+    },
+    "cap": "",
+    "place": "",
+    "id": "p_t_black"
+  },
+  "p_s_wall": {
+    "device": "sehyun",
+    "t": "2024-04-20T16:40",
+    "gen": {
+      "s": "desk",
+      "screen": "statics_v3.py\n> load test: 4.2 kg\n> PASS"
+    },
+    "cap": "first prototype holds 4.2kg!!",
+    "place": "Hanseong · Robotics room",
+    "albums": [
+      "robotics"
+    ],
+    "id": "p_s_wall",
+    "pending": true
+  },
+  "p_s_campus": {
+    "device": "sehyun",
+    "t": "2023-03-02T08:10",
+    "gen": {
+      "s": "building",
+      "tone": "day"
+    },
+    "cap": "first day",
+    "place": "Hanseong Academy",
+    "albums": [
+      "Favorites"
+    ],
+    "id": "p_s_campus",
+    "pending": true
+  },
+  "p_s_cert": {
+    "device": "sehyun",
+    "t": "2023-11-25T18:00",
+    "gen": {
+      "s": "cert",
+      "title": "Regional Mathematics Olympiad",
+      "name": "Kim Sehyun",
+      "text": "First Prize, Senior Division · Seoul Region · 2023"
+    },
+    "cap": "1st!!",
+    "place": "Seoul",
+    "albums": [
+      "Favorites"
+    ],
+    "id": "p_s_cert"
+  },
+  "p_s_lunchbox": {
+    "device": "sehyun",
+    "t": "2023-04-10T12:20",
+    "gen": {
+      "s": "food",
+      "kind": "kimbap"
+    },
+    "cap": "mom’s kimbap > dining hall",
+    "place": "Hanseong Academy",
+    "id": "p_s_lunchbox",
+    "src": "media/gimbap.webp"
+  },
+  "p_s_kaist": {
+    "device": "sehyun",
+    "t": "2024-08-12T10:00",
+    "gen": {
+      "s": "classroom",
+      "board": "KAIST Summer Camp\nStructures 101\nσ = F / A"
+    },
+    "cap": "kaist camp day 1",
+    "place": "Daejeon",
+    "id": "p_s_kaist",
+    "pending": true
+  },
+  "p_s_street": {
+    "device": "sehyun",
+    "t": "2024-03-16T21:10",
+    "gen": {
+      "s": "street"
+    },
+    "cap": "walking home from mom’s restaurant",
+    "place": "Seoul, Mangwon",
+    "id": "p_s_street",
+    "pending": true
+  },
+  "p_s_sunset": {
+    "device": "sehyun",
+    "t": "2024-10-15T17:31",
+    "gen": {
+      "s": "courtyard",
+      "tone": "dusk"
+    },
+    "cap": "",
+    "place": "Hanseong Academy · Main courtyard",
+    "id": "p_s_sunset",
+    "pending": true
+  },
+  "p_s_unfilt_shot": {
+    "device": "sehyun",
+    "t": "2024-10-08T21:52",
+    "shot": true,
+    "gen": {
+      "s": "screenshot",
+      "title": "hanseong.unfiltered",
+      "post": {
+        "by": "hanseong.unfiltered",
+        "likes": "412",
+        "cap": "spotted: scholarship boy studying alone AGAIN. does he ever go home 😭  — mingyu.dunk LMAOOO · lee.jaehyun 🤡 · parkjimin.13 😂😂"
+      }
+    },
+    "cap": "Screenshot",
+    "alt": "Screenshot of a post by hanseong.unfiltered: a boy studying alone in the library. Comments: mingyu.dunk “LMAOOO”, lee.jaehyun “🤡”, parkjimin.13 “😂😂”.",
+    "id": "p_s_unfilt_shot"
+  },
+  "p_s_unfilt_shot2": {
+    "device": "sehyun",
+    "t": "2024-12-02T22:40",
+    "shot": true,
+    "gen": {
+      "s": "screenshot",
+      "title": "hanseong.unfiltered",
+      "post": {
+        "by": "hanseong.unfiltered",
+        "likes": "388",
+        "cap": "the scholarship wing’s new fit 🧥 (it was new in 2019)  — parkjimin.13 liked this"
+      }
+    },
+    "cap": "Screenshot",
+    "alt": "Screenshot: a post mocking a scholarship student’s coat. parkjimin.13 liked it.",
+    "id": "p_s_unfilt_shot2"
+  },
+  "p_s_transfer": {
+    "device": "sehyun",
+    "t": "2025-01-04T21:40",
+    "gen": {
+      "s": "paper",
+      "head": "HANSEONG ACADEMY · STUDENT SERVICES",
+      "title": "Request for transfer",
+      "text": "Student: Kim Sehyun (scholarship)\nReason: personal circumstances\nRequested effective: immediately\n\nI would like to transfer as soon as possible.",
+      "hand": "Kim Sehyun"
+    },
+    "cap": "copy of my request",
+    "place": "Hanseong Academy",
+    "id": "p_s_transfer"
+  },
+  "p_s_snow": {
+    "device": "sehyun",
+    "t": "2025-01-20T07:50",
+    "gen": {
+      "s": "snow"
+    },
+    "cap": "",
+    "place": "Hanseong Academy",
+    "id": "p_s_snow",
+    "pending": true,
+    "alt": "A snowy path between residence buildings, early morning."
+  },
+  "p_s_empty": {
+    "device": "sehyun",
+    "t": "2024-12-12T12:30",
+    "gen": {
+      "s": "cafeteria",
+      "alone": false
+    },
+    "cap": "",
+    "place": "Hanseong · stairwell 3F",
+    "id": "p_s_empty",
+    "pending": true
+  },
+  "p_s_unfilt_img": {
+    "device": "world",
+    "t": "2024-10-08T21:14",
+    "gen": {
+      "s": "library",
+      "time": "21:14"
+    },
+    "cap": "",
+    "place": "Hanseong Academy · Library",
+    "alt": "A boy studying alone at a library table late at night, photographed from behind a shelf.",
+    "id": "p_s_unfilt_img",
+    "pending": true
+  },
+  "p_sjw_court": {
+    "device": "seokjin_work",
+    "t": "2026-02-11T06:02",
+    "gen": {
+      "s": "courtyard",
+      "tone": "dawn",
+      "tape": true,
+      "marker": "1"
+    },
+    "cap": "Scene 1 · courtyard (after removal)",
+    "place": "Hanseong Academy · Main courtyard",
+    "meta": {
+      "cam": "iPhone 16e (issued) · Det. Kim S."
+    },
+    "alt": "The stone courtyard at dawn, crossed by police tape. A yellow evidence marker. No person is visible.",
+    "id": "p_sjw_court",
+    "pending": true
+  },
+  "p_sjw_shoes": {
+    "device": "seokjin_work",
+    "t": "2026-02-11T06:20",
+    "gen": {
+      "s": "roof",
+      "tone": "dawn",
+      "shoes": true,
+      "marker": "3"
+    },
+    "cap": "Scene 3 · roof, east edge · shoes",
+    "place": "Hanseong Academy · Main Building roof",
+    "meta": {
+      "cam": "iPhone 16e (issued) · Det. Kim S."
+    },
+    "alt": "A pair of dark sneakers placed side by side at the foot of the roof wall, laces tied. Evidence marker 3.",
+    "id": "p_sjw_shoes",
+    "pending": true
+  },
+  "p_sjw_door": {
+    "device": "seokjin_work",
+    "t": "2026-02-11T06:24",
+    "gen": {
+      "s": "door",
+      "cam": true,
+      "camOff": true
+    },
+    "cap": "Scene 4 · roof access door (unlocked) · camera B",
+    "place": "Hanseong Academy · Main Building, 6F",
+    "alt": "The roof access door with a camera above it whose status light is off.",
+    "id": "p_sjw_door",
+    "pending": true
+  },
+  "p_sjw_wall": {
+    "device": "seokjin_work",
+    "t": "2026-02-11T06:27",
+    "gen": {
+      "s": "roof",
+      "tone": "dawn",
+      "cam": true
+    },
+    "cap": "Scene 5 · east wall, looking north",
+    "place": "Hanseong Academy · Main Building roof",
+    "id": "p_sjw_wall",
+    "pending": true
+  },
+  "p_sj_wall": {
+    "device": "seokjin",
+    "t": "2025-06-10T23:10",
+    "gen": {
+      "s": "city",
+      "tone": "night"
+    },
+    "cap": "",
+    "place": "Seoul, Seongbuk-dong (7F)",
+    "id": "p_sj_wall",
+    "pending": true
+  },
+  "p_sj_s1": {
+    "device": "seokjin",
+    "t": "2012-08-15T15:00",
+    "gen": {
+      "s": "people",
+      "n": 2,
+      "tone": "day",
+      "center": 1
+    },
+    "cap": "Sehyunie’s 5th birthday",
+    "place": "Seoul, Mangwon",
+    "albums": [
+      "Sehyunie",
+      "Favorites"
+    ],
+    "alt": "A teenage boy crouching beside a small child holding a paper crown.",
+    "id": "p_sj_s1",
+    "pending": true
+  },
+  "p_sj_s2": {
+    "device": "seokjin",
+    "t": "2023-01-05T16:10",
+    "gen": {
+      "s": "paper",
+      "head": "HANSEONG ACADEMY",
+      "title": "Letter of admission",
+      "text": "Dear Kim Sehyun,\nWe are delighted to offer you a place with a full scholarship…",
+      "hand": "hyung look!!!"
+    },
+    "cap": "he sent this 4 times",
+    "place": "",
+    "albums": [
+      "Sehyunie"
+    ],
+    "id": "p_sj_s2"
+  },
+  "p_sj_s3": {
+    "device": "seokjin",
+    "t": "2023-01-07T19:30",
+    "gen": {
+      "s": "food",
+      "kind": "kimbap",
+      "bg": "#1d1d22"
+    },
+    "cap": "the expensive kind",
+    "place": "Seoul, Jongno",
+    "albums": [
+      "Sehyunie"
+    ],
+    "id": "p_sj_s3",
+    "pending": true
+  },
+  "p_sj_s4": {
+    "device": "seokjin",
+    "t": "2024-07-21T18:40",
+    "gen": {
+      "s": "people",
+      "n": 2,
+      "tone": "gold",
+      "center": 1
+    },
+    "cap": "han river",
+    "place": "Seoul, Mangwon Hangang Park",
+    "albums": [
+      "Sehyunie"
+    ],
+    "id": "p_sj_s4",
+    "pending": true,
+    "alt": "The Han River in the evening, seen from a bridge."
+  },
+  "p_sj_flowers": {
+    "device": "seokjin",
+    "t": "2025-02-21T10:20",
+    "gen": {
+      "s": "flowers"
+    },
+    "cap": "",
+    "place": "Seoul, funeral hall",
+    "albums": [
+      "Sehyunie"
+    ],
+    "id": "p_sj_flowers",
+    "pending": true
+  },
+  "p_sj_roofdoor": {
+    "device": "seokjin",
+    "t": "2025-11-03T14:12",
+    "gen": {
+      "s": "door",
+      "cam": true
+    },
+    "cap": "",
+    "place": "Hanseong Academy · Main Building, 6F",
+    "alt": "The roof access door and the camera above it, photographed in daylight.",
+    "id": "p_sj_roofdoor",
+    "pending": true
+  },
+  "p_sj_lot": {
+    "device": "seokjin",
+    "t": "2025-10-21T21:04",
+    "gen": {
+      "s": "street"
+    },
+    "cap": "",
+    "place": "Hanseong Academy · east visitor lot",
+    "id": "p_sj_lot",
+    "pending": true
+  },
+  "p_sj_scene1": {
+    "device": "seokjin",
+    "t": "2026-02-11T05:49",
+    "gen": {
+      "s": "courtyard",
+      "tone": "dawn",
+      "tape": true,
+      "marker": "1"
+    },
+    "cap": "",
+    "place": "Hanseong Academy · Main courtyard",
+    "meta": {
+      "cam": "iPhone 15 Pro (personal)",
+      "extra": [
+        [
+          "Note",
+          "Taken before the unit camera arrived"
+        ]
+      ]
+    },
+    "alt": "Wide shot of the cordoned courtyard at first light. The area beyond the tape is out of focus.",
+    "id": "p_sj_scene1",
+    "pending": true
+  },
+  "p_sj_cctv": {
+    "device": "seokjin",
+    "t": "2025-03-06T21:00",
+    "gen": {
+      "s": "cctv",
+      "ts": "2025-02-15 22:57:14",
+      "cam": "CAM 04  MAIN BLDG E-ENTR",
+      "figs": 3
+    },
+    "cap": "cam 04 · 15/02 22:57",
+    "place": "",
+    "albums": [
+      "S."
+    ],
+    "alt": "Grainy CCTV still: three figures entering the Main Building, timestamp 2025-02-15 22:57:14.",
+    "id": "p_sj_cctv",
+    "pending": true
+  },
+  "p_nj_wall": {
+    "device": "namjoon",
+    "t": "2025-02-14T17:20",
+    "gen": {
+      "s": "ocean",
+      "tone": "dusk",
+      "moon": false
+    },
+    "cap": "Busan, with Mom",
+    "place": "Busan, Haeundae",
+    "id": "p_nj_wall",
+    "pending": true
+  },
+  "p_nj_coffee": {
+    "device": "namjoon",
+    "t": "2026-02-20T02:47",
+    "gen": {
+      "s": "food",
+      "kind": "coffee",
+      "bg": "#2a2c33"
+    },
+    "cap": "",
+    "place": "Station, 4F",
+    "id": "p_nj_coffee",
+    "pending": true
+  },
+  "p_nj_bench": {
+    "device": "namjoon",
+    "t": "2026-03-10T17:55",
+    "gen": {
+      "s": "courtyard",
+      "tone": "gold"
+    },
+    "cap": "",
+    "place": "Outside the station",
+    "id": "p_nj_bench",
+    "pending": true
+  },
+  "p_nj_letter": {
+    "device": "namjoon",
+    "t": "2026-04-06T08:30",
+    "req": "ending:canon",
+    "gen": {
+      "s": "letter",
+      "text": "Namjoon,\n\nYou’re a better detective than I\never was. I know what you chose and\nwhat it cost you, and I’m sorry I\nput you there.\n\nI don’t regret what I did. I can’t\nstand beside you and pretend to\nbelieve in the thing that failed him.\nSo I’m going.\n\nNobody gave Sehyun justice. Not the\nschool, not the law, not me in time.\nI gave him the only kind I had left.\n\nForgive yourself before you forgive me.\n\n— Seokjin"
+    },
+    "cap": "left on his desk, under the badge",
+    "place": "Station, 4F",
+    "alt": "A handwritten letter from Seokjin to Namjoon, saying he is leaving and does not regret what he did.",
+    "id": "p_nj_letter"
+  },
+  "p_nj_badge": {
+    "device": "namjoon",
+    "t": "2026-04-06T08:28",
+    "req": "ending:canon",
+    "gen": {
+      "s": "paper",
+      "title": "LETTER OF RESIGNATION",
+      "text": "I resign my position effective immediately, for personal reasons, and to pursue other opportunities.\n\nKim Seokjin\nBadge 4417",
+      "stamp": "RECEIVED"
+    },
+    "cap": "his desk",
+    "place": "Station, 4F",
+    "id": "p_nj_badge"
+  },
+  "p_nj_plaque": {
+    "device": "namjoon",
+    "t": "2026-09-14T16:00",
+    "req": "ending:canon",
+    "gen": {
+      "s": "plaque",
+      "name": "KIM SEHYUN",
+      "dates": "2007 – 2025",
+      "text": "“Perseverance is the bridge between who we are and who we hope to be.”",
+      "flowers": true
+    },
+    "cap": "six months on. there are always flowers",
+    "place": "Hanseong Academy · Main hall",
+    "id": "p_nj_plaque",
+    "pending": true
+  },
+  "p_cctv1": {
+    "device": "evidence",
+    "t": "2025-02-15T22:52",
+    "gen": {
+      "s": "cctv",
+      "ts": "2025-02-15 22:52:31",
+      "figs": 1,
+      "label": "SUBJECT 1 · alone"
+    },
+    "cap": "cam 04 · 22:52",
+    "alt": "CCTV still, 22:52: a single figure entering the Main Building.",
+    "id": "p_cctv1",
+    "pending": true
+  },
+  "p_cctv2": {
+    "device": "evidence",
+    "t": "2025-02-15T22:57",
+    "gen": {
+      "s": "cctv",
+      "ts": "2025-02-15 22:57:14",
+      "figs": 3,
+      "boxes": [
+        "K.M.?",
+        "P.J.?",
+        "L.J.?"
+      ],
+      "label": "ENHANCED · probable IDs"
+    },
+    "cap": "cam 04 · 22:57 (enhanced)",
+    "alt": "CCTV still, 22:57: three figures entering, boxed and labelled with probable initials.",
+    "id": "p_cctv2",
+    "pending": true
+  },
+  "p_cctv3": {
+    "device": "evidence",
+    "t": "2025-02-15T23:15",
+    "gen": {
+      "s": "cctv",
+      "ts": "2025-02-15 23:15:48",
+      "figs": 3,
+      "label": "EXIT · three subjects"
+    },
+    "cap": "cam 04 · 23:15",
+    "alt": "CCTV still, 23:15: three figures leaving.",
+    "id": "p_cctv3",
+    "pending": true
+  },
+  "p_news_courtyard": {
+    "device": "world",
+    "t": "2026-02-11T11:00",
+    "gen": {
+      "s": "courtyard",
+      "tone": "grey",
+      "tape": true,
+      "marker": ""
+    },
+    "cap": "Hanseong Academy, Wednesday",
+    "alt": "News photo: the school courtyard behind police tape.",
+    "id": "p_news_courtyard",
+    "pending": true
+  },
+  "p_news_mayor": {
+    "device": "world",
+    "t": "2026-03-18T10:00",
+    "gen": {
+      "s": "people",
+      "n": 1,
+      "tone": "grey",
+      "place": "night"
+    },
+    "cap": "The mayor at City Hall",
+    "alt": "A man at a podium, photographed from a distance.",
+    "id": "p_news_mayor",
+    "pending": true
+  },
+  "p_news_roof": {
+    "device": "world",
+    "t": "2026-03-16T09:00",
+    "gen": {
+      "s": "cctv",
+      "ts": "2025-02-15 23:04:09",
+      "cam": "CAM R2  ROOF (BACKUP SRV)",
+      "figs": 4,
+      "label": "released by the school board"
+    },
+    "cap": "A still from the roof camera footage, released Monday",
+    "alt": "Grainy roof-camera still: four figures near a wall at night.",
+    "id": "p_news_roof",
+    "pending": true
+  },
+  "p_real_jimin": {
+    "device": "world",
+    "t": "2025-09-05T00:00",
+    "src": "media/jimin.webp",
+    "alt": "Jimin laughing, with a pen in his hand and a black cap turned backwards.",
+    "id": "p_real_jimin"
+  },
+  "p_real_jimin-busan": {
+    "device": "world",
+    "t": "2026-02-02T00:00",
+    "src": "media/jimin-busan.webp",
+    "alt": "Jimin looks toward the camera in a sleeveless basketball jersey.",
+    "id": "p_real_jimin-busan"
+  },
+  "p_real_taehyung": {
+    "device": "world",
+    "t": "2025-10-08T00:00",
+    "src": "media/taehyung.webp",
+    "alt": "Taehyung holding the rims of his round glasses with both hands.",
+    "id": "p_real_taehyung"
+  },
+  "p_real_hoseok": {
+    "device": "world",
+    "t": "2026-01-13T00:00",
+    "src": "media/hoseok.webp",
+    "alt": "Hoseok in a dark jersey and cap, holding a V beside his eye.",
+    "id": "p_real_hoseok"
+  },
+  "p_real_jungkook": {
+    "device": "world",
+    "t": "2025-09-05T00:00",
+    "src": "media/jungkook.webp",
+    "alt": "Jungkook smiling over a table in a black jersey.",
+    "id": "p_real_jungkook"
+  },
+  "p_real_gimbap": {
+    "device": "world",
+    "t": "2024-10-08T00:00",
+    "src": "media/gimbap.webp",
+    "alt": "Sliced rolls of gimbap on a plate with soup on the side.",
+    "id": "p_real_gimbap"
+  },
+  "p_real_hotteok": {
+    "device": "world",
+    "t": "2025-01-16T00:00",
+    "src": "media/hotteok.webp",
+    "alt": "A stack of golden hotteok, their browned sides facing the camera.",
+    "id": "p_real_hotteok"
+  },
+  "p_real_ricecakes": {
+    "device": "world",
+    "t": "2026-01-07T00:00",
+    "src": "media/ricecakes.webp",
+    "alt": "A close view of rice cakes in a pan of red sauce.",
+    "id": "p_real_ricecakes"
+  },
+  "p_real_lunch": {
+    "device": "world",
+    "t": "2026-02-04T00:00",
+    "src": "media/lunch.webp",
+    "alt": "Rice, seaweed soup and small side dishes in a divided metal lunch tray.",
+    "id": "p_real_lunch"
+  },
+  "p_real_milk": {
+    "device": "world",
+    "t": "2026-01-12T00:00",
+    "src": "media/milk.webp",
+    "alt": "A squat bottle of banana milk on a wooden tabletop.",
+    "id": "p_real_milk"
+  },
+  "p_real_ice": {
+    "device": "world",
+    "t": "2026-06-24T00:00",
+    "src": "media/ice.webp",
+    "alt": "Red beans piled on a small mound of finely shaved ice.",
+    "id": "p_real_ice"
+  },
+  "p_real_coffee": {
+    "device": "world",
+    "t": "2026-01-14T00:00",
+    "src": "media/coffee.webp",
+    "alt": "Iced coffee in a clear glass.",
+    "id": "p_real_coffee"
+  },
+  "p_real_violin": {
+    "device": "world",
+    "t": "2024-12-05T00:00",
+    "src": "media/violin.webp",
+    "alt": "The strings cross the bridge of a wooden violin.",
+    "id": "p_real_violin"
+  },
+  "p_real_rosin": {
+    "device": "world",
+    "t": "2026-01-21T00:00",
+    "src": "media/rosin.webp",
+    "alt": "An amber block of rosin on a wooden table.",
+    "id": "p_real_rosin"
+  },
+  "p_real_books": {
+    "device": "world",
+    "t": "2025-01-17T00:00",
+    "src": "media/books.webp",
+    "alt": "Two shelves packed tight with Korean schoolbooks.",
+    "id": "p_real_books"
+  },
+  "p_real_shelves": {
+    "device": "world",
+    "t": "2024-10-11T00:00",
+    "src": "media/shelves.webp",
+    "alt": "A row of dark book spines standing shoulder to shoulder.",
+    "id": "p_real_shelves"
+  },
+  "p_real_basket": {
+    "device": "world",
+    "t": "2026-01-09T00:00",
+    "src": "media/basket.webp",
+    "alt": "A basketball hoop and net caught in a hard light against the dark.",
+    "id": "p_real_basket"
+  },
+  "p_real_film": {
+    "device": "world",
+    "t": "2025-01-02T00:00",
+    "src": "media/film.webp",
+    "alt": "A strip of brown film extending from a yellow 35 mm canister.",
+    "id": "p_real_film"
+  },
+  "p_real_train": {
+    "device": "world",
+    "t": "2026-01-11T00:00",
+    "src": "media/train.webp",
+    "alt": "A Line 2 train approaches along the tracks at Guro Digital Complex.",
+    "id": "p_real_train"
+  },
+  "p_real_river": {
+    "device": "world",
+    "t": "2024-12-08T00:00",
+    "src": "media/river.webp",
+    "alt": "Seoul buildings and clouds reflected in the Han River.",
+    "id": "p_real_river"
+  },
+  "p_real_stream": {
+    "device": "world",
+    "t": "2025-10-18T00:00",
+    "src": "media/stream.webp",
+    "alt": "A path beside Cheonggyecheon with trees between the water and the towers.",
+    "id": "p_real_stream"
+  },
+  "p_real_beach": {
+    "device": "world",
+    "t": "2026-07-20T00:00",
+    "src": "media/beach.webp",
+    "alt": "People scattered across pale sand at Hamdeok Beach.",
+    "id": "p_real_beach"
+  },
+  "p_real_snow": {
+    "device": "world",
+    "t": "2026-01-20T00:00",
+    "src": "media/snow.webp",
+    "alt": "Snow on a winter day in Seoul.",
+    "id": "p_real_snow"
+  },
+  "p_real_flowers": {
+    "device": "world",
+    "t": "2026-02-11T00:00",
+    "src": "media/flowers.webp",
+    "alt": "A small cluster of white chrysanthemums against dark earth.",
+    "id": "p_real_flowers"
+  },
+  "p_fund_wide": {
+    "id": "p_fund_wide",
+    "device": "world",
+    "t": "2025-12-12T18:42",
+    "gen": {
+      "s": "fundraiser",
+      "view": "wide"
+    },
+    "cap": "Families arrive for the winter fundraiser outside the west gym, Friday 12 December.",
+    "alt": "Evening outside the west gym: string lights, a school bus with paper antlers tied to its mirror, a black car parked beside it, and a railing in the foreground with a grey knitted mitten on one post, bottom left. A banner over the doors reads 12.12.",
+    "pending": true
+  },
+  "p_fund_crop": {
+    "id": "p_fund_crop",
+    "device": "world",
+    "t": "2026-02-12T11:10",
+    "gen": {
+      "s": "fundraiser",
+      "view": "crop"
+    },
+    "alt": "A dark, grainy crop of a night photo: a black car next to the front of a bus. Paper antlers stick out from the bus mirror at the top edge. In the bottom-left corner, a small grey shape sits on a railing post.",
+    "pending": true
+  },
+  "p_fund_mitten": {
+    "id": "p_fund_mitten",
+    "device": "world",
+    "t": "2025-12-13T10:02",
+    "gen": {
+      "s": "fundraiser",
+      "view": "mitten",
+      "circle": true
+    },
+    "alt": "A close crop of the Courier’s fundraiser photo: a railing post with a grey knitted mitten on it, cat ears on the cuff, circled in red.",
+    "pending": true
+  },
+  "p_po_grit": {
+    "id": "p_po_grit",
+    "device": "world",
+    "t": "2026-01-20T08:10",
+    "pending": true,
+    "alt": "The path beside Hall A, cleared, with snow banked on both sides."
+  },
+  "p_po_wrapped": {
+    "id": "p_po_wrapped",
+    "device": "world",
+    "t": "2024-10-08T07:01",
+    "pending": true,
+    "alt": "Gimbap rolls on a chopping board, the two end pieces set aside."
+  },
+  "p_po_dinner": {
+    "id": "p_po_dinner",
+    "device": "world",
+    "t": "2026-02-06T18:11",
+    "pending": true,
+    "alt": "A box of home-made food open on a desk in a residence room."
+  },
+  "p_po_violin": {
+    "id": "p_po_violin",
+    "device": "world",
+    "t": "2024-12-05T17:20",
+    "pending": true,
+    "alt": "A boy in the corner of the orchestra room with a textbook open on his knees."
+  },
+  "p_po_assembly": {
+    "id": "p_po_assembly",
+    "device": "world",
+    "t": "2026-03-23T12:38",
+    "pending": true,
+    "alt": "The school hall from the back rows during an assembly."
+  },
+  "p_po_halla": {
+    "id": "p_po_halla",
+    "device": "world",
+    "t": "2026-02-11T13:08",
+    "pending": true,
+    "alt": "The doors of Hall A propped open, a member of staff waiting inside."
+  },
+  "p_po_plaque": {
+    "id": "p_po_plaque",
+    "device": "world",
+    "t": "2026-09-14T10:16",
+    "pending": true,
+    "alt": "A memorial plaque on a corridor wall, a jar of loose flowers on the floor beneath it."
+  },
+  "p_fund_stall": {
+    "id": "p_fund_stall",
+    "device": "world",
+    "t": "2025-12-12T19:10",
+    "pending": true,
+    "alt": "The hotteok stall at the fundraiser, a queue down the gym steps."
+  },
+  "p6_u1": {
+    "id": "p6_u1",
+    "device": "world",
+    "t": "2024-09-03T20:10",
+    "gen": {
+      "s": "text",
+      "text": "SPOTTED\n\nfirst years walking into the senior lounge like they own it.\n\nthey do not own it.",
+      "bg": "#1b1b1f",
+      "size": 18,
+      "h": 300
+    },
+    "alt": "SPOTTED first years walking into the senior lounge like they own it. they do not own it."
+  },
+  "p6_u2": {
+    "id": "p6_u2",
+    "device": "world",
+    "t": "2024-11-21T22:05",
+    "gen": {
+      "s": "text",
+      "text": "CONFESSION #12\n\n“i’ve used the same library seat for three years and someone took it today. i’m not ok.”",
+      "bg": "#2b1d3a",
+      "size": 18,
+      "h": 300
+    },
+    "alt": "CONFESSION #12 “i’ve used the same library seat for three years and someone took it today. i’m not ok.”"
+  },
+  "p6_u3": {
+    "id": "p6_u3",
+    "device": "world",
+    "t": "2025-01-20T21:00",
+    "gen": {
+      "s": "text",
+      "text": "SPOTTED\n\nthe basketball team warming up to a 2010 playlist.\n\nrespect.",
+      "bg": "#132a1e",
+      "size": 18,
+      "h": 300
+    },
+    "alt": "SPOTTED the basketball team warming up to a 2010 playlist. respect."
+  },
+  "p6_u4": {
+    "id": "p6_u4",
+    "device": "world",
+    "t": "2025-09-04T20:30",
+    "gen": {
+      "s": "text",
+      "text": "WELCOME BACK\n\nnew year.\nsame vending machine.\nsame tie on mr lee.",
+      "bg": "#1a2333",
+      "size": 18,
+      "h": 300
+    },
+    "alt": "WELCOME BACK new year. same vending machine. same tie on mr lee."
+  },
+  "p6_u5": {
+    "id": "p6_u5",
+    "device": "world",
+    "t": "2025-10-13T19:00",
+    "gen": {
+      "s": "text",
+      "text": "HAPPY BIRTHDAY TO OUR PRESIDENT 🎂\n\n17 and still not doing his own homework.",
+      "bg": "#3a1d2b",
+      "size": 18,
+      "h": 300
+    },
+    "alt": "HAPPY BIRTHDAY TO OUR PRESIDENT 🎂 17 and still not doing his own homework."
+  },
+  "p6_u6": {
+    "id": "p6_u6",
+    "device": "world",
+    "t": "2025-12-12T22:15",
+    "gen": {
+      "s": "text",
+      "text": "FUNDRAISER RECAP\n\nraffle: 40 minutes over\ncarols: one key change too many\nbus: dressed as a reindeer",
+      "bg": "#3b1414",
+      "size": 18,
+      "h": 300
+    },
+    "alt": "FUNDRAISER RECAP raffle: 40 minutes over carols: one key change too many bus: dressed as a reindeer"
+  },
+  "p6_u7": {
+    "id": "p6_u7",
+    "device": "world",
+    "t": "2026-01-09T21:45",
+    "gen": {
+      "s": "text",
+      "text": "CONFESSION #31\n\n“i’ve been pretending to understand calculus since september.”",
+      "bg": "#1f1f2e",
+      "size": 18,
+      "h": 300
+    },
+    "alt": "CONFESSION #31 “i’ve been pretending to understand calculus since september.”"
+  },
+  "p6_u8": {
+    "id": "p6_u8",
+    "device": "world",
+    "t": "2026-02-06T21:00",
+    "gen": {
+      "s": "text",
+      "text": "SPOTTED\n\ndance club running the same eight counts for two hours.",
+      "bg": "#2a2340",
+      "size": 18,
+      "h": 300
+    },
+    "alt": "SPOTTED dance club running the same eight counts for two hours."
+  },
+  "p6_cl1": {
+    "id": "p6_cl1",
+    "device": "world",
+    "t": "2025-09-08T12:00",
+    "gen": {
+      "s": "text",
+      "text": "CLUB FAIR\n\nFriday 12 September\nMain hall · lunch\n\nsign up for everything",
+      "bg": "#0e3b5c",
+      "size": 18,
+      "h": 300
+    },
+    "alt": "CLUB FAIR Friday 12 September Main hall · lunch sign up for everything"
+  },
+  "p6_cl2": {
+    "id": "p6_cl2",
+    "device": "world",
+    "t": "2025-11-28T16:10",
+    "gen": {
+      "s": "text",
+      "text": "WINTER FUNDRAISER\n\nFriday 12 December\n17:00 · gym\n\nraffle · carols · bake sale",
+      "bg": "#5c0e1b",
+      "size": 18,
+      "h": 300
+    },
+    "alt": "WINTER FUNDRAISER Friday 12 December 17:00 · gym raffle · carols · bake sale"
+  },
+  "p6_bb1": {
+    "id": "p6_bb1",
+    "device": "world",
+    "t": "2025-11-21T20:40",
+    "gen": {
+      "s": "text",
+      "text": "FINAL\n\nHANSEONG 62\nSEONGHWA 58",
+      "bg": "#1c3d1c",
+      "size": 18,
+      "h": 300
+    },
+    "alt": "FINAL HANSEONG 62 SEONGHWA 58"
+  },
+  "p6_bb2": {
+    "id": "p6_bb2",
+    "device": "world",
+    "t": "2026-01-30T19:20",
+    "gen": {
+      "s": "text",
+      "text": "FINAL\n\nHANSEONG 54\nDAEWON 56",
+      "bg": "#2a2a2a",
+      "size": 18,
+      "h": 300
+    },
+    "alt": "FINAL HANSEONG 54 DAEWON 56"
+  },
+  "p6_lb1": {
+    "id": "p6_lb1",
+    "device": "world",
+    "t": "2025-10-01T09:10",
+    "gen": {
+      "s": "text",
+      "text": "OCTOBER READING CHALLENGE\n\nread 3 books\nwin a bookmark\n\nask at the desk",
+      "bg": "#3d2b14",
+      "size": 18,
+      "h": 300
+    },
+    "alt": "OCTOBER READING CHALLENGE read 3 books win a bookmark ask at the desk"
+  },
+  "p6_hs_showcase": {
+    "id": "p6_hs_showcase",
+    "device": "world",
+    "t": "2025-12-05T21:30",
+    "pending": true,
+    "alt": "The dance club on stage at the winter showcase, mid-pose under coloured stage lights."
+  },
+  "p6_hs_tteok": {
+    "id": "p6_hs_tteok",
+    "device": "world",
+    "t": "2026-01-24T13:30",
+    "pending": true,
+    "alt": "Four paper cups of tteokbokki on a small counter, hands reaching in with toothpicks."
+  },
+  "p6_jh_lens": {
+    "id": "p6_jh_lens",
+    "device": "world",
+    "t": "2025-10-20T17:00",
+    "pending": true,
+    "alt": "A camera with a new lens on a desk by a window, late-afternoon light."
+  },
+  "p6_jh_window": {
+    "id": "p6_jh_window",
+    "device": "world",
+    "t": "2026-01-16T17:00",
+    "pending": true,
+    "alt": "Golden light through a school corridor window on an upper floor, city rooftops outside."
+  },
+  "p6_mg_win": {
+    "id": "p6_mg_win",
+    "device": "world",
+    "t": "2025-11-21T20:10",
+    "pending": true,
+    "alt": "A school basketball team celebrating on the court after a win, arms in the air."
+  },
+  "p6_sy_fund": {
+    "id": "p6_sy_fund",
+    "device": "world",
+    "t": "2025-12-12T20:30",
+    "pending": true,
+    "alt": "Students in Santa hats behind a raffle table in a school gym, tired but smiling."
+  },
+  "p6_sol_roll": {
+    "id": "p6_sol_roll",
+    "device": "world",
+    "t": "2025-09-20T16:00",
+    "pending": true,
+    "alt": "A film contact sheet on a light table: rows of small black-and-white frames."
+  },
+  "p6_yn_show": {
+    "id": "p6_yn_show",
+    "device": "world",
+    "t": "2025-12-05T21:40",
+    "pending": true,
+    "alt": "Dancers taking a bow on a school stage, blurred by motion."
+  },
+  "p6_nr_concert": {
+    "id": "p6_nr_concert",
+    "device": "world",
+    "t": "2025-12-06T18:30",
+    "pending": true,
+    "alt": "A school orchestra on stage during a winter concert, violins raised."
+  },
+  "p6_mh_bus": {
+    "id": "p6_mh_bus",
+    "device": "world",
+    "t": "2024-12-20T18:00",
+    "pending": true,
+    "alt": "A pencil sketch in a notebook of a boy asleep against a bus window, wearing a knitted hat."
+  },
+  "p6_mh_frogs": {
+    "id": "p6_mh_frogs",
+    "device": "world",
+    "t": "2026-01-14T20:00",
+    "pending": true,
+    "alt": "A pencil drawing of five cartoon frogs in matching club t-shirts, one frowning."
+  },
+  "p6_dh_robot": {
+    "id": "p6_dh_robot",
+    "device": "world",
+    "t": "2024-11-30T15:00",
+    "pending": true,
+    "alt": "A small school-built robot on a competition table, team badges beside it."
+  },
+  "p6_bora_hotteok": {
+    "id": "p6_bora_hotteok",
+    "device": "world",
+    "t": "2024-11-15T15:00",
+    "pending": true,
+    "alt": "Hotteok sizzling on a flat griddle at a small street-food counter."
+  },
+  "p6_ej_bake": {
+    "id": "p6_ej_bake",
+    "device": "world",
+    "t": "2025-12-12T17:20",
+    "pending": true,
+    "alt": "A folding table covered with homemade cookies and cakes in a school gym, hand-written price cards."
+  }
+}

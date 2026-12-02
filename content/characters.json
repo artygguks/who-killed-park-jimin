@@ -1,0 +1,279 @@
+{
+  "jimin": {
+    "name": "Park Jimin",
+    "full": "Park Jimin",
+    "age": "17",
+    "role": "Senior · student council president",
+    "color": "#d79b63",
+    "known": "introDone",
+    "bio": "Son of Seoul’s mayor, Park Geunhee. Charismatic, admired, the centre of every room.",
+    "id": "jimin",
+    "avatar": "media/avatar-jimin.webp"
+  },
+  "hoseok": {
+    "name": "Jung Hoseok",
+    "full": "Jung Hoseok",
+    "age": "17",
+    "role": "Senior · Jimin’s best friend",
+    "color": "#f2b84b",
+    "known": "in:jimin",
+    "id": "hoseok",
+    "avatar": "media/avatar-hoseok.webp"
+  },
+  "taehyung": {
+    "name": "Kim Taehyung",
+    "full": "Kim Taehyung",
+    "age": "17",
+    "role": "Senior · former friend of Jimin",
+    "color": "#6f8f7a",
+    "known": "in:jimin",
+    "id": "taehyung",
+    "avatar": "media/avatar-taehyung.webp"
+  },
+  "jungkook": {
+    "name": "Jeon Jungkook",
+    "full": "Jeon Jungkook",
+    "age": "16",
+    "role": "Junior · scholarship student",
+    "color": "#5f7fb8",
+    "known": "phase:2",
+    "id": "jungkook",
+    "avatar": "media/avatar-jungkook.webp"
+  },
+  "yoongi": {
+    "name": "Min Yoongi",
+    "full": "Min Yoongi",
+    "age": "19",
+    "role": "Former student (class of 2025)",
+    "color": "#8a8f98",
+    "known": "in:jimin",
+    "id": "yoongi",
+    "avatar": "media/avatar-yoongi.webp"
+  },
+  "sehyun": {
+    "name": "Kim Sehyun",
+    "full": "Kim Sehyun",
+    "age": "17 (d. 2025)",
+    "role": "Scholarship student · died 15 Feb 2025",
+    "color": "#7d9cc4",
+    "known": "phase:3|search:sehyun|read:c_jt",
+    "id": "sehyun"
+  },
+  "seokjin": {
+    "name": "Kim Seokjin",
+    "full": "Det. Kim Seokjin",
+    "age": "35",
+    "role": "Lead investigator · 15 years on the force",
+    "color": "#3d5a80",
+    "known": "introDone",
+    "bio": "Lead detective on Case 2026-HS-0211. Calm, exacting, fifteen years in.",
+    "id": "seokjin",
+    "avatar": "media/avatar-seokjin.webp"
+  },
+  "namjoon": {
+    "name": "Kim Namjoon",
+    "full": "Det. Kim Namjoon",
+    "age": "32",
+    "role": "Investigator · Seokjin’s partner of three years",
+    "color": "#4c7a6a",
+    "known": "introDone",
+    "bio": "Detective, Seokjin’s partner for three years. Methodical. Asks the questions nobody else wants asked.",
+    "id": "namjoon",
+    "avatar": "media/avatar-namjoon.webp"
+  },
+  "kang": {
+    "name": "Kang Minho",
+    "full": "Principal Kang Minho",
+    "age": "58",
+    "role": "Principal, Hanseong Academy",
+    "color": "#7a6a55",
+    "known": "in:jimin",
+    "id": "kang"
+  },
+  "mayor": {
+    "name": "Park Geunhee",
+    "full": "Mayor Park Geunhee",
+    "role": "Mayor of Seoul · Jimin’s father",
+    "color": "#555d6a",
+    "id": "mayor"
+  },
+  "jmom": {
+    "name": "Lee Seoyeon",
+    "full": "Lee Seoyeon",
+    "role": "Jimin’s mother",
+    "color": "#b07a8a",
+    "id": "jmom"
+  },
+  "jihyun": {
+    "name": "Park Jihyun",
+    "full": "Park Jihyun",
+    "age": "13",
+    "role": "Jimin’s younger brother",
+    "color": "#78b0d8",
+    "emoji": "🐥",
+    "id": "jihyun"
+  },
+  "mingyu": {
+    "name": "Kim Mingyu",
+    "full": "Kim Mingyu",
+    "age": "17",
+    "role": "Senior · basketball · Jimin’s circle",
+    "color": "#a35d4a",
+    "known": "read:c_center",
+    "id": "mingyu"
+  },
+  "jaehyun": {
+    "name": "Lee Jaehyun",
+    "full": "Lee Jaehyun",
+    "age": "17",
+    "role": "Senior · Jimin’s circle",
+    "color": "#9a6fb0",
+    "known": "read:c_center",
+    "id": "jaehyun"
+  },
+  "seoyoung": {
+    "name": "Han Seoyoung",
+    "full": "Han Seoyoung",
+    "age": "17",
+    "role": "Senior · council secretary",
+    "color": "#c98aa3",
+    "id": "seoyoung"
+  },
+  "minho_r": {
+    "name": "Lee Minho",
+    "full": "Lee Minho",
+    "age": "18",
+    "role": "Senior · scholarship student · Sehyun’s roommate",
+    "color": "#8c9a6a",
+    "known": "in:sehyun",
+    "id": "minho_r"
+  },
+  "dahye": {
+    "name": "Yoon Dahye",
+    "full": "Yoon Dahye",
+    "age": "17",
+    "role": "Scholarship student · Sehyun’s friend",
+    "color": "#c7896b",
+    "known": "in:sehyun",
+    "id": "dahye"
+  },
+  "mira": {
+    "name": "Kim Mira",
+    "full": "Kim Mira",
+    "role": "Mother",
+    "color": "#a0848a",
+    "id": "mira"
+  },
+  "chief": {
+    "name": "Oh Taesik",
+    "full": "Chief Supt. Oh Taesik",
+    "role": "Seokjin and Namjoon’s supervisor",
+    "color": "#4a4f58",
+    "id": "chief"
+  },
+  "detpark": {
+    "name": "Park Insoo",
+    "full": "Det. Park Insoo (ret.)",
+    "role": "Closed the 2025 inquiry",
+    "color": "#6b6f78",
+    "id": "detpark"
+  },
+  "guard": {
+    "name": "Choi Byungho",
+    "full": "Choi Byungho",
+    "role": "Night security, Hanseong Academy",
+    "color": "#6a7a60",
+    "id": "guard"
+  },
+  "librarian": {
+    "name": "Seo Yuri",
+    "full": "Seo Yuri",
+    "role": "Librarian, Hanseong Academy",
+    "color": "#8b7aa8",
+    "id": "librarian"
+  },
+  "counselor": {
+    "name": "Ahn Jiwon",
+    "full": "Ahn Jiwon",
+    "role": "School counsellor",
+    "color": "#7aa0a8",
+    "id": "counselor"
+  },
+  "hmom": {
+    "name": "Mom",
+    "full": "Hoseok’s mother",
+    "color": "#b58a6a",
+    "id": "hmom"
+  },
+  "tmom": {
+    "name": "Mom",
+    "full": "Taehyung’s mother",
+    "color": "#8aa08a",
+    "id": "tmom"
+  },
+  "jiwoo": {
+    "name": "Namjoon’s wife",
+    "full": "Kang Jiwoo",
+    "role": "Namjoon’s wife",
+    "color": "#c4a07a",
+    "id": "jiwoo"
+  },
+  "lab": {
+    "name": "Evidence Lab",
+    "full": "Evidence Lab",
+    "color": "#2d3340",
+    "id": "lab"
+  },
+  "school": {
+    "name": "Hanseong Academy",
+    "full": "Hanseong Academy",
+    "color": "#13284a",
+    "id": "school"
+  },
+  "unknown": {
+    "name": "Unknown",
+    "color": "#8e8e93",
+    "id": "unknown"
+  },
+  "sfx": {
+    "name": "Sound",
+    "color": "#444",
+    "id": "sfx"
+  },
+  "nari": {
+    "name": "Oh Nari",
+    "role": "Orchestra · second violin",
+    "color": "#865963",
+    "id": "nari"
+  },
+  "yuna": {
+    "name": "Baek Yuna",
+    "role": "Dance club · rehearsal lead",
+    "color": "#ab7049",
+    "id": "yuna"
+  },
+  "eunji": {
+    "name": "Im Eunji",
+    "role": "Parent association · transport rota",
+    "color": "#538779",
+    "id": "eunji"
+  },
+  "sol": {
+    "name": "Han Sol",
+    "role": "Student photographer",
+    "color": "#557c91",
+    "id": "sol"
+  },
+  "reporter": {
+    "name": "Moon Iseul",
+    "role": "Education reporter · The Seoul Courier",
+    "color": "#44546a",
+    "id": "reporter"
+  },
+  "bora": {
+    "name": "Yun Bora",
+    "role": "Lunch counter opposite the west gate",
+    "color": "#ae6e42",
+    "id": "bora"
+  }
+}

@@ -1,0 +1,751 @@
+{
+  "jimin": {
+    "owner": "jimin",
+    "label": "Park Jimin’s iPhone",
+    "short": "Jimin",
+    "order": 1,
+    "model": "iPhone 17 Pro",
+    "os": "27.1",
+    "capacity": "512 GB",
+    "free": "188.4 GB",
+    "used": "323.6 GB used",
+    "source": "Forensic image · Evidence Lab",
+    "sub": "Found on the body · 11 Feb 2026",
+    "passcode": "120214",
+    "passHint": "His mother: “his brother’s birthday — year, month, day.”",
+    "theme": "dark",
+    "battery": 23,
+    "now": "2026-02-11T14:14",
+    "socialNow": "2026-02-10T21:06",
+    "mailAccount": "jimin.park@hanseong.ac.kr",
+    "wallpaper": {
+      "photo": "p_wall_jeju",
+      "label": "Jeju, August 2023",
+      "css": "linear-gradient(165deg,#2c4a6b 0%,#183049 55%,#0d1b2b 100%)"
+    },
+    "apps": [
+      "messages",
+      "phone",
+      "photos",
+      "notes",
+      "mail",
+      "safari",
+      "calendar",
+      "voicememos",
+      "glimpse",
+      "chirp",
+      "settings"
+    ],
+    "home": [
+      [
+        {
+          "widget": "cal"
+        },
+        {
+          "widget": "photo",
+          "id": "p_jeju_sunset",
+          "label": "Memories · Jeju"
+        },
+        "messages",
+        "photos",
+        "notes",
+        "calendar",
+        "mail",
+        "safari",
+        "glimpse",
+        "chirp",
+        "voicememos",
+        "settings"
+      ]
+    ],
+    "dock": [
+      "phone",
+      "messages",
+      "glimpse",
+      "safari"
+    ],
+    "contacts": {
+      "hoseok": "Hoseok 🌞",
+      "taehyung": "Tae",
+      "jihyun": "Jihyunie 🐥",
+      "mayor": "Dad",
+      "jmom": "Mom",
+      "yoongi": "Y.",
+      "mingyu": "Mingyu",
+      "jaehyun": "Jaehyun",
+      "seoyoung": "Seoyoung (council)",
+      "kang": "Principal Kang",
+      "school": "Hanseong Academy"
+    },
+    "hiddenReq": "req:r_photo",
+    "account": "jimin.park@icloud.com",
+    "lock": [
+      {
+        "app": "messages",
+        "title": "Jihyunie 🐥",
+        "x": "hyung r u coming home saturday?? its my birthday in case u forgot 🙄 im gonna be 14, thats basically ur age",
+        "t": "2026-02-10T20:51"
+      },
+      {
+        "app": "glimpse",
+        "title": "Instagram",
+        "x": "lee.jaehyun and 211 others liked your post.",
+        "t": "2026-02-10T21:31"
+      },
+      {
+        "app": "messages",
+        "title": "Hoseok 🌞",
+        "x": "im here where r u",
+        "t": "2026-02-10T21:12"
+      },
+      {
+        "app": "messages",
+        "title": "Hoseok 🌞",
+        "x": "ok im going to sleep. call me tomorrow pls",
+        "t": "2026-02-10T23:30",
+        "count": 2
+      },
+      {
+        "app": "phone",
+        "title": "Dad",
+        "x": "6 missed calls",
+        "t": "2026-02-11T07:40"
+      },
+      {
+        "app": "phone",
+        "title": "Voicemail",
+        "x": "Dad · 1 min 4 sec",
+        "t": "2026-02-11T07:41"
+      },
+      {
+        "app": "messages",
+        "title": "Mom",
+        "x": "Jimin-ah, call your father. Please.",
+        "t": "2026-02-11T06:40"
+      },
+      {
+        "app": "mail",
+        "title": "Hanseong Academy",
+        "x": "Urgent: classes suspended Wednesday 11 February",
+        "t": "2026-02-11T07:30"
+      },
+      {
+        "app": "messages",
+        "title": "Hoseok 🌞",
+        "x": "why are there police cars in the courtyard",
+        "t": "2026-02-11T07:58"
+      },
+      {
+        "app": "messages",
+        "title": "Hoseok 🌞",
+        "x": "jimin please answer",
+        "t": "2026-02-11T08:20",
+        "count": 3
+      },
+      {
+        "app": "news",
+        "title": "The Seoul Courier",
+        "x": "BREAKING: Mayor’s son found dead at Hanseong Academy",
+        "t": "2026-02-11T11:02"
+      }
+    ],
+    "id": "jimin",
+    "recentSearches": [
+      {
+        "t": "2026-02-10T17:52",
+        "q": "hanseong library senior study hours"
+      },
+      {
+        "t": "2026-02-09T23:12",
+        "q": "seoul national university interview day"
+      },
+      {
+        "t": "2026-02-08T20:04",
+        "q": "sorae private room"
+      },
+      {
+        "t": "2026-02-07T17:16",
+        "q": "Park Jimin council speech"
+      },
+      {
+        "t": "2026-01-28T19:23",
+        "q": "reported photo how long until removed"
+      }
+    ]
+  },
+  "hoseok": {
+    "owner": "hoseok",
+    "label": "Jung Hoseok · backup",
+    "short": "Hoseok",
+    "order": 2,
+    "model": "iPhone 16",
+    "os": "27.1",
+    "capacity": "128 GB",
+    "free": "9.8 GB",
+    "source": "Partial iCloud backup · given voluntarily",
+    "sub": "Backup taken 13 Feb 2026, 22:41",
+    "theme": "light",
+    "battery": 81,
+    "now": "2026-02-13T22:41",
+    "wallpaper": {
+      "photo": "p_h_wall",
+      "label": "Han river, autumn",
+      "css": "linear-gradient(165deg,#d7a35b 0%,#a2573a 55%,#4b2730 100%)"
+    },
+    "apps": [
+      "messages",
+      "photos",
+      "notes",
+      "calendar",
+      "settings",
+      "safari",
+      "voicememos"
+    ],
+    "home": [
+      [
+        {
+          "widget": "note",
+          "id": "n_h_memorial"
+        },
+        "messages",
+        "photos",
+        "notes",
+        "calendar",
+        "settings",
+        "safari",
+        "voicememos"
+      ]
+    ],
+    "dock": [
+      "messages",
+      "photos",
+      "notes",
+      "calendar"
+    ],
+    "contacts": {
+      "jimin": "jimin-ah 🐥",
+      "taehyung": "Taehyung",
+      "yoongi": "Min Yoongi",
+      "hmom": "Mom",
+      "mingyu": "Mingyu",
+      "jaehyun": "Jaehyun"
+    },
+    "restricted": {},
+    "backup": "Partial backup · Messages, Photos, Notes, Calendar, Safari history and Voice Memos",
+    "lock": [
+      {
+        "app": "messages",
+        "title": "Min Yoongi",
+        "x": "I’m sure of it, someone killed him.",
+        "t": "2026-02-13T21:58"
+      },
+      {
+        "app": "messages",
+        "title": "Mom",
+        "x": "Come home this weekend. Please. Dad will drive.",
+        "t": "2026-02-13T20:12"
+      }
+    ],
+    "id": "hoseok",
+    "recentSearches": [
+      {
+        "t": "2026-02-13T18:24",
+        "q": "Park Jimin"
+      },
+      {
+        "t": "2026-02-12T08:11",
+        "q": "hanseong counsellors hall a"
+      },
+      {
+        "t": "2026-02-10T20:22",
+        "q": "library closing time hanseong"
+      },
+      {
+        "t": "2026-02-09T19:44",
+        "q": "spring showcase running order"
+      },
+      {
+        "t": "2026-02-07T23:40",
+        "q": "seoul arts university dance audition"
+      }
+    ]
+  },
+  "taehyung": {
+    "owner": "taehyung",
+    "label": "Kim Taehyung’s iPhone",
+    "short": "Taehyung",
+    "order": 3,
+    "model": "iPhone 15",
+    "os": "27.1",
+    "capacity": "256 GB",
+    "free": "61 GB",
+    "source": "Handed over voluntarily",
+    "sub": "Given to police 14 Feb 2026 · no passcode given",
+    "passcode": "250216",
+    "passHint": "“The day I stopped being his friend.”",
+    "theme": "dark",
+    "battery": 54,
+    "now": "2026-02-14T15:20",
+    "wallpaper": {
+      "photo": "p_t_wall",
+      "label": "Film, Hanseong library window",
+      "css": "linear-gradient(165deg,#6f6150 0%,#3f382f 55%,#1f1c19 100%)"
+    },
+    "apps": [
+      "messages",
+      "phone",
+      "photos",
+      "notes",
+      "safari",
+      "voicememos",
+      "glimpse",
+      "settings",
+      "chirp",
+      "calendar"
+    ],
+    "home": [
+      [
+        {
+          "widget": "photo",
+          "id": "p_t_film3",
+          "label": "Film · roll 12"
+        },
+        "messages",
+        "photos",
+        "notes",
+        "voicememos",
+        "safari",
+        "glimpse",
+        "settings",
+        "chirp",
+        "calendar"
+      ]
+    ],
+    "dock": [
+      "phone",
+      "messages",
+      "photos",
+      "glimpse"
+    ],
+    "contacts": {
+      "jimin": "Jimin",
+      "jungkook": "Jungkook",
+      "hoseok": "Hoseok",
+      "tmom": "Mom",
+      "yoongi": "Yoongi",
+      "namjoon": "Det. Kim Namjoon"
+    },
+    "lock": [
+      {
+        "app": "messages",
+        "title": "Jungkook",
+        "x": "are you ok? you weren’t at dinner",
+        "t": "2026-02-13T19:44"
+      },
+      {
+        "app": "messages",
+        "title": "Mom",
+        "x": "The detective said you were very helpful. Call me tonight.",
+        "t": "2026-02-14T09:02"
+      }
+    ],
+    "id": "taehyung",
+    "recentSearches": [
+      {
+        "t": "2026-02-13T23:38",
+        "q": "giving a statement to police under 18"
+      },
+      {
+        "t": "2026-02-11T13:15",
+        "q": "hanseong statement"
+      },
+      {
+        "t": "2026-02-10T15:14",
+        "q": "film night windows hanseong"
+      },
+      {
+        "t": "2026-02-05T16:22",
+        "q": "report an image of a student"
+      },
+      {
+        "t": "2025-02-18T02:10",
+        "q": "how to report bullying anonymously"
+      }
+    ]
+  },
+  "sehyun": {
+    "owner": "sehyun",
+    "label": "Kim Sehyun · archived iPhone",
+    "short": "Sehyun",
+    "order": 4,
+    "model": "iPhone 11",
+    "os": "18.3",
+    "capacity": "64 GB",
+    "free": "3.1 GB",
+    "source": "Archived image · 2025 inquiry KSH-2025-0215",
+    "sub": "Imaged 16 Feb 2025 · released to this case by Det. Kim Seokjin",
+    "theme": "light",
+    "battery": 9,
+    "now": "2025-02-16T09:00",
+    "socialNow": "2025-02-15T22:40",
+    "signal": "none",
+    "carrier": "No Service",
+    "wallpaper": {
+      "photo": "p_s_wall",
+      "label": "Robotics club, first prototype",
+      "css": "linear-gradient(165deg,#9fb6cf 0%,#5d7896 55%,#2e3f55 100%)"
+    },
+    "apps": [
+      "messages",
+      "phone",
+      "photos",
+      "notes",
+      "mail",
+      "calendar",
+      "voicememos",
+      "glimpse",
+      "settings",
+      "safari"
+    ],
+    "home": [
+      [
+        {
+          "widget": "note",
+          "id": "n_s_goals"
+        },
+        "messages",
+        "phone",
+        "photos",
+        "notes",
+        "mail",
+        "calendar",
+        "voicememos",
+        "glimpse",
+        "settings",
+        "safari"
+      ]
+    ],
+    "dock": [
+      "phone",
+      "messages",
+      "notes",
+      "photos"
+    ],
+    "contacts": {
+      "mira": "Mom",
+      "minho_r": "Minho (roommate)",
+      "dahye": "Dahye",
+      "seokjin": "Hyung",
+      "school": "Hanseong Academy",
+      "unknown": "Unknown"
+    },
+    "backup": "Partial image. Family-restricted contacts withheld by archive policy.",
+    "aboutNote": "Family-restricted records were withheld when this image was archived. Ask an investigator if you need them released.",
+    "lock": [
+      {
+        "app": "phone",
+        "title": "Restricted contact",
+        "x": "3 missed calls",
+        "t": "2025-02-16T06:52"
+      },
+      {
+        "app": "messages",
+        "title": "Mom",
+        "x": "Sehyun-ah, did you eat dinner? Mom is on the late shift, call tomorrow ❤️",
+        "t": "2025-02-15T20:10"
+      },
+      {
+        "app": "messages",
+        "title": "Dahye",
+        "x": "please just text me back. even one word",
+        "t": "2025-02-15T22:31"
+      },
+      {
+        "app": "calendar",
+        "title": "Calendar",
+        "x": "hyung visit? (if his case ends)",
+        "t": "2025-02-15T09:00"
+      }
+    ],
+    "id": "sehyun",
+    "recentSearches": [
+      {
+        "t": "2025-02-14T16:01",
+        "q": "transfer request mid year"
+      },
+      {
+        "t": "2025-02-03T22:40",
+        "q": "hanseong counselling hours"
+      },
+      {
+        "t": "2025-01-18T23:11",
+        "q": "regional olympiad results"
+      },
+      {
+        "t": "2024-12-08T10:07",
+        "q": "robotics regional engineering prize"
+      }
+    ]
+  },
+  "seokjin_work": {
+    "owner": "seokjin",
+    "label": "Det. Kim Seokjin’s iPhone",
+    "short": "Seokjin",
+    "order": 0,
+    "live": true,
+    "model": "iPhone 16e (issued)",
+    "os": "27.1",
+    "capacity": "128 GB",
+    "free": "74 GB",
+    "source": "The phone in your hand",
+    "sub": "Work phone · issued to Det. Kim Seokjin",
+    "theme": "light",
+    "battery": 92,
+    "wallpaper": {
+      "css": "linear-gradient(160deg,#3a4a63 0%,#1d2533 60%,#151a22 100%)",
+      "label": "Default"
+    },
+    "apps": [
+      "messages",
+      "mail",
+      "files",
+      "photos",
+      "notes",
+      "voicememos",
+      "calendar",
+      "phone",
+      "safari",
+      "settings",
+      "evidence"
+    ],
+    "home": [
+      [
+        {
+          "widget": "cal"
+        },
+        "mail",
+        "files",
+        "photos",
+        "notes",
+        "voicememos",
+        "calendar",
+        "safari",
+        "settings"
+      ]
+    ],
+    "dock": [
+      "phone",
+      "messages",
+      "mail",
+      "evidence"
+    ],
+    "contacts": {
+      "namjoon": "Namjoon",
+      "chief": "Chief Oh",
+      "lab": "Evidence Lab",
+      "kang": "Kang Minho (Hanseong)",
+      "guard": "Choi B. (Hanseong security)"
+    },
+    "mailAccount": "kim.seokjin@metro-police.example",
+    "lock": [
+      {
+        "app": "messages",
+        "title": "Chief Oh",
+        "x": "Mayor’s office wants a statement by noon. Discretion, Seokjin.",
+        "t": "2026-02-11T08:40"
+      },
+      {
+        "app": "mail",
+        "title": "Office of the Principal",
+        "x": "Records for Park Jimin",
+        "t": "2026-02-11T13:15"
+      }
+    ],
+    "id": "seokjin_work",
+    "recentSearches": [
+      {
+        "t": "2026-02-12T09:31",
+        "q": "Seoul Courier Hanseong"
+      },
+      {
+        "t": "2026-02-11T12:31",
+        "q": "Hanseong Hall A visitor entrance"
+      },
+      {
+        "t": "2026-02-11T11:44",
+        "q": "Moon Iseul"
+      },
+      {
+        "t": "2026-02-11T06:34",
+        "q": "Hanseong Academy office hours"
+      },
+      {
+        "t": "2026-02-09T12:20",
+        "q": "Park Geunhee budget hearings"
+      }
+    ]
+  },
+  "seokjin": {
+    "owner": "seokjin",
+    "label": "Kim Seokjin · personal iPhone",
+    "short": "Seokjin",
+    "order": 6,
+    "model": "iPhone 15 Pro",
+    "os": "27.1",
+    "capacity": "256 GB",
+    "free": "120 GB",
+    "source": "Forensic image · added by Det. Kim Namjoon",
+    "sub": "Imaged 3 Mar 2026 · scene-photo policy",
+    "theme": "dark",
+    "battery": 47,
+    "now": "2026-03-03T23:40",
+    "wallpaper": {
+      "photo": "p_sj_wall",
+      "label": "Seoul at night, from the 7th floor",
+      "css": "linear-gradient(165deg,#283142 0%,#151b26 60%,#0b0e14 100%)"
+    },
+    "apps": [
+      "messages",
+      "phone",
+      "photos",
+      "notes",
+      "mail",
+      "voicememos",
+      "calendar",
+      "safari",
+      "settings"
+    ],
+    "home": [
+      [
+        "messages",
+        "phone",
+        "photos",
+        "notes",
+        "mail",
+        "voicememos",
+        "calendar",
+        "safari",
+        "settings"
+      ]
+    ],
+    "dock": [
+      "phone",
+      "messages",
+      "photos",
+      "mail"
+    ],
+    "contacts": {
+      "sehyun": "Sehyunie 🐣",
+      "mira": "Mom",
+      "namjoon": "Namjoon",
+      "chief": "Chief Oh"
+    },
+    "mailAccount": "seokjin.kim.private@mailbox.example",
+    "lock": [
+      {
+        "app": "messages",
+        "title": "Mom",
+        "x": "Are you eating properly? You sounded tired on the phone.",
+        "t": "2026-03-01T19:20"
+      }
+    ],
+    "id": "seokjin",
+    "recentSearches": [
+      {
+        "t": "2026-02-15T23:02",
+        "q": "kim sehyun hanseong"
+      },
+      {
+        "t": "2026-02-15T07:51",
+        "q": "white chrysanthemums"
+      },
+      {
+        "t": "2025-10-21T20:40",
+        "q": "Hanseong library visitor hours"
+      },
+      {
+        "t": "2025-03-04T01:12",
+        "q": "how long do schools keep cctv footage"
+      }
+    ]
+  },
+  "namjoon": {
+    "owner": "namjoon",
+    "label": "Det. Kim Namjoon · confidential archive",
+    "short": "Namjoon",
+    "order": 7,
+    "model": "iPhone 16 Pro",
+    "os": "27.1",
+    "capacity": "256 GB",
+    "free": "98 GB",
+    "source": "Epilogue · the other detective",
+    "sub": "Det. Kim Namjoon’s phone, after",
+    "theme": "light",
+    "battery": 38,
+    "now": "2026-03-13T23:30",
+    "wallpaper": {
+      "photo": "p_nj_wall",
+      "label": "Busan, home",
+      "css": "linear-gradient(165deg,#3d7f8c 0%,#22505d 55%,#122b33 100%)"
+    },
+    "apps": [
+      "files",
+      "notes",
+      "messages",
+      "mail",
+      "voicememos",
+      "photos",
+      "settings",
+      "safari",
+      "calendar"
+    ],
+    "home": [
+      [
+        "files",
+        "notes",
+        "messages",
+        "mail",
+        "voicememos",
+        "photos",
+        "settings",
+        "safari",
+        "calendar"
+      ]
+    ],
+    "dock": [
+      "messages",
+      "files",
+      "notes",
+      "mail"
+    ],
+    "contacts": {
+      "seokjin": "Seokjin",
+      "taehyung": "Kim Taehyung",
+      "jiwoo": "Jiwoo ❤️",
+      "chief": "Chief Oh"
+    },
+    "lock": [
+      {
+        "app": "messages",
+        "title": "Jiwoo ❤️",
+        "x": "Come home. Whatever it is, it can wait until morning.",
+        "t": "2026-03-13T23:02"
+      }
+    ],
+    "id": "namjoon",
+    "recentSearches": [
+      {
+        "t": "2026-03-13T23:12",
+        "q": "send a tip to the seoul courier"
+      },
+      {
+        "t": "2026-02-20T02:52",
+        "q": "kim sehyun 2025"
+      },
+      {
+        "t": "2026-02-19T10:04",
+        "q": "hanseong main building roof cameras"
+      }
+    ]
+  }
+}

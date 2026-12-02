@@ -1,0 +1,215 @@
+{
+  "k_j1": {
+    "device": "jimin",
+    "who": "mayor",
+    "t": "2026-02-11T07:40",
+    "dir": "missed",
+    "count": 6,
+    "fresh": true,
+    "vm": "a_vm_appa",
+    "id": "k_j1"
+  },
+  "k_j2": {
+    "device": "jimin",
+    "who": "jmom",
+    "t": "2026-02-11T06:10",
+    "dir": "missed",
+    "count": 2,
+    "fresh": true,
+    "id": "k_j2"
+  },
+  "k_j3": {
+    "device": "jimin",
+    "who": "hoseok",
+    "t": "2026-02-11T08:12",
+    "dir": "missed",
+    "count": 4,
+    "fresh": true,
+    "id": "k_j3"
+  },
+  "k_j4": {
+    "device": "jimin",
+    "who": "jihyun",
+    "t": "2026-02-09T21:02",
+    "dir": "out",
+    "dur": 724,
+    "id": "k_j4"
+  },
+  "k_j5": {
+    "device": "jimin",
+    "who": "yoongi",
+    "t": "2026-02-07T16:29",
+    "dir": "out",
+    "dur": 41,
+    "id": "k_j5"
+  },
+  "k_j6": {
+    "device": "jimin",
+    "who": "mayor",
+    "t": "2026-02-10T18:20",
+    "dir": "in",
+    "dur": 96,
+    "id": "k_j6"
+  },
+  "k_j7": {
+    "device": "jimin",
+    "who": "hoseok",
+    "t": "2026-02-08T23:10",
+    "dir": "in",
+    "dur": 1302,
+    "id": "k_j7"
+  },
+  "k_j8": {
+    "device": "jimin",
+    "who": "kang",
+    "t": "2026-02-04T10:05",
+    "dir": "in",
+    "dur": 188,
+    "id": "k_j8"
+  },
+  "k_t1": {
+    "device": "taehyung",
+    "who": "tmom",
+    "t": "2026-02-11T21:10",
+    "dir": "in",
+    "dur": 1312,
+    "id": "k_t1"
+  },
+  "k_t2": {
+    "device": "taehyung",
+    "who": "jungkook",
+    "t": "2026-02-12T23:40",
+    "dir": "out",
+    "dur": 512,
+    "id": "k_t2"
+  },
+  "k_t3": {
+    "device": "taehyung",
+    "who": "namjoon",
+    "t": "2026-02-14T10:20",
+    "dir": "in",
+    "dur": 205,
+    "id": "k_t3"
+  },
+  "k_s_0212": {
+    "device": "sehyun",
+    "who": "seokjin",
+    "t": "2025-02-12T23:52",
+    "dir": "out",
+    "dur": 846,
+    "number": "Restricted (family)",
+    "id": "k_s_0212"
+  },
+  "k_s_0215": {
+    "device": "sehyun",
+    "who": "seokjin",
+    "t": "2025-02-15T22:57",
+    "dir": "out",
+    "dur": 0,
+    "kind": "No answer",
+    "number": "Restricted (family)",
+    "id": "k_s_0215"
+  },
+  "k_s_0216": {
+    "device": "sehyun",
+    "who": "seokjin",
+    "t": "2025-02-16T06:52",
+    "dir": "missed",
+    "count": 3,
+    "fresh": true,
+    "number": "Restricted (family)",
+    "id": "k_s_0216"
+  },
+  "k_s_0104": {
+    "device": "sehyun",
+    "who": "seokjin",
+    "t": "2025-01-04T22:06",
+    "dir": "out",
+    "dur": 1872,
+    "number": "Restricted (family)",
+    "id": "k_s_0104"
+  },
+  "k_s_mom": {
+    "device": "sehyun",
+    "who": "mira",
+    "t": "2025-02-09T21:02",
+    "dir": "in",
+    "dur": 402,
+    "id": "k_s_mom"
+  },
+  "k_s_dahye": {
+    "device": "sehyun",
+    "who": "dahye",
+    "t": "2025-02-15T21:31",
+    "dir": "missed",
+    "count": 2,
+    "id": "k_s_dahye"
+  },
+  "k_sjw1": {
+    "device": "seokjin_work",
+    "who": "chief",
+    "t": "2026-02-11T05:30",
+    "dir": "in",
+    "dur": 94,
+    "id": "k_sjw1"
+  },
+  "k_sjw2": {
+    "device": "seokjin_work",
+    "who": "namjoon",
+    "t": "2026-02-11T05:36",
+    "dir": "in",
+    "dur": 40,
+    "id": "k_sjw2"
+  },
+  "k_sjw3": {
+    "device": "seokjin_work",
+    "who": "guard",
+    "t": "2026-02-11T09:05",
+    "dir": "out",
+    "dur": 260,
+    "id": "k_sjw3"
+  },
+  "k_sj_0212": {
+    "device": "seokjin",
+    "who": "sehyun",
+    "t": "2025-02-12T23:52",
+    "dir": "in",
+    "dur": 846,
+    "id": "k_sj_0212"
+  },
+  "k_sj_0215": {
+    "device": "seokjin",
+    "who": "sehyun",
+    "t": "2025-02-15T22:57",
+    "dir": "missed",
+    "fresh": false,
+    "note": "Declined while in an interview room.",
+    "id": "k_sj_0215"
+  },
+  "k_sj_0216": {
+    "device": "seokjin",
+    "who": "sehyun",
+    "t": "2025-02-16T06:41",
+    "dir": "out",
+    "count": 3,
+    "dur": 0,
+    "kind": "Outgoing · no answer",
+    "id": "k_sj_0216"
+  },
+  "k_sj_0104": {
+    "device": "seokjin",
+    "who": "sehyun",
+    "t": "2025-01-04T22:06",
+    "dir": "in",
+    "dur": 1872,
+    "id": "k_sj_0104"
+  },
+  "k_sj_mom": {
+    "device": "seokjin",
+    "who": "mira",
+    "t": "2026-03-01T19:00",
+    "dir": "in",
+    "dur": 604,
+    "id": "k_sj_mom"
+  }
+}

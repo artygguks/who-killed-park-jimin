@@ -1,0 +1,97 @@
+/* Run after node build.js. Checks every supported reader language against the same case. */
+'use strict';
+const assert = require('node:assert/strict');
+const vm = require('node:vm'), fs = require('node:fs'), path = require('node:path');
+const root = path.join(__dirname, '..');
+const document = {body:{nodeType:0},documentElement:{}};
+const ctx = {console,document,Date,Intl,JSON,Math,setTimeout:()=>0,clearTimeout:()=>{},setInterval:()=>0,clearInterval:()=>{},
+  localStorage:{getItem:()=>null,setItem:()=>{},removeItem:()=>{}},
+  MutationObserver:class {observe() {}},atob:s=>Buffer.from(s,'base64').toString('binary')};
+ctx.window = ctx;
+vm.createContext(ctx);
+for (const file of ['util','core','locale-data','reader']) {
+  vm.runInContext(fs.readFileSync(path.join(root,'src',file+'.js'),'utf8'),ctx,{filename:file+'.js'});
+}
+const NS = ctx.NS, story = JSON.parse(fs.readFileSync(path.join(root,'test/story.plain.json')));
+NS.BASE = story; NS.mergeStory(); NS.S = NS.freshState();
+assert.deepEqual(Object.keys(ctx.NS_LOCALES).sort(), ['fr']);
+const devices = Object.values(story.devices);
+assert.equal(new Set(devices.map(d=>d.recentSearches.map(s=>s.q).join('|'))).size, devices.length);
+assert.ok(devices.every(d=>d.apps.includes('safari') && d.apps.includes('calendar')));
+const socials=['glimpse','chirp'];
+for(const d of devices) {
+  if(['seokjin','seokjin_work','namjoon'].includes(d.id)) {
+    for(const app of socials) assert.ok(!d.apps.includes(app)&&!d.home.flat(Infinity).includes(app)&&!d.dock.includes(app));
+    assert.ok(!Object.values(story.convs).some(c=>socials.includes(c.app)&&c.devices.includes(d.id)));
+  }
+}
+assert.ok(socials.every(a=>story.devices.jimin.apps.includes(a)&&story.devices.taehyung.apps.includes(a)));
+assert.ok(Object.values(story.convs).some(c=>c.app==='chirp' && c.devices.includes('taehyung')));
+const IG=Object.values(story.posts).filter(p=>p.by==='pf_jimin' && !p.archived && !p.story).sort((a,b)=>b.t.localeCompare(a.t));
+assert.deepEqual([IG[0].id,IG[0].t],['po_j_lib','2026-02-10T20:58']);
+assert.ok(IG.filter(p=>p.t.startsWith('2026')).length>=4);
+for (const p of Object.values(story.posts)) {
+  assert.equal(story.profiles[p.by].app,p.app,p.id);
+  for(const c of p.cmts||[])assert.equal(story.profiles[c.by].app,p.app,p.id+' reply');
+}
+const interviews=Object.values(story.audio).filter(a=>a.kind==='interview');
+assert.equal(interviews.length,6);
+for(const a of interviews) {
+  assert.ok(a.lines.filter(l=>['seokjin','namjoon'].includes(l.who)&&l.x.includes('?')).length>=5,a.id);
+  assert.ok(a.lines.every((l,i)=>l.s<a.dur&&(!i||a.lines[i-1].s<l.s)),a.id);
+}
+assert.ok(story.audio.a_int_jk.lines.find(l=>l.x.includes('I can’t tell you whose fingers')));
+const fw=Object.values(story.web).filter(w=>w.archive==='work');
+assert.deepEqual(fw.map(w=>w.id).sort(), ['w_author_96298816','w_author_82923366','w_author_91064941','w_author_81028566'].sort());
+assert.ok(fw.every(w=>w.fandom.includes('BTS')&&w.author==='artygguk'&&w.tags.length>=4&&w.chapters.length&&w.excerpt));
+assert.deepEqual(Object.values(story.web).filter(w=>w.archive==='profile').map(w=>w.url),['archiveofourown.org/users/artygguk']);
+for(const id of story.web.w_courier_updates.pressEntries) {
+ const p=story.posts[id];assert.ok(p,id);assert.ok(!story.profiles[p.by].private,id);
+}
+for(const w of Object.values(story.web).filter(w=>!w.archive)){
+  assert.ok(ctx.NS_LOCALES.fr[w.body],w.id+' French body');
+}
+assert.ok(story.cal.ev_sjw_off);
+for(const owner of ['jimin','taehyung']) for(const app of socials) {
+  assert.ok(story.devices[owner].home.some(page=>page.includes(app)),owner+' missing standalone '+app);
+}
+assert.ok(!story.web.w_speaking && !Object.values(story.web).some(w=>w.url?.startsWith('sound.example/')));
+for(const a of Object.values(story.audio).filter(a=>a.trackType==='archive')) assert.ok(!NS.ok(a.req),'Reader can access a production reference');
+assert.ok(Object.values(story.audio).every(a=>!a.src || !/^media\/live-/.test(a.src)),'A recording still uses a livestream mix');
+assert.ok(Object.values(story.audio).every(a=>(a.lines||[]).length),'A recording has no transcript');
+const storyLines = new Set();
+for (const c of Object.values(story.convs)) for (const m of c.msgs) if (m.x && m.f!=='sys') storyLines.add(m.x);
+for (const p of Object.values(story.posts)) { storyLines.add(p.x); for (const c of (p.cmts||[])) storyLines.add(c.x); }
+for (const a of Object.values(story.audio).filter(a=>a.trackType!=='archive')) for (const l of a.lines||[]) storyLines.add(l.x);
+for (const lang of ['en','fr']) {
+  NS.setLanguage(lang);
+  assert.equal(NS.language(),lang);
+  assert.equal(document.documentElement.lang,lang);
+  if (lang!=='en') for (const line of storyLines) {
+    if (line && /[a-z]/i.test(line)) assert.ok(ctx.NS_LOCALES[lang][line],lang+' missing: '+line);
+  }
+  for (const c of Object.values(story.convs)) for (const m of c.msgs) {
+    if (m.f==='sys' || !m.x) continue;
+    for (const b of NS.textBubbles(m.x)) assert.ok(!b.trim().endsWith('.'),lang+' full stop: '+b);
+  }
+  for (const ending of ['canon','alt']) {
+    const result=NS.solve({path:ending});
+    assert.ok(result.flags['ending:'+ending] && result.flags.epilogueDone,lang+': '+ending);
+  }
+}
+NS.setLanguage('fr');
+for(const table of ['web','docs','notes','mails']) for(const r of Object.values(story[table])) {
+  if(!r.body||r.archive)continue;
+  assert.ok(ctx.NS_LOCALES.fr[r.body],table+'/'+r.id+' complete French text');
+}
+assert.ok(NS.md(story.docs.d_stmt_jk.body).includes('avant d’être supprimée'));
+assert.ok(NS.md(story.docs.d_stmt_hoseok.body).includes('Hoseok s’est rendu à la bibliothèque'));
+assert.ok(NS.tr(story.requests.r_alibi.ask).includes('entre 21 h et 22 h'));
+assert.equal(NS.textBubbles('are you home?').join(' '),'t’es rentré ?');
+assert.equal(NS.textBubbles('The true one.').join(' '),'Le vrai');
+NS.setLanguage('es');assert.equal(NS.language(),'fr');
+NS.setLanguage('pt-BR');assert.equal(NS.language(),'fr');
+const family=story.convs.c_s_hyung, key='m:'+family.id+':'+family.msgs[0].id;
+assert.equal(NS.itemInfo(key),null);
+NS.flag('req:r_family',true);assert.ok(NS.itemInfo(key));
+console.log('Reader checks passed in English and French, including both endings in each language.');

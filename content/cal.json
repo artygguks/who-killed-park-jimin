@@ -1,0 +1,323 @@
+{
+  "ev_j_lib1": {
+    "device": "jimin",
+    "title": "Library",
+    "start": "2026-02-03T18:00",
+    "end": "2026-02-03T21:00",
+    "place": "Library 2F",
+    "color": "#30b0c7",
+    "id": "ev_j_lib1"
+  },
+  "ev_j_lib2": {
+    "device": "jimin",
+    "title": "Library",
+    "start": "2026-02-05T18:00",
+    "end": "2026-02-05T21:00",
+    "place": "Library 2F",
+    "color": "#30b0c7",
+    "id": "ev_j_lib2"
+  },
+  "ev_j_lib3": {
+    "device": "jimin",
+    "title": "Library",
+    "start": "2026-02-10T18:00",
+    "end": "2026-02-10T21:00",
+    "place": "Library 2F",
+    "color": "#30b0c7",
+    "notes": "Tues & Thurs. Until 9.",
+    "id": "ev_j_lib3"
+  },
+  "ev_j_prep": {
+    "device": "jimin",
+    "title": "SNU prep with Mr. Seo",
+    "start": "2026-02-12T07:00",
+    "end": "2026-02-12T08:00",
+    "color": "#5e5ce6",
+    "id": "ev_j_prep"
+  },
+  "ev_j_council": {
+    "device": "jimin",
+    "title": "Council",
+    "start": "2026-02-12T16:00",
+    "end": "2026-02-12T17:00",
+    "place": "Room 204",
+    "color": "#ff9500",
+    "id": "ev_j_council"
+  },
+  "ev_j_snu": {
+    "device": "jimin",
+    "title": "SNU interview",
+    "start": "2026-02-13T10:00",
+    "end": "2026-02-13T11:00",
+    "color": "#5e5ce6",
+    "id": "ev_j_snu"
+  },
+  "ev_j_herald": {
+    "device": "jimin",
+    "title": "Herald shoot (navy suit)",
+    "start": "2026-02-13T16:00",
+    "end": "2026-02-13T17:30",
+    "place": "Mayor’s residence",
+    "color": "#8e8e93",
+    "id": "ev_j_herald"
+  },
+  "ev_j_jihyun": {
+    "device": "jimin",
+    "title": "Jihyun’s birthday 🎂",
+    "start": "2026-02-14T00:00",
+    "allDay": true,
+    "color": "#ff2d55",
+    "id": "ev_j_jihyun"
+  },
+  "ev_j_sorae": {
+    "device": "jimin",
+    "title": "Dinner · Sorae",
+    "start": "2026-02-14T19:00",
+    "end": "2026-02-14T21:00",
+    "place": "Sorae, Cheongdam",
+    "color": "#ff2d55",
+    "id": "ev_j_sorae"
+  },
+  "ev_j_party": {
+    "device": "jimin",
+    "title": "🌊 the 20th",
+    "start": "2026-02-20T19:00",
+    "end": "2026-02-21T11:00",
+    "place": "Gangneung",
+    "color": "#0a84ff",
+    "id": "ev_j_party"
+  },
+  "ev_j_jan": {
+    "device": "jimin",
+    "title": "Mingyu’s game",
+    "start": "2025-12-05T19:00",
+    "end": "2025-12-05T21:00",
+    "place": "Gym",
+    "color": "#ff9500",
+    "id": "ev_j_jan"
+  },
+  "ev_h_jbday": {
+    "device": "hoseok",
+    "title": "J bday dinner 🎂",
+    "start": "2025-10-13T19:00",
+    "end": "2025-10-13T22:00",
+    "place": "Sorae",
+    "color": "#ff9500",
+    "id": "ev_h_jbday"
+  },
+  "ev_h_lib": {
+    "device": "hoseok",
+    "title": "library w/ jimin (after 9)",
+    "start": "2026-02-10T21:00",
+    "end": "2026-02-10T22:00",
+    "place": "Library",
+    "color": "#ffcc00",
+    "notes": "bring snacks. talk about the 20th",
+    "id": "ev_h_lib"
+  },
+  "ev_h_cars": {
+    "device": "hoseok",
+    "title": "cars → sea house",
+    "start": "2026-02-20T19:00",
+    "end": "2026-02-20T21:00",
+    "color": "#0a84ff",
+    "id": "ev_h_cars"
+  },
+  "ev_h_show": {
+    "device": "hoseok",
+    "title": "dance showcase",
+    "start": "2026-02-27T18:00",
+    "end": "2026-02-27T20:00",
+    "color": "#af52de",
+    "id": "ev_h_show"
+  },
+  "ev_s_hyung": {
+    "device": "sehyun",
+    "title": "hyung visit? (if his case ends)",
+    "start": "2025-02-15T09:00",
+    "allDay": true,
+    "color": "#34c759",
+    "id": "ev_s_hyung"
+  },
+  "ev_s_counsel": {
+    "device": "sehyun",
+    "title": "counselling (cancelled)",
+    "start": "2025-01-15T15:00",
+    "end": "2025-01-15T15:30",
+    "color": "#8e8e93",
+    "id": "ev_s_counsel"
+  },
+  "ev_s_olymp": {
+    "device": "sehyun",
+    "title": "Olympiad national round",
+    "start": "2025-03-08T09:00",
+    "end": "2025-03-08T13:00",
+    "color": "#5e5ce6",
+    "id": "ev_s_olymp"
+  },
+  "ev_s_robot": {
+    "device": "sehyun",
+    "title": "robotics club",
+    "start": "2025-02-16T14:00",
+    "end": "2025-02-16T17:00",
+    "color": "#ff9500",
+    "notes": "Dahye bringing the new servo",
+    "id": "ev_s_robot"
+  },
+  "ev_sjw_off": {
+    "device": "seokjin_work",
+    "title": "Off (personal)",
+    "start": "2026-02-10T00:00",
+    "allDay": true,
+    "color": "#8e8e93",
+    "id": "ev_sjw_off"
+  },
+  "ev_sjw_scene": {
+    "device": "seokjin_work",
+    "title": "Hanseong — scene / Kang",
+    "start": "2026-02-11T05:47",
+    "end": "2026-02-11T09:00",
+    "color": "#0a84ff",
+    "id": "ev_sjw_scene"
+  },
+  "ev_sjw_int1": {
+    "device": "seokjin_work",
+    "title": "Interviews: Kim T. · Jeon J.",
+    "start": "2026-02-11T11:00",
+    "end": "2026-02-11T15:00",
+    "color": "#0a84ff",
+    "id": "ev_sjw_int1"
+  },
+  "ev_sjw_int2": {
+    "device": "seokjin_work",
+    "title": "Interviews: Min Y. · Jung H.",
+    "start": "2026-02-13T10:00",
+    "end": "2026-02-13T16:30",
+    "color": "#0a84ff",
+    "id": "ev_sjw_int2"
+  },
+  "ev_sjw_sun": {
+    "device": "seokjin_work",
+    "title": "Off",
+    "start": "2026-02-15T00:00",
+    "allDay": true,
+    "color": "#8e8e93",
+    "id": "ev_sjw_sun"
+  },
+  "ev_sj_visit": {
+    "device": "seokjin",
+    "title": "Visit Sehyun (if the trial prep finishes)",
+    "start": "2025-02-15T10:00",
+    "allDay": true,
+    "color": "#34c759",
+    "id": "ev_sj_visit"
+  },
+  "ev_sj_trial": {
+    "device": "seokjin",
+    "title": "Case 2025-GN-0108 · trial prep",
+    "start": "2025-02-14T09:00",
+    "end": "2025-02-15T23:00",
+    "color": "#0a84ff",
+    "id": "ev_sj_trial"
+  },
+  "ev_sj_off": {
+    "device": "seokjin",
+    "title": "Off",
+    "start": "2026-02-10T00:00",
+    "allDay": true,
+    "color": "#8e8e93",
+    "id": "ev_sj_off"
+  },
+  "ev_sj_year": {
+    "device": "seokjin",
+    "title": "S. · one year",
+    "start": "2026-02-15T00:00",
+    "allDay": true,
+    "color": "#8e8e93",
+    "id": "ev_sj_year"
+  },
+  "ev_desk_rota": {
+    "device": "seokjin_work",
+    "start": "2026-02-09T16:30",
+    "title": "Collect the amended duty sheet",
+    "notes": "Duty office. Tuesday off is on the new sheet. The Chief still has the first printout",
+    "color": "#5088b0",
+    "place": "Duty desk",
+    "id": "ev_desk_rota"
+  },
+  "ev_desk_return": {
+    "device": "seokjin_work",
+    "start": "2026-02-11T13:40",
+    "title": "Return the interview-room keys",
+    "notes": "Two brass keys issued for Hall A. One interview ran into the next slot. Leave the amended sheet in the folder.",
+    "color": "#5088b0",
+    "place": "Hall A",
+    "id": "ev_desk_return"
+  },
+  "ev_slip": {
+    "device": "jimin",
+    "start": "2026-02-10T18:00",
+    "title": "Budget folder for Seoyoung",
+    "notes": "Senior study, 2F. If she hasn’t come by 9, leave it at the desk. Hoseok after 9",
+    "color": "#5088b0",
+    "end": "2026-02-10T21:00",
+    "id": "ev_slip"
+  },
+  "ev_speaker": {
+    "device": "hoseok",
+    "start": "2026-02-10T20:40",
+    "title": "studio B · run the ending",
+    "notes": "yuna wants it clean by friday. leave by 8:45. jimin at the library after 9",
+    "color": "#5088b0",
+    "id": "ev_speaker"
+  },
+  "ev_film_collect": {
+    "device": "taehyung",
+    "start": "2026-02-10T16:00",
+    "title": "Pick up roll 12",
+    "notes": "Desk closes at five. I wrote my name on the envelope and Jungkook’s on the receipt. They belong to the same roll.",
+    "color": "#5088b0",
+    "id": "ev_film_collect"
+  },
+  "ev_tae_study": {
+    "device": "taehyung",
+    "start": "2026-02-10T21:00",
+    "title": "Problem set · text JK",
+    "notes": "Separate dorm rooms. He’ll send the page when he gets in. He has the problem with the two triangles. I have the wrong answer.",
+    "color": "#5088b0",
+    "end": "2026-02-10T22:00",
+    "id": "ev_tae_study"
+  },
+  "ev_returncopy": {
+    "device": "sehyun",
+    "start": "2025-01-15T12:25",
+    "title": "Library · Ms Seo stamps my copy",
+    "notes": "Bring both copies of the transfer request. She’ll date-stamp mine and sign it",
+    "color": "#5088b0",
+    "id": "ev_returncopy"
+  },
+  "ev_envelopes": {
+    "device": "seokjin",
+    "start": "2026-02-08T10:00",
+    "title": "Pick up the envelope",
+    "notes": "Restaurant before lunch service. Mom keeps the spare receipts under the green lid.",
+    "color": "#5088b0",
+    "id": "ev_envelopes"
+  },
+  "ev_stamps": {
+    "device": "namjoon",
+    "start": "2026-03-04T09:15",
+    "title": "Compare the two lab receipts",
+    "notes": "Copy requested, copy released. Two different times. Use both in the reconstruction.",
+    "color": "#5088b0",
+    "id": "ev_stamps"
+  },
+  "ev_dinner": {
+    "device": "namjoon",
+    "start": "2026-03-13T20:00",
+    "title": "Dinner with Jiwoo",
+    "notes": "She changed it to eight. Ring if you’re still at your desk. She’s stopped setting the table twice.",
+    "color": "#5088b0",
+    "id": "ev_dinner"
+  }
+}

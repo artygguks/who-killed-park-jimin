@@ -1,0 +1,167 @@
+{
+  "h_pass": {
+    "order": 1,
+    "req": "introDone",
+    "until": "in:jimin",
+    "steps": [
+      "Open Evidence on his phone, then Forensic images, and tap Park Jimin’s iPhone. Its lock screen still shows what came in last night. Read it.",
+      "His little brother mentions a birthday “on Saturday” and says how old he’ll be. If today is Wednesday 11 February 2026, what date is Saturday?",
+      "Jihyun turns fourteen on Saturday 14 February 2026, so he was born in 2012. Year, month, day: 1 2 0 2 1 4."
+    ],
+    "id": "h_pass"
+  },
+  "h_last": {
+    "order": 2,
+    "req": "ev:e_unlock",
+    "until": "req:r_last",
+    "steps": [
+      "Namjoon asked for Jimin’s last evening. What did Jimin post or say on the 10th, and who answered?",
+      "Jimin’s chat with Hoseok has his last message, and Hoseok’s unanswered ones. His last Instagram post is from the library too.",
+      "Long-press Jimin’s “library till 9” message to Hoseok and choose Save. Then Evidence → Leads → His last evening → Attach evidence."
+    ],
+    "id": "h_last"
+  },
+  "h_photo": {
+    "order": 3,
+    "req": "phase:2",
+    "until": "req:r_photo",
+    "steps": [
+      "Jungkook’s interview summary mentions a photo posted on 27 January. Who was talking about it that day?",
+      "The group chat “center table 🍽” (on Jimin’s phone and on Hoseok’s) has all of it: who posted, who wrote the caption, who got it taken down.",
+      "Save Jaehyun’s “posting to unfiltered. caption?”, Jimin’s caption message and Jaehyun’s “taehyung just called me screaming”, then attach them to the lead."
+    ],
+    "id": "h_photo"
+  },
+  "h_tae": {
+    "order": 4,
+    "req": "dev:taehyung",
+    "until": "in:taehyung",
+    "steps": [
+      "“The day I stopped being his friend.” Jimin kept their old conversation, even though he hid it.",
+      "On Jimin’s phone: Messages → Archived. Find the last time Taehyung wrote to him.",
+      "Taehyung wrote “don’t text me again.” on 16 February 2025. Year-month-day: 2 5 0 2 1 6."
+    ],
+    "id": "h_tae"
+  },
+  "h_alibi": {
+    "order": 5,
+    "req": "in:taehyung",
+    "until": "req:r_alibi",
+    "steps": [
+      "What was Taehyung doing on the night of the 10th? His phone will say.",
+      "Look at his messages with Jungkook that night. They’re timestamped from 20:58 to 21:52.",
+      "Save Jungkook’s “signed in at building C” message and any of Taehyung’s replies between 21:08 and 21:52, then attach them."
+    ],
+    "id": "h_alibi"
+  },
+  "h_sehyun": {
+    "order": 6,
+    "req": "req:r_photo",
+    "until": "req:r_sehyun",
+    "steps": [
+      "You’ve heard the name Sehyun. Look him up. Safari searches the web from his phone, or from Jimin’s or Taehyung’s.",
+      "You need a record of what happened to him, and something tying Jimin to him. Taehyung’s archived chat with Jimin (Jimin’s phone, Messages → Archived) is a good place to look.",
+      "Search “Kim Sehyun” in Safari and save the Courier brief. Save Taehyung’s “i saw you” message about the main building. Attach both."
+    ],
+    "id": "h_sehyun"
+  },
+  "h_inst": {
+    "order": 7,
+    "req": "in:sehyun",
+    "until": "req:r_inst",
+    "steps": [
+      "Did he ask anyone for help? People write that down in emails.",
+      "Look at his Sent mail, and at the replies he got.",
+      "Save his transfer request (Sent) and the refusal from the Principal’s office, then attach them."
+    ],
+    "id": "h_inst"
+  },
+  "h_social": {
+    "order": 8,
+    "req": "ev:e_nj_file",
+    "until": "req:r_social",
+    "steps": [
+      "Sehyun kept things he never showed anyone. Check his Screenshots.",
+      "You need proof of bullying, and proof of Jimin’s part in it. A screenshot of the account’s posts can show both, and Jimin’s Hidden album has an original.",
+      "Save Sehyun’s screenshot of the October 2024 unfiltered post (it shows parkjimin.13 commenting) and attach it."
+    ],
+    "id": "h_social"
+  },
+  "h_contra": {
+    "order": 9,
+    "req": "req:r_social",
+    "until": "req:r_contra",
+    "steps": [
+      "Go back through his phone: his messages to Namjoon, his notes, when each one was written. Did he ever know something before a record did?",
+      "On 15 February he told Namjoon about Sehyun’s transfer request. Compare that with the 2025 file and the archive access log in Case Files. And check when his note about the roof was created.",
+      "Long-press his message about the transfer request in Messages → Namjoon to save it, save the access log from Case Files, and attach both."
+    ],
+    "id": "h_contra"
+  },
+  "h_family": {
+    "order": 10,
+    "req": "in:seokjin",
+    "until": "req:r_family",
+    "steps": [
+      "Sehyun’s Phone app shows calls with someone saved as Hyung. Look at the times.",
+      "Compare Sehyun’s call log with the one on Seokjin’s personal phone. Same night, same minute, same length? And look at the emergency contact in his personnel email, then at the guardian in Sehyun’s scholarship email.",
+      "Save Sehyun’s 12 February 2025 call to Hyung (23:52, 14 min) and the incoming call from Sehyunie on Seokjin’s personal phone at the same minute, then attach them."
+    ],
+    "id": "h_family"
+  },
+  "h_night": {
+    "order": 11,
+    "req": "fullext",
+    "until": "req:r_night",
+    "steps": [
+      "Where was his car that night? And what did Jimin start typing at 21:09?",
+      "The new Case Files (plate log, guard re-interview), the deleted voice memo on his personal phone, and the unsent draft in Jimin’s chat with Hoseok. The plate is in his own personnel email.",
+      "Save the plate log, Jimin’s unsent draft (long-press the message box in the Hoseok chat) and his note “S.” (he wrote down Jimin’s routine). Attach them."
+    ],
+    "id": "h_night"
+  },
+  "h_deduce": {
+    "order": 12,
+    "req": "req:r_night",
+    "until": "deduced",
+    "steps": [
+      "Open Evidence → Reconstruct the case. Name the person, then attach what you saved for each point.",
+      "If a point is rejected, the line under it says what doesn’t hold up yet.",
+      "For the last part: the footage, the registry and the plate log are established. The push itself is a supported inference. Taehyung’s version of the 2025 roof is speculation. The other two are unsupported."
+    ],
+    "id": "h_deduce"
+  },
+  "h_wait": {
+    "order": 13,
+    "req": "deduced",
+    "until": "confronted",
+    "steps": [
+      "Keep his phone close. Watch Messages.",
+      "It’s late on 3 March. Someone is coming to his door.",
+      "Nothing to do but wait. It takes about a minute."
+    ],
+    "id": "h_wait"
+  },
+  "h_reports": {
+    "order": 14,
+    "req": "ev:e_confront",
+    "until": "askwhich",
+    "steps": [
+      "Namjoon emailed him two reports. Open Mail on his phone.",
+      "Open both attachments and read them.",
+      "Mail → “Final report — 2026-HS-0211” → open each attached report."
+    ],
+    "id": "h_reports"
+  },
+  "h_final": {
+    "order": 15,
+    "req": "askwhich",
+    "until": "ending:canon|ending:alt",
+    "steps": [
+      "Namjoon asked him one question. Choose his answer in Messages.",
+      "There’s no wrong answer. There are only consequences. Saying nothing is an answer too.",
+      "Open Messages → Namjoon and choose."
+    ],
+    "id": "h_final"
+  }
+}

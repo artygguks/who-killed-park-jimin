@@ -1,0 +1,530 @@
+
+/* core.js — story database, game state, conditions, events, requests, hints, solver */
+'use strict';
+(function () {
+  var NS = window.NS;
+  var TABLES = ['meta', 'characters', 'devices', 'convs', 'calls', 'audio', 'photos', 'notes', 'mails', 'docs', 'web', 'cal', 'profiles', 'posts', 'contacts', 'requests', 'events', 'dialogues', 'hints', 'poi', 'timeline', 'deduction', 'endings', 'bible', 'interviews', 'board'];
+  NS.TABLES = TABLES;
+  NS.BASE = null;        // story shipped with the page
+  NS.PUB = {};           // published overrides from the shared database  {"table/id": record|{__deleted:true}}
+  NS.DRAFT = {};         // Story Studio local draft overrides (author only)
+  NS.ST = null;          // merged story
+  NS.preview = { all: false, studio: false };
+  var listeners = {};
+  NS.on = function (ev, fn) { (listeners[ev] = listeners[ev] || []).push(fn); };
+  NS.emit = function (ev, a, b) { (listeners[ev] || []).forEach(function (fn) { try { fn(a, b); } catch (e) { console.error(e); } }); };
+
+  /* ---------- story merge ---------- */
+  NS.mergeStory = function () {
+    var st = {};
+    TABLES.forEach(function (t) { st[t] = {}; var src = NS.BASE && NS.BASE[t]; if (src) for (var k in src) st[t][k] = src[k]; });
+    [NS.PUB, NS.DRAFT].forEach(function (layer) {
+      for (var key in layer) {
+        var i = key.indexOf('/'); if (i < 0) continue;
+        var t = key.slice(0, i), id = key.slice(i + 1);
+        if (!st[t]) st[t] = {};
+        var rec = layer[key];
+        if (rec && rec.__deleted) delete st[t][id]; else st[t][id] = rec;
+      }
+    });
+    NS.ST = st;
+    NS.M = st.meta.main || {};
+    NS.emit('story');
+    return st;
+  };
+  NS.rec = function (t, id) { return NS.ST && NS.ST[t] ? NS.ST[t][id] : null; };
+  NS.list = function (t, fn) {
+    var o = (NS.ST && NS.ST[t]) || {}, out = [];
+    for (var k in o) { var r = o[k]; if (!r) continue; if (!r.id) r.id = k; if (!fn || fn(r)) out.push(r); }
+    return out;
+  };
+  NS.char = function (id) { return NS.rec('characters', id) || { id: id, name: id, color: '#8e8e93' }; };
+
+  /* ---------- state ---------- */
+  var SAVE_KEY = 'nsfp_save_v2';
+  NS.freshState = function () {
+    var M = (NS.ST && NS.ST.meta.main) || {};
+    return {
+      v: 2, started: false, warned: false, introDone: false,
+      clock: { t: M.caseStart || '2026-02-11T14:14', at: Date.now() },
+      flags: {}, fired: {}, pending: [],
+      dev: {}, active: M.startDevice || 'jimin', screen: 'lock',
+      threads: {}, unread: {}, lastThread: null,
+      notifs: [], saved: {}, savedOrder: [], pnotes: [],
+      poiMark: {}, poiAdded: {}, poiNotes: {},
+      reqDone: {}, reqTries: {}, hintStep: {}, chosen: {}, iv: {}, board: { links: {}, slots: {} },
+      deduction: { answers: {}, done: false, tries: 0 },
+      ending: null,
+      settings: { theme: 'auto', text: 1, motion: true, vol: 0.55, mute: false, haptics: true },
+      stats: { startedAt: Date.now() }
+    };
+  };
+  NS.S = null;
+  NS.load = function () {
+    var raw = NS.lsGet(SAVE_KEY);
+    if (raw) { try { var s = JSON.parse(raw); if (s && s.v === 2) { NS.S = s; return true; } } catch (e) { } }
+    NS.S = NS.freshState();
+    return false;
+  };
+  var saveT = null;
+  NS.save = function (now) {
+    if (NS.preview.studio && NS.preview.noSave) return;
+    clearTimeout(saveT);
+    var go = function () { NS.lsSet(SAVE_KEY, JSON.stringify(NS.S)); };
+    if (now) go(); else saveT = setTimeout(go, 250);
+  };
+  NS.resetGame = function () { NS.lsDel(SAVE_KEY); NS.S = NS.freshState(); NS.save(true); };
+  NS.exportSave = function () { return 'NSFP1.' + btoa(unescape(encodeURIComponent(JSON.stringify(NS.S)))); };
+  NS.importSave = function (code) {
+    code = String(code || '').trim();
+    if (code.indexOf('NSFP1.') !== 0) throw new Error('This is not a save code from this game.');
+    var s = JSON.parse(decodeURIComponent(escape(atob(code.slice(6)))));
+    if (!s || s.v !== 2) throw new Error('Save code is from another version.');
+    NS.S = s; NS.save(true); return true;
+  };
+
+  /* device state */
+  NS.D = function (id) {
+    id = id || NS.S.active;
+    var d = NS.S.dev[id];
+    if (!d) d = NS.S.dev[id] = { auth: false, unlocked: false, nav: {}, app: null, scroll: {}, seen: {}, lockSeen: false, tries: 0 };
+    return d;
+  };
+  NS.dev = function (id) { return NS.rec('devices', id || NS.S.active) || {}; };
+  NS.devNow = function (id) { var d = NS.dev(id); return d.now || NS.caseNow(); };
+
+  /* case clock */
+  NS.caseNow = function () {
+    var c = NS.S.clock; var mins = Math.min(240, Math.floor((Date.now() - c.at) / 60000));
+    return NS.addMin(c.t, mins);
+  };
+  NS.setClock = function (t) { NS.S.clock = { t: t, at: Date.now() }; NS.save(); NS.emit('clock'); };
+
+  /* ---------- flags & conditions ---------- */
+  NS.has = function (f) { return !!(NS.S && NS.S.flags[f]); };
+  NS.ok = function (req, dev) {
+    if (NS.preview.all) return true;
+    if (req === undefined || req === null || req === '' || (Array.isArray(req) && !req.length)) return true;
+    if (!Array.isArray(req)) req = [req];
+    for (var i = 0; i < req.length; i++) {
+      var alts = String(req[i]).split('|'), any = false;
+      for (var j = 0; j < alts.length; j++) {
+        var a = alts[j].trim(); if (!a) continue;
+        if (a === 'never') { any = false; continue; }
+        if (a === 'always') { any = true; break; }
+        if (a[0] === '!') { if (!NS.has(a.slice(1))) { any = true; break; } }
+        else if (NS.has(a)) { any = true; break; }
+      }
+      if (!any) return false;
+    }
+    return true;
+  };
+  var evTimer = null;
+  NS.flag = function (f, quiet) {
+    if (!f || NS.S.flags[f]) return false;
+    NS.S.flags[f] = Date.now();
+    NS.save();
+    if (!quiet) NS.emit('flag', f);
+    clearTimeout(evTimer); evTimer = setTimeout(NS.checkEvents, 30);
+    return true;
+  };
+  NS.unflag = function (f) { delete NS.S.flags[f]; NS.save(); };
+
+  /* ---------- visibility helpers ---------- */
+  NS.mainDev = function () { return (NS.M && NS.M.startDevice) || 'jimin'; };
+  /* the phone in your hand lives in case time: nothing on it is visible before it happened */
+  NS.timeOk = function (t, devId) {
+    if (!t || !devId || typeof devId !== 'string') return true;
+    var d = NS.dev(devId); if (!d || !d.live) return true;
+    return String(t) <= NS.caseNow();
+  };
+  NS.visible = function (rec, devId) {
+    if (!rec) return false;
+    if (NS.preview.all) return true;
+    if (rec.reqOn && devId && rec.reqOn[devId] !== undefined && !NS.ok(rec.reqOn[devId])) return false;
+    if (rec.t && !NS.timeOk(rec.t, devId || rec.device)) return false;
+    return NS.ok(rec.req);
+  };
+  NS.liveConv = function (thread) {
+    var main = NS.mainDev();
+    return NS.list('convs', function (c) { return c.live === thread && (c.devices || []).indexOf(main) >= 0; })[0] || null;
+  };
+  NS.devAuthorized = function (id) {
+    var d = NS.dev(id); if (!d || !d.owner) return false;
+    if (NS.preview.all) return true;
+    return NS.has('dev:' + id) || id === (NS.M.startDevice || 'jimin');
+  };
+  NS.devList = function () {
+    return NS.list('devices', function (d) { return NS.devAuthorized(d.id); }).sort(function (a, b) { return (NS.S.flags['dev:' + a.id] || 0) - (NS.S.flags['dev:' + b.id] || 0) || (a.order || 0) - (b.order || 0); });
+  };
+
+  /* ---------- items: keys, lookup, labels (used by Evidence + Spotlight) ---------- */
+  NS.itemKey = function (table, id, sub) { return table === 'm' ? 'm:' + id + ':' + sub : table + ':' + id; };
+  NS.itemInfo = function (key) {
+    var p = String(key).split(':'), t = p[0];
+    if (t === 'm') {
+      var c = NS.rec('convs', p[1]); if (!c || !NS.ok(c.req)) return null;
+      var m = (c.msgs || []).filter(function (x) { return x.id === p[2]; })[0]; if (!m) return null;
+      var who = m.f === 'sys' ? 'System' : NS.char(m.f).name;
+      return { key: key, table: 'convs', id: c.id, msg: m, dev: (c.devices || [])[0], app: c.app || 'messages', t: m.t, title: who + (c.group ? ' in ' + (c.name || 'group chat') : ''), sub: NS.convTitle(c, (c.devices || [])[0]), text: m.x || (m.img ? '[Photo]' : m.aud ? '[Audio message]' : ''), img: m.img };
+    }
+    if (t === 't') {
+      var tm = null, th = null;
+      for (var k in NS.S.threads) NS.S.threads[k].forEach(function (x) { if (x.id === p[1]) { tm = x; th = k; } });
+      if (!tm) return null;
+      var lc = NS.liveConv(th), main = NS.mainDev();
+      var who = tm.from === 'me' ? (lc ? NS.dev(main).owner : 'me') : tm.from;
+      if (lc) return { key: key, table: 'thread', id: tm.id, thread: th, conv: lc.id, dev: main, t: tm.t, title: who === 'sys' ? 'System' : NS.char(who).name, sub: NS.convTitle(lc, main), text: tm.x || (tm.img ? '[Photo]' : tm.doc ? '[Attachment]' : ''), img: tm.img, app: 'messages' };
+      return { key: key, table: 'thread', id: tm.id, thread: th, t: tm.t, title: NS.char(tm.from).name + ' · Evidence', sub: 'Investigation channel', text: tm.x, app: 'evidence' };
+    }
+    var id = p.slice(1).join(':'), r = NS.rec(t, id); if (!r) return null;
+    var info = { key: key, table: t, id: id, dev: r.device, t: r.t || r.start, rec: r };
+    switch (t) {
+      case 'photos': info.app = 'photos'; info.title = r.cap || 'Photo'; info.text = r.cap || r.alt || ''; info.img = id; break;
+      case 'notes': info.app = 'notes'; info.title = r.title; info.text = NS.excerpt(r.body,160); break;
+      case 'mails': info.app = 'mail'; info.title = r.subj; info.sub = r.fromName || r.from; info.text = NS.excerpt(r.body,160); break;
+      case 'docs': info.app = 'files'; info.title = r.title; info.text = NS.excerpt(r.body,160); break;
+      case 'web': info.app = 'safari'; info.title = r.title; info.sub = r.site; info.text = NS.excerpt(r.body,160); break;
+      case 'cal': info.app = 'calendar'; info.title = r.title; info.text = r.notes || r.place || ''; break;
+      case 'audio': info.app = r.kind === 'voicemail' ? 'phone' : 'voicememos'; info.title = r.title; info.text = (r.lines || []).slice(0, 2).map(function (l) { return NS.tr(l.x); }).join(' '); break;
+      case 'calls': info.app = 'phone'; info.title = (r.dir === 'missed' ? 'Missed call' : r.dir === 'out' ? 'Outgoing call' : 'Incoming call') + ' · ' + NS.contactName(r.device, r.who); info.text = NS.longDate(r.t) + ' ' + NS.hm(r.t) + (r.dur ? ' · ' + NS.durLong(r.dur) : ''); break;
+      case 'posts': info.app = (r.app || 'glimpse'); var pr = NS.rec('profiles', r.by); info.title = (pr ? '@' + pr.handle : 'Post'); info.text = r.x || ''; info.img = (r.imgs || [])[0]; info.dev = null; break;
+      case 'contacts': info.app = 'phone'; info.title = r.name; info.text = [r.phone, r.email].filter(Boolean).join(' · '); break;
+      default: info.title = r.title || id; info.text = '';
+    }
+    return info;
+  };
+
+  NS.contactName = function (devId, who) {
+    if (!who) return 'Unknown';
+    var dv = NS.dev(devId);
+    if (dv.contacts && dv.contacts[who] !== undefined) return dv.contacts[who];
+    var c = NS.rec('characters', who);
+    return c ? (c.name || who) : who;
+  };
+  NS.convTitle = function (c, devId) {
+    if (!c) return '';
+    if (c.title && typeof c.title === 'object') return c.title[devId] || c.name || '';
+    if (c.title) return c.title;
+    if (c.group) return c.name || (c.members || []).filter(function (m) { return m !== NS.dev(devId).owner; }).map(function (m) { return NS.contactName(devId, m); }).join(', ');
+    var other = (c.members || []).filter(function (m) { return m !== NS.dev(devId).owner; })[0];
+    return NS.contactName(devId, other);
+  };
+
+  /* ---------- evidence: save ---------- */
+  NS.isSaved = function (key) { return !!NS.S.saved[key]; };
+  NS.saveItem = function (key, note) {
+    if (NS.S.saved[key]) return false;
+    var info = NS.itemInfo(key); if (!info) return false;
+    NS.S.saved[key] = { t: Date.now(), note: note || '', dev: info.dev || NS.S.active };
+    NS.S.savedOrder.push(key);
+    NS.flag('saved:' + key);
+    NS.save(); NS.emit('saved', key);
+    return true;
+  };
+  NS.unsaveItem = function (key) {
+    delete NS.S.saved[key];
+    NS.S.savedOrder = NS.S.savedOrder.filter(function (k) { return k !== key; });
+    NS.save(); NS.emit('saved', key);
+  };
+
+  /* ---------- threads (Evidence channel) ---------- */
+  NS.pushThread = function (thread, m) {
+    var arr = NS.S.threads[thread] = NS.S.threads[thread] || [];
+    m.id = m.id || NS.uid('tm');
+    if (arr.some(function (x) { return x.id === m.id; })) return;
+    m.t = m.t || NS.caseNow();
+    arr.push(m);
+    if (m.from !== 'me' && m.from !== 'sys') {
+      var viewing = NS.ui && NS.ui.viewingThread && NS.ui.viewingThread() === thread;
+      if (!viewing) {
+        NS.S.unread[thread] = (NS.S.unread[thread] || 0) + 1;
+        var lc = NS.liveConv(thread), main = NS.mainDev();
+        var body = m.x || (m.img ? 'Photo' : m.aud ? 'Audio Message' : m.doc ? 'Attachment' : '');
+        if (!m.silent) {
+          if (lc) NS.notify({ app: 'messages', dev: main, title: NS.contactName(main, m.from), x: body, go: { dev: main, app: 'messages', r: { v: 'conv', id: lc.id } }, sound: true, msg: true });
+          else NS.notify({ app: 'evidence', title: NS.char(m.from).name, x: body, go: { app: 'evidence', thread: thread }, live: true, sound: true });
+        }
+      }
+    } else if (m.from === 'me' && NS.ui && NS.ui.sound && !m.silent) { NS.ui.sound('sent'); }
+    NS.save(); NS.emit('thread', thread);
+  };
+
+  /* ---------- notifications ---------- */
+  NS.notify = function (n) {
+    n.id = n.id || NS.uid('n'); n.t = n.t || NS.caseNow(); n.at = Date.now();
+    if (NS.S.notifs.some(function (x) { return x.id === n.id; })) return;
+    NS.S.notifs.unshift(n);
+    if (NS.S.notifs.length > 80) NS.S.notifs.length = 80;
+    NS.save();
+    if (NS.ui && NS.ui.banner) NS.ui.banner(n);
+    NS.emit('notif', n);
+  };
+
+  /* ---------- actions & events ---------- */
+  NS.runActions = function (acts, srcId) {
+    if (!acts || !acts.length) return;
+    var due = Date.now(), mult = window.NS_FAST || 1;
+    acts.forEach(function (a, i) {
+      due += (a.d || 0) * 1000 * mult;
+      NS.S.pending.push({ src: srcId || 'x', i: i, a: a, due: due });
+    });
+    NS.save(); tick();
+  };
+  function doAction(a) {
+    if (a.msg) {
+      NS.pushThread(a.msg, { id: a.id, from: a.msg, x: a.x, img: a.img, att: a.att, doc: a.doc, aud: a.aud, silent: a.silent });
+    }
+    if (a.me) NS.pushThread(a.me, { id: a.id, from: 'me', x: a.x, img: a.img, doc: a.doc });
+    if (a.sys) NS.pushThread(a.thread || 'namjoon', { id: a.id, from: 'sys', x: a.sys, silent: true });
+    if (a.flag) [].concat(a.flag).forEach(function (f) { NS.flag(f); });
+    if (a.unflag) [].concat(a.unflag).forEach(function (f) { NS.unflag(f); });
+    if (a.clock && a.clock > NS.caseNow()) NS.setClock(a.clock);
+    if (a.device) {
+      var dv = NS.dev(a.device);
+      NS.flag('dev:' + a.device);
+      NS.D(a.device).auth = true;
+      NS.notify({ app: 'evidence', title: a.title || 'Evidence', x: (a.x || (dv.label || 'A device') + ' has been added to the case.'), go: { dev: a.device }, live: true, sound: true, kind: 'device' });
+    }
+    if (a.notify) { var n = NS.clone(a.notify); n.live = n.live !== false; n.sound = true; NS.notify(n); }
+    if (a.call) { if (NS.ui && NS.ui.incomingCall) NS.ui.incomingCall(a.call); }
+    if (a.ending) { NS.S.ending = a.ending; NS.flag('ending:' + a.ending); }
+    if (a.phase !== undefined) { NS.S.phase = a.phase; NS.flag('phase:' + a.phase); }
+    NS.emit('action', a);
+  }
+  function tick() {
+    if (!NS.S || !NS.S.pending.length) return;
+    var now = Date.now(), ran = false;
+    NS.S.pending.sort(function (a, b) { return a.due - b.due; });
+    while (NS.S.pending.length && NS.S.pending[0].due <= now) {
+      var p = NS.S.pending.shift();
+      try { doAction(p.a); } catch (e) { console.error('action failed', e); }
+      ran = true;
+      break; // one action per tick keeps messages paced
+    }
+    if (ran) { NS.save(); NS.emit('change'); }
+  }
+  NS.tick = tick;
+  NS.typingFor = function (thread) {
+    if (!NS.S) return false;
+    var now = Date.now();
+    return NS.S.pending.some(function (p) { return p.a.msg === thread && p.due - now < 3500 && p.due - now > -1000; });
+  };
+  NS.checkEvents = function () {
+    if (!NS.S || !NS.ST) return;
+    var changed = true, guard = 0;
+    while (changed && guard++ < 50) {
+      changed = false;
+      NS.list('events').sort(function (a, b) { return (a.order || 0) - (b.order || 0); }).forEach(function (ev) {
+        if (NS.S.fired[ev.id]) return;
+        if (ev.disabled) return;
+        if (!NS.okReal(ev.when)) return;
+        NS.S.fired[ev.id] = Date.now();
+        NS.S.flags['ev:' + ev.id] = Date.now();
+        NS.runActions(ev.do || [], ev.id);
+        changed = true;
+      });
+    }
+    NS.save(); NS.emit('change');
+  };
+  /* events always use real conditions, even in author "show everything" preview */
+  NS.okReal = function (req) { var p = NS.preview.all; NS.preview.all = false; try { return NS.ok(req); } finally { NS.preview.all = p; } };
+
+  /* ---------- requests (investigative submissions) ---------- */
+  NS.requestsVisible = function () {
+    return NS.list('requests', function (r) { return NS.okReal(r.req) && !NS.S.reqDone[r.id]; }).sort(function (a, b) { return (a.order || 0) - (b.order || 0); });
+  };
+  NS.submitRequest = function (rid, keys) {
+    var r = NS.rec('requests', rid); if (!r) return { ok: false };
+    var th = r.by || 'namjoon';
+    var groups = r.groups || [];
+    var met = groups.map(function (g) { return (g.any || []).some(function (k) { return keys.indexOf(k) >= 0; }); });
+    var ok = met.every(Boolean) && keys.length >= (r.min || 1);
+    NS.S.reqTries[rid] = (NS.S.reqTries[rid] || 0) + 1;
+    if (ok) {
+      NS.S.reqDone[rid] = Date.now();
+      NS.flag('req:' + rid);
+      NS.runActions(r.success || [], 'req:' + rid);
+    } else {
+      var good = groups.filter(function (g, i) { return met[i]; }).map(function (g) { return g.label; });
+      var miss = groups.filter(function (g, i) { return !met[i]; }).map(function (g) { return g.label; });
+      var txt = r.fail || '';
+      NS.S.reqFb = NS.S.reqFb || {};
+      NS.S.reqFb[rid] = { good: good, miss: miss, x: txt, at: Date.now() };
+    }
+    NS.save(); NS.emit('change');
+    return { ok: ok, met: met };
+  };
+
+  /* ---------- dialogue choices ---------- */
+  NS.dialoguesFor = function (thread) {
+    return NS.list('dialogues', function (d) { return (d.thread || 'namjoon') === thread && NS.S.chosen[d.id] === undefined && NS.okReal(d.req); }).sort(function (a, b) { return (a.order || 0) - (b.order || 0); });
+  };
+  NS.choose = function (did, idx) {
+    var d = NS.rec('dialogues', did); if (!d || NS.S.chosen[did] !== undefined) return;
+    var o = (d.opts || [])[idx]; if (!o) return;
+    NS.S.chosen[did] = idx;
+    if (!o.silent) NS.pushThread(d.thread || 'namjoon', { from: 'me', x: o.say || o.label });
+    NS.flag('c:' + did); NS.flag('c:' + did + ':' + idx);
+    if (o.flag) [].concat(o.flag).forEach(function (f) { NS.flag(f); });
+    NS.runActions(o.then || [], 'dlg:' + did);
+  };
+
+  /* ---------- hints ---------- */
+  NS.currentHint = function () {
+    var hs = NS.list('hints').sort(function (a, b) { return (a.order || 0) - (b.order || 0); });
+    for (var i = 0; i < hs.length; i++) { var h = hs[i]; if (NS.okReal(h.req) && !(h.until && NS.okReal(h.until))) return h; }
+    return null;
+  };
+  /* returns the hints revealed so far for the current snag; more=true reveals the next one */
+  NS.askHint = function (more) {
+    var h = NS.currentHint();
+    if (!h) return { none: true, shown: [] };
+    var steps = h.steps || [];
+    var step = NS.S.hintStep[h.id] || 0;
+    if (more || step === 0) step = Math.min(step + 1, steps.length);
+    NS.S.hintStep[h.id] = step; NS.flag('hint:' + h.id); NS.save();
+    return { id: h.id, shown: steps.slice(0, step), total: steps.length };
+  };
+
+  /* ---------- deduction ---------- */
+  NS.checkAnswerText = function (q, val) {
+    var v = NS.norm(val);
+    var hits = (q.answers || []).some(function (a) { return v === NS.norm(a) || (v.length > 3 && v.indexOf(NS.norm(a)) >= 0); });
+    return hits;
+  };
+
+  /* ---------- open/view hooks from apps ---------- */
+  NS.viewed = function (table, id) { NS.flag('view:' + id); };
+  NS.searched = function (q) {
+    var n = NS.norm(q); if (!n) return;
+    var kws = {};
+    NS.list('web').forEach(function (w) { (w.kw || []).forEach(function (k) { kws[NS.norm(k)] = 1; }); });
+    (NS.M.searchKeywords || []).forEach(function (k) { kws[NS.norm(k)] = 1; });
+    for (var k in kws) if (k && (n === k || n.indexOf(k) >= 0 || (k.indexOf(n) >= 0 && n.length >= 4))) NS.flag('search:' + k);
+  };
+
+  /* ---------- solver: simulate a perfect player to check progression ---------- */
+  NS.solve = function (opts) {
+    opts = opts || {};
+    var realS = NS.S, realPrev = NS.preview.all;
+    NS.preview.all = false;
+    var S = NS.freshState(); NS.S = S;
+    var log = [], seen = {};
+    var keysAvail = {};
+    var stopped = false;
+    function f(x) { if (stopped) return false; if (!S.flags[x]) { S.flags[x] = 1; if (opts.stopAt && x === opts.stopAt) stopped = true; return true; } return false; }
+    function okR(r) { return NS.ok(r); }
+    var start = NS.M.startDevice || 'jimin';
+    var steps = 0, changed = true;
+    var devVis = function (id) { return id === start || S.flags['dev:' + id]; };
+    f('introDone');
+    try {
+      while (changed && !stopped && steps++ < 400) {
+        changed = false;
+        var nd = NS.list('devices');
+        nd.forEach(function (d) { if (devVis(d.id) && f('in:' + d.id)) { changed = true; log.push('Unlock ' + d.id); } });
+        var inDev = function (dv) { if (!dv || dv === 'evidence') return true; if (dv === 'world') return false; if (Array.isArray(dv)) return dv.some(function (x) { return S.flags['in:' + x]; }); return !!S.flags['in:' + dv]; };
+        NS.list('convs').forEach(function (c) {
+          var devs = c.devices || [];
+          devs.forEach(function (dv) {
+            if (!S.flags['in:' + dv]) return;
+            if (!NS.visible(c, dv)) return;
+            if (c.folder && c.folder[dv] === 'deleted' && c.recoverReq && c.recoverReq[dv] && !okR(c.recoverReq[dv])) return;
+            if (c.withheld && c.withheld[dv] !== undefined && !okR(c.withheld[dv])) return;
+            if (f('read:' + c.id)) changed = true;
+            seen['convs/' + c.id] = 1;
+            (c.msgs || []).forEach(function (m) {
+              if (m.req && !okR(m.req)) return;
+              if (!NS.timeOk(m.t, dv)) return;
+              if (m.hide && m.hide.indexOf(dv) >= 0) return;
+              if (m.del && m.del.indexOf(dv) >= 0 && !(m.delReq && okR(m.delReq))) return;
+              var k = 'm:' + c.id + ':' + m.id; keysAvail[k] = 1;
+              if (f('saved:' + k)) changed = true;
+            });
+            if (c.draft && c.draft[dv] && okR(c.draftReq)) { if (f('view:draft:' + c.id)) changed = true; }
+          });
+        });
+        ['photos', 'notes', 'mails', 'docs', 'web', 'cal', 'audio', 'calls', 'posts', 'contacts'].forEach(function (t) {
+          NS.list(t).forEach(function (r) {
+            if (t !== 'web' && t !== 'posts' && !inDev(r.device)) return;
+            if ((t === 'photos' || t === 'audio' || t === 'notes') && r.deleted && !(r.delReq && okR(r.delReq))) return;
+            if (t === 'photos' && r.hidden) { var hdv = NS.dev(r.device); if (!okR(hdv.hiddenReq || 'never')) return; }
+            if (t === 'docs' && r.device === 'evidence') { }
+            if (!NS.visible(r)) return;
+            if (t === 'posts' && r.deleted && !(r.delReq && okR(r.delReq))) return;
+            if (t === 'web' && r.kw && r.kw.length && r.hidden) { r.kw.forEach(function (k) { if (f('search:' + NS.norm(k))) changed = true; }); }
+            seen[t + '/' + r.id] = 1;
+            if (f('view:' + r.id)) changed = true;
+            if (t === 'audio' && f('heard:' + r.id)) changed = true;
+            if (t === 'notes' && r.lock && f('solved:' + r.id)) changed = true;
+            if (t === 'mails') (r.att || []).forEach(function (a) { var p2 = String(a).split(':'); var tb = { d: 'docs', p: 'photos', a: 'audio' }[p2[0]]; if (!tb || !NS.rec(tb, p2[1])) return; if (f('view:' + p2[1])) changed = true; keysAvail[tb + ':' + p2[1]] = 1; if (f('saved:' + tb + ':' + p2[1])) changed = true; seen[tb + '/' + p2[1]] = 1; });
+            var k = t + ':' + r.id; keysAvail[k] = 1;
+            if (f('saved:' + k)) changed = true;
+          });
+        });
+        /* search keywords are always typeable */
+        NS.list('web').forEach(function (w) { (w.kw || []).forEach(function (k) { if (f('search:' + NS.norm(k))) changed = true; }); });
+        (NS.M.searchKeywords || []).forEach(function (k) { if (f('search:' + NS.norm(k))) changed = true; });
+        /* events (instant) */
+        NS.list('events').forEach(function (ev) {
+          if (S.fired[ev.id] || ev.disabled || !okR(ev.when)) return;
+          S.fired[ev.id] = 1; f('ev:' + ev.id); changed = true; log.push('Event ' + ev.id);
+          applyActs(ev.do);
+        });
+        /* thread messages saveable */
+        for (var th in S.threads) S.threads[th].forEach(function (m) { var k = 't:' + m.id; if (!keysAvail[k]) { keysAvail[k] = 1; f('saved:' + k); changed = true; } });
+        /* requests */
+        NS.list('requests').forEach(function (r) {
+          if (S.reqDone[r.id] || !okR(r.req)) return;
+          var good = (r.groups || []).every(function (g) { return (g.any || []).some(function (k) { return keysAvail[k]; }); });
+          if (good) { S.reqDone[r.id] = 1; f('req:' + r.id); changed = true; log.push('Request ' + r.id); applyActs(r.success); }
+        });
+        /* dialogues: take canonical / first option */
+        NS.list('dialogues').forEach(function (d) {
+          if (S.chosen[d.id] !== undefined || !okR(d.req)) return;
+          var idx = 0;
+          (d.opts || []).forEach(function (o, i) { if (opts.path === 'alt' ? o.alt : o.canon) idx = i; });
+          var o = (d.opts || [])[idx]; if (!o) return;
+          S.chosen[d.id] = idx; f('c:' + d.id); f('c:' + d.id + ':' + idx); if (o.flag) [].concat(o.flag).forEach(f);
+          changed = true; log.push('Choice ' + d.id + ' → ' + (o.label || idx)); applyActs(o.then);
+        });
+        /* deduction */
+        var dd = NS.rec('deduction', 'main');
+        if (dd && !S.flags['deduced'] && okR(dd.req)) {
+          var evOk = (dd.steps || []).filter(function (s) { return s.type === 'evidence'; }).every(function (s) { return (s.any || []).some(function (k) { return keysAvail[k]; }); });
+          if (evOk) { f('deduced'); changed = true; log.push('Deduction solved'); applyActs(dd.success); }
+        }
+      }
+    } finally { NS.S = realS; NS.preview.all = realPrev; }
+    function applyActs(acts) {
+      (acts || []).forEach(function (a) {
+        if (a.flag) [].concat(a.flag).forEach(f);
+        if (a.device) f('dev:' + a.device);
+        if (a.phase !== undefined) f('phase:' + a.phase);
+        if (a.ending) f('ending:' + a.ending);
+        if (a.msg && a.id) { (S.threads[a.msg] = S.threads[a.msg] || []).push({ id: a.id }); }
+        if (a.me && a.id) { (S.threads[a.me] = S.threads[a.me] || []).push({ id: a.id }); }
+        if (a.clock && a.clock > S.clock.t) S.clock = { t: a.clock, at: Date.now() };
+      });
+    }
+    return { flags: S.flags, log: log, seen: seen, keys: keysAvail, steps: steps };
+  };
+
+  /* ---------- obfuscated story payload ---------- */
+  NS.decodeStory = function (arr) {
+    var key = 'hanseong-roof-0211';
+    var story = {};
+    arr.forEach(function (row) {
+      var bin = atob(row.x), out = '';
+      for (var i = 0; i < bin.length; i++) out += String.fromCharCode(bin.charCodeAt(i) ^ key.charCodeAt(i % key.length));
+      var rec = JSON.parse(decodeURIComponent(escape(out)));
+      var p = row.k.indexOf('/'), t = row.k.slice(0, p), id = row.k.slice(p + 1);
+      (story[t] = story[t] || {})[id] = rec;
+    });
+    return story;
+  };
+
+  setInterval(function () { try { tick(); } catch (e) { console.error(e); } }, 450);
+})();
+

@@ -1,0 +1,1 @@
+window.NS_STORY_ROWS=@@STORY_ROWS@@;

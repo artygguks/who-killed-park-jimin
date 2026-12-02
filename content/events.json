@@ -1,0 +1,569 @@
+{
+  "e_start": {
+    "order": 0,
+    "when": "introDone",
+    "do": [
+      {
+        "d": 2,
+        "msg": "namjoon",
+        "x": "Lab still can’t get into his phone. Six digits."
+      },
+      {
+        "d": 4,
+        "msg": "namjoon",
+        "x": "His mother says he used his little brother’s birthday for everything. Year, month, day. She couldn’t give us more today."
+      },
+      {
+        "d": 3,
+        "device": "jimin",
+        "x": "Park Jimin’s iPhone has been added to the case. Locked · six-digit passcode."
+      }
+    ],
+    "id": "e_start"
+  },
+  "e_unlock": {
+    "order": 1,
+    "when": "in:jimin",
+    "do": [
+      {
+        "d": 1.5,
+        "phase": 1
+      },
+      {
+        "d": 1,
+        "me": "namjoon",
+        "x": "I’m in. 120214. His brother’s birthday."
+      },
+      {
+        "d": 4,
+        "msg": "namjoon",
+        "x": "Fast. The lab’s been at it since eight."
+      },
+      {
+        "d": 4,
+        "msg": "namjoon",
+        "x": "I’m in interviews until five. Can you start on it? His last evening: where he was, who he was talking to."
+      },
+      {
+        "d": 2,
+        "flag": "ask_start"
+      }
+    ],
+    "id": "e_unlock"
+  },
+  "e_h_in": {
+    "order": 2,
+    "when": "visit:hoseok|in:hoseok",
+    "do": [
+      {
+        "d": 8,
+        "msg": "namjoon",
+        "x": "We recovered his messages and a few other apps. Look at the group chat from Hoseok’s side. You’ll see things that aren’t on Jimin’s phone."
+      }
+    ],
+    "id": "e_h_in"
+  },
+  "e_t_in": {
+    "order": 3,
+    "when": "in:taehyung",
+    "do": [
+      {
+        "d": 2,
+        "me": "namjoon",
+        "x": "I’m in Taehyung’s phone."
+      },
+      {
+        "d": 4,
+        "msg": "namjoon",
+        "x": "I won’t ask what the date was."
+      }
+    ],
+    "id": "e_t_in"
+  },
+  "e_s_in": {
+    "order": 4,
+    "when": "visit:sehyun|in:sehyun",
+    "do": [
+      {
+        "d": 5,
+        "msg": "namjoon",
+        "x": "I’m opening Sehyun’s phone too."
+      },
+      {
+        "d": 4,
+        "me": "namjoon",
+        "x": "Be careful with it. It’s someone’s whole life."
+      }
+    ],
+    "id": "e_s_in"
+  },
+  "e_nj_file": {
+    "order": 5,
+    "when": "phase:5",
+    "do": [
+      {
+        "d": 16,
+        "clock": "2026-02-19T23:58"
+      },
+      {
+        "d": 1,
+        "msg": "namjoon",
+        "x": "I pulled the 2025 file. It’s in your inbox."
+      },
+      {
+        "d": 3,
+        "msg": "namjoon",
+        "x": "Three days. No student interviews. Nobody looked at his accounts. His phone was imaged and never opened."
+      },
+      {
+        "d": 4,
+        "msg": "namjoon",
+        "x": "And my name is on it. I countersigned it when I came back from Busan."
+      },
+      {
+        "d": 4,
+        "msg": "namjoon",
+        "x": "If he was being bullied, I want to see it. And I want to know who was behind it."
+      },
+      {
+        "d": 9,
+        "me": "namjoon",
+        "x": "Go home, Namjoon."
+      }
+    ],
+    "id": "e_nj_file"
+  },
+  "e_sj_in": {
+    "order": 6,
+    "when": "visit:seokjin|in:seokjin",
+    "do": [
+      {
+        "d": 25,
+        "me": "namjoon",
+        "x": "Did the lab finish with my phone? I need it back."
+      },
+      {
+        "d": 7,
+        "msg": "namjoon",
+        "x": "Tomorrow."
+      }
+    ],
+    "id": "e_sj_in"
+  },
+  "e_fullext": {
+    "order": 7,
+    "when": "fullext_go",
+    "do": [
+      {
+        "d": 12,
+        "flag": "fullext"
+      },
+      {
+        "d": 0.5,
+        "notify": {
+          "app": "evidence",
+          "title": "Evidence",
+          "x": "Full extraction of Park Jimin’s iPhone complete (requested by Det. Kim Namjoon): an unsent draft, deleted group messages and a deleted photo.",
+          "go": {
+            "dev": "jimin",
+            "app": "messages",
+            "r": {
+              "v": "conv",
+              "id": "c_jh"
+            }
+          },
+          "kind": "device"
+        }
+      },
+      {
+        "d": 5,
+        "notify": {
+          "app": "evidence",
+          "title": "Evidence",
+          "x": "Det. Kim Namjoon added 3 documents to Case Files: lab note, night guard re-interview, east visitor lot plate log.",
+          "go": {
+            "app": "evidence",
+            "r": {
+              "v": "files"
+            }
+          },
+          "kind": "device"
+        }
+      },
+      {
+        "d": 14,
+        "me": "namjoon",
+        "x": "You re-interviewed the guard. Without me."
+      },
+      {
+        "d": 9,
+        "msg": "namjoon",
+        "x": "Yes."
+      }
+    ],
+    "id": "e_fullext"
+  },
+  "e_confront": {
+    "order": 8,
+    "when": "confronted",
+    "do": [
+      {
+        "d": 8,
+        "clock": "2026-03-10T18:45",
+        "phase": 9
+      },
+      {
+        "d": 1,
+        "msg": "namjoon",
+        "x": "I sat on a bench with Taehyung today. He asked me what I’m going to do."
+      },
+      {
+        "d": 7,
+        "me": "namjoon",
+        "x": "What did you tell him?"
+      },
+      {
+        "d": 8,
+        "msg": "namjoon",
+        "x": "That I already signed one file I shouldn’t have."
+      },
+      {
+        "d": 10,
+        "clock": "2026-03-13T23:00"
+      },
+      {
+        "d": 1,
+        "notify": {
+          "app": "mail",
+          "title": "Kim Namjoon",
+          "x": "Final report — 2026-HS-0211 · 2 attachments",
+          "go": {
+            "dev": "seokjin_work",
+            "app": "mail",
+            "r": {
+              "v": "mail",
+              "id": "ml_sjw_reports"
+            }
+          }
+        }
+      },
+      {
+        "d": 3,
+        "msg": "namjoon",
+        "x": "I wrote two. Read both."
+      }
+    ],
+    "id": "e_confront"
+  },
+  "e_final_ask": {
+    "order": 9,
+    "when": [
+      "ev:e_confront",
+      "view:d_nj_official",
+      "view:d_nj_conf"
+    ],
+    "do": [
+      {
+        "d": 4,
+        "clock": "2026-03-13T23:40"
+      },
+      {
+        "d": 1,
+        "msg": "namjoon",
+        "x": "One of them goes to the Chief at nine."
+      },
+      {
+        "d": 5,
+        "msg": "namjoon",
+        "x": "Tell me which."
+      },
+      {
+        "d": 1,
+        "flag": "askwhich"
+      }
+    ],
+    "id": "e_final_ask"
+  },
+  "e_epi1": {
+    "order": 10,
+    "when": "epi1",
+    "do": [
+      {
+        "d": 7,
+        "clock": "2026-03-16T08:20"
+      },
+      {
+        "d": 1,
+        "notify": {
+          "app": "news",
+          "title": "The Seoul Courier",
+          "x": "Footage from 2025 Hanseong death surfaces after anonymous tip",
+          "go": {
+            "app": "evidence",
+            "r": {
+              "v": "web",
+              "id": "w_courier_tip"
+            }
+          }
+        }
+      },
+      {
+        "d": 5,
+        "msg": "namjoon",
+        "x": "Did you see? Someone sent the school board a backup server with the roof camera from last February. The one that was supposed to be broken."
+      },
+      {
+        "d": 4,
+        "msg": "namjoon",
+        "x": "It wasn’t me."
+      },
+      {
+        "d": 8,
+        "clock": "2026-03-18T10:05"
+      },
+      {
+        "d": 1,
+        "notify": {
+          "app": "news",
+          "title": "The Seoul Courier",
+          "x": "Mayor Park Geunhee resigns",
+          "go": {
+            "app": "evidence",
+            "r": {
+              "v": "web",
+              "id": "w_courier_resign"
+            }
+          }
+        }
+      },
+      {
+        "d": 6,
+        "notify": {
+          "app": "news",
+          "title": "Hanseong Academy",
+          "x": "An independent review, a counsellor for scholarship students, and a memorial assembly for Kim Sehyun",
+          "go": {
+            "app": "evidence",
+            "r": {
+              "v": "web",
+              "id": "w_hanseong_review"
+            }
+          }
+        }
+      },
+      {
+        "d": 6,
+        "clock": "2026-03-23T12:45"
+      },
+      {
+        "d": 2,
+        "msg": "namjoon",
+        "x": "Taehyung texted me from the memorial assembly. Kang read a speech. Then a scholarship student walked up to the microphone without being asked and said, “Kim Sehyun was my friend.” Then others did."
+      },
+      {
+        "d": 3,
+        "flag": "epi2"
+      }
+    ],
+    "id": "e_epi1"
+  },
+  "e_epi2": {
+    "order": 11,
+    "when": "epi2",
+    "do": [
+      {
+        "d": 8,
+        "clock": "2026-04-06T08:41"
+      },
+      {
+        "d": 1,
+        "msg": "namjoon",
+        "x": "Your desk is empty."
+      },
+      {
+        "d": 4,
+        "msg": "namjoon",
+        "x": "Seokjin."
+      },
+      {
+        "d": 5,
+        "sys": "This phone was found in his desk drawer that morning, next to a badge, a gun and a resignation letter.",
+        "thread": "namjoon"
+      },
+      {
+        "d": 8,
+        "clock": "2026-09-14T16:20",
+        "phase": 10
+      },
+      {
+        "d": 1,
+        "notify": {
+          "app": "news",
+          "title": "The Seoul Courier",
+          "x": "Six months on, Hanseong remembers Kim Sehyun",
+          "go": {
+            "app": "evidence",
+            "r": {
+              "v": "web",
+              "id": "w_courier_plaque"
+            }
+          }
+        }
+      },
+      {
+        "d": 5,
+        "msg": "namjoon",
+        "img": "p_nj_plaque",
+        "x": "Six months. There are always flowers."
+      },
+      {
+        "d": 5,
+        "msg": "namjoon",
+        "x": "I don’t know why I still write to this number."
+      },
+      {
+        "d": 3,
+        "flag": "epilogueDone"
+      },
+      {
+        "d": 14,
+        "device": "namjoon",
+        "title": "Epilogue",
+        "x": "Det. Kim Namjoon’s phone is open. See the same month from the other side."
+      }
+    ],
+    "id": "e_epi2"
+  },
+  "e_epiA1": {
+    "order": 12,
+    "when": "epiA1",
+    "do": [
+      {
+        "d": 4,
+        "notify": {
+          "app": "news",
+          "title": "The Seoul Courier",
+          "x": "Detective arrested in death of mayor’s son",
+          "go": {
+            "app": "evidence",
+            "r": {
+              "v": "web",
+              "id": "w_courier_arrest"
+            }
+          }
+        }
+      },
+      {
+        "d": 5,
+        "msg": "namjoon",
+        "x": "I told your mother before the press did. Like you asked."
+      },
+      {
+        "d": 5,
+        "sys": "This phone was entered into evidence at 09:40 on 14 March 2026 · bag 2026-HS-0211-07.",
+        "thread": "namjoon"
+      },
+      {
+        "d": 8,
+        "clock": "2026-03-16T08:20"
+      },
+      {
+        "d": 1,
+        "notify": {
+          "app": "news",
+          "title": "The Seoul Courier",
+          "x": "Footage from 2025 Hanseong death surfaces after anonymous tip",
+          "go": {
+            "app": "evidence",
+            "r": {
+              "v": "web",
+              "id": "w_courier_tip"
+            }
+          }
+        }
+      },
+      {
+        "d": 8,
+        "clock": "2026-09-14T16:20",
+        "phase": 10
+      },
+      {
+        "d": 1,
+        "notify": {
+          "app": "news",
+          "title": "The Seoul Courier",
+          "x": "Trial of former detective to open next month",
+          "go": {
+            "app": "evidence",
+            "r": {
+              "v": "web",
+              "id": "w_courier_trial"
+            }
+          }
+        }
+      },
+      {
+        "d": 3,
+        "flag": "epilogueDone"
+      },
+      {
+        "d": 14,
+        "device": "namjoon",
+        "title": "Epilogue",
+        "x": "Det. Kim Namjoon’s phone is open. See the same month from the other side."
+      }
+    ],
+    "id": "e_epiA1"
+  },
+  "e_doubt1": {
+    "order": 8.6,
+    "when": [
+      "view:d_nj_official",
+      "view:d_nj_conf",
+      "ev:e_confront",
+      "nj_doubt1"
+    ],
+    "do": [
+      {
+        "d": 1.5,
+        "msg": "namjoon",
+        "x": "On the first day you told me he studied at the library before either of us had opened his phone."
+      }
+    ],
+    "id": "e_doubt1"
+  },
+  "e_doubt2": {
+    "order": 8.7,
+    "when": [
+      "view:d_nj_official",
+      "view:d_nj_conf",
+      "ev:e_confront",
+      "nj_doubt2"
+    ],
+    "do": [
+      {
+        "d": 2.5,
+        "msg": "namjoon",
+        "x": "When I asked if you worked Sehyun’s case, you didn’t answer. I should have asked again."
+      }
+    ],
+    "id": "e_doubt2"
+  },
+  "e_doubt3": {
+    "order": 8.8,
+    "when": [
+      "view:d_nj_official",
+      "view:d_nj_conf",
+      "ev:e_confront",
+      "nj_doubt3"
+    ],
+    "do": [
+      {
+        "d": 3.5,
+        "msg": "namjoon",
+        "x": "You said you always take scene photos on your own phone. You never did. Not once in three years."
+      }
+    ],
+    "id": "e_doubt3"
+  }
+}

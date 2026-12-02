@@ -1,0 +1,13 @@
+#!/usr/bin/env bash
+# Build the game from source and run every check. Used by CI before any deploy.
+set -euo pipefail
+cd "$(dirname "$0")/.."
+node build.js --studio
+node test/references.js
+node test/solve.js
+node test/reader.js
+node test/audio.js
+touch .nojekyll
+python3 prepare-player.py   # reader release in _site/, runs validate-progression.cjs and validate-pacing.cjs
+python3 prepare-writer.py   # private Writer in writer-preview/ (never deployed)
+echo "All checks passed."
