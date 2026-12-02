@@ -173,7 +173,10 @@
     NS.lsDel(SAVE_KEY);
     NS.lsDel(SAVE_KEY + '_recovery');
     refreshSaveSnapshot();
-    NS.S = NS.freshState(); NS.save(true);
+    var language = NS.S && NS.S.settings && NS.S.settings.language;
+    NS.S = NS.freshState();
+    if (language) NS.S.settings.language = language;
+    NS.save(true);
   };
   NS.exportSave = function () { return 'NSFP1.' + btoa(unescape(encodeURIComponent(JSON.stringify(NS.S)))); };
   NS.recoveryCode = function () {
