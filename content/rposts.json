@@ -4,26 +4,30 @@
     "by": "paperclock",
     "t": "2026-02-11T11:09",
     "title": "Courier: Park Jimin found dead at Hanseong Academy",
-    "body": "The Courier says staff found him in the courtyard early this morning. Police confirmed an investigation. Putting the article here so we can follow it without sharing screenshots of screenshots.",
+    "body": "Courier just put this up. Staff found him in a courtyard at Hanseong a little after 5 a.m. Police say they’re investigating and haven’t ruled anything out.\n\nPosting the article itself so we stop passing around screenshots of screenshots. I’ll keep a dated timeline in the comments as things come out.",
     "fr": {
       "title": "Le Courier annonce la mort de Park Jimin au lycée Hanseong",
-      "body": "D’après le Courier, le personnel l’a retrouvé dans la cour tôt ce matin. La police confirme qu’une enquête est en cours. Je mets l’article ici pour qu’on puisse suivre les mises à jour sans se renvoyer les mêmes captures d’écran."
+      "body": "Le Courier vient de publier ça. Le personnel l’a trouvé dans une cour de Hanseong peu après 5 h. La police dit qu’elle enquête et n’écarte aucune piste.\n\nJe mets l’article lui-même pour qu’on arrête de faire tourner des captures de captures. Je tiendrai une chronologie datée en commentaire au fur et à mesure."
     },
-    "score": 46,
+    "score": 1840,
     "flair": "News",
-    "cites": ["web:w_courier_jimin"],
+    "cites": [
+      "web:w_courier_jimin"
+    ],
     "rel": "accurate",
     "comments": [
       {
         "id": "courier_quote",
         "by": "sourceorblank",
         "t": "2026-02-11T11:19",
-        "body": "The police line in the article is that they haven’t ruled anything out. That’s as much as the article says about how he died.",
+        "body": "“Haven’t ruled anything out” is the only police line in the whole piece. Everything else is the school and the mayor’s office.",
         "fr": {
-          "body": "La police dit qu’elle n’écarte aucune piste. L’article ne dit rien de plus sur les circonstances de sa mort."
+          "body": "« N’écarte aucune piste », c’est la seule phrase de la police dans tout l’article. Le reste, c’est l’école et le cabinet du maire."
         },
-        "score": 17,
-        "cites": ["web:w_courier_jimin"],
+        "score": 412,
+        "cites": [
+          "web:w_courier_jimin"
+        ],
         "rel": "accurate"
       },
       {
@@ -31,14 +35,65 @@
         "parent": "courier_quote",
         "by": "secondcupmod",
         "t": "2026-02-11T11:25",
-        "body": "Please leave students’ accounts and photos out of this thread. If the article changes, link the update.",
+        "body": "Mod note: no students’ accounts, no photos from group chats. If the article changes, link the update. — mods",
         "fr": {
-          "body": "Merci de ne pas partager de comptes ou de photos d’élèves ici. Si l’article est mis à jour, partagez le lien."
+          "body": "Note de modération : pas de comptes d’élèves, pas de photos tirées de conversations de groupe. Si l’article change, partagez la mise à jour. — la modération"
         },
-        "score": 9,
+        "score": 233,
         "cites": [],
         "rel": "irrelevant",
         "mod": true
+      },
+      {
+        "id": "first_council",
+        "by": "latecommuter",
+        "t": "2026-02-11T14:32",
+        "body": "council president AND the mayor’s son. that school is going to lock down so hard",
+        "fr": {
+          "body": "président du conseil ET fils du maire. l’école va tout verrouiller"
+        },
+        "score": 301,
+        "cites": [],
+        "rel": "partial"
+      },
+      {
+        "id": "first_gangnam",
+        "by": "stationexitfive",
+        "t": "2026-02-11T14:51",
+        "body": "For people outside Korea: Hanseong is one of the private academies in Gangnam that families plan around from primary school. Boarding, very selective, a lot of famous surnames. A death there will be front-page news here for days.",
+        "fr": {
+          "body": "Pour ceux qui ne sont pas en Corée : Hanseong fait partie de ces lycées privés de Gangnam que les familles visent dès l’école primaire. Internat, très sélectif, beaucoup de noms connus. Une mort là-bas, ça va faire la une pendant des jours."
+        },
+        "score": 688,
+        "cites": [],
+        "rel": "accurate"
+      },
+      {
+        "id": "first_follow",
+        "by": "tinysidetab",
+        "t": "2026-02-11T15:40",
+        "body": "commenting to follow",
+        "fr": {
+          "body": "je commente pour suivre"
+        },
+        "score": 12,
+        "cites": [],
+        "rel": "irrelevant"
+      },
+      {
+        "id": "first_timeline",
+        "by": "paperclock",
+        "t": "2026-02-11T16:05",
+        "body": "Timeline so far (Seoul time):\n- Wed 11 Feb, shortly after 05:00: found by staff (school, via Courier)\n- 11:02: Courier report\n- 13:00: principal’s statement\n- 14:10: Courier update, students told to stay in residence halls\nI’ll add sources as they come.",
+        "fr": {
+          "body": "Chronologie pour l’instant (heure de Séoul) :\n- mer. 11 fév., peu après 5 h : trouvé par le personnel (l’école, via le Courier)\n- 11 h 02 : article du Courier\n- 13 h : communiqué du proviseur\n- 14 h 10 : mise à jour du Courier, les élèves doivent rester à l’internat\nJ’ajoute les sources au fur et à mesure."
+        },
+        "score": 959,
+        "cites": [
+          "web:w_courier_jimin",
+          "web:w_hanseong_stmt26"
+        ],
+        "rel": "accurate"
       }
     ]
   },
@@ -47,26 +102,30 @@
     "by": "stationexitfive",
     "t": "2026-02-11T13:06",
     "title": "The principal’s statement is up",
-    "body": "Hanseong has posted a statement. It says counsellors are available in Hall A and asks people to respect the family’s privacy. If someone has a link to a later update from the school, please add it here.",
+    "body": "Hanseong has posted a statement. Counsellors in Hall A, “cooperating fully with the authorities,” please respect the family’s privacy. It reads exactly like every school statement I’ve ever read, which is either reassuring or not.",
     "fr": {
       "title": "Le proviseur a publié un communiqué",
-      "body": "Hanseong a publié un communiqué. Le lycée indique que des psychologues accueillent les élèves au bâtiment A et demande qu’on respecte la vie privée de la famille. Si vous voyez passer une mise à jour du lycée, mettez le lien ici."
+      "body": "Hanseong a publié un communiqué. Une équipe d’écoute dans le hall A, « coopère pleinement avec les autorités », merci de respecter la vie privée de la famille. Ça ressemble exactement à tous les communiqués d’école que j’ai lus. Rassurant ou pas, à vous de voir."
     },
-    "score": 28,
+    "score": 402,
     "flair": "Discussion",
-    "cites": ["web:w_hanseong_stmt26"],
+    "cites": [
+      "web:w_hanseong_stmt26"
+    ],
     "rel": "accurate",
     "comments": [
       {
         "id": "school_tone",
         "by": "latecommuter",
         "t": "2026-02-11T13:12",
-        "body": "Does “cooperating fully” mean they’ve already given the police everything? I don’t know how these statements usually read.",
+        "body": "does “cooperating fully” mean they already handed everything over?? or is that just what you say",
         "fr": {
-          "body": "« Coopérer pleinement », ça veut dire qu’ils ont déjà tout transmis à la police ? Je ne connais pas les habitudes pour ce genre de communiqué."
+          "body": "« coopère pleinement », ça veut dire qu’ils ont déjà tout donné ?? ou c’est juste ce qu’on dit"
         },
-        "score": 5,
-        "cites": ["web:w_hanseong_stmt26"],
+        "score": 57,
+        "cites": [
+          "web:w_hanseong_stmt26"
+        ],
         "rel": "partial"
       },
       {
@@ -74,17 +133,19 @@
         "parent": "school_tone",
         "by": "sourceorblank",
         "t": "2026-02-11T13:18",
-        "body": "Could just mean they’re answering requests as they come. The statement doesn’t list what’s been handed over.",
+        "body": "It’s what you say. The statement doesn’t list anything.",
         "fr": {
-          "body": "Ça peut juste vouloir dire qu’ils répondent aux demandes de la police au fur et à mesure. Le communiqué ne précise pas ce qu’ils ont transmis."
+          "body": "C’est ce qu’on dit. Le communiqué ne détaille rien."
         },
-        "score": 11,
-        "cites": ["web:w_hanseong_stmt26"],
+        "score": 140,
+        "cites": [
+          "web:w_hanseong_stmt26"
+        ],
         "rel": "accurate"
       },
       {
         "id": "statement_removed",
-        "by": "tinysidetab",
+        "by": "hangangjogger",
         "t": "2026-02-11T13:27",
         "body": "[Removed by moderators]",
         "fr": {
@@ -100,14 +161,41 @@
         "parent": "statement_removed",
         "by": "secondcupmod",
         "t": "2026-02-11T13:29",
-        "body": "Removed under rule 2. Please stop reposting a student’s name.",
+        "body": "Removed under rule 2. Please stop posting a student’s name, however sure you are. — mods",
         "fr": {
-          "body": "Message supprimé en vertu de la règle 2. Merci d’arrêter de republier le nom d’un élève."
+          "body": "Supprimé en vertu de la règle 2. Arrêtez de publier le nom d’un élève, même si vous êtes sûrs de vous. — la modération"
         },
-        "score": 8,
+        "score": 96,
         "cites": [],
         "rel": "irrelevant",
         "mod": true
+      },
+      {
+        "id": "statement_everything",
+        "by": "greywindowbus",
+        "t": "2026-02-11T14:40",
+        "body": "“He had everything to live for.” I think this sentence is strange in a statement from a school. It is already an answer to a question nobody asked.",
+        "fr": {
+          "body": "« Il avait tout pour être heureux. » Je trouve cette phrase bizarre dans un communiqué d’école. C’est déjà la réponse à une question que personne n’a posée."
+        },
+        "score": 213,
+        "cites": [
+          "web:w_hanseong_stmt26"
+        ],
+        "rel": "partial"
+      },
+      {
+        "id": "statement_everything_r",
+        "by": "sourceorblank",
+        "t": "2026-02-11T14:58",
+        "body": "Or it’s a cliché. Principals use it about every student.",
+        "fr": {
+          "body": "Ou c’est un cliché. Les proviseurs le disent de tous les élèves."
+        },
+        "score": 61,
+        "cites": [],
+        "rel": "accurate",
+        "parent": "statement_everything"
       }
     ]
   },
@@ -115,27 +203,31 @@
     "id": "rp_camera_gap",
     "by": "rooftopreceipt",
     "t": "2026-02-12T09:39",
-    "title": "Why was the repair booked for the 16th?",
-    "body": "The Courier says the fault was reported on 1 February and the repair was booked for the 16th. Two weeks sounds like a long wait. Could the school have decided to leave those cameras off until then? That’s a guess. I’d like to know when the contractor could actually come.",
+    "title": "The roof cameras were “broken” for nine days and nobody fixed them. This was not an accident.",
+    "body": "Read the Courier piece slowly.\n\n1) The roof-access cameras “stopped working” around 1 February.\n2) The repair was booked for the 16th. Two WEEKS. At a school where parents pay what they pay.\n3) The gate cameras and the residence hall cameras? Working fine.\n4) The letter to families on Wednesday night didn’t mention the fault at all. Parents had to find out from a newspaper.\n\nSo the one place on campus nobody could see was the one place it happened, and the school sat on it. That isn’t bad luck. Someone decided those cameras could stay off.",
     "fr": {
-      "title": "Pourquoi la réparation était-elle prévue pour le 16 ?",
-      "body": "D’après le Courier, la panne a été signalée le 1er février et l’intervention était prévue pour le 16. Deux semaines, ça me paraît long. Le lycée a peut-être choisi de laisser les caméras hors service jusque-là ? Je n’en sais rien. J’aimerais savoir quand le prestataire pouvait intervenir."
+      "title": "Les caméras du toit étaient « en panne » depuis neuf jours et personne ne les a réparées. Ce n’est pas un accident.",
+      "body": "Lisez l’article du Courier tranquillement.\n\n1) Les caméras de l’accès au toit « sont tombées en panne » vers le 1er février.\n2) La réparation était prévue le 16. Deux SEMAINES. Dans une école où les parents paient ce qu’ils paient.\n3) Les caméras de l’entrée et de l’internat ? Elles marchaient très bien.\n4) La lettre aux familles mercredi soir ne parlait pas du tout de la panne. Les parents l’ont appris par un journal.\n\nDonc le seul endroit du campus que personne ne pouvait voir, c’est l’endroit où c’est arrivé, et l’école n’a rien dit. Ce n’est pas de la malchance. Quelqu’un a décidé que ces caméras pouvaient rester éteintes."
     },
-    "score": 62,
+    "score": 2903,
     "flair": "Theory",
-    "cites": ["web:w_courier_cams"],
-    "rel": "partial",
+    "cites": [
+      "web:w_courier_cams"
+    ],
+    "rel": "misleading",
     "comments": [
       {
         "id": "camera_whole_school",
         "by": "latecommuter",
         "t": "2026-02-12T09:48",
-        "body": "So the whole campus went two weeks without cameras? That’s what I got from the first version.",
+        "body": "wait so the WHOLE campus had no cameras for two weeks??",
         "fr": {
-          "body": "Donc tout le campus est resté deux semaines sans caméras ? C’est ce que j’ai compris en lisant la première version."
+          "body": "attends donc TOUT le campus était sans caméras pendant deux semaines ??"
         },
-        "score": 4,
-        "cites": ["web:w_courier_cams"],
+        "score": 388,
+        "cites": [
+          "web:w_courier_cams"
+        ],
         "rel": "misread"
       },
       {
@@ -143,12 +235,15 @@
         "parent": "camera_whole_school",
         "by": "paperclock",
         "t": "2026-02-12T12:06",
-        "body": "The Courier corrected that. The fault affected the roof-access cameras. The school says cameras at the gates and residence halls were working.",
+        "body": "No. The Courier corrected that at 11:40. Only the main building’s roof-access cameras. The school says the gates and the residence halls were working.",
         "fr": {
-          "body": "Le Courier a publié un correctif. La panne concernait les caméras de l’accès au toit. D’après le lycée, celles des entrées et des internats fonctionnaient."
+          "body": "Non. Le Courier a corrigé ça à 11 h 40. Seulement les caméras de l’accès au toit du bâtiment principal. L’école dit que l’entrée et l’internat fonctionnaient."
         },
-        "score": 24,
-        "cites": ["web:w_courier_cams", "web:w_courier_corrections"],
+        "score": 512,
+        "cites": [
+          "web:w_courier_cams",
+          "web:w_courier_corrections"
+        ],
         "rel": "accurate"
       },
       {
@@ -156,25 +251,133 @@
         "parent": "camera_scope",
         "by": "latecommuter",
         "t": "2026-02-12T12:19",
-        "body": "Got it. I’d already told a friend it was every camera. Sent her the correction just now.",
+        "body": "got it. i already told someone it was every camera, sending them the correction",
         "fr": {
-          "body": "Ah, d’accord. J’avais déjà dit à une amie que c’était toutes les caméras. Je viens de lui envoyer le correctif."
+          "body": "ok. j’avais déjà dit à quelqu’un que c’était toutes les caméras, je lui envoie le rectificatif"
         },
-        "score": 10,
-        "cites": ["web:w_courier_corrections"],
+        "score": 97,
+        "cites": [
+          "web:w_courier_corrections"
+        ],
         "rel": "accurate"
       },
       {
         "id": "camera_timeline",
         "by": "sourceorblank",
         "t": "2026-02-12T12:27",
-        "body": "A repair date doesn’t tell us why it took that long to book. Is there a source for anyone deliberately delaying it?",
+        "body": "Source for “someone decided”? The article says the fault was reported to a contractor on the 1st and the visit was booked for the 16th. That’s a slow contractor. It isn’t a decision.",
         "fr": {
-          "body": "La date d’intervention n’explique pas le délai. Il y a une source qui montre que quelqu’un a fait traîner exprès ?"
+          "body": "Une source pour « quelqu’un a décidé » ? L’article dit que la panne a été signalée à un prestataire le 1er et que l’intervention était prévue le 16. C’est un prestataire lent. Ce n’est pas une décision."
         },
-        "score": 15,
-        "cites": ["web:w_courier_cams"],
+        "score": 164,
+        "cites": [
+          "web:w_courier_cams"
+        ],
         "rel": "accurate"
+      },
+      {
+        "id": "camera_agree",
+        "by": "latecommuter",
+        "t": "2026-02-12T10:02",
+        "body": "this is what i’ve been saying since yesterday. who books a repair two weeks out at a school like THAT",
+        "fr": {
+          "body": "c’est ce que je dis depuis hier. qui programme une réparation deux semaines plus tard dans une école comme CELLE-LÀ"
+        },
+        "score": 1204,
+        "cites": [],
+        "rel": "misleading"
+      },
+      {
+        "id": "camera_local",
+        "by": "stationexitfive",
+        "t": "2026-02-12T10:20",
+        "body": "I’ll say this as someone who lives here: contractors in Gangnam are not slow for schools like Hanseong. Two weeks surprised me too.",
+        "fr": {
+          "body": "Je le dis en tant qu’habitant : à Gangnam, les prestataires ne traînent pas pour des écoles comme Hanseong. Deux semaines, ça m’a surpris aussi."
+        },
+        "score": 731,
+        "cites": [],
+        "rel": "partial"
+      },
+      {
+        "id": "camera_whom",
+        "by": "rooftopreceipt",
+        "t": "2026-02-12T12:40",
+        "body": "“Reported to a contractor” according to who? The school. Every single fact about those cameras comes from the school.",
+        "fr": {
+          "body": "« Signalée à un prestataire », d’après qui ? L’école. Absolument tout ce qu’on sait sur ces caméras vient de l’école."
+        },
+        "score": 455,
+        "cites": [],
+        "rel": "misleading",
+        "parent": "camera_timeline"
+      },
+      {
+        "id": "camera_convinced",
+        "by": "platformsoft",
+        "t": "2026-02-12T13:15",
+        "body": "I came in thinking this sub was getting carried away. Point 4 got me. Why leave it out of the letter to parents?",
+        "fr": {
+          "body": "Je suis arrivé en pensant que ce sub s’emballait. C’est le point 4 qui m’a convaincu. Pourquoi ne pas en parler dans la lettre aux parents ?"
+        },
+        "score": 602,
+        "cites": [],
+        "rel": "misleading"
+      },
+      {
+        "id": "camera_homepage",
+        "by": "tinysidetab",
+        "t": "2026-02-13T08:51",
+        "body": "small thing but: the school put the fault on its own website on 3 February. a week before. with the dates. if you were planning to hide something up there, would you announce the blind spot on your homepage?",
+        "fr": {
+          "body": "petit détail : l’école a mis la panne sur son propre site le 3 février. une semaine avant. avec les dates. si tu prévoyais de cacher quelque chose là-haut, tu annoncerais l’angle mort sur ta page d’accueil ?"
+        },
+        "score": 41,
+        "cites": [
+          "web:w_hanseong_facilities"
+        ],
+        "rel": "accurate"
+      },
+      {
+        "id": "camera_papertrail",
+        "by": "rooftopreceipt",
+        "t": "2026-02-13T09:20",
+        "body": "Or they posted it so there’d be a paper trail. That’s what you do.",
+        "fr": {
+          "body": "Ou ils l’ont publié pour avoir une trace écrite. C’est exactement ce qu’on fait dans ces cas-là."
+        },
+        "score": 38,
+        "cites": [],
+        "rel": "misleading",
+        "parent": "camera_homepage"
+      },
+      {
+        "id": "camera_anyone",
+        "by": "sourceorblank",
+        "t": "2026-02-13T09:41",
+        "body": "Or the more boring version: anyone who read that page knew the roof wasn’t being watched. Students, parents, delivery drivers. That’s not a school plot. It’s a public notice.",
+        "fr": {
+          "body": "Ou la version plus banale : n’importe qui ayant lu cette page savait que le toit n’était pas surveillé. Élèves, parents, livreurs. Ce n’est pas un complot de l’école. C’est un avis public."
+        },
+        "score": 19,
+        "cites": [],
+        "rel": "accurate",
+        "parent": "camera_homepage"
+      },
+      {
+        "id": "camera_revisit",
+        "by": "paperclock",
+        "t": "2026-03-16T09:02",
+        "body": "Coming back to this thread after today’s report. The camera that mattered turned out to be a 2025 roof camera, the one the school said wasn’t working the night Kim Sehyun died. This thread was about the 2026 fault. Different year, different claim. Leaving this here for anyone who saved the original post.",
+        "fr": {
+          "body": "Je reviens sur ce fil après l’article d’aujourd’hui. La caméra qui comptait, c’était une caméra du toit en 2025, celle dont l’école disait qu’elle ne marchait pas la nuit où Kim Sehyun est mort. Ce fil parlait de la panne de 2026. Autre année, autre affirmation. Je laisse ça ici pour ceux qui ont enregistré le post d’origine."
+        },
+        "score": 227,
+        "cites": [
+          "web:w_courier_tip"
+        ],
+        "rel": "accurate",
+        "req": "epi1|epiA1"
       }
     ]
   },
@@ -183,28 +386,38 @@
     "by": "stationexitfive",
     "t": "2026-03-18T10:03",
     "title": "Mayor Park has resigned",
-    "body": "The Courier reports that Park Geunhee is stepping down immediately. He mentioned Kim Sehyun in the statement and left without taking questions.",
+    "body": "Mayor Park is stepping down immediately. Short statement at City Hall, no questions. He named Kim Sehyun.",
     "fr": {
       "title": "Le maire Park a démissionné",
-      "body": "D’après le Courier, Park Geunhee quitte ses fonctions avec effet immédiat. Il a évoqué Kim Sehyun dans sa déclaration, puis il est parti sans répondre aux questions."
+      "body": "Le maire Park démissionne avec effet immédiat. Brève déclaration à l’hôtel de ville, pas de questions. Il a nommé Kim Sehyun."
     },
-    "score": 42,
+    "score": 4410,
     "flair": "News",
-    "req": ["epi1", "ending:canon"],
-    "cites": ["web:w_courier_resign"],
+    "req": [
+      "epi1",
+      "ending:canon"
+    ],
+    "cites": [
+      "web:w_courier_resign"
+    ],
     "rel": "accurate",
     "comments": [
       {
         "id": "resign_questions",
         "by": "rooftopreceipt",
         "t": "2026-03-18T10:04",
-        "body": "I want to know what he meant by “failures that occurred under my oversight.” Wish somebody had been able to ask him.",
+        "body": "“Failures that occurred under my oversight.” Which ones? Wish somebody had been allowed to ask.",
         "fr": {
-          "body": "J’aimerais savoir ce qu’il entend par les « défaillances survenues sous ma responsabilité ». Dommage que personne n’ait pu lui poser la question."
+          "body": "« Les manquements survenus sous ma responsabilité. » Lesquels ? J’aurais voulu que quelqu’un puisse poser la question."
         },
-        "score": 12,
-        "req": ["epi1", "ending:canon"],
-        "cites": ["web:w_courier_resign"],
+        "score": 802,
+        "req": [
+          "epi1",
+          "ending:canon"
+        ],
+        "cites": [
+          "web:w_courier_resign"
+        ],
         "rel": "accurate"
       },
       {
@@ -212,14 +425,51 @@
         "parent": "resign_questions",
         "by": "paperclock",
         "t": "2026-03-18T10:13",
-        "body": "Same. I’ve added the statement to my timeline. There’s still a question mark in that column.",
+        "body": "Same. It’s in the timeline. The column next to it still says “?”.",
         "fr": {
-          "body": "Pareil. J’ai ajouté sa déclaration à ma chronologie. Il y a toujours un point d’interrogation dans cette colonne."
+          "body": "Pareil. C’est dans la chronologie. La colonne d’à côté dit toujours « ? »."
         },
-        "score": 7,
-        "req": ["epi1", "ending:canon"],
-        "cites": ["web:w_courier_resign"],
+        "score": 311,
+        "req": [
+          "epi1",
+          "ending:canon"
+        ],
+        "cites": [
+          "web:w_courier_resign"
+        ],
         "rel": "accurate"
+      },
+      {
+        "id": "resign_name",
+        "by": "platformsoft",
+        "t": "2026-03-18T10:40",
+        "body": "He named the other boy. Not his son. I don’t know what to do with that.",
+        "fr": {
+          "body": "Il a nommé l’autre garçon. Pas son fils. Je ne sais pas quoi en faire."
+        },
+        "score": 1530,
+        "cites": [],
+        "rel": "accurate",
+        "req": [
+          "epi1",
+          "ending:canon"
+        ]
+      },
+      {
+        "id": "resign_unease",
+        "by": "rooftopreceipt",
+        "t": "2026-03-18T11:02",
+        "body": "And the police case on his son? Still nothing. Footage on Monday, resignation on Wednesday, and not one word from the police since February.",
+        "fr": {
+          "body": "Et l’enquête sur son fils ? Toujours rien. La vidéo lundi, la démission mercredi, et pas un mot de la police depuis février."
+        },
+        "score": 644,
+        "cites": [],
+        "rel": "partial",
+        "req": [
+          "epi1",
+          "ending:canon"
+        ]
       }
     ]
   },
@@ -227,29 +477,33 @@
     "id": "rp_arrest",
     "by": "paperclock",
     "t": "2026-03-14T09:35",
-    "title": "Courier breaking news: a detective has been charged",
-    "body": "The Courier reports that a detective who led the investigation has been arrested and charged in connection with Park Jimin’s death. I’m linking the article here so people have something to read before sharing the headlines.",
+    "title": "Courier: the detective who led the investigation has been charged",
+    "body": "Courier: Kim Seokjin, 35, the detective who led the original investigation, has been charged with murder. Police say he was the older half-brother of Kim Sehyun.\n\nLinking it so people read the article and not just the headline.",
     "fr": {
-      "title": "Le Courier annonce la mise en accusation d’un inspecteur",
-      "body": "Selon le Courier, un inspecteur qui dirigeait l’enquête a été arrêté et mis en accusation dans l’affaire de la mort de Park Jimin. Je mets le lien ici pour qu’on puisse lire l’article avant de relayer le titre."
+      "title": "Courier : l’inspecteur qui dirigeait l’enquête a été inculpé",
+      "body": "Courier : Kim Seokjin, 35 ans, l’inspecteur qui dirigeait l’enquête au départ, a été inculpé de meurtre. La police dit qu’il était le demi-frère aîné de Kim Sehyun.\n\nJe mets le lien pour qu’on lise l’article et pas seulement le titre."
     },
-    "score": 59,
+    "score": 12007,
     "flair": "News",
     "req": "ending:alt",
-    "cites": ["web:w_courier_arrest"],
+    "cites": [
+      "web:w_courier_arrest"
+    ],
     "rel": "accurate",
     "comments": [
       {
         "id": "arrest_caution",
         "by": "secondcupmod",
         "t": "2026-03-14T09:38",
-        "body": "Please stick to what the article reports. The thread’s going to stay open as long as people can discuss it without bothering anyone named in it.",
+        "body": "Stick to what the article reports. This thread stays open as long as nobody goes looking for his family or anyone else named in it. — mods",
         "fr": {
-          "body": "Merci de vous en tenir à ce que rapporte l’article. On laissera le fil ouvert tant que la discussion ne déborde pas sur les comptes des personnes citées."
+          "body": "On s’en tient à ce que dit l’article. Ce fil reste ouvert tant que personne ne va chercher sa famille ou qui que ce soit d’autre. — la modération"
         },
-        "score": 18,
+        "score": 3006,
         "req": "ending:alt",
-        "cites": ["web:w_courier_arrest"],
+        "cites": [
+          "web:w_courier_arrest"
+        ],
         "rel": "accurate",
         "mod": true
       },
@@ -257,13 +511,68 @@
         "id": "arrest_reread",
         "by": "latecommuter",
         "t": "2026-03-14T09:43",
-        "body": "I keep rereading the news and thinking back to the camera thread. I got ahead of the reporting then. Trying to read this one a bit slower.",
+        "body": "i keep thinking about the camera thread. i was so sure. trying to read this one slower",
         "fr": {
-          "body": "Je relis l’article et je repense au fil sur les caméras. À l’époque, j’avais tiré des conclusions trop vite. Cette fois, je vais prendre le temps de lire."
+          "body": "je repense au fil sur les caméras. j’étais tellement sûr. j’essaie de lire celui-là plus lentement"
         },
-        "score": 9,
+        "score": 1201,
         "req": "ending:alt",
-        "cites": ["web:w_courier_arrest", "web:w_courier_cams"],
+        "cites": [
+          "web:w_courier_arrest",
+          "web:w_courier_cams"
+        ],
+        "rel": "accurate"
+      },
+      {
+        "id": "arrest_nobody",
+        "by": "platformsoft",
+        "t": "2026-03-14T09:58",
+        "body": "Nobody in any of these threads said “a detective.” Not one of us.",
+        "fr": {
+          "body": "Personne dans aucun de ces fils n’a dit « un inspecteur ». Pas un seul d’entre nous."
+        },
+        "score": 4402,
+        "cites": [],
+        "rel": "accurate"
+      },
+      {
+        "id": "arrest_right_wrong",
+        "by": "rooftopreceipt",
+        "t": "2026-03-14T10:20",
+        "body": "I said it wasn’t an accident. I was right about that and wrong about everything else.",
+        "fr": {
+          "body": "J’ai dit que ce n’était pas un accident. J’avais raison là-dessus et tort sur tout le reste."
+        },
+        "score": 2301,
+        "cites": [],
+        "rel": "accurate"
+      },
+      {
+        "id": "arrest_notice",
+        "by": "tinysidetab",
+        "t": "2026-03-14T10:44",
+        "body": "the school put the camera fault on its own website on 3 february. anyone could read it. i keep thinking about that.",
+        "fr": {
+          "body": "l’école avait mis la panne des caméras sur son site le 3 février. n’importe qui pouvait le lire. j’y repense sans arrêt."
+        },
+        "score": 1877,
+        "cites": [
+          "web:w_hanseong_facilities"
+        ],
+        "rel": "partial"
+      },
+      {
+        "id": "arrest_justice",
+        "by": "stationexitfive",
+        "t": "2026-03-14T11:30",
+        "body": "The mayor’s office called it “justice for our son.” Read the second paragraph again and tell me that’s simple.",
+        "fr": {
+          "body": "Le cabinet du maire parle de « justice pour notre fils ». Relisez le deuxième paragraphe et dites-moi que c’est simple."
+        },
+        "score": 2650,
+        "cites": [
+          "web:w_courier_arrest"
+        ],
         "rel": "accurate"
       }
     ]
@@ -273,12 +582,12 @@
     "by": "paperclock",
     "t": "2026-03-16T08:18",
     "title": "The Courier got a tip about the 2025 footage",
-    "body": "The article says the school board received footage from a backup server. It names Kim Sehyun and says the sources identified Jimin as one of the three students in the video. I’m linking the article so people can read what it actually reports.",
+    "body": "The Courier says a backup server had footage from a Hanseong roof camera the school said wasn’t working the night Kim Sehyun died in February 2025. Three students around him near the edge for eighteen minutes. Sources identify one of them as Park Jimin.\n\nLinking the article. Please read it before reacting to the headline.",
     "fr": {
       "title": "Le Courier a reçu un tuyau sur les images de 2025",
-      "body": "L’article dit que le conseil du lycée a reçu des images tirées d’un serveur de secours. Il nomme Kim Sehyun et rapporte que des sources ont identifié Jimin parmi les trois élèves qu’on y voit. Je mets le lien pour qu’on puisse lire ce que l’article dit vraiment."
+      "body": "Le Courier dit qu’un serveur de sauvegarde contenait la vidéo d’une caméra du toit de Hanseong que l’école disait en panne la nuit de la mort de Kim Sehyun, en février 2025. Trois élèves autour de lui près du bord pendant dix-huit minutes. Selon des sources, l’un d’eux est Park Jimin.\n\nJe mets l’article. Lisez-le avant de réagir au titre."
     },
-    "score": 123,
+    "score": 9811,
     "flair": "News",
     "req": "epi1|epiA1",
     "cites": [
@@ -290,11 +599,11 @@
         "id": "footage_dates",
         "by": "latecommuter",
         "t": "2026-03-16T08:19",
-        "body": "I read the headline too fast. This is February 2025, when Sehyun died. It isn’t a recording of the night Jimin died.",
+        "body": "I read the headline too fast. This is February 2025, when Sehyun died. It isn’t footage of the night Jimin died.",
         "fr": {
-          "body": "J’ai lu le titre trop vite. Les images datent de février 2025, quand Sehyun est mort. Elles ne montrent pas la nuit où Jimin est mort."
+          "body": "J’ai lu le titre trop vite. C’est février 2025, la mort de Sehyun. Ce n’est pas une vidéo de la nuit où Jimin est mort."
         },
-        "score": 38,
+        "score": 2210,
         "cites": [
           "web:w_courier_tip"
         ],
@@ -304,11 +613,11 @@
         "id": "footage_source",
         "by": "sourceorblank",
         "t": "2026-03-16T08:20",
-        "body": "Right. And the report says the board received it. That’s not a link to the raw video.",
+        "body": "And the board received it. Nobody here has seen the raw video, and nobody should be asking for it.",
         "fr": {
-          "body": "Voilà. Et l’article dit que le conseil a reçu les images. Il ne donne aucun lien vers la vidéo brute."
+          "body": "Et c’est le conseil d’administration qui l’a reçue. Personne ici n’a vu la vidéo brute, et personne ne devrait la réclamer."
         },
-        "score": 26,
+        "score": 1404,
         "cites": [
           "web:w_courier_tip"
         ],
@@ -319,14 +628,67 @@
         "id": "footage_mod",
         "by": "secondcupmod",
         "t": "2026-03-16T08:24",
-        "body": "Keep this to the published reporting. We’re removing requests for copies of the footage and names of other students.",
+        "body": "Keep it to the published reporting. We are removing requests for copies of the footage and guesses about the other two students. — mods",
         "fr": {
-          "body": "Restons-en à l’article publié. On retire les demandes de copies de la vidéo et de noms d’autres élèves."
+          "body": "On s’en tient aux articles publiés. Nous supprimons les demandes de copies de la vidéo et les suppositions sur les deux autres élèves. — la modération"
         },
-        "score": 51,
+        "score": 1630,
         "cites": [],
         "rel": "irrelevant",
         "mod": true
+      },
+      {
+        "id": "footage_mirror",
+        "by": "platformsoft",
+        "t": "2026-03-16T09:30",
+        "body": "We spent a week arguing about the 2026 roof cameras. The camera that mattered was the 2025 one, and none of us could have known it had footage.",
+        "fr": {
+          "body": "On a passé une semaine à se disputer sur les caméras du toit de 2026. La caméra qui comptait, c’était celle de 2025, et aucun de nous ne pouvait savoir qu’elle avait enregistré quelque chose."
+        },
+        "score": 1708,
+        "cites": [],
+        "rel": "accurate"
+      },
+      {
+        "id": "footage_closed",
+        "by": "stationexitfive",
+        "t": "2026-03-16T09:48",
+        "body": "“The 2025 case was closed in three days.” That’s the sentence people here are angriest about.",
+        "fr": {
+          "body": "« L’affaire de 2025 a été classée en trois jours. » C’est la phrase qui met les gens ici le plus en colère."
+        },
+        "score": 1290,
+        "cites": [
+          "web:w_courier_tip"
+        ],
+        "rel": "accurate"
+      },
+      {
+        "id": "footage_who",
+        "by": "receiptfolder",
+        "t": "2026-03-16T10:05",
+        "body": "So who sent the tip? Someone knew about a backup server “few knew existed.”",
+        "fr": {
+          "body": "Alors qui a envoyé le signalement ? Quelqu’un connaissait un serveur de sauvegarde dont « peu de gens connaissaient l’existence »."
+        },
+        "score": 702,
+        "cites": [
+          "web:w_courier_tip"
+        ],
+        "rel": "partial"
+      },
+      {
+        "id": "footage_who_r",
+        "by": "sourceorblank",
+        "t": "2026-03-16T10:20",
+        "body": "The article says anonymous. That’s the whole answer we have.",
+        "fr": {
+          "body": "L’article dit anonyme. C’est tout ce qu’on sait."
+        },
+        "score": 455,
+        "cites": [],
+        "rel": "accurate",
+        "parent": "footage_who"
       }
     ]
   },
@@ -383,12 +745,12 @@
     "by": "tinysidetab",
     "t": "2026-09-14T09:21",
     "title": "His name is on the wall now",
-    "body": "The Courier says a plaque for Kim Sehyun is up in the main hall. It also checked in with students about the scholarship counsellor. I saved this as a follow-up to the school statement from March.",
+    "body": "Six months on. A bronze plaque for Kim Sehyun in the main hall, a forty-page anti-bullying policy, a counsellor for scholarship students. The Courier also says the police case on Park Jimin was closed in March. No signs of foul play.",
     "fr": {
       "title": "Son nom est maintenant sur le mur",
-      "body": "Le Courier dit qu’une plaque en mémoire de Kim Sehyun a été posée dans le hall principal. Le journal a aussi demandé aux élèves ce qu’ils pensaient du psy qui reçoit les boursiers. Je garde l’article à la suite du communiqué de mars."
+      "body": "Six mois plus tard. Une plaque en bronze pour Kim Sehyun dans le hall principal, une politique anti-harcèlement de quarante pages, un conseiller pour les boursiers. Le Courier dit aussi que l’enquête sur Park Jimin a été classée en mars. Aucun signe d’acte criminel."
     },
-    "score": 73,
+    "score": 3340,
     "flair": "News",
     "req": "ending:canon",
     "cites": [
@@ -400,11 +762,11 @@
         "id": "plaque_closure",
         "by": "paperclock",
         "t": "2026-09-14T09:37",
-        "body": "For the timeline, the article also says Jimin’s case was closed in March. The plaque is a separate development.",
+        "body": "For the timeline: the article says Jimin’s case was closed in March. The plaque is a separate story.",
         "fr": {
-          "body": "Pour la chronologie, l’article rappelle aussi que l’enquête sur la mort de Jimin a été classée en mars. La plaque, c’est une autre nouvelle."
+          "body": "Pour la chronologie : l’article dit que l’affaire de Jimin a été classée en mars. La plaque, c’est une autre histoire."
         },
-        "score": 24,
+        "score": 512,
         "cites": [
           "web:w_courier_plaque"
         ],
@@ -414,11 +776,65 @@
         "id": "plaque_pause",
         "by": "latecommuter",
         "t": "2026-09-14T09:52",
-        "body": "I kept thinking about the student who said some people stop when they walk past. I’m glad the reporter left that in.",
+        "body": "“People walk past it. Some of them stop.” I’m glad the reporter kept that line.",
         "fr": {
-          "body": "Je repense à l’élève qui dit que certains s’arrêtent en passant devant. Je suis content que le journaliste ait gardé ce passage."
+          "body": "« Les gens passent devant. Certains s’arrêtent. » Je suis content que le journaliste ait gardé cette phrase."
         },
-        "score": 41,
+        "score": 1920,
+        "cites": [
+          "web:w_courier_plaque"
+        ],
+        "rel": "irrelevant"
+      },
+      {
+        "id": "plaque_accident",
+        "by": "latecommuter",
+        "t": "2026-09-14T10:02",
+        "body": "so it was nothing after all? after all of that?",
+        "fr": {
+          "body": "donc c’était rien finalement ? après tout ça ?"
+        },
+        "score": 733,
+        "cites": [],
+        "rel": "partial"
+      },
+      {
+        "id": "plaque_accident_r",
+        "by": "sourceorblank",
+        "t": "2026-09-14T10:15",
+        "body": "The police found no signs of foul play. That’s what the Courier reports. That’s all any of us actually know.",
+        "fr": {
+          "body": "La police n’a trouvé aucun signe d’acte criminel. C’est ce que rapporte le Courier. C’est tout ce que chacun de nous sait vraiment."
+        },
+        "score": 901,
+        "cites": [
+          "web:w_courier_plaque"
+        ],
+        "rel": "accurate",
+        "parent": "plaque_accident"
+      },
+      {
+        "id": "plaque_convenient",
+        "by": "rooftopreceipt",
+        "t": "2026-09-14T10:31",
+        "body": "Closed in March. The same month the footage came out and the mayor resigned. Convenient.",
+        "fr": {
+          "body": "Classée en mars. Le même mois que la vidéo et la démission du maire. Pratique."
+        },
+        "score": 388,
+        "cites": [],
+        "rel": "misleading",
+        "parent": "plaque_accident"
+      },
+      {
+        "id": "plaque_counsellor",
+        "by": "greywindowbus",
+        "t": "2026-09-14T11:10",
+        "body": "“The first adult here who actually notices.” I hope this is true for the next one.",
+        "fr": {
+          "body": "« Le premier adulte ici qui remarque vraiment les choses. » J’espère que ce sera vrai pour le prochain."
+        },
+        "score": 1102,
         "cites": [
           "web:w_courier_plaque"
         ],
@@ -431,12 +847,12 @@
     "by": "receiptfolder",
     "t": "2026-09-14T09:15",
     "title": "The trial is due to open in October",
-    "body": "The Courier now has an update on the charges. The trial is due to open in October. It also mentions the memorial plaque for Sehyun and says Hanseong declined to comment.",
+    "body": "Kim Seokjin’s trial opens in October. Hanseong has put up a plaque for Kim Sehyun and declined to comment. Mr. Park, who resigned as mayor in March, is expected to attend every day.",
     "fr": {
       "title": "Le procès doit s’ouvrir en octobre",
-      "body": "Le Courier donne des nouvelles de la procédure. Le procès doit s’ouvrir en octobre. L’article revient aussi sur la plaque en mémoire de Sehyun et indique que le lycée Hanseong n’a pas souhaité faire de commentaire."
+      "body": "Le procès de Kim Seokjin s’ouvre en octobre. Hanseong a installé une plaque pour Kim Sehyun et n’a pas souhaité commenter. M. Park, qui a démissionné de son poste de maire en mars, devrait assister à chaque audience."
     },
-    "score": 89,
+    "score": 5120,
     "flair": "News",
     "req": "ending:alt",
     "cites": [
@@ -448,11 +864,11 @@
         "id": "trial_mod",
         "by": "secondcupmod",
         "t": "2026-09-14T09:24",
-        "body": "Quick reminder. A trial date isn’t a verdict. Please link reporting and avoid passing round the old suspect lists.",
+        "body": "Reminder: a trial date isn’t a verdict. Link reporting, and please stop reposting the old suspect lists from February. — mods",
         "fr": {
-          "body": "Petit rappel. Une date de procès, ce n’est pas un verdict. Merci de mettre les articles en lien et de ne pas faire recirculer les anciennes listes de suspects."
+          "body": "Rappel : une date de procès n’est pas un verdict. Partagez des articles, et arrêtez de republier les vieilles listes de suspects de février. — la modération"
         },
-        "score": 44,
+        "score": 2045,
         "cites": [
           "web:w_courier_trial"
         ],
@@ -472,6 +888,32 @@
           "web:w_courier_trial"
         ],
         "rel": "accurate"
+      },
+      {
+        "id": "trial_divided",
+        "by": "stationexitfive",
+        "t": "2026-09-14T10:05",
+        "body": "“The case has divided the city.” It has. My own family can’t talk about it at dinner.",
+        "fr": {
+          "body": "« L’affaire divise la ville. » C’est vrai. Dans ma propre famille, on n’arrive pas à en parler à table."
+        },
+        "score": 1660,
+        "cites": [
+          "web:w_courier_trial"
+        ],
+        "rel": "accurate"
+      },
+      {
+        "id": "trial_both",
+        "by": "platformsoft",
+        "t": "2026-09-14T10:40",
+        "body": "Two boys from the same school, a year apart, and a plaque for only one of them. I don’t know what I expected.",
+        "fr": {
+          "body": "Deux garçons du même lycée, à un an d’écart, et une plaque pour un seul des deux. Je ne sais pas ce que j’attendais."
+        },
+        "score": 1408,
+        "cites": [],
+        "rel": "partial"
       }
     ]
   },
@@ -480,26 +922,31 @@
     "by": "platformsoft",
     "t": "2026-02-11T15:02",
     "title": "The afternoon update mentions Hall A",
-    "body": "The Courier updated its article at 14:10. It says students were told to stay in their residence halls and that counsellors are available in Hall A. The school’s earlier statement also mentions Hall A. Putting both links here because I missed the update on my first read.",
+    "body": "The Courier updated its article at 14:10: students told to stay in their residence halls, counsellors in Hall A. The school’s statement says Hall A too. Linking both because I missed the update the first time.",
     "fr": {
       "title": "La mise à jour de cet après-midi mentionne le bâtiment A",
-      "body": "Le Courier a mis son article à jour à 14 h 10. Les élèves ont reçu la consigne de rester à l’internat et des psychologues les accueillent dans le bâtiment A. Le premier communiqué du lycée mentionne aussi le bâtiment A. Je mets les deux liens ici, j’avais raté la mise à jour à la première lecture."
+      "body": "Le Courier a mis son article à jour à 14 h 10 : les élèves doivent rester à l’internat, une équipe d’écoute au hall A. Le communiqué de l’école parle aussi du hall A. Je mets les deux liens parce que j’avais raté la mise à jour."
     },
-    "score": 16,
+    "score": 88,
     "flair": "News",
-    "cites": ["web:w_courier_jimin", "web:w_hanseong_stmt26"],
+    "cites": [
+      "web:w_courier_jimin",
+      "web:w_hanseong_stmt26"
+    ],
     "rel": "accurate",
     "comments": [
       {
         "id": "hall_a_query",
         "by": "greywindowbus",
         "t": "2026-02-11T15:11",
-        "body": "Are those instructions for everyone or just the kids who board there? I read it as everyone.",
+        "body": "Is “stay in your halls” for everyone or only the students who board? I read it like everyone, but my English reading is maybe too fast.",
         "fr": {
-          "body": "Ça concerne tout le monde ou seulement les internes ? J’avais compris que c’était pour tout le monde."
+          "body": "« Restez à l’internat », c’est pour tout le monde ou seulement les internes ? Moi je l’ai compris pour tout le monde, mais je lis peut-être trop vite."
         },
-        "score": 5,
-        "cites": ["web:w_courier_jimin"],
+        "score": 9,
+        "cites": [
+          "web:w_courier_jimin"
+        ],
         "rel": "partial"
       },
       {
@@ -507,12 +954,15 @@
         "parent": "hall_a_query",
         "by": "platformsoft",
         "t": "2026-02-11T15:18",
-        "body": "The article doesn’t say whether the instruction applies to everyone or just boarders. The principal’s statement does say the counsellors are available to all students.",
+        "body": "The article doesn’t say. The statement does say the counsellors are for all students.",
         "fr": {
-          "body": "L’article ne précise pas si la consigne s’applique à tous les élèves ou seulement aux internes. Le communiqué dit bien que tous les élèves peuvent aller voir les psychologues."
+          "body": "L’article ne le précise pas. Le communiqué, lui, dit que l’équipe d’écoute est là pour tous les élèves."
         },
-        "score": 11,
-        "cites": ["web:w_courier_jimin", "web:w_hanseong_stmt26"],
+        "score": 22,
+        "cites": [
+          "web:w_courier_jimin",
+          "web:w_hanseong_stmt26"
+        ],
         "rel": "accurate"
       }
     ]
@@ -521,27 +971,32 @@
     "id": "rp_family_letter",
     "by": "latecommuter",
     "t": "2026-02-11T20:03",
-    "title": "The school’s letter says “tragic accident.” Is that official?",
-    "body": "I first read that as the police having made a decision already. Then I noticed the letter is signed by the principal. Has anyone seen the police use the word accident themselves?",
+    "title": "The school’s letter to parents says “tragic accident.” Did the police already decide?",
+    "body": "The school’s letter to families calls it “a tragic accident.” So the police already decided?? that was fast",
     "fr": {
-      "title": "La lettre du lycée parle d’un « accident tragique ». C’est officiel ?",
-      "body": "Au début, j’ai cru que la police avait déjà tranché. Puis j’ai vu que la lettre était signée par le proviseur. Quelqu’un a vu la police employer le mot « accident » ?"
+      "title": "La lettre aux parents parle de « tragique accident ». La police a déjà tranché ?",
+      "body": "La lettre de l’école aux familles parle d’un « tragique accident ». Donc la police a déjà tranché ?? c’était rapide"
     },
-    "score": 34,
+    "score": 512,
     "flair": "Discussion",
-    "cites": ["web:w_hanseong_parents"],
+    "cites": [
+      "web:w_hanseong_parents"
+    ],
     "rel": "partial",
     "comments": [
       {
         "id": "family_letter_scope",
         "by": "sourceorblank",
         "t": "2026-02-11T20:16",
-        "body": "Read the rest of the sentence. The school says it’s treating it that way while police make enquiries. In the Courier article the police say they haven’t ruled anything out.",
+        "body": "Read the whole sentence. The school is “treating this as a tragic accident while the police complete their enquiries.” That’s the school’s word. The only police line anywhere is still “haven’t ruled anything out.”",
         "fr": {
-          "body": "Regarde la fin de la phrase. Le lycée dit qu’il part de cette hypothèse pendant que la police enquête. Dans le Courier, la police dit qu’elle n’écarte aucune piste."
+          "body": "Lisez la phrase en entier. L’école « considère qu’il s’agit d’un tragique accident pendant que la police mène son enquête ». C’est le mot de l’école. La seule phrase de la police, où que ce soit, reste « n’écarte aucune piste »."
         },
-        "score": 18,
-        "cites": ["web:w_hanseong_parents", "web:w_courier_jimin"],
+        "score": 347,
+        "cites": [
+          "web:w_hanseong_parents",
+          "web:w_courier_jimin"
+        ],
         "rel": "accurate"
       },
       {
@@ -549,13 +1004,27 @@
         "parent": "family_letter_scope",
         "by": "latecommuter",
         "t": "2026-02-11T20:22",
-        "body": "Right, I’d stopped at ‘accident.’ I’ll correct it in the group chat too.",
+        "body": "ok yeah. i stopped at “accident.” fixing what i told the group chat",
         "fr": {
-          "body": "Oui, je m’étais arrêté à « accident ». Je vais rectifier aussi dans la conversation de groupe."
+          "body": "ok ouais. je me suis arrêté à « accident ». je corrige ce que j’ai dit dans le groupe"
         },
-        "score": 8,
+        "score": 66,
         "cites": [],
         "rel": "irrelevant"
+      },
+      {
+        "id": "family_letter_gap",
+        "by": "tinysidetab",
+        "t": "2026-02-11T20:40",
+        "body": "small thing: the letter covers classes, counsellors, pickup, the press. nothing about how he got where he was found.",
+        "fr": {
+          "body": "petit détail : la lettre parle des cours, de l’équipe d’écoute, de comment venir chercher son enfant, de la presse. rien sur comment il s’est retrouvé là où on l’a trouvé."
+        },
+        "score": 74,
+        "cites": [
+          "web:w_hanseong_parents"
+        ],
+        "rel": "accurate"
       }
     ]
   },
@@ -564,15 +1033,18 @@
     "by": "secondcupmod",
     "t": "2026-02-12T12:24",
     "title": "Please link to the corrected Courier article",
-    "body": "The Courier’s corrections page says it replaced a photograph because two students unconnected to the story could be identified. If you have an earlier screenshot, please don’t post it here. The corrected link is fine.",
+    "body": "The Courier replaced its first photo because two students unconnected to the story could be identified. If you have the old screenshot, don’t post it. The corrected link is fine. — mods",
     "fr": {
       "title": "Merci de partager la version corrigée de l’article du Courier",
-      "body": "Le Courier explique dans ses rectificatifs qu’il a remplacé une photo sur laquelle on pouvait reconnaître deux élèves sans rapport avec l’affaire. Si vous avez une ancienne capture d’écran, ne la publiez pas ici. Vous pouvez partager le lien vers l’article corrigé."
+      "body": "Le Courier a remplacé sa première photo parce qu’on pouvait y reconnaître deux élèves sans rapport avec l’affaire. Si vous avez l’ancienne capture, ne la publiez pas. Le lien corrigé, oui. — la modération"
     },
-    "score": 38,
+    "score": 671,
     "flair": "Mod",
     "mod": true,
-    "cites": ["web:w_courier_corrections", "web:w_courier_jimin"],
+    "cites": [
+      "web:w_courier_corrections",
+      "web:w_courier_jimin"
+    ],
     "rel": "accurate",
     "comments": [
       {
@@ -584,7 +1056,9 @@
           "body": "Je me demandais s’ils avaient changé la photo parce qu’elle montrait une autre cour. Je n’avais pas vu cette page."
         },
         "score": 3,
-        "cites": ["web:w_courier_corrections"],
+        "cites": [
+          "web:w_courier_corrections"
+        ],
         "rel": "partial"
       },
       {
@@ -597,7 +1071,9 @@
           "body": "Le rectificatif ne parle pas d’une erreur de lieu. J’ai mis le lien à jour dans ma chronologie."
         },
         "score": 10,
-        "cites": ["web:w_courier_corrections"],
+        "cites": [
+          "web:w_courier_corrections"
+        ],
         "rel": "accurate"
       }
     ]
@@ -607,26 +1083,31 @@
     "by": "rooftopreceipt",
     "t": "2026-02-13T08:24",
     "title": "Found the maintenance notice quoted in the article",
-    "body": "The date at the bottom of the school notice is 3 February. The text says the fault was reported on the 1st. I had those dates mixed up, so here’s the notice itself.",
+    "body": "The Courier quotes a school notice. Here it is. It’s dated 3 February and says the fault was reported on the 1st. I had those dates mixed up in my post yesterday, so: primary source.",
     "fr": {
       "title": "J’ai retrouvé l’avis de maintenance cité dans l’article",
-      "body": "L’avis du lycée est daté du 3 février. Le texte indique que la panne a été signalée le 1er. J’avais mélangé les deux dates, alors voilà l’avis complet."
+      "body": "Le Courier cite un avis de l’école. Le voici. Il est daté du 3 février et dit que la panne a été signalée le 1er. J’avais mélangé les dates dans mon post d’hier, donc : la source directe."
     },
-    "score": 27,
+    "score": 344,
     "flair": "Discussion",
-    "cites": ["web:w_hanseong_facilities", "web:w_courier_cams"],
+    "cites": [
+      "web:w_hanseong_facilities",
+      "web:w_courier_cams"
+    ],
     "rel": "accurate",
     "comments": [
       {
         "id": "facilities_door",
         "by": "greywindowbus",
         "t": "2026-02-13T08:42",
-        "body": "It says the roof was closed to students. Would they have had to get through a locked door?",
+        "body": "It says the roof is closed to students “at all times.” So would they have to go through a locked door?",
         "fr": {
-          "body": "Ils disent que l’accès au toit était interdit aux élèves. Ça veut dire que la porte était forcément fermée à clé ?"
+          "body": "Il est écrit que le toit est fermé aux élèves « en permanence ». Donc il fallait passer une porte fermée à clé ?"
         },
-        "score": 6,
-        "cites": ["web:w_hanseong_facilities"],
+        "score": 58,
+        "cites": [
+          "web:w_hanseong_facilities"
+        ],
         "rel": "partial"
       },
       {
@@ -634,13 +1115,53 @@
         "parent": "facilities_door",
         "by": "stationexitfive",
         "t": "2026-02-13T09:05",
-        "body": "I’d only put down that students weren’t allowed up. The notice doesn’t describe the lock or say who could open it.",
+        "body": "“Closed to students” is a rule. The notice doesn’t say anything about a lock, or who has keys.",
         "fr": {
-          "body": "Je noterais juste que les élèves n’avaient pas le droit de monter. L’avis ne dit rien sur la serrure ni sur les personnes qui pouvaient ouvrir la porte."
+          "body": "« Fermé aux élèves », c’est une règle. L’avis ne dit rien d’une serrure, ni de qui a les clés."
         },
-        "score": 13,
-        "cites": ["web:w_hanseong_facilities"],
+        "score": 96,
+        "cites": [
+          "web:w_hanseong_facilities"
+        ],
         "rel": "accurate"
+      },
+      {
+        "id": "facilities_keys",
+        "by": "receiptfolder",
+        "t": "2026-02-13T10:30",
+        "body": "I’ve followed a lot of these cases. Closed at all times = locked. Locked = someone with a key went up with him. Staff, security, cleaners, contractors. That narrows it a LOT, and it’s why the school is so quiet.",
+        "fr": {
+          "body": "J’ai suivi pas mal d’affaires de ce genre. Fermé en permanence = fermé à clé. Fermé à clé = quelqu’un qui avait la clé est monté avec lui. Personnel, sécurité, ménage, prestataires. Ça réduit BEAUCOUP la liste, et c’est pour ça que l’école est si silencieuse."
+        },
+        "score": 903,
+        "cites": [],
+        "rel": "misleading"
+      },
+      {
+        "id": "facilities_brick",
+        "by": "stationexitfive",
+        "t": "2026-02-13T10:52",
+        "body": "Every rooftop door in Seoul says no entry. Half of them are held open with a brick.",
+        "fr": {
+          "body": "Toutes les portes de toit à Séoul disent « accès interdit ». La moitié est calée avec une brique."
+        },
+        "score": 512,
+        "cites": [],
+        "rel": "partial",
+        "parent": "facilities_keys"
+      },
+      {
+        "id": "facilities_assume",
+        "by": "sourceorblank",
+        "t": "2026-02-13T11:05",
+        "body": "Three assumptions in one comment: that it was locked, that someone went up with him, and that the school’s silence means something. None of them is in the notice.",
+        "fr": {
+          "body": "Trois suppositions dans un seul commentaire : que c’était fermé à clé, que quelqu’un est monté avec lui, et que le silence de l’école veut dire quelque chose. Aucune n’est dans l’avis."
+        },
+        "score": 141,
+        "cites": [],
+        "rel": "accurate",
+        "parent": "facilities_keys"
       }
     ]
   },
@@ -656,7 +1177,11 @@
     },
     "score": 32,
     "flair": "Megathread",
-    "cites": ["web:w_courier_jimin", "web:w_hanseong_parents", "web:w_courier_corrections"],
+    "cites": [
+      "web:w_courier_jimin",
+      "web:w_hanseong_parents",
+      "web:w_courier_corrections"
+    ],
     "rel": "accurate",
     "comments": [
       {
@@ -668,7 +1193,9 @@
           "body": "La date de l’article du Courier, ça veut dire qu’il est mort le 11 ? Je vois passer le 10 et le 11 selon les résumés."
         },
         "score": 7,
-        "cites": ["web:w_courier_jimin"],
+        "cites": [
+          "web:w_courier_jimin"
+        ],
         "rel": "partial"
       },
       {
@@ -681,7 +1208,10 @@
           "body": "Le Courier indique quand on l’a retrouvé. La lettre du lycée dit qu’il est mort la nuit précédente. J’ai noté les deux, avec leurs sources."
         },
         "score": 13,
-        "cites": ["web:w_courier_jimin", "web:w_hanseong_parents"],
+        "cites": [
+          "web:w_courier_jimin",
+          "web:w_hanseong_parents"
+        ],
         "rel": "accurate"
       },
       {
@@ -701,12 +1231,14 @@
         "id": "weekend_politics",
         "by": "rooftopreceipt",
         "t": "2026-02-15T12:23",
-        "body": "This whole thread is about the school, but what if it had something to do with his dad’s job? Being the mayor’s son seems like the one thing everyone’s treating as background.",
+        "body": "Did anyone ever answer the budget thread? It went quiet but nobody actually answered it.",
         "fr": {
-          "body": "Tout le fil parle du lycée, mais et si ça avait un rapport avec le boulot de son père ? On dirait que tout le monde met de côté le fait que c’était le fils du maire."
+          "body": "Quelqu’un a fini par répondre au fil sur le budget ? Il s’est calmé mais personne n’y a vraiment répondu."
         },
-        "score": 4,
-        "cites": ["web:w_courier_jimin"],
+        "score": 31,
+        "cites": [
+          "web:w_courier_budget"
+        ],
         "rel": "rumour"
       },
       {
@@ -714,13 +1246,435 @@
         "parent": "weekend_politics",
         "by": "sourceorblank",
         "t": "2026-02-15T12:31",
-        "body": "His dad’s job is in the headline. A connection to his death would need another source. Has anybody actually found one?",
+        "body": "Nobody answered it because there’s nothing to answer. A hearing schedule isn’t a link to anything. Has anybody found one?",
         "fr": {
-          "body": "Le métier de son père est dans le titre. Pour faire le lien avec sa mort, il faudrait une autre source. Quelqu’un en a vraiment trouvé une ?"
+          "body": "Personne n’a répondu parce qu’il n’y a rien à répondre. Un calendrier d’auditions, ce n’est un lien vers rien. Quelqu’un en a trouvé un ?"
         },
-        "score": 15,
-        "cites": ["web:w_courier_jimin"],
+        "score": 88,
+        "cites": [
+          "web:w_courier_budget"
+        ],
         "rel": "accurate"
+      }
+    ]
+  },
+  "rp_bamboo_board": {
+    "id": "rp_bamboo_board",
+    "by": "latecommuter",
+    "t": "2026-02-12T08:05",
+    "title": "Hanseong’s anonymous student board, the day he died: “is anyone else just… relieved”",
+    "body": "Hanseong has a Bamboo Forest (anonymous confession board). Post #1184 is from the 11th: “is anyone else just… relieved. i’m not proud of it.”\n\nThe very next post: “delete this before someone screenshots it.”\n\nStudents know something. You don’t write that about an accident.",
+    "fr": {
+      "title": "Le forum anonyme des élèves de Hanseong, le jour de sa mort : « est-ce que quelqu’un d’autre est juste… soulagé »",
+      "body": "Hanseong a une Bamboo Forest (forum de confessions anonymes). Le post #1184 date du 11 : « est-ce que quelqu’un d’autre est juste… soulagé. j’en suis pas fier. »\n\nLe post juste après : « supprime ça avant que quelqu’un fasse une capture. »\n\nLes élèves savent quelque chose. On n’écrit pas ça après un accident."
+    },
+    "score": 1877,
+    "flair": "Discussion",
+    "cites": [
+      "web:w_bamboo"
+    ],
+    "rel": "misleading",
+    "comments": [
+      {
+        "id": "bamboo_pattern",
+        "by": "receiptfolder",
+        "t": "2026-02-12T08:31",
+        "body": "Relief, then a request to delete within minutes. In almost every case I’ve followed, the first anonymous posts come from people closest to it.",
+        "fr": {
+          "body": "Du soulagement, puis une demande de suppression dans la foulée. Dans presque toutes les affaires que j’ai suivies, les premiers posts anonymes viennent des gens les plus proches."
+        },
+        "score": 644,
+        "cites": [],
+        "rel": "misleading"
+      },
+      {
+        "id": "bamboo_not_confession",
+        "by": "sourceorblank",
+        "t": "2026-02-12T08:44",
+        "body": "“Relieved” isn’t a confession. Teenagers post things. Sometimes cruel things.",
+        "fr": {
+          "body": "« Soulagé », ce n’est pas un aveu. Les ados postent des trucs. Parfois des trucs cruels."
+        },
+        "score": 210,
+        "cites": [],
+        "rel": "accurate"
+      },
+      {
+        "id": "bamboo_kind",
+        "by": "greywindowbus",
+        "t": "2026-02-12T09:10",
+        "body": "I think “relieved” can mean many things. Maybe he was not kind to everybody. The board has older posts too, if you scroll.",
+        "fr": {
+          "body": "Je pense que « soulagé » peut vouloir dire beaucoup de choses. Peut-être qu’il n’était pas gentil avec tout le monde. Le forum a aussi des posts plus anciens, si on fait défiler."
+        },
+        "score": 381,
+        "cites": [],
+        "rel": "partial"
+      },
+      {
+        "id": "bamboo_0861",
+        "by": "tinysidetab",
+        "t": "2026-02-12T09:26",
+        "body": "scroll down. #0861 is dated 17 Feb 2025: “he asked for help. he asked the school to let him leave. they said wait. ask them why.” that’s a year ago. who’s “he”?",
+        "fr": {
+          "body": "faites défiler. le #0861 est daté du 17 fév. 2025 : « il a demandé de l’aide. il a demandé à l’école de le laisser partir. ils ont dit d’attendre. demandez-leur pourquoi. » c’était il y a un an. c’est qui « il » ?"
+        },
+        "score": 492,
+        "cites": [
+          "web:w_bamboo"
+        ],
+        "rel": "accurate",
+        "parent": "bamboo_kind"
+      },
+      {
+        "id": "bamboo_0861_dismiss",
+        "by": "latecommuter",
+        "t": "2026-02-12T09:31",
+        "body": "probably unrelated, that’s last year",
+        "fr": {
+          "body": "sûrement rien à voir, c’est l’an dernier"
+        },
+        "score": 22,
+        "cites": [],
+        "rel": "partial",
+        "parent": "bamboo_0861"
+      },
+      {
+        "id": "bamboo_0602",
+        "by": "platformsoft",
+        "t": "2026-02-12T09:58",
+        "body": "There’s also #0602 from October 2024: “the account posting photos of scholarship students needs to stop. we know who runs it.” Grim to read in one go.",
+        "fr": {
+          "body": "Il y a aussi le #0602, d’octobre 2024 : « le compte qui poste des photos des boursiers doit arrêter. on sait qui le gère. » Dur à lire d’une traite."
+        },
+        "score": 265,
+        "cites": [
+          "web:w_bamboo"
+        ],
+        "rel": "accurate"
+      },
+      {
+        "id": "bamboo_bamboo",
+        "by": "stationexitfive",
+        "t": "2026-02-12T10:14",
+        "body": "For context: Bamboo Forest boards are a Korean campus thing. Anyone can post, nobody checks, half of it is jokes. I wouldn’t treat any of it as evidence. I would treat it as a mood.",
+        "fr": {
+          "body": "Pour le contexte : les Bamboo Forest, c’est un truc des campus coréens. Tout le monde peut poster, personne ne vérifie, la moitié c’est des blagues. Je ne prendrais rien de tout ça comme une preuve. Plutôt comme une ambiance."
+        },
+        "score": 333,
+        "cites": [],
+        "rel": "accurate"
+      },
+      {
+        "id": "bamboo_named",
+        "by": "hangangjogger",
+        "t": "2026-02-12T10:30",
+        "body": "[removed]",
+        "fr": {
+          "body": "[supprimé]"
+        },
+        "score": 0,
+        "cites": [],
+        "rel": "rumour",
+        "removed": true
+      },
+      {
+        "id": "bamboo_named_mod",
+        "by": "secondcupmod",
+        "t": "2026-02-12T10:33",
+        "body": "Removed a comment guessing which student wrote #1184. Rule 2. Doesn’t matter how obvious you think it is. — mods",
+        "fr": {
+          "body": "Supprimé un commentaire qui devinait quel élève a écrit le #1184. Règle 2. Peu importe à quel point ça vous semble évident. — la modération"
+        },
+        "score": 187,
+        "cites": [],
+        "rel": "irrelevant",
+        "parent": "bamboo_named",
+        "mod": true
+      },
+      {
+        "id": "bamboo_reread",
+        "by": "latecommuter",
+        "t": "2026-03-16T10:12",
+        "body": "i was so sure #1184 meant a student did it. reading it again after the footage story it sounds like someone who knew about last year. not the same thing at all",
+        "fr": {
+          "body": "j’étais tellement sûr que le #1184 voulait dire qu’un élève l’avait fait. en le relisant après l’histoire de la vidéo, on dirait quelqu’un qui savait pour l’an dernier. c’est pas du tout pareil"
+        },
+        "score": 318,
+        "cites": [],
+        "rel": "partial",
+        "req": "epi1|epiA1"
+      },
+      {
+        "id": "bamboo_0861_again",
+        "by": "greywindowbus",
+        "t": "2026-03-16T10:40",
+        "body": "I come back to #0861. I still don’t know if it is about him. But the date is two days after he died.",
+        "fr": {
+          "body": "Je reviens au #0861. Je ne sais toujours pas si ça parle de lui. Mais la date, c’est deux jours après sa mort."
+        },
+        "score": 201,
+        "cites": [],
+        "rel": "partial",
+        "parent": "bamboo_reread",
+        "req": "epi1|epiA1"
+      }
+    ]
+  },
+  "rp_politics": {
+    "id": "rp_politics",
+    "by": "receiptfolder",
+    "t": "2026-02-13T21:40",
+    "title": "Nobody is talking about the budget hearings. His father was in a public fight over money that same week.",
+    "body": "Courier, 9 Feb: Mayor Park’s 2026 budget is in its second week of hearings. The big item is 120 new scholarship places at private academies. The opposition is asking who picks the schools and who checks on the students.\n\n“Hearings continue on Tuesday.”\n\nTuesday is the 10th. His son died that night.\n\nI’m not saying who. I’m saying follow the money, like you would in any other case.",
+    "fr": {
+      "title": "Personne ne parle des auditions budgétaires. Son père était en plein bras de fer public sur l’argent cette semaine-là.",
+      "body": "Courier, 9 fév. : le budget 2026 du maire Park en est à sa deuxième semaine d’auditions. Le gros morceau, c’est 120 nouvelles places de boursiers dans des lycées privés. L’opposition demande qui choisit les lycées et qui vérifie comment vont les élèves.\n\n« Les auditions reprennent mardi. »\n\nMardi, c’est le 10. Son fils est mort ce soir-là.\n\nJe ne dis pas qui. Je dis : suivez l’argent, comme dans n’importe quelle autre affaire."
+    },
+    "score": 1156,
+    "flair": "Theory",
+    "cites": [
+      "web:w_courier_budget"
+    ],
+    "rel": "misleading",
+    "comments": [
+      {
+        "id": "politics_tuesday",
+        "by": "latecommuter",
+        "t": "2026-02-13T21:52",
+        "body": "wait the hearings were on TUESDAY??",
+        "fr": {
+          "body": "attends les auditions c’était MARDI ??"
+        },
+        "score": 540,
+        "cites": [],
+        "rel": "misleading"
+      },
+      {
+        "id": "politics_schedule",
+        "by": "paperclock",
+        "t": "2026-02-13T22:05",
+        "body": "The article says hearings “continue on Tuesday.” That’s the 10th. It doesn’t connect them to anything else. I’ve added it to the timeline as context, not as a lead.",
+        "fr": {
+          "body": "L’article dit que les auditions « reprennent mardi ». C’est le 10. Il ne les relie à rien d’autre. Je l’ai mis dans la chronologie comme contexte, pas comme une piste."
+        },
+        "score": 233,
+        "cites": [
+          "web:w_courier_budget"
+        ],
+        "rel": "accurate",
+        "parent": "politics_tuesday"
+      },
+      {
+        "id": "politics_council",
+        "by": "stationexitfive",
+        "t": "2026-02-13T22:20",
+        "body": "Seoul council fights are loud, but they are fights about press releases. This is not that kind of city.",
+        "fr": {
+          "body": "Les disputes au conseil de Séoul sont bruyantes, mais ce sont des disputes de communiqués de presse. Ce n’est pas ce genre de ville."
+        },
+        "score": 301,
+        "cites": [],
+        "rel": "partial"
+      },
+      {
+        "id": "politics_removed",
+        "by": "latecommuter",
+        "t": "2026-02-13T22:24",
+        "body": "[removed]",
+        "fr": {
+          "body": "[supprimé]"
+        },
+        "score": 0,
+        "cites": [],
+        "rel": "rumour",
+        "removed": true
+      },
+      {
+        "id": "politics_removed_mod",
+        "by": "secondcupmod",
+        "t": "2026-02-13T22:26",
+        "body": "Removed. Accusing a named councillor of a crime without a source isn’t allowed here either. — mods",
+        "fr": {
+          "body": "Supprimé. Accuser une conseillère nommément d’un crime sans source n’est pas permis ici non plus. — la modération"
+        },
+        "score": 144,
+        "cites": [],
+        "rel": "irrelevant",
+        "parent": "politics_removed",
+        "mod": true
+      },
+      {
+        "id": "politics_scholarships",
+        "by": "greywindowbus",
+        "t": "2026-02-13T22:48",
+        "body": "What I notice is the scholarship part. His father pays for scholarship students to go to schools like his. And the anonymous board talks about scholarship students being photographed.",
+        "fr": {
+          "body": "Ce que je remarque, c’est la partie sur les bourses. Son père paie pour que des boursiers aillent dans des écoles comme la sienne. Et le forum anonyme parle de boursiers pris en photo."
+        },
+        "score": 412,
+        "cites": [],
+        "rel": "partial"
+      },
+      {
+        "id": "politics_motive",
+        "by": "receiptfolder",
+        "t": "2026-02-13T23:02",
+        "body": "Exactly. Motive. Someone didn’t want those 120 places.",
+        "fr": {
+          "body": "Exactement. Le mobile. Quelqu’un ne voulait pas de ces 120 places."
+        },
+        "score": 201,
+        "cites": [],
+        "rel": "misleading",
+        "parent": "politics_scholarships"
+      },
+      {
+        "id": "politics_welcome",
+        "by": "platformsoft",
+        "t": "2026-02-14T00:15",
+        "body": "“A place is not the same as a welcome.” That line from the education committee chair is the thing I keep thinking about. Not as a motive. Just true.",
+        "fr": {
+          "body": "« Une place, ce n’est pas un accueil. » C’est cette phrase de la présidente de la commission de l’éducation qui me reste. Pas comme mobile. Juste parce qu’elle est vraie."
+        },
+        "score": 388,
+        "cites": [
+          "web:w_courier_budget"
+        ],
+        "rel": "accurate"
+      },
+      {
+        "id": "politics_wrong_canon",
+        "by": "receiptfolder",
+        "t": "2026-03-18T11:20",
+        "body": "He resigned and the name in his statement was Kim Sehyun. Not the budget, not the council. I was wrong about the politics angle. Leaving this up so people can see exactly how wrong.",
+        "fr": {
+          "body": "Il a démissionné et le nom dans sa déclaration, c’était Kim Sehyun. Pas le budget, pas le conseil. Je me suis trompé sur l’angle politique. Je laisse le fil pour qu’on voie à quel point."
+        },
+        "score": 590,
+        "cites": [
+          "web:w_courier_resign"
+        ],
+        "rel": "accurate",
+        "req": [
+          "epi1",
+          "ending:canon"
+        ]
+      },
+      {
+        "id": "politics_wrong_alt",
+        "by": "receiptfolder",
+        "t": "2026-03-14T11:05",
+        "body": "Charged: a detective. Not a councillor, not a rival, not anyone in this thread. I built a whole theory on a hearing schedule. Leaving it up.",
+        "fr": {
+          "body": "Inculpé : un inspecteur. Pas une conseillère, pas un rival, personne dans ce fil. J’ai construit toute une théorie sur un calendrier d’auditions. Je laisse le fil."
+        },
+        "score": 702,
+        "cites": [
+          "web:w_courier_arrest"
+        ],
+        "rel": "accurate",
+        "req": "ending:alt"
+      }
+    ]
+  },
+  "rp_2025_student": {
+    "id": "rp_2025_student",
+    "by": "tinysidetab",
+    "t": "2026-02-12T23:05",
+    "req": "search:sehyun|search:kim sehyun|search:hanseong 2025|search:scholarship student death|search:hanseong fall|search:student died 2025|search:2025 hanseong",
+    "title": "A scholarship student died at Hanseong in February 2025",
+    "body": "Found this searching the school’s name. Courier brief, 17 Feb 2025: a 17-year-old scholarship student, Kim Sehyun, died after “a fall from a building” at Hanseong. Police said no suspicious circumstances.\n\nSame school. Same month. One year apart. I don’t know what it means. I just think it should be in here.",
+    "fr": {
+      "title": "Un boursier est mort à Hanseong en février 2025",
+      "body": "Trouvé en cherchant le nom de l’école. Brève du Courier, 17 fév. 2025 : un boursier de 17 ans, Kim Sehyun, est mort après « une chute depuis un bâtiment » à Hanseong. La police a dit qu’il n’y avait rien de suspect.\n\nMême école. Même mois. Un an d’écart. Je ne sais pas ce que ça veut dire. Je pense juste que ça doit être ici."
+    },
+    "score": 734,
+    "flair": "Discussion",
+    "cites": [
+      "web:w_courier_2025"
+    ],
+    "rel": "accurate",
+    "comments": [
+      {
+        "id": "y2025_building",
+        "by": "sourceorblank",
+        "t": "2026-02-12T23:20",
+        "body": "Same school and same month, yes. The brief doesn’t say which building or where he fell from. Don’t add details it doesn’t have.",
+        "fr": {
+          "body": "Même école et même mois, oui. La brève ne dit pas quel bâtiment ni d’où il est tombé. N’ajoutez pas des détails qu’elle ne donne pas."
+        },
+        "score": 288,
+        "cites": [
+          "web:w_courier_2025"
+        ],
+        "rel": "accurate"
+      },
+      {
+        "id": "y2025_pattern",
+        "by": "latecommuter",
+        "t": "2026-02-12T23:31",
+        "body": "this school has a PATTERN",
+        "fr": {
+          "body": "cette école a un SCHÉMA"
+        },
+        "score": 402,
+        "cites": [],
+        "rel": "partial"
+      },
+      {
+        "id": "y2025_bamboo",
+        "by": "platformsoft",
+        "t": "2026-02-13T00:02",
+        "body": "The Bamboo post from 17 Feb 2025 (“he asked for help… they said wait”) is the same week. Is that about him?",
+        "fr": {
+          "body": "Le post de la Bamboo Forest du 17 fév. 2025 (« il a demandé de l’aide… ils ont dit d’attendre ») est de la même semaine. Ça parle de lui ?"
+        },
+        "score": 357,
+        "cites": [
+          "web:w_bamboo"
+        ],
+        "rel": "partial"
+      },
+      {
+        "id": "y2025_bamboo_r",
+        "by": "paperclock",
+        "t": "2026-02-13T00:15",
+        "body": "Could be. The post doesn’t name anyone. Both are in the timeline now, with a question mark.",
+        "fr": {
+          "body": "Peut-être. Le post ne nomme personne. Les deux sont dans la chronologie maintenant, avec un point d’interrogation."
+        },
+        "score": 190,
+        "cites": [],
+        "rel": "accurate",
+        "parent": "y2025_bamboo"
+      },
+      {
+        "id": "y2025_statement",
+        "by": "stationexitfive",
+        "t": "2026-02-13T00:40",
+        "body": "The principal’s 2025 statement is still in the web archive. It talks about “academic pressure,” more counselling, a review. Same principal as now. Schools here close these things fast, and “no suspicious circumstances” is the standard line.",
+        "fr": {
+          "body": "Le communiqué du proviseur de 2025 est encore dans les archives du web. Il parle de « pression scolaire », de plus de soutien psychologique, d’un réexamen. Même proviseur qu’aujourd’hui. Ici, les écoles referment vite ces affaires, et « rien de suspect », c’est la formule habituelle."
+        },
+        "score": 266,
+        "cites": [
+          "web:w_hanseong_stmt25"
+        ],
+        "rel": "partial",
+        "req": "search:sehyun|search:kim sehyun|search:hanseong 2025|search:scholarship student death"
+      },
+      {
+        "id": "y2025_anniversary",
+        "by": "platformsoft",
+        "t": "2026-02-15T23:31",
+        "body": "A year ago today. Whatever happened this week, someone should remember him too.",
+        "fr": {
+          "body": "Il y a un an aujourd’hui. Quoi qu’il se soit passé cette semaine, il faudrait que quelqu’un se souvienne de lui aussi."
+        },
+        "score": 611,
+        "cites": [],
+        "rel": "irrelevant"
       }
     ]
   }
