@@ -17,18 +17,18 @@ const trackIds=new Set(),entryIds=new Set();
 for(const p of Object.values(story.playlists)){
   assert.ok(enabled.includes(p.device),p.id);assert.ok(p.t<=story.devices[p.device].now,p.id);
   for(const f of ['title','description'])assert.equal(typeof p.fr[f],'string',p.id+' '+f);
-  for(const who of p.collaborators||[])assert.ok(story.characters[who],p.id+' collaborator');
+  for(const who of p.collaborators||[])assert.ok(typeof who==='string'&&story.characters[who],p.id+' collaborator');
   for(const t of p.tracks){
     assert.ok(!trackIds.has(t.id),t.id);trackIds.add(t.id);
     assert.ok(t.title&&t.artist&&t.album&&Number.isInteger(t.year),t.id);
     assert.ok(t.added>=p.t&&t.added<=story.devices[p.device].now,t.id+' date');
     assert.ok(t.year<=Number(t.added.slice(0,4)),t.id+' release year');
-    assert.ok(story.characters[t.addedBy],t.id+' addedBy');
+    assert.ok(typeof t.addedBy==='string'&&story.characters[t.addedBy]&&[p.device,...p.collaborators].includes(t.addedBy),t.id+' addedBy');
     assert.ok(!t.audio&&!t.src,t.id+' no music playback');
   }
 }
 for(const l of Object.values(story.listening)){
-  assert.ok(enabled.includes(l.device));
+  assert.ok(enabled.includes(l.device));assert.ok(l.recent.length>=8,l.id+' history');
   for(const e of [...l.liked,...l.recent]){
     assert.ok(!entryIds.has(e.id),e.id);entryIds.add(e.id);
     const p=story.playlists[e.playlist],t=p?.tracks.find(x=>x.id===e.track);
@@ -47,6 +47,7 @@ assert.ok(N.itemInfo(key));assert.ok(N.itemInfo(entry));assert.equal(N.spotify.v
 const orig=t.added;t.added='2027-01-01T12:00';assert.equal(N.itemInfo(key),null);t.added=orig;
 p.req='music-test-gate';assert.equal(N.itemInfo(key),null);assert.equal(N.itemInfo(entry),null);delete p.req;
 t.req='music-test-track';assert.equal(N.itemInfo(key),null);delete t.req;
+assert.equal(N.itemInfo(key+':extra'),null);assert.equal(N.itemInfo('playlists:'+p.id+':'),null);assert.equal(N.itemInfo(entry+':extra'),null);
 const flags=JSON.stringify(N.S.flags);assert.equal(N.saveItem(key),true);assert.equal(N.saveItem(entry),true);assert.equal(N.saveItem(key),false);
 assert.equal(JSON.stringify(N.S.flags),flags,'music bookmarks do not unlock progression');
 N.openItem(key);assert.equal(lastRoute.dev,'jimin');assert.equal(lastRoute.stack[1].track,t.id);
@@ -56,6 +57,9 @@ for(const lang of ['en','fr']){
   const c={devId:'jimin'};
   const home=N.apps.spotify.render({v:'root',tab:'home'},c);assert.ok(home.includes(lang==='fr'?'Tes playlists':'Your playlists'));assert.ok(home.includes('Tinashe'));
   const detail=N.apps.spotify.render({v:'track',id:p.id,track:t.id},c);assert.ok(detail.includes(t.title)&&detail.includes(t.artist));assert.ok(!detail.includes('<audio'));
+  const e=l.recent[0],played=N.apps.spotify.render({v:'track',id:e.playlist,track:e.track,entryKey:entry},c);assert.ok(played.includes(lang==='fr'?'Écouté le':'Played on'));assert.ok(played.includes(lang==='fr'?'Retirer des preuves':'Remove from Evidence'));
+  const forged=N.apps.spotify.render({v:'track',id:p.id,track:t.id,entryKey:entry},c);assert.ok(!forged.includes('sp-listen-stamp'));
+  const search=N.apps.spotify.render({v:'root',tab:'search',q:'Tinashe'},c);assert.ok(search.includes('value="Tinashe"')&&search.includes('sp-no-results'));
   const other=N.apps.spotify.render({v:'playlist',id:'pl_s_study'},c);assert.ok(!other.includes('Take Five'),'wrong-phone route must not expose tracks');
 }
 console.log('Spotify data, snapshot/ownership gates, bilingual routes and optional bookmarks passed.');
