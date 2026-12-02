@@ -4693,7 +4693,7 @@ Object.assign(window.NS_LOCALES.fr,{
  "mom don’t read that": "maman lis pas ça",
  "nobody on there knows anything": "personne là-dessus sait quoi que ce soit",
  "And you?": "Et toi ?",
- "Not for print: an English-language forum has decided the school switched the cameras off on purpose. It’s going round the parents’ chats": "Pas pour publication : un forum anglophone a décidé que l’école avait coupé les caméras exprès. Ça circule dans les groupes de parents",
+ "Not for print: an English-language forum has decided the school switched the cameras off on purpose. It’s going round the parents’ chats": "Pas pour publication : un forum anglophone a décidé que le lycée avait coupé les caméras exprès. Ça circule dans les groupes de parents",
  "We don’t investigate forums": "Nous n’enquêtons pas sur des forums",
  "Didn’t think so. Thanks anyway": "Je m’en doutais. Merci quand même",
  "We’re publishing a story about footage from February 2025 this morning. Would you like to comment before it goes up?": "Nous publions ce matin un article sur des images de février 2025. Souhaitez-vous réagir avant la mise en ligne ?",
