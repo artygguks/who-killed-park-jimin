@@ -140,8 +140,12 @@
   if (typeof document !== 'undefined' && typeof document.addEventListener === 'function') document.addEventListener('visibilitychange', function () {
     if (document.visibilityState === 'hidden') flushSave();
   });
-  NS.resetGame = function () { cancelSave(); NS.lsDel(SAVE_KEY); NS.S = NS.freshState(); NS.save(true); };
+  NS.resetGame = function () { cancelSave(); NS.lsDel(SAVE_KEY); NS.lsDel(SAVE_KEY + '_recovery'); NS.S = NS.freshState(); NS.save(true); };
   NS.exportSave = function () { return 'NSFP1.' + btoa(unescape(encodeURIComponent(JSON.stringify(NS.S)))); };
+  NS.recoveryCode = function () {
+    var raw = NS.lsGet(SAVE_KEY + '_recovery');
+    return raw === null ? null : 'NSFP1.' + btoa(unescape(encodeURIComponent(raw)));
+  };
   NS.importSave = function (code) {
     code = String(code || '').trim();
     if (code.indexOf('NSFP1.') !== 0) throw new Error('This is not a save code from this game.');
