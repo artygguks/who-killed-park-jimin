@@ -58,7 +58,7 @@ N.openItem(entry);assert.equal(lastRoute.stack[1].entry,l.recent[0].id);
 for(const lang of ['en','fr']){
   N.setLanguage(lang);
   const c={devId:'jimin'};
-  const home=N.apps.spotify.render({v:'root',tab:'home'},c);assert.ok(home.includes(lang==='fr'?'Tes playlists':'Your playlists'));assert.ok(home.includes('Tinashe'));
+  const home=N.apps.spotify.render({v:'root',tab:'home'},c);assert.ok(home.includes(lang==='fr'?'Retour à l’entraînement':'Back to practice'));assert.ok(home.includes(lang==='fr'?'Titres likés':'Liked Songs'));assert.ok(home.includes('data-a="spHomeChip"'));assert.ok(home.includes('Tinashe'));assert.ok(!home.includes(lang==='fr'?'Tes disques du dimanche':'Your Sunday records'),'Jimin must not get Taehyung\'s Home');
   const detail=N.apps.spotify.render({v:'track',id:p.id,track:t.id},c);assert.ok(detail.includes(t.title)&&detail.includes(t.artist));assert.ok(!detail.includes('<audio'));
   const e=l.recent[0],played=N.apps.spotify.render({v:'track',id:e.playlist,track:e.track,entryKey:entry},c);assert.ok(played.includes(lang==='fr'?'Écouté le':'Played on'));assert.ok(played.includes(lang==='fr'?'Retirer des preuves':'Remove from Evidence'));
   const forged=N.apps.spotify.render({v:'track',id:p.id,track:t.id,entryKey:entry},c);assert.ok(!forged.includes('sp-listen-stamp'));

@@ -43,7 +43,7 @@ Every media file in `media/`, the game records that use it, and where it came fr
 | river.webp | p_real_river; profile pf_dahye; playlist pl_t_walk | Han River, Seoul.jpg | Brit in Seoul | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Han_River,_Seoul.jpg |
 | rosin.webp | p_real_rosin; profile pf_i_nari | Violin rosin.jpg | Kaensu | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Violin_rosin.jpg |
 | shelves.webp | p_real_shelves; profile pf_i_library; playlist pl_s_study | Library and books Korean.jpg | Hankook12 | CC0 | https://commons.wikimedia.org/wiki/File:Library_and_books_Korean.jpg |
-| snow.webp | p_snow; p_real_snow | Winter snow in Seoul, South Korea.png | KennethHan | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Winter_snow_in_Seoul,_South_Korea.png |
+| snow.webp | p_snow; p_real_snow; playlist pl_j_repeat | Winter snow in Seoul, South Korea.png | KennethHan | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:Winter_snow_in_Seoul,_South_Korea.png |
 | stream.webp | p_real_stream; contact k_nj_wife | Cheonggyecheon stream at sunrise with trees in Seoul.jpg | Basile Morin | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Cheonggyecheon_stream_at_sunrise_with_trees_in_Seoul.jpg |
 | taehyung.webp | p_real_taehyung; profile pf_tae | Kim Tae-hyung at an fansign on July 14, 2013.jpg | BulletProof7BTS | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Kim_Tae-hyung_at_an_fansign_on_July_14,_2013.jpg |
 | train.webp | p_real_train; playlist pl_j_commute | Seoul Metro Line 2 train arriving at Guro Digital Complex (2-14 new).jpg | Mtattrain | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Seoul_Metro_Line_2_train_arriving_at_Guro_Digital_Complex_(2-14_new).jpg |
@@ -55,6 +55,82 @@ Every media file in `media/`, the game records that use it, and where it came fr
 | music-somethin-else.webp | album cover: pl_t_jazz_t1 | Somethin’ Else.jpg (original Blue Note 1595 sleeve) | Blue Note Records / Cannonball Adderley | Commons public-domain text-logo marking for this sleeve; converted to WebP | https://commons.wikimedia.org/wiki/File:Somethin%E2%80%99_Else.jpg |
 
 Blue Note’s [catalog listing](https://store.bluenote.com/products/cannonball-adderley-somethin-else) verifies the sleeve and recording for `pl_t_jazz_t1`. The other commercial sleeves need a separate permission source. The local artwork registry matches the cleared sleeve by recording and release, so a track changed under an existing ID cannot inherit the wrong cover.
+
+## Needs the author's decision (Spotify artwork)
+
+These still show generated placeholders. None was replaced with an unrelated or invented image. Each can be replaced from its own preview in the Writer (playlist cover, track cover, artist picture) once you have an image you are allowed to use. Add it to the table above when you do.
+
+**Playlist covers without a fitting licensed photo** (custom playlists should use the owner's own kind of photo):
+
+| Playlist | Owner | What would fit |
+|---|---|---|
+| `pl_j_practice` “practice” | Jimin (with Hoseok) | a dance-studio mirror or practice-room photo, no faces |
+| `pl_t_home` “room” | Taehyung | his room at night: a lamp, the plant he keeps alive |
+| `pl_s_bus` “the empty bus” | Sehyun | an empty city bus at night (no route number, see #50) |
+
+`pl_j_repeat` now uses Jimin's own “first snow” photo (`p_snow`, `snow.webp`), the same moment as in his camera roll.
+
+**Commercial album and single covers** (55 releases; only *Somethin' Else* is cleared):
+
+| Release | Artist | Year | Track IDs |
+|---|---|---|---|
+| 0.1 flaws and all. | wave to earth | 2023 | `pl_t_walk_t1` |
+| 23 | HYUKOH | 2017 | `pl_t_film_t5` |
+| 4 | Beyoncé | 2011 | `pl_j_practice_t7`, `pl_j_repeat_t6` |
+| After Hours | The Weeknd | 2020 | `pl_j_practice_t4` |
+| Aquarius | Tinashe | 2014 | `pl_j_practice_t2` |
+| Bewitched | Laufey | 2023 | `pl_t_film_t2` |
+| Blonde | Frank Ocean | 2016 | `pl_j_commute_t2`, `pl_t_film_t3`, `pl_t_home_t4`, `pl_t_home_t7` |
+| Chet Baker Sings | Chet Baker | 1954 | `pl_t_film_t7` |
+| Cigarettes After Sex | Cigarettes After Sex | 2017 | `pl_t_walk_t4` |
+| Come Away with Me | Norah Jones | 2002 | `pl_t_jazz_t5`, `pl_t_jazz_t6` |
+| Contrasts | Erroll Garner | 1955 | `pl_t_jazz_t3` |
+| DAMN. | Kendrick Lamar | 2017 | `pl_j_practice_t11` |
+| Dangerous Woman | Ariana Grande | 2016 | `pl_j_practice_t1` |
+| Dangerously in Love | Beyoncé | 2003 | `pl_j_practice_t12` |
+| Duke Ellington & John Coltrane | Duke Ellington & John Coltrane | 1963 | `pl_t_jazz_t2` |
+| Ella and Louis Again | Ella Fitzgerald & Louis Armstrong | 1957 | `pl_t_jazz_t7` |
+| eternal sunshine | Ariana Grande | 2024 | `pl_j_repeat_t1` |
+| Every letter I sent you. | Baek Yerin | 2019 | `pl_s_bus_t2` |
+| Everybody Digs Bill Evans | Bill Evans | 1959 | `pl_s_study_t8` |
+| Everything I Know About Love | Laufey | 2022 | `pl_t_film_t9` |
+| Favourite Worst Nightmare | Arctic Monkeys | 2007 | `pl_t_walk_t2` |
+| First Love | Yiruma | 2001 | `pl_s_study_t5` |
+| Flower Boy | Tyler, The Creator | 2017 | `pl_j_commute_t8` |
+| Future Nostalgia | Dua Lipa | 2020 | `pl_j_practice_t9`, `pl_j_commute_t5` |
+| Get Up | NewJeans | 2023 | `pl_j_commute_t6` |
+| HIT ME HARD AND SOFT | Billie Eilish | 2024 | `pl_j_repeat_t3` |
+| Howl's Moving Castle Soundtrack | Joe Hisaishi | 2004 | `pl_s_study_t7` |
+| I like it when you sleep, for you are so beautiful yet so unaware of it | The 1975 | 2016 | `pl_t_walk_t3` |
+| Immunity | Clairo | 2019 | `pl_t_home_t3`, `pl_t_home_t9` |
+| Kikujiro (Original Motion Picture Soundtrack) | Joe Hisaishi | 1999 | `pl_s_study_t4` |
+| Kind of Blue | Miles Davis | 1959 | `pl_t_film_t1`, `pl_t_film_t6` |
+| L-O-V-E | Nat King Cole | 1965 | `pl_t_jazz_t4` |
+| Let You Break My Heart Again - Single | Laufey | 2021 | `pl_t_home_t2` |
+| My Favorite Things | John Coltrane | 1961 | `pl_s_study_t2` |
+| NewJeans 'OMG' - Single | NewJeans | 2023 | `pl_j_commute_t3`, `pl_s_bus_t3` |
+| Palette | IU | 2017 | `pl_t_home_t1`, `pl_s_study_t3`, `pl_s_bus_t4` |
+| PCD | The Pussycat Dolls | 2005 | `pl_j_practice_t6` |
+| Planet Her | Doja Cat | 2021 | `pl_j_practice_t8` |
+| Punisher | Phoebe Bridgers | 2020 | `pl_t_home_t5`, `pl_t_home_t6` |
+| Quantum Baby | Tinashe | 2024 | `pl_j_practice_t10` |
+| Radical Optimism | Dua Lipa | 2024 | `pl_j_practice_t5` |
+| RENAISSANCE | Beyoncé | 2022 | `pl_j_practice_t3` |
+| rosie | ROSÉ & Bruno Mars | 2024 | `pl_j_repeat_t5` |
+| Short n' Sweet | Sabrina Carpenter | 2024 | `pl_j_repeat_t4` |
+| Sin Miedo (del Amor y Otros Demonios) | Kali Uchis | 2020 | `pl_j_commute_t7` |
+| SOS | SZA | 2022 | `pl_j_commute_t1`, `pl_j_commute_t4` |
+| Strange Trails | Lord Huron | 2015 | `pl_t_home_t8` |
+| summer flows 0.02 | wave to earth | 2020 | `pl_t_film_t4` |
+| The Book of Us : Gravity | DAY6 | 2019 | `pl_s_bus_t1` |
+| The Winning | IU | 2024 | `pl_s_bus_t5` |
+| THINK LATER | Tate McRae | 2023 | `pl_j_repeat_t2` |
+| Time Out | The Dave Brubeck Quartet | 1959 | `pl_s_study_t1` |
+| Typical of Me | Laufey | 2021 | `pl_t_home_t10` |
+| Waltz for Debby | Bill Evans Trio | 1962 | `pl_s_study_t6` |
+| wannabewithu | Cuco | 2016 | `pl_t_film_t8` |
+
+**Artist pictures** (42 artists without a cleared photo; they show an initial): Arctic Monkeys, Ariana Grande, Baek Yerin, Beyoncé, Bill Evans, Bill Evans Trio, Billie Eilish, Cannonball Adderley, Chet Baker, Cigarettes After Sex, Clairo, Cuco, DAY6, Doja Cat, Duke Ellington & John Coltrane, Ella Fitzgerald & Louis Armstrong, Erroll Garner, Frank Ocean, HYUKOH, IU, Joe Hisaishi, John Coltrane, Kali Uchis, Kendrick Lamar, Laufey, Lord Huron, Nat King Cole, NewJeans, Norah Jones, Phoebe Bridgers, ROSÉ & Bruno Mars, SZA, Sabrina Carpenter, Tate McRae, The 1975, The Dave Brubeck Quartet, The Pussycat Dolls, The Weeknd, Tinashe, Tyler, The Creator, Yiruma, wave to earth.
 
 ## Removed in this pass
 
