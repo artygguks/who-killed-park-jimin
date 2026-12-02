@@ -582,6 +582,8 @@
         /* search keywords are always typeable */
         NS.list('web').forEach(function (w) { (w.kw || []).forEach(function (k) { if (f('search:' + NS.norm(k))) changed = true; }); });
         (NS.M.searchKeywords || []).forEach(function (k) { if (f('search:' + NS.norm(k))) changed = true; });
+        // A simulated investigator returns from an unlocked forensic phone after reviewing its records.
+        if (S.flags['in:jimin'] && f('returned:jimin')) changed = true;
         /* events (instant) */
         NS.list('events').forEach(function (ev) {
           if (S.fired[ev.id] || ev.disabled || !okR(ev.when)) return;
