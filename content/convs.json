@@ -4039,4 +4039,258 @@
       }
     ]
   }
+,
+  "c_jaehyun_mingyu": {
+    "id": "c_jaehyun_mingyu",
+    "devices": [
+      "jaehyun",
+      "mingyu"
+    ],
+    "members": [
+      "jaehyun",
+      "mingyu"
+    ],
+    "req": [
+      "ev:e_witness_phones",
+      "req:r_social",
+      "view:d_cctv_2025",
+      "iv:iv_jaehyun",
+      "iv:iv_mingyu",
+      "dev:jaehyun|dev:mingyu"
+    ],
+    "receipt": {
+      "jaehyun": "Read",
+      "mingyu": "Delivered"
+    },
+    "msgs": [
+      {
+        "id": "wm01",
+        "t": "2026-01-24T11:18",
+        "f": "jaehyun",
+        "x": "you still have my charger"
+      },
+      {
+        "id": "wm02",
+        "t": "2026-01-24T11:20",
+        "f": "mingyu",
+        "x": "the short one?"
+      },
+      {
+        "id": "wm03",
+        "t": "2026-01-24T11:20",
+        "f": "jaehyun",
+        "x": "the white one with tape on it genius"
+      },
+      {
+        "id": "wm04",
+        "t": "2026-01-24T11:23",
+        "f": "mingyu",
+        "x": "ill bring it after lunch"
+      },
+      {
+        "id": "wm05",
+        "t": "2026-01-27T13:08",
+        "f": "mingyu",
+        "x": "tae actually called you?"
+      },
+      {
+        "id": "wm06",
+        "t": "2026-01-27T13:09",
+        "f": "jaehyun",
+        "x": "you'd think i put his own face up there"
+      },
+      {
+        "id": "wm07",
+        "t": "2026-01-27T13:11",
+        "f": "mingyu",
+        "x": "just leave it down"
+      },
+      {
+        "id": "wm08",
+        "t": "2026-01-27T13:11",
+        "f": "jaehyun",
+        "x": "relax it's gone"
+      },
+      {
+        "id": "wm09",
+        "t": "2026-01-30T22:04",
+        "f": "jaehyun",
+        "x": "how bad was the game"
+      },
+      {
+        "id": "wm10",
+        "t": "2026-01-30T22:06",
+        "f": "mingyu",
+        "x": "dont start about the score"
+      },
+      {
+        "id": "wm11",
+        "t": "2026-01-30T22:06",
+        "f": "jaehyun",
+        "x": "okay michael jordan"
+      },
+      {
+        "id": "wm12",
+        "t": "2026-01-30T22:08",
+        "f": "mingyu",
+        "x": "ur so annoying"
+      },
+      {
+        "id": "wm13",
+        "t": "2026-02-06T16:15",
+        "f": "mingyu",
+        "x": "what size hoodie did you get"
+      },
+      {
+        "id": "wm14",
+        "t": "2026-02-06T16:19",
+        "f": "jaehyun",
+        "x": "large but don't get the same one as me"
+      },
+      {
+        "id": "wm15",
+        "t": "2026-02-06T16:21",
+        "f": "mingyu",
+        "x": "was literally asking for the size"
+      },
+      {
+        "id": "wm16",
+        "t": "2026-02-08T20:19",
+        "f": "jaehyun",
+        "x": "30 people max apparently"
+      },
+      {
+        "id": "wm17",
+        "t": "2026-02-08T20:22",
+        "f": "mingyu",
+        "x": "hobi is gonna have a headache"
+      },
+      {
+        "id": "wm18",
+        "t": "2026-02-08T20:24",
+        "f": "jaehyun",
+        "x": "he likes making spreadsheets"
+      },
+      {
+        "id": "wm19",
+        "t": "2026-02-11T09:10",
+        "f": "mingyu",
+        "x": "jae please"
+      },
+      {
+        "id": "wm20",
+        "t": "2026-02-11T09:11",
+        "f": "mingyu",
+        "x": "tell me someone got it wrong"
+      },
+      {
+        "id": "wm21",
+        "t": "2026-02-11T09:13",
+        "f": "jaehyun",
+        "x": "i don't know what to tell you"
+      },
+      {
+        "id": "wm22",
+        "t": "2026-02-11T09:15",
+        "f": "mingyu",
+        "x": "i keep opening the chat"
+      },
+      {
+        "id": "wm23",
+        "t": "2026-02-11T09:16",
+        "f": "jaehyun",
+        "x": "me too man"
+      },
+      {
+        "id": "wm24",
+        "t": "2026-02-11T09:19",
+        "f": "mingyu",
+        "x": "i think im gonna be sick"
+      },
+      {
+        "id": "wm25",
+        "t": "2026-02-13T17:18",
+        "f": "jaehyun",
+        "x": "did they ask you about lunch"
+      },
+      {
+        "id": "wm26",
+        "t": "2026-02-13T17:20",
+        "f": "mingyu",
+        "x": "about the picture yeah"
+      },
+      {
+        "id": "wm27",
+        "t": "2026-02-13T17:21",
+        "f": "jaehyun",
+        "x": "everyone's acting like we were the only ones who laughed"
+      },
+      {
+        "id": "wm28",
+        "t": "2026-02-13T17:23",
+        "f": "mingyu",
+        "x": "we were the ones with the phones though"
+      },
+      {
+        "id": "wm29",
+        "t": "2026-02-13T17:25",
+        "f": "jaehyun",
+        "x": "what am i supposed to say to that"
+      },
+      {
+        "id": "wm30",
+        "t": "2026-02-16T17:18",
+        "f": "mingyu",
+        "x": "you ever think about last february"
+      },
+      {
+        "id": "wm31",
+        "t": "2026-02-16T17:21",
+        "f": "jaehyun",
+        "x": "why are you bringing that up now"
+      },
+      {
+        "id": "wm32",
+        "t": "2026-02-16T17:23",
+        "f": "mingyu",
+        "x": "we went into that building too jae"
+      },
+      {
+        "id": "wm33",
+        "t": "2026-02-16T17:28",
+        "f": "jaehyun",
+        "x": "i know we did gyu"
+      },
+      {
+        "id": "wm34",
+        "t": "2026-02-16T17:32",
+        "f": "mingyu",
+        "x": "can you stop acting like if we don't talk about it it didn't happen"
+      },
+      {
+        "id": "wm35",
+        "t": "2026-02-16T17:38",
+        "f": "jaehyun",
+        "x": "i don't know how to talk about it either"
+      },
+      {
+        "id": "wm36",
+        "t": "2026-02-18T19:02",
+        "f": "jaehyun",
+        "x": "you going to practice this week?"
+      },
+      {
+        "id": "wm37",
+        "t": "2026-02-18T19:14",
+        "f": "mingyu",
+        "x": "trying to get back into it"
+      },
+      {
+        "id": "wm38",
+        "t": "2026-02-18T19:16",
+        "f": "jaehyun",
+        "x": "see you around then"
+      }
+    ]
+  }
 }

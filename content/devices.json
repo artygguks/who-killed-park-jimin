@@ -756,4 +756,116 @@
       }
     ]
   }
+,
+  "jaehyun": {
+    "model": "iPhone 16 Pro",
+    "os": "27.1",
+    "capacity": "256 GB",
+    "source": "Limited extraction · guardian consent",
+    "backup": "Limited extraction · selected Messages, Notes, Calendar and Safari history",
+    "apps": [
+      "messages",
+      "notes",
+      "calendar",
+      "safari",
+      "settings"
+    ],
+    "lock": [],
+    "id": "jaehyun",
+    "owner": "jaehyun",
+    "label": "Lee Jaehyun’s iPhone",
+    "short": "Jaehyun",
+    "order": 5.1,
+    "free": "34 GB",
+    "sub": "Selected records · 20 Feb 2026, 18:30",
+    "theme": "dark",
+    "battery": 67,
+    "now": "2026-02-20T18:30",
+    "wallpaper": {
+      "css": "linear-gradient(155deg,#25232a,#100e14 65%,#30232a)",
+      "label": "Dark gradient"
+    },
+    "home": [
+      [
+        "messages",
+        "safari",
+        "calendar",
+        "notes",
+        "settings"
+      ]
+    ],
+    "dock": [
+      "messages",
+      "safari"
+    ],
+    "contacts": {
+      "mingyu": "gyu"
+    },
+    "recentSearches": [
+      {
+        "t": "2026-02-08T11:24",
+        "q": "iphone storage system data"
+      },
+      {
+        "t": "2026-01-30T16:30",
+        "q": "black phone case clear edges"
+      }
+    ]
+  },
+  "mingyu": {
+    "model": "iPhone 15",
+    "os": "27.1",
+    "capacity": "128 GB",
+    "source": "Limited extraction · guardian consent",
+    "backup": "Limited extraction · selected Messages, Notes, Calendar and Safari history",
+    "apps": [
+      "messages",
+      "notes",
+      "calendar",
+      "safari",
+      "settings"
+    ],
+    "lock": [],
+    "id": "mingyu",
+    "owner": "mingyu",
+    "label": "Kim Mingyu’s iPhone",
+    "short": "Mingyu",
+    "order": 5.2,
+    "free": "22 GB",
+    "sub": "Selected records · 20 Feb 2026, 19:05",
+    "theme": "light",
+    "battery": 43,
+    "now": "2026-02-20T19:05",
+    "wallpaper": {
+      "css": "linear-gradient(150deg,#b6c8d1,#5f8298 60%,#24394d)",
+      "label": "Blue gradient"
+    },
+    "home": [
+      [
+        "calendar",
+        "messages",
+        "notes",
+        "settings",
+        "safari"
+      ]
+    ],
+    "dock": [
+      "messages",
+      "notes",
+      "calendar"
+    ],
+    "contacts": {
+      "jaehyun": "Jae"
+    },
+    "recentSearches": [
+      {
+        "t": "2026-02-18T18:20",
+        "q": "basketball shoes squeak on indoor court"
+      },
+      {
+        "t": "2026-02-09T15:40",
+        "q": "how to wash knee sleeves"
+      }
+    ]
+  }
 }
