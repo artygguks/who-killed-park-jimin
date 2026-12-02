@@ -232,6 +232,7 @@
   }
   function needsCode() { var dv = NS.dev(); return !!dv.passcode && !NS.has('in:' + NS.S.active); }
   function showLock(on) {
+    clearPassEntry();
     els.lock.classList.toggle('out', !on);
     els.home.classList.toggle('behind', on);
     els.wall.classList.toggle('dim', false);
@@ -253,10 +254,15 @@
     if (D.app) openApp(D.app, null, true);
     renderStatus();
   }
-  var code = '';
-  function renderPass() {
-    var dv = NS.dev(), D = NS.D();
+  var code = '', passTimer = null;
+  function clearPassEntry() {
+    clearTimeout(passTimer);
+    passTimer = null;
     code = '';
+  }
+  function renderPass() {
+    clearPassEntry();
+    var dv = NS.dev(), D = NS.D();
     var keys = [['1', ''], ['2', 'ABC'], ['3', 'DEF'], ['4', 'GHI'], ['5', 'JKL'], ['6', 'MNO'], ['7', 'PQRS'], ['8', 'TUV'], ['9', 'WXYZ']];
     var len = String(dv.passcode).length;
     els.pass.innerHTML = '<h3>Enter Passcode</h3><div class="dots">' + new Array(len + 1).join('<i></i>') + '</div>' +
@@ -265,21 +271,21 @@
       '<div class="pbot"><button data-a="passCancel">Cancel</button><button data-a="pk" data-k="del">Delete</button></div>';
   }
   function passKey(k) {
-    var dv = NS.dev(), D = NS.D(), len = String(dv.passcode).length;
+    if (passTimer !== null || !els.pass.classList.contains('on')) return;
+    var id = NS.S.active, dv = NS.dev(), D = NS.D(), len = String(dv.passcode).length;
     if (k === 'del') { code = code.slice(0, -1); }
     else if (code.length < len) { code += k; ui.sound('key'); ui.haptic(6); }
     var dots = $$('.pass .dots i', root); dots.forEach(function (d, i) { d.classList.toggle('on', i < code.length); });
-    if (code.length === len) {
-      setTimeout(function () {
-        if (code === String(dv.passcode)) { NS.flag('solved:pass:' + NS.S.active); finishUnlock(); }
-        else {
-          D.tries = (D.tries || 0) + 1; NS.save(); ui.sound('err'); ui.haptic(60);
-          var dd = $('.pass .dots', root); dd.classList.add('shake');
-          setTimeout(function () { renderPass(); }, 460);
-          if (D.tries === 3) NS.flag('passfail:' + NS.S.active);
-        }
-      }, 140);
-    }
+    if (code.length !== len) return;
+    passTimer = setTimeout(function () {
+      if (NS.S.active !== id || !els.pass.classList.contains('on')) { clearPassEntry(); return; }
+      if (code === String(dv.passcode)) { NS.flag('solved:pass:' + id); finishUnlock(); return; }
+      D.tries = (D.tries || 0) + 1;
+      NS.save(); ui.sound('err'); ui.haptic(60);
+      els.pass.querySelector('.dots').classList.add('shake');
+      passTimer = setTimeout(renderPass, 460);
+      if (D.tries === 3) NS.flag('passfail:' + id);
+    }, 140);
   }
 
   /* ---------------- home screen ---------------- */
@@ -689,7 +695,7 @@
     openApp: function (el) { NS.D().crumb = null; var r = el.dataset.r ? JSON.parse(el.dataset.r) : null; openApp(el.dataset.app, r ? Object.assign({ reset: true }, r) : null); },
     openFolder: function (el) { var f = JSON.parse(el.dataset.f); els.folderView.innerHTML = '<h4>' + esc(f.folder) + '</h4><div class="fbox glass-dark">' + f.apps.map(function (a) { return iconHtml(a); }).join('') + '</div>'; els.folderView.classList.add('on'); },
     pk: function (el) { el.classList.add('pr'); setTimeout(function () { el.classList.remove('pr'); }, 120); passKey(el.dataset.k); },
-    passCancel: function () { els.pass.classList.remove('on'); els.lock.classList.remove('out'); els.wall.classList.remove('dim'); renderLock(); },
+    passCancel: function () { clearPassEntry(); els.pass.classList.remove('on'); els.lock.classList.remove('out'); els.wall.classList.remove('dim'); renderLock(); },
     spotlight: function () { ui.openSpotlight(); },
     closeOv: function () { closeOverlays(); },
     closeLayer: function () { closeLayer(); },
