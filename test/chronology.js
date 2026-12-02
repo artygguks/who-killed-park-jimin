@@ -425,8 +425,11 @@ for (const d of recs('devices')) for (const l of d.lock || []) {
 {
   const socialDevs = recs('devices').filter(d => (d.apps || []).some(a => a === 'glimpse' || a === 'chirp'));
   const horizon = socialDevs.map(d => d.socialNow || d.now).sort().pop();
-  const dead = recs('posts').filter(p => p.t && !socialDevs.some(d => p.t <= (d.socialNow || d.now)));
-  if (dead.length) warn('e-unreachable', 'posts', dead.length + ' of ' + recs('posts').length + ' posts are dated after every social-app phone clock (latest ' + horizon + ') and so never show in a feed or profile: ' + dead.map(p => p.id).join(', '));
+  /* public posts can also be read later through Safari, on a news page that embeds them (pressEntries), without changing any phone snapshot */
+  const pressed = new Set(recs('web').flatMap(w => w.pressEntries || []));
+  const dead = recs('posts').filter(p => p.t && !socialDevs.some(d => p.t <= (d.socialNow || d.now)) && !pressed.has(p.id));
+  if (dead.length) warn('e-unreachable', 'posts', dead.length + ' of ' + recs('posts').length + ' posts are dated after every social-app phone clock (latest ' + horizon + ') and are on no public news page, so nobody can see them: ' + dead.map(p => p.id).join(', '));
+  for (const id of pressed) { const p = S.posts[id]; if (!p) err('e-unreachable', 'web pressEntries', 'missing post ' + id); else if (S.profiles[p.by] && S.profiles[p.by].private) err('e-unreachable', 'posts:' + id, 'is on a public news page but its profile is private'); }
   const deadC = recs('convs').filter(c => c.app && c.app !== 'messages').flatMap(c => c.msgs.filter(m => !socialDevs.some(d => (c.devices || []).includes(d.id) && m.t <= (d.socialNow || d.now))).map(m => msgRef(c, m)));
   if (deadC.length) warn('e-unreachable', 'convs', deadC.length + ' social-app messages are later than their phone\'s social clock: ' + deadC.join(', '));
 }

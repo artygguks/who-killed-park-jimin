@@ -1,6 +1,6 @@
 # Chronology findings
 
-**Status (after `claude/chronology-remaining`):** F-01 to F-07 and F-09 to F-14 and the author's decisions 3-8 below are resolved or intended. Only F-08 (the public epilogue, #12) is still open. `node test/chronology.js` runs in `scripts/check.sh` and has regressions for F-01 (check `f-evidence`), F-12 (a photo dated after the message that sends it is now an error) and F-13 (overlapping calls, or the phone's owner texting during one of their own calls). Computed "earliest reachable" clock floors quoted in this file and in `TIMELINE.md` are approximations (they ignore the creep with real time).
+**Status (after `claude/chronology-remaining`):** F-01 to F-14 and the author's decisions 3-8 below are resolved or intended. All fourteen findings are now resolved or intended. `node test/chronology.js` runs in `scripts/check.sh` and has regressions for F-01 (check `f-evidence`), F-12 (a photo dated after the message that sends it is now an error) and F-13 (overlapping calls, or the phone's owner texting during one of their own calls). Computed "earliest reachable" clock floors quoted in this file and in `TIMELINE.md` are approximations (they ignore the creep with real time).
 
 Scope: story times, ordering, weekdays, ages and the case clock in `content/*.json` as built on branch `claude/chronology-draft` (main at the time of writing). Nothing was changed in the content; every fix below is a suggestion.
 
@@ -19,7 +19,7 @@ Severity: **High** = the data contradicts itself in a way a careful player or a 
 | F-05 | Medium | **Intentional, no change.** "delete that / clear tonight" is sent at 23:20, three minutes before the estimated fall (23:23) |
 | F-06 | Medium | **Resolved.** Taehyung's mother quotes the school email 70 minutes before it is dated |
 | F-07 | Medium | **Resolved.** The Courier roof-camera article (09:30) predates the reporter/Seokjin attribution exchange (09:40) |
-| F-08 | Medium | 26 posts are dated after every social-app phone's clock and can never be seen |
+| F-08 | Medium | **Resolved.** 26 posts are dated after every social-app phone's clock and can never be seen |
 | F-09 | Low | **Resolved.** Hoseok's lock-screen preview of Yoongi's text differs from the real message |
 | F-10 | Low | **Resolved.** "I'll go Sunday" is sent on Sunday 15 February. Now "I'll go next Sunday." |
 | F-11 | Low | **Resolved.** Jimin's voicemail lock preview says 1 min 4 s; the audio is 35 s |
@@ -27,7 +27,7 @@ Severity: **High** = the data contradicts itself in a way a careful player or a 
 | F-13 | Low | **Resolved.** Seokjin texts "I'm up" at 05:31 during a 94-second call that started at 05:30 |
 | F-14 | Low | **Resolved.** Hoseok's mother has "seen the news" at 09:40; the first news item in the data is 11:00 |
 
-Counts: 2 High, 6 Medium, 6 Low (14 total); all but F-08 resolved or intended. Needs the author: see the last section.
+Counts: 2 High, 6 Medium, 6 Low (14 total); all resolved or intended. Needs the author: see the last section.
 
 ---
 
@@ -108,6 +108,8 @@ Confidence: medium.
 - Suggested fix: move `n5`/`n6` to 09:20-09:22, or move the article, `ch_c2`/`ch_c2_scope` and the history entry to 09:45 or later.
 
 ### F-08 26 posts can never appear **[test]**
+**RESOLVED (author decision: reachable through public sources).** 22 of the 26 were already embedded in the Courier's live page "Hanseong: what people are saying" (`web:w_courier_updates`, `pressEntries`), which is bookmarked in Safari on Seokjin's work phone. The other four (`ch_schoolhours`, `ch_resign_parent`, `ch_hall`, `ch_assembly_doors`) are added. No phone snapshot changes, and each post keeps its own gate, so the canon-only resignation posts never show in the alternate ending. Reddit threads reference the same public moments (#51). `test/chronology.js` now treats a post on a news page as reachable, and errors if such a post's profile is private.
+
 Confidence: high that the code never shows them; whether it is a bug depends on the author.
 - Every social-app phone has a fixed clock (`devices.jimin.socialNow` 2026-02-10T21:06, `taehyung.now` 2026-02-14T15:20, `sehyun.socialNow` 2025-02-15T22:40). `postVisible()` in `src/apps.js` drops any post later than that phone's clock; no other code path lists posts.
 - 26 of 190 posts are after 2026-02-14T15:20 and so are never shown, including the whole epilogue layer: `po_sunday`, `ch_name`, `ch_name_frog`, `ch_year`, `ch_schoolhours`, `ch_team`, `ch_rehearsal`, `ch_leak`, `ch_leak_two`, `ch_leak_rep`, `ch_leak_dahye`, `ch_resign`, `ch_resign_parent`, `ch_hall`, `ch_assembly_mic`, `ch_assembly_doors`, `po_assembly`, `ch_abril`, `ch_may`, `ch_june`, `po_summer`, `po_holiday`, `ch_plaque`, `ch_plaque_name`, `ch_plaque_minho`, `po_wall` (run `node test/chronology.js --all` for the exact list).
