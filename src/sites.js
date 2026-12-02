@@ -201,9 +201,10 @@
     const g=sites[site],lines=NS.tr(w.body||'').split('\n').filter(l=>l.trim());
     let lastDate='';
     const posts=lines.map(l=>{
-      const m=l.match(/^\*\*#(\d+)(?:\s*·\s*([\d-]+))?\*\*\s*[—-]\s*(.*)$/);
+      // The date label can be localized, while the ID and heading separators stay the same.
+      const m=l.match(/^\*\*#(\d+)(?:\s*·\s*([^*]+?))?\*\*\s*[—-]\s*(.*)$/);
       if(!m)return '';
-      if(m[2])lastDate=m[2];
+      if(m[2])lastDate=m[2].trim();
       return '<div class="bb-post"><div class="bb-h"><b>#'+esc(m[1])+'</b><small>'+esc((m[2]||lastDate).replace(/-/g,'.'))+'</small></div><p>'+esc(m[3])+'</p><div class="bb-f"><span>'+NS.ic.heart+'</span><span>'+NS.ic.comment+'</span></div></div>';
     }).join('');
     return '<div class="bb"><header class="bb-mast"><span class="bb-logo" aria-hidden="true">竹</span><span><b>'+T(g.name)+'</b><small>'+esc(g.ko)+' · '+T('Anonymous. Moderated. Posts go up within a day.')+'</small></span></header>'+
