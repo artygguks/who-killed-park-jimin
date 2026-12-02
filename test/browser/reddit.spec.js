@@ -94,6 +94,7 @@ const url = process.env.BASE_URL || 'http://127.0.0.1:8765/';
       await page.locator('#sendReq').tap();
       await page.waitForFunction(() => NS.has('req:r_last'));
       await page.locator('#layer .dlg button').first().tap();
+      await page.locator('#layer .dlg').waitFor({ state: 'detached' });
     }
 
     for (const ending of ['canon', 'alt']) {
@@ -113,7 +114,12 @@ const url = process.env.BASE_URL || 'http://127.0.0.1:8765/';
       assert.equal(await page.locator(`[data-a=rdOpen][data-id=${unique}]`).count(), 1);
       assert.equal(await page.locator(`[data-a=rdOpen][data-id=${other}]`).count(), 0);
     }
-    await page.evaluate(() => { NS.resetGame(); NS.S.dev.seokjin_work = { unlocked: true, nav: {}, scroll: {} }; NS.ui.openApp('reddit'); });
+    await page.evaluate(() => {
+      NS.resetGame();
+      NS.S.dev.seokjin_work = { unlocked: true, nav: {}, scroll: {} };
+      NS.setLanguage('fr');
+      NS.ui.openApp('reddit', { v: 'root', reset: true });
+    });
     await page.getByText('Informations non vérifiées', { exact: true }).waitFor();
     assert.deepEqual(errors, []);
     console.log(`PASS ${engine.name()} Reddit mobile feed, notice, bookmarks, public sources and optional lead feedback.`);
