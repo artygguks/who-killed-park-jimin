@@ -55,7 +55,7 @@ let n=0;const ok=m=>{n++;console.log('ok - '+m);};
   for(const id of pages){
     const w=rec('web',id);
     fresh();assert.ok(!visible(id),id+' visible before any search');
-    for(const kw of ['sehyun','kim sehyun','hanseong 2025','scholarship student death'].filter(k=>w.kw.includes(k))){
+    for(const kw of w.kw){
       fresh();N.searched(kw);assert.ok(visible(id),id+' should open from the search "'+kw+'" at the start');
     }
   }
