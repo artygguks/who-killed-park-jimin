@@ -18,7 +18,7 @@ async function startFromCheckpoint(page, language, withReports = true) {
     state.settings.tutorialSeen = state.started = state.warned = state.introDone = true;
     state.clock.t = '2026-03-13T23:00';
     const flags = ['introDone', 'in:seokjin_work'];
-    if (withReports) flags.push('deduced', 'confronted', 'ev:e_confront');
+    if (withReports) flags.push('phase:9', 'deduced', 'confronted', 'ev:e_confront');
     for (const flag of flags) {
       state.flags[flag] = Date.now();
     }
@@ -65,6 +65,14 @@ async function playEnding(browser, language, ending) {
   page.on('pageerror', error => errors.push(error.message));
   try {
     await startFromCheckpoint(page, language);
+    if (ending === 'canon') {
+      await page.locator('[data-a=openApp][data-app=evidence]').click();
+      await page.locator('[data-v=theories]').click();
+      await page.locator('#theory-suspect').fill('An unidentified witness');
+      await page.locator('#theory-reason').fill('I still wonder who else was nearby.');
+      await page.locator('.view .nav [data-a=back]').click();
+      await page.locator('.homezone').click({ position: { x: 50, y: 12 } });
+    }
     await page.clock.install();
     await page.locator('[data-a=openApp][data-app=mail]').first().click();
     await page.locator('[data-a=box][data-id=inbox]').click();
@@ -122,6 +130,9 @@ async function playEnding(browser, language, ending) {
     assert.deepEqual(result, { ending, epilogue: true, namjoon: true, choice: option, title: await card.locator('h1').innerText() });
     await card.locator('[data-e=stay]').click();
     assert.ok(await page.evaluate(() => NS.has('endSeen')));
+    await page.evaluate(() => NS.ui.openEvidence({ v: 'root' }));
+    assert.equal(await page.getByRole('progressbar').getAttribute('value'), '100');
+    assert.deepEqual(await page.evaluate(() => Object.keys(NS.S.theories)), ending === 'canon' ? ['third'] : []);
     assert.deepEqual(errors, [], 'browser page errors');
     console.log(`PASS: ${language} ${ending} reports, restored attachment and epilogue (${browserType.name()})`);
   } finally {

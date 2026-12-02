@@ -40,6 +40,7 @@
         case 'doc': return NS.docView(r, c, 'Case Files');
         case 'web': return NS.pageView(r, c).replace('<div class="urlbar glass">', '<div class="urlbar glass" style="display:none">').replace('<div class="view">', '<div class="view">' + h.nav({ back: 'Back' }));
         case 'notes': return notesView();
+        case 'theories': return theoriesView(r);
         case 'compare': return compareView(r);
         case 'deduce': return deduceView(r);
         case 'threads': return threadsView();
@@ -60,6 +61,7 @@
         $$('textarea[data-pn]', v).forEach(function (ta) { ta.addEventListener('input', function () { var n = NS.S.pnotes.filter(function (x) { return x.id === ta.dataset.pn; })[0]; if (n) { n.x = ta.value; n.t2 = Date.now(); NS.save(); } }); });
       }
       if (r.v === 'deduce') bindDeduce(v);
+      if (r.v === 'theories') bindTheory(v);
       var f = v.querySelector('[data-efilter]'); if (f) f.addEventListener('input', function () { var q = NS.norm(f.value); $$('.item', v).forEach(function (row) { row.style.display = !q || NS.norm(row.textContent).indexOf(q) >= 0 ? '' : 'none'; }); });
     },
     act: {
@@ -140,7 +142,7 @@
       '<div class="ltitle"><small>METROPOLITAN POLICE · DIGITAL EVIDENCE</small>Evidence</div>' +
       '<div class="evcase"><div class="cno">' + esc(M.caseNo || '') + ' · LEAD: DET. KIM SEOKJIN</div><h3>' + esc(M.caseTitle || '') + '</h3><p>' + esc(M.caseLine || '') + '</p><div class="ph"><span>' + esc(phaseLabel() || 'Open') + '</span><span>' + (devs.length - 1) + ' image' + (devs.length === 2 ? '' : 's') + '</span></div></div>' +
       '<div class="evtiles">' + caseTiles.map(tile).join('') + '</div>' +
-      '<div class="nbhead"><b>Your notebook</b><span>Only you can see this part. It isn’t on his phone.</span></div>' +
+      '<div class="nbhead"><b>Your notebook</b><span>Only you can see this part. It isn’t on his phone.</span></div>' + progressCard() +
       (dedOn ? '<button class="bigbtn" data-a="go" data-v="deduce">' + NS.ic.flag + ' ' + esc(ded.cta || 'Reconstruct the case') + '</button>' : '') +
       (NS.S.ending ? '<button class="bigbtn sec" data-a="replayEnd">Case closed · view final summary</button>' : '') +
       '<div class="evtiles nb">' + noteTiles.map(tile).join('') + '</div>' +
@@ -149,6 +151,68 @@
     return view(html, { grouped: true, cls: 'evi' });
   }
   function threadsView() { return rootView(); }
+
+  /* The notebook reads the case milestones. Its entries are personal notes. */
+  var checkpoints = [
+    { id: 'first', at: 0, label: 'First impressions' },
+    { id: 'second', at: 30, label: 'A second look' },
+    { id: 'third', at: 60, label: 'Weighing the evidence' }
+  ];
+  function storyProgress() {
+    if (NS.has('epilogueDone')) return 100;
+    if (NS.S.ending) return 95;
+    // Phase flags are permanent, including in saves with an older phase cursor.
+    for (var phase = 9; phase > 0; phase--) {
+      if (NS.has('phase:' + phase) || NS.S.phase >= phase) return phase * 10;
+    }
+    return 0;
+  }
+  function reachedCheckpoints(percent) {
+    return checkpoints.filter(function (checkpoint) { return checkpoint.at <= percent; });
+  }
+  function progressCard() {
+    var percent = storyProgress(), reached = reachedCheckpoints(percent), latest = reached[reached.length - 1];
+    var entry = NS.S.theories[latest.id];
+    var number = new Intl.NumberFormat(NS.language ? NS.language() : 'en', { style: 'percent' }).format(percent / 100);
+    return '<section class="case-progress"><div class="progress-heading"><b id="story-progress-label">Story progress</b><span>' + esc(number) + '</span></div>' +
+      '<progress aria-labelledby="story-progress-label" max="100" value="' + percent + '"></progress>' +
+      '<button data-a="go" data-v="theories" data-id="' + latest.id + '"><span><strong>' +
+      (entry && (entry.suspect || entry.reason) ? 'Revisit my theory' : 'Record a theory') +
+      '</strong><small>' + esc(latest.label) + '</small></span>' + NS.ic.chev + '</button></section>';
+  }
+  function theoriesView(r) {
+    var reached = reachedCheckpoints(storyProgress());
+    var selected = reached.find(function (checkpoint) { return checkpoint.id === r.id; }) || reached[reached.length - 1];
+    var entry = NS.S.theories[selected.id] || {};
+    var picker = reached.length === 1 ? '<h2>' + esc(selected.label) + '</h2>' :
+      '<label for="theory-checkpoint">Checkpoint</label><select id="theory-checkpoint">' + reached.map(function (checkpoint) {
+        return '<option value="' + checkpoint.id + '"' + (checkpoint === selected ? ' selected' : '') + '>' + esc(checkpoint.label) + '</option>';
+      }).join('') + '</select>';
+    return view(h.nav({ back: 'Evidence', title: 'My theories' }) + '<div class="scroll"><div class="ltitle">My theories</div>' +
+      '<div class="theory-entry" data-checkpoint="' + selected.id + '">' + picker +
+      '<p>You can skip or revise any entry without changing the ending.</p>' +
+      '<label for="theory-suspect">Who do you suspect?</label>' +
+      '<input id="theory-suspect" data-verbatim autocomplete="off" type="text" value="' + esc(entry.suspect) + '">' +
+      '<label for="theory-reason">What makes you think so?</label>' +
+      '<textarea id="theory-reason" data-verbatim rows="4">' + esc(entry.reason) + '</textarea>' +
+      '<small>Your entries save automatically in your notebook.</small></div></div>', { grouped: true });
+  }
+  function bindTheory(v) {
+    var form = v.querySelector('.theory-entry'), id = form.dataset.checkpoint;
+    var picker = form.querySelector('select');
+    if (picker) picker.addEventListener('change', function () {
+      ui.replace({ v: 'theories', id: picker.value });
+      var nextPicker = document.getElementById('theory-checkpoint');
+      if (nextPicker) nextPicker.focus();
+    });
+    var suspect = form.querySelector('input'), reason = form.querySelector('textarea');
+    form.addEventListener('input', function (e) {
+      if (e.target !== suspect && e.target !== reason) return;
+      if (suspect.value || reason.value) NS.S.theories[id] = { suspect: suspect.value, reason: reason.value };
+      else delete NS.S.theories[id];
+      NS.save();
+    });
+  }
 
   /* ---------- thread ---------- */
   function threadView(r) {

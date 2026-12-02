@@ -50,7 +50,7 @@
       flags: {}, fired: {}, pending: [],
       dev: {}, active: M.startDevice || 'jimin', screen: 'lock',
       threads: {}, unread: {}, lastThread: null,
-      notifs: [], saved: {}, savedOrder: [], pnotes: [],
+      notifs: [], saved: {}, savedOrder: [], pnotes: [], theories: {},
       poiMark: {}, poiAdded: {}, poiNotes: {},
       reqDone: {}, reqTries: {}, hintStep: {}, chosen: {}, iv: {}, board: { links: {}, slots: {} },
       deduction: { answers: {}, done: false, tries: 0 },
@@ -111,6 +111,11 @@
     });
     if (s.evNav !== undefined && !validStack(s.evNav)) s.evNav = [{ v: 'root' }];
     if (s.evScroll !== undefined && !isMap(s.evScroll)) s.evScroll = {};
+    Object.keys(s.theories).forEach(function (id) {
+      var entry = s.theories[id];
+      if (!isMap(entry)) { delete s.theories[id]; return; }
+      defaultsInto(entry, { suspect: '', reason: '' });
+    });
     if (s.pending.some(function (p) { return !isMap(p) || !isMap(p.a) || !Number.isFinite(p.due); })) throw new Error('Invalid pending actions.');
     if (Object.keys(s.threads).some(function (id) { return !Array.isArray(s.threads[id]); })) throw new Error('Invalid message threads.');
     // Drop only unusable entries; otherwise one corrupt bubble can block the whole thread

@@ -767,6 +767,24 @@ mark.find{background:#ffd60a}
 .nbhead{margin:4px 22px 10px;padding-top:14px;border-top:1px dashed var(--sep);display:flex;flex-direction:column;gap:2px}
 .nbhead b{font-size:20px;font-weight:700;letter-spacing:-.3px}
 .nbhead span{font-size:13px;color:var(--label2)}
+.case-progress,.theory-entry{margin:0 16px 16px;padding:14px 16px;border-radius:16px;background:var(--bg3)}
+.progress-heading,.case-progress button{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.progress-heading span{font-variant-numeric:tabular-nums}
+.case-progress progress{display:block;width:100%;height:6px;margin:9px 0 6px;border:0;border-radius:6px;overflow:hidden;appearance:none;background:var(--fill);accent-color:var(--blue)}
+.case-progress progress::-webkit-progress-bar{background:var(--fill)}
+.case-progress progress::-webkit-progress-value{background:var(--blue);border-radius:6px}
+.case-progress progress::-moz-progress-bar{background:var(--blue);border-radius:6px}
+.case-progress button{width:100%;min-height:44px;text-align:start}
+.case-progress button small,.theory-entry small{display:block;color:var(--label2)}
+.case-progress button svg{flex:none;color:var(--label2)}
+.theory-entry{display:grid;gap:8px}
+.theory-entry h2,.theory-entry p{margin:0}
+.theory-entry h2{font-size:1.15em}
+.theory-entry p{color:var(--label2);margin-bottom:8px}
+.theory-entry label{font-weight:600}
+.theory-entry input,.theory-entry textarea,.theory-entry select{width:100%;min-height:44px;border:1px solid var(--sep);border-radius:10px;padding:9px 12px;background:var(--bg3);color:var(--label);font-size:max(16px,1em)}
+.theory-entry input{margin-bottom:6px}
+.theory-entry textarea{resize:vertical}
 .evtiles.nb .evtile{background:transparent;border:1.5px dashed var(--sep)}
 .leadfb{margin:0 16px 16px;padding:12px 14px;border-radius:16px;background:var(--fill2);font-size:14px;line-height:1.4}
 .leadfb p{margin:0 0 6px}.leadfb p:last-child{margin:0}
