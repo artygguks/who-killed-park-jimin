@@ -26,6 +26,8 @@
     cal: [['device', DEV], ['title', 'text'], ['start', 'date'], ['end', 'date'], ['allDay', 'bool'], ['place', 'text'], ['color', 'color'], ['notes', 'area'], ['req', 'cond']],
     profiles: [['avatar','image'], ['app', ['glimpse', 'chirp']], ['char', CHAR], ['handle', 'text'], ['name', 'text'], ['bio', 'area'], ['private', 'bool'], ['verified', 'bool', 'Shows a check mark'], ['followers', 'num'], ['following', 'json'], ['followingCount', 'num'], ['joined', 'date', 'X: date shown as “Joined”'], ['loc', 'text', 'X: location'], ['url', 'text', 'X: link in bio'], ['banner', 'image', 'X: header picture'], ['req', 'cond']],
     posts: [['app', ['glimpse', 'chirp']], ['by', 'text', 'profile id'], ['t', 'date'], ['x', 'area'], ['imgs', 'json'], ['likes', 'num'], ['story', 'bool'], ['hl', 'text', 'highlight name (stories)'], ['place', 'text'], ['archived', 'bool'], ['deleted', 'bool'], ['delReq', 'cond'], ['req', 'cond'], ['replyTo', 'text'], ['quote', 'text'], ['reposts', 'num'], ['views', 'num'], ['cmts', 'json']],
+    playlists: [['device', DEV], ['title', 'text'], ['description', 'area'], ['fr', 'json'], ['t', 'date'], ['color', 'color'], ['cover', 'image'], ['collaborators', CHARS], ['tracks', 'json'], ['req', 'cond']],
+    listening: [['device', DEV], ['liked', 'json'], ['recent', 'json'], ['req', 'cond']],
     contacts: [['avatar','image'], ['device', DEV], ['char', CHAR], ['name', 'text'], ['phone', 'text'], ['email', 'text'], ['birthday', 'text'], ['company', 'text'], ['note', 'area'], ['req', 'cond']],
     requests: [['title', 'text'], ['order', 'num'], ['req', 'cond', 'When the lead appears in the notebook'], ['ask', 'area'], ['brief', 'md'], ['sendText', 'text'], ['groups', 'json', '[{ "label": "…", "any": ["m:conv:msg", "photos:id", …] }]'], ['fail', 'area', 'Optional custom reply on failure'], ['success', 'json', 'Actions (see Help)']],
     events: [['when', 'cond'], ['order', 'num'], ['disabled', 'bool'], ['do', 'json', 'Actions (see Help)']],
@@ -42,7 +44,7 @@
   };
   var GROUPS = [
     ['Story', [['meta', 'Meta & opening'], ['characters', 'Characters'], ['devices', 'Devices']]],
-    ['Phone content', [['convs', 'Conversations'], ['calls', 'Calls'], ['audio', 'Audio & subtitles'], ['photos', 'Photos'], ['notes', 'Notes'], ['mails', 'Mail'], ['docs', 'Documents'], ['web', 'Web pages'], ['cal', 'Calendar'], ['contacts', 'Contacts'], ['profiles', 'Social profiles'], ['posts', 'Social posts']]],
+    ['Phone content', [['convs', 'Conversations'], ['calls', 'Calls'], ['audio', 'Audio & subtitles'], ['photos', 'Photos'], ['notes', 'Notes'], ['mails', 'Mail'], ['docs', 'Documents'], ['web', 'Web pages'], ['cal', 'Calendar'], ['contacts', 'Contacts'], ['profiles', 'Social profiles'], ['posts', 'Social posts'], ['playlists', 'Spotify playlists'], ['listening', 'Spotify listening']]],
     ['Investigation', [['requests', 'Leads'], ['events', 'Events'], ['dialogues', 'Dialogue'], ['interviews', 'Interviews'], ['board', 'Evidence board'], ['hints', 'Hints'], ['poi', 'People board'], ['timeline', 'Timeline'], ['deduction', 'Reconstruction'], ['endings', 'Endings']]]
   ];
   function label(t, r) {
