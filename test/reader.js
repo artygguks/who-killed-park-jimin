@@ -83,6 +83,10 @@ for (const lang of ['en','fr']) {
   }
 }
 NS.setLanguage('fr');
+// The source and Writer must have the same native interface strings as the release.
+for(const [en,fr] of Object.entries({'Swipe up to open':'Balayez vers le haut pour ouvrir','Swipe up to unlock':'Balayez vers le haut pour déverrouiller','To:':'À :','Open Messages':'Ouvrir dans Messages','Sent':'Envoyés','Office of the Principal':'Bureau du proviseur'})){
+  assert.equal(ctx.NS_LOCALES.fr[en],fr,'source localization: '+en);
+}
 for(const table of ['web','docs','notes','mails']) for(const r of Object.values(story[table])) {
   if(!r.body||r.archive)continue;
   assert.ok(ctx.NS_LOCALES.fr[r.body],table+'/'+r.id+' complete French text');
