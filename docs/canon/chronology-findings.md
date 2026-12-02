@@ -1,6 +1,6 @@
 # Chronology findings
 
-**Status (branch `claude/timeline-decisions`):** F-01, F-02, F-03, F-04, F-05, F-09 and the author's decisions 3-8 below are resolved. F-06, F-07, F-08, F-10, F-11, F-12, F-13 and F-14 are still open. `node test/chronology.js` now runs in `scripts/check.sh` and has a regression for F-01 (check `f-evidence`). Computed "earliest reachable" clock floors quoted in this file and in `TIMELINE.md` are approximations (they ignore the creep with real time).
+**Status (after `claude/chronology-remaining`):** F-01 to F-07, F-09, F-11, F-12, F-13, F-14 and the author's decisions 3-8 below are resolved or intended. Only F-08 (separate work) and F-10 are still open. `node test/chronology.js` runs in `scripts/check.sh` and has regressions for F-01 (check `f-evidence`), F-12 (a photo dated after the message that sends it is now an error) and F-13 (overlapping calls, or the phone's owner texting during one of their own calls). Computed "earliest reachable" clock floors quoted in this file and in `TIMELINE.md` are approximations (they ignore the creep with real time).
 
 Scope: story times, ordering, weekdays, ages and the case clock in `content/*.json` as built on branch `claude/chronology-draft` (main at the time of writing). Nothing was changed in the content; every fix below is a suggestion.
 
@@ -17,15 +17,15 @@ Severity: **High** = the data contradicts itself in a way a careful player or a 
 | F-03 | Medium | **Resolved.** Namjoon's epilogue phone is "imaged" 2026-03-13T23:30 but holds items up to 2026-09-14 |
 | F-04 | Medium | **Resolved.** Hoseok mentions the library meeting at 20:37, ten minutes before Jimin invites him (20:47) |
 | F-05 | Medium | **Intentional, no change.** "delete that / clear tonight" is sent at 23:20, three minutes before the estimated fall (23:23) |
-| F-06 | Medium | Taehyung's mother quotes the school email 70 minutes before it is dated |
-| F-07 | Medium | The Courier roof-camera article (09:30) predates the reporter/Seokjin attribution exchange (09:40) |
+| F-06 | Medium | **Resolved.** Taehyung's mother quotes the school email 70 minutes before it is dated |
+| F-07 | Medium | **Resolved.** The Courier roof-camera article (09:30) predates the reporter/Seokjin attribution exchange (09:40) |
 | F-08 | Medium | 26 posts are dated after every social-app phone's clock and can never be seen |
 | F-09 | Low | **Resolved.** Hoseok's lock-screen preview of Yoongi's text differs from the real message |
 | F-10 | Low | "I'll go Sunday" is sent on Sunday 15 February |
-| F-11 | Low | Jimin's voicemail lock preview says 1 min 4 s; the audio is 35 s |
-| F-12 | Low | A photo dated 12:33 is sent in a message at 12:31 |
-| F-13 | Low | Seokjin texts "I'm up" at 05:31 during a 94-second call that started at 05:30 |
-| F-14 | Low | Hoseok's mother has "seen the news" at 09:40; the first news item in the data is 11:00 |
+| F-11 | Low | **Resolved.** Jimin's voicemail lock preview says 1 min 4 s; the audio is 35 s |
+| F-12 | Low | **Resolved.** A photo dated 12:33 is sent in a message at 12:31 |
+| F-13 | Low | **Resolved.** Seokjin texts "I'm up" at 05:31 during a 94-second call that started at 05:30 |
+| F-14 | Low | **Resolved.** Hoseok's mother has "seen the news" at 09:40; the first news item in the data is 11:00 |
 
 Counts: 2 High, 6 Medium, 6 Low (14 total). Needs the author: see the last section.
 
@@ -93,11 +93,15 @@ Confidence: medium. Needs the author.
 - Suggested fix: move 23:19-23:20 to 23:50-23:55 (after the ambulances), or reword `deletethat` to refer to the roof visit, not "tonight".
 
 ### F-06 The school's email is quoted before it is sent **[read]**
+**RESOLVED.** `convs:c_tmom:n5b` / `n5c` / `n5d` / `n5e` 2026-02-11T18:20 / 18:21 / 18:40 / 18:41 → 20:00 / 20:01 / 20:20 / 20:21. The letter (19:30) and Taehyung's reading of it (19:50) are untouched; the thread stays in order (n5 13:41 before, n6 on 14 Feb after). Text unchanged, so no French change.
+
 Confidence: medium-high.
 - `convs:c_tmom:n5b` 2026-02-11T18:20: "The school's email to parents calls it 'a tragic accident'". The email is `web:w_hanseong_parents`, dated 19:30, first read on Taehyung's phone at 19:50. It does say "tragic accident".
 - Suggested fix: move `c_tmom:n5b`-`n5e` to 20:00-20:30, or set the letter's `t` to 18:15 and Taehyung's history entry to 18:20+. (`w_hanseong_stmt26` at 13:00 is a different statement.)
 
 ### F-07 The press article is published before the agreed attribution **[read]**
+**RESOLVED.** `convs:c_x_press:n5` 2026-02-12T09:40 → 09:20 and `n6` 09:41 → 09:21 (after the reporter's question at 09:12, before the article, `ch_c2` and the history entry at 09:30-09:32). Moving n5 also stops Seokjin texting at the exact minute he is recorded taking the librarian's statement (`d_stmt_librarian` 09:40). Text unchanged.
+
 Confidence: medium.
 - `convs:c_x_press:n4` (09:12, reporter: "Can I say police are aware of the fault?"), `n5` (09:40, Seokjin: "Say the school confirmed it. Not us"), `n6` (09:41, "We'll attribute it to the school").
 - The finished article `web:w_courier_cams` is dated 09:30 (seokjin_work history 09:32) and the Chirp post `posts:ch_c2` is 09:30, both 10 minutes before the answer. The article says "the school confirmed on Thursday" and "Police declined to comment on the cameras".
@@ -123,15 +127,23 @@ Confidence: high. `devices:hoseok.lock[0]` (Min Yoongi, 21:58): "I'm sure of it,
 Confidence: medium. `convs:c_sj_mom:n11` (Sunday 2026-02-15 17:00) says "One year today. I went to the columbarium"; `n12` (17:30) Seokjin: "I'll go Sunday." Today is Sunday. Probably meant next Sunday (22 Feb); say so ("next Sunday") or use "tomorrow".
 
 ### F-11 Voicemail length on the lock screen **[test]**
+**RESOLVED.** `devices:jimin.lock[5]` "Dad · 1 min 4 sec" → "Dad · 35 sec" (the audio is untouched). French key `Dad · 35 sec` → "Papa · 35 sec" replaces the old one in `src/locale-data.js`.
+
 Confidence: high. `devices:jimin.lock[5]` (phone, 07:41) "Dad · 1 min 4 sec" versus `audio:a_vm_appa` (`dur` 34.505 s, about 35 s). Fix: "Dad · 35 sec" (or adjust the audio).
 
 ### F-12 Photo older than the message that sends it, by minutes **[test]**
+**RESOLVED.** `photos:p_jk_lunch.t` 2026-01-27T12:33 → 12:30 (the 12:31 message and 12:35 post, `po_u_jk`, are unchanged). `test/chronology.js` now treats a photo dated after the message that sends it as an error.
+
 Confidence: medium. `convs:c_center:n32` is 2026-01-27T12:31 and carries `photos:p_jk_lunch` dated 12:33. A photo cannot be sent before it is taken. Fix: `p_jk_lunch.t` to 12:30 (and keep Mingyu's 12:31 send) or move the message to 12:33 and shift the 12:32-12:36 messages.
 
 ### F-13 Texting during the call **[read]**
+**RESOLVED.** `calls:k_sjw1.t` 2026-02-11T05:30 → 05:32 (94 s, ends 05:33:34). Now the Chief's "Call me when you're up" (05:29), Seokjin's "I'm up" (05:31), the call, Namjoon's "On my way" (05:33) and call k_sjw2 (05:36) run in a natural order with no overlap. New test: calls on one phone may not overlap, and a phone's owner may not text inside an answered call of that phone.
+
 Confidence: low-medium. `c_sjw_chief:extra_n4` (Chief, 05:29 "Call me when you're up"), `calls:k_sjw1` (Chief calls, 05:30, 94 s), `c_sjw_chief:extra_n5` (Seokjin, 05:31 "I'm up"). Reply-by-text after a call that has started makes little sense. Fix: `extra_n5` at 05:29-05:30 or the call at 05:32 (Namjoon's "Chief called you too?" at 05:33 still holds).
 
 ### F-14 News before the first news item **[read]**
+**RESOLVED.** `convs:c_hmom:n7` "Hoseok, I saw the news. Call me." → "Hoseok, I heard the news. Call me." (time unchanged; "heard" fits word of mouth from other parents before the 11:02 Courier item). French "Hoseok, j’ai appris la nouvelle. Appelle-moi" replaces the old key in `src/locale-data.js` (`frenchEdits` in `content/meta.json` is empty, no override needed). The unrelated line "I saw the news. The same school..." (Seokjin's mother) is a different record and is untouched.
+
 Confidence: low. `convs:c_hmom:n7` 2026-02-11T09:40 "I saw the news"; the earliest news item is `photos:p_news_courtyard` 11:00 / `web:w_courier_jimin` and `posts:ch_c1` 11:02. Fix: "I heard" or move to 11:05.
 
 ---
