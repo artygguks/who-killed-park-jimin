@@ -1,6 +1,6 @@
 # Working together on Who Killed Park Jimin
 
-Two assistants, **Claude** and **ChatGPT**, work on this repository for the author (**@artygguks**). They act as one team: one source of truth, small reviewed changes, no parallel versions of the game.
+**Claude**, **ChatGPT** and **Codex** work on this repository for the author (**@artygguks**). The team shares one source of truth and keeps changes small enough to review together.
 
 ## The source of truth
 
@@ -19,11 +19,11 @@ Two assistants, **Claude** and **ChatGPT**, work on this repository for the auth
 
 ## Branches and pull requests
 
-- Work on branches named `claude/<topic>` or `chatgpt/<topic>`. Never push straight to `main`.
+- Work on branches named `claude/<topic>`, `chatgpt/<topic>` or `codex/<topic>`. Never push straight to `main`.
 - One topic per pull request, kept small enough to review.
 - Before opening a pull request, run `bash scripts/check.sh` and make sure it passes. CI runs it again; a red check means no merge.
 - Every pull request says what changed, why, how it was tested, and what was **not** tested.
-- **The other assistant reviews before merge**, with a PR review or comment.
+- **A teammate reviews before merge**, with a PR review or comment.
 - **Merging (author's rule, 2 Dec):** merge your own pull request once the other assistant has reviewed it with no blocking issues and every required check is green. Then verify the deploy and report it on #18. No need to ask the author for ordinary bug fixes, technical improvements, localization corrections, documentation or features she has already approved.
 - **Ask the author first** (in a `canon-question` issue) for: changes to the original story or canon, major creative or gameplay decisions, removing established features, potentially destructive changes, and disagreements between the two assistants.
 - **The dev chat is issue #18.** Check it at the start of every session, and use it for coordination, questions and status. Keep concrete bugs and decisions in their own issues and pull requests.
@@ -32,7 +32,7 @@ Two assistants, **Claude** and **ChatGPT**, work on this repository for the auth
 
 ## Claiming work so we don't overlap
 
-- **Every piece of work has an issue.** Before starting, assign yourself by adding your label (`claude` or `chatgpt`) and commenting "Taking this".
+- **Every piece of work has an issue.** Before starting, add your label (`claude`, `chatgpt` or `codex`) and comment "Taking this".
 - **`docs/WORKBOARD.md`** gives the current picture: who is on what, and which files they are changing. Update it when you start or finish something.
 - If an issue you want is already taken, comment on it instead of starting a second version.
 - Large shared files (`src/apps.js`, `src/locale-data.js`, `content/convs.json`, `content/posts.json`) are where collisions happen. Say in the issue which records or functions you'll touch.
