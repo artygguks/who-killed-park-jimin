@@ -646,7 +646,7 @@
     var sy = null;
     b.addEventListener('pointerdown', function (e) { sy = e.clientY; });
     b.addEventListener('pointerup', function (e) { if (sy !== null && sy - e.clientY > 20) { kill(); sy = null; } });
-    b.querySelector('button').addEventListener('click', function (e) { e.stopPropagation(); kill(); goNotif(n); });
+    b.querySelector('button').addEventListener('click', function (e) { e.stopPropagation(); goNotif(n); kill(true); });
     timer = setTimeout(kill, n.kind === 'device' ? 6500 : 4800);
   }
   function goNotif(n) {
@@ -668,7 +668,7 @@
   ui.dialog = function (o) {
     var l = els.layer;
     NS.player?.stopWithin(l);
-    l.innerHTML = '<div class="dlg"><div class="db glass"><h4>' + esc(o.title || '') + '</h4>' + (o.text ? '<p>' + esc(o.text) + '</p>' : '') + (o.input ? '<input id="dlgIn" type="' + (o.input.type || 'text') + '" placeholder="' + esc(o.input.ph || '') + '" autocomplete="off">' : '') +
+    l.innerHTML = '<div class="dlg' + (o.systemAlert ? ' ios-alert' : '') + '" role="' + (o.systemAlert ? 'alertdialog' : 'dialog') + '" aria-modal="true" aria-labelledby="dlgTitle"><div class="db glass"><h4 id="dlgTitle">' + esc(o.title || '') + '</h4>' + (o.text ? '<p>' + esc(o.text) + '</p>' : '') + (o.input ? '<input id="dlgIn" type="' + (o.input.type || 'text') + '" placeholder="' + esc(o.input.ph || '') + '" autocomplete="off">' : '') +
       '<div class="bts">' + (o.buttons || [{ label: 'OK', pri: true }]).map(function (b, i) { return '<button class="' + (b.pri ? 'pri' : '') + (b.destructive ? ' destructive' : '') + '" data-i="' + i + '">' + esc(b.label) + '</button>'; }).join('') + '</div></div></div>';
     var d = l.querySelector('.dlg');
     requestAnimationFrame(function () { d.classList.add('on'); var inp = $('#dlgIn', l); if (inp) inp.focus(); });
@@ -687,6 +687,7 @@
   ui.confirmRestart = function () {
     var fr = NS.language() === 'fr';
     ui.dialog({
+      systemAlert: true,
       title: fr ? 'Recommencer l’enquête ?' : 'Restart the investigation?',
       text: fr ? 'Toute ta progression, tes preuves enregistrées et tes notes seront perdues. Cette action est irréversible.' : 'You’ll lose all your progress, saved evidence and notes. This cannot be undone.',
       buttons: [
