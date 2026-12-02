@@ -6,6 +6,7 @@ node build.js --studio
 node test/references.js
 node test/solve.js
 node test/reader.js
+node test/spotify.js
 node test/audio.js
 node test/chronology.js
 touch .nojekyll
