@@ -237,14 +237,11 @@
     if(!p||now<p.start||p.line.flag||["sys","ev"].includes(p.line.w))return null;
     return {side:p.line.w==="me"?"me":"them",draft:String(NS.tr(p.line.x||"")),key:String(p.start)+":"+String(p.due),progress:Math.max(0,Math.min(1,(now-p.start)/(p.due-p.start)))};
   }
-  NS.ivPacingMarkup=s=>{
-    const i=info(s);if(i?.side!=="them")return "";
-    return '<div class="typing" aria-label="'+esc(tr("Typing","Écrit"))+'"><i></i><i></i><i></i></div>';
-  };
-  NS.ivComposeMarkup=(s,id)=>{
-    if(!NS.ivBusy(s))return "";
-    const i=info(s),draft=i?.side==="me"?[...i.draft].slice(0,Math.floor(i.progress*[...i.draft].length)).join(""):"";
-    return '<div class="fld glass wkpj-iv-compose"><span class="wkpj-iv-draft" data-iv="'+esc(id)+'" data-typing-key="'+esc(i?.key||"waiting")+'">'+esc(draft||(i?.side==="them"?tr("Waiting for reply…","En attente de réponse…"):tr("Message…","Message…")))+'</span>'+(i?.side==="me"?'<span class="wkpj-send" aria-hidden="true">↑</span>':"")+'</div>';
+  NS.ivPacingMarkup=(s,iv)=>{
+    const i=info(s),p=s?.pace?.[0];
+    if(!NS.ivBusy(s)||!i||!p)return "";
+    const chars=[...i.draft],draft=chars.slice(0,Math.floor(i.progress*chars.length)).join("");
+    return '<div class="iv-line iv-active '+(i.side==="me"?"iv-officer":"iv-witness")+'"><span class="iv-speaker" data-verbatim>'+esc(NS.ivTranscriptSpeaker(p.line.w))+'</span><p class="iv-text"><span class="iv-live-text" data-verbatim data-iv="'+esc(iv.id)+'" data-typing-key="'+esc(i.key)+'">'+esc(draft)+'</span><span class="iv-caret" aria-hidden="true"></span></p></div>';
   };
   setInterval(()=>{
     if(!NS.S)return;
@@ -264,16 +261,17 @@
     }
     if(save)NS.save();
     if(!viewing){previous="";return;}
-    const s=NS.S.iv?.[viewing],i=info(s),state=viewing+":"+(i?.side||"waiting")+":"+NS.ivBusy(s);
+    const s=NS.S.iv?.[viewing],i=info(s),state=viewing+":"+(i?.key||"waiting")+":"+NS.ivBusy(s);
     if(changed||state!==previous){previous=state;ui.rerender();}
-    if(i?.side==="me"){
-      const el=document.querySelector(".wkpj-iv-draft");
-      if(el&&el.dataset.iv===viewing){const chars=[...i.draft];el.textContent=chars.slice(0,Math.floor(i.progress*chars.length)).join("");}
+    if(i){
+      const el=document.querySelector(".iv-live-text");
+      if(el&&el.dataset.iv===viewing&&el.dataset.typingKey===i.key){
+        const sc=el.closest(".iv-scroll"),follow=sc&&sc.scrollHeight-sc.scrollTop-sc.clientHeight<90;
+        const chars=[...i.draft];el.textContent=chars.slice(0,Math.floor(i.progress*chars.length)).join("");
+        if(follow)sc.scrollTop=sc.scrollHeight;
+      }
     }
   },120);
-  const css=document.createElement("style");
-  css.textContent=".wkpj-iv-compose{min-height:44px;margin:6px 6px 0;gap:8px}.wkpj-iv-draft{color:var(--label);text-align:left;overflow-wrap:anywhere;white-space:pre-wrap;min-width:0;flex:1}.ivchat .typing.wkpj-outgoing{margin-left:auto}";
-  document.head.append(css);
 })();
 
 
@@ -397,7 +395,7 @@ NS.on("flag",()=>NS.releaseLiveHistory());
 (()=>{
 "use strict";
 const NS=window.NS;
-NS.isLiveView=v=>!!(v&&v.querySelector(".chat")&&(NS.ui.viewingThread?.()||v.classList.contains("ivv")));
+NS.isLiveView=v=>!!(v&&((v.querySelector(".chat")&&NS.ui.viewingThread?.())||(v.classList.contains("ivv")&&v.querySelector(".ivtranscript"))));
 function sameAttributes(a,b){
  if(a.attributes.length!==b.attributes.length)return false;
  return Array.from(b.attributes).every(x=>a.getAttribute(x.name)===x.value);
@@ -409,7 +407,7 @@ function attributes(a,b){
 }
 function reconcile(a,b){
  if(a.isEqualNode(b))return false;
- const differentRole=a.nodeType===1&&b.nodeType===1&&["mrow","typing","receipt","stamp","sys","sender","recovered-tag","wkpj-compose","wkpj-iv-draft","chips"].some(c=>a.classList.contains(c)!==b.classList.contains(c));
+ const differentRole=a.nodeType===1&&b.nodeType===1&&["mrow","typing","receipt","stamp","sys","sender","recovered-tag","wkpj-compose","wkpj-iv-draft","iv-line","iv-active","iv-note","iv-exhibit","chips"].some(c=>a.classList.contains(c)!==b.classList.contains(c));
  if(a.nodeType!==b.nodeType||a.nodeName!==b.nodeName||(a.nodeType===1&&b.nodeType===1&&(a.id!==b.id||differentRole))){a.replaceWith(b.cloneNode(true));return true;}
  if(a.nodeType===3||a.nodeType===8){a.nodeValue=b.nodeValue;return true;}
  if(a.nodeType!==1){a.replaceWith(b.cloneNode(true));return true;}
@@ -431,6 +429,14 @@ NS.updateLiveView=(old,html)=>{
  const template=document.createElement("template");template.innerHTML=html;
  const fresh=template.content.querySelector(".view");
  if(!fresh||["chatv","ivv"].some(c=>fresh.classList.contains(c)!==old.classList.contains(c)))return false;
+ if(old.classList.contains("ivv")){
+   const transcript=old.querySelector(".ivtranscript"),nextTranscript=fresh.querySelector(".ivtranscript");
+   const sc=old.querySelector(".iv-scroll"),actions=old.querySelector(".iv-actions"),nextActions=fresh.querySelector(".iv-actions");
+   if(!transcript||!nextTranscript||!sc||!actions||!nextActions)return false;
+   const top=sc.scrollTop,bottom=sc.scrollHeight-top-sc.clientHeight<=90;
+   reconcile(transcript,nextTranscript);reconcile(actions,nextActions);
+   sc.scrollTop=bottom?sc.scrollHeight:top;return true;
+ }
  const chat=old.querySelector(".chat"),nextChat=fresh.querySelector(".chat");
  const sc=old.querySelector(".scroll"),input=old.querySelector(".inputbar"),nextInput=fresh.querySelector(".inputbar");
  if(!chat||!nextChat||!sc||!input||!nextInput)return false;
