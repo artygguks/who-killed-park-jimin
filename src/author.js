@@ -45,8 +45,9 @@
   function encodeStory(story) {
     const rows=[], key='hanseong-roof-0211', encoder=new TextEncoder();
     for(const [table,records] of Object.entries(story)) for(const [id,r] of Object.entries(records)) {
-      if(table==='bible')continue;
-      const bytes=encoder.encode(JSON.stringify(r));
+      const json=NS.readerRecordJSON(table,r);
+      if(json===undefined)continue;
+      const bytes=encoder.encode(json);
       for(let i=0;i<bytes.length;i++) bytes[i]^=key.charCodeAt(i%key.length);
       let binary='';
       for(let i=0;i<bytes.length;i+=24576) binary+=String.fromCharCode(...bytes.subarray(i,i+24576));
