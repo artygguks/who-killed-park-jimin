@@ -1258,3 +1258,5 @@ mark.find{background:#ffd60a}
 .iv-choices .chiphead{align-self:stretch;text-align:left;white-space:normal;font-size:12px;line-height:1.4;color:var(--label2);padding:3px 0}
 .iv-file-icon{display:grid;place-items:center;width:40px;height:44px;background:var(--fill2);color:var(--blue);border-radius:9px;flex:none}
 @media (prefers-reduced-motion:reduce){.iv-caret{animation:none}}
+
+.iv-rec{color:var(--red);font:700 11px/1 ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:.08em}.iv-status>span:last-child{overflow-wrap:anywhere}.ivrow .ivst{white-space:normal;text-align:right;max-width:36%}
