@@ -1,0 +1,271 @@
+{
+  "rp_first_reports": {
+    "id": "rp_first_reports",
+    "by": "paperclock",
+    "t": "2026-02-11T11:09",
+    "title": "Courier: Park Jimin found dead at Hanseong Academy",
+    "body": "The Courier says staff found him in the courtyard early this morning. Police confirmed an investigation. Putting the article here so we can follow it without sharing screenshots of screenshots.",
+    "fr": {
+      "title": "Le Courier annonce la mort de Park Jimin au lycée Hanseong",
+      "body": "D’après le Courier, le personnel l’a retrouvé dans la cour tôt ce matin. La police confirme qu’une enquête est en cours. Je mets l’article ici pour qu’on puisse suivre les mises à jour sans se renvoyer les mêmes captures d’écran."
+    },
+    "score": 46,
+    "flair": "News",
+    "cites": ["web:w_courier_jimin"],
+    "rel": "accurate",
+    "comments": [
+      {
+        "id": "courier_quote",
+        "by": "sourceorblank",
+        "t": "2026-02-11T11:19",
+        "body": "The police line in the article is that they haven’t ruled anything out. That’s as much as the article says about how he died.",
+        "fr": {
+          "body": "La police dit qu’elle n’écarte aucune piste. L’article ne dit rien de plus sur les circonstances de sa mort."
+        },
+        "score": 17,
+        "cites": ["web:w_courier_jimin"],
+        "rel": "accurate"
+      },
+      {
+        "id": "courier_pin",
+        "parent": "courier_quote",
+        "by": "secondcupmod",
+        "t": "2026-02-11T11:25",
+        "body": "Please leave students’ accounts and photos out of this thread. If the article changes, link the update.",
+        "fr": {
+          "body": "Merci de ne pas partager de comptes ou de photos d’élèves ici. Si l’article est mis à jour, partagez le lien."
+        },
+        "score": 9,
+        "cites": [],
+        "rel": "irrelevant",
+        "mod": true
+      }
+    ]
+  },
+  "rp_school_statement": {
+    "id": "rp_school_statement",
+    "by": "stationexitfive",
+    "t": "2026-02-11T13:06",
+    "title": "The principal’s statement is up",
+    "body": "Hanseong has posted a statement. It says counsellors are available in Hall A and asks people to respect the family’s privacy. If someone has a link to a later update from the school, please add it here.",
+    "fr": {
+      "title": "Le proviseur a publié un communiqué",
+      "body": "Hanseong a publié un communiqué. Le lycée indique que des psychologues accueillent les élèves au bâtiment A et demande qu’on respecte la vie privée de la famille. Si vous voyez passer une mise à jour du lycée, mettez le lien ici."
+    },
+    "score": 28,
+    "flair": "Discussion",
+    "cites": ["web:w_hanseong_stmt26"],
+    "rel": "accurate",
+    "comments": [
+      {
+        "id": "school_tone",
+        "by": "latecommuter",
+        "t": "2026-02-11T13:12",
+        "body": "Does “cooperating fully” mean they’ve already given the police everything? I don’t know how these statements usually read.",
+        "fr": {
+          "body": "« Coopérer pleinement », ça veut dire qu’ils ont déjà tout transmis à la police ? Je ne connais pas les habitudes pour ce genre de communiqué."
+        },
+        "score": 5,
+        "cites": ["web:w_hanseong_stmt26"],
+        "rel": "partial"
+      },
+      {
+        "id": "statement_limits",
+        "parent": "school_tone",
+        "by": "sourceorblank",
+        "t": "2026-02-11T13:18",
+        "body": "Could just mean they’re answering requests as they come. The statement doesn’t list what’s been handed over.",
+        "fr": {
+          "body": "Ça peut juste vouloir dire qu’ils répondent aux demandes de la police au fur et à mesure. Le communiqué ne précise pas ce qu’ils ont transmis."
+        },
+        "score": 11,
+        "cites": ["web:w_hanseong_stmt26"],
+        "rel": "accurate"
+      },
+      {
+        "id": "statement_removed",
+        "by": "tinysidetab",
+        "t": "2026-02-11T13:27",
+        "body": "[Removed by moderators]",
+        "fr": {
+          "body": "[Supprimé par la modération]"
+        },
+        "score": 0,
+        "cites": [],
+        "rel": "rumour",
+        "removed": true
+      },
+      {
+        "id": "statement_mod",
+        "parent": "statement_removed",
+        "by": "secondcupmod",
+        "t": "2026-02-11T13:29",
+        "body": "Removed under rule 2. Please stop reposting a student’s name.",
+        "fr": {
+          "body": "Message supprimé en vertu de la règle 2. Merci d’arrêter de republier le nom d’un élève."
+        },
+        "score": 8,
+        "cites": [],
+        "rel": "irrelevant",
+        "mod": true
+      }
+    ]
+  },
+  "rp_camera_gap": {
+    "id": "rp_camera_gap",
+    "by": "rooftopreceipt",
+    "t": "2026-02-12T09:39",
+    "title": "Why was the repair booked for the 16th?",
+    "body": "The Courier says the fault was reported on 1 February and the repair was booked for the 16th. Two weeks sounds like a long wait. Could the school have decided to leave those cameras off until then? That’s a guess. I’d like to know when the contractor could actually come.",
+    "fr": {
+      "title": "Pourquoi la réparation était-elle prévue pour le 16 ?",
+      "body": "D’après le Courier, la panne a été signalée le 1er février et l’intervention était prévue pour le 16. Deux semaines, ça me paraît long. Le lycée a peut-être choisi de laisser les caméras hors service jusque-là ? Je n’en sais rien. J’aimerais savoir quand le prestataire pouvait intervenir."
+    },
+    "score": 62,
+    "flair": "Theory",
+    "cites": ["web:w_courier_cams"],
+    "rel": "partial",
+    "comments": [
+      {
+        "id": "camera_whole_school",
+        "by": "latecommuter",
+        "t": "2026-02-12T09:48",
+        "body": "So the whole campus went two weeks without cameras? That’s what I got from the first version.",
+        "fr": {
+          "body": "Donc tout le campus est resté deux semaines sans caméras ? C’est ce que j’ai compris en lisant la première version."
+        },
+        "score": 4,
+        "cites": ["web:w_courier_cams"],
+        "rel": "misread"
+      },
+      {
+        "id": "camera_scope",
+        "parent": "camera_whole_school",
+        "by": "paperclock",
+        "t": "2026-02-12T12:06",
+        "body": "The Courier corrected that. The fault affected the roof-access cameras. The school says cameras at the gates and residence halls were working.",
+        "fr": {
+          "body": "Le Courier a publié un correctif. La panne concernait les caméras de l’accès au toit. D’après le lycée, celles des entrées et des internats fonctionnaient."
+        },
+        "score": 24,
+        "cites": ["web:w_courier_cams", "web:w_courier_corrections"],
+        "rel": "accurate"
+      },
+      {
+        "id": "camera_retract",
+        "parent": "camera_scope",
+        "by": "latecommuter",
+        "t": "2026-02-12T12:19",
+        "body": "Got it. I’d already told a friend it was every camera. Sent her the correction just now.",
+        "fr": {
+          "body": "Ah, d’accord. J’avais déjà dit à une amie que c’était toutes les caméras. Je viens de lui envoyer le correctif."
+        },
+        "score": 10,
+        "cites": ["web:w_courier_corrections"],
+        "rel": "accurate"
+      },
+      {
+        "id": "camera_timeline",
+        "by": "sourceorblank",
+        "t": "2026-02-12T12:27",
+        "body": "A repair date doesn’t tell us why it took that long to book. Is there a source for anyone deliberately delaying it?",
+        "fr": {
+          "body": "La date d’intervention n’explique pas le délai. Il y a une source qui montre que quelqu’un a fait traîner exprès ?"
+        },
+        "score": 15,
+        "cites": ["web:w_courier_cams"],
+        "rel": "accurate"
+      }
+    ]
+  },
+  "rp_resignation": {
+    "id": "rp_resignation",
+    "by": "stationexitfive",
+    "t": "2026-03-18T10:03",
+    "title": "Mayor Park has resigned",
+    "body": "The Courier reports that Park Geunhee is stepping down immediately. He mentioned Kim Sehyun in the statement and left without taking questions.",
+    "fr": {
+      "title": "Le maire Park a démissionné",
+      "body": "D’après le Courier, Park Geunhee quitte ses fonctions avec effet immédiat. Il a évoqué Kim Sehyun dans sa déclaration, puis il est parti sans répondre aux questions."
+    },
+    "score": 42,
+    "flair": "News",
+    "req": ["epi1", "ending:canon"],
+    "cites": ["web:w_courier_resign"],
+    "rel": "accurate",
+    "comments": [
+      {
+        "id": "resign_questions",
+        "by": "rooftopreceipt",
+        "t": "2026-03-18T10:04",
+        "body": "I want to know what he meant by “failures that occurred under my oversight.” Wish somebody had been able to ask him.",
+        "fr": {
+          "body": "J’aimerais savoir ce qu’il entend par les « défaillances survenues sous ma responsabilité ». Dommage que personne n’ait pu lui poser la question."
+        },
+        "score": 12,
+        "req": ["epi1", "ending:canon"],
+        "cites": ["web:w_courier_resign"],
+        "rel": "accurate"
+      },
+      {
+        "id": "resign_reply",
+        "parent": "resign_questions",
+        "by": "paperclock",
+        "t": "2026-03-18T10:13",
+        "body": "Same. I’ve added the statement to my timeline. There’s still a question mark in that column.",
+        "fr": {
+          "body": "Pareil. J’ai ajouté sa déclaration à ma chronologie. Il y a toujours un point d’interrogation dans cette colonne."
+        },
+        "score": 7,
+        "req": ["epi1", "ending:canon"],
+        "cites": ["web:w_courier_resign"],
+        "rel": "accurate"
+      }
+    ]
+  },
+  "rp_arrest": {
+    "id": "rp_arrest",
+    "by": "paperclock",
+    "t": "2026-03-14T09:35",
+    "title": "Courier breaking news: a detective has been charged",
+    "body": "The Courier reports that a detective who led the investigation has been arrested and charged in connection with Park Jimin’s death. I’m linking the article here so people have something to read before sharing the headlines.",
+    "fr": {
+      "title": "Le Courier annonce la mise en accusation d’un inspecteur",
+      "body": "Selon le Courier, un inspecteur qui dirigeait l’enquête a été arrêté et mis en accusation dans l’affaire de la mort de Park Jimin. Je mets le lien ici pour qu’on puisse lire l’article avant de relayer le titre."
+    },
+    "score": 59,
+    "flair": "News",
+    "req": "ending:alt",
+    "cites": ["web:w_courier_arrest"],
+    "rel": "accurate",
+    "comments": [
+      {
+        "id": "arrest_caution",
+        "by": "secondcupmod",
+        "t": "2026-03-14T09:38",
+        "body": "Please stick to what the article reports. The thread’s going to stay open as long as people can discuss it without bothering anyone named in it.",
+        "fr": {
+          "body": "Merci de vous en tenir à ce que rapporte l’article. On laissera le fil ouvert tant que la discussion ne déborde pas sur les comptes des personnes citées."
+        },
+        "score": 18,
+        "req": "ending:alt",
+        "cites": ["web:w_courier_arrest"],
+        "rel": "accurate",
+        "mod": true
+      },
+      {
+        "id": "arrest_reread",
+        "by": "latecommuter",
+        "t": "2026-03-14T09:43",
+        "body": "I keep rereading the news and thinking back to the camera thread. I got ahead of the reporting then. Trying to read this one a bit slower.",
+        "fr": {
+          "body": "Je relis l’article et je repense au fil sur les caméras. À l’époque, j’avais tiré des conclusions trop vite. Cette fois, je vais prendre le temps de lire."
+        },
+        "score": 9,
+        "req": "ending:alt",
+        "cites": ["web:w_courier_arrest", "web:w_courier_cams"],
+        "rel": "accurate"
+      }
+    ]
+  }
+}

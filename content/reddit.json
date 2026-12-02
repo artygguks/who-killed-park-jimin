@@ -1,0 +1,20 @@
+{
+  "main": {
+    "id": "main",
+    "name": "HanseongCase",
+    "description": "A place to follow public reporting on the Hanseong Academy case. Times are local to Seoul.",
+    "rules": [
+      "Link the public source when you make a factual claim.",
+      "Keep students’ names and identifying details out of speculation.",
+      "Label guesses and correct them if the reporting changes."
+    ],
+    "fr": {
+      "description": "Un espace pour suivre les informations publiques sur l’affaire du lycée Hanseong. Les heures sont celles de Séoul.",
+      "rules": [
+        "Indiquez votre source publique quand vous avancez un fait.",
+        "Dans les discussions sur les hypothèses, ne donnez ni nom ni détail permettant d’identifier un élève.",
+        "Précisez quand vous émettez une hypothèse et rectifiez votre message si les informations évoluent."
+      ]
+    }
+  }
+}

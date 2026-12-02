@@ -1,0 +1,27 @@
+.rd-view{--bg:#14171c;--label:#f3f5f7;--label2:#a9b1bd;--sep:#ffffff22;--blue:#ffae8b;background:var(--bg);color:var(--label)}
+.rd-scroll{padding-inline:12px;padding-bottom:48px}
+.rd-scroll button:focus-visible,.rd-scroll summary:focus-visible,.rd-scroll input:focus-visible{outline:2px solid #ffc8a7;outline-offset:2px}
+.rd-header{margin:8px 0 16px;padding:18px;border-radius:20px;background:linear-gradient(145deg,#45372e,#24272f 70%)}
+.rd-emblem{display:grid;place-items:center;width:42px;height:42px;border-radius:14px;background:#ffb18e;color:#29201c;font-size:26px;font-weight:750}
+.rd-header h1,.rd-post h1{font-size:23px;line-height:1.16;margin:9px 0;color:var(--label)}
+.rd-header p,.rd-post p,.rd-comment p{margin:8px 0;font-size:15px;line-height:1.45;overflow-wrap:anywhere;white-space:pre-line}
+.rd-about,.rd-source{min-height:44px;color:#ffc1a8;text-align:left;font-size:14px}
+.rd-search{display:grid;gap:6px;color:var(--label2);font-size:13px}
+.rd-search input{border:1px solid var(--sep);border-radius:24px;min-height:44px;background:#23272e;color:var(--label);padding:0 15px;font-size:16px;width:100%}
+.rd-sorts{display:flex;gap:5px;margin:10px 0}
+.rd-sorts button{min-height:44px;padding:0 12px;border-radius:24px;color:var(--label2);font-size:13px}
+.rd-sorts button[aria-pressed=true]{background:#47352d;color:#ffd2bd}
+.rd-post{background:#1e2228;border:1px solid var(--sep);border-radius:16px;margin:0 0 9px;padding:12px;overflow-wrap:anywhere}
+.rd-meta{display:flex;align-items:center;gap:6px 9px;flex-wrap:wrap;font-size:12px;color:var(--label2)}
+.rd-meta b{color:var(--label);overflow-wrap:anywhere}.rd-mod{color:#a7e6be}
+.rd-flair{display:inline-block;background:#352d29;color:#ffcfb8;border-radius:10px;padding:3px 8px;margin-top:8px;font-size:11px}
+.rd-open{display:block;width:100%;min-height:44px;text-align:left;font-weight:680;line-height:1.25;font-size:17px}
+.rd-actions{display:flex;align-items:center;gap:10px;justify-content:space-between;color:var(--label2);font-size:13px}
+.rd-save{width:44px;height:44px;border-radius:22px;color:#ffb18e;display:grid;place-items:center}
+.rd-save[aria-pressed=true]{background:#47352d}
+.rd-thread{padding:4px 8px}.rd-thread h2{font-size:17px;margin:13px 0}
+.rd-comment{margin:4px 0;border-left:1px solid #ffffff30;padding-left:9px}
+.rd-comment summary{cursor:pointer;min-height:44px;padding-block:11px;color:var(--label2)}
+.rd-comment summary .rd-meta{display:inline-flex}
+.rd-reply{padding:0 0 2px 2px}.rd-empty{color:var(--label2);font-size:15px}
+.rd-post li{margin-block:9px;line-height:1.45}
