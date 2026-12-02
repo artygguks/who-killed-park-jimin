@@ -12,7 +12,10 @@
   },
   "h_last": {
     "order": 2,
-    "req": "ev:e_unlock",
+    "req": [
+      "ev:e_unlock",
+      "ask_start"
+    ],
     "until": "req:r_last",
     "steps": [
       "Namjoon asked for Jimin’s last evening. What did Jimin post or say on the 10th, and who answered?",
@@ -163,5 +166,18 @@
       "Open Messages → Namjoon and choose."
     ],
     "id": "h_final"
+  },
+  "h_report_jimin": {
+    "id": "h_report_jimin",
+    "order": 1.9,
+    "req": [
+      "in:jimin",
+      "!ask_start"
+    ],
+    "until": "ask_start|req:r_last",
+    "steps": [
+      "Look through Jimin’s phone first. When you’re ready, return to Seokjin’s work phone.",
+      "Open Messages and send Namjoon an update using one of the proposed replies. He’ll give you the first lead."
+    ]
   }
 }

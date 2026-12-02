@@ -6243,3 +6243,12 @@ Object.assign(window.NS_LOCALES.fr, {
 Object.assign(window.NS_LOCALES.fr, {
   "Partial backup · Messages, Photos, Notes, Calendar, Safari history, Voice Memos and saved Spotify playlist": "Sauvegarde partielle · Messages, Photos, Notes, Calendrier, historique Safari, Dictaphone et playlist Spotify enregistrée"
 });
+
+Object.assign(window.NS_LOCALES.fr, {
+  "Text Namjoon with your progress.": "Envoie un message à Namjoon pour lui dire où tu en es.",
+  "Send an update to Namjoon": "Faire le point avec Namjoon",
+  "I got into Jimin’s phone.": "J’ai réussi à ouvrir le téléphone de Jimin.",
+  "I’ve started looking through Jimin’s phone.": "J’ai commencé à fouiller le téléphone de Jimin.",
+  "Look through Jimin’s phone first. When you’re ready, return to Seokjin’s work phone.": "Commence par examiner le téléphone de Jimin. Quand tu es prêt, reviens au téléphone professionnel de Seokjin.",
+  "Open Messages and send Namjoon an update using one of the proposed replies. He’ll give you the first lead.": "Ouvre Messages et fais le point avec Namjoon en choisissant une des réponses proposées. Il te donnera la première piste."
+});

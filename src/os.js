@@ -475,7 +475,13 @@
     els.pass.classList.remove('on');
     els.devswap.classList.add('on');
     setTimeout(function () {
+      var previous = NS.S.active;
       NS.S.active = id; NS.D(id).auth = true; NS.save();
+      if (!NS.preview.all && previous === 'jimin' && id === NS.mainDev() && NS.has('in:jimin')) {
+        // Old saves may already have the original automatic opening queued.
+        if (NS.S.pending.some(function (p) { return p.src === 'e_unlock' && (p.a.me || p.a.msg || p.a.flag === 'ask_start'); })) NS.flag('legacy_unlock_report');
+        NS.flag('returned:jimin');
+      }
       NS.flag('visit:' + id);
       ui.renderAll();
       setTimeout(function () { els.devswap.classList.remove('on'); if (then) then(); }, 60);

@@ -1,7 +1,10 @@
 {
   "r_last": {
     "order": 1,
-    "req": "ev:e_unlock",
+    "req": [
+      "ev:e_unlock",
+      "ask_start|req:r_last"
+    ],
     "title": "His last evening",
     "ask": "Where Jimin spent the evening of the 10th, and who he was last in contact with.",
     "brief": "Namjoon wants a starting point, and so do you: **where Jimin was** on the evening of Tuesday 10 February, and **who he was last in touch with** before his phone went quiet.",
