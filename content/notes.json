@@ -400,4 +400,65 @@
     "title": "plants",
     "body": "the small one by the window: less water\nturn the pot once a week\nlook up why the leaves are going brown"
   }
+,
+  "n_w_jh_storage": {
+    "id": "n_w_jh_storage",
+    "device": "jaehyun",
+    "t": "2026-02-08T11:28",
+    "title": "phone storage",
+    "body": "[ ] clear downloads\n[ ] move old screenshots\n[x] cancel game trial",
+    "req": [
+      "ev:e_witness_phones",
+      "req:r_social",
+      "view:d_cctv_2025",
+      "iv:iv_jaehyun",
+      "iv:iv_mingyu",
+      "dev:jaehyun"
+    ]
+  },
+  "n_w_jh_order": {
+    "id": "n_w_jh_order",
+    "device": "jaehyun",
+    "t": "2026-02-06T16:30",
+    "title": "sizes",
+    "body": "hoodie L\nblack case\ncheck return period",
+    "req": [
+      "ev:e_witness_phones",
+      "req:r_social",
+      "view:d_cctv_2025",
+      "iv:iv_jaehyun",
+      "iv:iv_mingyu",
+      "dev:jaehyun"
+    ]
+  },
+  "n_w_mg_bag": {
+    "id": "n_w_mg_bag",
+    "device": "mingyu",
+    "t": "2026-02-09T15:46",
+    "title": "basketball bag",
+    "body": "[x] shoes\n[ ] spare socks\n[ ] knee sleeves\n[ ] water bottle",
+    "req": [
+      "ev:e_witness_phones",
+      "req:r_social",
+      "view:d_cctv_2025",
+      "iv:iv_jaehyun",
+      "iv:iv_mingyu",
+      "dev:mingyu"
+    ]
+  },
+  "n_w_mg_wash": {
+    "id": "n_w_mg_wash",
+    "device": "mingyu",
+    "t": "2026-02-18T18:26",
+    "title": "washing kit",
+    "body": "cold wash\nno dryer for the sleeves",
+    "req": [
+      "ev:e_witness_phones",
+      "req:r_social",
+      "view:d_cctv_2025",
+      "iv:iv_jaehyun",
+      "iv:iv_mingyu",
+      "dev:mingyu"
+    ]
+  }
 }
