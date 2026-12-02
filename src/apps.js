@@ -21,6 +21,11 @@
   NS.dataR = dataR;
   function pushFrom(el) { ui.push(JSON.parse(el.dataset.r)); }
   function iconSq(svg, col) { return '<span class="sq" style="background:' + col + '">' + svg + '</span>'; }
+  function searchIndex(fields, limit) {
+    var original = NS.norm(fields.join(' ')).slice(0, limit);
+    var localized = NS.norm(fields.map(NS.tr).join(' ')).slice(0, limit);
+    return original === localized ? original : original + ' ' + localized;
+  }
 
   /* ======================== shared audio player ======================== */
   var P = NS.player = { cur: null };
@@ -672,7 +677,7 @@
         var list = ns.filter(function (n) { return r.id === 'All' ? !n.deleted : r.id === 'Recently Deleted' ? n.deleted : (n.folder || 'Notes') === r.id && !n.deleted; });
         list.sort(function (a, b) { if (!!a.pinned !== !!b.pinned) return a.pinned ? -1 : 1; return (b.t || '') > (a.t || '') ? 1 : -1; });
         return view(h.nav({ back: 'Folders', title: r.id }) + '<div class="scroll">' + big(r.id) + '<div class="searchf">' + NS.ic.search + '<input placeholder="Search" data-nfilter="1"></div><div class="grp">' +
-          (list.length ? list.map(function (n) { return '<button class="row" data-a="note" data-id="' + esc(n.id) + '" data-q="' + esc(NS.norm(n.title + ' ' + (n.lock ? '' : n.body))) + '"' + (n.lock && !noteOpen(n) ? '' : h.lp('notes:' + n.id)) + '><span class="rb"><span class="rt" style="font-weight:600">' + (n.pinned ? '📌 ' : '') + esc(n.title) + '</span><span class="rs">' + esc(NS.rel(n.t, c.now)) + '  ' + esc(n.lock ? 'Locked' : (n.body || '').replace(/[#*\[\]=]/g, '').split('\n').filter(Boolean)[0] || 'No additional text') + '</span></span>' + (n.lock ? '<span class="rv">' + NS.ic.lock + '</span>' : '') + '</button>'; }).join('') : h.empty('No Notes')) + '</div></div>', { grouped: true });
+          (list.length ? list.map(function (n) { return '<button class="row" data-a="note" data-id="' + esc(n.id) + '" data-q="' + esc(searchIndex([n.title, n.lock ? '' : n.body])) + '"' + (n.lock && !noteOpen(n) ? '' : h.lp('notes:' + n.id)) + '><span class="rb"><span class="rt" style="font-weight:600">' + (n.pinned ? '📌 ' : '') + esc(n.title) + '</span><span class="rs">' + esc(NS.rel(n.t, c.now)) + '  ' + esc(n.lock ? 'Locked' : (n.body || '').replace(/[#*\[\]=]/g, '').split('\n').filter(Boolean)[0] || 'No additional text') + '</span></span>' + (n.lock ? '<span class="rv">' + NS.ic.lock + '</span>' : '') + '</button>'; }).join('') : h.empty('No Notes')) + '</div></div>', { grouped: true });
       }
       var folders = {}; ns.forEach(function (n) { if (!n.deleted) folders[n.folder || 'Notes'] = (folders[n.folder || 'Notes'] || 0) + 1; });
       var del = ns.filter(function (n) { return n.deleted; }).length;
@@ -734,7 +739,7 @@
         var nm = (BOXES.filter(function (b) { return b[0] === r.id; })[0] || [0, r.id])[1];
         return view(h.nav({ back: 'Mailboxes', title: nm }) + '<div class="scroll">' + big(nm) + '<div class="searchf">' + NS.ic.search + '<input placeholder="Search" data-mfilter="1"></div><div class="grp clist">' + (list.length ? list.map(function (m) {
           var un = m.unread && !c.D.seen['mail:' + m.id];
-          return '<button class="row" data-a="mail" data-id="' + esc(m.id) + '" data-q="' + esc(NS.norm([m.fromName, m.from, m.subj, m.body].join(' ')).slice(0, 3000)) + '"' + h.lp('mails:' + m.id) + ' style="--sepx:28px">' + (un ? '<span class="udot"></span>' : '<span style="width:6px"></span>') + '<span class="rb"><span class="rh"><span class="rt">' + esc(r.id === 'sent' ? NS.tr('To:') + ' ' + NS.tr(m.toName || m.to) : (m.fromName || m.from)) + '</span><span>' + esc(NS.rel(m.t, c.now)) + NS.ic.chev + '</span></span><span class="rt" style="font-size:15px;font-weight:400">' + esc(m.subj) + '</span><span class="rs">' + esc(NS.excerpt(m.body,140)) + '</span></span></button>';
+          return '<button class="row" data-a="mail" data-id="' + esc(m.id) + '" data-q="' + esc(searchIndex([m.fromName, m.from, m.subj, m.body], 3000)) + '"' + h.lp('mails:' + m.id) + ' style="--sepx:28px">' + (un ? '<span class="udot"></span>' : '<span style="width:6px"></span>') + '<span class="rb"><span class="rh"><span class="rt">' + esc(r.id === 'sent' ? NS.tr('To:') + ' ' + NS.tr(m.toName || m.to) : (m.fromName || m.from)) + '</span><span>' + esc(NS.rel(m.t, c.now)) + NS.ic.chev + '</span></span><span class="rt" style="font-size:15px;font-weight:400">' + esc(m.subj) + '</span><span class="rs">' + esc(NS.excerpt(m.body,140)) + '</span></span></button>';
         }).join('') : h.empty('No Mail')) + '</div></div>');
       }
       return view(h.nav({ title: 'Mailboxes' }) + '<div class="scroll">' + big('Mailboxes') + '<div class="grp">' + BOXES.filter(function (b) { return b[0] === 'inbox' || ms.some(function (m) { return (m.box || 'inbox') === b[0]; }); }).map(function (b) {
