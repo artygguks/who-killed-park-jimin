@@ -22,3 +22,24 @@ for(const t of ['convs','notes','mails','docs','web','audio','posts','photos']){
   }
 }
 console.log('Early evidence and both report choices passed.');
+// Case clock: nothing on the live case surfaces (evidence documents, the work phone) is reachable before its own time.
+for(const ending of ['canon','alt']){
+  const result=NS.solve({path:ending}), live=NS.mainDev?NS.mainDev():'seokjin_work';
+  for(const [key,at] of Object.entries(result.seenAt||{})){
+    const [t,id]=key.split('/'), rec=NS.ST[t]&&NS.ST[t][id];
+    if(!rec||!rec.t||!['docs','mails','notes','audio','photos'].includes(t))continue;
+    if(rec.device!=='evidence'&&rec.device!==live)continue;
+    assert.ok(rec.t<=at,`${ending}: ${key} (${rec.t}) became reachable while the case clock was ${at}`);
+  }
+}
+console.log('Case clock never shows a live-case record before its time.');
+// The family certificate waits for the clock step that follows r_family (no window before 4 Mar 00:40),
+// while saves made before this gate existed (they already have fullext_go) keep it.
+{
+  const reqs=[].concat(NS.ST.docs.d_registry.req);
+  assert.ok(reqs.includes('req:r_family')&&reqs.some(r=>String(r).split('|').includes('registry_out')),'d_registry must wait for registry_out');
+  const succ=NS.ST.requests.r_family.success, ci=succ.findIndex(a=>a.clock), fi=succ.findIndex(a=>a.flag==='registry_out');
+  assert.ok(ci>=0&&fi>ci,'registry_out must come after the r_family clock step');
+  assert.ok(reqs.some(r=>String(r).split('|').includes('fullext_go')),'older saves past r_family keep the certificate');
+}
+console.log('Family certificate appears only after its clock step; older saves keep it.');

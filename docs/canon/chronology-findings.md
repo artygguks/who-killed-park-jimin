@@ -1,5 +1,7 @@
 # Chronology findings
 
+**Status (branch `claude/timeline-decisions`):** F-01, F-02, F-03, F-04, F-05, F-09 and the author's decisions 3-8 below are resolved. F-06, F-07, F-08, F-10, F-11, F-12, F-13 and F-14 are still open. `node test/chronology.js` now runs in `scripts/check.sh` and has a regression for F-01 (check `f-evidence`). Computed "earliest reachable" clock floors quoted in this file and in `TIMELINE.md` are approximations (they ignore the creep with real time).
+
 Scope: story times, ordering, weekdays, ages and the case clock in `content/*.json` as built on branch `claude/chronology-draft` (main at the time of writing). Nothing was changed in the content; every fix below is a suggestion.
 
 How each finding was established is marked **[test]** (reported by `node test/chronology.js`, which I ran) or **[read]** (found by reading the records and cross-checking with code or the bible; not machine-verified). "Confidence" is how sure I am that it is a real inconsistency, not that the suggested fix is right.
@@ -10,15 +12,15 @@ Severity: **High** = the data contradicts itself in a way a careful player or a 
 
 | ID | Severity | One line |
 |---|---|---|
-| F-01 | High | The evidence that triggers the 4 March confrontation is dated after the confrontation |
-| F-02 | High | Hoseok's backup is dated 22:41 but holds an 22:51 message and a 23:52 note edit (test error) |
-| F-03 | Medium | Namjoon's epilogue phone is "imaged" 2026-03-13T23:30 but holds items up to 2026-09-14 |
-| F-04 | Medium | Hoseok mentions the library meeting at 20:37, ten minutes before Jimin invites him (20:47) |
-| F-05 | Medium | "delete that / clear tonight" is sent at 23:20, three minutes before the estimated fall (23:23) |
+| F-01 | High | **Resolved.** The evidence that triggers the 4 March confrontation is dated after the confrontation |
+| F-02 | High | **Resolved.** Hoseok's backup is dated 22:41 but holds an 22:51 message and a 23:52 note edit (test error) |
+| F-03 | Medium | **Resolved.** Namjoon's epilogue phone is "imaged" 2026-03-13T23:30 but holds items up to 2026-09-14 |
+| F-04 | Medium | **Resolved.** Hoseok mentions the library meeting at 20:37, ten minutes before Jimin invites him (20:47) |
+| F-05 | Medium | **Intentional, no change.** "delete that / clear tonight" is sent at 23:20, three minutes before the estimated fall (23:23) |
 | F-06 | Medium | Taehyung's mother quotes the school email 70 minutes before it is dated |
 | F-07 | Medium | The Courier roof-camera article (09:30) predates the reporter/Seokjin attribution exchange (09:40) |
 | F-08 | Medium | 26 posts are dated after every social-app phone's clock and can never be seen |
-| F-09 | Low | Hoseok's lock-screen preview of Yoongi's text differs from the real message |
+| F-09 | Low | **Resolved.** Hoseok's lock-screen preview of Yoongi's text differs from the real message |
 | F-10 | Low | "I'll go Sunday" is sent on Sunday 15 February |
 | F-11 | Low | Jimin's voicemail lock preview says 1 min 4 s; the audio is 35 s |
 | F-12 | Low | A photo dated 12:33 is sent in a message at 12:31 |
@@ -32,6 +34,8 @@ Counts: 2 High, 6 Medium, 6 Low (14 total). Needs the author: see the last secti
 ## High
 
 ### F-01 The reconstruction evidence is dated after the confrontation it triggers **[read + test]**
+**RESOLVED (author's decision, option B).** The final confrontation moved to Thursday 5 March 2026, around 3 a.m. Changed: `deduction:main.success` clocks 03-04T02:51 / 03:58 / 04:20 → 03-05T02:51 / 03:58 / 04:20; `convs:c_nj_sj:n3` 03:58 and `notgoing` 04:01, `convs:c_nj_wife:n3` 04:12 / `n4` 04:30 / `n5` 04:31 and `audio:a_sjw_memo42` 04:12, all by one day; `bible:b_timeline` row "5 Mar 2026, 3 a.m." (French key updated); `hints:h_wait` "It's late on 4 March" (French updated). The evidence (`d_guard2` 11:30, `c_sms_nj_guard` 11:58-12:06, `d_parking` 12:10, `d_fullext` 13:00, all 4 March) is now before the confrontation, and `d_nj_timeline` (03-05 01:00) is two hours before it. No "4 March", weekday or "last night" wording elsewhere needed to change. Guarded by `test/chronology.js` check f-evidence.
+
 Confidence: high that the dates contradict the flow; the right fix is the author's call (see "Needs the author").
 
 - The deduction (`deduction:main`) requires, in the shipped build, `view:d_guard2`, `view:d_parking`, `view:d_registry`, `view:d_cctv_2025` and the flag `fullext` (checked in the release story decoded from `_site/index.html`; `r_night` requires the same plus `heard:a_sj_parking`).
@@ -47,6 +51,8 @@ Confidence: high that the dates contradict the flow; the right fix is the author
 - Test coverage: the clock logic is not machine-flagged because the evidence docs live on the non-live `evidence` pseudo-device, which the engine does not time-filter. `test/solve.js` passes on this content. **Not covered by the test; only read.**
 
 ### F-02 Hoseok's backup contains items newer than the backup **[test]**
+**RESOLVED.** `convs:c_hy:n6` 22:51 → 22:38; `notes:n_h_memorial.t` 23:52 → 22:39 (order and meaning kept). The 22:41 image time is unchanged; 23:10 stays the handoff.
+
 Confidence: high. `test/chronology.js` fails on this (2 errors, check `e-snapshot`).
 
 - `devices:hoseok`: `now` 2026-02-13T22:41, `sub` "Backup taken 13 Feb 2026, 22:41".
@@ -60,12 +66,16 @@ Confidence: high. `test/chronology.js` fails on this (2 errors, check `e-snapsho
 ## Medium
 
 ### F-03 Namjoon's phone is older than its contents **[test]**
+**RESOLVED.** `devices:namjoon.now` 2026-03-13T23:30 → 2026-09-14T22:00 (his last item is `n_nj_after`); the final case-clock step in `events:e_epi2` and `events:e_epiA1` 2026-09-14T16:20 → 2026-09-14T22:00 so the clock never trails the image.
+
 Confidence: high that `now` and content disagree; it is a warning because the phone is an epilogue "bonus" and the author may treat `now` as the opening state.
 - `devices:namjoon`: `now` 2026-03-13T23:30, `sub` "Det. Kim Namjoon's phone, after".
 - Items later than that: `convs:c_nj_tae:dahye/n8/n9` (03-23), `convs:c_nj_sj:n5/n6` (04-06), `photos:p_nj_badge` `p_nj_letter` (04-06), `photos:p_nj_plaque` (09-14T16:00), `notes:n_nj_after` (09-14T22:00), `mails:ml_nj_chief2` (03-14T09:02). 12 items.
 - Suggested fix: set `now` to the last item (2026-09-14T22:00 or later), but note the handover step (`e_epi2`/`e_epiA1`) sets the case clock to 2026-09-14T16:20, so the test's "image not newer than the clock" rule would then fail; move the final clock to the same value, or set `n_nj_after.t` to 16:10.
 
 ### F-04 Hoseok refers to the library plan before Jimin makes it **[read]**
+**RESOLVED (author: they had already agreed verbally).** Hoseok's 20:37 text is kept. `convs:c_jh:lib` now reads "at the library till 9. still coming by after? wanna go over the 20th" (French updated) and `timeline:tl_lib` quotes it.
+
 Confidence: medium. Needs the author (see below): the prior arrangement may have been spoken.
 - `convs:c_sms_warmup:library` (Hoseok to Yuna): 20:37 "meeting jimin at the library after 9".
 - `convs:c_jh:lib` (Jimin to Hoseok): 20:47 "at the library till 9. come by after?"; `n32` Hoseok 20:49 "yes!!".
@@ -74,6 +84,8 @@ Confidence: medium. Needs the author (see below): the prior arrangement may have
 - Suggested fix: move `c_sms_warmup:library` and the following `n3`, `n4` to 20:50 or later, and the history entry to 20:50.
 
 ### F-05 "Delete that" precedes the estimated time of the fall **[read]**
+**INTENTIONAL (author).** The 23:20 cleanup precedes the fall (23:23) because they were already hiding the harassment. Checked that their reaction to the death is clearly later and distinct (Hoseok's ambulances message 23:52, Jimin's "let's all be respectful today" the next morning 08:10); no record treats the cleanup as that reaction. No content changed.
+
 Confidence: medium. Needs the author.
 - `convs:c_center:insane` 23:19 "that was insane lmao", `n26` 23:20 "jaehyun delete that", `deletethat` 23:20 "actually everyone clear tonight from this chat. now pls". The three left the building at 23:15 (`photos:p_cctv3`).
 - The fall is estimated at 23:23 (`docs:d_file2025`, `docs:d_cctv_2025`, `timeline:tl_s4`). The chat says "clear tonight" three minutes before anyone could know anything had happened. The group learns of the ambulances only at 23:52 (`c_center:ambulances`).
@@ -103,6 +115,8 @@ Confidence: high that the code never shows them; whether it is a bug depends on 
 ## Low
 
 ### F-09 Hoseok's lock screen quotes a message that does not exist **[test]**
+**RESOLVED (author: exact line "I'm sure of it, someone killed him.").** `convs:c_hy:sure` and `devices:hoseok.lock[0]` both use it; French "J’en suis sûr, quelqu’un l’a tué."
+
 Confidence: high. `devices:hoseok.lock[0]` (Min Yoongi, 21:58): "I'm sure of it, someone killed him." The real message at that minute is `convs:c_hy:sure`: "the police talked to me for an hour today. i don't think he fell". The bible and `d_stmt_yoongi` use the stronger line. Fix: use the same wording in both places (author's choice which).
 
 ### F-10 "I'll go Sunday" on a Sunday **[read]**
@@ -123,6 +137,8 @@ Confidence: low. `convs:c_hmom:n7` 2026-02-11T09:40 "I saw the news"; the earlie
 ---
 
 ## Needs the author
+
+**Answered by the author (issue #20):** 1 option B (5 March); 2 designed separately, still open; 3 intentional; 4 agreed verbally; 5 the bible line; 6 move the phone image after the epilogue; 7 acknowledge Hoseok's birthday subtly: added `cal:ev_j_hbday` (all-day 2026-02-18 on Jimin's phone, "Hoseok’s birthday 🎂", French "Anniversaire de Hoseok 🎂"; the test's birthday warning is now silent); 8 `audio:a_t_practice` moved 23:10 → 23:52 (after his 23:38-23:44 searches on giving a statement; nothing else referenced its time).
 
 These are decisions, not corrections.
 

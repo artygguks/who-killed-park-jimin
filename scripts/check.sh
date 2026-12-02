@@ -7,6 +7,7 @@ node test/references.js
 node test/solve.js
 node test/reader.js
 node test/audio.js
+node test/chronology.js
 touch .nojekyll
 python3 prepare-player.py   # reader release in _site/, runs validate-progression.cjs and validate-pacing.cjs
 node test/spoilers.js       # spoiler regressions on the release build (needs _site/index.html)

@@ -638,6 +638,14 @@
     ],
     "success": [
       {
+        "d": 1,
+        "clock": "2026-03-04T00:40"
+      },
+      {
+        "d": 0,
+        "flag": "registry_out"
+      },
+      {
         "d": 2,
         "notify": {
           "app": "evidence",
