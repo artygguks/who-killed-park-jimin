@@ -48,5 +48,53 @@ async function restore(page, kind, heard){
         console.log('PASS: '+kind+' Messages stack repaired without losing progress');
       }finally{await p.close();}
     }
+    // Both restart entry points must show a visible confirmation, and Cancel must preserve the save.
+    for(const entry of ['intro','settings']){
+      const p=await browser.newPage({viewport:{width:320,height:548},isMobile:true,hasTouch:true});
+      try{
+        await restore(p,'empty',false);
+        if(entry==='intro')await p.reload();
+        const open=async()=>{
+          if(entry==='intro')await p.locator('#intro [data-i=new]').tap();
+          else {
+            await p.evaluate(()=>NS.ui.openApp('settings',{v:'game',reset:true}));
+            await p.locator('[data-a=restart]').tap();
+          }
+          await p.locator('.dlg.on').waitFor();
+        };
+        await open();
+        await p.locator('.dlg button').filter({hasText:'Cancel'}).tap();
+        await p.locator('.dlg').waitFor({state:'detached'});
+        assert.ok(await p.evaluate(()=>NS.has('phase:2')));
+        await open();
+        await p.locator('.dlg button.destructive').tap();
+        await p.waitForFunction(()=>window.NS?.S && !NS.S.introDone);
+        await p.locator('#intro [data-i=start]').waitFor();
+        assert.equal(await p.evaluate(()=>NS.has('phase:2')),false);
+        assert.equal(await p.evaluate(()=>NS.S.savedOrder.length),0);
+        console.log('PASS: confirmed restart from '+entry+'; Cancel preserved progress');
+      }finally{await p.close();}
+    }
+    // A visible chat consumes its own queued and active banners, not unrelated notifications.
+    {
+      const p=await browser.newPage({viewport:{width:375,height:667}});
+      try{
+        await restore(p,'empty',false);
+        await p.evaluate(()=>{
+          const n=id=>({id,app:'messages',dev:'seokjin_work',title:'Namjoon',x:id,go:{dev:'seokjin_work',app:'messages',r:{v:'conv',id:'c_sjw_nj'}},sound:false});
+          NS.notify(n('test-active'));NS.notify(n('test-queued'));
+          NS.notify({id:'test-other',app:'evidence',title:'Evidence',x:'New device',kind:'device',sound:false});
+        });
+        await p.locator('.banner.on [data-n=test-active]').waitFor();
+        await p.locator('[data-a=conv][data-id=c_sjw_nj]').tap();
+        await p.locator('.banner [data-n=test-active]').waitFor({state:'detached'});
+        await p.locator('.banner.on [data-n=test-other]').waitFor();
+        assert.equal(await p.locator('.banner [data-n=test-queued]').count(),0);
+        await p.evaluate(()=>NS.notify({id:'test-open',app:'messages',dev:'seokjin_work',title:'Namjoon',x:'new message',go:{dev:'seokjin_work',app:'messages',r:{v:'conv',id:'c_sjw_nj'}},sound:false}));
+        assert.equal(await p.locator('.banner [data-n=test-open]').count(),0);
+        assert.ok(await p.evaluate(()=>['test-active','test-queued','test-open'].every(id=>NS.S.notifs.find(n=>n.id===id)?.read)));
+        console.log('PASS: matching message banners suppressed and unrelated update retained');
+      }finally{await p.close();}
+    }
   }finally{await browser.close();}
 })().catch(error=>{console.error(error);process.exitCode=1;});
