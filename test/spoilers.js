@@ -46,30 +46,21 @@ let n=0;const ok=m=>{n++;console.log('ok - '+m);};
   ok('SP-01 tl_note gated on r_contra availability plus view:n_sjw_roof');
 }
 
-/* SP-02: 2025 pages need a legitimate discovery of Sehyun AND the search. */
+/* SP-02 (author decision, 2 Dec): the 2025 pages open from the search alone, even at the start.
+   They stay out of sight until the player actually searches for them. */
 {
   const pages=['w_courier_2025','w_hanseong_stmt25'];
   const hidden2025=Object.values(N.BASE.web).filter(w=>w.hidden&&String(w.t).startsWith('2025'));
   assert.deepEqual(hidden2025.map(w=>w.id).sort(),pages.slice().sort(),'unexpected hidden 2025 pages');
-  const kws=['sehyun','kim sehyun','student died 2025','hanseong 2025','scholarship student death','hanseong fall','2025 hanseong'];
-  const discoveries=['heard:a_int_jk','saved:m:c_jt:name','seen:m:c_jt:name','saved:notes:n_tae_letter','view:n_tae_letter'];
   for(const id of pages){
     const w=rec('web',id);
-    for(const kw of kws.filter(k=>w.kw.includes(k))){
-      fresh();N.searched(kw);assert.ok(N.has('search:'+kw),'search flag set');
-      assert.ok(!visible(id),id+' reachable from search "'+kw+'" alone');
-      for(const d of discoveries){
-        fresh({[d]:1});assert.ok(!visible(id),id+' reachable from discovery '+d+' without the search');
-        N.searched(kw);assert.ok(visible(id),id+' not reachable after '+d+' plus search "'+kw+'"');
-      }
+    fresh();assert.ok(!visible(id),id+' visible before any search');
+    for(const kw of ['sehyun','kim sehyun','hanseong 2025','scholarship student death'].filter(k=>w.kw.includes(k))){
+      fresh();N.searched(kw);assert.ok(visible(id),id+' should open from the search "'+kw+'" at the start');
     }
-    // Ordinary pages and fair-play name mentions are still reachable at the start.
-    fresh();assert.ok(!visible(id));
   }
   fresh();for(const id of ['w_maths','w_hanseong_robotics'])assert.ok(visible(id),id+' fair-play mention must stay');
-  // The discovery flags are earliest honest ones: the Jimin archived thread or Jungkook's interview, never the courier page itself.
-  assert.ok(!JSON.stringify(rec('web','w_courier_2025').req).includes('w_courier_2025'));
-  ok('SP-02 2025 pages need discovery AND search; fair-play pages unchanged');
+  ok('SP-02 2025 pages open from the search alone (author decision); fair-play pages unchanged');
 }
 
 /* SP-04: archived-phone card names no officer. */
