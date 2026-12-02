@@ -20,7 +20,7 @@
     el.addEventListener('click', function (e) {
       var b = e.target.closest('[data-i]'); if (!b) return;
       var a = b.dataset.i;
-      if (a === 'new') { ui.dialog({ title: 'Start a new investigation?', text: 'This erases progress saved in this browser.', buttons: [{ label: 'Cancel' }, { label: 'Start over', pri: true, fn: function () { NS.resetGame(); location.reload(); } }] }); return; }
+      if (a === 'new') { ui.confirmRestart(); return; }
       NS.S.warned = true; NS.save(true);
       ui.sound('unlock');
       el.classList.add('out'); setTimeout(function () { el.remove(); }, 650);

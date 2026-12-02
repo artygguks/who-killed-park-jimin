@@ -957,7 +957,7 @@
         if (code && box) { box.value = code; box.focus(); box.select(); }
       },
       importSave: function () { var box = document.querySelector('#saveCode'); try { NS.importSave(box.value); ui.toast('Investigation restored'); setTimeout(function () { location.reload(); }, 600); } catch (e) { ui.toast(e.message); } },
-      restart: function () { ui.dialog({ title: 'Start a new investigation?', text: 'All progress, saved evidence and notes on this browser will be erased. Export a save code first if you want to keep it.', buttons: [{ label: 'Cancel' }, { label: 'Erase', pri: true, fn: function () { NS.resetGame(); location.reload(); } }] }); }
+      restart: function () { ui.confirmRestart(); }
     }
   };
   function gameSettings(r, c) {

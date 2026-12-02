@@ -455,6 +455,7 @@
     }
     if (A.after) try { A.after(v, r, c); } catch (e) { console.error(e); }
     renderStatus();
+    dismissOpenConversationBanners();
     NS.emit('view', app, r);
   }
   ui.renderView = renderView;
@@ -590,29 +591,63 @@
   };
 
   /* ---------------- banners ---------------- */
-  var bannerQ = [], bannerOn = false;
+  var bannerQ = [], bannerOn = false, activeBanner = null;
+  function messageIsOpen(n) {
+    if (!n || n.kind === 'device' || !n.go || !NS.S) return false;
+    var D = NS.D(), r = ui.route(), g = n.go;
+    if (!D.unlocked || !r || !els.appwin.classList.contains('on')) return false;
+    if (g.dev && g.dev !== NS.S.active) return false;
+    if (n.app === 'messages' && g.app === 'messages') {
+      return D.app === 'messages' && r.v === 'conv' && g.r && g.r.v === 'conv' && r.id === g.r.id;
+    }
+    return n.app === 'evidence' && !!g.thread && ui.viewingThread && ui.viewingThread() === g.thread;
+  }
+  function markBannerRead(n) {
+    if (!n.read) { n.read = true; NS.save(); }
+  }
+  function dismissOpenConversationBanners() {
+    bannerQ = bannerQ.filter(function (n) {
+      if (!messageIsOpen(n)) return true;
+      markBannerRead(n); return false;
+    });
+    if (activeBanner && messageIsOpen(activeBanner.n)) {
+      markBannerRead(activeBanner.n);
+      activeBanner.kill(true);
+    }
+  }
   ui.banner = function (n) {
     if (!root) return;
     if (NS.preview.studio && NS.preview.quiet) return;
+    if (messageIsOpen(n)) { markBannerRead(n); return; }
     bannerQ.push(n); if (!bannerOn) nextBanner();
     if (NS.D().app === null) renderHome(); else refreshBadges();
   };
   function refreshBadges() { /* home icons are re-rendered on next home visit */ }
   function nextBanner() {
-    var n = bannerQ.shift(); if (!n) { bannerOn = false; return; }
+    var n = bannerQ.shift();
+    while (n && messageIsOpen(n)) { markBannerRead(n); n = bannerQ.shift(); }
+    if (!n) { bannerOn = false; return; }
     bannerOn = true;
     if (n.sound !== false) { ui.sound(n.live ? 'live' : 'notif'); ui.haptic(18); }
     var b = document.createElement('div'); b.className = 'banner';
     b.innerHTML = ntHtml(n, 'glass');
     els.banners.appendChild(b);
-    requestAnimationFrame(function () { requestAnimationFrame(function () { b.classList.add('on'); }); });
-    var gone = false;
-    var kill = function () { if (gone) return; gone = true; b.classList.remove('on'); setTimeout(function () { b.remove(); nextBanner(); }, 400); };
+    var gone = false, timer;
+    var kill = function (immediate) {
+      if (gone) return;
+      gone = true; clearTimeout(timer);
+      activeBanner = null;
+      b.classList.remove('on');
+      if (immediate === true) { b.remove(); nextBanner(); }
+      else setTimeout(function () { b.remove(); nextBanner(); }, 400);
+    };
+    activeBanner = { n: n, kill: kill };
+    requestAnimationFrame(function () { requestAnimationFrame(function () { if (!gone) b.classList.add('on'); }); });
     var sy = null;
     b.addEventListener('pointerdown', function (e) { sy = e.clientY; });
     b.addEventListener('pointerup', function (e) { if (sy !== null && sy - e.clientY > 20) { kill(); sy = null; } });
-    b.querySelector('button').addEventListener('click', function (e) { e.stopPropagation(); kill(); goNotif(n); });
-    setTimeout(kill, n.kind === 'device' ? 6500 : 4800);
+    b.querySelector('button').addEventListener('click', function (e) { e.stopPropagation(); goNotif(n); kill(true); });
+    timer = setTimeout(kill, n.kind === 'device' ? 6500 : 4800);
   }
   function goNotif(n) {
     if (!n) return;
@@ -628,13 +663,13 @@
     t.innerHTML = (icon || '') + esc(txt);
     t.classList.add('on'); clearTimeout(toastT); toastT = setTimeout(function () { t.classList.remove('on'); }, 1900);
   };
-  function closeLayer() { var l = els.layer; NS.player?.stopWithin(l); $$('.on', l).forEach(function (x) { x.classList.remove('on'); }); setTimeout(function () { l.innerHTML = ''; }, 260); }
+  function closeLayer() { var l = els.layer; NS.player?.stopWithin(l); var closing = Array.from(l.children); $('.on', l).forEach(function (x) { x.classList.remove('on'); }); setTimeout(function () { closing.forEach(function (node) { if (node.parentNode === l) node.remove(); }); }, 260); }
   ui.closeLayer = closeLayer;
   ui.dialog = function (o) {
     var l = els.layer;
     NS.player?.stopWithin(l);
-    l.innerHTML = '<div class="dlg"><div class="db glass"><h4>' + esc(o.title || '') + '</h4>' + (o.text ? '<p>' + esc(o.text) + '</p>' : '') + (o.input ? '<input id="dlgIn" type="' + (o.input.type || 'text') + '" placeholder="' + esc(o.input.ph || '') + '" autocomplete="off">' : '') +
-      '<div class="bts">' + (o.buttons || [{ label: 'OK', pri: true }]).map(function (b, i) { return '<button class="' + (b.pri ? 'pri' : '') + '" data-i="' + i + '">' + esc(b.label) + '</button>'; }).join('') + '</div></div></div>';
+    l.innerHTML = '<div class="dlg' + (o.systemAlert ? ' ios-alert' : '') + '" role="' + (o.systemAlert ? 'alertdialog' : 'dialog') + '" aria-modal="true" aria-labelledby="dlgTitle"><div class="db glass"><h4 id="dlgTitle">' + esc(o.title || '') + '</h4>' + (o.text ? '<p>' + esc(o.text) + '</p>' : '') + (o.input ? '<input id="dlgIn" type="' + (o.input.type || 'text') + '" placeholder="' + esc(o.input.ph || '') + '" autocomplete="off">' : '') +
+      '<div class="bts">' + (o.buttons || [{ label: 'OK', pri: true }]).map(function (b, i) { return '<button class="' + (b.pri ? 'pri' : '') + (b.destructive ? ' destructive' : '') + '" data-i="' + i + '">' + esc(b.label) + '</button>'; }).join('') + '</div></div></div>';
     var d = l.querySelector('.dlg');
     requestAnimationFrame(function () { d.classList.add('on'); var inp = $('#dlgIn', l); if (inp) inp.focus(); });
     $$('.bts button', d).forEach(function (btn) {
@@ -648,6 +683,18 @@
     });
     var inp = $('#dlgIn', l);
     if (inp) inp.addEventListener('keydown', function (e) { if (e.key === 'Enter') { var pri = d.querySelector('.bts .pri'); if (pri) pri.click(); } });
+  };
+  ui.confirmRestart = function () {
+    var fr = NS.language() === 'fr';
+    ui.dialog({
+      systemAlert: true,
+      title: fr ? 'Recommencer l’enquête ?' : 'Restart the investigation?',
+      text: fr ? 'Toute ta progression, tes preuves enregistrées et tes notes seront perdues. Cette action est irréversible.' : 'You’ll lose all your progress, saved evidence and notes. This cannot be undone.',
+      buttons: [
+        { label: fr ? 'Annuler' : 'Cancel' },
+        { label: fr ? 'Recommencer' : 'Restart', pri: true, destructive: true, fn: function () { NS.resetGame(); location.reload(); } }
+      ]
+    });
   };
   ui.sheet = function (o) {
     var l = els.layer;
