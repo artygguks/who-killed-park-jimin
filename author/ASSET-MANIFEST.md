@@ -64,7 +64,7 @@ These still show generated placeholders. None was replaced with an unrelated or 
 
 | Playlist | Owner | What would fit |
 |---|---|---|
-| `pl_j_practice` “practice” | Jimin (with Hoseok) | a dance-studio mirror or practice-room photo, no faces |
+| `pl_j_practice` “library” | Jimin | a quiet school-library desk or study-room photo, no faces |
 | `pl_t_home` “room” | Taehyung | his room at night: a lamp, the plant he keeps alive |
 | `pl_s_bus` “the empty bus” | Sehyun | an empty city bus at night (no route number, see #50) |
 
