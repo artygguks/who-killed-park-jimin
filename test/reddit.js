@@ -103,13 +103,24 @@ checkpoint('2026-02-13T23:10');
 assert.ok(NS.itemInfo('rposts:rp_camera_gap'));
 assert.ok(NS.itemInfo('rposts:rp_photo_correction'));
 assert.equal(NS.itemInfo('rposts:rp_footage_report'), null);
-// The 2025 thread follows the player's own Safari search, never ahead of it.
+// The 2025 thread follows the player's own Safari search AND article view.
 assert.equal(NS.itemInfo('rposts:rp_2025_student'), null);
 checkpoint('2026-02-13T23:10', { 'search:hanseong fall': 1 });
+assert.equal(NS.itemInfo('rposts:rp_2025_student'), null, 'searching alone must not reveal the older case discussion');
+assert.equal(NS.itemInfo('rposts:rp_bamboo_board:bamboo_0861'), null);
+assert.equal(NS.itemInfo('rposts:rp_bamboo_board:bamboo_archive_push'), null);
+checkpoint('2026-02-13T23:10', { 'search:hanseong fall': 1, 'view:w_courier_2025': 1, 'view:w_bamboo': 1 });
 assert.ok(NS.itemInfo('rposts:rp_2025_student'));
+assert.ok(NS.itemInfo('rposts:rp_2025_student:y2025_pattern_push3'));
+assert.ok(NS.itemInfo('rposts:rp_bamboo_board:bamboo_0861'));
+assert.ok(NS.itemInfo('rposts:rp_bamboo_board:bamboo_archive_push'));
 assert.equal(NS.itemInfo('rposts:rp_2025_student:y2025_statement'), null);
-checkpoint('2026-02-13T23:10', { 'search:sehyun': 1 });
+checkpoint('2026-02-13T23:10', { 'search:sehyun': 1, 'view:w_courier_2025': 1 });
 assert.ok(NS.itemInfo('rposts:rp_2025_student:y2025_statement'));
+assert.equal(NS.itemInfo('rposts:rp_camera_gap:camera_notice_push'), null);
+checkpoint('2026-02-13T23:10', { 'view:w_hanseong_facilities': 1 });
+assert.ok(NS.itemInfo('rposts:rp_camera_gap:camera_notice_push'));
+assert.ok(NS.itemInfo('rposts:rp_camera_gap:camera_notice_push_r'));
 // Persuasive wrong theories stay savable; their later corrections wait for their sources.
 assert.ok(NS.itemInfo('rposts:rp_camera_gap:camera_homepage'));
 assert.equal(NS.itemInfo('rposts:rp_camera_gap:camera_revisit'), null);
