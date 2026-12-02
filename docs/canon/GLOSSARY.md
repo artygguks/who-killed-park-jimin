@@ -1,6 +1,6 @@
 # Glossary and register rules (EN / FR)
 
-Started with the Jimin phone pass (issue #9). Extend it when you localize another phone or the interface. Scope of the first version: Jimin's phone only; "Open" lists conflicts with older French that I did not touch.
+Started with the Jimin phone pass (issue #9). Extend it when you localize another phone or the interface. Scope: Jimin's phone (first pass) and Seokjin's work phone (second pass); "Open" lists conflicts with older French that I did not touch.
 
 ## Rules for French
 
@@ -63,8 +63,36 @@ hyung, oppa, -ah / -ie suffixes (Jimin-ah, jihyunie, hobi), hagwon, Hanseong, So
 | unfiltered (account) | unfiltered (kept) |
 | Herald profile | le portrait pour le Herald |
 | delete / clear (chat) | supprimer / effacer |
+| interview (police) / interview room | audition / salle d’audition (never "entretien", "entrevue") |
+| Chief Supt. Oh Taesik | Commissaire divisionnaire Oh Taesik ("le chef" / "Chef Oh" in speech and contacts; Chief and Seokjin say "vous") |
+| holding statement | communiqué d’attente |
+| Metropolitan Police · Major Crimes | Police métropolitaine · Crimes graves |
+| Evidence Lab | Laboratoire de police scientifique |
+| Press Office | service de presse |
+| Hall A | le hall A (a proper name: the English uses it for a venue, the counsellors’ building and Jimin’s residence, so never « résidence A » or « salle A »). "Residence Hall A" = « Résidence, hall A » |
+| post-mortem summary | synthèse préliminaire de l’autopsie |
+| Q / A (statements) | Q : / R : |
+| Det. (in police paperwork) | Dét. (Dét. Kim S.); full rank "inspecteur" in prose |
+| sneakers | baskets |
+| 6F / storeys | 6e niveau / 6 niveaux |
+| Hanseong Academy (police paperwork) | Académie Hanseong |
+| off (day off) | congé (in the rota chat: "en repos") |
+| Police times | `05 h 22`, `21 h 00` in reports; `5 h`, `22 h` in spoken statements |
+| closed file | dossier classé |
+| roll (of film) | pellicule ("pellicule 11"; never "rouleau", "roulis") |
+| Seoul | Séoul |
+| desk (library) | l’accueil / le bureau (calendar) |
+
+## Taehyung phone pass (third pass)
+
+- Taehyung's notes and posts: lowercase, names lowercase, no hedging. His unsent letter to Sehyun keeps capitals and proper sentences, as in the English.
+- "around 11" (the night of 15 Feb 2025) stays « vers onze heures »; the English never says pm in the note, and Jimin's "at 11pm" reply carries « 23h ».
+- "Taehyung's mother": tu, warm, proper sentences, « Taehyung-ah ».
+- "calc" = « maths » in teen speech; "chain rule" = « dérivée d’une composée ».
+- "lunch" in teen texts = « le déj ».
 
 ## Open (not changed in this pass)
 
 - "Académie Hanseong" vs "lycée Hanseong" vs "Hanseong Academy" across other records.
 - Fallback fragment keys: `NS.md` translates a note or mail body as one key, so the whole-body entries are what players see. The older per-line and per-" — " fragments of the same bodies (some are rough machine translations, e.g. Jimin's `n_j_eco` and `n_j_todo` lines) are only a fallback and can be pruned in the #7 source consolidation.
+- Seokjin phone: "statement for Chief by Fri" (`n_sjw_todo`) kept as "déclaration pour le chef"; the English does not say whether it is a report or a briefing. Seokjin's resignation letter keeps "ce qui l’a abandonné" (no explicit "mon frère").
