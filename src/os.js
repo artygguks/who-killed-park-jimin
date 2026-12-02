@@ -468,6 +468,9 @@
     if (ui.stopAudio) ui.stopAudio();
     saveScroll();
     if (id === NS.S.active) { if (then) then(); return; }
+    // The device changes after the fade, but keypad input ends at selection.
+    clearPassEntry();
+    els.pass.classList.remove('on');
     els.devswap.classList.add('on');
     setTimeout(function () {
       NS.S.active = id; NS.D(id).auth = true; NS.save();
