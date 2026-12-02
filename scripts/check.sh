@@ -6,8 +6,10 @@ node build.js --studio
 node test/references.js
 node test/solve.js
 node test/reader.js
+node test/spotify.js
 node test/audio.js
 node test/chronology.js
+node test/save-state.js
 touch .nojekyll
 python3 prepare-player.py   # reader release in _site/, runs validate-progression.cjs and validate-pacing.cjs
 node test/reddit.js         # public sources, gates and Writer field stripping

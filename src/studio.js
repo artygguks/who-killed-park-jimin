@@ -26,6 +26,8 @@
     cal: [['device', DEV], ['title', 'text'], ['start', 'date'], ['end', 'date'], ['allDay', 'bool'], ['place', 'text'], ['color', 'color'], ['notes', 'area'], ['req', 'cond']],
     profiles: [['avatar','image'], ['app', ['glimpse', 'chirp']], ['char', CHAR], ['handle', 'text'], ['name', 'text'], ['bio', 'area'], ['private', 'bool'], ['verified', 'bool', 'Shows a check mark'], ['followers', 'num'], ['following', 'json'], ['followingCount', 'num'], ['joined', 'date', 'X: date shown as “Joined”'], ['loc', 'text', 'X: location'], ['url', 'text', 'X: link in bio'], ['banner', 'image', 'X: header picture'], ['req', 'cond']],
     posts: [['app', ['glimpse', 'chirp']], ['by', 'text', 'profile id'], ['t', 'date'], ['x', 'area'], ['imgs', 'json'], ['likes', 'num'], ['story', 'bool'], ['hl', 'text', 'highlight name (stories)'], ['place', 'text'], ['archived', 'bool'], ['deleted', 'bool'], ['delReq', 'cond'], ['req', 'cond'], ['replyTo', 'text'], ['quote', 'text'], ['reposts', 'num'], ['views', 'num'], ['cmts', 'json']],
+    playlists: [['device', DEV], ['title', 'text'], ['description', 'area'], ['fr', 'json'], ['t', 'date'], ['color', 'color'], ['cover', 'image'], ['collaborators', CHARS], ['tracks', 'json'], ['req', 'cond']],
+    listening: [['device', DEV], ['liked', 'json'], ['recent', 'json'], ['req', 'cond']],
     reddit: [['name', 'text'], ['description', 'area'], ['rules', 'json'], ['fr', 'json']],
     rposts: [['by', 'text'], ['title', 'text'], ['body', 'area'], ['fr', 'json'], ['t', 'date'], ['score', 'num'], ['flair', ['News', 'Discussion', 'Theory', 'Megathread', 'Mod']], ['req', 'cond'], ['cites', 'json'], ['rel', ['accurate', 'partial', 'misread', 'rumour', 'false', 'irrelevant']], ['verifiedBy', 'json'], ['disprovedBy', 'json'], ['authorNote', 'area'], ['comments', 'json', 'Keep existing comment IDs stable. Nest a reply with its parent comment ID.']],
     contacts: [['avatar','image'], ['device', DEV], ['char', CHAR], ['name', 'text'], ['phone', 'text'], ['email', 'text'], ['birthday', 'text'], ['company', 'text'], ['note', 'area'], ['req', 'cond']],
@@ -44,7 +46,7 @@
   };
   var GROUPS = [
     ['Story', [['meta', 'Meta & opening'], ['characters', 'Characters'], ['devices', 'Devices']]],
-    ['Phone content', [['convs', 'Conversations'], ['calls', 'Calls'], ['audio', 'Audio & subtitles'], ['photos', 'Photos'], ['notes', 'Notes'], ['mails', 'Mail'], ['docs', 'Documents'], ['web', 'Web pages'], ['cal', 'Calendar'], ['contacts', 'Contacts'], ['profiles', 'Social profiles'], ['posts', 'Social posts'], ['reddit', 'Reddit community'], ['rposts', 'Reddit posts and comments']]],
+    ['Phone content', [['convs', 'Conversations'], ['calls', 'Calls'], ['audio', 'Audio & subtitles'], ['photos', 'Photos'], ['notes', 'Notes'], ['mails', 'Mail'], ['docs', 'Documents'], ['web', 'Web pages'], ['cal', 'Calendar'], ['contacts', 'Contacts'], ['profiles', 'Social profiles'], ['posts', 'Social posts'], ['playlists', 'Spotify playlists'], ['listening', 'Spotify listening'], ['reddit', 'Reddit community'], ['rposts', 'Reddit posts and comments']]],
     ['Investigation', [['requests', 'Leads'], ['events', 'Events'], ['dialogues', 'Dialogue'], ['interviews', 'Interviews'], ['board', 'Evidence board'], ['hints', 'Hints'], ['poi', 'People board'], ['timeline', 'Timeline'], ['deduction', 'Reconstruction'], ['endings', 'Endings']]]
   ];
   function label(t, r) {
