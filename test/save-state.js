@@ -41,7 +41,8 @@ assert.throws(()=>N.importSave('NSFP1.'+Buffer.from(JSON.stringify({v:2,flags:[]
 N.resetGame();assert.equal(N.S.redditAlertSeen,undefined);assert.equal(N.S.flags['in:jimin'],undefined);assert.equal(N.importSave(exported),true);assert.equal(N.S.settings.language,'fr');assert.equal(N.S.redditAlertSeen,true);
 // Invalid save is retained as a recovery copy; the replacement is a clean, usable state.
 const malformed='{"v":2,"pending":[null]}';store.set(key,malformed);assert.equal(N.load(),false);assert.equal(store.get(key+'_recovery'),malformed);assert.equal(N.S.pending.length,0);
-N.S.flags.stale=1;N.save();N.resetGame();events.pagehide();assert.equal(read().flags.stale,undefined);assert.equal(timers.size,0);
+assert.equal(Buffer.from(N.recoveryCode().slice(6),'base64').toString('utf8'),malformed);
+N.S.flags.stale=1;N.save();N.resetGame();events.pagehide();assert.equal(read().flags.stale,undefined);assert.equal(N.recoveryCode(),null);assert.equal(timers.size,0);
 // Writer no-save preview must never overwrite the existing reader save.
 const before=store.get(key);N.preview.studio=true;N.preview.noSave=true;N.S.flags.preview=1;N.save();events.pagehide();assert.equal(store.get(key),before);N.preview.studio=false;N.preview.noSave=false;
 N.setClock('2026-02-11T14:14');now-=600000;assert.equal(N.caseNow(),'2026-02-11T14:14');
