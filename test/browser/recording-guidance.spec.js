@@ -1,0 +1,51 @@
+/* Release-build help regression, using first-lead checkpoints. */
+'use strict';
+const assert = require('node:assert/strict');
+const { chromium, webkit } = require(process.env.PLAYWRIGHT || 'playwright');
+const engine = process.env.BROWSER === 'webkit' ? webkit : chromium;
+
+(async () => {
+  const browser = await engine.launch(engine === chromium && process.env.CHROME ? { executablePath: process.env.CHROME } : {});
+  try {
+    for (const language of ['en', 'fr']) {
+      const page = await browser.newPage({ viewport: { width: 375, height: 667 }, hasTouch: true, isMobile: true });
+      const errors = [];
+      page.on('pageerror', error => errors.push(error.message));
+      await page.goto(process.env.BASE_URL || 'http://127.0.0.1:13062/');
+      await page.waitForFunction(() => window.NS?.S);
+      await page.evaluate(language => {
+        const save = NS.freshState();
+        save.started = save.warned = save.introDone = true;
+        save.settings.tutorialSeen = true;
+        save.flags.introDone = save.flags['in:seokjin_work'] = true;
+        save.fired = Object.fromEntries(NS.list('events').map(event => [event.id, true]));
+        NS.S = save;
+        NS.setLanguage(language);
+        Object.assign(NS.D(), { auth: true, unlocked: true });
+        document.querySelectorAll('.language-panel,.intro,.brief').forEach(element => element.remove());
+        NS.ui.openEvidence({ v: 'files' });
+      }, language);
+      const prompt = page.locator('[data-a=reviewCaseRecordings]');
+      assert.equal(await prompt.count(), 0, 'guidance must not anticipate the first lead');
+      await page.evaluate(() => {
+        NS.S.flags['req:r_last'] = NS.S.flags['phase:2'] = true;
+        NS.S.clock = { t: '2026-02-13T23:10', at: Date.now() };
+        NS.ui.rerender();
+      });
+      await prompt.waitFor();
+      assert.equal(await page.locator('[data-id=d_stmt_jk]').count(), 0, 'unreviewed summary stays inaccessible');
+      await prompt.tap();
+      await page.waitForFunction(() => NS.D().app === 'voicememos');
+      await page.locator('[data-a=memo][data-id=a_int_jk]').waitFor();
+      assert.equal(await page.evaluate(() => NS.has('heard:a_int_jk')), false, 'navigation does not grant review');
+      await page.evaluate(() => {
+        NS.S.flags['heard:a_int_jk'] = true;
+        NS.ui.openEvidence({ v: 'files' });
+      });
+      await page.locator('[data-id=d_stmt_jk]').waitFor();
+      assert.deepEqual(errors, []);
+      console.log('PASS ' + engine.name() + ' ' + language + ' recording guidance and existing summary gate');
+      await page.close();
+    }
+  } finally { await browser.close(); }
+})().catch(error => { console.error(error); process.exitCode = 1; });
