@@ -60,26 +60,75 @@
     };
   };
   NS.S = null;
+  var saveT = null, saveOwner = null;
+  function cancelSave() {
+    clearTimeout(saveT);
+    saveT = null;
+    saveOwner = null;
+  }
+  function isMap(x) { return x !== null && typeof x === 'object' && !Array.isArray(x); }
+  // Fill missing fields from older v2 saves without discarding unknown fields used by apps.
+  // Reject malformed known containers rather than starting with inconsistent progression.
+  function defaultsInto(s, defaults) {
+    if (!isMap(s)) throw new Error('Invalid save state.');
+    Object.keys(defaults).forEach(function (k) {
+      var d = defaults[k];
+      if (!Object.prototype.hasOwnProperty.call(s, k)) { s[k] = d; return; }
+      if (d === null) return;
+      var valid = Array.isArray(d) ? Array.isArray(s[k]) : isMap(d) ? isMap(s[k]) : typeof s[k] === typeof d;
+      if (!valid) throw new Error('Invalid save field: ' + k);
+    });
+    return s;
+  }
+  function deviceDefaults() { return { auth: false, unlocked: false, nav: {}, app: null, scroll: {}, seen: {}, lockSeen: false, tries: 0 }; }
+  function normalizeSave(s) {
+    if (!isMap(s) || s.v !== 2) throw new Error('Save code is from another version.');
+    var fresh = NS.freshState();
+    defaultsInto(s, fresh);
+    ['clock', 'settings', 'stats', 'board', 'deduction'].forEach(function (k) { defaultsInto(s[k], fresh[k]); });
+    if (!/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}$/.test(s.clock.t) || !NS.pd(s.clock.t) || !Number.isFinite(s.clock.at)) throw new Error('Invalid save clock.');
+    Object.keys(s.dev).forEach(function (id) { defaultsInto(s.dev[id], deviceDefaults()); });
+    if (s.pending.some(function (p) { return !isMap(p) || !isMap(p.a) || !Number.isFinite(p.due); })) throw new Error('Invalid pending actions.');
+    if (Object.keys(s.threads).some(function (id) { return !Array.isArray(s.threads[id]); })) throw new Error('Invalid message threads.');
+    return s;
+  }
   NS.load = function () {
+    cancelSave();
     var raw = NS.lsGet(SAVE_KEY);
-    if (raw) { try { var s = JSON.parse(raw); if (s && s.v === 2) { NS.S = s; return true; } } catch (e) { } }
+    if (raw) {
+      try { NS.S = normalizeSave(JSON.parse(raw)); return true; }
+      catch (e) {
+        // Retain the original for recovery; do not overwrite a prior recovery copy.
+        if (!NS.lsGet(SAVE_KEY + '_recovery')) NS.lsSet(SAVE_KEY + '_recovery', raw);
+      }
+    }
     NS.S = NS.freshState();
     return false;
   };
-  var saveT = null;
+  function flushSave() {
+    var owner = saveOwner;
+    cancelSave();
+    if (!owner || owner !== NS.S || (NS.preview.studio && NS.preview.noSave)) return;
+    NS.lsSet(SAVE_KEY, JSON.stringify(owner));
+  }
   NS.save = function (now) {
-    if (NS.preview.studio && NS.preview.noSave) return;
-    clearTimeout(saveT);
-    var go = function () { NS.lsSet(SAVE_KEY, JSON.stringify(NS.S)); };
-    if (now) go(); else saveT = setTimeout(go, 250);
+    if (!NS.S || (NS.preview.studio && NS.preview.noSave)) return;
+    cancelSave();
+    saveOwner = NS.S;
+    if (now) flushSave(); else saveT = setTimeout(flushSave, 250);
   };
-  NS.resetGame = function () { NS.lsDel(SAVE_KEY); NS.S = NS.freshState(); NS.save(true); };
+  // Mobile Safari and quick reloads can terminate the page before the debounce fires.
+  if (typeof window.addEventListener === 'function') window.addEventListener('pagehide', flushSave);
+  if (typeof document !== 'undefined' && typeof document.addEventListener === 'function') document.addEventListener('visibilitychange', function () {
+    if (document.visibilityState === 'hidden') flushSave();
+  });
+  NS.resetGame = function () { cancelSave(); NS.lsDel(SAVE_KEY); NS.S = NS.freshState(); NS.save(true); };
   NS.exportSave = function () { return 'NSFP1.' + btoa(unescape(encodeURIComponent(JSON.stringify(NS.S)))); };
   NS.importSave = function (code) {
     code = String(code || '').trim();
     if (code.indexOf('NSFP1.') !== 0) throw new Error('This is not a save code from this game.');
-    var s = JSON.parse(decodeURIComponent(escape(atob(code.slice(6)))));
-    if (!s || s.v !== 2) throw new Error('Save code is from another version.');
+    var s = normalizeSave(JSON.parse(decodeURIComponent(escape(atob(code.slice(6))))));
+    cancelSave();
     NS.S = s; NS.save(true); return true;
   };
 
@@ -87,7 +136,7 @@
   NS.D = function (id) {
     id = id || NS.S.active;
     var d = NS.S.dev[id];
-    if (!d) d = NS.S.dev[id] = { auth: false, unlocked: false, nav: {}, app: null, scroll: {}, seen: {}, lockSeen: false, tries: 0 };
+    if (!d) d = NS.S.dev[id] = deviceDefaults();
     return d;
   };
   NS.dev = function (id) { return NS.rec('devices', id || NS.S.active) || {}; };
@@ -95,7 +144,7 @@
 
   /* case clock */
   NS.caseNow = function () {
-    var c = NS.S.clock; var mins = Math.min(240, Math.floor((Date.now() - c.at) / 60000));
+    var c = NS.S.clock; var mins = Math.max(0, Math.min(240, Math.floor((Date.now() - c.at) / 60000)));
     return NS.addMin(c.t, mins);
   };
   NS.setClock = function (t) { NS.S.clock = { t: t, at: Date.now() }; NS.save(); NS.emit('clock'); };
