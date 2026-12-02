@@ -128,7 +128,7 @@
       '<div class="sbar"></div><div class="island"><span class="ia"></span><span class="ia2"></span></div>' +
       '<div class="tzL" style="position:absolute;top:0;left:0;width:45%;height:46px;z-index:75"></div><div class="tzR" style="position:absolute;top:0;right:0;width:40%;height:46px;z-index:75"></div>' +
       '<div class="edge" style="position:absolute;top:110px;left:0;width:18px;bottom:120px;z-index:76"></div>' +
-      '<div class="homezone"></div><div class="homebar"></div><div id="layer"></div><div class="devswap"></div></div>';
+      '<div class="homezone"><div class="homebar"></div></div><div id="layer"></div><div class="devswap"></div></div>';
     root = $('#os');
     ['wall', 'home', 'lock', 'pass', 'appwin', 'folderView', 'spot', 'ncenter', 'ccenter', 'switcher', 'call', 'banners', 'sbar', 'island', 'homebar', 'homezone', 'devswap', 'tzL', 'tzR', 'edge'].forEach(function (c) { els[c] = root.querySelector('.' + c); });
     els.layer = $('#layer');
@@ -232,6 +232,7 @@
   }
   function needsCode() { var dv = NS.dev(); return !!dv.passcode && !NS.has('in:' + NS.S.active); }
   function showLock(on) {
+    clearPassEntry();
     els.lock.classList.toggle('out', !on);
     els.home.classList.toggle('behind', on);
     els.wall.classList.toggle('dim', false);
@@ -253,10 +254,15 @@
     if (D.app) openApp(D.app, null, true);
     renderStatus();
   }
-  var code = '';
-  function renderPass() {
-    var dv = NS.dev(), D = NS.D();
+  var code = '', passTimer = null;
+  function clearPassEntry() {
+    clearTimeout(passTimer);
+    passTimer = null;
     code = '';
+  }
+  function renderPass() {
+    clearPassEntry();
+    var dv = NS.dev(), D = NS.D();
     var keys = [['1', ''], ['2', 'ABC'], ['3', 'DEF'], ['4', 'GHI'], ['5', 'JKL'], ['6', 'MNO'], ['7', 'PQRS'], ['8', 'TUV'], ['9', 'WXYZ']];
     var len = String(dv.passcode).length;
     els.pass.innerHTML = '<h3>Enter Passcode</h3><div class="dots">' + new Array(len + 1).join('<i></i>') + '</div>' +
@@ -265,21 +271,21 @@
       '<div class="pbot"><button data-a="passCancel">Cancel</button><button data-a="pk" data-k="del">Delete</button></div>';
   }
   function passKey(k) {
-    var dv = NS.dev(), D = NS.D(), len = String(dv.passcode).length;
+    if (passTimer !== null || !els.pass.classList.contains('on')) return;
+    var id = NS.S.active, dv = NS.dev(), D = NS.D(), len = String(dv.passcode).length;
     if (k === 'del') { code = code.slice(0, -1); }
     else if (code.length < len) { code += k; ui.sound('key'); ui.haptic(6); }
     var dots = $$('.pass .dots i', root); dots.forEach(function (d, i) { d.classList.toggle('on', i < code.length); });
-    if (code.length === len) {
-      setTimeout(function () {
-        if (code === String(dv.passcode)) { NS.flag('solved:pass:' + NS.S.active); finishUnlock(); }
-        else {
-          D.tries = (D.tries || 0) + 1; NS.save(); ui.sound('err'); ui.haptic(60);
-          var dd = $('.pass .dots', root); dd.classList.add('shake');
-          setTimeout(function () { renderPass(); }, 460);
-          if (D.tries === 3) NS.flag('passfail:' + NS.S.active);
-        }
-      }, 140);
-    }
+    if (code.length !== len) return;
+    passTimer = setTimeout(function () {
+      if (NS.S.active !== id || !els.pass.classList.contains('on')) { clearPassEntry(); return; }
+      if (code === String(dv.passcode)) { NS.flag('solved:pass:' + id); finishUnlock(); return; }
+      D.tries = (D.tries || 0) + 1;
+      NS.save(); ui.sound('err'); ui.haptic(60);
+      els.pass.querySelector('.dots').classList.add('shake');
+      passTimer = setTimeout(renderPass, 460);
+      if (D.tries === 3) NS.flag('passfail:' + id);
+    }, 140);
   }
 
   /* ---------------- home screen ---------------- */
@@ -527,7 +533,7 @@
     els.ncenter.innerHTML = '<div class="bgblur"></div><div class="ncin"><div class="nch"><h3>Notifications</h3>' + (live.length ? '<button data-a="ncClear">Clear</button>' : '') + '</div>' +
       (live.length ? '<div class="nsec">Evidence · live investigation</div>' + live.slice(0, 40).map(function (n) { return ntHtml(n, 'glass-dark'); }).join('') : '<div class="nsec">No new investigation updates</div>') +
       (hist.length ? '<div class="nsec">On ' + esc(dv.label || 'this device') + ' · recovered</div>' + hist.map(function (n, i) { n.id = n.id || ('ln' + i); return ntHtml(n, 'glass-dark'); }).join('') : '') +
-      '</div>';
+      '</div><button class="nc-dismiss" data-a="closeOv" aria-label="Close"></button>';
     els.ncenter.classList.add('on');
   };
   ui.openCC = function () {
@@ -689,7 +695,7 @@
     openApp: function (el) { NS.D().crumb = null; var r = el.dataset.r ? JSON.parse(el.dataset.r) : null; openApp(el.dataset.app, r ? Object.assign({ reset: true }, r) : null); },
     openFolder: function (el) { var f = JSON.parse(el.dataset.f); els.folderView.innerHTML = '<h4>' + esc(f.folder) + '</h4><div class="fbox glass-dark">' + f.apps.map(function (a) { return iconHtml(a); }).join('') + '</div>'; els.folderView.classList.add('on'); },
     pk: function (el) { el.classList.add('pr'); setTimeout(function () { el.classList.remove('pr'); }, 120); passKey(el.dataset.k); },
-    passCancel: function () { els.pass.classList.remove('on'); els.lock.classList.remove('out'); els.wall.classList.remove('dim'); renderLock(); },
+    passCancel: function () { clearPassEntry(); els.pass.classList.remove('on'); els.lock.classList.remove('out'); els.wall.classList.remove('dim'); renderLock(); },
     spotlight: function () { ui.openSpotlight(); },
     closeOv: function () { closeOverlays(); },
     closeLayer: function () { closeLayer(); },
@@ -743,36 +749,85 @@
   }
 
   /* ---------------- gestures ---------------- */
-  function drag(el, onEnd, onMove) {
+  function drag(el, handlers) {
     var st = null;
-    el.addEventListener('pointerdown', function (e) { st = { x: e.clientX, y: e.clientY, t: Date.now() }; try { el.setPointerCapture(e.pointerId); } catch (x) { } });
-    el.addEventListener('pointermove', function (e) { if (st && onMove) onMove(e.clientX - st.x, e.clientY - st.y, Date.now() - st.t); });
-    el.addEventListener('pointerup', function (e) { if (!st) return; var s = st; st = null; onEnd(e.clientX - s.x, e.clientY - s.y, Date.now() - s.t); });
-    el.addEventListener('pointercancel', function () { st = null; });
+    el.addEventListener('pointerdown', function (e) {
+      if (st || !e.isPrimary || e.button !== 0 || handlers.ignore?.(e.target)) return;
+      st = { id: e.pointerId, x: e.clientX, y: e.clientY, t: Date.now(), scale: scaleF(), moved: false };
+      try { e.target.setPointerCapture(e.pointerId); } catch (x) { }
+    });
+    el.addEventListener('pointermove', function (e) {
+      if (st?.id !== e.pointerId) return;
+      var dx = (e.clientX - st.x) / st.scale, dy = (e.clientY - st.y) / st.scale;
+      st.moved = st.moved || Math.abs(dx) >= 6 || Math.abs(dy) >= 6;
+      handlers.move?.(dx, dy);
+    });
+    el.addEventListener('pointerup', function (e) {
+      if (st?.id !== e.pointerId) return;
+      var s = st; st = null;
+      handlers.end((e.clientX - s.x) / s.scale, (e.clientY - s.y) / s.scale, Date.now() - s.t, s.moved);
+    });
+    function cancel(e) {
+      if (st?.id !== e.pointerId) return;
+      st = null;
+      handlers.cancel?.();
+    }
+    el.addEventListener('pointercancel', cancel);
+    el.addEventListener('lostpointercapture', cancel);
   }
   function scaleF() { var r = root.getBoundingClientRect(); return r.width / root.offsetWidth || 1; }
   function bindGestures() {
     var holdT = null, held = false;
-    drag(els.homezone, function (dx, dy, dt) {
-      clearTimeout(holdT);
-      var s = scaleF(); dy /= s;
-      if (held) { held = false; ui.openSwitcher(); return; }
-      if (Math.abs(dy) < 6 && Math.abs(dx) < 6) { /* tap */ if (NS.D().unlocked) ui.home(); else ui.unlockAttempt(); return; }
-      if (dy < -40) { if (!NS.D().unlocked) ui.unlockAttempt(); else if (dt > 520) ui.openSwitcher(); else ui.home(); }
-    }, function (dx, dy, dt) {
-      if (dy < -50 && !holdT && !held) holdT = setTimeout(function () { held = true; ui.haptic(20); }, 420);
+    function cancelHold() { clearTimeout(holdT); holdT = null; held = false; }
+    drag(els.homezone, {
+      end: function (dx, dy, dt, moved) {
+        var wasHeld = held; cancelHold();
+        if (dy < -40 && wasHeld) { ui.openSwitcher(); return; }
+        if (dy < -40 || (!moved && Math.abs(dy) < 6 && Math.abs(dx) < 6)) {
+          if (!NS.D().unlocked) ui.unlockAttempt();
+          else if (dy < -40 && dt > 520) ui.openSwitcher();
+          else ui.home();
+        }
+      },
+      move: function (dx, dy) {
+        if (dy >= -50) cancelHold();
+        else if (!holdT && !held) holdT = setTimeout(function () { held = true; ui.haptic(20); }, 420);
+      },
+      cancel: cancelHold
     });
-    els.homebar.addEventListener('dblclick', function () { ui.openSwitcher(); });
-    drag(els.lock, function (dx, dy) {
-      var s = scaleF(); dy /= s;
-      if (dy < -50 || (Math.abs(dy) < 5 && Math.abs(dx) < 5 && false)) ui.unlockAttempt();
+    els.homezone.addEventListener('dblclick', function () { ui.openSwitcher(); });
+    drag(els.lock, {
+      ignore: function (target) { return target.closest('.lnotifs'); },
+      end: function (dx, dy) { if (dy < -50) ui.unlockAttempt(); }
     });
-    els.lock.addEventListener('dblclick', function () { ui.unlockAttempt(); });
-    drag(els.tzL, function (dx, dy) { if (dy > 20 || (Math.abs(dy) < 5 && Math.abs(dx) < 5)) ui.openNC(); });
-    drag(els.tzR, function (dx, dy) { if (dy > 20 || (Math.abs(dy) < 5 && Math.abs(dx) < 5)) ui.openCC(); });
-    drag(els.ncenter, function (dx, dy) { var s = scaleF(); if (dy / s < -40) closeOverlays(); });
-    els.ncenter.addEventListener('click', function (e) { if (!e.target.closest('button')) closeOverlays(); });
-    drag(els.edge, function (dx, dy) { if (dx / scaleF() > 50 && Math.abs(dy) < 80) ui.back(); });
+    els.lock.addEventListener('dblclick', function (e) { if (!e.target.closest('.lnotifs')) ui.unlockAttempt(); });
+
+    // A tap opens on click. After a swipe, discard its trailing click if the
+    // browser retargets it to the overlay that just appeared under the finger.
+    var discardSwipeClick = false;
+    root.addEventListener('pointerdown', function () { discardSwipeClick = false; }, true);
+    root.addEventListener('click', function (e) {
+      if (!discardSwipeClick || !e.detail) return;
+      discardSwipeClick = false;
+      e.stopImmediatePropagation();
+    }, true);
+    function topGesture(el, open) {
+      drag(el, { end: function (dx, dy, dt, moved) {
+        if (!moved && Math.abs(dx) < 5 && Math.abs(dy) < 5) return;
+        discardSwipeClick = true;
+        if (dy > 20 && dy > Math.abs(dx)) open();
+      } });
+      el.addEventListener('click', open);
+    }
+    topGesture(els.tzL, ui.openNC);
+    topGesture(els.tzR, ui.openCC);
+    drag(els.ncenter, {
+      ignore: function (target) { return !target.closest('.nc-dismiss'); },
+      end: function (dx, dy) {
+        if (dy < -40) { discardSwipeClick = true; closeOverlays(); }
+      }
+    });
+    drag(els.edge, { end: function (dx, dy) { if (dx > 50 && Math.abs(dy) < 80) ui.back(); } });
   }
 
   /* ---------------- incoming call ---------------- */

@@ -1,7 +1,7 @@
-/* Browser regression for SP-02 (not part of scripts/check.sh: CI has no Chrome).
-   Starts a new game through the normal UI, opens Safari on the work phone, searches "sehyun"
-   and asserts the 2025 articles do not open. A final step seeds the discovery flag directly
-   (state seeding, not UI) and checks the article then appears.
+/* Browser check for SP-02 (not part of scripts/check.sh: CI has no Chrome).
+   Author decision (2 Dec): searching Sehyun is allowed from the very start.
+   Starts a new game through the normal UI only, opens Safari on the work phone, searches "sehyun"
+   and asserts the 2025 article is found, with no locked message.
 
    Run (from the repository root, after `bash scripts/check.sh` has built _site/):
      (cd _site && python3 -m http.server 8765) &
@@ -33,15 +33,9 @@ const URL_=process.env.BASE_URL||'http://localhost:8765/';
     const text=await search('sehyun');
     assert.ok(/Search results/i.test(text),'search results page not shown');
     assert.ok(/Kim Sehyun wins the regional mathematics olympiad/.test(text),'fair-play name page should still match');
-    for(const bad of ['Student, 17, dies','seoulcourier.example/2025','statement-feb-2025','A statement from Principal Kang Minho'])
-      assert.ok(!text.includes(bad),'2025 page leaked at the start: '+bad);
+    assert.ok(text.includes('Student, 17, dies in fall at Gangnam private school'),'searching Sehyun at the start should find the 2025 article');
     assert.ok(!/locked|unavailable|not yet/i.test(text.replace(/Lab still can.t get into his phone/,'')),'search must not show a locked message');
-    console.log('ok - at the start, searching "sehyun" does not open the 2025 articles');
-    // Seed a legitimate discovery (Jungkook's interview heard) and search again.
-    await p.evaluate(()=>{NS.flag('heard:a_int_jk');});
-    const after=await search('sehyun');
-    assert.ok(after.includes('Student, 17, dies in fall at Gangnam private school'),'courier article should appear after discovery plus search');
-    console.log('ok - after discovery plus search the courier article is listed');
+    console.log('ok - at the start, searching "sehyun" finds the 2025 article (normal UI only)');
     assert.deepEqual(errors,[],'page errors: '+errors.join('; '));
     console.log('PASS: browser spoiler regression.');
   }finally{await browser.close();}
