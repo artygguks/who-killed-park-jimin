@@ -94,6 +94,58 @@
           "web:w_hanseong_stmt26"
         ],
         "rel": "accurate"
+      },
+      {
+        "id": "first_privilege",
+        "parent": "first_council",
+        "by": "platformsoft",
+        "t": "2026-02-11T14:37",
+        "body": "Honestly I’d want the school to keep reporters away from my kid too. A lockdown isn't automatically a cover-up.",
+        "fr": {
+          "body": "Franchement, moi aussi je voudrais que l'école tienne les journalistes loin de mon gosse. Ça veut pas forcément dire qu'ils cachent quelque chose."
+        },
+        "score": 178,
+        "cites": [],
+        "rel": "partial"
+      },
+      {
+        "id": "first_privilege_r",
+        "parent": "first_privilege",
+        "by": "latecommuter",
+        "t": "2026-02-11T14:42",
+        "body": "keeping reporters out is one thing. the school being the only one telling us what happened is another.",
+        "fr": {
+          "body": "tenir les journalistes à l'écart c'est une chose. que l'école soit la seule à nous raconter ce qui s'est passé c'en est une autre."
+        },
+        "score": 94,
+        "cites": [],
+        "rel": "partial"
+      },
+      {
+        "id": "first_privilege_r2",
+        "parent": "first_privilege_r",
+        "by": "sourceorblank",
+        "t": "2026-02-11T14:49",
+        "body": "Then say you want an independent account. That's a perfectly reasonable thing to want. You don't need to imply they've already lied.",
+        "fr": {
+          "body": "Alors dis que tu veux une version indépendante. C'est tout à fait légitime. Pas besoin de sous-entendre qu'ils ont déjà menti."
+        },
+        "score": 146,
+        "cites": [],
+        "rel": "partial"
+      },
+      {
+        "id": "first_privilege_r3",
+        "parent": "first_privilege_r2",
+        "by": "receiptfolder",
+        "t": "2026-02-11T15:07",
+        "body": "Some of you are so worried about being wrong that you'd rather have nobody ask anything until the case is closed.",
+        "fr": {
+          "body": "À force d'avoir peur de vous tromper, vous préférez que personne ne pose de questions jusqu'à ce que l'affaire soit classée."
+        },
+        "score": -12,
+        "cites": [],
+        "rel": "misleading"
       }
     ]
   },
@@ -196,6 +248,45 @@
         "cites": [],
         "rel": "accurate",
         "parent": "statement_everything"
+      },
+      {
+        "id": "school_everything_push",
+        "parent": "statement_everything_r",
+        "by": "greywindowbus",
+        "t": "2026-02-11T15:08",
+        "body": "Maybe. I just find it uncomfortable that the school seems to know what his life was like after one morning.",
+        "fr": {
+          "body": "Peut-être. Ça me met juste mal à l'aise que l'école ait l'air de savoir comment il vivait après une seule matinée."
+        },
+        "score": 74,
+        "cites": [],
+        "rel": "partial"
+      },
+      {
+        "id": "school_everything_parent",
+        "parent": "school_everything_push",
+        "by": "platformsoft",
+        "t": "2026-02-11T15:26",
+        "body": "It could be addressed to his classmates rather than to us. Imagine being his friend and seeing strangers dissect every sentence of that statement.",
+        "fr": {
+          "body": "C'est peut-être un message pour ses camarades, pas pour nous. Imagine être son ami et voir des inconnus disséquer chaque phrase du communiqué."
+        },
+        "score": 123,
+        "cites": [],
+        "rel": "partial"
+      },
+      {
+        "id": "school_everything_reply",
+        "parent": "school_everything_parent",
+        "by": "rooftopreceipt",
+        "t": "2026-02-11T15:39",
+        "body": "The same statement is on the school's public website. We can feel for the students and still ask whether the school is doing its job.",
+        "fr": {
+          "body": "Le communiqué est sur le site public de l'école. On peut avoir de la compassion pour les élèves et se demander si l'établissement fait son boulot."
+        },
+        "score": 83,
+        "cites": [],
+        "rel": "partial"
       }
     ]
   },
@@ -378,6 +469,88 @@
         ],
         "rel": "accurate",
         "req": "epi1|epiA1"
+      },
+      {
+        "id": "camera_contract",
+        "parent": "camera_whom",
+        "by": "tinysidetab",
+        "t": "2026-02-12T12:53",
+        "body": "If you're arguing the repair was deliberately delayed, what evidence would change your mind? A dated contractor invoice? The booking confirmation?",
+        "fr": {
+          "body": "Si tu dis que la réparation a été retardée exprès, qu'est-ce qui te ferait changer d'avis ? Une facture datée du prestataire ? Une confirmation du rendez-vous ?"
+        },
+        "score": 155,
+        "cites": [],
+        "rel": "partial"
+      },
+      {
+        "id": "camera_contract_r",
+        "parent": "camera_contract",
+        "by": "rooftopreceipt",
+        "t": "2026-02-12T13:03",
+        "body": "A booking confirmation would show it was booked. It wouldn't explain why they accepted that date. I'm talking about the decision, not accusing the contractor.",
+        "fr": {
+          "body": "Une confirmation montrerait que le rendez-vous était pris. Ça n'expliquerait pas pourquoi ils ont accepté cette date. Je parle de cette décision, j'accuse pas le prestataire."
+        },
+        "score": 82,
+        "cites": [],
+        "rel": "partial"
+      },
+      {
+        "id": "camera_contract_r2",
+        "parent": "camera_contract_r",
+        "by": "sourceorblank",
+        "t": "2026-02-12T13:11",
+        "body": "Then we actually agree on something: the delay deserves scrutiny. Your title says the death wasn't an accident. That's a much bigger claim.",
+        "fr": {
+          "body": "Alors on est d'accord sur un point : le délai mérite des explications. Ton titre dit que la mort n'était pas accidentelle. C'est une affirmation autrement plus grave."
+        },
+        "score": 241,
+        "cites": [],
+        "rel": "partial"
+      },
+      {
+        "id": "camera_contract_r3",
+        "parent": "camera_contract_r2",
+        "by": "rooftopreceipt",
+        "t": "2026-02-12T13:28",
+        "body": "I stand by asking why nobody fixed it sooner. I'll admit the headline is ahead of what I can prove.",
+        "fr": {
+          "body": "Je maintiens qu'il faut demander pourquoi personne n'a fait réparer ça plus tôt. Je reconnais que mon titre va plus loin que ce que je peux prouver."
+        },
+        "score": 103,
+        "cites": [],
+        "rel": "partial"
+      },
+      {
+        "id": "camera_notice_push",
+        "parent": "camera_papertrail",
+        "by": "platformsoft",
+        "t": "2026-02-13T10:01",
+        "body": "So if they didn't publish the fault, that's suspicious. If they did publish it, that's suspicious too. What would count as them being honest?",
+        "fr": {
+          "body": "Donc s'ils ne publient pas la panne, c'est suspect. S'ils la publient, c'est suspect aussi. Qu'est-ce qu'ils auraient dû faire pour que tu les croies ?"
+        },
+        "score": 178,
+        "cites": [
+          "web:w_hanseong_facilities"
+        ],
+        "rel": "partial",
+        "req": "view:w_hanseong_facilities"
+      },
+      {
+        "id": "camera_notice_push_r",
+        "parent": "camera_notice_push",
+        "by": "rooftopreceipt",
+        "t": "2026-02-13T10:18",
+        "body": "You're making this sound like I think the notice proves a crime. It doesn't. I just don't think it excuses leaving the equipment broken.",
+        "fr": {
+          "body": "On dirait que tu me fais dire que l'avis prouve un crime. C'est pas le cas. Je trouve juste que ça n'excuse pas d'avoir laissé le matériel en panne."
+        },
+        "score": 68,
+        "cites": [],
+        "rel": "partial",
+        "req": "view:w_hanseong_facilities"
       }
     ]
   },
@@ -470,6 +643,19 @@
           "epi1",
           "ending:canon"
         ]
+      },
+      {
+        "id": "resign_accountability",
+        "parent": "resign_unease",
+        "by": "platformsoft",
+        "t": "2026-03-18T11:19",
+        "body": "I want answers too. But his resignation and the investigation into his son's death aren't interchangeable. We can ask about both.",
+        "fr": {
+          "body": "Moi aussi je veux des réponses. Mais sa démission et l'enquête sur la mort de son fils, c'est pas la même chose. On peut poser des questions sur les deux."
+        },
+        "score": 104,
+        "cites": [],
+        "rel": "partial"
       }
     ]
   },
@@ -574,6 +760,19 @@
           "web:w_courier_arrest"
         ],
         "rel": "accurate"
+      },
+      {
+        "id": "arrest_rethink",
+        "parent": "arrest_right_wrong",
+        "by": "sourceorblank",
+        "t": "2026-03-14T10:38",
+        "body": "A charge is not a verdict. The article changes what we can reasonably discuss, but it doesn't make any of our old guesses evidence.",
+        "fr": {
+          "body": "Une mise en examen, c'est pas une condamnation. L'article change ce dont on peut raisonnablement discuter, mais ça transforme pas nos anciennes hypothèses en preuves."
+        },
+        "score": 159,
+        "cites": [],
+        "rel": "partial"
       }
     ]
   },
@@ -689,6 +888,32 @@
         "cites": [],
         "rel": "accurate",
         "parent": "footage_who"
+      },
+      {
+        "id": "footage_accountability",
+        "parent": "footage_closed",
+        "by": "rooftopreceipt",
+        "t": "2026-03-16T10:02",
+        "body": "Three days. People kept saying we had to wait for the authorities because they knew better than us. That argument doesn't sit right with me anymore.",
+        "fr": {
+          "body": "Trois jours. Les gens répétaient qu'il fallait attendre les autorités parce qu'elles en savaient plus que nous. Cet argument passe beaucoup moins bien pour moi maintenant."
+        },
+        "score": 222,
+        "cites": [],
+        "rel": "partial"
+      },
+      {
+        "id": "footage_accountability_r",
+        "parent": "footage_accountability",
+        "by": "sourceorblank",
+        "t": "2026-03-16T10:29",
+        "body": "Question the investigation. Absolutely. But the new article is also a reason not to assume we know what happened in a case just because we read a headline.",
+        "fr": {
+          "body": "Remettre l'enquête en question, absolument. Mais ce nouvel article est aussi une raison de ne pas croire qu'on connaît une affaire juste parce qu'on a lu un titre."
+        },
+        "score": 204,
+        "cites": [],
+        "rel": "partial"
       }
     ]
   },
@@ -737,6 +962,32 @@
           "web:w_hanseong_review"
         ],
         "rel": "accurate"
+      },
+      {
+        "id": "review_skeptic",
+        "parent": "review_followup",
+        "by": "rooftopreceipt",
+        "t": "2026-03-19T10:05",
+        "body": "An independent review announced by the board. Who picks the reviewers? Who publishes the findings? Those are the bits I'd like to see in writing.",
+        "fr": {
+          "body": "Un audit indépendant annoncé par le conseil d'administration. Qui choisit les personnes chargées de l'audit ? Qui publie les conclusions ? C'est ça que j'aimerais voir écrit noir sur blanc."
+        },
+        "score": 117,
+        "cites": [],
+        "rel": "partial"
+      },
+      {
+        "id": "review_skeptic_r",
+        "parent": "review_skeptic",
+        "by": "platformsoft",
+        "t": "2026-03-19T10:32",
+        "body": "Agreed, but having a counsellor specifically for scholarship students is still a concrete commitment. It matters whether they actually follow through.",
+        "fr": {
+          "body": "D'accord, mais prévoir un psychologue spécialement pour les élèves boursiers, c'est quand même un engagement concret. Reste à voir s'ils le tiennent."
+        },
+        "score": 91,
+        "cites": [],
+        "rel": "partial"
       }
     ]
   },
@@ -839,6 +1090,19 @@
           "web:w_courier_plaque"
         ],
         "rel": "irrelevant"
+      },
+      {
+        "id": "plaque_closure_push",
+        "parent": "plaque_convenient",
+        "by": "platformsoft",
+        "t": "2026-09-14T11:15",
+        "body": "The timing bothers me too. That isn't enough to tell us what happened to Jimin. I don't think we'll ever know everything from newspaper articles.",
+        "fr": {
+          "body": "Les dates me troublent aussi. Ça suffit pas pour savoir ce qui est arrivé à Jimin. Je crois qu'on saura jamais tout en lisant des articles."
+        },
+        "score": 93,
+        "cites": [],
+        "rel": "partial"
       }
     ]
   },
@@ -914,6 +1178,19 @@
         "score": 1408,
         "cites": [],
         "rel": "partial"
+      },
+      {
+        "id": "trial_both_push",
+        "parent": "trial_both",
+        "by": "greywindowbus",
+        "t": "2026-09-14T11:02",
+        "body": "I don't think remembering one boy means the other doesn't matter. I wish we could talk about both without turning it into a competition.",
+        "fr": {
+          "body": "Je crois pas que se souvenir de l'un veut dire que l'autre compte pas. J'aimerais qu'on puisse parler des deux sans en faire une compétition."
+        },
+        "score": 124,
+        "cites": [],
+        "rel": "partial"
       }
     ]
   },
@@ -964,6 +1241,45 @@
           "web:w_hanseong_stmt26"
         ],
         "rel": "accurate"
+      },
+      {
+        "id": "hall_a_lockdown",
+        "parent": "hall_a_scope",
+        "by": "latecommuter",
+        "t": "2026-02-11T15:26",
+        "body": "telling kids to stay in their rooms while their friend is dead sounds pretty awful to me",
+        "fr": {
+          "body": "demander aux élèves de rester dans leur chambre alors que leur pote est mort ça me paraît assez horrible"
+        },
+        "score": 36,
+        "cites": [],
+        "rel": "partial"
+      },
+      {
+        "id": "hall_a_lockdown_r",
+        "parent": "hall_a_lockdown",
+        "by": "stationexitfive",
+        "t": "2026-02-11T15:41",
+        "body": "And sending them home into a crowd of cameras would be better? We don't know how it was handled inside.",
+        "fr": {
+          "body": "Et les renvoyer chez eux au milieu des caméras, ce serait mieux ? On sait pas comment ça s'est passé à l'intérieur."
+        },
+        "score": 61,
+        "cites": [],
+        "rel": "partial"
+      },
+      {
+        "id": "hall_a_lockdown_r2",
+        "parent": "hall_a_lockdown_r",
+        "by": "greywindowbus",
+        "t": "2026-02-11T16:02",
+        "body": "Both can be true. Keeping the press out makes sense. I still hope someone was checking on the students who wanted to be alone.",
+        "fr": {
+          "body": "Les deux peuvent être vrais. Tenir la presse à distance, ça se comprend. J'espère quand même que quelqu'un prenait des nouvelles des élèves qui voulaient rester seuls."
+        },
+        "score": 88,
+        "cites": [],
+        "rel": "partial"
       }
     ]
   },
@@ -1025,6 +1341,45 @@
           "web:w_hanseong_parents"
         ],
         "rel": "accurate"
+      },
+      {
+        "id": "family_letter_defend",
+        "parent": "family_letter_scope",
+        "by": "stationexitfive",
+        "t": "2026-02-11T20:31",
+        "body": "A parent letter is a practical notice, not an investigative report. They have to tell families something while they wait.",
+        "fr": {
+          "body": "Une lettre aux parents, c'est une communication pratique, pas un rapport d'enquête. Ils doivent bien leur dire quelque chose en attendant."
+        },
+        "score": 54,
+        "cites": [],
+        "rel": "partial"
+      },
+      {
+        "id": "family_letter_push",
+        "parent": "family_letter_defend",
+        "by": "rooftopreceipt",
+        "t": "2026-02-11T20:46",
+        "body": "Then say a student died and give the pickup arrangements. Why choose the word accident at all?",
+        "fr": {
+          "body": "Alors qu'ils annoncent la mort d'un élève et donnent les modalités de sortie. Pourquoi employer le mot accident ?"
+        },
+        "score": 132,
+        "cites": [],
+        "rel": "partial"
+      },
+      {
+        "id": "family_letter_push2",
+        "parent": "family_letter_push",
+        "by": "platformsoft",
+        "t": "2026-02-11T21:03",
+        "body": "Fair criticism. But careless wording and deliberately misleading parents are two different accusations. We only have enough to make the first one.",
+        "fr": {
+          "body": "La critique est légitime. Mais mal choisir ses mots et induire volontairement les parents en erreur, c'est deux accusations différentes. On a de quoi faire la première, pas la deuxième."
+        },
+        "score": 107,
+        "cites": [],
+        "rel": "partial"
       }
     ]
   },
@@ -1075,6 +1430,32 @@
           "web:w_courier_corrections"
         ],
         "rel": "accurate"
+      },
+      {
+        "id": "photo_privacy",
+        "parent": "photo_scope",
+        "by": "receiptfolder",
+        "t": "2026-02-12T13:07",
+        "body": "I wish they had explained the replacement more clearly. Quietly changing a photo is exactly how you end up with two versions floating around.",
+        "fr": {
+          "body": "J'aurais aimé qu'ils expliquent plus clairement le remplacement. Changer une photo discrètement, c'est exactement comme ça qu'on se retrouve avec deux versions qui circulent."
+        },
+        "score": 43,
+        "cites": [],
+        "rel": "partial"
+      },
+      {
+        "id": "photo_privacy_r",
+        "parent": "photo_privacy",
+        "by": "paperclock",
+        "t": "2026-02-12T13:20",
+        "body": "That's what the correction page is for. They explained why without putting the two students back in the spotlight.",
+        "fr": {
+          "body": "C'est à ça que sert la page des rectificatifs. Ils ont expliqué pourquoi sans remettre les deux élèves sous les projecteurs."
+        },
+        "score": 89,
+        "cites": [],
+        "rel": "partial"
       }
     ],
     "pinned": true
@@ -1163,6 +1544,45 @@
         "cites": [],
         "rel": "accurate",
         "parent": "facilities_keys"
+      },
+      {
+        "id": "facilities_keys_back",
+        "parent": "facilities_assume",
+        "by": "receiptfolder",
+        "t": "2026-02-13T11:19",
+        "body": "Fine, we don't know if it was locked. But a ban is meaningless if no one checks whether students can get in. That's worth questioning regardless.",
+        "fr": {
+          "body": "D'accord, on sait pas si c'était verrouillé. Mais une interdiction sert à rien si personne vérifie que les élèves peuvent entrer. Ça mérite des questions dans tous les cas."
+        },
+        "score": 102,
+        "cites": [],
+        "rel": "partial"
+      },
+      {
+        "id": "facilities_keys_back2",
+        "parent": "facilities_keys_back",
+        "by": "sourceorblank",
+        "t": "2026-02-13T11:31",
+        "body": "Yes. That's a safety question. Your first comment was a suspect list. Please don't mix them up.",
+        "fr": {
+          "body": "Oui. C'est une question de sécurité. Ton premier commentaire, c'était une liste de suspects. Évite de mélanger les deux."
+        },
+        "score": 176,
+        "cites": [],
+        "rel": "partial"
+      },
+      {
+        "id": "facilities_keys_back3",
+        "parent": "facilities_keys_back2",
+        "by": "receiptfolder",
+        "t": "2026-02-13T11:48",
+        "body": "You're right about the list. Leaving the comment up, but I don't want people treating staff as suspects because of something I guessed.",
+        "fr": {
+          "body": "T'as raison pour la liste. Je laisse mon commentaire, mais je veux pas que les gens prennent le personnel pour des suspects à cause d'une supposition de ma part."
+        },
+        "score": 83,
+        "cites": [],
+        "rel": "partial"
       }
     ]
   },
@@ -1256,6 +1676,32 @@
           "web:w_courier_budget"
         ],
         "rel": "accurate"
+      },
+      {
+        "id": "weekend_speculation",
+        "parent": "weekend_politics_source",
+        "by": "rooftopreceipt",
+        "t": "2026-02-15T12:45",
+        "body": "You keep asking for a link. Isn't the whole point of discussing an open case that we don't have all the links yet?",
+        "fr": {
+          "body": "Tu demandes toujours un lien. Le principe de discuter d'une affaire en cours, c'est pas justement qu'on a pas encore tous les éléments ?"
+        },
+        "score": 56,
+        "cites": [],
+        "rel": "partial"
+      },
+      {
+        "id": "weekend_speculation_r",
+        "parent": "weekend_speculation",
+        "by": "sourceorblank",
+        "t": "2026-02-15T13:02",
+        "body": "Sure. A theory should start with a question, though. It shouldn't end with a stranger being accused because the calendar lines up.",
+        "fr": {
+          "body": "Si. Mais une hypothèse devrait commencer par une question. Pas se terminer par l'accusation d'un inconnu parce que deux dates coïncident."
+        },
+        "score": 121,
+        "cites": [],
+        "rel": "partial"
       }
     ],
     "pinned": true
@@ -1746,7 +2192,8 @@
           "web:w_bamboo"
         ],
         "rel": "accurate",
-        "parent": "bamboo_kind"
+        "parent": "bamboo_kind",
+        "req": "view:w_bamboo"
       },
       {
         "id": "bamboo_0861_dismiss",
@@ -1759,7 +2206,8 @@
         "score": 22,
         "cites": [],
         "rel": "partial",
-        "parent": "bamboo_0861"
+        "parent": "bamboo_0861",
+        "req": "view:w_bamboo"
       },
       {
         "id": "bamboo_0602",
@@ -1773,7 +2221,8 @@
         "cites": [
           "web:w_bamboo"
         ],
-        "rel": "accurate"
+        "rel": "accurate",
+        "req": "view:w_bamboo"
       },
       {
         "id": "bamboo_bamboo",
@@ -1840,6 +2289,88 @@
         "rel": "partial",
         "parent": "bamboo_reread",
         "req": "epi1|epiA1"
+      },
+      {
+        "id": "bamboo_relief_push",
+        "parent": "bamboo_not_confession",
+        "by": "receiptfolder",
+        "t": "2026-02-12T08:53",
+        "body": "I didn't call it a confession. Two posts right after each other make me wonder if someone was scared of being recognised.",
+        "fr": {
+          "body": "J'ai pas dit que c'était des aveux. Deux posts qui se suivent comme ça, ça me fait me demander si quelqu'un avait peur d'être reconnu."
+        },
+        "score": 73,
+        "cites": [],
+        "rel": "partial"
+      },
+      {
+        "id": "bamboo_relief_push2",
+        "parent": "bamboo_relief_push",
+        "by": "sourceorblank",
+        "t": "2026-02-12T09:05",
+        "body": "Or scared of the screenshot ending up in a newspaper. The post never says what the writer is relieved about.",
+        "fr": {
+          "body": "Ou peur que la capture finisse dans un journal. Le post ne dit jamais ce qui soulage la personne qui l'a écrit."
+        },
+        "score": 142,
+        "cites": [],
+        "rel": "partial"
+      },
+      {
+        "id": "bamboo_relief_push3",
+        "parent": "bamboo_relief_push2",
+        "by": "receiptfolder",
+        "t": "2026-02-12T09:17",
+        "body": "Okay, that's a fair reading. I still don't buy the idea that the posts tell us absolutely nothing about how students feel.",
+        "fr": {
+          "body": "Ok, c'est une interprétation qui se tient. Je crois toujours pas que ces posts nous disent absolument rien sur ce que ressentent les élèves."
+        },
+        "score": 64,
+        "cites": [],
+        "rel": "partial"
+      },
+      {
+        "id": "bamboo_relief_push4",
+        "parent": "bamboo_relief_push3",
+        "by": "greywindowbus",
+        "t": "2026-02-12T09:38",
+        "body": "They can tell us something about the atmosphere at school without telling us what happened to Jimin. I think that's the difference.",
+        "fr": {
+          "body": "Ils peuvent nous dire quelque chose de l'ambiance à l'école sans nous dire ce qui est arrivé à Jimin. Je crois que c'est ça la différence."
+        },
+        "score": 133,
+        "cites": [],
+        "rel": "partial"
+      },
+      {
+        "id": "bamboo_archive_push",
+        "parent": "bamboo_0861_dismiss",
+        "by": "tinysidetab",
+        "t": "2026-02-12T09:43",
+        "body": "Maybe unrelated. I'd still want to know whether the school actually addressed those complaints. Old posts don't become meaningless just because they're old.",
+        "fr": {
+          "body": "Peut-être que ça n'a rien à voir. J'aimerais quand même savoir si l'école a pris ces plaintes au sérieux. Un vieux post perd pas tout son sens juste parce qu'il est vieux."
+        },
+        "score": 48,
+        "cites": [
+          "web:w_bamboo"
+        ],
+        "rel": "partial",
+        "req": "view:w_bamboo"
+      },
+      {
+        "id": "bamboo_archive_push2",
+        "parent": "bamboo_archive_push",
+        "by": "latecommuter",
+        "t": "2026-02-12T10:01",
+        "body": "i meant unrelated to this death, not that i don't care. we don't even know who that post is talking about",
+        "fr": {
+          "body": "je voulais dire sans rapport avec cette mort, pas que je m'en fous. on sait même pas de qui parle le post"
+        },
+        "score": 75,
+        "cites": [],
+        "rel": "partial",
+        "req": "view:w_bamboo"
       }
     ]
   },
@@ -1997,6 +2528,45 @@
         ],
         "rel": "accurate",
         "req": "ending:alt"
+      },
+      {
+        "id": "politics_money_push",
+        "parent": "politics_motive",
+        "by": "platformsoft",
+        "t": "2026-02-13T23:19",
+        "body": "Who benefits from hurting the mayor's child? And how does that benefit connect to a budget vote? Those are two separate questions you've skipped.",
+        "fr": {
+          "body": "Qui aurait intérêt à s'en prendre au fils du maire ? Et quel serait le lien avec un vote sur le budget ? T'as sauté deux questions différentes."
+        },
+        "score": 116,
+        "cites": [],
+        "rel": "partial"
+      },
+      {
+        "id": "politics_money_push2",
+        "parent": "politics_money_push",
+        "by": "receiptfolder",
+        "t": "2026-02-13T23:35",
+        "body": "I can't establish a link. I'm saying public pressure on his father is part of the context. Why is it off limits to look at it?",
+        "fr": {
+          "body": "Je peux pas établir de lien. Je dis que la pression publique sur son père fait partie du contexte. Pourquoi on aurait pas le droit de s'y intéresser ?"
+        },
+        "score": 47,
+        "cites": [],
+        "rel": "partial"
+      },
+      {
+        "id": "politics_money_push3",
+        "parent": "politics_money_push2",
+        "by": "paperclock",
+        "t": "2026-02-13T23:49",
+        "body": "It's not off limits. Just put it under context until you find something that actually links the two. That's why my timeline has separate columns.",
+        "fr": {
+          "body": "C'est pas interdit. Mets-le juste dans le contexte tant que t'as rien qui relie vraiment les deux. C'est pour ça que j'ai des colonnes séparées dans ma chronologie."
+        },
+        "score": 139,
+        "cites": [],
+        "rel": "partial"
       }
     ]
   },
@@ -2004,7 +2574,10 @@
     "id": "rp_2025_student",
     "by": "tinysidetab",
     "t": "2026-02-12T23:05",
-    "req": "search:sehyun|search:kim sehyun|search:hanseong 2025|search:scholarship student death|search:hanseong fall|search:student died 2025|search:2025 hanseong",
+    "req": [
+      "search:sehyun|search:kim sehyun|search:hanseong 2025|search:scholarship student death|search:hanseong fall|search:student died 2025|search:2025 hanseong",
+      "view:w_courier_2025"
+    ],
     "title": "A scholarship student died at Hanseong in February 2025",
     "body": "Found this searching the school’s name. Courier brief, 17 Feb 2025: a 17-year-old scholarship student, Kim Sehyun, died after “a fall from a building” at Hanseong. Police said no suspicious circumstances.\n\nSame school. Same month. One year apart. I don’t know what it means. I just think it should be in here.",
     "fr": {
@@ -2097,6 +2670,47 @@
         "score": 611,
         "cites": [],
         "rel": "irrelevant"
+      },
+      {
+        "id": "y2025_pattern_push",
+        "parent": "y2025_pattern",
+        "by": "stationexitfive",
+        "t": "2026-02-12T23:44",
+        "body": "Two deaths at one school are alarming. That doesn't establish that they happened for the same reason. Please stop posting the two headlines as if they were proof of one story.",
+        "fr": {
+          "body": "Deux morts dans le même lycée, c'est inquiétant. Ça ne prouve pas qu'ils sont morts pour la même raison. Arrêtez de poster les deux titres comme si ça prouvait qu'il s'agit d'une seule affaire."
+        },
+        "score": 105,
+        "cites": [
+          "web:w_courier_2025"
+        ],
+        "rel": "partial"
+      },
+      {
+        "id": "y2025_pattern_push2",
+        "parent": "y2025_pattern_push",
+        "by": "latecommuter",
+        "t": "2026-02-12T23:57",
+        "body": "yeah but if you were a parent and saw that old article wouldn't you want to know what the school actually changed since then",
+        "fr": {
+          "body": "ouais mais si t'étais parent et que tu tombais sur cet article tu voudrais pas savoir ce que l'école a vraiment changé depuis ?"
+        },
+        "score": 87,
+        "cites": [],
+        "rel": "partial"
+      },
+      {
+        "id": "y2025_pattern_push3",
+        "parent": "y2025_pattern_push2",
+        "by": "stationexitfive",
+        "t": "2026-02-13T00:09",
+        "body": "Absolutely. Ask that question. It's much stronger than saying there was a connection between the deaths when we can't show one.",
+        "fr": {
+          "body": "Bien sûr. Pose cette question. Elle est bien plus pertinente que d'affirmer que les deux morts sont liées alors qu'on peut pas le démontrer."
+        },
+        "score": 101,
+        "cites": [],
+        "rel": "partial"
       }
     ]
   }
