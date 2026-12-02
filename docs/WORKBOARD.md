@@ -15,7 +15,7 @@ Order of work, from the author's priorities: story faithfulness → chronology �
 
 | Issue | Owner | Branch | Files touched |
 |---|---|---|---|
-| #15 Independent whole-game audit | Codex | `codex/qa-audit` | `docs/QA-AUDIT.md`, first-time and canon-aware review, independent browser/Writer regressions |
+| #15 Independent whole-game audit | Codex | `codex/qa-audit` | `docs/QA-AUDIT.md`, `docs/QA-COMPREHENSION.md`, independent browser and Writer regressions |
 | #8 iPhone interface and usability | Codex | `codex/…` | Phone shell and browser QA. Coordinate shared app changes with ChatGPT |
 | #12 / #13 Mobile app presentation | Codex | `codex/mobile-apps` | Original mobile layouts, private inline editing, visual and save regressions. Coordinate #50/#51 source changes with Claude |
 | #38 Passcode attempt confirmation | Codex | `codex/passcode-attempts` | Passcode input in `src/os.js` and browser regression |
