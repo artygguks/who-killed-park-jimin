@@ -4,7 +4,7 @@
   const ui=NS.ui,h=NS.h,esc=NS.esc;
   const text=(en,fr)=>NS.language()==='fr'?fr:en;
   const field=(record,k)=>NS.language()==='fr'?(record.fr?.[k]??NS.tr(record[k]||'')):(record[k]||'');
-  const appOn=id=>!!(NS.dev(id).apps||[]).includes('spotify');
+  const appOn=id=>typeof id==='string'&&!!(NS.dev(id).apps||[]).includes('spotify');
   function deviceOK(id){return appOn(id)&&(NS.preview.all||(NS.devAuthorized(id)&&(NS.D(id).unlocked||NS.has('in:'+id))));}
   function timeOK(t,id){return !t||NS.preview.all||t<=NS.devNow(id);}
   function visible(record,id){return !!record&&record.device===id&&deviceOK(id)&&NS.visible(record,id)&&timeOK(record.t,id);}
@@ -15,7 +15,7 @@
   function resolveEntry(l,entry){if(!entry||!visible(l,l.device)||!NS.visible(entry,l.device)||!timeOK(entry.t,l.device))return null;
     const p=NS.rec('playlists',entry.playlist),t=p?.tracks?.find(t=>t.id===entry.track);
     return p&&trackVisible(p,t,l.device)?{p,t,entry}:null;}
-  const collect=(l,k)=>(l?.[k]||[]).map(e=>resolveEntry(l,e)).filter(Boolean);
+  const collect=(l,k)=>(l?.[k]||[]).map(e=>resolveEntry(l,e)).filter(Boolean).sort((a,b)=>b.entry.t.localeCompare(a.entry.t));
   function label(p){return field(p,'title');}
   function name(t){return '<span data-verbatim>'+esc(t)+'</span>';}
   function cover(p,size){const url=NS.safeUrl(p.cover),color=/^#[0-9a-f]{6}$/i.test(p.color||'')?p.color:'#444';
@@ -25,7 +25,7 @@
   function playlistRow(p){return '<button class="sp-row" data-a="spPlaylist" data-id="'+esc(p.id)+'"'+h.lp(key(p))+'>'+cover(p,'small')+'<span><b data-verbatim>'+esc(label(p))+'</b><small>'+esc(text('Playlist','Playlist'))+' · '+esc(NS.char(NS.dev(p.device).owner).name)+'</small></span><span class="sp-more">›</span></button>';}
   function trackRow(p,t,k,stamp,focus){return '<button class="sp-row sp-track'+(focus?' sp-focus':'')+'" data-a="spTrack" data-id="'+esc(p.id)+'" data-track="'+esc(t.id)+'"'+h.lp(k||key(p,t))+'>'+trackArt(t)+'<span><b data-verbatim>'+esc(t.title)+'</b><small data-verbatim>'+esc(t.artist)+' · '+esc(t.album)+'</small>'+(stamp?'<small>'+esc(stamp)+'</small>':'')+'</span><span class="sp-more">›</span></button>';}
   function nav(tab){return '<div class="sp-tabs">'+[['home','⌂',text('Home','Accueil')],['search','⌕',text('Search','Rechercher')],['library','▤',text('Your Library','Bibliothèque')]].map(([id,ico,title])=>'<button data-a="spTab" data-tab="'+id+'" '+(tab===id?'aria-current="page"':'')+'><span aria-hidden="true">'+ico+'</span>'+esc(title)+'</button>').join('')+'</div>';}
-  function page(title,body,tab,back){return '<div class="view sp-view">'+h.nav({back:back||'',title:'Spotify'})+'<div class="scroll sp-scroll"><h1 data-verbatim>'+esc(title)+'</h1>'+body+'</div>'+nav(tab||'library')+'</div>';}
+  function page(title,body,tab,back){const options={title:'Spotify',always:true};if(back)options.back='';return '<div class="view sp-view">'+h.nav(options)+'<div class="scroll sp-scroll"><h1 data-verbatim>'+esc(title)+'</h1>'+body+'</div>'+nav(tab||'library')+'</div>';}
   const empty=()=>h.empty(text('Not available on this device','Indisponible sur cet appareil'));
   function heading(en,fr){return '<h2 data-verbatim>'+esc(text(en,fr))+'</h2>';}
   function link(label,action){return '<button class="sp-link" data-a="'+action+'"><b data-verbatim>'+esc(label)+'</b><span>›</span></button>';}
@@ -37,8 +37,8 @@
       if(r.v==='playlist'||r.v==='track'){
         const p=NS.rec('playlists',r.id);if(!visible(p,id))return page('Spotify',empty(),'library','Back');
         if(r.v==='track'){
-          const t=p.tracks.find(t=>t.id===r.track);if(!trackVisible(p,t,id))return page('Spotify',empty(),'library','Back');
-          return page(t.title,'<div class="sp-hero">'+trackArt(t)+'<div><b data-verbatim>'+esc(t.artist)+'</b><p data-verbatim>'+esc(t.album)+' · '+esc(t.year)+'</p><p>'+esc(text('Added','Ajouté le'))+' '+esc(NS.fullDate(t.added))+'</p></div></div><div class="sp-actions">'+
+          const t=(p.tracks||[]).find(t=>t.id===r.track);if(!trackVisible(p,t,id))return page('Spotify',empty(),'library','Back');
+          return page(t.title,'<div class="sp-hero"'+h.lp(key(p,t))+'>'+trackArt(t)+'<div><b data-verbatim>'+esc(t.artist)+'</b><p data-verbatim>'+esc(t.album)+' · '+esc(t.year)+'</p><p>'+esc(text('Added','Ajouté le'))+' '+esc(NS.fullDate(t.added))+'</p></div></div><div class="sp-actions">'+
             '<button data-a="spArtist" data-id="'+esc(t.artist)+'">'+esc(text('View artist','Voir l’artiste'))+'</button><button data-a="spAlbum" data-id="'+esc(t.album)+'">'+esc(text('View album','Voir l’album'))+'</button></div><p class="sp-note" data-verbatim>'+esc(text('Read-only library · playback is unavailable','Bibliothèque en lecture seule · lecture audio indisponible'))+'</p>'+link(text(NS.isSaved(key(p,t))?'Remove from Evidence':'Save to Evidence',NS.isSaved(key(p,t))?'Retirer des preuves':'Ajouter aux preuves'),'spSaveTrack'),'library','Back');
         }
         const collab=(p.collaborators||[]).map(k=>NS.char(k).name).join(', ');
@@ -50,12 +50,12 @@
         return page(kind==='liked'?text('Liked Songs','Titres likés'):text('Recently played','Écoutés récemment'),entries.map(({p,t,entry})=>trackRow(p,t,'listening:'+l.id+':'+entry.id,NS.fullDate(entry.t)+' · '+NS.hm(entry.t),r.entry===entry.id)).join('')||empty(),'library','Back');
       }
       if(tab==='search'){
-        return page(text('Search','Rechercher'),'<input class="sp-search" type="search" placeholder="'+esc(text('Songs, artists or playlists','Titres, artistes ou playlists'))+'" aria-label="'+esc(text('Search','Rechercher'))+'"><div class="sp-results">'+pls.map(playlistRow).join('')+pls.flatMap(p=>songs(p,id).map(t=>trackRow(p,t))).join('')+'</div>','search','');
+        return page(text('Search','Rechercher'),'<input class="sp-search" type="search" value="'+esc(typeof r.q==='string'?r.q:'')+'" placeholder="'+esc(text('Songs, artists or playlists','Titres, artistes ou playlists'))+'" aria-label="'+esc(text('Search','Rechercher'))+'"><div class="sp-results">'+pls.map(playlistRow).join('')+pls.flatMap(p=>songs(p,id).map(t=>trackRow(p,t))).join('')+'</div><p class="sp-no-results" hidden data-verbatim>'+esc(text('No matching results','Aucun résultat'))+'</p>','search','');
       }
       if(tab==='library')return page(text('Your Library','Bibliothèque'),link(text('Liked Songs','Titres likés'),'spLiked')+link(text('Recently played','Écoutés récemment'),'spHistory')+pls.map(playlistRow).join(''),'library','');
       return page('Spotify',heading('Your playlists','Tes playlists')+'<div class="sp-grid">'+pls.map(playlistRow).join('')+'</div>'+heading('Recently played','Écoutés récemment')+collect(l,'recent').slice(0,4).map(({p,t,entry})=>trackRow(p,t,'listening:'+l.id+':'+entry.id,NS.fullDate(entry.t)+' · '+NS.hm(entry.t))).join('')+link(text('See listening history','Voir l’historique d’écoute'),'spHistory')+heading('Liked Songs','Titres likés')+collect(l,'liked').slice(0,3).map(({p,t,entry})=>trackRow(p,t,'listening:'+l.id+':'+entry.id)).join(''),'home','');
     },
-    after(v,r){const input=v?.querySelector('.sp-search');if(input)input.oninput=()=>{const q=NS.norm(input.value);for(const row of v.querySelectorAll('.sp-results .sp-row'))row.hidden=!!q&&!NS.norm(row.textContent).includes(q);};if(r.entry){const hit=v?.querySelector('.sp-focus');if(hit)hit.scrollIntoView({block:'center'});}},
+    after(v,r){const input=v?.querySelector('.sp-search');if(input){function filter(){const q=NS.norm(input.value);let n=0;for(const row of v.querySelectorAll('.sp-results .sp-row')){row.hidden=!!q&&!NS.norm(row.textContent).includes(q);if(!row.hidden)n++;}const no=v.querySelector('.sp-no-results');if(no)no.hidden=n>0;}filter();input.oninput=()=>{r.q=input.value;filter();NS.save();};}if(r.entry){const hit=v?.querySelector('.sp-focus');if(hit)hit.scrollIntoView({block:'center'});}},
     act:{
       spTab(el){const tab=el.dataset.tab;if(!['home','search','library'].includes(tab))return;const stack=ui.navOf('spotify');stack.splice(0,stack.length,{v:'root',tab});ui.rerender();NS.save();},
       spPlaylist(el){ui.push({v:'playlist',id:el.dataset.id});},
@@ -69,10 +69,10 @@
   };
   function toggle(k){if(NS.isSaved(k))NS.unsaveItem(k);else NS.saveItem(k);ui.rerender();}
   function musicInfo(k){
-    const [table,id,sub]=String(k).split(':');
+    const parts=String(k).split(':');if(parts.length<2||parts.length>3)return null;const [table,id,sub]=parts;if(!id||(parts.length===3&&!sub))return null;
     if(table==='playlists'){
       const p=NS.rec(table,id);if(!p||!visible(p,p.device))return null;
-      const t=sub&&p.tracks.find(t=>t.id===sub);if(sub&&!trackVisible(p,t,p.device))return null;
+      const t=sub&&(p.tracks||[]).find(t=>t.id===sub);if(sub&&!trackVisible(p,t,p.device))return null;
       return {key:k,table,id,rec:p,dev:p.device,app:'spotify',t:t?t.added:p.t,title:t?t.title:label(p),text:t?t.artist+' · '+t.album:field(p,'description'),sub:t?t.album:label(p),musicRoute:{v:t?'track':'playlist',id,track:t?.id}};
     }
     if(table==='listening'){
