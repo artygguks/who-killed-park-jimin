@@ -22,3 +22,14 @@ for(const t of ['convs','notes','mails','docs','web','audio','posts','photos']){
   }
 }
 console.log('Early evidence and both report choices passed.');
+// Case clock: nothing on the live case surfaces (evidence documents, the work phone) is reachable before its own time.
+for(const ending of ['canon','alt']){
+  const result=NS.solve({path:ending}), live=NS.mainDev?NS.mainDev():'seokjin_work';
+  for(const [key,at] of Object.entries(result.seenAt||{})){
+    const [t,id]=key.split('/'), rec=NS.ST[t]&&NS.ST[t][id];
+    if(!rec||!rec.t||!['docs','mails','notes','audio','photos'].includes(t))continue;
+    if(rec.device!=='evidence'&&rec.device!==live)continue;
+    assert.ok(rec.t<=at,`${ending}: ${key} (${rec.t}) became reachable while the case clock was ${at}`);
+  }
+}
+console.log('Case clock never shows a live-case record before its time.');

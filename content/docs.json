@@ -248,7 +248,10 @@
     "folder": "Closure",
     "ref": "Metropolitan Police",
     "t": "2026-03-14T09:00",
-    "req": "ending:canon",
+    "req": [
+      "ending:canon",
+      "ev:e_epi1"
+    ],
     "kind": "Notice",
     "body": "**Case 2026-HS-0211 · Park Jimin**\n\nStatus: **closed**.\nManner of death: suicide.\nFindings: **no signs of foul play.**\n\nSigned: Det. Kim Namjoon\nCountersigned: Chief Supt. Oh Taesik",
     "id": "d_closure"
@@ -260,7 +263,10 @@
     "folder": "Closure",
     "ref": "Metropolitan Police",
     "t": "2026-03-14T11:00",
-    "req": "ending:alt",
+    "req": [
+      "ending:alt",
+      "ev:e_epiA1"
+    ],
     "kind": "Charge",
     "body": "**Accused:** Kim Seokjin, 35, detective (suspended)\n**Charge:** murder of Park Jimin, 17, on 10 February 2026\n**Related:** obstruction; concealment of a family relationship to a related case (KSH-2025-0215)\n\nArresting officer: Det. Kim Namjoon.",
     "id": "d_arrest"
