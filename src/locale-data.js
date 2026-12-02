@@ -6107,7 +6107,7 @@ Object.assign(window.NS_LOCALES.fr, {
   "The updated report-writing reference materials have been added to the internal learning portal. Previous versions remain available in the archive.\n\nTraining Office": "Les supports de référence actualisés sur la rédaction des rapports sont disponibles sur le portail interne de formation. Les anciennes versions restent consultables dans les archives.\n\nService de formation",
   "July reading list": "Sélection de lectures de juillet",
   "Our July reading selection is available in store: architecture, essays, translated fiction and new paperbacks.\n\nHappy reading,\nSeoul Books": "Notre sélection de juillet est disponible en librairie : architecture, essais, romans traduits et nouveautés en poche.\n\nBonne lecture,\nSeoul Books",
-  "Staff contact information review": "Vérification des coordonnées du personnel",
-  "Please review your emergency contact information in the personnel portal and update it if necessary. No response is required if your details are current.\n\nPersonnel Office": "Merci de vérifier vos coordonnées de contact d’urgence sur le portail du personnel et de les actualiser si nécessaire. Aucune réponse n’est requise si elles sont à jour.\n\nService du personnel"
+  "Annual health screening": "Bilan de santé annuel",
+  "Annual health screenings for staff run from 1 to 30 September. Please book a slot through the personnel portal.\n\nPersonnel Office": "Les bilans de santé annuels du personnel ont lieu du 1er au 30 septembre. Merci de réserver un créneau sur le portail du personnel.\n\nLe service du personnel"
 });
 /* fr:everyday-content end */
