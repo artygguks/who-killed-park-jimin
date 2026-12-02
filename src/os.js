@@ -664,7 +664,15 @@
     t.innerHTML = (icon || '') + esc(txt);
     t.classList.add('on'); clearTimeout(toastT); toastT = setTimeout(function () { t.classList.remove('on'); }, 1900);
   };
-  function closeLayer() { var l = els.layer; NS.player?.stopWithin(l); var closing = Array.from(l.children); $('.on', l).forEach(function (x) { x.classList.remove('on'); }); setTimeout(function () { closing.forEach(function (node) { if (node.parentNode === l) node.remove(); }); }, 260); }
+  function closeLayer() {
+    var l = els.layer;
+    NS.player?.stopWithin(l);
+    var closing = Array.from(l.children);
+    l.querySelectorAll('.on').forEach(function (x) { x.classList.remove('on'); });
+    setTimeout(function () {
+      closing.forEach(function (node) { if (node.parentNode === l) node.remove(); });
+    }, 260);
+  }
   ui.closeLayer = closeLayer;
   ui.dialog = function (o) {
     var l = els.layer;
