@@ -10,6 +10,7 @@ node test/spotify.js
 node test/audio.js
 node test/chronology.js
 node test/save-state.js
+node test/restart-dialog.js
 touch .nojekyll
 python3 prepare-player.py   # reader release in _site/, runs validate-progression.cjs and validate-pacing.cjs
 node test/reddit.js         # public sources, gates and Writer field stripping
