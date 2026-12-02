@@ -17,6 +17,7 @@ Order of work, from the author's priorities: story faithfulness → chronology �
 |---|---|---|---|
 | #8 iPhone interface and usability | Codex | `codex/…` | Phone shell and browser QA. Coordinate shared app changes with ChatGPT |
 | #38 Passcode attempt confirmation | Codex | `codex/passcode-attempts` | Passcode input in `src/os.js` and browser regression |
+| #41 Keep Pages on the current release | Codex | `codex/pages-current-main` | Public deploy eligibility in `.github/workflows/pages.yml` |
 | #4 Master chronology | Claude | `claude/chronology` | `docs/canon/TIMELINE.md`, `test/chronology.js`; `content/*` only for confirmed fixes |
 | #5 Unlock map, clue matrix, spoiler tests | Claude | `claude/progression-map` | `docs/canon/UNLOCK-MAP.md`, `docs/canon/CLUE-MATRIX.md`, `test/spoilers.js` |
 | #6 Saves, refresh, language switching, reset | ChatGPT | `chatgpt/save-lifecycle` | Save recovery and restored-route guards in #26 |
