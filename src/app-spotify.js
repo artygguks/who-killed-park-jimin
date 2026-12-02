@@ -645,7 +645,7 @@
   ui.appName = function (app) { return app === 'spotify' ? 'Spotify' : oldAppName.apply(this, arguments); };
   const oldIcon = NS.appIconSvg;
   NS.appIconSvg = function (app) {
-    if (app !== 'spotify') return oldIcon.apply(this, arguments);
+    if (app !== 'spotify' || NS.safeUrl(NS.M?.appIcons?.spotify)) return oldIcon.apply(this, arguments);
     return '<svg viewBox="0 0 60 60" class="ai-svg"><rect width="60" height="60" fill="#16292f"/>' +
       '<circle cx="30" cy="30" r="21" fill="none" stroke="#abd3bf" stroke-width="2"/>' +
       '<path d="M16 31h5l4-9 5 17 4-19 4 11h6" fill="none" stroke="#e9bd7a" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/></svg>';
