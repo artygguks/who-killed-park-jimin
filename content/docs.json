@@ -199,7 +199,10 @@
     "folder": "Records",
     "ref": "Requested by Det. Kim N.",
     "t": "2026-03-04T00:40",
-    "req": "req:r_family",
+    "req": [
+      "req:r_family",
+      "registry_out|fullext_go"
+    ],
     "kind": "Registry",
     "conf": "RESTRICTED",
     "body": "**Kim Mira** (b. 1966)\n\n| Child | Born | Father | Notes |\n|---|---|---|---|\n| **Kim Seokjin** | 8 Jan 1991 | Kim Taewoo (div. 1998) | — |\n| **Choi Sehyun** | 15 Aug 2007 | Choi Donghyun (d. 2019) | Name changed to **Kim Sehyun**, 2020 (mother’s surname) |\n\nSame mother. Different fathers. **Half-brothers.**",
