@@ -2,17 +2,15 @@
   "pl_j_practice": {
     "id": "pl_j_practice",
     "device": "jimin",
-    "title": "practice",
-    "description": "stuff for the studio",
+    "title": "library",
+    "description": "for getting through senior study",
     "fr": {
-      "title": "entraînement",
-      "description": "pour les répétitions"
+      "title": "bibli",
+      "description": "pour tenir jusqu’à la fin de l’étude"
     },
     "t": "2025-08-03T17:00",
     "color": "#7e475a",
-    "collaborators": [
-      "hoseok"
-    ],
+    "collaborators": [],
     "tracks": [
       {
         "id": "pl_j_practice_t1",
@@ -30,7 +28,7 @@
         "album": "Aquarius",
         "year": 2014,
         "added": "2025-08-03T17:02",
-        "addedBy": "hoseok"
+        "addedBy": "jimin"
       },
       {
         "id": "pl_j_practice_t3",
@@ -48,7 +46,7 @@
         "album": "After Hours",
         "year": 2020,
         "added": "2025-08-03T17:07",
-        "addedBy": "hoseok"
+        "addedBy": "jimin"
       },
       {
         "id": "pl_j_practice_t5",
@@ -66,7 +64,7 @@
         "album": "PCD",
         "year": 2005,
         "added": "2025-08-03T17:14",
-        "addedBy": "hoseok"
+        "addedBy": "jimin"
       },
       {
         "id": "pl_j_practice_t7",
@@ -93,7 +91,7 @@
         "album": "Future Nostalgia",
         "year": 2020,
         "added": "2025-10-19T13:22",
-        "addedBy": "hoseok"
+        "addedBy": "jimin"
       },
       {
         "id": "pl_j_practice_t10",
@@ -120,7 +118,7 @@
         "album": "Dangerously in Love",
         "year": 2003,
         "added": "2026-01-19T17:56",
-        "addedBy": "hoseok"
+        "addedBy": "jimin"
       }
     ]
   },

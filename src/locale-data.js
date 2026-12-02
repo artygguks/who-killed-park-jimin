@@ -6254,3 +6254,7 @@ Object.assign(window.NS_LOCALES.fr, {
   "[x] scene photos → file\n[x] autopsy prelim\n[x] Kang — records\n[x] interviews: Kim T., Jeon J. (Wed) · Min Y., Lee J., Kim M., Jung H. (Fri)\n[x] phone: lab copy (locked, 6 digits)\n[ ] statement for Chief by Fri\n[ ] 2025 file? — leave it": "[x] photos de la scène → dossier\n[x] conclusions préliminaires de l’autopsie\n[x] Kang — dossiers\n[x] auditions : Kim T., Jeon J. (mer.) · Min Y., Lee J., Kim M., Jung H. (ven.)\n[x] téléphone : copie du labo (verrouillé, 6 chiffres)\n[ ] déclaration pour le chef d’ici vendredi\n[ ] dossier 2025 ? — laisser",
   "The families have agreed to a limited phone extraction. Both devices are in Evidence.": "Les familles ont donné leur accord pour une extraction limitée. Les deux téléphones sont dans Preuves."
 });
+
+Object.assign(window.NS_LOCALES.fr, {
+  "Partial backup · Messages, Photos, Notes, Calendar, Safari history, Voice Memos and saved Spotify playlist": "Sauvegarde partielle · Messages, Photos, Notes, Calendrier, historique Safari, Dictaphone et playlist Spotify enregistrée"
+});

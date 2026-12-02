@@ -329,7 +329,7 @@ input[type=range].sl::-webkit-slider-thumb{-webkit-appearance:none;width:26px;he
 .dlg .db .bts{display:flex;gap:10px}
 .dlg .db .bts button{flex:1;height:46px;border-radius:23px;background:var(--fill2);font-size:17px;font-weight:500}
 .dlg .db .bts button.pri{background:var(--blue);color:#fff;font-weight:600}
-.toast{pointer-events:none;position:absolute;top:62px;left:50%;transform:translate(-50%,-20px);z-index:130;padding:10px 16px;border-radius:22px;font-size:14px;font-weight:600;opacity:0;transition:all .3s;white-space:nowrap;display:flex;gap:8px;align-items:center;color:var(--label)}
+.toast{pointer-events:none;position:absolute;top:62px;left:50%;transform:translate(-50%,-20px);z-index:130;padding:10px 16px;border-radius:22px;font-size:14px;font-weight:600;opacity:0;transition:all .3s;box-sizing:border-box;width:max-content;max-width:calc(100% - 32px);white-space:normal;overflow-wrap:anywhere;line-height:1.35;text-align:center;display:flex;justify-content:center;gap:8px;align-items:center;color:var(--label)}
 .toast.on{opacity:1;transform:translate(-50%,0)}
 
 /* banners */
