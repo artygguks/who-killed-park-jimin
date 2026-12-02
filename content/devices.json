@@ -34,7 +34,8 @@
       "voicememos",
       "glimpse",
       "chirp",
-      "settings"
+      "settings",
+      "spotify"
     ],
     "home": [
       [
@@ -55,7 +56,8 @@
         "glimpse",
         "chirp",
         "voicememos",
-        "settings"
+        "settings",
+        "spotify"
       ]
     ],
     "dock": [
@@ -301,7 +303,8 @@
       "glimpse",
       "settings",
       "chirp",
-      "calendar"
+      "calendar",
+      "spotify"
     ],
     "home": [
       [
@@ -318,7 +321,8 @@
         "glimpse",
         "settings",
         "chirp",
-        "calendar"
+        "calendar",
+        "spotify"
       ]
     ],
     "dock": [
@@ -405,7 +409,8 @@
       "voicememos",
       "glimpse",
       "settings",
-      "safari"
+      "safari",
+      "spotify"
     ],
     "home": [
       [
@@ -422,7 +427,8 @@
         "voicememos",
         "glimpse",
         "settings",
-        "safari"
+        "safari",
+        "spotify"
       ]
     ],
     "dock": [
