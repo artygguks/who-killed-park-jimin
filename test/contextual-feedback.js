@@ -1,0 +1,33 @@
+/* Exercise the exact reader feedback handler without relying on a browser. */
+'use strict';
+const fs=require('node:fs'),vm=require('node:vm'),path=require('node:path'),assert=require('node:assert/strict');
+const s=fs.readFileSync(path.join(__dirname,'../src/apps.js'),'utf8');
+const start=s.indexOf('  function blockedFeedback(kind)'),end=s.indexOf('  function devHas',start);
+const r0=s.indexOf('      ro: function (el) {'),r1=s.indexOf('      choose: function',r0);
+assert.ok(start>=0&&end>start&&r0>=0&&r1>r0);
+let lang='en',toast='',route={v:'root'},opts=[],composing=false;
+const NS={S:{active:'seokjin_work'},mainDev:()=> 'seokjin_work',language:()=>lang,rec:()=>({live:'namjoon'}),dialoguesFor:()=>opts,okReal:()=>true,composingFor:()=>composing};
+const ctx={NS,ui:{toast:s=>toast=s,route:()=>route}};vm.createContext(ctx);
+vm.runInContext(s.slice(start,end)+'\nthis.handler=({'+s.slice(r0,r1)+'}).ro;',ctx);
+function check(kind,expected){ctx.handler({dataset:{block:kind}});assert.equal(toast,expected);}
+check('edit','You can’t edit these messages.');
+check('compose','You can’t start a new conversation right now. Keep investigating.');
+check('reply','You can’t message this person right now. Keep investigating.');
+route={v:'conv',id:'c_sjw_nj'};opts=[{opts:[{}]}];check('reply','Choose one of the replies above.');
+composing=true;check('reply','Wait for the current exchange to finish.');composing=false;
+check('call','You can’t make a call right now. Keep investigating.');
+NS.S.active='jimin';check('reply','You can’t send messages from a recovered phone.');
+check('compose','You can’t start a conversation from a recovered phone.');
+check('edit','You can’t edit these messages.');
+check('draft','You can read this recovered draft, but you can’t edit or send it.');
+lang='fr';check('edit','Tu ne peux pas modifier ces messages.');
+check('reply','Tu ne peux pas envoyer de messages depuis un téléphone récupéré.');
+assert.ok(s.includes('data-block="edit">Edit</button>'));
+assert.ok(s.includes('data-block="compose"'));
+assert.ok(s.includes('data-block="reply"'));
+const story=JSON.parse(fs.readFileSync(path.join(__dirname,'story.plain.json'),'utf8'));
+assert.equal(story.characters.seokjin.age,'33');
+assert.ok(story.mails.ml_sjw_hr.body.includes('4 December 1992'));
+assert.ok(story.docs.d_registry.body.includes('4 Dec 1992'));
+assert.ok(!/8 (?:Jan(?:uary)?|janvier) 1991|Kim Seokjin, 35/.test(JSON.stringify(story)));
+console.log('Contextual reader controls and Seokjin birth-date consistency passed.');
