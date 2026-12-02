@@ -39,11 +39,12 @@ replace("  function profAvRaw(pid, size) {", """  function profAv(pid,size) {
   function profAvRaw(pid, size) {""")
 # Remove injected stylesheet from the reader export.
 replace("head.querySelector('#local-author-mode')?.remove();",
-        "head.querySelector('#local-author-mode')?.remove();head.querySelector('#writer-inline-style')?.remove();")
+        "head.querySelector('#local-author-mode')?.remove();head.querySelector('#writer-inline-style')?.remove();head.querySelector('#writer-github')?.remove();")
 # Keep the editor script inline for portable/offline use; its marker is already
 # excluded by the existing exportReader filter.
 assert "NS_LOCAL_STUDIO = true" in js
-replace("</body>", '<script id="writer-inline">' + js + '</script>\n</body>')
+gh = (root / "writer-github.js").read_text(encoding="utf-8")
+replace("</body>", '<script id="writer-inline">' + js + '</script>\n<script id="writer-github">' + gh + '</script>\n</body>')
 
 out = root / "writer-preview"
 out.mkdir(exist_ok=True)

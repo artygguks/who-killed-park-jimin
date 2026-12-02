@@ -469,6 +469,7 @@
         '<p>Everything you change shows in the phone on the right straight away and is kept in this browser.</p>'+
         '<button class="st-btn pri" data-s="readerExport">Export the game for players</button>'+
         '<p>You get one file, <code>no-signs-of-foul-play.html</code>, with every picture, recording and video inside. Rename it <code>index.html</code> and upload it to your site in place of the old one. Players never see these tools.</p></div>'+
+      (NS.github ? NS.github.card() : '') +
       '<div class="st-card"><h3>Draft backup</h3><p>Your working copy is stored in this browser. Export your changes to move them to another computer.</p><button class="st-btn" data-s="exportChanges">Export my changes</button> <button class="st-btn" data-s="import">Import JSON…</button></div></div>';
     if (s === 'overview') {
       var db = !!NS.cap.db, assets = !!NS.cap.assets;
