@@ -55,7 +55,7 @@ let n=0;const ok=m=>{n++;console.log('ok - '+m);};
   for(const id of pages){
     const w=rec('web',id);
     fresh();assert.ok(!visible(id),id+' visible before any search');
-    for(const kw of w.kw){
+    for(const kw of String(w.req).split('|').filter(c=>c.startsWith('search:')).map(c=>c.slice(7))){
       fresh();N.searched(kw);assert.ok(visible(id),id+' should open from the search "'+kw+'" at the start');
     }
   }
