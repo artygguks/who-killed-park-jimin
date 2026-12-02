@@ -60,11 +60,40 @@
     }
     return Promise.resolve(value);
   }
-  /* The version this Writer last saw for a record: what it already published or pulled, else what it was built with. */
-  function seen(k) {
-    var pub = loadPub(); if (k in pub) return live(pub[k]);
+  function builtRecord(k) {
     var p = split(k); return NS.BASE && NS.BASE[p[0]] ? NS.BASE[p[0]][p[1]] : undefined;
   }
+  /* Current repository view and the version behind an unpublished draft are
+     separate. Pull updates only the view, even when it brings a conflicting edit. */
+  function seen(k) {
+    var pub = loadPub();
+    return Object.prototype.hasOwnProperty.call(pub, k) ? live(pub[k]) : builtRecord(k);
+  }
+  var draftBases = {};
+  var UNKNOWN_BASE = 'unknown legacy draft base';
+  function rememberDraftBases(drafts, baseline) {
+    Object.keys(draftBases).forEach(function (k) {
+      if (!Object.prototype.hasOwnProperty.call(drafts, k)) delete draftBases[k];
+    });
+    Object.keys(drafts).forEach(function (k) {
+      if (!Object.prototype.hasOwnProperty.call(draftBases, k)) draftBases[k] = NS.clone(baseline(k)) ?? null;
+    });
+  }
+  var loadDrafts = NS.author.load, storeDrafts = NS.author.store;
+  NS.author.load = async function () {
+    var stored = await loadDrafts();
+    var versioned = stored && stored.writerDraftFormat === 1;
+    var drafts = (versioned ? stored.records : stored) || {};
+    draftBases = versioned ? stored.bases || {} : {};
+    /* Preserve older drafts but do not assume which release created them.
+       They can publish once the author reapplies them to the latest record. */
+    rememberDraftBases(drafts, function () { return UNKNOWN_BASE; });
+    return drafts;
+  };
+  NS.author.store = function (drafts) {
+    rememberDraftBases(drafts, seen);
+    return storeDrafts({ writerDraftFormat: 1, records: drafts, bases: draftBases });
+  };
   function refresh() {
     NS.mergeStory();
     try { if (NS.ui && NS.S) { if (NS.D().app) NS.ui.rerender(); else NS.ui.renderAll(); } } catch (e) { console.error(e); }
@@ -82,8 +111,8 @@
   }
   function readJson(entry) { return api('/git/blobs/' + entry.sha).then(function (b) { return JSON.parse(decode64(b.content)); }); }
 
-  function publishOnce() {
-    var c = conf(), keys = Object.keys(NS.DRAFT);
+  function publishOnce(drafts, bases) {
+    var c = conf(), keys = Object.keys(drafts);
     var byTable = {}; keys.forEach(function (k) { var t = split(k)[0]; (byTable[t] = byTable[t] || []).push(k); });
     return headTree().then(function (h) {
       var entries = [], done = [], conflicts = [], images = {}, published = {};
@@ -95,9 +124,12 @@
             var changed = false;
             return byTable[t].reduce(function (inner, k) {
               return inner.then(function () {
-                var id = split(k)[1], draft = NS.DRAFT[k], remote = obj[id];
-                /* Someone else changed this record on GitHub since this Writer last saw it: keep the draft, change nothing. */
-                if (!same(remote, seen(k)) && !same(remote, live(draft))) { conflicts.push(k + ' — changed on GitHub since this Writer was built'); return; }
+                var id = split(k)[1], draft = drafts[k], remote = obj[id];
+                /* Keep a stale draft when the repository record changed after its base. */
+                if (!same(remote, bases[k] ?? undefined) && !same(remote, live(draft))) {
+                  conflicts.push(k + (bases[k] === UNKNOWN_BASE ? ' — original draft base is unknown' : ' — changed on GitHub since this draft’s base'));
+                  return;
+                }
                 if (draft.__deleted) { delete obj[id]; published[k] = { __deleted: true }; changed = true; done.push(k); return; }
                 return externalize(NS.clone(draft), images).then(function (rec) { rec.id = id; obj[id] = rec; published[k] = rec; changed = true; done.push(k); });
               });
@@ -119,7 +151,10 @@
           /* Fast-forward only: if the branch moved meanwhile GitHub refuses, and nothing is overwritten. */
           return api('/git/refs/heads/' + encodeURIComponent(c.branch), { method: 'PATCH', body: { sha: commit.sha, force: false } }).then(function () {
             var pub = loadPub();
-            done.forEach(function (k) { pub[k] = published[k]; NS.PUB[k] = published[k]; delete NS.DRAFT[k]; });
+            done.forEach(function (k) {
+              pub[k] = published[k]; NS.PUB[k] = published[k];
+              if (same(NS.DRAFT[k], drafts[k])) delete NS.DRAFT[k];
+            });
             savePub(pub);
             return Promise.resolve(NS.author.store(NS.DRAFT)).then(function () { refresh(); return { done: done, conflicts: conflicts, commit: commit.sha }; });
           });
@@ -130,8 +165,10 @@
   function publish() {
     if (!conf().token) return Promise.reject(new Error('Add your GitHub token first.'));
     if (!Object.keys(NS.DRAFT).length) return Promise.reject(new Error('There are no drafts to publish.'));
-    return publishOnce().catch(function (e) {
-      if (e.status === 422) return publishOnce(); // the branch moved while publishing: start again from the new version
+    rememberDraftBases(NS.DRAFT, seen);
+    var drafts = NS.clone(NS.DRAFT), bases = NS.clone(draftBases);
+    return publishOnce(drafts, bases).catch(function (e) {
+      if (e.status === 422) return publishOnce(drafts, bases); // recheck the same draft against the branch’s new head
       throw e;
     });
   }
@@ -187,7 +224,7 @@
     status(card, act === 'publish' ? 'Publishing…' : 'Getting the latest version…');
     var job = act === 'publish' ? publish().then(function (r) {
       var text = r.done.length ? 'Published ' + r.done.length + ' change' + (r.done.length === 1 ? '' : 's') + '. The public site updates in a few minutes if every check passes.' : 'Nothing was published.';
-      if (r.conflicts.length) text += ' Kept as drafts (changed on GitHub meanwhile, use Get latest first): ' + r.conflicts.join('; ');
+      if (r.conflicts.length) text += ' Kept as drafts: ' + r.conflicts.join('; ') + '. Copy or export those edits, get the latest record, discard the conflicting draft, then reapply the edits to the latest record.';
       return text;
     }) : pull().then(function (n) { return n ? n + ' record' + (n === 1 ? '' : 's') + ' updated from GitHub.' : 'This Writer is up to date.'; });
     job.then(function (text) { redraw(card); status(document.querySelector('[data-gh-card]'), text); })
