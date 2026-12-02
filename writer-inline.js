@@ -67,19 +67,21 @@ function recordListEditor(field, records, candidates, labelFor, onChange){
       const label=document.createElement('span');
       label.textContent=labelFor(row);
       item.append(label);
-      for(const [text,offset] of [['Move up',-1],['Move down',1]]){
-        const button=document.createElement('button');
-        button.type='button';
-        button.textContent=offset<0?'↑':'↓';
-        button.setAttribute('aria-label',text+' '+label.textContent);
-        const destination=index+offset;
-        button.disabled=destination<0||destination>=rows.length;
-        button.onclick=()=>{
-          [rows[index],rows[destination]]=[rows[destination],rows[index]];
-          onChange(rows);
-          updateRows();
-        };
-        item.append(button);
+      if(field==='tracks'){
+        for(const [text,offset] of [['Move up',-1],['Move down',1]]){
+          const button=document.createElement('button');
+          button.type='button';
+          button.textContent=offset<0?'↑':'↓';
+          button.setAttribute('aria-label',text+' '+label.textContent);
+          const destination=index+offset;
+          button.disabled=destination<0||destination>=rows.length;
+          button.onclick=()=>{
+            [rows[index],rows[destination]]=[rows[destination],rows[index]];
+            onChange(rows);
+            updateRows();
+          };
+          item.append(button);
+        }
       }
       const visibility=document.createElement('button');
       visibility.type='button';
