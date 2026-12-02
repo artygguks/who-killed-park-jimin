@@ -34,15 +34,17 @@ jobs:
           ! grep -q 'id="writer-inline"' _site/index.html
           ! grep -q 'id="writer-github"' _site/index.html
           ! grep -q 'api.github.com' _site/index.html
-      - name: Keep the private Writer as a download (not part of the site)
-        uses: actions/upload-artifact@v4
-        with:
-          name: writer-preview
-          path: writer-preview
-          retention-days: 30
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
       - name: Deploy
         id: deployment
         uses: actions/deploy-pages@v4
+      # Uploaded after the deploy: deploy-pages must see only the github-pages artifact in this run.
+      - name: Keep the private Writer as a download (not part of the site)
+        if: success() || failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: writer-preview
+          path: writer-preview
+          retention-days: 30
