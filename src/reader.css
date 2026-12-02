@@ -241,3 +241,11 @@
 .bb-post p{margin:0;font-size:15px;line-height:1.45}
 .bb-f{display:flex;gap:14px;color:#8a978d;margin-top:6px}.bb-f svg{width:16px;height:16px}
 .bb-foot{font-size:11.5px;color:#5c6b60;padding:6px 14px 20px;text-align:center}
+
+/* Optional onboarding reference; collapsed by default so the practice path stays short. */
+.guide-details{margin:14px 0 4px;border:1px solid #ffffff24;border-radius:12px;background:#ffffff07}
+.guide-details summary{padding:12px 13px;color:#a9cef8;cursor:pointer;font-size:14px;font-weight:600;line-height:1.35}
+.guide-details summary:focus-visible{outline:2px solid #4c91dc;outline-offset:2px}
+.guide-details>div{padding:0 13px 10px}
+.reader-inner .guide-details h2{font-size:16px;line-height:1.25;color:#f5f7fb;margin:14px 0 6px}
+.reader-inner .guide-details p{font-size:14px;line-height:1.45;margin:6px 0 10px}

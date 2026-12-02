@@ -15,6 +15,9 @@ for (const file of ['util','core','locale-data','reader']) {
 const NS = ctx.NS, story = JSON.parse(fs.readFileSync(path.join(root,'test/story.plain.json')));
 NS.BASE = story; NS.mergeStory(); NS.S = NS.freshState();
 assert.deepEqual(Object.keys(ctx.NS_LOCALES).sort(), ['fr']);
+// Tutorial content is bilingual, generic and deliberately separate from story/evidence.
+assert.equal(NS.guideCopy.length,11);
+for(const pair of NS.guideCopy){assert.equal(pair.length,2);assert.ok(pair.every(x=>typeof x==='string'&&x.trim().length>0));assert.ok(pair.every(x=>!/(Sehyun|Seokjin|Jimin|Namjoon|\b20\d\d\b)/i.test(x)));}
 const devices = Object.values(story.devices);
 assert.equal(new Set(devices.map(d=>d.recentSearches.map(s=>s.q).join('|'))).size, devices.length);
 assert.ok(devices.every(d=>d.apps.includes('safari') && d.apps.includes('calendar')));
