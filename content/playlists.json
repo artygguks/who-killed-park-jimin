@@ -252,21 +252,14 @@
     },
     "t": "2024-09-04T20:00",
     "color": "#385968",
-    "collaborators": [
-      [
-        "Take Five",
-        "The Dave Brubeck Quartet",
-        "Time Out",
-        1959
-      ]
-    ],
+    "collaborators": [],
     "tracks": [
       {
         "id": "pl_s_study_t1",
-        "title": "Clair de lune",
-        "artist": "Claude Debussy",
-        "album": "Suite bergamasque",
-        "year": 1905,
+        "title": "Take Five",
+        "artist": "The Dave Brubeck Quartet",
+        "album": "Time Out",
+        "year": 1959,
         "added": "2024-09-04T20:00",
         "addedBy": "sehyun"
       },
@@ -277,12 +270,7 @@
         "album": "Kind of Blue",
         "year": 1959,
         "added": "2024-09-04T20:00",
-        "addedBy": [
-          "Take Five",
-          "The Dave Brubeck Quartet",
-          "Time Out",
-          1959
-        ]
+        "addedBy": "sehyun"
       },
       {
         "id": "pl_s_study_t3",
@@ -300,12 +288,7 @@
         "album": "summer flows 0.02",
         "year": 2020,
         "added": "2024-09-04T20:00",
-        "addedBy": [
-          "Take Five",
-          "The Dave Brubeck Quartet",
-          "Time Out",
-          1959
-        ]
+        "addedBy": "sehyun"
       },
       {
         "id": "pl_s_study_t5",
