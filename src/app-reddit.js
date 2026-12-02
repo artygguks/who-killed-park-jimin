@@ -11,6 +11,9 @@
     'w_courier_cams', 'w_courier_corrections', 'w_hanseong_facilities',
     'w_courier_tip', 'w_courier_resign', 'w_courier_arrest', 'w_courier_trial',
     'w_hanseong_review', 'w_courier_plaque',
+    // Public too, but only once the player can reach them: the budget story (9 Feb) and,
+    // through their own Safari search gates, the 2025 brief and statement.
+    'w_courier_budget', 'w_courier_2025', 'w_hanseong_stmt25',
   ]);
   function publicSource(key) {
     const [table, id] = String(key).split(':');

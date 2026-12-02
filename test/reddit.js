@@ -30,7 +30,8 @@ for (const post of posts) {
     for (const citation of row.cites || []) {
       assert.match(citation, /^web:[a-z0-9_]+$/);
       const source = story.web[citation.slice(4)];
-      assert.ok(source && !source.hidden && source.t <= row.t, `${row.id}: citation unavailable at publication`);
+      // A hidden page (found only by an exact Safari search) can be cited only behind its own search gate, checked just below.
+      assert.ok(source && (!source.hidden || source.req) && source.t <= row.t, `${row.id}: citation unavailable at publication`);
       for (const clause of clauses(source.req)) {
         assert.ok(req.some(group => group.every(flag => clause.includes(flag))), `${row.id}: publication gate must imply source gate`);
       }
@@ -102,6 +103,17 @@ checkpoint('2026-02-13T23:10');
 assert.ok(NS.itemInfo('rposts:rp_camera_gap'));
 assert.ok(NS.itemInfo('rposts:rp_photo_correction'));
 assert.equal(NS.itemInfo('rposts:rp_footage_report'), null);
+// The 2025 thread follows the player's own Safari search, never ahead of it.
+assert.equal(NS.itemInfo('rposts:rp_2025_student'), null);
+checkpoint('2026-02-13T23:10', { 'search:hanseong fall': 1 });
+assert.ok(NS.itemInfo('rposts:rp_2025_student'));
+assert.equal(NS.itemInfo('rposts:rp_2025_student:y2025_statement'), null);
+checkpoint('2026-02-13T23:10', { 'search:sehyun': 1 });
+assert.ok(NS.itemInfo('rposts:rp_2025_student:y2025_statement'));
+// Persuasive wrong theories stay savable; their later corrections wait for their sources.
+assert.ok(NS.itemInfo('rposts:rp_camera_gap:camera_homepage'));
+assert.equal(NS.itemInfo('rposts:rp_camera_gap:camera_revisit'), null);
+assert.equal(NS.itemInfo('rposts:rp_politics:politics_wrong_alt'), null);
 checkpoint('2026-03-16T08:17', { epi1: 1, 'ending:canon': 1 });
 assert.equal(NS.itemInfo('rposts:rp_footage_report'), null);
 checkpoint('2026-03-16T08:20', { epi1: 1, 'ending:canon': 1 });
