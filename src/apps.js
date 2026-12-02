@@ -5,6 +5,28 @@
   var NS = window.NS, esc = NS.esc, h = NS.h, ui = NS.ui, $ = NS.$, $$ = NS.$$;
   var A = NS.apps;
 
+  // A blocked control should explain its own action, not pretend every button sends a message.
+  function blockedFeedback(kind) {
+    var fr = NS.language() === 'fr', recovered = NS.S.active !== NS.mainDev();
+    var messages = {
+      edit: ['You can’t edit these messages.', 'Tu ne peux pas modifier ces messages.'],
+      compose: recovered ? ['You can’t start a conversation from a recovered phone.', 'Tu ne peux pas commencer une conversation depuis un téléphone récupéré.'] : ['You can’t start a new conversation right now. Keep investigating.', 'Tu ne peux pas commencer de nouvelle conversation pour le moment. Poursuis ton enquête.'],
+      send: ['You can’t send messages from a recovered phone.', 'Tu ne peux pas envoyer de messages depuis un téléphone récupéré.'],
+      attach: ['You can’t add attachments here. Save evidence to report your findings.', 'Tu ne peux pas ajouter de pièces jointes ici. Enregistre les preuves pour transmettre tes conclusions.'],
+      draft: ['You can read this recovered draft, but you can’t edit or send it.', 'Tu peux lire ce brouillon récupéré, mais tu ne peux ni le modifier ni l’envoyer.'],
+      call: recovered ? ['You can’t make calls from a recovered phone.', 'Tu ne peux pas passer d’appels depuis un téléphone récupéré.'] : ['You can’t make a call right now. Keep investigating.', 'Tu ne peux pas passer d’appel pour le moment. Poursuis ton enquête.'],
+      profile: ['You can’t edit this recovered profile.', 'Tu ne peux pas modifier ce profil récupéré.'],
+      post: ['You can’t publish posts from this recovered account.', 'Tu ne peux pas publier depuis ce compte récupéré.'],
+      story: ['You can’t add a story or highlight to this recovered account.', 'Tu ne peux pas ajouter de story ou de story à la une sur ce compte récupéré.'],
+      share: ['You can’t share this profile from the recovered account.', 'Tu ne peux pas partager ce profil depuis le compte récupéré.'],
+      camera: ['The camera is unavailable in this recovered copy.', 'L’appareil photo est indisponible dans cette copie récupérée.'],
+      settings: ['You can’t change this account’s settings.', 'Tu ne peux pas modifier les paramètres de ce compte.'],
+      unavailable: ['This feature isn’t available in the recovered copy.', 'Cette fonctionnalité est indisponible dans la copie récupérée.']
+    };
+    var pair = messages[kind] || messages.unavailable;
+    ui.toast(pair[fr ? 1 : 0]);
+  }
+
   function devHas(devId, rec) { if (!rec.device) return true; return Array.isArray(rec.device) ? rec.device.indexOf(devId) >= 0 : rec.device === devId; }
   function items(table, devId, extra) { return NS.list(table, function (r) { return devHas(devId, r) && NS.visible(r, devId) && (!extra || extra(r)); }); }
   NS.items = items;
@@ -348,13 +370,15 @@
       conv: function (el) { ui.push({ v: 'conv', id: el.dataset.id }); },
       folder: function (el) { ui.push({ v: 'folder', id: el.dataset.id }); },
       info: function (el) { ui.push({ v: 'info', id: el.dataset.id }); },
-      ro: function () {
-        var fr = NS.language() === 'fr';
-        if (NS.S.active !== NS.mainDev()) {
-          ui.toast(fr ? 'Copie en lecture seule · envoi de messages désactivé' : 'Read-only forensic copy · sending is disabled');
+      ro: function (el) {
+        var fr = NS.language() === 'fr', kind = el && el.dataset.block;
+        if (kind && kind !== 'reply') { blockedFeedback(kind); return; }
+        if (NS.S.active !== NS.mainDev()) { blockedFeedback('send'); return; }
+        var route = ui.route(), conv = route && route.v === 'conv' ? NS.rec('convs', route.id) : null;
+        if (conv && conv.live && NS.composingFor && NS.composingFor(conv.live)) {
+          ui.toast(fr ? 'Attends la fin de l’échange avant de répondre.' : 'Wait for the current exchange to finish.');
           return;
         }
-        var route = ui.route(), conv = route && route.v === 'conv' ? NS.rec('convs', route.id) : null;
         var dialogue = conv && conv.live ? NS.dialoguesFor(conv.live).slice(-1)[0] : null;
         var canReply = dialogue && (dialogue.opts || []).some(function (option) { return !option.req || NS.okReal(option.req); });
         ui.toast(canReply
@@ -379,7 +403,7 @@
     var arch = all.filter(function (x) { return x.folder && x.folder[devId] === 'archived'; }).length;
     var del = all.filter(function (x) { return x.folder && x.folder[devId] === 'deleted'; }).length;
     var title = folder === 'archived' ? 'Archived' : folder === 'deleted' ? 'Recently Deleted' : 'Messages';
-    var html = h.nav({ back: folder ? 'Messages' : undefined, left: folder ? undefined : '<button class="nb glass" data-a="ro">Edit</button>', title: title, right: folder ? '' : h.icbtn(NS.ic.compose, 'ro', '', 'Compose') }) +
+    var html = h.nav({ back: folder ? 'Messages' : undefined, left: folder ? undefined : '<button class="nb glass" data-a="ro" data-block="edit">Edit</button>', title: title, right: folder ? '' : h.icbtn(NS.ic.compose, 'ro', ' data-block="compose"', 'Compose') }) +
       '<div class="scroll">' + big(title, folder === 'deleted' ? 'Recovered by forensic extraction. Items here were deleted on the device.' : folder === 'archived' ? 'Conversations hidden from the main list.' : '') +
       '<div class="searchf">' + NS.ic.search + '<input placeholder="Search" data-filter="1" aria-label="Search conversations"></div><div class="grp clist">' +
       (list.length ? list.map(function (x) {
@@ -452,10 +476,10 @@
     if (conv.live && devId === NS.mainDev()) chips = dlOpen.map(function (d) { return (d.opts || []).filter(function (o) { return !o.req || NS.okReal(o.req); }).map(function (o) { return '<button class="chip glass' + (o.silent ? ' quiet' : '') + '" data-a="choose" data-d="' + esc(d.id) + '" data-i="' + d.opts.indexOf(o) + '">' + esc(o.label) + '</button>'; }).join(''); }).join('');
     var draft = (conv.msgs || []).filter(function (m) { return m.draft && (!m.req || NS.ok(m.req)) && (!m.on || m.on === devId); })[0];
     var hdr = '<div class="chatfade"></div><button class="chathead" data-a="info" data-id="' + esc(conv.id) + '">' + (conv.group ? h.avGroup(others, 52, conv) : h.av(others[0], 52)) + '<span class="glass">' + esc(title) + ' ›</span></button>';
-    var html = h.nav({ back: '', left: undefined, right: conv.group ? '' : h.icbtn(NS.ic.video, 'ro', '', 'FaceTime') }) + hdr +
+    var html = h.nav({ back: '', left: undefined, right: conv.group ? '' : h.icbtn(NS.ic.video, 'ro', ' data-block="call"', 'FaceTime') }) + hdr +
       '<div class="scroll notop"><div class="chat"' + (chips ? ' style="padding-bottom:150px"' : '') + '>' + (ms.length ? out.join('') : '<div class="sys">No messages in this backup.</div>') + '</div></div>' +
-      (chips ? '<div class="inputbar" style="flex-direction:column;align-items:stretch"><div class="chips">' + (dlHead ? '<div class="chiphead">' + esc(dlHead) + '</div>' : '') + chips + '</div><div style="display:flex;gap:8px">' : '<div class="inputbar">') + '<button class="plus glass" data-a="ro" aria-label="More">' + NS.ic.plus + '</button>' +
-      (draft ? '<button class="fld glass draft"' + h.lp('m:' + conv.id + ':' + draft.id) + ' data-a="ro"><span>' + esc(draft.x) + '</span><span class="dlab">UNSENT DRAFT</span></button>' : '<button class="fld glass" data-a="ro">' + (sms ? 'Text Message' : 'iMessage') + '</button>') + '</div>' + (chips ? '</div>' : '');
+      (chips ? '<div class="inputbar" style="flex-direction:column;align-items:stretch"><div class="chips">' + (dlHead ? '<div class="chiphead">' + esc(dlHead) + '</div>' : '') + chips + '</div><div style="display:flex;gap:8px">' : '<div class="inputbar">') + '<button class="plus glass" data-a="ro" data-block="attach" aria-label="More">' + NS.ic.plus + '</button>' +
+      (draft ? '<button class="fld glass draft"' + h.lp('m:' + conv.id + ':' + draft.id) + ' data-a="ro" data-block="draft"><span>' + esc(draft.x) + '</span><span class="dlab">UNSENT DRAFT</span></button>' : '<button class="fld glass" data-a="ro" data-block="reply">' + (sms ? 'Text Message' : 'iMessage') + '</button>') + '</div>' + (chips ? '</div>' : '');
     return view(html, { bottom: true, cls: 'chatv' });
   }
   function afterConv(v, r, c) {
@@ -520,7 +544,7 @@
       vm: function (el) { ui.push({ v: 'vm', id: el.dataset.id }); },
       contact: function (el) { ui.push({ v: 'contact', id: el.dataset.id }); },
       msgContact: function (el) { var conv = NS.rec('convs', el.dataset.id); if (conv) ui.openApp('messages', { reset: true, v: 'conv', id: conv.id }); },
-      ro: function () { ui.toast('Read-only forensic copy · calling is disabled'); }
+      ro: function () { blockedFeedback('call'); }
     }
   };
   function callDetail(r, c) {
@@ -1225,7 +1249,7 @@
       if (r.v === 'archive') { var ap = me ? profPosts(me.id, devId, true, { archived: true }) : []; return view(socNav({ back: true, title: 'Archive' }) + '<div class="scroll ig">' + (ap.length ? ap.map(function (x) { return glPost(x, devId); }).join('') : h.empty('No archived posts')) + '</div>' + igBar(tab, devId), { cls: 'igv' }); }
       if (tab === 'me' && me) return glProfile(me.id, r, c, true, 'me');
       if (tab === 'dms') return dmList('glimpse', c, false);
-      if (tab === 'reels') return view(socNav({ titleHtml: '<b>Reels</b>', right: icb(SI.camera, 'ro', 'Camera') }) + '<div class="scroll ig reels-empty"><div>' + sz(SI.reels, 54) + '<b>Reels aren’t in this backup</b><span>Videos weren’t saved when the phone was copied.</span></div></div>' + igBar('reels', devId), { cls: 'igv igdark' });
+      if (tab === 'reels') return view(socNav({ titleHtml: '<b>Reels</b>', right: icb(SI.camera, 'ro', 'Camera', ' data-block="camera"') }) + '<div class="scroll ig reels-empty"><div>' + sz(SI.reels, 54) + '<b>Reels aren’t in this backup</b><span>Videos weren’t saved when the phone was copied.</span></div></div>' + igBar('reels', devId), { cls: 'igv igdark' });
       if (tab === 'search') {
         var profs = NS.list('profiles', function (x) { return x.app === 'glimpse' && NS.ok(x.req); }).sort(function (a, b) { return a.handle.localeCompare(b.handle); });
         var explore = NS.list('posts', function (x) { return x.app === 'glimpse' && !x.story && !x.archived && (x.imgs || []).length && (!me || x.by !== me.id) && postVisible(x, devId, false); }).sort(byTd);
@@ -1234,7 +1258,7 @@
           '<div class="ig-explore">' + explore.map(function (x, i) { return '<button class="' + (i % 10 === 2 || i % 10 === 5 ? 'tall' : '') + '" data-a="glOpen" data-id="' + esc(x.id) + '" style="background-image:url(\'' + h.photoUrl(x.imgs[0]) + '\')"' + h.lp('posts:' + x.id) + ' aria-label="' + esc(NS.excerpt(x.x || 'Post', 60)) + '"></button>'; }).join('') + '</div></div>' + igBar('search', devId), { cls: 'igv' });
       }
       var f = feed('glimpse', devId);
-      return view(socNav({ left: '<span class="sn-lead">' + icb(SI.plus, 'ro', 'New post') + '</span>', titleHtml: '<span class="sn-app">Instagram</span>', right: icb(sz(SI.heart, 26), 'activity', 'Notifications') }) + '<div class="scroll ig">' +
+      return view(socNav({ left: '<span class="sn-lead">' + icb(SI.plus, 'ro', 'New post', ' data-block="post"') + '</span>', titleHtml: '<span class="sn-app">Instagram</span>', right: icb(sz(SI.heart, 26), 'activity', 'Notifications') }) + '<div class="scroll ig">' +
         igStoriesRow(devId, me) +
         '<div class="feed-asof">' + esc('Last loaded · ' + NS.fullDate(sNow(devId)) + ' · ' + NS.hm(sNow(devId), true)) + '</div>' +
         (f.length ? f.map(function (x) { return glPost(x, devId); }).join('') + '<div class="ig-caught"><span>✓</span><b>You’re all caught up</b>Nothing newer was saved on this phone.</div>' : h.empty('Nothing new', 'Follow accounts to see their posts.')) + '</div>' + igBar('home', devId), { cls: 'igv' });
@@ -1263,7 +1287,7 @@
       menu: function () { ui.push({ v: 'menu' }); },
       sharedPost: openShared,
       info: function (el) { if (el.dataset.id) ui.push({ v: 'profile', id: el.dataset.id }); },
-      ro: function () { ui.toast('Read-only forensic copy'); },
+      ro: function (el) { blockedFeedback(el && el.dataset.block); },
       noop: function () { },
       story: function (el) { openStory(el.dataset.id, el.dataset.hl); },
       archive: function () { ui.push({ v: 'archive' }); },
@@ -1288,14 +1312,14 @@
     var body = '<div class="gl-head"><button class="gl-av' + (hasStory ? ' ring' : '') + '" data-a="' + (hasStory ? 'story' : 'noop') + '" data-id="' + esc(pid) + '">' + profAv(pid, 86) + '</button><div class="gl-right"><b class="gl-name">' + esc(p.name || p.handle) + '</b><div class="gl-stats"><div><b>' + posts.length + '</b><span>' + L2('posts', 'publications') + '</span></div><div><b>' + nfmt(p.followers) + '</b><span>' + L2('followers', 'followers') + '</span></div><div><b>' + nfmt(p.followingCount || (p.following || []).length) + '</b><span>' + L2('following', 'suivi(e)s') + '</span></div></div></div></div>' +
       (p.bio ? '<div class="gl-bio">' + richText(p.bio, 'glimpse') + '</div>' : '') +
       (mutual.length ? '<div class="gl-mutual"><span class="mav2">' + mutual.slice(0, 2).map(function (x) { return profAv(x.id, 20); }).join('') + '</span><span data-verbatim>' + (fr() ? 'Suivi par ' : 'Followed by ') + '<b>' + esc(mutual.slice(0, 2).map(function (x) { return x.handle; }).join(', ')) + '</b>' + (mutual.length > 2 ? (fr() ? ' et ' + (mutual.length - 2) + ' autres personnes' : ' and ' + (mutual.length - 2) + ' others') : '') + '</span></div>' : '') +
-      (own ? '<div class="gl-btns"><button class="gl-b" data-a="ro">Edit profile</button><button class="gl-b" data-a="ro">Share profile</button><button class="gl-b sq" data-a="ro" aria-label="Suggested people">' + SI.personAdd + '</button></div>'
+      (own ? '<div class="gl-btns"><button class="gl-b" data-a="ro" data-block="profile">Edit profile</button><button class="gl-b" data-a="ro" data-block="share">Share profile</button><button class="gl-b sq" data-a="ro" aria-label="Suggested people">' + SI.personAdd + '</button></div>'
         : me ? '<div class="gl-btns"><span class="gl-b' + (follows ? '' : ' blue') + '">' + (follows ? L2('Following', 'Suivi(e)') : L2('Follow', 'Suivre')) + (follows ? ' ' + SI.down : '') + '</span><button class="gl-b" data-a="dmWith" data-id="' + esc(pid) + '">Message</button><button class="gl-b sq" data-a="ro" aria-label="Suggested people">' + SI.personAdd + '</button></div>' : '') +
-      (Object.keys(hls).length || own ? '<div class="gl-hl">' + Object.keys(hls).map(function (k) { var s = hls[k]; return '<button data-a="story" data-id="' + esc(pid) + '" data-hl="' + esc(k) + '"><span class="hc"><div style="background-image:url(\'' + (s.imgs && s.imgs[0] ? h.photoUrl(s.imgs[0]) : '') + '\')"></div></span>' + esc(k) + '</button>'; }).join('') + (own ? '<button data-a="ro"><span class="hc new">+</span>New</button>' : '') + '</div>' : '') +
+      (Object.keys(hls).length || own ? '<div class="gl-hl">' + Object.keys(hls).map(function (k) { var s = hls[k]; return '<button data-a="story" data-id="' + esc(pid) + '" data-hl="' + esc(k) + '"><span class="hc"><div style="background-image:url(\'' + (s.imgs && s.imgs[0] ? h.photoUrl(s.imgs[0]) : '') + '\')"></div></span>' + esc(k) + '</button>'; }).join('') + (own ? '<button data-a="ro" data-block="story"><span class="hc new">+</span>New</button>' : '') + '</div>' : '') +
       (visible ? '<div class="gl-tabs"><button class="' + (ptab === 'grid' ? 'on' : '') + '" data-a="ptab" data-t="grid" aria-label="Posts">' + SI.grid + '</button><button class="' + (ptab === 'reels' ? 'on' : '') + '" data-a="ptab" data-t="reels" aria-label="Reels">' + sz(SI.reels, 24) + '</button><button class="' + (ptab === 'tagged' ? 'on' : '') + '" data-a="ptab" data-t="tagged" aria-label="Tagged">' + SI.tagged + '</button></div>' +
         (ptab === 'grid' ? (tiles(gridPosts) || h.empty(own ? 'Share your first photo' : 'No posts yet')) : ptab === 'reels' ? h.empty('No reels yet') : (tiles(tagged) || h.empty(own ? 'Photos of you' : 'No photos', own ? 'When people tag you in photos, they’ll appear here.' : '')))
         : '<div class="lockpriv">' + NS.ic.lock + '<b>This account is private</b>Follow this account to see their photos and videos.</div>');
     var handleHtml = '<b class="sn-handle">' + lockMark(p) + '<span data-verbatim>' + esc(p.handle) + '</span>' + badge(p) + (isTab ? SI.down : '') + '</b>';
-    var nav = isTab ? socNav({ left: '<span class="sn-lead">' + icb(SI.plus, 'ro', 'New post') + '</span>', titleHtml: handleHtml, right: icb(SI.menu, 'menu', 'Settings and activity') })
+    var nav = isTab ? socNav({ left: '<span class="sn-lead">' + icb(SI.plus, 'ro', 'New post', ' data-block="post"') + '</span>', titleHtml: handleHtml, right: icb(SI.menu, 'menu', 'Settings and activity') })
       : socNav({ back: true, titleHtml: handleHtml, right: icb(SI.dots, 'ro', 'More') });
     return view(nav + '<div class="scroll ig">' + body + '</div>' + igBar(tab || 'home', devId), { cls: 'igv' });
   }
@@ -1316,9 +1340,9 @@
       return '<button class="row dmrow' + (unread ? ' unread' : '') + '" data-a="dm" data-id="' + esc(x.id) + '">' + av +
         '<span class="rb"><span class="rh"><span class="rt">' + esc(title) + (op ? ' <small>@' + esc(op.handle) + '</small>' : '') + '<small class="dm-d"> · ' + (m ? vb(xWhen(m.t, now)) : '') + '</small></span></span><span class="rs">' + esc(who + msgPreview(m)) + '</span></span>' + (unread ? '<i class="dmdot"></i>' : '') + '</button>';
     }).join('');
-    if (!ig) return view(socNav({ left: me ? '<span class="sn-lead"><button class="xn-me" data-a="chProf" data-id="' + esc(me.id) + '" aria-label="Profile">' + profAv(me.id, 32) + '</button></span>' : '<span></span>', titleHtml: '<b>Messages</b>', right: icb(SI.gear, 'ro', 'Settings') + icb(SI.compose, 'ro', 'New message') }) +
+    if (!ig) return view(socNav({ left: me ? '<span class="sn-lead"><button class="xn-me" data-a="chProf" data-id="' + esc(me.id) + '" aria-label="Profile">' + profAv(me.id, 32) + '</button></span>' : '<span></span>', titleHtml: '<b>Messages</b>', right: icb(SI.gear, 'ro', 'Settings', ' data-block="settings"') + icb(SI.compose, 'ro', 'New message', ' data-block="compose"') }) +
       '<div class="scroll chirp xdms"><div class="searchf x-pill">' + NS.ic.search + '<span>Search Direct Messages</span></div><div class="grp clist dmlist">' + (rows || h.empty('Welcome to your inbox!', 'Messages you send and receive on X will show up here.')) + '</div></div>' + chTabs('dms', devId), { cls: 'xv' });
-    return view(socNav({ back: !!pushed, left: pushed ? undefined : '<span></span>', titleHtml: '<b class="sn-handle"><span data-verbatim>' + esc(me ? me.handle : 'Messages') + '</span>' + SI.down + '</b>', right: icb(SI.compose, 'ro', 'New message') }) +
+    return view(socNav({ back: !!pushed, left: pushed ? undefined : '<span></span>', titleHtml: '<b class="sn-handle"><span data-verbatim>' + esc(me ? me.handle : 'Messages') + '</span>' + SI.down + '</b>', right: icb(SI.compose, 'ro', 'New message', ' data-block="compose"') }) +
       '<div class="scroll ig igdms"><div class="searchf">' + NS.ic.search + '<span>Search</span></div><div class="ig-dmtabs"><b>Messages</b><span>Requests</span></div><div class="grp clist dmlist">' + (rows || h.empty('No messages')) + '</div></div>' + igBar('dms', devId), { cls: 'igv' });
   }
   function socialThread(r, c, app) {
@@ -1356,8 +1380,8 @@
       (ig ? '<span class="nbs">' + SI.phone + SI.video + '</span>' : '<span class="nbs">' + NS.ic.info + '</span>') + '</div>';
     var intro = '<div class="dm-intro">' + (conv.group ? h.avGroup(others, 88, conv) : (op ? profAv(op.id, 88) : h.av(others[0], 88))) + '<b>' + esc(title) + '</b>' +
       (op ? '<span data-verbatim>' + esc(ig ? op.handle + ' · Instagram' : '@' + op.handle) + '</span>' + (op.bio ? '<span class="dm-bio">' + richText(NS.excerpt(op.bio, 90), app) + '</span>' : '') + '<button class="dm-view" data-a="' + profAct(app) + '" data-id="' + esc(op.id) + '">View profile</button>' : '<span>' + esc(others.map(function (w) { return socialName(app, w).split(' ')[0]; }).join(', ')) + '</span>') + '</div>';
-    var composer = ig ? '<div class="dm-compose ig"><span class="dm-cam">' + SI.camera + '</span><button class="dm-fld" data-a="ro">Message…</button><span class="dm-tools">' + SI.mic + SI.image + '</span></div>'
-      : '<div class="dm-compose x"><span class="dm-tools">' + SI.image + '</span><button class="dm-fld" data-a="ro">Start a message</button></div>';
+    var composer = ig ? '<div class="dm-compose ig"><span class="dm-cam">' + SI.camera + '</span><button class="dm-fld" data-a="ro" data-block="send">Message…</button><span class="dm-tools">' + SI.mic + SI.image + '</span></div>'
+      : '<div class="dm-compose x"><span class="dm-tools">' + SI.image + '</span><button class="dm-fld" data-a="ro" data-block="send">Start a message</button></div>';
     return view(head + '<div class="scroll notop"><div class="chat">' + intro + (out.length ? out.join('') : '<div class="sys">No messages in this backup.</div>') + '</div></div>' + composer, { bottom: true, cls: (ig ? 'igdm' : 'xdm') + ' sdm' });
   }
   function openStory(pid, hl) {
@@ -1426,7 +1450,7 @@
     function b(t, off, on, label, extra) { return '<button class="' + (tab === t ? 'on' : '') + '" data-a="tab" data-t="' + t + '" aria-label="' + label + '">' + (tab === t ? on : off) + (extra || '') + '</button>'; }
     return '<nav class="socbar xbar">' + b('home', SI.home, SI.homeOn, 'Home') + b('search', SI.search, SI.searchOn, 'Search') + b('notifs', SI.bell, SI.bellOn, 'Notifications') + b('dms', SI.mail, SI.mailOn, 'Messages', n ? '<i class="sb-badge x">' + n + '</i>' : '') + '</nav>';
   }
-  function xFab() { return '<button class="x-fab" data-a="ro" aria-label="Post">' + SI.write + '</button>'; }
+  function xFab() { return '<button class="x-fab" data-a="ro" data-block="post" aria-label="Post">' + SI.write + '</button>'; }
   function xHomeLead(me) { return me ? '<span class="sn-lead"><button class="xn-me" data-a="chProf" data-id="' + esc(me.id) + '" aria-label="Profile">' + profAv(me.id, 32) + '</button></span>' : '<span></span>'; }
   /* A reply left under someone's post, shown as its own post */
   function asReply(parent, cm, i) { return { id: parent.id + '_c' + i, by: cm.by, t: cm.t || parent.t, x: cm.x, likes: cm.likes, replyTo: parent.id }; }
@@ -1483,7 +1507,7 @@
       mentionsOf('chirp', me.handle, devId).forEach(function (x) { if (x.by !== me.id && !items.some(function (it) { return it.id === x.id; })) items.push({ t: x.t, id: x.id, html: chTweet(x, devId) }); });
     }
     items.sort(function (a, b) { return a.t < b.t ? 1 : -1; });
-    return view(socNav({ left: xHomeLead(me), titleHtml: '<b>Notifications</b>', right: icb(SI.gear, 'ro', 'Settings') }) +
+    return view(socNav({ left: xHomeLead(me), titleHtml: '<b>Notifications</b>', right: icb(SI.gear, 'ro', 'Settings', ' data-block="settings"') }) +
       '<div class="x-ftabs2 top">' + [['all', 'All'], ['mentions', 'Mentions']].map(function (t) { return '<button class="' + ((r.nt || 'all') === t[0] ? 'on' : '') + '" data-a="xNt" data-t="' + t[0] + '"><span>' + t[1] + '</span></button>'; }).join('') + '</div>' +
       '<div class="scroll chirp xtabbed">' + (items.length ? items.map(function (x) { return x.html; }).join('') : '<div class="x-empty"><b>Nothing to see here yet</b>Likes, mentions, reposts and a whole lot more: when it comes from a post, you’ll find it here.</div>') + '</div>' + chTabs('notifs', devId), { cls: 'xv' });
   }
@@ -1512,7 +1536,7 @@
         var res = q ? NS.list('posts', function (x) { return x.app === 'chirp' && postVisible(x, devId, false) && NS.norm((x.x || '') + ' ' + NS.tr(x.x) + ' ' + profName(x.by) + ' ' + ((NS.rec('profiles', x.by) || {}).name || '')).indexOf(NS.norm(q)) >= 0; }).sort(byTd) : [];
         var profs = NS.list('profiles', function (x) { return x.app === 'chirp' && NS.ok(x.req) && (!me || x.id !== me.id) && (!q || NS.norm(x.handle + ' ' + x.name).indexOf(NS.norm(q)) >= 0); });
         var acct = function (x) { var fol = me && (me.following || []).indexOf(x.id) >= 0; return '<button class="row x-acct" data-a="chProf" data-id="' + esc(x.id) + '">' + profAv(x.id, 42) + '<span class="rb"><span class="rt"><b>' + esc(x.name) + '</b>' + badge(x) + lockMark(x) + '</span><span class="rs" data-verbatim>@' + esc(x.handle) + '</span>' + (x.bio ? '<span class="x-acct-bio">' + esc(NS.excerpt(x.bio, 90)) + '</span>' : '') + '</span><span class="x-btn sm' + (fol ? ' ghost' : '') + '">' + (fol ? L2('Following', 'Abonné') : L2('Follow', 'Suivre')) + '</span></button>'; };
-        return view(socNav({ left: xHomeLead(me), titleHtml: '<span class="searchf x-pill">' + NS.ic.search + '<input placeholder="Search" value="' + esc(q) + '" data-chq="1" enterkeyhint="search"></span>', right: icb(SI.gear, 'ro', 'Settings'), cls: 'xsearchnav' }) +
+        return view(socNav({ left: xHomeLead(me), titleHtml: '<span class="searchf x-pill">' + NS.ic.search + '<input placeholder="Search" value="' + esc(q) + '" data-chq="1" enterkeyhint="search"></span>', right: icb(SI.gear, 'ro', 'Settings', ' data-block="settings"'), cls: 'xsearchnav' }) +
           '<div class="scroll chirp">' + (q ? (profs.length ? '<div class="x-sub">People</div>' + profs.slice(0, 4).map(acct).join('') : '') + '<div class="x-sub">Latest</div>' + (res.map(function (x) { return chTweet(x, devId); }).join('') || '<div class="x-empty"><b>No results for “' + esc(q) + '”</b>Try searching for something else.</div>')
             : '<div class="x-sub big">Who to follow</div>' + profs.map(acct).join('')) + '</div>' + chTabs('search', devId), { cls: 'xv' });
       }
@@ -1540,7 +1564,7 @@
       sharedPost: openShared,
       info: function (el) { if (el.dataset.id) ui.push({ v: 'profile', id: el.dataset.id }); },
       noop: function () { },
-      ro: function () { ui.toast('Read-only forensic copy'); },
+      ro: function (el) { blockedFeedback(el && el.dataset.block); },
       openPhoto: function (el) { ui.openPhoto(el.dataset.id); }, openAudio: function (el) { ui.openAudioSheet(el.dataset.id); }, openDoc: function (el) { ui.openDoc(el.dataset.id); }
     }
   };
