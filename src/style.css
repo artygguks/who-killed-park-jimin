@@ -330,6 +330,17 @@ input[type=range].sl::-webkit-slider-thumb{-webkit-appearance:none;width:26px;he
 .dlg .db .bts button{flex:1;height:46px;border-radius:23px;background:var(--fill2);font-size:17px;font-weight:500}
 .dlg .db .bts button.pri{background:var(--blue);color:#fff;font-weight:600}
 .dlg .db .bts button.destructive{background:var(--red);color:#fff}
+/* Native-style iOS confirmation alert: compact sheet and separated text actions. */
+.dlg.ios-alert{background:rgba(0,0,0,.36)}
+.dlg.ios-alert .db{box-sizing:border-box;width:270px;max-width:calc(100% - 40px);padding:19px 0 0;border-radius:26px;overflow:hidden;background:var(--bg3);background:color-mix(in srgb,var(--bg3) 87%,transparent);backdrop-filter:blur(32px) saturate(155%);-webkit-backdrop-filter:blur(32px) saturate(155%);box-shadow:0 12px 42px rgba(0,0,0,.18);transform:scale(.94);}
+.dlg.ios-alert.on .db{transform:none}
+.dlg.ios-alert .db h4{padding:0 18px;font-size:17px;font-weight:600;line-height:1.28;margin:0 0 6px}
+.dlg.ios-alert .db p{padding:0 19px;margin:0 0 19px;font-size:13px;font-weight:400;line-height:1.35;overflow-wrap:anywhere}
+.dlg.ios-alert .db .bts{gap:0;border-top:1px solid var(--sep)}
+.dlg.ios-alert .db .bts button{min-width:0;height:47px;border-radius:0;background:transparent;color:var(--blue);font-size:17px;font-weight:400;padding:0 4px}
+.dlg.ios-alert .db .bts button+button{border-left:1px solid var(--sep)}
+.dlg.ios-alert .db .bts button.destructive{background:transparent;color:var(--red);font-weight:600}
+.dlg.ios-alert .db .bts button:active{background:var(--fill2)}
 .toast{pointer-events:none;position:absolute;top:62px;left:50%;transform:translate(-50%,-20px);z-index:130;padding:10px 16px;border-radius:22px;font-size:14px;font-weight:600;opacity:0;transition:all .3s;box-sizing:border-box;width:max-content;max-width:calc(100% - 32px);white-space:normal;overflow-wrap:anywhere;line-height:1.35;text-align:center;display:flex;justify-content:center;gap:8px;align-items:center;color:var(--label)}
 .toast.on{opacity:1;transform:translate(-50%,0)}
 
