@@ -107,7 +107,7 @@
     var fl = document.createElement('div'); fl.className = 'st-floater';
     fl.innerHTML = '<button class="st-btn" data-f="edit">✎ Edit this screen</button><button class="st-btn" data-f="phone">Phone ⇄ Studio</button>';
     document.body.appendChild(fl);
-    fl.addEventListener('click', function (e) { var x = e.target.closest('[data-f]'); if (!x) return; if (x.dataset.f === 'edit') ST.editCurrent(); else document.body.classList.toggle('st-phone'); });
+    fl.addEventListener('click', function (e) { var x = e.target.closest('[data-f]'); if (!x) return; if (x.dataset.f === 'edit') ST.editCurrent(); else { document.body.classList.toggle('st-phone'); NS.ui.fit(); } });
     if (NS.author.local || location.hash === '#studio') ST.open();
     window.addEventListener('hashchange', function () { if (NS.author.local || location.hash === '#studio') ST.open(); });
   };
@@ -115,11 +115,12 @@
     if (!NS.canEdit) return;
     root = root || $('#studio');
     document.body.classList.add('studio-on');
+    document.body.classList.remove('st-phone');
     NS.preview.studio = true;
     render();
     NS.ui.fit();
   };
-  ST.close = function () { document.body.classList.remove('studio-on', 'st-phone'); NS.preview.studio = false; NS.preview.all = false; NS.preview.quiet = false; NS.ui.fit(); refreshPhone(); };
+  ST.close = function () { if (NS.author.local) { document.body.classList.add('studio-on','st-phone'); NS.preview.studio = NS.preview.all = true; NS.ui.fit(); NS.ui.renderAll(); return; } document.body.classList.remove('studio-on', 'st-phone'); NS.preview.studio = false; NS.preview.all = false; NS.preview.quiet = false; NS.ui.fit(); refreshPhone(); };
   function draftCount() { return Object.keys(NS.DRAFT).length; }
   function updateCounts() { var n = root && root.querySelector('[data-pubn]'); if (n) n.textContent = draftCount() ? draftCount() + ' unpublished' : 'All published'; }
   function render() {
@@ -524,7 +525,7 @@
   function bindSection(main) {
     main.addEventListener('change', function (e) {
       var c = e.target;
-      if (c.dataset.pv === 'all') { NS.preview.all = c.checked; refreshPhone(); }
+      if (c.dataset.pv === 'all') { NS.preview.all = c.checked; if (!c.checked && !NS.devAuthorized(NS.S.active)) NS.S.active = NS.mainDev(); NS.ui.renderAll(); }
       if (c.dataset.pv === 'quiet') { NS.preview.quiet = c.checked; }
     });
     main.addEventListener('click', function (e) {
