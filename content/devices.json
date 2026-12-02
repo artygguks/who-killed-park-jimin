@@ -201,7 +201,8 @@
       "calendar",
       "settings",
       "safari",
-      "voicememos"
+      "voicememos",
+      "spotify"
     ],
     "home": [
       [
@@ -215,7 +216,8 @@
         "calendar",
         "settings",
         "safari",
-        "voicememos"
+        "voicememos",
+        "spotify"
       ]
     ],
     "dock": [
@@ -233,7 +235,7 @@
       "jaehyun": "Jaehyun"
     },
     "restricted": {},
-    "backup": "Partial backup · Messages, Photos, Notes, Calendar, Safari history and Voice Memos",
+    "backup": "Partial backup · Messages, Photos, Notes, Calendar, Safari history, Voice Memos and saved Spotify playlist",
     "lock": [
       {
         "app": "messages",
@@ -755,8 +757,7 @@
         "q": "hanseong main building roof cameras"
       }
     ]
-  }
-,
+  },
   "jaehyun": {
     "model": "iPhone 16 Pro",
     "os": "27.1",

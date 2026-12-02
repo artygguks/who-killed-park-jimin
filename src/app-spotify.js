@@ -236,6 +236,10 @@
       ['history', null, ['Recently played', 'Écoutés récemment']],
       ['tracks', 'pl_j_commute', ['For the commute', 'Pour le trajet']],
     ],
+    hoseok: [
+      ['tracks', 'pl_h_practice', ['Shared practice playlist', 'Playlist de répétition partagée']],
+      ['artists', null, ['Artists in this playlist', 'Artistes de cette playlist']],
+    ],
     taehyung: [
       ['albums', 'pl_t_jazz', ['Your Sunday records', 'Tes disques du dimanche']],
       ['tracks', 'pl_t_walk', ['For the walk home', 'Pour rentrer à pied']],
@@ -297,7 +301,7 @@
       tiles.push('<button class="sp-recent" data-a="spAlbum"' + attributes({ id: match.t.album, artist: match.t.artist }) + '>' + trackArt(match.p, match.t, false) + '<b data-verbatim>' + esc(match.t.album) + '</b></button>');
     }
     const grid = '<div class="sp-recents">' + tiles.slice(0, 6).join('') + '</div>';
-    const offline = '<p class="sp-offline-note" data-verbatim>' + esc(text('Offline · showing what’s saved on this phone', 'Hors ligne · contenu enregistré sur ce téléphone')) + '</p>';
+    const offline = '<p class="sp-offline-note" data-verbatim>' + esc(record?.partial ? text('Partial recovery · saved playlist only; listening history and likes were not recovered.', 'Récupération partielle · playlist enregistrée uniquement ; historique et favoris non récupérés.') : text('Offline · showing what’s saved on this phone', 'Hors ligne · contenu enregistré sur ce téléphone')) + '</p>';
     const plan = HOME_PLANS[device] || HOME_PLANS.jimin;
     const order = chip === 'playlists' ? plan.filter(([kind]) => kind === 'tracks') : plan;
     return page(null, '<h1 class="sp-visually-hidden" data-verbatim>Spotify</h1>' + chips + offline + grid + order.map(shelf).join(''), pageOptions);
@@ -339,7 +343,7 @@
       esc(text('No matching results', 'Aucun résultat')) + '</p></div>', pageOptions);
   }
   function library(context, route) {
-    const { device, playlists, albums, artists, recent, liked, settings, pageOptions } = context;
+    const { device, playlists, albums, artists, recent, liked, record, settings, pageOptions } = context;
     const filter = route.filter || settings.filter || 'all';
     const sort = settings.sort || (device === 'taehyung' ? 'title' : 'recent');
     const actions = [
@@ -363,9 +367,9 @@
     };
     const quick = filter === 'all' ? '<div class="sp-library-links">' +
       '<button data-a="spLiked"><span class="sp-shortcut-art sp-heart">' + icon('heart', 21) + '</span><span><b data-verbatim>' +
-      esc(text('Liked Songs', 'Titres likés')) + '</b><small data-verbatim>' + esc(trackCount(liked.length)) + '</small></span></button>' +
+      esc(text('Liked Songs', 'Titres likés')) + '</b><small data-verbatim>' + esc(record?.partial ? text('Not recovered', 'Non récupérés') : trackCount(liked.length)) + '</small></span></button>' +
       '<button data-a="spHistory"><span class="sp-shortcut-art sp-clock">' + icon('clock', 21) + '</span><span><b data-verbatim>' +
-      esc(text('History', 'Historique')) + '</b><small data-verbatim>' + esc(trackCount(recent.length)) + '</small></span></button></div>' : '';
+      esc(text('History', 'Historique')) + '</b><small data-verbatim>' + esc(record?.partial ? text('Not recovered', 'Non récupéré') : trackCount(recent.length)) + '</small></span></button></div>' : '';
     const sortLabel = sort === 'title' ? text('A–Z', 'A–Z') : text('Recent', 'Récents');
     const controls = '<div class="sp-library-controls"><button data-a="spSort">' + icon('sort', 18) + label(sortLabel) + '</button>' +
       iconButton(settings.grid ? 'list' : 'grid', 'spGrid', settings.grid ? text('List view', 'Affichage en liste') : text('Grid view', 'Affichage en grille')) + '</div>';
@@ -389,7 +393,7 @@
     const contributors = [owner, ...(playlist.collaborators || []).map((id) => NS.char(id))]
       .filter((person, i, all) => all.findIndex((item) => item.id === person.id) === i);
     const header = '<div class="sp-release-header"' + h.lp(playlistKey(playlist)) + '>' + cover(playlist) +
-      '<div class="sp-release-body"><p class="sp-category" data-verbatim>' + esc(text('Playlist', 'Playlist')) +
+      '<div class="sp-release-body"><p class="sp-category" data-verbatim>' + esc(playlist.collaborators?.length ? text('Collaborative playlist', 'Playlist collaborative') : text('Playlist', 'Playlist')) +
       '</p><h1 data-verbatim>' + esc(title(playlist)) + '</h1><p class="sp-description" data-verbatim>' +
       esc(field(playlist, 'description')) + '</p><div class="sp-contributors"><div class="sp-avatar-stack">' +
       contributors.map((person) => person.id === owner.id ? account.picture : avatar(person)).join('') + '</div><p data-verbatim>' +
@@ -448,7 +452,7 @@
     }
     const body = Array.from(groups, ([day, rows]) => day ? section(NS.fullDate(day), rows.join('')) : rows.join('')).join('');
     return page(isHistory ? text('Recently played', 'Écoutés récemment') : text('Liked Songs', 'Titres likés'),
-      body || empty(), pageOptions);
+      body || empty(record?.partial ? text('This information was not recovered from the backup.', 'Ces informations n’ont pas été récupérées dans la sauvegarde.') : undefined), pageOptions);
   }
   function nowPlaying(context, route) {
     const { device, pageOptions } = context;

@@ -348,7 +348,19 @@
       conv: function (el) { ui.push({ v: 'conv', id: el.dataset.id }); },
       folder: function (el) { ui.push({ v: 'folder', id: el.dataset.id }); },
       info: function (el) { ui.push({ v: 'info', id: el.dataset.id }); },
-      ro: function () { ui.toast(NS.S.active === NS.mainDev() ? 'It’s his phone. You can read it, not write from it.' : 'Read-only forensic copy · sending is disabled'); },
+      ro: function () {
+        var fr = NS.language() === 'fr';
+        if (NS.S.active !== NS.mainDev()) {
+          ui.toast(fr ? 'Copie en lecture seule · envoi de messages désactivé' : 'Read-only forensic copy · sending is disabled');
+          return;
+        }
+        var route = ui.route(), conv = route && route.v === 'conv' ? NS.rec('convs', route.id) : null;
+        var dialogue = conv && conv.live ? NS.dialoguesFor(conv.live).slice(-1)[0] : null;
+        var canReply = dialogue && (dialogue.opts || []).some(function (option) { return !option.req || NS.okReal(option.req); });
+        ui.toast(canReply
+          ? (fr ? 'Choisis l’une des réponses proposées.' : 'Choose one of the replies above.')
+          : (fr ? 'Tu ne peux pas contacter cette personne pour le moment. Poursuis ton enquête.' : 'You can’t message this person right now. Keep investigating.'));
+      },
       choose: function (el) { NS.choose(el.dataset.d, +el.dataset.i); ui.rerender(); },
       withheld: function () { ui.dialog({ title: 'Restricted record', text: 'This conversation is encrypted. Evidence Lab can release it once the contact has been identified.', buttons: [{ label: 'OK', pri: true }] }); },
       openPhoto: function (el) { ui.openPhoto(el.dataset.id, { list: el.dataset.list ? el.dataset.list.split(',') : null }); },
