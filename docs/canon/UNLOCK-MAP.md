@@ -5,6 +5,8 @@ Source: branch `claude/progression-map-draft` at `e816bcf` (base `main`). Everyt
 
 ## 1. How progression works (the minimum you need)
 
+The Evidence notebook shows 10% for each of the first nine story phases, 95% after the final choice and 100% once either epilogue finishes. Optional theory entries become available at 0%, 30% and 60%. Their contents belong to the player's save. Leaving a page blank, editing it or naming any suspect has no effect on story flags, proof requirements or endings.
+
 - **Flags.** Everything is a flag in `NS.S.flags`. The ones used by the unlock chain:
   `dev:<device>` (device added to the case, set by an action `{"device": ...}`),
   `in:<device>` (device opened: swipe-up on a phone without a passcode, correct passcode otherwise),
