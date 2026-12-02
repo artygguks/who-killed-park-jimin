@@ -121,6 +121,12 @@
       if (state.app && state.app !== 'evidence' && !dev.apps.includes(state.app)) state.app = null;
       for (const app of Object.keys(state.nav || {})) if (app !== 'evidence' && !dev.apps.includes(app)) delete state.nav[app];
     }
+    if (NS.author.local) {
+      NS.preview.studio = NS.preview.all = NS.preview.quiet = true;
+      NS.setLanguage(NS.S.settings.language || NS.lsGet('nsfp_language') || 'en');
+      ui.renderAll();
+      return;
+    }
     ui.renderAll();
     NS.checkEvents();
     var go = function () { ui.renderAll(); NS.checkEvents(); if (NS.S.ending && NS.has('epilogueDone') && !NS.has('endSeen')) ui.showEnd(); };

@@ -181,7 +181,7 @@
       (dv.signal === 'none' ? '<span style="font-size:13px;font-weight:600">' + esc(dv.carrier || 'SOS') + '</span>' : '<svg width="17" height="12" viewBox="0 0 17 12"><path d="M8.5 2.3c2.4 0 4.6.9 6.3 2.4l1.2-1.3A10.6 10.6 0 0 0 8.5.5 10.6 10.6 0 0 0 1 3.4l1.2 1.3a9 9 0 0 1 6.3-2.4zm0 3.6c1.4 0 2.7.5 3.7 1.4l1.2-1.3a7.3 7.3 0 0 0-9.8 0l1.2 1.3c1-.9 2.3-1.4 3.7-1.4zm0 3.5c-.6 0-1.1.2-1.5.6L8.5 11.6 10 10c-.4-.4-.9-.6-1.5-.6z" fill="currentColor"/></svg>') +
       '<span class="bat"><svg width="27" height="13" viewBox="0 0 27 13"><rect x=".5" y=".5" width="22" height="12" rx="3.6" fill="none" stroke="currentColor" opacity=".4"/><rect x="2" y="2" width="' + (19 * bat / 100).toFixed(1) + '" height="9" rx="2.2" fill="' + batCol + '"/><path d="M24.5 4.5v4c.8-.3 1.3-1.1 1.3-2s-.5-1.7-1.3-2z" fill="currentColor" opacity=".45"/></svg></span></span>';
     var D = NS.D();
-    var lightTop = D.app && D.unlocked && !ui.isDark() && !ui._darkTop;
+    var lightTop = D.app && (D.unlocked || NS.preview.all) && !ui.isDark() && !ui._darkTop;
     els.sbar.classList.toggle('dark', !!lightTop);
     els.homebar.classList.toggle('dark', !!lightTop);
   }
@@ -240,6 +240,7 @@
     els.pass.classList.remove('on');
   }
   ui.unlockAttempt = function () {
+    if (NS.preview.all) { ui.renderAll(); ui.home(); return; }
     if (needsCode()) { renderPass(); els.pass.classList.add('on'); els.lock.classList.add('out'); els.wall.classList.add('dim'); return; }
     finishUnlock();
   };
@@ -379,7 +380,7 @@
   ui.home = function () {
     closeOverlays();
     var D = NS.D();
-    if (!D.unlocked) return;
+    if (!D.unlocked && !NS.preview.all) return;
     D.crumb = null;
     if (D.app) { saveScroll(); D.app = null; NS.save(); closeAppWin(); renderHome(); }
     else { var pg = els.home.querySelector('.pages'); if (pg) pg.scrollTo({ left: 0, behavior: 'smooth' }); }
@@ -519,7 +520,7 @@
   ui.openEvidence = function (r) {
     var main = NS.mainDev();
     if (NS.S.active !== main && NS.devAuthorized(main)) { ui.switchDevice(main, function () { ui.openEvidence(r); }); return; }
-    var D = NS.D(); if (!D.unlocked) openEvidenceOverLock(r); else openApp('evidence', r ? Object.assign({ reset: true }, r) : { reset: true, v: 'root' });
+    var D = NS.D(); if (!D.unlocked && !NS.preview.all) openEvidenceOverLock(r); else openApp('evidence', r ? Object.assign({ reset: true }, r) : { reset: true, v: 'root' });
   };
 
   /* ---------------- overlays: NC, CC, switcher, spotlight, folder ---------------- */
@@ -566,7 +567,7 @@
       var unread = devUnread(d.id);
       return '<button class="swc' + (d.id === cur ? ' cur' : '') + '" data-a="swDev" data-d="' + esc(d.id) + '"><span class="shead">' + h.av(d.owner, 26) + '<span>' + esc(d.label || d.id) + '</span></span>' +
         '<span class="scard" style="' + (url ? 'background-image:url(\'' + url + '\')' : 'background:' + (w.css || '#333')) + '"><span class="stime">' + esc(NS.clockTxt(now)) + '</span>' + (unread ? '<span class="badge ublob" style="position:absolute">' + unread + '</span>' : '') +
-        '<span class="sin glass-dark">' + esc(d.source || 'Recovered device') + '<br><b>' + (D.unlocked || !d.passcode ? (D.app ? 'Last open: ' + esc(ui.appName(D.app)) : 'Unlocked') : 'Locked · passcode required') + '</b></span></span>' +
+        '<span class="sin glass-dark">' + esc(d.source || 'Recovered device') + '<br><b>' + (NS.preview.all || D.unlocked || !d.passcode ? (D.app ? 'Last open: ' + esc(ui.appName(D.app)) : 'Unlocked') : 'Locked · passcode required') + '</b></span></span>' +
         '<span class="ssub">' + esc(d.sub || '') + '</span></button>';
     }).join('') + '</div><div class="swhint">Tap a device to switch · Evidence keeps one shared case file</div>';
     els.switcher.classList.add('on');
@@ -595,7 +596,7 @@
   function messageIsOpen(n) {
     if (!n || n.kind === 'device' || !n.go || !NS.S) return false;
     var D = NS.D(), r = ui.route(), g = n.go;
-    if (!D.unlocked || !r || !els.appwin.classList.contains('on')) return false;
+    if ((!D.unlocked && !NS.preview.all) || !r || !els.appwin.classList.contains('on')) return false;
     if (g.dev && g.dev !== NS.S.active) return false;
     if (n.app === 'messages' && g.app === 'messages') {
       return D.app === 'messages' && r.v === 'conv' && g.r && g.r.v === 'conv' && r.id === g.r.id;
@@ -756,7 +757,7 @@
       var onLock = !!el.closest('.lock');
       closeOverlays();
       if (onLock) { if (n && n.live) goNotif(n); else ui.unlockAttempt(); return; }
-      if (n) { if (n.live) goNotif(n); else if (n.go) ui.go(n.go); else if (n.app && NS.D().unlocked) openApp(n.app); }
+      if (n) { if (n.live) goNotif(n); else if (n.go) ui.go(n.go); else if (n.app && (NS.D().unlocked || NS.preview.all)) openApp(n.app); }
     },
     ncClear: function () { NS.S.notifs = NS.S.notifs.filter(function (n) { return !n.live; }); NS.save(); ui.openNC(); },
     ccDark: function () { var D = NS.D(); D.theme = ui.isDark() ? 'light' : 'dark'; NS.save(); applyTheme(); ui.openCC(); ui.rerender(); renderStatus(); },
@@ -834,7 +835,7 @@
         var wasHeld = held; cancelHold();
         if (dy < -40 && wasHeld) { ui.openSwitcher(); return; }
         if (dy < -40 || (!moved && Math.abs(dy) < 6 && Math.abs(dx) < 6)) {
-          if (!NS.D().unlocked) ui.unlockAttempt();
+          if (!NS.D().unlocked && !NS.preview.all) ui.unlockAttempt();
           else if (dy < -40 && dt > 520) ui.openSwitcher();
           else ui.home();
         }
@@ -923,7 +924,7 @@
     document.body.classList.toggle('mobile', !!mobile);
     var fr = $('#frame'); if (!fr) return;
     if (mobile) { fr.style.transform = ''; return; }
-    var studioW = document.body.classList.contains('studio-on') ? Math.min(620, window.innerWidth * .52) : 0;
+    var studioW = document.body.classList.contains('studio-on') && !document.body.classList.contains('st-phone') ? Math.min(620, window.innerWidth * .52) : 0;
     var availW = window.innerWidth - studioW - 140, availH = window.innerHeight - 40;
     var sc = Math.min(1, availH / 876, availW / 417);
     fr.style.transform = 'scale(' + Math.max(.45, sc).toFixed(3) + ')';

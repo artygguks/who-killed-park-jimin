@@ -41,7 +41,7 @@
   NS.char = function (id) { return NS.rec('characters', id) || { id: id, name: id, color: '#8e8e93' }; };
 
   /* ---------- state ---------- */
-  var SAVE_KEY = 'nsfp_save_v2';
+  var SAVE_KEY = window.NS_LOCAL_STUDIO && !window.claude?.use ? 'nsfp_writer_save_v2' : 'nsfp_save_v2';
   NS.freshState = function () {
     var M = (NS.ST && NS.ST.meta.main) || {};
     return {

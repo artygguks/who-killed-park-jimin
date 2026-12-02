@@ -20,6 +20,26 @@ const image = {
     page.on('pageerror', error => errors.push(error.message));
     await page.goto(url);
     await page.waitForFunction(() => window.NS?.canEdit && document.querySelector('#wi-bar'));
+    // Fresh author builds open all devices without any player unlock or opening sequence.
+    assert.deepEqual(await page.evaluate(()=>[
+      NS.preview.all,NS.preview.studio,document.body.classList.contains('st-phone'),
+      document.querySelectorAll('.intro,.brief,.language-panel').length,
+      NS.devList().length,NS.list('devices').length
+    ]),[true,true,true,0,9,9]);
+    const picker=page.locator('#wi-bar [data-phone]');
+    for(const id of ['jimin','hoseok','taehyung','sehyun','seokjin_work','seokjin','namjoon','jaehyun','mingyu']){
+      await picker.selectOption(id);
+      await page.waitForFunction(id=>NS.S.active===id,id);
+      await page.waitForFunction(()=>!document.querySelector('.devswap.on'));
+      assert.equal(await page.locator('.lock.out').count(),1);
+      assert.equal(await page.locator('.pass.on').count(),0);
+      assert.equal(await page.evaluate(()=>NS.devAuthorized(NS.S.active)),true);
+    }
+    await page.locator('#wi-bar [data-studio]').click();
+    assert.equal(await page.locator('#studio').isVisible(),true);
+    await page.locator('#wi-bar [data-studio]').click();
+    assert.equal(await page.locator('#studio').isVisible(),false);
+    assert.ok(await page.evaluate(()=>NS.preview.all));
     const dialog = page.locator('#wi-dialog');
     const edit = page.locator('#wi-bar [data-mode]');
     const screen = page.locator('#wi-bar [data-screen]');
