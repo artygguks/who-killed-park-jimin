@@ -7,6 +7,7 @@ const type = process.env.BROWSER === 'webkit' ? webkit : chromium;
 const url = process.env.BASE_URL || 'http://127.0.0.1:8765/';
 const accounts = {
   jimin: { lang: 'en', viewport: { width: 375, height: 667 }, playlists: 3, history: 14, liked: 17 },
+  hoseok: { lang: 'fr', viewport: { width: 375, height: 667 }, playlists: 1, history: 0, liked: 0 },
   taehyung: { lang: 'fr', viewport: { width: 320, height: 540 }, playlists: 4, history: 19, liked: 20 },
   sehyun: { lang: 'en', viewport: { width: 390, height: 844 }, playlists: 2, history: 8, liked: 7 },
 };
@@ -20,12 +21,12 @@ async function install(page, phone, lang) {
     save.settings.language = lang;
     save.settings.tutorialSeen = true;
     save.active = phone;
-    for (const id of ['jimin', 'taehyung', 'sehyun']) {
+    for (const id of ['jimin', 'hoseok', 'taehyung', 'sehyun']) {
       save.flags['dev:' + id] = save.flags['in:' + id] = 1;
     }
     for (const event of NS.list('events')) save.fired[event.id] = true;
     NS.S = save;
-    for (const id of ['jimin', 'taehyung', 'sehyun']) {
+    for (const id of ['jimin', 'hoseok', 'taehyung', 'sehyun']) {
       Object.assign(NS.D(id), { auth: true, unlocked: true, lockSeen: true, app: null });
     }
     NS.setLanguage(lang);
@@ -64,7 +65,8 @@ async function libraryTest(page, account) {
   await view.locator('.nav [data-a="back"]').click();
   await view.locator('[data-a="spHistory"]').click();
   assert.equal(await view.locator('.sp-scroll .sp-track').count(), account.history);
-  assert.ok(await view.locator('.sp-scroll .sp-section h2').count() > 1, 'history grouped by date');
+  if (account.history) assert.ok(await view.locator('.sp-scroll .sp-section h2').count() > 1, 'history grouped by date');
+  else assert.ok(await view.getByText('Ces informations n’ont pas été récupérées dans la sauvegarde.').isVisible());
 }
 
 async function optionalEvidenceAndResume(page) {
