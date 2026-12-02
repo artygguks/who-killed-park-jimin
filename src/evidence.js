@@ -305,6 +305,28 @@
   }
 
   /* ---------- files ---------- */
+  function awaitingInterviewReview() {
+    var work = NS.mainDev();
+    return NS.has('req:r_last') && NS.list('docs').some(function (d) {
+      if (d.device !== 'evidence' || !d.req || (d.t && !NS.timeOk(d.t, work))) return false;
+      var missing = [].concat(d.req).filter(function (condition) { return !NS.okReal(condition); });
+      if (missing.length !== 1 || !missing[0].startsWith('heard:')) return false;
+      var recording = NS.rec('audio', missing[0].slice(6));
+      return recording && recording.device === work && NS.visible(recording, work);
+    });
+  }
+  function interviewReviewPrompt() {
+    var french = NS.language() === 'fr';
+    return '<p class="hintp" data-verbatim>' + (french
+      ? 'Les résumés se débloquent après la consultation des enregistrements correspondants.'
+      : 'Review each interview recording to open its summary.') + '</p>' +
+      '<button class="bigbtn sec" data-a="reviewCaseRecordings" data-verbatim>' +
+      (french ? 'Ouvrir Dictaphone' : 'Open Voice Memos') + '</button>';
+  }
+  ui.actions.reviewCaseRecordings = function (button) {
+    if (button.closest('.sheet')) ui.closeLayer();
+    ui.go({ dev: NS.mainDev(), app: 'voicememos', r: { v: 'root' } });
+  };
   function filesView() {
     var ds = NS.list('docs', function (d) { return d.device === 'evidence' && NS.visible(d); }).sort(function (a, b) { return (b.t || '') > (a.t || '') ? 1 : -1; });
     var groups = {}; ds.forEach(function (d) { (groups[d.folder || 'Case documents'] = groups[d.folder || 'Case documents'] || []).push(d); });
@@ -312,7 +334,7 @@
     var html = h.nav({ back: 'Evidence', title: 'Case Files' }) + '<div class="scroll evi">' + big('Case files', 'Documents released to you by the investigators.') +
       Object.keys(groups).sort().map(function (g) { return '<div class="gh">' + esc(g) + '</div><div class="grp">' + groups[g].map(function (d) { return '<button class="row" data-a="go" data-v="doc" data-id="' + esc(d.id) + '"' + h.lp('docs:' + d.id) + '><span class="sq" style="background:' + (d.conf ? '#b3261e' : '#5e5ce6') + '">' + NS.ic.doc + '</span><span class="rb"><span class="rt">' + esc(d.title) + '</span><span class="rs">' + esc((d.t ? NS.fullDate(d.t) + ' · ' : '') + (d.kind || 'Document')) + '</span></span></button>'; }).join('') + '</div>'; }).join('') +
       (aud.length ? '<div class="gh">Recordings</div><div class="grp">' + aud.map(function (a) { return '<button class="row" data-a="tmAud" data-id="' + esc(a.id) + '"' + h.lp('audio:' + a.id) + '><span class="sq" style="background:#ff453a">' + NS.ic.wave + '</span><span class="rb"><span class="rt">' + esc(a.title) + '</span><span class="rs">' + esc(NS.fullDate(a.t)) + '</span></span></button>'; }).join('') + '</div>' : '') +
-      (ds.length || aud.length ? '' : NS.h.empty('No case files yet')) + '</div>';
+      (awaitingInterviewReview() ? interviewReviewPrompt() : ds.length || aud.length ? '' : NS.h.empty('No case files yet')) + '</div>';
     return view(html, { grouped: true });
   }
 
@@ -409,7 +431,11 @@
   };
   function showHint(more) {
     var res = NS.askHint(more);
-    if (res.none) { ui.sheet({ title: 'Stuck?', html: '<p class="hintp">Nothing is blocking you right now. Read what’s new on his phone, then go back over the older phones with what you know now.</p>' }); return; }
+    if (res.none) {
+      ui.sheet({ title: 'Stuck?', html: awaitingInterviewReview() ? interviewReviewPrompt()
+        : '<p class="hintp">Nothing is blocking you right now. Read what’s new on his phone, then go back over the older phones with what you know now.</p>' });
+      return;
+    }
     var html = res.shown.map(function (x, i) { return '<div class="hintstep"><span>' + (i + 1) + '</span><p>' + esc(x) + '</p></div>'; }).join('') +
       (res.shown.length < res.total ? '<button class="bigbtn sec" data-a="hintMore" style="margin:14px 0 4px">Show a bigger nudge</button>' : '<p class="hintp" style="opacity:.7">That’s the whole answer.</p>');
     ui.sheet({ title: 'Stuck?', html: html });
