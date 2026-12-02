@@ -103,3 +103,48 @@ for(const path of ['canon','alt']){
 }
 ok('solver completes both endings');
 console.log('PASS: '+n+' spoiler checks.');
+
+
+// #57: supplemental witness recordings and device access must not become early clues.
+{
+  const ids=['jaehyun','mingyu'];
+  const event=rec('events','e_witness_phones');
+  const chat=rec('convs','c_jaehyun_mingyu');
+  const gate=['req:r_social','view:d_cctv_2025','iv:iv_jaehyun','iv:iv_mingyu'];
+  assert.equal(JSON.stringify(event.when),JSON.stringify(gate));
+  assert.equal(JSON.stringify(chat.members),JSON.stringify(ids));
+  assert.equal(JSON.stringify(chat.devices),JSON.stringify(ids));
+  fresh();
+  assert.ok(!N.okReal(event.when));
+  for (const id of ids) {
+    assert.ok(!N.devAuthorized(id));
+    assert.ok(!N.visible(rec('audio','a_int_'+id),'seokjin_work'));
+  }
+  assert.ok(!N.visible(chat,'jaehyun'));
+  assert.equal(N.itemInfo('m:c_jaehyun_mingyu:wm32'),null);
+  N.S.clock={t:'2026-02-13T23:10',at:Date.now()};
+  N.S.flags['req:r_last']=1;
+  for (const id of ids) assert.ok(N.visible(rec('audio','a_int_'+id),'seokjin_work'));
+  N.S.clock={t:'2026-02-21T02:58',at:Date.now()};
+  for (const missing of gate) {
+    fresh(Object.fromEntries(gate.filter(x=>x!==missing).map(x=>[x,1])));
+    assert.ok(!N.okReal(event.when),missing+' must be required');
+    assert.ok(!N.visible(chat,'jaehyun'));
+  }
+  fresh(Object.fromEntries(gate.map(x=>[x,1])));
+  N.S.clock={t:'2026-02-21T02:58',at:Date.now()};
+  assert.ok(N.okReal(event.when));
+  assert.ok(!N.visible(chat,'jaehyun'),'conversation waits for handoff');
+  N.S.flags['ev:e_witness_phones']=1;
+  assert.ok(!N.visible(chat,'mingyu'),'conversation waits for device authorization');
+  for(const id of ids) N.S.flags['dev:'+id]=1;
+  for(const id of ids) {
+    assert.ok(N.devAuthorized(id));
+    assert.ok(N.visible(chat,id));
+    assert.ok(chat.msgs.every(m=>m.t<=N.dev(id).now));
+  }
+  for(const table of ['requests','interviews','deduction','endings']) {
+    assert.ok(!/a_int_jaehyun|a_int_mingyu|c_jaehyun_mingyu|e_witness_phones|dev:jaehyun|dev:mingyu/.test(JSON.stringify(N.BASE[table])),table+' must not depend on supplemental witnesses');
+  }
+  ok('Optional witness recordings, private chat gates and unchanged required progression');
+}

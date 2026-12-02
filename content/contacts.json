@@ -228,5 +228,35 @@
     "phone": "010-3212-7777",
     "id": "k_nj_wife",
     "avatar": "media/stream.webp"
+  },
+  "k_w_jaehyun_mingyu": {
+    "id": "k_w_jaehyun_mingyu",
+    "device": "jaehyun",
+    "char": "mingyu",
+    "name": "gyu",
+    "phone": "010-4406-0406",
+    "avatar": "none",
+    "req": [
+      "req:r_social",
+      "view:d_cctv_2025",
+      "iv:iv_jaehyun",
+      "iv:iv_mingyu",
+      "dev:jaehyun"
+    ]
+  },
+  "k_w_mingyu_jaehyun": {
+    "id": "k_w_mingyu_jaehyun",
+    "device": "mingyu",
+    "char": "jaehyun",
+    "name": "Jae",
+    "phone": "010-6631-0731",
+    "avatar": "none",
+    "req": [
+      "req:r_social",
+      "view:d_cctv_2025",
+      "iv:iv_jaehyun",
+      "iv:iv_mingyu",
+      "dev:mingyu"
+    ]
   }
 }
