@@ -127,7 +127,7 @@ const url = process.env.BASE_URL || 'http://127.0.0.1:8765/';
     await page.locator('.rd-post [data-a=rdSource]').first().tap();
     await page.waitForFunction(() => NS.D().app === 'safari');
     await page.evaluate(() => {
-      NS.S.flags['ev:e_unlock'] = NS.S.flags['in:jimin'] = true;
+      NS.S.flags['ask_start'] = NS.S.flags['ev:e_unlock'] = NS.S.flags['in:jimin'] = true;
       NS.ui.openEvidence({ v: 'request', id: 'r_last' });
     });
     await page.locator('[data-a=attach][data-id=r_last]').tap();

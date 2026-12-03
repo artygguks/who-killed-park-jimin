@@ -86,7 +86,7 @@ async function restore(page, kind, heard){
           NS.notify({id:'test-other',app:'evidence',title:'Evidence',x:'New device',kind:'device',sound:false});
         });
         await p.locator('.banner.on [data-n=test-active]').waitFor();
-        await p.locator('[data-a=conv][data-id=c_sjw_nj]').tap();
+        await p.locator('[data-a=conv][data-id=c_sjw_nj]').click();
         await p.locator('.banner [data-n=test-active]').waitFor({state:'detached'});
         await p.locator('.banner.on [data-n=test-other]').waitFor();
         assert.equal(await p.locator('.banner [data-n=test-queued]').count(),0);

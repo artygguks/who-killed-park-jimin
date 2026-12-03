@@ -85,7 +85,7 @@ const key = 'notes:n_j_todo';
     await openSettings(other);
     await other.locator('[data-a=go][data-v=game]').click();
     await other.locator('[data-a=restart]').click();
-    await other.getByText('Erase', { exact: true }).click();
+    await other.locator('[role=alertdialog] button.destructive').click();
     await other.locator('#intro [data-i=start]').waitFor();
     assert.equal((await disk(other)).introDone, false);
     await first.bringToFront();
