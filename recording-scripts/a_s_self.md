@@ -16,6 +16,6 @@ No music. No added effects. Leave a natural pause between a question and its ans
 | # | Speaker | 한국어 (record this) | English subtitle | Sous-titre français |
 |---|---|---|---|---|
 | 1 | Kim Sehyun | 나한테 남기는 메모. 1월도 거의 끝났다. | Note to self. January's almost over. | Note pour moi-même. Janvier est presque fini. |
-| 2 | Kim Sehyun | 형이 석 달만 더 버티면 그다음엔 같이 방법을 찾자고 했어. | hyung says three more months and then we'll figure it out together. | Hyung dit qu’il reste trois mois et qu’après on trouvera une solution ensemble. |
-| 3 | Kim Sehyun | 엄마 식당에 좋은 리뷰가 달렸어. 엄마가 그 사진을 네 번이나 보냈어. | Mom's restaurant got a good review. She sent me the photo four times. | Le resto de maman a eu une bonne critique. Elle m’a envoyé la photo quatre fois. |
-| 4 | Kim Sehyun | 그러니까. 지금은— 좋은 일도 있어. 적어 두자. 그래. | So. Things are— there are good things. Write them down. Okay. | Voilà. Ça… y a aussi des trucs bien. Faut les noter. Voilà. |
+| 2 | Kim Sehyun | 형이 석 달만 더 있으래. 석 달. 달력에 써 놓으면 되겠다. | Hyung says three more months. Three months. I can put that on the calendar. | Hyung dit encore trois mois. Trois mois. Je peux les mettre sur le calendrier. |
+| 3 | Kim Sehyun | 엄마가 식당 리뷰 사진을 네 번이나 보냈다. 메시지 전달하는 법을 아직도 모르나 봐. | Mom sent me a picture of the restaurant review four times. She hasn't worked out how forwarding works. | Maman m’a envoyé quatre fois une photo de l’avis sur le restaurant. Elle sait toujours pas transférer un message. |
+| 4 | Kim Sehyun | 오늘 웃었다. 좋았다. 기억하자. | I laughed today. That was nice. Remember that. | J’ai rigolé aujourd’hui. Ça faisait du bien. Faut que je m’en souvienne. |

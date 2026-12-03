@@ -15,11 +15,11 @@ No music. No added effects. Leave a natural pause between a question and its ans
 
 | # | Speaker | 한국어 (record this) | English subtitle | Sous-titre français |
 |---|---|---|---|---|
-| 1 | Kim Taehyung | 안녕하세요. 저는 김태형입니다. 김세현 일 때문에 왔습니다. | Hi. My name is Kim Taehyung. I'm here about Kim Sehyun. | Bonjour. Je m’appelle Kim Taehyung. Je viens vous parler de Kim Sehyun. |
-| 2 | Kim Taehyung | ...아니. 제가 온 건— 다시. | ...No. I'm here about— start again. | … Non. Je viens pour… on recommence. |
-| 3 | Kim Taehyung | 1년 전에 뭔가를 봤는데 아무 말도 안 했습니다. | A year ago I saw something and I said nothing. | Il y a un an, j’ai vu quelque chose et j’ai rien dit. |
-| 4 | Kim Taehyung | 그 애가 죽은 날 밤에 세 사람이 본관으로 들어가는 걸 봤어요. 누군지도 알아요. | I saw three people walk into the main building the night he died. I know who they were. | Le soir où il est mort, j’ai vu trois personnes entrer dans le bâtiment principal. Je sais qui c’était. |
-| 5 | Kim Taehyung | 그리고 저는 다시 자러 갔어요. | And I went back to bed. | Et je suis retourné me coucher. |
-| 6 | Kim Taehyung | 그게— 그게 다예요. 제가 한 건 그게 다예요. 다시 자러 간 거. | That's— that's the whole thing. That's all I did. I went back to bed. | C’est… c’est tout. C’est tout ce que j’ai fait. Je suis retourné me coucher. |
+| 1 | Kim Taehyung | 자. 김태형. 김세현에 대해서요. | Okay. Kim Taehyung. About Kim Sehyun. | Bon. Kim Taehyung. À propos de Kim Sehyun. |
+| 2 | Kim Taehyung | 아니. 이렇게 시작하는 게 아닌데. | No. That's not how you start. | Non. C’est pas comme ça qu’on commence. |
+| 3 | Kim Taehyung | 왜 일 년이나 걸렸는지 어떻게 설명하지. | I don't know how to explain why it took me a year. | Je sais pas comment expliquer pourquoi il m’a fallu un an. |
+| 4 | Kim Taehyung | 그날 밤에 세 명이 본관에 들어가는 걸 봤어요. 누군지 알았고 제 방에서 보였어요. | I saw three people go into the main building that night. I knew who they were. I could see them from my room. | J’ai vu trois personnes entrer dans le bâtiment principal ce soir-là. Je savais qui c’était. Je les voyais depuis ma chambre. |
+| 5 | Kim Taehyung | 그리고 아무것도 안 했어요. | And I did nothing. | Et j’ai rien fait. |
+| 6 | Kim Taehyung | 왜 내려가지 않았냐고 물으면... 뭐라고 대답해? | If they ask why I didn't go downstairs... What am I supposed to say? | S’ils me demandent pourquoi je suis pas descendu... Je suis censé dire quoi ? |
 | 7 | Kim Taehyung | ... | ... | ... |
 | 8 | Kim Taehyung | 오늘 밤은 못 하겠다. | I can't do this tonight. | J’y arrive pas ce soir. |
