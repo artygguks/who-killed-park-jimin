@@ -21,7 +21,7 @@
     var s = NS.S.saved[key] || {};
     var dv = info.dev && NS.dev(info.dev);
     var src = [dv && dv.label, NS.ui.appName(info.app), info.t ? NS.fullDate(info.t) : ''].filter(Boolean).join(' · ');
-    return '<button class="item' + (opts.sel ? ' sel' : '') + '" data-a="' + (opts.act || 'evOpen') + '" data-k="' + esc(key) + '"' + (opts.noLp ? '' : h.lp(key)) + '>' + itemThumb(info) + '<span class="ib"><b>' + esc(info.title || '') + '</b><p>' + esc(info.text || '') + '</p><small>' + esc(src) + '</small>' + (s.note ? '<small style="display:block;color:var(--blue)">✎ ' + esc(s.note) + '</small>' : '') + '</span>' + (opts.check ? '<span class="ck">' + (opts.sel ? NS.ic.check : '') + '</span>' : '') + '</button>';
+    return '<button class="item' + (opts.sel ? ' sel' : '') + '" data-a="' + (opts.act || 'evOpen') + '" data-k="' + esc(key) + '"' + (opts.noLp ? '' : h.lp(key)) + '>' + itemThumb(info) + '<span class="ib"><b>' + esc(info.title || '') + '</b><p>' + esc(info.text || '') + '</p><small>' + esc(src) + '</small>' + (s.note ? '<small style="display:block;color:var(--blue)">✎ ' + esc(s.note) + '</small>' : '') + (opts.status ? NS.evidenceBadge(key,opts.requestId) : '') + '</span>' + (opts.check ? '<span class="ck">' + (opts.sel ? NS.ic.check : '') + '</span>' : '') + '</button>';
   }
 
   var A = NS.apps.evidence = {
@@ -74,7 +74,7 @@
       openReqs: function (el) { ui.push({ v: 'requests' }); },
       req: function (el) { ui.push({ v: 'request', id: el.dataset.id }); },
       attach: function (el) { sel.items = []; ui.push({ v: 'attach', id: el.dataset.id }); },
-      toggleSel: function (el) { var k = el.dataset.k, i = sel.items.indexOf(k); if (i >= 0) sel.items.splice(i, 1); else sel.items.push(k); el.classList.toggle('sel', i < 0); el.querySelector('.ck').innerHTML = i < 0 ? NS.ic.check : ''; var b = document.querySelector('#sendReq'); if (b) { b.disabled = !sel.items.length; b.textContent = sel.items.length ? 'Check ' + sel.items.length + ' item' + (sel.items.length > 1 ? 's' : '') : 'Select evidence'; } },
+      toggleSel: function (el) { var k = el.dataset.k, i = sel.items.indexOf(k); if(i<0&&NS.evidenceStatus(k,ui.route().id)!=='green'){ui.toast(NS.language()==='fr'?'Cette preuve ne correspond pas à cette piste.':'This evidence does not match this lead.');return;} if (i >= 0) sel.items.splice(i, 1); else sel.items.push(k); el.classList.toggle('sel', i < 0); el.querySelector('.ck').innerHTML = i < 0 ? NS.ic.check : ''; var b = document.querySelector('#sendReq'); if (b) { b.disabled = !sel.items.length; b.textContent = sel.items.length ? 'Check ' + sel.items.length + ' item' + (sel.items.length > 1 ? 's' : '') : 'Select evidence'; } },
       sendReq: function (el) {
         var rid = el.dataset.id, rq = NS.rec('requests', rid);
         var proof = sel.items.filter(function (key) { return !NS.itemInfo(key)?.optional; });
@@ -126,7 +126,7 @@
   /* ---------- root ---------- */
   function rootView() {
     var reqs = NS.requestsVisible();
-    var saved = NS.S.savedOrder.length;
+    var saved = NS.S.savedOrder.filter(k=>NS.evidenceStatus(k)!=='used').length;
     var devs = NS.devList();
     var ded = NS.rec('deduction', 'main');
     var dedOn = ded && NS.okReal(ded.req) && !NS.has('deduced');
@@ -138,7 +138,7 @@
     ];
     var noteTiles = [
       ['requests', 'Leads', reqs.length ? reqs.length + ' open' : 'None open', NS.ic.flag, '#30d158', reqs.length],
-      ['saved', 'Saved', saved + ' item' + (saved === 1 ? '' : 's'), NS.ic.bookmarkFill, '#ff9f0a', 0],
+      ['saved', NS.language()==='fr'?'Preuves collectées':'Collected evidence', saved + ' item' + (saved === 1 ? '' : 's'), NS.ic.bookmarkFill, '#ff9f0a', 0],
       ['poi', 'People', 'Who’s who, your suspicions', NS.ic.people, '#bf5af2', 0],
       ['timeline', 'Timeline', 'What happened when', NS.ic.timeline, '#ff375f', 0],
       ['compare', 'Compare', 'Side by side', NS.ic.compare, '#5e5ce6', 0],
@@ -277,17 +277,21 @@
   function savedView(r) {
     var seg = r.sub || 'all';
     var keys = NS.S.savedOrder.slice().reverse();
+    var used=keys.filter(k=>NS.evidenceStatus(k)==='used');
+    var collected=keys.filter(k=>NS.evidenceStatus(k)!=='used');
     var filt = keys.filter(function (k) {
+      if(seg==='used')return used.includes(k);
+      if(!collected.includes(k))return false;
       var info = NS.itemInfo(k); if (!info) return false;
       if (seg === 'all') return true;
       if (seg === 'msg') return ['messages', 'evidence', 'glimpse', 'chirp'].indexOf(info.app) >= 0 && !info.img;
       if (seg === 'media') return !!info.img || info.app === 'voicememos' || info.app === 'photos';
       return ['mail', 'files', 'notes', 'safari', 'calendar', 'phone'].indexOf(info.app) >= 0;
     });
-    var html = h.nav({ back: 'Evidence', title: 'Saved' }) + '<div class="scroll evi">' + big('Saved evidence', keys.length + ' item' + (keys.length === 1 ? '' : 's') + ' · tap to open at the source') +
-      '<div class="seg">' + [['all', 'All'], ['msg', 'Messages'], ['media', 'Media'], ['docs', 'Records']].map(function (s) { return '<button class="' + (seg === s[0] ? 'on' : '') + '" data-a="seg" data-s="' + s[0] + '">' + s[1] + '</button>'; }).join('') + '</div>' +
+    var html = h.nav({ back: 'Evidence', title: 'Saved' }) + '<div class="scroll evi">' + big(NS.language()==='fr'?'Preuves':'Evidence', NS.language()==='fr'?'Vert : prête · Orange : plus tard · Rouge : non pertinente':'Green: ready · Orange: later · Red: not relevant') +
+      '<div class="seg">' + [['all', NS.language()==='fr'?'Collectées':'Collected'], ['used', (NS.language()==='fr'?'Utilisées':'Used')+' ('+used.length+')']].map(function (s) { return '<button class="' + (seg === s[0] ? 'on' : '') + '" data-a="seg" data-s="' + s[0] + '">' + s[1] + '</button>'; }).join('') + '</div>' +
       '<div class="searchf">' + NS.ic.search + '<input placeholder="Search saved evidence" data-efilter="1"></div>' +
-      '<div class="grp">' + (filt.length ? filt.map(function (k) { return itemRow(k); }).join('') : NS.h.empty('Nothing saved yet', 'Long-press a message, photo or document on any device and choose “Save to Evidence”.')) + '</div></div>';
+      '<div class="grp">' + (filt.length ? filt.map(function (k) { return itemRow(k,{status:true}); }).join('') : NS.h.empty('Nothing saved yet', 'Long-press a message, photo or document on any device and choose “Save to Evidence”.')) + '</div></div>';
     return view(html, { grouped: true });
   }
 
@@ -315,9 +319,11 @@
   function attachView(r) {
     var q = NS.rec('requests', r.id);
     var keys = NS.S.savedOrder.slice().reverse();
+    keys=keys.filter(k=>NS.evidenceStatus(k)!=='used'||NS.requestAccepts(q,k));
+    keys.sort((a,b)=>({green:0,orange:1,red:2,used:3}[NS.evidenceStatus(a,q.id)]-({green:0,orange:1,red:2,used:3}[NS.evidenceStatus(b,q.id)])));
     var html = h.nav({ back: 'Request', title: 'Attach' }) + '<div class="scroll evi">' + big('Attach evidence', 'Choose the saved items that make the case. Only what you send is considered.') +
       '<div class="searchf">' + NS.ic.search + '<input placeholder="Search saved evidence" data-efilter="1"></div>' +
-      '<div class="grp">' + (keys.length ? keys.map(function (k) { return itemRow(k, { act: 'toggleSel', check: true, sel: sel.items.indexOf(k) >= 0, noLp: true }); }).join('') : NS.h.empty('No saved evidence', 'Save items from the devices first.')) + '</div></div>' +
+      '<div class="grp">' + (keys.length ? keys.map(function (k) { return itemRow(k, { act: 'toggleSel', check: true, sel: sel.items.indexOf(k) >= 0, noLp: true, status:true, requestId:q.id }); }).join('') : NS.h.empty('No saved evidence', 'Save items from the devices first.')) + '</div></div>' +
       '<div style="position:absolute;left:0;right:0;bottom:24px;z-index:30"><button class="bigbtn" id="sendReq" data-a="sendReq" data-id="' + esc(q.id) + '"' + (sel.items.length ? '' : ' disabled') + '>' + (sel.items.length ? 'Check ' + sel.items.length + ' item' + (sel.items.length > 1 ? 's' : '') : 'Select evidence') + '</button></div>';
     return view(html, { grouped: true });
   }
