@@ -665,6 +665,7 @@
       var pid = list[idx], p = NS.rec('photos', pid) || {};
       var key = 'photos:' + pid;
       NS.viewed('photos', pid);
+      wrap.dataset.evidenceSource=key;
       wrap.innerHTML = '<div class="phead"><button class="nb glass-dark" data-pv="close" aria-label="Close" style="height:44px;min-width:44px;border-radius:22px;display:flex;align-items:center;justify-content:center;padding:0 12px">' + NS.ic.back + '</button><div class="pt"><b>' + esc(NS.fullDate(p.t)) + '</b>' + esc(NS.hm(p.t)) + '</div><button class="nb glass-dark" data-pv="info" aria-label="Info" style="height:44px;width:44px;border-radius:22px;display:flex;align-items:center;justify-content:center">' + NS.ic.info + '</button></div>' +
         (NS.photoPending(p) ? missingCard(p, pid) : p.video && NS.safeUrl(p.video) ? videoBlock(p) : '<div class="pimg"><img src="' + h.photoUrl(pid) + '" alt="' + esc(p.alt || p.cap || 'Photo') + '" style="transform:scale(' + zoom + ')"></div>') +
         '<div class="pfoot"><button class="glass-dark" data-pv="prev" style="height:44px;width:44px;border-radius:22px;display:flex;align-items:center;justify-content:center;opacity:' + (idx > 0 ? 1 : .3) + '" aria-label="Previous">' + NS.ic.back + '</button>' +
