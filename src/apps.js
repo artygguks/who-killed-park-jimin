@@ -834,7 +834,13 @@
   function docView(r, c, backLabel) {
     var d = NS.rec('docs', r.id);
     // Restored routes bypass ui.openDoc; the renderer must enforce the same gates.
-    if (!d || (!NS.preview.all && (!NS.visible(d, c.devId) || !NS.visible(d, typeof d.device === 'string' ? d.device : c.devId) || NS.docLocked?.(r.id)))) return view(h.nav({ back: backLabel || '' }) + h.empty('Document unavailable'));
+    // Filed follow-ups belong to the shared case, not to the active phone's frozen snapshot.
+    // The filing flag is authoritative, even if a scripted event later moves the case clock back.
+    var filedCaseStatement = d && backLabel === 'Case Files' && d.device === 'evidence' && d.filedBy;
+    var unavailable = d && (filedCaseStatement
+      ? !NS.has('iv:' + d.filedBy) || !NS.visible(d, 'evidence')
+      : !NS.visible(d, c.devId) || !NS.visible(d, typeof d.device === 'string' ? d.device : c.devId));
+    if (!d || (!NS.preview.all && (unavailable || NS.docLocked?.(r.id)))) return view(h.nav({ back: backLabel || '' }) + h.empty('Document unavailable'));
     if (!NS.preview.all && backLabel === 'Files' && !devHas(c.devId, d)) return view(h.nav({ back: 'Files' }) + h.empty('Document unavailable'));
     if (!NS.preview.all && backLabel === 'Case Files' && d.device && d.device !== 'evidence' && !devHas(c.devId, d) && ![].concat(d.device).some(function (id) { return NS.devAuthorized(id) && NS.D(id).unlocked; })) return view(h.nav({ back: 'Case Files' }) + h.empty('Document unavailable'));
     return view(h.nav({ back: backLabel || '', title: d.title, right: h.icbtn(NS.ic.search, 'docFind', '', 'Find in document') + h.icbtn(NS.isSaved('docs:' + d.id) ? NS.ic.bookmarkFill : NS.ic.bookmark, 'saveDoc', ' data-id="' + esc(d.id) + '"', 'Save to Evidence') }) +
