@@ -704,8 +704,8 @@
   },
   "namjoon": {
     "owner": "namjoon",
-    "label": "Det. Kim Namjoon · confidential archive",
-    "short": "Namjoon",
+    "label": "Kim Namjoon · personal iPhone / confidential archive",
+    "short": "Namjoon · Personal",
     "order": 7,
     "model": "iPhone 16 Pro",
     "os": "27.1",
@@ -925,6 +925,80 @@
       {
         "t": "2026-02-05T17:40",
         "q": "basketball size for primary school"
+      }
+    ]
+  },
+  "namjoon_work": {
+    "id": "namjoon_work",
+    "owner": "namjoon",
+    "label": "Det. Kim Namjoon · work iPhone",
+    "short": "Namjoon · Work",
+    "order": 10,
+    "model": "iPhone 16e",
+    "os": "27.1",
+    "capacity": "128 GB",
+    "free": "61 GB",
+    "source": "Epilogue · professional case archive",
+    "sub": "Professional correspondence and case records",
+    "theme": "light",
+    "battery": 64,
+    "live": true,
+    "wallpaper": {
+      "css": "linear-gradient(165deg,#59636d,#18232d)",
+      "label": "Work"
+    },
+    "apps": [
+      "messages",
+      "mail",
+      "files",
+      "photos",
+      "notes",
+      "voicememos",
+      "calendar",
+      "phone",
+      "safari",
+      "settings"
+    ],
+    "home": [
+      [
+        "messages",
+        "mail",
+        "files",
+        "photos",
+        "notes",
+        "voicememos",
+        "calendar",
+        "phone",
+        "safari",
+        "settings"
+      ]
+    ],
+    "dock": [
+      "messages",
+      "files",
+      "notes",
+      "mail"
+    ],
+    "contacts": {
+      "seokjin": "Det. Kim Seokjin",
+      "chief": "Chief Oh",
+      "lab": "Forensic laboratory",
+      "guard": "Choi Byungho",
+      "taehyung": "Kim Taehyung"
+    },
+    "lock": [],
+    "recentSearches": [
+      {
+        "t": "2026-02-11T06:10",
+        "q": "Hanseong Academy main office"
+      },
+      {
+        "t": "2026-02-19T10:04",
+        "q": "hanseong main building roof cameras"
+      },
+      {
+        "t": "2026-02-20T02:52",
+        "q": "kim sehyun 2025"
       }
     ]
   }
