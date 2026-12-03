@@ -29,8 +29,8 @@ for (const app of ['spotify','reddit']) {
 }
 // Full-screen photo viewer must not share the gallery's navigation stacking level.
 const galleryCSS = fs.readFileSync(path.join(root,'src/style.css'),'utf8');
-const layer = selector => Number(galleryCSS.match(new RegExp(selector+'\\\\{[^}]*?z-index:(\\\\d+)'))?.[1]);
-assert.ok(layer('\\\\.pview') > layer('\\\\.nav') && layer('\\\\.pview') > layer('\\\\.tabbar'),'Gallery chrome overlays the photo viewer');
+const layer = selector => Number(galleryCSS.match(new RegExp(selector+'\\{[^}]*?z-index:(\\d+)'))?.[1]);
+assert.ok(layer('\\.pview') > layer('\\.nav') && layer('\\.pview') > layer('\\.tabbar'),'Gallery chrome overlays the photo viewer');
 assert.match(galleryCSS,/\.appwin \.stack:has\(> \.pview\) > \.view\{visibility:hidden;pointer-events:none\}/,'Photo viewer must isolate the underlying view without resetting it');
 const devices = Object.values(story.devices);
 assert.equal(new Set(devices.map(d=>d.recentSearches.map(s=>s.q).join('|'))).size, devices.length);
