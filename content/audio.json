@@ -8,7 +8,7 @@
     "dur": 34.505,
     "lines": [
       {
-        "s": 0.0,
+        "s": 0,
         "who": "mayor",
         "x": "Jimin. It's your father."
       },
@@ -126,7 +126,7 @@
     "dur": 39.985,
     "lines": [
       {
-        "s": 0.0,
+        "s": 0,
         "who": "jimin",
         "x": "Okay. Take three. Don't smile too early."
       },
@@ -234,24 +234,24 @@
     "dur": 28.672,
     "lines": [
       {
-        "s": 0.0,
+        "s": 0,
         "who": "jimin",
-        "x": "Hi, Jihyunie. Happy birthday. Fourteen."
+        "x": "Okay, Jihyunie. Fourteen. That's ridiculous."
       },
       {
         "s": 3.852,
         "who": "jimin",
-        "x": "I know Dad won't say it, so I'll say it. You're the best one of us. You still say what you mean."
+        "x": "If Dad starts on grades at dinner, just look at me. I'll change the subject. I've had years of practice."
       },
       {
         "s": 14.089,
         "who": "jimin",
-        "x": "Don't let this family teach you how to perform. Okay? I'm serious."
+        "x": "And if you ever need to tell me something you can't tell them, you can. Seriously."
       },
       {
         "s": 21.268,
         "who": "jimin",
-        "x": "...That's too much. I'll just give you the Lego."
+        "x": "God, why am I making this sound like a graduation speech? You're getting Lego."
       },
       {
         "s": 25.352,
@@ -338,34 +338,34 @@
     "desc": "Recorded the night before he handed over his phone.",
     "lines": [
       {
-        "s": 0.0,
+        "s": 0,
         "who": "taehyung",
-        "x": "Hi. My name is Kim Taehyung. I'm here about Kim Sehyun."
+        "x": "Okay. Kim Taehyung. About Kim Sehyun."
       },
       {
         "s": 6.12,
         "who": "taehyung",
-        "x": "...No. I'm here about— start again."
+        "x": "No. That's not how you start."
       },
       {
         "s": 9.049,
         "who": "taehyung",
-        "x": "A year ago I saw something and I said nothing."
+        "x": "I don't know how to explain why it took me a year."
       },
       {
         "s": 13.286,
         "who": "taehyung",
-        "x": "I saw three people walk into the main building the night he died. I know who they were."
+        "x": "I saw three people go into the main building that night. I knew who they were. I could see them from my room."
       },
       {
         "s": 21.466,
         "who": "taehyung",
-        "x": "And I went back to bed."
+        "x": "And I did nothing."
       },
       {
         "s": 24.011,
         "who": "taehyung",
-        "x": "That's— that's the whole thing. That's all I did. I went back to bed."
+        "x": "If they ask why I didn't go downstairs... What am I supposed to say?"
       },
       {
         "s": 30.017,
@@ -456,7 +456,7 @@
     "dur": 35.843,
     "lines": [
       {
-        "s": 0.0,
+        "s": 0,
         "who": "sehyun",
         "x": "Okay. Problem four. The trick is you don't need the whole triangle."
       },
@@ -559,24 +559,24 @@
     "dur": 24.71,
     "lines": [
       {
-        "s": 0.0,
+        "s": 0,
         "who": "sehyun",
         "x": "Note to self. January's almost over."
       },
       {
         "s": 5.85,
         "who": "sehyun",
-        "x": "hyung says three more months and then we'll figure it out together."
+        "x": "Hyung says three more months. Three months. I can put that on the calendar."
       },
       {
         "s": 12.14,
         "who": "sehyun",
-        "x": "Mom's restaurant got a good review. She sent me the photo four times."
+        "x": "Mom sent me a picture of the restaurant review four times. She hasn't worked out how forwarding works."
       },
       {
         "s": 18.46,
         "who": "sehyun",
-        "x": "So. Things are— there are good things. Write them down. Okay."
+        "x": "I laughed today. That was nice. Remember that."
       }
     ],
     "id": "a_s_self",
@@ -658,7 +658,7 @@
     "dur": 130.957,
     "lines": [
       {
-        "s": 0.0,
+        "s": 0,
         "who": "seokjin",
         "x": "Before the students come in, is there a room we can use where the corridor can’t hear us?"
       },
@@ -750,14 +750,14 @@
     "dur": 97.338,
     "lines": [
       {
-        "s": 0.0,
+        "s": 0,
         "who": "namjoon",
         "x": "How would you describe your friendship with Jimin now?"
       },
       {
         "s": 5.16,
         "who": "taehyung",
-        "x": "Now? We haven’t been friends since last year. People keep saying we were close like they saw us together yesterday."
+        "x": "Now? There isn't one. We stopped speaking last year. I don't know why everybody keeps calling me his friend."
       },
       {
         "s": 17.3,
@@ -767,12 +767,12 @@
       {
         "s": 22.691,
         "who": "taehyung",
-        "x": "Depends. Do you want the version they’re giving you out there or the true one?"
+        "x": "You mean when there weren't teachers around?"
       },
       {
         "s": 28.791,
         "who": "seokjin",
-        "x": "The true one."
+        "x": "When you were with him."
       },
       {
         "s": 31.201,
@@ -787,7 +787,7 @@
       {
         "s": 36.155,
         "who": "taehyung",
-        "x": "You know what he was like at fourteen? He could get a whole table laughing at a scholarship kid and have the teacher thanking him for including everybody."
+        "x": "He could humiliate somebody in front of a teacher and the teacher would thank him for being so nice. That was him at fourteen."
       },
       {
         "s": 49.315,
@@ -797,7 +797,7 @@
       {
         "s": 53.706,
         "who": "taehyung",
-        "x": "Ask a kid in front of everybody if he needed lunch money. Real sweet about it. The kid has to stand there and thank him while his mates are trying not to laugh."
+        "x": "At lunch he'd ask somebody if they had enough money to eat. In front of everyone. Try saying no with the mayor's son and his friends staring at you."
       },
       {
         "s": 69.251,
@@ -807,7 +807,7 @@
       {
         "s": 72.488,
         "who": "taehyung",
-        "x": "At his table. That’s how I know what the joke was. He knew exactly where to press on people until they broke."
+        "x": "At the table. Laughing, most of the time. I'm not giving you some heroic version of myself here."
       },
       {
         "s": 81.878,
@@ -817,7 +817,7 @@
       {
         "s": 89.098,
         "who": "taehyung",
-        "x": "You asked what I thought of him. That’s what I think. I didn’t see what happened to him."
+        "x": "You asked what I thought of him. I answered. I wasn't there on Tuesday."
       }
     ],
     "id": "a_int_tae"
@@ -832,14 +832,14 @@
     "dur": 159.325,
     "lines": [
       {
-        "s": 0.0,
+        "s": 0,
         "who": "namjoon",
         "x": "You’ve been at Hanseong how long, Jungkook?"
       },
       {
         "s": 4.545,
         "who": "jungkook",
-        "x": "Six months. Is this about the picture?"
+        "x": "Six months. Am I here because of the lunch thing?"
       },
       {
         "s": 7.628,
@@ -849,7 +849,7 @@
       {
         "s": 13.018,
         "who": "jungkook",
-        "x": "I knew who he was. We had classes together. It’s different at lunch."
+        "x": "Everyone knew who he was. I was in some of his classes. I don't think he knew my name."
       },
       {
         "s": 19.563,
@@ -859,7 +859,7 @@
       {
         "s": 22.877,
         "who": "jungkook",
-        "x": "With the other kids from Building C. That’s the scholarship dorm. Nobody tells you which table is yours. You try sitting somewhere else once and you get it."
+        "x": "Building C kids sit together. You find that out really fast. I tried another table once. It was like I'd sat down in someone's house."
       },
       {
         "s": 35.056,
@@ -869,7 +869,7 @@
       {
         "s": 37.466,
         "who": "jungkook",
-        "x": "Jimin drew the line. You want to know about that picture? I was at lunch. January twenty-seventh. The seat across from me was empty."
+        "x": "Jimin and his friends. The picture was January twenty-seventh. I was eating. Literally just eating."
       },
       {
         "s": 50.966,
@@ -879,7 +879,7 @@
       {
         "s": 53.818,
         "who": "jungkook",
-        "x": "Jimin looked over. He said something to the guys at his table and they laughed. One of them held up his phone."
+        "x": "He looked over and said something. His friends started laughing. I saw a phone come up so I looked at my food."
       },
       {
         "s": 65.398,
@@ -889,7 +889,7 @@
       {
         "s": 67.808,
         "who": "jungkook",
-        "x": "No. I saw the post later. You could see my tray and that empty seat. The caption ended with “even charity has limits.” About two hundred people liked it."
+        "x": "I saw it on my phone later. My tray, empty chair. 'Even charity has limits.' Two hundred likes. I kept refreshing it like an idiot."
       },
       {
         "s": 80.738,
@@ -909,7 +909,7 @@
       {
         "s": 95.314,
         "who": "jungkook",
-        "x": "No. Taehyung texted me to check. I opened it again and it was gone."
+        "x": "Taehyung texted me. By the time I went back on the account it was gone."
       },
       {
         "s": 103.012,
@@ -919,7 +919,7 @@
       {
         "s": 106.711,
         "who": "jungkook",
-        "x": "My first day. He told me if Jimin’s friends tried to get a reaction out of me, to keep walking. He said he wished somebody had told the last scholarship kid."
+        "x": "When I first got here. He told me to walk away if those guys started anything. He said someone should've told the scholarship kid before me."
       },
       {
         "s": 120.64,
@@ -939,7 +939,7 @@
       {
         "s": 139.312,
         "who": "jungkook",
-        "x": "Yesterday I’d have checked who was sitting there before I took my tray over. Today I just sat down. I was relieved. Does saying that make me a suspect?"
+        "x": "I ate lunch today and I didn't look around first. Then I felt horrible for noticing. Is that... is that something you put in the file?"
       },
       {
         "s": 151.395,
@@ -959,14 +959,14 @@
     "dur": 105.242,
     "lines": [
       {
-        "s": 0.0,
+        "s": 0,
         "who": "namjoon",
         "x": "When did you graduate, Yoongi?"
       },
       {
         "s": 3.775,
         "who": "yoongi",
-        "x": "Last year. You’ve got my file in front of you. What do you actually want to know?"
+        "x": "Last year. It's right there on the form. What are you actually asking me?"
       },
       {
         "s": 11.675,
@@ -986,7 +986,7 @@
       {
         "s": 27.944,
         "who": "yoongi",
-        "x": "He’d ask me to bring stuff. Then he’d hand me a drink and introduce me as a friend. Depends who you ask, doesn’t it?"
+        "x": "I'd bring what he asked for. He'd introduce me as his friend when somebody's parents were around. Work it out."
       },
       {
         "s": 39.873,
@@ -1006,7 +1006,7 @@
       {
         "s": 56.353,
         "who": "yoongi",
-        "x": "Annoyed. He wanted everything settled there and then. That was pretty normal for him."
+        "x": "Annoyed. He's used to hearing yes. You've probably noticed."
       },
       {
         "s": 62.975,
@@ -1016,7 +1016,7 @@
       {
         "s": 67.596,
         "who": "yoongi",
-        "x": "You’re asking if I think he’d have taken his own life? He loved himself too much. That’s my opinion. You asked."
+        "x": "You're asking me to guess what's going on in a dead kid's head. From what I knew of him, I wouldn't have expected it."
       },
       {
         "s": 78.448,
@@ -1051,24 +1051,24 @@
     "dur": 113.077,
     "lines": [
       {
-        "s": 0.0,
+        "s": 0,
         "who": "namjoon",
         "x": "When did you and Jimin become friends, Hoseok?"
       },
       {
         "s": 4.16,
         "who": "hoseok",
-        "x": "We were twelve. Three boys had me up against the wall in the courtyard. Jimin told them to let go. At lunch that day he came over with his tray and sat next to me."
+        "x": "Twelve. Some boys had me against the courtyard wall. He got them to leave me alone. Then he came and sat with me at lunch."
       },
       {
         "s": 17.628,
         "who": "namjoon",
-        "x": "Do you remember what he said?"
+        "x": "What do you remember about that lunch?"
       },
       {
         "s": 20.557,
         "who": "hoseok",
-        "x": "Something about the food, probably. That’s what I liked about it. He didn’t make me explain anything. After that he always saved me a seat."
+        "x": "He just started eating. Didn't even ask why they'd done it. I was so grateful for that."
       },
       {
         "s": 31.332,
@@ -1078,7 +1078,7 @@
       {
         "s": 38.877,
         "who": "hoseok",
-        "x": "Jimin was perfect. Look, I know how that sounds. He was perfect to me. Can I say that about my best friend today?"
+        "x": "Can we not do this? I know people didn't like him. He was always good to me. I don't know what else to tell you."
       },
       {
         "s": 49.672,
@@ -1098,7 +1098,7 @@
       {
         "s": 65.382,
         "who": "hoseok",
-        "x": "Asked at the desk. Went upstairs. We always used the same spot, so I looked there first. His chair was empty."
+        "x": "I asked the lady at the desk. She let me go upstairs. We always sat in the same place. Nobody there."
       },
       {
         "s": 75.619,
@@ -1128,7 +1128,7 @@
       {
         "s": 104.109,
         "who": "hoseok",
-        "x": "No. I went to bed. I told him to call me when he saw it. I kept the sound on."
+        "x": "No. I left my ringer on. That's the stupid thing. I thought he'd wake me up with a call."
       }
     ],
     "id": "a_int_hoseok"
@@ -1142,7 +1142,7 @@
     "dur": 22.272,
     "lines": [
       {
-        "s": 0.0,
+        "s": 0,
         "who": "sehyun",
         "x": "Hyung! Hyung, I passed. The olympiad prelim. National round!"
       },
@@ -1238,7 +1238,7 @@
     "desc": "Deleted 11 Feb 2026 at 01:52. Recovered from the forensic image.",
     "lines": [
       {
-        "s": 0.0,
+        "s": 0,
         "who": "sfx",
         "x": "[engine off · heater ticking]"
       },
@@ -1348,7 +1348,7 @@
     "req": "confronted",
     "lines": [
       {
-        "s": 0.0,
+        "s": 0,
         "who": "sfx",
         "x": "[a door closing · a long breath]"
       },
@@ -1466,7 +1466,7 @@
     "dur": 31.699,
     "lines": [
       {
-        "s": 0.0,
+        "s": 0,
         "who": "namjoon",
         "x": "Note to self. Two forty-seven in the morning."
       },
@@ -1509,7 +1509,7 @@
     "subHead": "INTERVIEW RECORDING",
     "lines": [
       {
-        "s": 0.0,
+        "s": 0,
         "who": "namjoon",
         "x": "You asked to see me. Where would you like to start?"
       },
@@ -1604,29 +1604,29 @@
     "kind": "memo",
     "lines": [
       {
-        "s": 0.0,
+        "s": 0,
         "who": "seoyoung",
-        "x": "Give me that. We have one item for the minutes. Someone needs to buy staples."
+        "x": "Hang on, recording the minutes. First item: the stapler is empty."
       },
       {
         "s": 7.16,
         "who": "jimin",
-        "x": "Say it into the phone. It makes it sound important."
+        "x": "This meeting could've been a text."
       },
       {
         "s": 12.76,
         "who": "seoyoung",
-        "x": "Someone. Needs. To buy staples."
+        "x": "Buy. Some. Staples."
       },
       {
         "s": 15.766,
         "who": "jimin",
-        "x": "Motion carried. Can we have lunch now?"
+        "x": "I vote lunch."
       },
       {
         "s": 18.849,
         "who": "seoyoung",
-        "x": "Jimin. Open your hand."
+        "x": "Jimin. What's in your hand?"
       },
       {
         "s": 21.459,
@@ -1636,12 +1636,12 @@
       {
         "s": 24.312,
         "who": "jimin",
-        "x": "Oh. Good meeting, everyone."
+        "x": "Okay, in my defence—"
       },
       {
         "s": 27.292,
         "who": "seoyoung",
-        "x": "I’m keeping this one."
+        "x": "I'm sending this to the council chat."
       }
     ],
     "id": "a_stapler",
@@ -1721,19 +1721,19 @@
     "kind": "memo",
     "lines": [
       {
-        "s": 0.0,
+        "s": 0,
         "who": "taehyung",
-        "x": "I need ten seconds where the room sounds like itself."
+        "x": "Ten seconds of silence. Please. It's for my film."
       },
       {
         "s": 4.58,
         "who": "jungkook",
-        "x": "Does the room usually have me in it?"
+        "x": "Am I allowed to breathe?"
       },
       {
         "s": 7.74,
         "who": "taehyung",
-        "x": "Lately, yeah."
+        "x": "Debatable."
       },
       {
         "s": 10.15,
@@ -1743,22 +1743,22 @@
       {
         "s": 19.235,
         "who": "jungkook",
-        "x": "Was that long enough?"
+        "x": "How long was that?"
       },
       {
         "s": 21.645,
         "who": "taehyung",
-        "x": "You got to nine."
+        "x": "Nine seconds."
       },
       {
         "s": 24.145,
         "who": "jungkook",
-        "x": "You smiled at eight. I thought that meant we were done."
+        "x": "You started laughing! That's on you."
       },
       {
         "s": 29.305,
         "who": "taehyung",
-        "x": "Go back to your book."
+        "x": "Okay. Again."
       }
     ],
     "id": "a_coat",
@@ -1838,7 +1838,7 @@
     "kind": "memo",
     "lines": [
       {
-        "s": 0.0,
+        "s": 0,
         "who": "sehyun",
         "x": "One onion. She says one onion like they come in one size."
       },
@@ -1950,19 +1950,19 @@
     "kind": "memo",
     "lines": [
       {
-        "s": 0.0,
+        "s": 0,
         "who": "hoseok",
-        "x": "Five, six, sev— hang on. Is the speaker even on?"
+        "x": "Five, six, se— wait. Did it disconnect again?"
       },
       {
         "s": 4.314,
         "who": "yuna",
-        "x": "I can hear it fine. You’re singing the bass part yourself."
+        "x": "That's you making the bass sound, Hoseok."
       },
       {
         "s": 8.935,
         "who": "hoseok",
-        "x": "That’s a service I usually charge for."
+        "x": "You're welcome, by the way."
       },
       {
         "s": 12.255,
@@ -1972,12 +1972,12 @@
       {
         "s": 14.723,
         "who": "yuna",
-        "x": "Keep that bit. That’s exactly where my foot goes wrong."
+        "x": "Wait, keep the recording. That's where I mess up."
       },
       {
         "s": 19.729,
         "who": "hoseok",
-        "x": "Okay. From the squeak."
+        "x": "Okay, from there."
       }
     ],
     "id": "a_speaker",
@@ -2057,12 +2057,12 @@
     "kind": "memo",
     "lines": [
       {
-        "s": 0.0,
+        "s": 0,
         "who": "namjoon",
         "x": "It says twelve fourteen. My watch says twelve forty-one."
       },
       {
-        "s": 5.0,
+        "s": 5,
         "who": "seokjin",
         "x": "Read it again. You’re holding the receipt upside down."
       },
@@ -2108,7 +2108,7 @@
       {
         "s": 6,
         "who": "jaehyun",
-        "x": "Since we started here, I guess. We sit at the same table."
+        "x": "Since we got here. Same table, same friends. Why?"
       },
       {
         "s": 14,
@@ -2118,7 +2118,7 @@
       {
         "s": 20,
         "who": "jaehyun",
-        "x": "Funny. He could be a bit much, but everybody wanted to sit with us. You know how school is."
+        "x": "He was funny. People wanted him to notice them. I mean, look at how many people follow him."
       },
       {
         "s": 32,
@@ -2128,7 +2128,7 @@
       {
         "s": 37,
         "who": "jaehyun",
-        "x": "Everyone does. It's just school stuff. People send things in."
+        "x": "Yeah. My teachers know it too. It's a school meme page."
       },
       {
         "s": 46,
@@ -2138,7 +2138,7 @@
       {
         "s": 51,
         "who": "jaehyun",
-        "x": "No. I follow it. That's different."
+        "x": "I've followed it for ages. I don't have the login, if that's what you're asking."
       },
       {
         "s": 56,
@@ -2158,7 +2158,7 @@
       {
         "s": 76,
         "who": "jaehyun",
-        "x": "I don't know. Somebody complained, probably."
+        "x": "I mean, if a photo gets reported enough, it'll disappear. That's how Instagram works."
       },
       {
         "s": 81,
@@ -2168,7 +2168,7 @@
       {
         "s": 86,
         "who": "jaehyun",
-        "x": "In my room. Gaming. Till about two, maybe."
+        "x": "My room. I was playing until two-ish. I didn't check the time."
       },
       {
         "s": 93,
@@ -2178,7 +2178,7 @@
       {
         "s": 99,
         "who": "jaehyun",
-        "x": "The group chat. I kept thinking someone would send another message saying it wasn't him."
+        "x": "Our group chat. I thought it was a rumour. Nobody could get him on the phone."
       },
       {
         "s": 108,
@@ -2206,7 +2206,7 @@
       {
         "s": 6,
         "who": "mingyu",
-        "x": "He was my friend. We were in the same group."
+        "x": "He's my friend. Was. Sorry."
       },
       {
         "s": 12,
@@ -2216,7 +2216,7 @@
       {
         "s": 19,
         "who": "mingyu",
-        "x": "At lunch, mostly. I have basketball. He's got his council stuff."
+        "x": "Mostly lunch. I play basketball and he was always doing council meetings or whatever."
       },
       {
         "s": 28,
@@ -2236,7 +2236,7 @@
       {
         "s": 51,
         "who": "mingyu",
-        "x": "My roommate. He was there all night. You can ask him."
+        "x": "My roommate. He's in the same room every night. Ask him."
       },
       {
         "s": 58,
@@ -2246,7 +2246,7 @@
       {
         "s": 68,
         "who": "mingyu",
-        "x": "The one from January? I saw it in the chat. I don't remember who put it online."
+        "x": "From January? Yeah. It was in our group chat before I saw it on Instagram."
       },
       {
         "s": 78,
@@ -2256,7 +2256,7 @@
       {
         "s": 83,
         "who": "mingyu",
-        "x": "I don't know. I didn't ask him."
+        "x": "I didn't go over to him. I can't tell you what his face looked like."
       },
       {
         "s": 89,
@@ -2266,7 +2266,7 @@
       {
         "s": 96,
         "who": "mingyu",
-        "x": "He was always busy. I didn't really think about it."
+        "x": "He's got a lot going on all the time. I assumed it was his dad again or a council thing."
       },
       {
         "s": 103,
@@ -2276,7 +2276,7 @@
       {
         "s": 110,
         "who": "mingyu",
-        "x": "No. Sorry. I just keep thinking I'm going to see him at lunch."
+        "x": "Can I... Can I just have a minute? I keep talking about him like he's still here."
       },
       {
         "s": 118,

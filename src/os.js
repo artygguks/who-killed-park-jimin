@@ -577,7 +577,8 @@
         '<span class="ssub">' + esc(d.sub || '') + '</span></button>';
     }).join('') + '</div><div class="swhint">Tap a device to switch · Evidence keeps one shared case file</div>';
     els.switcher.classList.add('on');
-    var sw = els.switcher.querySelector('.sw .cur'); if (sw) sw.scrollIntoView({ inline: 'center', block: 'nearest' });
+    var strip = els.switcher.querySelector('.sw'), current = strip.querySelector('.cur');
+    if (current) strip.scrollLeft = current.offsetLeft - (strip.clientWidth - current.offsetWidth) / 2;
     NS.flag('used:switcher', true);
   };
   function devUnread(id) {

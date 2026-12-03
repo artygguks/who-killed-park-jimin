@@ -57,16 +57,15 @@
   }
   A.exportReader=function() {
     if(!local||!NS.canEdit)return;
-    const head=document.head.cloneNode(true);
-    head.querySelector('#local-author-mode')?.remove();
-    const shell='<div id="stage"><div id="deskLabel"></div><div id="frame"><div id="screen"></div></div><div id="sideCtl"></div></div><div id="studio"></div>';
-    const scripts=Array.from(document.querySelectorAll('script')).filter(el=>el.id!=='local-author-mode'&&!/NS_LOCAL_STUDIO\s*=\s*true/.test(el.textContent)&&!el.closest('head')).map(original=>{
-      if(original.id!=='ns-story-rows')return original.outerHTML;
-      const data=original.cloneNode(false);
-      data.textContent='window.NS_STORY_ROWS='+JSON.stringify(encodeStory(NS.ST))+';';
-      return data.outerHTML;
-    });
-    const url=URL.createObjectURL(new Blob(['<!DOCTYPE html><html lang="en">',head.outerHTML,'<body>',shell,...scripts,'<\/body><\/html>'],{type:'text/html;charset=utf-8'}));
+    if (!A.readerTemplate || !NS.prepareReleaseStory) {
+      NS.ui.toast('Open the packaged Writer to download the portable Reader.');
+      return;
+    }
+    const rows = encodeStory(NS.prepareReleaseStory(NS.ST));
+    const safeJSON = value => JSON.stringify(value).replace(/</g,'\\u003c');
+    const page = A.readerTemplate.replace('@@PORTABLE_ROWS@@', () => safeJSON(rows))
+      .replace('@@PORTABLE_MEDIA@@', () => safeJSON(window.NS_EMBEDDED_MEDIA || {}));
+    const url = URL.createObjectURL(new Blob([page], {type:'text/html;charset=utf-8'}));
     const a=document.createElement('a');a.href=url;a.download='no-signs-of-foul-play.html';document.body.appendChild(a);a.click();a.remove();
     setTimeout(()=>URL.revokeObjectURL(url),60000);
   };

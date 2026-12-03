@@ -39,7 +39,7 @@ const localChange = 'Title edited in the Writer';
       } else throw new Error('Unexpected mocked route ' + method + ' ' + path);
       await route.fulfill({ json });
     });
-    const ready = () => page.waitForFunction(() => window.NS?.canEdit && NS.github && NS.studio?.inlineApply);
+    const ready = () => page.waitForFunction(() => window.NS?.canEdit && NS.github && NS.studio?.inlineApply && NS.preview?.studio && NS.S?.settings);
     await page.goto(url);
     await ready();
     remote = await page.evaluate(() => JSON.parse(JSON.stringify(NS.BASE.notes)));
@@ -63,8 +63,25 @@ const localChange = 'Title edited in the Writer';
     assert.equal(first.done.length, 0);
     assert.ok(first.conflicts[0].startsWith(key));
     assert.equal(await page.evaluate(() => NS.github.pull()), 1);
+    await page.addInitScript(({key}) => {
+      document.addEventListener('DOMContentLoaded', () => {
+        const mount = NS.ui.mount;
+        NS.ui.mount = function (...args) {
+          window.firstPublishedBody = NS.PUB[key]?.body;
+          return mount.apply(this, args);
+        };
+      });
+    }, {key});
     await page.reload();
     await ready();
+    assert.equal(await page.evaluate(() => window.firstPublishedBody), remoteChange);
+    const restoredBody = await page.evaluate(async k => {
+      NS.PUB = {};
+      NS.DRAFT = await NS.author.load();
+      NS.mergeStory();
+      return NS.PUB[k]?.body;
+    }, key);
+    assert.equal(restoredBody, remoteChange);
     const second = await publish();
     assert.deepEqual(second, first);
     assert.equal(updates, 0);
@@ -95,6 +112,10 @@ const localChange = 'Title edited in the Writer';
     assert.equal(remote[note].title, localChange);
     assert.equal(await page.evaluate(k => NS.DRAFT[k].title, key), 'A newer local title');
     assert.deepEqual(Object.fromEntries(Object.entries(remote).filter(([id]) => id !== note)), otherNotes);
+    onUpdateRef = null;
+    assert.deepEqual((await publish()).done, [key]);
+    assert.equal(remote[note].title, 'A newer local title');
+    assert.equal(remote[note].body, remoteChange);
     // Existing Writers stored plain record maps. Load one in its original
     // storage format and verify an update does not assign a false base.
     await page.evaluate(k => {
@@ -107,7 +128,7 @@ const localChange = 'Title edited in the Writer';
     const legacy = await publish();
     assert.equal(legacy.done.length, 0);
     assert.ok(legacy.conflicts[0].includes('original draft base is unknown'));
-    assert.equal(updates, 1);
+    assert.equal(updates, 2);
     console.log(`PASS ${engine.name()} Writer draft conflict across pull/reload, reapply, in-flight edit retention, and legacy draft protection`);
   } finally { await browser.close(); }
 })().catch(error => { console.error(error); process.exitCode = 1; });

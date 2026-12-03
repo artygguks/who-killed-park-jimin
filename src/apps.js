@@ -329,7 +329,7 @@
     return NS.list('convs', function (c) { return (c.devices || []).indexOf(devId) >= 0 && c.withheld && c.withheld[devId] !== undefined && !NS.ok(c.withheld[devId]); });
   }
   function msgsFor(c, devId) {
-    if (!NS.visible(c,devId) || (c.withheld && !NS.ok(c.withheld[devId]))) return [];
+    if (!(c.devices || []).includes(devId) || !NS.visible(c,devId) || (c.withheld && !NS.ok(c.withheld[devId]))) return [];
     var base = (c.msgs || []).filter(function (m) {
       if (m.draft) return false;
       if (c.app && c.app !== 'messages' && !NS.preview.all && m.t > NS.socialNow(devId)) return false;
@@ -484,7 +484,7 @@
   }
   function afterConv(v, r, c) {
     if (r.v === 'conv') {
-      var conv = NS.rec('convs', r.id); if (!conv || !NS.visible(conv,c.devId) || (conv.withheld && !NS.ok(conv.withheld[c.devId]))) return;
+      var conv = NS.rec('convs', r.id); if (!conv || !(conv.devices || []).includes(c.devId) || !NS.visible(conv,c.devId) || (conv.withheld && !NS.ok(conv.withheld[c.devId]))) return;
       var D = c.D; if (!D.seen[conv.id]) { D.seen[conv.id] = 1; NS.save(); }
       NS.flag('read:' + conv.id);
       if (conv.live && c.devId === NS.mainDev() && NS.S.unread[conv.live]) { NS.S.unread[conv.live] = 0; NS.save(); }

@@ -4,6 +4,7 @@ It starts from studio.html, which already switches the editor on, and adds the i
 The result goes to writer-preview/ and is never put in _site or published by Pages.
 """
 from pathlib import Path
+import json
 import shutil
 import subprocess
 import re
@@ -11,6 +12,8 @@ import tempfile
 
 root = Path(__file__).resolve().parent
 s = (root / "studio.html").read_text(encoding="utf-8")
+s = re.sub(r'<script id="private-reader-export">.*?</script>\s*', '', s, flags=re.S)
+studio_source = s
 js = (root / "writer-inline.js").read_text(encoding="utf-8")
 
 def replace(old, new):
@@ -37,14 +40,21 @@ replace("  function profAvRaw(pid, size) {", """  function profAv(pid,size) {
     return NS.author.local ? html.replace(/^<span /,'<span data-w-profile="'+esc(pid)+'" ') : html;
   }
   function profAvRaw(pid, size) {""")
-# Remove injected stylesheet from the reader export.
-replace("head.querySelector('#local-author-mode')?.remove();",
-        "head.querySelector('#local-author-mode')?.remove();head.querySelector('#writer-inline-style')?.remove();head.querySelector('#writer-github')?.remove();")
-# Keep the editor script inline for portable/offline use; its marker is already
-# excluded by the existing exportReader filter.
+# Bundle the tested player shell. Media come from the Writer's existing embedded images.
+release = (root / '_site/index.html').read_text(encoding='utf-8')
+release, count = re.subn(r'window\.NS_STORY_ROWS=\[.*?\];</script>', 'window.NS_STORY_ROWS=@@PORTABLE_ROWS@@;</script>', release, count=1, flags=re.S)
+assert count == 1
+release, count = re.subn(r'<script>/\* Pictures are packed.*?</script>', '<script>window.NS_EMBEDDED_MEDIA=@@PORTABLE_MEDIA@@;</script>', release, count=1, flags=re.S)
+assert count == 1
+external = '<script src="player-experience.js"></script>'
+assert release.count(external) == 1
+release = release.replace(external, '<script>' + (root / 'player-experience.js').read_text().replace('</script', '<\\/script') + '</script>')
+projection = (root / 'src/reader-release.js').read_text()
+portable = '<script id="private-reader-export">' + projection + '\nwindow.NS.author.readerTemplate=' + json.dumps(release, ensure_ascii=False).replace('<','\\u003c') + ';</script>'
+(root / 'studio.html').write_text(studio_source.replace('</body>', portable + '\n</body>'), encoding='utf-8')
 assert "NS_LOCAL_STUDIO = true" in js
 gh = (root / "writer-github.js").read_text(encoding="utf-8")
-replace("</body>", '<script id="writer-inline">' + js + '</script>\n<script id="writer-github">' + gh + '</script>\n</body>')
+replace("</body>", portable + '\n<script id="writer-inline">' + js + '</script>\n<script id="writer-github">' + gh + '</script>\n</body>')
 
 out = root / "writer-preview"
 out.mkdir(exist_ok=True)

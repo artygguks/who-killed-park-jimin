@@ -29,7 +29,36 @@ return r?.id&&map[a]?.[r.v]?ref(map[a][r.v],r.id):null;}
 function fromImage(el){const img=el.closest('img');if(!img)return null;const post=el.closest('[data-lp^="posts:"]');let t=post&&keyTarget(post.dataset.lp);const action=el.closest('[data-a="glOpen"],[data-a="chOpen"],[data-a="sharedPost"]');if(!t&&action)t=ref('posts',action.dataset.id);if(!t&&current()?.table==='posts')t=current();const src=img.getAttribute('src');if(t?.table==='posts'){const p=rootRecord(t), matches=(p.imgs||[]).map((id,i)=>({id,i})).filter(x=>h.photoUrl(x.id)===src);if(matches.length===1)return {...t,field:'postImage',index:matches[0].i,photo:matches[0].id};}
 const direct=el.closest('[data-a="openPhoto"]');if(direct&&rec('photos',direct.dataset.id))return ref('photos',direct.dataset.id,[],'src');
 const photos=NS.list('photos').filter(p=>h.photoUrl(p.id)===src);if(photos.length===1)return ref('photos',photos[0].id,[],'src');return null;}
+function interviewTarget(el) {
+  const screen=current();
+  if(screen?.table!=='interviews')return null;
+  const iv=rootRecord(screen), state=NS.S.iv?.[iv.id];
+  if(!state)return null;
+  const a=el.closest('[data-a]'), index=Number(a?.dataset.i);
+  const step=iv.steps[state.s], path=['steps',state.s];
+  if(a?.dataset.a==='ivApproach'&&state.confrontation)
+    return {...ref('interviews',iv.id,[...path,'challenge','rounds',state.confrontation.round,index]),type:'approach'};
+  if(a?.dataset.a==='ivAsk')return {...ref('interviews',iv.id,[...path,'qs',index]),type:'question'};
+  if(a?.dataset.a==='ivPresent'&&step)return {...ref('interviews',iv.id,path),type:'exhibit'};
+  if(a?.dataset.a==='ivAddendum'){
+    const pos=(iv.addenda||[]).findIndex(row=>row.id===a.dataset.i);
+    if(pos>=0)return {...ref('interviews',iv.id,['addenda',pos]),type:'supplement'};
+  }
+  const spoken=el.closest('.iv-line,.iv-note');
+  if(!spoken)return null;
+  const displayed=spoken.querySelector('p')?.textContent;
+  const matches=[];
+  function walk(value,path){
+    if(!value||typeof value!=='object')return;
+    if(value.w && value.x && (value.x===displayed||NS.tr(value.x)===displayed))
+      matches.push({...ref('interviews',iv.id,path),type:'line'});
+    for(const [key,child] of Object.entries(value))walk(child,[...path,Array.isArray(value)?Number(key):key]);
+  }
+  walk(iv,[]);
+  return matches.length===1?matches[0]:screen;
+}
 function target(el){
+const interview=interviewTarget(el);if(interview)return interview;
 let n=el.closest('[data-w-record]');
 if(n){
   const item=keyTarget(n.dataset.wRecord);
@@ -46,7 +75,7 @@ function notify(s){NS.ui.toast(s);}
 function commit(records){if(!NS.canEdit||!NS.author.local)return;const before={};for(const k of Object.keys(records))before[k]=Object.prototype.hasOwnProperty.call(NS.DRAFT,k)?clone(NS.DRAFT[k]):null;undo.push(before);if(undo.length>60)undo.shift();redo=[];apply(records);}
 function apply(records){ST.inlineApply(records);update();}
 function history(from,to){const p=from.pop();if(!p)return;const inverse={};for(const k of Object.keys(p))inverse[k]=Object.prototype.hasOwnProperty.call(NS.DRAFT,k)?clone(NS.DRAFT[k]):null;to.push(inverse);apply(p);}
-const fieldSets={posts:['x','t','place','likes','reposts','views'],profiles:['name','handle','bio','loc','url','followers','followingCount'],contacts:['name','phone','email','birthday','company','note'],characters:['name','full','bio','role'],convs:['name'],notes:['title','body'],docs:['title','body'],web:['title','body','by','section'],mails:['subj','body','fromName','toName'],cal:['title','start','end','place','notes'],audio:['title','desc','subHead'],requests:['title','ask','brief','sendText','fail'],interviews:['title','sub'],devices:['label','short','passHint'],calls:['note','number'],playlists:['title','description','t','color','collaborators'],listening:['profileName'],reddit:['name','description'],rposts:['by','title','body','t','score','flair','mod','cites','rel','authorNote']};
+const fieldSets={posts:['x','t','place','likes','reposts','views'],profiles:['name','handle','bio','loc','url','followers','followingCount'],contacts:['name','phone','email','birthday','company','note'],characters:['name','full','bio','role'],convs:['name'],notes:['title','body'],docs:['title','body'],web:['title','body','by','section'],mails:['subj','body','fromName','toName'],cal:['title','start','end','place','notes'],audio:['title','desc','subHead'],requests:['title','ask','brief','sendText','fail'],interviews:['title','sub','req','steps','addenda','pauseNote','resumeLabel','resume'],devices:['label','short','passHint','apps','home','lock'],calls:['note','number'],playlists:['title','description','t','color','collaborators'],listening:['profileName'],reddit:['name','description'],rposts:['by','title','body','t','score','flair','mod','cites','rel','authorNote']};
 const names={x:'Text / caption',f:'Sender ID',t:'Timestamp',label:'Reply text',body:'Body',avatar:'Profile picture',src:'Picture',banner:'Header picture',cover:'Cover artwork',description:'Description',added:'Date added',artistImage:'Artist picture',profileName:'Profile display name',cites:'Public sources',mod:'Moderator',parent:'Parent comment ID',about:'About',collaborators:'Collaborator IDs'};
 const listFields=new Set(['collaborators','cites']);
 const textAreas=new Set(['body','x','bio','note','notes','brief','ask','desc','description','authorNote','about']);
@@ -142,7 +171,11 @@ const isMsg=t.table==='convs'&&t.path.length, isOpt=t.table==='dialogues'&&t.pat
 const musicTrack=t.table==='playlists'&&!!t.musicId,musicEntry=t.table==='listening'&&!!t.musicId,musicPlaylist=t.table==='playlists'&&!t.path.length;
 const musicProfile=t.table==='listening'&&!t.musicId, forumCommunity=t.table==='reddit'&&!t.forumUser, forumPost=t.table==='rposts';
 const inlineFr=musicPlaylist||forumPost||t.table==='reddit';
-const fields=t.forumUser?['name','about']:t.commentId?['by','body','t','score','parent','mod','removed','cites','rel','authorNote']:isMsg?['x','f','t']:isOpt?['label']:musicTrack?['title','artist','album','year','added','addedBy']:musicEntry?['playlist','track','t']:fieldSets[t.table]||[];
+const interviewFields={line:['w','x','beat'],question:['q','a'],approach:['label','lines','effect','resolve','pause','minTrust','maxStrain','breakOnRefusal','refusal'],exhibit:['accept','claim','press','skip','ok','revisit'],supplement:['q','sources','lines','req']};
+const jsonFields=new Set(['steps','addenda','resume','lines','effect','refusal','claim','press','skip','ok','accept','sources','a','apps','home','lock']);
+const boolFields=new Set(['mod','removed','resolve','pause','breakOnRefusal']);
+const jsonErrors=new Set();
+const fields=interviewFields[t.type]|| (t.forumUser?['name','about']:t.commentId?['by','body','t','score','parent','mod','removed','cites','rel','authorNote']:isMsg?['x','f','t']:isOpt?['label']:musicTrack?['title','artist','album','year','added','addedBy']:musicEntry?['playlist','track','t']:fieldSets[t.table]||[]);
 const appImages=musicTrack?['cover','artistImage']:musicPlaylist?['cover']:musicProfile||t.forumUser?['avatar']:forumCommunity?['banner','avatar']:forumPost?['image']:[];
 const imageFields=t.appImage&&appImages.includes(t.appImage)?[t.appImage]:appImages.length?appImages:t.field==='postImage'?['postImage']:t.field?['avatar','banner','src'].includes(t.field)?[t.field]:[]:({contacts:['avatar'],characters:['avatar'],profiles:['avatar','banner'],convs:isMsg?[]:['avatar'],photos:['src'],devices:['wallpaper']}[t.table]||[]);
 const modal=document.createElement('div');modal.id='wi-dialog';modal.innerHTML='<section role="dialog" aria-modal="true"><header><b>Edit here</b><button type="button" data-close aria-label="Close">×</button></header><div class="wi-info">'+esc(t.table+' / '+t.id+(isMsg?' / '+t.messageId:''))+'</div><div class="wi-fields"></div><div class="wi-images"></div><div class="wi-status" aria-live="polite"></div><footer><button type="button" data-more>Full record</button><button type="button" data-close>Cancel</button><button type="button" data-save>Save changes</button></footer></section>';
@@ -150,20 +183,30 @@ document.body.append(modal);const fieldsBox=modal.querySelector('.wi-fields'),im
 for(const f of fields){
   const label=document.createElement('label');
   label.textContent=names[f]||f;
-  const input=document.createElement(textAreas.has(f)?'textarea':'input');
+  const input=document.createElement(textAreas.has(f)||jsonFields.has(f)?'textarea':'input');
   if(input.tagName==='TEXTAREA')input.rows=4;
-  if(f==='mod'||f==='removed'){
+  if(boolFields.has(f)){
     input.type='checkbox';
     input.checked=!!obj[f];
+  }else if(jsonFields.has(f)){
+    input.value=JSON.stringify(obj[f]??(f==='effect'?{}:[]),null,2);
   }else{
-    if(typeof obj[f]==='number')input.type='number';
+    if(typeof obj[f]==='number'||f==='minTrust'||f==='maxStrain')input.type='number';
     input.value=listFields.has(f)?(obj[f]||[]).join(', '):obj[f]??'';
   }
   label.append(input);
   fieldsBox.append(label);
   input.oninput=()=>{
-    if(input.type==='checkbox')changes[f]=input.checked;
-    else if(input.type==='number')changes[f]=Number(input.value);
+    if(jsonFields.has(f)){
+      try {
+        const value=JSON.parse(input.value);
+        if(f==='effect' ? !value || Array.isArray(value) || typeof value!=='object' : !Array.isArray(value))throw Error();
+        changes[f]=value;jsonErrors.delete(f);
+      }catch{jsonErrors.add(f);}
+      input.setAttribute('aria-invalid',String(jsonErrors.has(f)));
+      status.textContent=jsonErrors.size?'Check the JSON in '+[...jsonErrors].join(', ')+'.':'';
+    }else if(input.type==='checkbox')changes[f]=input.checked;
+    else if(input.type==='number')changes[f]=input.value===''?null:Number(input.value);
     else if(listFields.has(f))changes[f]=input.value.split(',').map(s=>s.trim()).filter(Boolean);
     else changes[f]=input.value;
   };
@@ -179,7 +222,7 @@ if(musicPlaylist||musicProfile){
     fieldsBox.append(recordListEditor(field,obj[field]||[],catalog,labelFor,rows=>{changes[field]=rows;}));
   }
 }
-let french=[];for(const f of fields.filter(f=>['x','label','body','title','bio','name','subj','notes','note','ask','brief','desc','description','about'].includes(f)&&(typeof obj[f]==='string'||f==='about'&&t.forumUser)&&(obj[f]||musicPlaylist||t.forumUser)&&!musicTrack&&!musicEntry&&!(forumCommunity&&f==='name')&&!(t.forumUser&&f==='name'))){let label=document.createElement('label');label.textContent='French — '+(names[f]||f);let input=document.createElement('textarea');input.rows=3;input.value=inlineFr?(obj.fr?.[f]??obj[f]??''):(NS.M.frenchEdits?.[obj[f]]??window.NS_LOCALES?.fr?.[obj[f]]??obj[f]);label.append(input);fieldsBox.append(label);input.oninput=()=>{const hit=french.find(x=>x.f===f);if(hit)hit.value=input.value;else french.push({f,value:input.value});};}
+let french=[];for(const f of fields.filter(f=>['q','resumeLabel','pauseNote','revisit','x','label','body','title','sub','bio','name','subj','notes','note','ask','brief','desc','description','about'].includes(f)&&(typeof obj[f]==='string'||f==='about'&&t.forumUser)&&(obj[f]||musicPlaylist||t.forumUser)&&!musicTrack&&!musicEntry&&!(forumCommunity&&f==='name')&&!(t.forumUser&&f==='name'))){let label=document.createElement('label');label.textContent='French — '+(names[f]||f);let input=document.createElement('textarea');input.rows=3;input.value=inlineFr?(obj.fr?.[f]??obj[f]??''):(NS.M.frenchEdits?.[obj[f]]??window.NS_LOCALES?.fr?.[obj[f]]??obj[f]);label.append(input);fieldsBox.append(label);input.oninput=()=>{const hit=french.find(x=>x.f===f);if(hit)hit.value=input.value;else french.push({f,value:input.value});};}
 if(!fields.length&&!imageFields.length)fieldsBox.textContent='Open the full record to edit this item.';
 let uploaded={};for(const f of imageFields){const label=document.createElement('label');label.textContent=names[f]||'Replace '+f;const inp=document.createElement('input');inp.type='file';inp.accept='image/*';label.append(inp);images.append(label);inp.onchange=async()=>{if(!inp.files[0])return;pending=true;modal.querySelector('[data-save]').disabled=true;status.textContent='Reading picture…';try{uploaded[f]=await NS.author.imageFile(inp.files[0]);status.textContent='Picture ready to save';}catch(e){status.textContent='Could not read the image. Try JPEG or PNG.';}finally{pending=false;modal.querySelector('[data-save]').disabled=false;}};}
 const close=()=>modal.remove();modal.querySelectorAll('[data-close]').forEach(b=>b.onclick=close);modal.querySelector('[data-more]').onclick=()=>{close();ST.editKey(t.table+':'+t.id);document.body.classList.remove('st-phone');};
@@ -188,7 +231,7 @@ const add=document.createElement('button');add.type='button';add.textContent='Ad
 add.onclick=()=>{const c=clone(rootRecord(t));const old=c.msgs||[];const m=isMsg?obj:old[old.length-1];const sender=m?.f||(c.members||[])[0];const time=m?.t||NS.dev(NS.S.active).now;if(!sender||!time){status.textContent='Use Full record to add a message with sender and date.';return;}const id='studio_'+Date.now().toString(36)+'_'+Math.random().toString(36).slice(2,8);const msg={id,f:sender,t:time,x:'New message'};const ix=isMsg?old.findIndex(x=>x.id===t.messageId)+1:old.length;c.msgs=old.slice();c.msgs.splice(ix,0,msg);commit({['convs/'+c.id]:c});close();open({...ref('convs',c.id,['msgs',ix]),messageId:id});};
 if(isMsg){const del=document.createElement('button');del.type='button';del.textContent='Delete message';fieldsBox.append(del);del.onclick=()=>{const key='m:'+t.id+':'+t.messageId;const c=clone(rootRecord(t));if(JSON.stringify(NS.ST).includes(JSON.stringify(key))||c.msgs.some(m=>m.re===t.messageId)){status.textContent='This message may be referenced by evidence or replies. Keep its ID and edit its text instead.';return;}if(!window.confirm('Delete this message from the draft?'))return;c.msgs=c.msgs.filter(m=>m.id!==t.messageId);commit({['convs/'+c.id]:c});close();};}
 }
-modal.querySelector('[data-save]').onclick=()=>{if(pending)return;const fresh=clone(rootRecord(t));let dest=objectAt(fresh,t.path);if(t.messageId){dest=fresh.msgs.find(m=>m.id===t.messageId);if(!dest){status.textContent='Message changed; reopen it.';return;}}
+modal.querySelector('[data-save]').onclick=()=>{if(pending||jsonErrors.size)return;const fresh=clone(rootRecord(t));let dest=objectAt(fresh,t.path);if(t.messageId){dest=fresh.msgs.find(m=>m.id===t.messageId);if(!dest){status.textContent='Message changed; reopen it.';return;}}
 if(t.commentId){
   dest=fresh.comments?.find(comment=>comment.id===t.commentId);
   if(!dest){status.textContent='Comment changed; reopen it.';return;}
@@ -204,9 +247,13 @@ if(forumCommunity&&Object.hasOwn(changes,'name')&&!/^[a-zA-Z0-9_]{3,21}$/.test(c
   status.textContent='Use 3–21 letters, digits or underscores for the community name.';
   return;
 }
+if(t.type && (!dest || JSON.stringify(dest)!==JSON.stringify(obj))){status.textContent='This branch changed. Reopen it before editing.';return;}
 Object.assign(dest,changes);const records={};if(inlineFr&&french.length){dest.fr={...dest.fr};for(const item of french)dest.fr[item.f]=item.value;records[t.table+'/'+t.id]=fresh;}for(const [f,url] of Object.entries(uploaded)){if(f==='postImage'){const p=clone(rec('photos',t.photo));if(!p)continue;p.id='p_studio_'+t.id+'_'+t.index;p.device='world';p.src=url;delete p.pending;p.studioReplaced=true;fresh.imgs[t.index]=p.id;records['photos/'+p.id]=p;}else if(f==='wallpaper'){fresh.wallpaper={...fresh.wallpaper,img:url};}else{dest[f]=url;if(t.table==='photos'){delete dest.pending;dest.studioReplaced=true;}}}
 if(Object.keys(changes).length||Object.keys(uploaded).length)records[t.table+'/'+t.id]=fresh;
 if(!inlineFr&&!musicTrack&&!musicEntry&&(french.length||Object.keys(changes).some(f=>typeof obj[f]==='string'&&(NS.M.frenchEdits?.[obj[f]]!==undefined||window.NS_LOCALES?.fr?.[obj[f]]!==undefined)))){const meta=clone(NS.M);meta.frenchEdits={...meta.frenchEdits};for(const f of Object.keys(changes)){const original=obj[f];if(typeof original==='string'&&typeof changes[f]==='string'&&changes[f]!==original){const translation=meta.frenchEdits[original]??window.NS_LOCALES?.fr?.[original];if(translation!==undefined)meta.frenchEdits[changes[f]]=translation;}}for(const item of french)meta.frenchEdits[changes[item.f]??obj[item.f]]=item.value;records['meta/'+meta.id]=meta;}
+if(t.type==='line' && changes.x && NS.S.iv?.[t.id]){
+  for(const entry of NS.S.iv[t.id].log)if(entry.w===obj.w && entry.x===obj.x){entry.x=changes.x;if(changes.w)entry.w=changes.w;}
+}
 if(Object.keys(records).length)commit(records);close();notify('Draft updated');};
 }
 let bar;

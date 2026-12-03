@@ -501,11 +501,34 @@
     if (D.app === 'messages' && NS.S.active === NS.mainDev() && r && r.v === 'conv') { var c = NS.rec('convs', r.id); return (c && c.live) || null; }
     return null;
   };
+  function outstandingReview() {
+    if (!NS.has('req:r_social') || NS.has('req:r_contra')) return '';
+    var target = NS.requestsVisible().find(function (q) { return q.id === 'r_yoongi'; });
+    var route, label;
+    if (target) { route = 'request'; label = target.title; }
+    else {
+      target = NS.list('interviews').find(function (iv) { return !iv.optional && !NS.has('iv:' + iv.id) && NS.okReal(iv.req); });
+      if (target) { route = 'interview'; label = target.title; }
+    }
+    if (!target) {
+      var pending = [].concat(NS.rec('requests', 'r_contra').req || []).find(function (req) {
+        return req.startsWith('heard:') && !NS.has(req);
+      });
+      var audio = pending && NS.rec('audio', pending.slice(6));
+      if (audio && NS.visible(audio, NS.mainDev())) {
+        return '<p class="hintp">' + esc(NS.tr('One recording still needs review.')) + '</p><button class="bigbtn sec" data-a="hintRecording" data-id="' + esc(audio.id) + '">' + esc(NS.tr(audio.title)) + '</button>';
+      }
+      return '';
+    }
+    return '<p class="hintp">' + esc(NS.tr('There is still an open question in this file.')) + '</p><button class="bigbtn sec" data-a="hintFile" data-v="' + route + '" data-id="' + esc(target.id) + '">' + esc(NS.tr(label)) + '</button>';
+  }
+  ui.actions.hintFile = function (el) { ui.closeLayer(); ui.openEvidence({v:el.dataset.v, id:el.dataset.id}); };
+  ui.actions.hintRecording = function (el) { ui.closeLayer(); NS.openItem('audio:' + el.dataset.id); };
   function showHint(more) {
     var res = NS.askHint(more);
     if (res.none) {
-      ui.sheet({ title: 'Stuck?', html: awaitingInterviewReview() ? interviewReviewPrompt()
-        : '<p class="hintp">Nothing is blocking you right now. Read what’s new on his phone, then go back over the older phones with what you know now.</p>' });
+      ui.sheet({ title: 'Stuck?', html: outstandingReview() || (awaitingInterviewReview() ? interviewReviewPrompt()
+        : '<p class="hintp">Nothing is blocking you right now. Read what’s new on his phone, then go back over the older phones with what you know now.</p>') });
       return;
     }
     var html = res.shown.map(function (x, i) { return '<div class="hintstep"><span>' + (i + 1) + '</span><p>' + esc(x) + '</p></div>'; }).join('') +

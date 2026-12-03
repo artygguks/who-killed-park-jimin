@@ -1,5 +1,7 @@
 # Master chronology: Who Killed Park Jimin
 
+The [Ultimate Edition record](ULTIMATE-EDITION.md) updates the nine-device inventory, independent proof pairings, witness knowledge, and seven follow-up sessions for release #87.
+
 Built from `content/*.json` (via `node build.js` and `test/story.plain.json`) and from the discovery gates that `progression.py` adds at deploy time. Companion files: `docs/canon/chronology-findings.md` (problems found) and `test/chronology.js` (automated checks).
 
 ## How to read this

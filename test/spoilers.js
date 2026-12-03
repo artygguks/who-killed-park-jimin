@@ -80,8 +80,10 @@ let n=0;const ok=m=>{n++;console.log('ok - '+m);};
   noName('r_contra brief',q.brief);
   q.groups.forEach(g=>noName('r_contra group label',g.label));
   hn.steps[0].length&&noName('h_contra step 1',hn.steps[0]);
-  assert.equal(JSON.stringify(q.groups.map(g=>g.any)),JSON.stringify([['t:t_transfer','t:t_alone','notes:n_sjw_roof'],['docs:d_access_log','docs:d_file2025','docs:d_stmt_librarian','notes:n_sjw_roof']]),'accepted evidence unchanged');
-  ok('SP-05 r_contra card and hint are neutral (EN/FR), gate and accepted evidence unchanged');
+  for (const pair of q.proofPairs) assert.ok(N.requestProof(q,pair).ok,'matching independent exhibits');
+  assert.equal(N.requestProof(q,['notes:n_sjw_roof']).ok,false,'a note cannot corroborate itself');
+  assert.equal(N.requestProof(q,['t:t_alone','docs:d_access_log']).ok,false,'a dated record about another claim is insufficient');
+  ok('SP-05 neutral lead and hint in EN/FR; independent sources must address the same claim');
 }
 
 /* French fix: poi:inv_namjoon:0 */
@@ -144,7 +146,7 @@ console.log('PASS: '+n+' spoiler checks.');
     assert.ok(chat.msgs.every(m=>m.t<=N.dev(id).now));
   }
   for(const table of ['requests','interviews','deduction','endings']) {
-    assert.ok(!/a_int_jaehyun|a_int_mingyu|c_jaehyun_mingyu|e_witness_phones|dev:jaehyun|dev:mingyu/.test(JSON.stringify(N.BASE[table])),table+' must not depend on supplemental witnesses');
+    assert.ok(!/a_int_jaehyun|a_int_mingyu|c_jaehyun_mingyu|e_witness_phones|dev:jaehyun|dev:mingyu/.test(JSON.stringify(N.BASE[table],(field,value)=>field==='addenda'?undefined:value)),table+' must not depend on supplemental witnesses');
   }
   ok('Optional witness recordings, private chat gates and unchanged required progression');
 }

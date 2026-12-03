@@ -94,12 +94,12 @@
       {
         "d": 3,
         "msg": "namjoon",
-        "x": "Three days. No student interviews. Nobody looked at his accounts. His phone was imaged and never opened."
+        "x": "Read the closure report and compare it with what we have recovered."
       },
       {
         "d": 4,
         "msg": "namjoon",
-        "x": "And my name is on it. I countersigned it when I came back from Busan."
+        "x": "We need to establish who signed it."
       },
       {
         "d": 4,
@@ -320,6 +320,10 @@
             }
           }
         }
+      },
+      {
+        "d": 2,
+        "clock": "2026-03-19T09:05"
       },
       {
         "d": 6,
@@ -606,6 +610,26 @@
             }
           }
         }
+      }
+    ]
+  },
+  "e_recordings_reviewed": {
+    "id": "e_recordings_reviewed",
+    "order": 18,
+    "when": [
+      "req:r_last",
+      "heard:a_int_jk",
+      "heard:a_int_yoongi"
+    ],
+    "do": [
+      {
+        "d": 2,
+        "msg": "namjoon",
+        "x": "You’ve reviewed Jungkook’s and Yoongi’s interviews. Which lead do you want to follow first?"
+      },
+      {
+        "d": 1,
+        "flag": "ask_leads"
       }
     ]
   }

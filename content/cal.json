@@ -367,5 +367,77 @@
       "iv:iv_mingyu",
       "dev:mingyu"
     ]
+  },
+  "ev_life_jimin": {
+    "id": "ev_life_jimin",
+    "device": "jimin",
+    "title": "Take Jihyun for noodles",
+    "start": "2026-01-24T11:00",
+    "end": "2026-01-24T11:30",
+    "place": "",
+    "color": "#5080aa"
+  },
+  "ev_life_hoseok": {
+    "id": "ev_life_hoseok",
+    "device": "hoseok",
+    "title": "Yuna leads warm-up",
+    "start": "2026-01-29T17:10",
+    "end": "2026-01-29T17:40",
+    "place": "Studio B",
+    "color": "#5080aa"
+  },
+  "ev_life_taehyung": {
+    "id": "ev_life_taehyung",
+    "device": "taehyung",
+    "title": "Check subtitles from back row",
+    "start": "2026-02-05T16:30",
+    "end": "2026-02-05T17:00",
+    "place": "Hall A",
+    "color": "#5080aa"
+  },
+  "ev_life_sehyun": {
+    "id": "ev_life_sehyun",
+    "device": "sehyun",
+    "title": "Run the line test",
+    "start": "2024-12-13T16:00",
+    "end": "2024-12-13T16:30",
+    "place": "Robotics",
+    "color": "#5080aa"
+  },
+  "ev_life_seokjin": {
+    "id": "ev_life_seokjin",
+    "device": "seokjin",
+    "title": "Pick up Mom’s bag",
+    "start": "2025-01-25T10:00",
+    "end": "2025-01-25T10:30",
+    "place": "",
+    "color": "#5080aa"
+  },
+  "ev_life_namjoon": {
+    "id": "ev_life_namjoon",
+    "device": "namjoon",
+    "title": "Measure the frame with Jiwoo",
+    "start": "2026-02-07T12:30",
+    "end": "2026-02-07T13:00",
+    "place": "",
+    "color": "#5080aa"
+  },
+  "ev_life_mingyu": {
+    "id": "ev_life_mingyu",
+    "device": "mingyu",
+    "title": "Kids’ free throws",
+    "start": "2026-02-07T10:30",
+    "end": "2026-02-07T11:00",
+    "place": "Court B",
+    "color": "#5080aa"
+  },
+  "ev_life_jaehyun": {
+    "id": "ev_life_jaehyun",
+    "device": "jaehyun",
+    "title": "Check photo credits",
+    "start": "2026-02-04T16:40",
+    "end": "2026-02-04T17:10",
+    "place": "Yearbook",
+    "color": "#5080aa"
   }
 }

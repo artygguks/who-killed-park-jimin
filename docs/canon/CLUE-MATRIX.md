@@ -1,5 +1,7 @@
 # Clue matrix: evidence the leads and interviews accept
 
+The [Ultimate Edition record](ULTIMATE-EDITION.md) updates the nine-device inventory, independent proof pairings, witness knowledge, and seven follow-up sessions for release #87.
+
 Status: analysis document for issue #5. Updated on `claude/spoiler-fixes` for the SP-01, SP-02, SP-04 and SP-05 fixes (see `spoiler-audit.md`): the two 2025 web pages now also need a discovery flag, `tl_note` waits for `r_contra`, and the `r_contra` card wording is neutral. Section 3b (solver-required versus ending-required keys) and section 4b (original recordings versus follow-up interviews) were added.
 Source: branch `claude/progression-map-draft` at `e816bcf`. The **reachability conditions are those of the release build** (`_site/index.html`, decoded), not the raw `content/*.json`: `progression.py` adds the `found(...)`, `heard:` and `view:` gates quoted below.
 

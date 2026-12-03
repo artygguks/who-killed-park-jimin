@@ -86,7 +86,7 @@
     "t": "2026-03-13T22:55",
     "kind": "Report",
     "conf": "CONFIDENTIAL · DRAFT · DO NOT FILE WITHOUT AUTHORISATION",
-    "body": "**Finding.** The evidence supports the conclusion that Park Jimin was killed by **Det. Kim Seokjin** on the evening of 10 February 2026, and that the scene was staged to resemble suicide.\n\n**Relationship.** Kim Seokjin is the older half-brother of Kim Sehyun (d. 15 Feb 2025). Family registry confirms the same mother, Kim Mira. Not disclosed to the department.\n\n**Motive.** Park Jimin spent eighteen minutes on the roof with Kim Sehyun and left eight minutes before the fall and led a sustained harassment campaign against him. Kim Seokjin compiled evidence privately and asked for the 2025 case to be reopened (Nov 2025). Refused.\n\n**Opportunity.** Vehicle 12가 3456 in the east visitor lot 19:41–21:47. Guard saw a detective badge with a student around 21:08 and reported it to Det. Kim S., who left it out of the statement. Deleted voice memo recorded in the same lot at 19:46. The deceased’s unsent draft at 21:09 describes being taken to the roof by a detective.\n\n**Staging.** Shoes placed at the edge. Post-mortem note on arm repositioning omitted from the interim summary.\n\n**After.** 11 Feb 03:10, two hours before the body was found, a message to the deceased brother’s number: “It’s done.”\n\n**Recommendation.** Arrest and charge.",
+    "body": "**Finding.** The evidence supports the conclusion that Park Jimin was killed by **Det. Kim Seokjin** on the evening of 10 February 2026, and that the scene was staged to resemble suicide.\n\n**Relationship.** Kim Seokjin is the older half-brother of Kim Sehyun (d. 15 Feb 2025). Family registry confirms the same mother, Kim Mira. Not disclosed to the department.\n\n**Motive.** The entrance camera records three people entering together and leaving eighteen minutes later. Taehyung identifies Jimin among them. Mingyu places himself and Jimin in the building. They left eight minutes before Sehyun’s estimated fall. What happened upstairs remains unverified at the date of this report. Private messages document sustained harassment. Seokjin collected records and asked the department to reopen the case in November 2025. It declined.\n\n**Opportunity.** Vehicle 12가 3456 in the east visitor lot 19:41–21:47. Guard saw a detective badge with a student around 21:08 and reported it to Det. Kim S., who left it out of the statement. Deleted voice memo recorded in the same lot at 19:46. The deceased’s unsent draft at 21:09 describes being taken to the roof by a detective.\n\n**Staging.** Shoes placed at the edge. Post-mortem note on arm repositioning omitted from the interim summary.\n\n**After.** 11 Feb 03:10, two hours before the body was found, a message to the deceased brother’s number: “It’s done.”\n\n**Recommendation.** Arrest and charge.",
     "id": "d_nj_conf"
   },
   "d_nj_timeline": {
@@ -121,7 +121,7 @@
     "t": "2026-02-11T15:00",
     "req": "phase:2",
     "kind": "Summary",
-    "body": "**Jeon Jungkook, 16.** Scholarship student, six months at Hanseong. Lives in Building C.\n\n- “Jimin drew the line” between scholarship students and everyone else.\n- Two weeks ago (27 Jan) he was photographed eating alone. The photo was posted with the caption “even charity has limits”. Around 200 likes before it was taken down.\n- Says **Kim Taehyung** made them take it down, and warned him about Jimin on his first day: *someone should have warned the last scholarship student.*\n- Named that student: **Kim Sehyun**, who died last year, same roof.\n- Admits he is relieved. Afraid that makes him a suspect.",
+    "body": "**Jeon Jungkook, 16.** Scholarship student, six months at Hanseong. Lives in Building C.\n\n- On 27 January he saw a phone raised at the centre table. Later he saw a picture of his tray and the empty chair on the unfiltered account. The caption ended in “even charity has limits”. About 200 likes before it disappeared.\n- Taehyung texted him. The post was gone when he looked again. Jungkook could name people at the table. He could not identify who typed the caption or removed the post.\n- When Jungkook arrived at school, Taehyung warned him about the group. Jungkook learned about Kim Sehyun from other students in Building C. They never met.\n- He noticed he could eat lunch again without scanning the room. He asked whether the detective would write that down.",
     "id": "d_stmt_jk"
   },
   "d_stmt_hoseok": {
@@ -283,8 +283,9 @@
     "t": "2026-02-14T10:30",
     "req": "iv:iv_hoseok",
     "kind": "Statement",
-    "body": "**Jung Hoseok, 17.** Follow-up interview.\n\n- 10 Feb, 20:47: Jimin texted him to come to the library after nine.\n- Arrived 21:12. Jimin was not there. He texted, waited, then knocked on Jimin’s door at 22:48 and went to bed.\n- Says Jimin’s library post and a folder Seoyoung was collecting meant “everyone” knew where Jimin was.\n- Admits a pattern: Jimin put him down in front of others, apologised in private, and Hoseok always said it was fine.\n\n*Assessment:* consistent with his messages. The last person Jimin is known to have contacted.",
-    "id": "d_iv_hoseok"
+    "body": "**Statement.** Hoseok describes being put down in company and receiving apologies in private. He still calls Jimin his friend.\n\n**Record.** A message was sent to Hoseok at 20:47. The exchange records what the two wrote. The circumstances of Jimin’s departure remain open.",
+    "id": "d_iv_hoseok",
+    "filedBy": "iv_hoseok"
   },
   "d_iv_jaehyun": {
     "device": "evidence",
@@ -295,8 +296,9 @@
     "t": "2026-02-14T16:00",
     "req": "iv:iv_jaehyun",
     "kind": "Statement",
-    "body": "**Lee Jaehyun, 17.** Follow-up interview, father present.\n\n- Admits he posted the 27 January photo of Jeon Jungkook on hanseong.unfiltered. Kim Mingyu sent it to the group chat.\n- Admits Park Jimin wrote the caption. He copied it word for word.\n- Says Jimin “wrote the good ones” but never wanted his name on them.\n- 10 Feb: says he was in his room gaming until about 2 a.m.\n\n*Assessment:* lied twice, then confirmed both points when shown the messages.",
-    "id": "d_iv_jaehyun"
+    "body": "**Admissions.** Jaehyun says he published the 27 January photograph and used a caption sent by Jimin. His father attended the interview.\n\n**To check.** The group exchange distinguishes the person who supplied the wording from the account that displayed it. His gaming plans are a separate claim about 10 February.",
+    "id": "d_iv_jaehyun",
+    "filedBy": "iv_jaehyun"
   },
   "d_iv_yoongi": {
     "device": "evidence",
@@ -307,8 +309,9 @@
     "t": "2026-02-14T11:30",
     "req": "iv:iv_yoongi",
     "kind": "Statement",
-    "body": "**Min Yoongi, 19.** Follow-up interview. Came in voluntarily.\n\n- Confirms he supplied Jimin’s parties (“party favours”).\n- Admits that at the sea house party in July 2024 a sophomore took too much and could not stay awake. Taehyung asked for a hospital. Jimin refused and sent her home in a car.\n- Last saw Jimin on 7 Feb, when he said he was out of stock for the party on the 20th.\n\n*Assessment:* first denied anyone was ever hurt. Changed his account when shown the messages.",
-    "id": "d_iv_yoongi"
+    "body": "**Statement.** Yoongi describes a student becoming unwell at the July 2024 party. He attributes the decision to send her home to Jimin.\n\n**Corroboration.** Contemporary messages contain a request for medical help. They do not establish the student’s diagnosis or identify everyone present when she left.",
+    "id": "d_iv_yoongi",
+    "filedBy": "iv_yoongi"
   },
   "d_iv_taehyung": {
     "device": "evidence",
@@ -319,8 +322,9 @@
     "t": "2026-02-15T10:00",
     "req": "iv:iv_taehyung",
     "kind": "Statement",
-    "body": "**Kim Taehyung, 17.** Follow-up interview.\n\n- First said he was alone in his room between 21:00 and 22:00 on 10 Feb.\n- When shown his messages: was helping Jeon Jungkook with calculus by message from 21:06 to 21:52.\n- Says he hid it to keep Jungkook’s name out of the case.\n\n*Assessment:* the alibi is in his own messages. Still withholding why he and Jimin stopped being friends.",
-    "id": "d_iv_taehyung"
+    "body": "**Clarification.** Taehyung says he was in his room and exchanging calculus problems with Jungkook. He describes his earlier omission as an attempt to keep the younger student out of the inquiry.\n\n**Record.** The exchange is timestamped. A room location is Taehyung’s account and needs its own support.",
+    "id": "d_iv_taehyung",
+    "filedBy": "iv_taehyung"
   },
   "d_iv_mingyu": {
     "device": "evidence",
@@ -328,10 +332,37 @@
     "title": "Follow-up — Kim Mingyu",
     "folder": "Statements",
     "ref": "Det. Kim S.",
-    "t": "2026-02-16T15:00",
+    "t": "2026-02-21T02:55",
     "req": "iv:iv_mingyu",
     "kind": "Statement",
-    "body": "**Kim Mingyu, 17.** Follow-up interview. Ended at the request of his father.\n\n- Admits he took the 27 January photo of Jeon Jungkook and sent it to the group chat.\n- 15 Feb 2025: first repeated that he was in Jimin’s room watching a movie and left at midnight. When shown the evidence, admitted that he, Jimin and Jaehyun went to the Main Building that night instead. Says he “stayed on the stairs”.\n- 10 Feb 2026: says he was on the court until eight, then in his room with his roommate.\n\n*Assessment:* the “movie” account was rehearsed. Refused to say more.",
-    "id": "d_iv_mingyu"
+    "body": "**Admission.** Mingyu places himself, Jimin and Jaehyun inside the Main Building on 15 February 2025. He first described an evening watching a film.\n\n**Unverified.** He says he stayed on the stairs. The entrance camera covers the doorway. It cannot settle where each person went inside.",
+    "id": "d_iv_mingyu",
+    "filedBy": "iv_mingyu"
+  },
+  "d_iv_jungkook": {
+    "id": "d_iv_jungkook",
+    "device": "evidence",
+    "org": "Metropolitan Police · Major Crimes",
+    "title": "Follow-up — Jeon Jungkook",
+    "folder": "Statements",
+    "ref": "Det. Kim S.",
+    "t": "2026-02-15T10:20",
+    "req": "iv:iv_jungkook",
+    "kind": "Statement",
+    "body": "**Direct observation.** Jungkook saw the post on his phone and later found it unavailable at the same link.\n\n**Reported to him.** Taehyung told him he intervened. Jungkook did not hear the call or identify who answered.",
+    "filedBy": "iv_jungkook"
+  },
+  "d_iv_kang": {
+    "id": "d_iv_kang",
+    "device": "evidence",
+    "org": "Metropolitan Police · Major Crimes",
+    "title": "Follow-up — Kang Minho",
+    "folder": "Statements",
+    "ref": "Det. Kim S.",
+    "t": "2026-02-18T16:00",
+    "req": "iv:iv_kang",
+    "kind": "Statement",
+    "body": "**Documentary record.** The school issued a written response to the transfer request.\n\n**Statement.** Kang cannot identify anyone who met the family or give a meeting date. Whether someone met them remains an open question.",
+    "filedBy": "iv_kang"
   }
 }

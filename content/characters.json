@@ -16,7 +16,7 @@
     "age": "17",
     "role": "Senior · Jimin’s best friend",
     "color": "#f2b84b",
-    "known": "in:jimin",
+    "known": "saved:m:c_jh:lib|seen:m:c_jh:lib|saved:m:c_jh:here|seen:m:c_jh:here|heard:a_int_hoseok",
     "id": "hoseok",
     "avatar": "media/avatar-hoseok.webp"
   },
@@ -26,7 +26,7 @@
     "age": "17",
     "role": "Senior · former friend of Jimin",
     "color": "#6f8f7a",
-    "known": "in:jimin",
+    "known": "heard:a_int_tae|saved:m:c_jt:end|seen:m:c_jt:end|saved:m:c_center:down|seen:m:c_center:down",
     "id": "taehyung",
     "avatar": "media/avatar-taehyung.webp"
   },
@@ -36,7 +36,7 @@
     "age": "16",
     "role": "Junior · scholarship student",
     "color": "#5f7fb8",
-    "known": "phase:2",
+    "known": "heard:a_int_jk|saved:m:c_center:post|seen:m:c_center:post",
     "id": "jungkook",
     "avatar": "media/avatar-jungkook.webp"
   },
@@ -46,7 +46,7 @@
     "age": "19",
     "role": "Former student (class of 2025)",
     "color": "#8a8f98",
-    "known": "in:jimin",
+    "known": "heard:a_int_yoongi|saved:m:c_yoongi:favors|seen:m:c_yoongi:favors|saved:m:c_yoongi:wait|seen:m:c_yoongi:wait",
     "id": "yoongi",
     "avatar": "media/avatar-yoongi.webp"
   },
@@ -56,7 +56,7 @@
     "age": "17 (d. 2025)",
     "role": "Scholarship student · died 15 Feb 2025",
     "color": "#7d9cc4",
-    "known": "phase:3|search:sehyun|read:c_jt",
+    "known": "heard:a_int_jk|saved:m:c_jt:name|seen:m:c_jt:name|saved:notes:n_tae_letter|seen:notes:n_tae_letter|view:n_tae_letter|saved:web:w_courier_2025|seen:web:w_courier_2025|view:w_courier_2025",
     "id": "sehyun"
   },
   "seokjin": {
@@ -87,7 +87,7 @@
     "age": "58",
     "role": "Principal, Hanseong Academy",
     "color": "#7a6a55",
-    "known": "in:jimin",
+    "known": "saved:mails:ml_j_cam|seen:mails:ml_j_cam|view:ml_j_cam|heard:a_int_kang",
     "id": "kang"
   },
   "mayor": {
@@ -119,7 +119,7 @@
     "age": "17",
     "role": "Senior · basketball · Jimin’s circle",
     "color": "#a35d4a",
-    "known": "read:c_center",
+    "known": "saved:m:c_center:n32|seen:m:c_center:n32|saved:m:c_jt:saw|seen:m:c_jt:saw|saved:docs:d_cctv_2025|seen:docs:d_cctv_2025|view:d_cctv_2025",
     "id": "mingyu"
   },
   "jaehyun": {
@@ -128,7 +128,7 @@
     "age": "17",
     "role": "Senior · Jimin’s circle",
     "color": "#9a6fb0",
-    "known": "read:c_center",
+    "known": "saved:m:c_center:post|seen:m:c_center:post|saved:m:c_center:cap|seen:m:c_center:cap|saved:m:c_j_jaehyun_dm:n1|seen:m:c_j_jaehyun_dm:n1",
     "id": "jaehyun"
   },
   "seoyoung": {
@@ -145,7 +145,7 @@
     "age": "18",
     "role": "Senior · scholarship student · Sehyun’s roommate",
     "color": "#8c9a6a",
-    "known": "in:sehyun",
+    "known": "saved:m:c_tk:minho|seen:m:c_tk:minho",
     "id": "minho_r"
   },
   "dahye": {
@@ -154,7 +154,7 @@
     "age": "17",
     "role": "Scholarship student · Sehyun’s friend",
     "color": "#c7896b",
-    "known": "in:sehyun",
+    "known": "saved:m:c_s_dahye:oneword|seen:m:c_s_dahye:oneword",
     "id": "dahye"
   },
   "mira": {

@@ -111,7 +111,7 @@
       const id=a.id||("tm_"+Date.now()+"_"+Math.random().toString(36).slice(2,10));
       return Array.from({length:n},(_,i)=>{
         const last=i===n-1;
-        const part=last?{...a}:{d:i===0?a.d:.15,...(a.me?{me:a.me}:{msg:a.msg}),silent:a.silent};
+        const part=last?{...a}:{d:i===0?a.d:.15,...(a.me?{me:a.me,confirmed:a.confirmed}:{msg:a.msg}),silent:a.silent};
         return {...part,d:i===0?a.d:.15,id:last?id:id+"__p"+(i+1),x:en.slice(Math.floor(i*en.length/n),Math.floor((i+1)*en.length/n)).join(". "),chatFull:a.x,chatIndex:i,chatCount:n,chatFinal:last,sourceKey:last?a.sourceKey:undefined};
       });
     });
@@ -132,7 +132,7 @@
     for(const p of NS.S.pending){
       const thread=threadOf(p.a);if(thread)tails.set(thread,Math.max(tails.get(thread)||0,p.due));
     }
-    expandMessages(acts).forEach((a,i)=>{
+    expandMessages(NS.prepareReplies ? NS.prepareReplies(acts,srcId) : acts).forEach((a,i)=>{
       const delay=Math.max(0,Number(a.d)||0)*1000,thread=threadOf(a);
       let typingStart=null;
       if(thread){
@@ -179,14 +179,18 @@
   NS.typingFor=thread=>NS.typingInfo(thread)?.side||false;
   NS.composingFor=thread=>!!NS.S?.pending.some(p=>threadOf(p.a)===thread);
   NS.choose=function(did,idx){
+    if(NS.S.replyDrafts?.[did]) {
+      if(!NS.composingFor(NS.S.replyDrafts[did].thread)) NS.sendReplyDraft(did,idx);
+      return;
+    }
     const d=NS.rec("dialogues",did),o=d?.opts?.[idx];
-    if(!d||!o||NS.S.chosen[did]!==undefined||(o.req&&!NS.okReal(o.req)))return;
+    if(!d||!o||!NS.okReal(d.req)||NS.S.chosen[did]!==undefined||(o.req&&!NS.okReal(o.req)))return;
     if(o.silent)return oldChoose(did,idx);
     const thread=d.thread||"namjoon";
     if(NS.composingFor(thread))return;
     NS.S.chosen[did]=idx;
     const flags=["c:"+did,"c:"+did+":"+idx].concat(o.flag||[]);
-    NS.runActions([{me:thread,x:o.say||o.label,flag:flags},...(o.then||[])],"dlg:"+did);
+    NS.runActions([{me:thread,confirmed:true,x:o.say||o.label,flag:flags},...(o.then||[])],"dlg:"+did);
     NS.save();
   };
   NS.typingMarkup=thread=>{
@@ -224,7 +228,7 @@
     for(const l of lines||[]){
       const speaking=l.w!=="sys"&&l.w!=="ev"&&!l.flag;
       const len=[...String(NS.tr(l.x||""))].length;
-      const reaction=speaking?(l.w==="me"?.18:.85):.3;
+      const reaction=l.beat==="silence"?1.5:l.beat==="hesitate"?.95:l.beat==="interrupt"?.05:speaking?(l.w==="me"?.18:.45):.18;
       const duration=speaking?Math.max(l.w==="me"?1.2:1.6,Math.min(l.w==="me"?7:10,.6+len/(l.w==="me"?17:14))):.2;
       const start=at+reaction*1000,due=start+duration*1000;
       q.push({line:{w:l.w,x:l.x,k:l.k,flag:l.flag},start,due});
@@ -232,6 +236,13 @@
     }
   };
   NS.ivFlag=(s,flag)=>NS.ivQueue(s,[{flag}]);
+  NS.ivReadNow=s=>{
+    for(const entry of queue(s).splice(0)){
+      if(entry.line.flag)NS.flag(entry.line.flag);
+      else s.log.push(entry.line);
+    }
+    NS.save();
+  };
   function info(s){
     const p=s?.pace?.[0],now=Date.now();
     if(!p||now<p.start||p.line.flag||["sys","ev"].includes(p.line.w))return null;

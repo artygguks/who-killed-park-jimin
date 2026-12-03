@@ -82,6 +82,14 @@
   var loadDrafts = NS.author.load, storeDrafts = NS.author.store;
   NS.author.load = async function () {
     var stored = await loadDrafts();
+    // Boot merges the published records and drafts immediately after this load.
+    // The editor and the conflict check must start from the same pulled version.
+    var pub = loadPub();
+    Object.keys(pub).forEach(function (k) {
+      if (same(builtRecord(k), live(pub[k]))) delete pub[k];
+    });
+    savePub(pub);
+    NS.PUB = pub;
     var versioned = stored && stored.writerDraftFormat === 1;
     var drafts = (versioned ? stored.records : stored) || {};
     draftBases = versioned ? stored.bases || {} : {};
@@ -154,6 +162,7 @@
             done.forEach(function (k) {
               pub[k] = published[k]; NS.PUB[k] = published[k];
               if (same(NS.DRAFT[k], drafts[k])) delete NS.DRAFT[k];
+              else if (NS.DRAFT[k] && same(draftBases[k], bases[k])) draftBases[k] = NS.clone(live(published[k])) ?? null;
             });
             savePub(pub);
             return Promise.resolve(NS.author.store(NS.DRAFT)).then(function () { refresh(); return { done: done, conflicts: conflicts, commit: commit.sha }; });
@@ -234,12 +243,4 @@
       });
   });
 
-  /* Show what this Writer already published (until it is rebuilt with those changes). */
-  (function init(tries) {
-    if (!NS.BASE || !NS.ST) { if (tries < 100) setTimeout(function () { init(tries + 1); }, 100); return; }
-    var pub = loadPub();
-    Object.keys(pub).forEach(function (k) { var p = split(k); if (same(NS.BASE[p[0]] && NS.BASE[p[0]][p[1]], live(pub[k]))) delete pub[k]; });
-    savePub(pub);
-    if (Object.keys(pub).length) { NS.PUB = Object.assign({}, NS.PUB, pub); refresh(); }
-  })(0);
 })(window.NS);

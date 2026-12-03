@@ -211,5 +211,59 @@
     "dir": "in",
     "dur": 604,
     "id": "k_sj_mom"
+  },
+  "k_life_jimin": {
+    "id": "k_life_jimin",
+    "device": "jimin",
+    "who": "jihyun",
+    "t": "2026-01-17T14:32",
+    "dir": "out",
+    "dur": 38
+  },
+  "k_life_taehyung": {
+    "id": "k_life_taehyung",
+    "device": "taehyung",
+    "who": "tmom",
+    "t": "2026-02-06T20:45",
+    "dir": "missed",
+    "dur": 0
+  },
+  "k_life_sehyun": {
+    "id": "k_life_sehyun",
+    "device": "sehyun",
+    "who": "dahye",
+    "t": "2024-12-13T15:46",
+    "dir": "in",
+    "dur": 36
+  },
+  "k_life_seokjin": {
+    "id": "k_life_seokjin",
+    "device": "seokjin",
+    "who": "mira",
+    "t": "2025-01-25T09:52",
+    "dir": "out",
+    "dur": 27
+  },
+  "k_life_seokjin_work": {
+    "id": "k_life_seokjin_work",
+    "device": "seokjin_work",
+    "who": "chief",
+    "t": "2026-01-15T08:00",
+    "dir": "in",
+    "dur": 46
+  },
+  "k_witness_jaehyun": {
+    "id": "k_witness_jaehyun",
+    "device": "jaehyun",
+    "who": "sol",
+    "t": "2026-02-06T15:12",
+    "dir": "missed"
+  },
+  "k_witness_mingyu": {
+    "id": "k_witness_mingyu",
+    "device": "mingyu",
+    "who": "seoyoung",
+    "t": "2026-02-07T09:52",
+    "dir": "missed"
   }
 }

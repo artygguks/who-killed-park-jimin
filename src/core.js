@@ -32,10 +32,17 @@
     NS.emit('story');
     return st;
   };
-  NS.rec = function (t, id) { return NS.ST && NS.ST[t] ? NS.ST[t][id] : null; };
+  function datedStatement(record) {
+    if (!record || !record.filedBy || !NS.S || !NS.S.flags['iv:' + record.filedBy]) return record;
+    var at = (NS.S.ivFiledAt || {})[record.filedBy];
+    if (!at) at = [record.t, NS.caseNow()].sort()[0];
+    return Object.assign({}, record, { t: at });
+  }
+  NS.rec = function (t, id) { var record = NS.ST && NS.ST[t] ? NS.ST[t][id] : null;
+    return t === 'docs' ? datedStatement(record) : record; };
   NS.list = function (t, fn) {
     var o = (NS.ST && NS.ST[t]) || {}, out = [];
-    for (var k in o) { var r = o[k]; if (!r) continue; if (!r.id) r.id = k; if (!fn || fn(r)) out.push(r); }
+    for (var k in o) { var r = t === 'docs' ? datedStatement(o[k]) : o[k]; if (!r) continue; if (!r.id) r.id = k; if (!fn || fn(r)) out.push(r); }
     return out;
   };
   NS.char = function (id) { return NS.rec('characters', id) || { id: id, name: id, color: '#8e8e93' }; };
@@ -47,12 +54,12 @@
     return {
       v: 2, started: false, warned: false, introDone: false,
       clock: { t: M.caseStart || '2026-02-11T14:14', at: Date.now() },
-      flags: {}, fired: {}, pending: [],
+      flags: {}, fired: {}, pending: [], replyDrafts: {},
       dev: {}, active: M.startDevice || 'jimin', screen: 'lock',
       threads: {}, unread: {}, lastThread: null,
       notifs: [], saved: {}, savedOrder: [], pnotes: [], theories: {},
       poiMark: {}, poiAdded: {}, poiNotes: {},
-      reqDone: {}, reqTries: {}, hintStep: {}, chosen: {}, iv: {}, board: { links: {}, slots: {} },
+      reqDone: {}, reqTries: {}, hintStep: {}, chosen: {}, iv: {}, ivFiledAt: {}, board: { links: {}, slots: {} },
       deduction: { answers: {}, done: false, tries: 0 },
       ending: null,
       settings: { theme: 'auto', text: 1, motion: true, vol: 0.55, mute: false, haptics: true },
@@ -104,6 +111,11 @@
     ['settings', 'stats', 'board', 'deduction'].forEach(function (k) { defaultsInto(s[k], fresh[k]); });
     if (/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:[0-5]\d$/.test(s.clock.t)) s.clock.t = s.clock.t.slice(0, 16);
     if (!/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}$/.test(s.clock.t) || !NS.pd(s.clock.t) || NS.iso(NS.pd(s.clock.t)) !== s.clock.t || !Number.isFinite(s.clock.at)) throw new Error('Invalid save clock.');
+    NS.list('interviews').forEach(function (iv) {
+      if (!s.flags['iv:' + iv.id] || s.ivFiledAt[iv.id]) return;
+      var doc = NS.ST.docs[iv.doc];
+      s.ivFiledAt[iv.id] = doc && doc.t < s.clock.t ? doc.t : s.clock.t;
+    });
     Object.keys(s.dev).forEach(function (id) {
       var d = defaultsInto(s.dev[id], deviceDefaults(), ['auth', 'unlocked']);
       Object.keys(d.nav).forEach(function (app) { if (!validStack(d.nav[app])) delete d.nav[app]; });
@@ -117,6 +129,20 @@
       defaultsInto(entry, { suspect: '', reason: '' });
     });
     if (s.pending.some(function (p) { return !isMap(p) || !isMap(p.a) || !Number.isFinite(p.due); })) throw new Error('Invalid pending actions.');
+    var batches = new Map();
+    s.pending.forEach(function (p) {
+      var key = p.batch || p.src;
+      if (!batches.has(key)) batches.set(key, []);
+      batches.get(key).push(p);
+    });
+    batches.forEach(function (batch) {
+      var index = batch.findIndex(function (p) { return p.a.me && !p.a.confirmed; });
+      if (index < 0) return;
+      var tail = batch.slice(index), first = tail[0], old = new Set(tail.slice(1));
+      first.a = NS.prepareReplies(tail.map(function (p) { return p.a; }), first.src)[0];
+      delete first.typingStart;
+      s.pending = s.pending.filter(function (p) { return !old.has(p); });
+    });
     if (Object.keys(s.threads).some(function (id) { return !Array.isArray(s.threads[id]); })) throw new Error('Invalid message threads.');
     // Drop only unusable entries; otherwise one corrupt bubble can block the whole thread
     // and cause the action runner to consume a new message without delivering it.
@@ -242,6 +268,10 @@
   var evTimer = null;
   NS.flag = function (f, quiet) {
     if (!f || NS.S.flags[f]) return false;
+    if (f.startsWith('iv:')) {
+      NS.S.ivFiledAt = NS.S.ivFiledAt || {};
+      NS.S.ivFiledAt[f.slice(3)] = NS.caseNow();
+    }
     NS.S.flags[f] = Date.now();
     NS.save();
     if (!quiet) NS.emit('flag', f);
@@ -255,8 +285,9 @@
   /* the phone in your hand lives in case time: nothing on it is visible before it happened */
   NS.timeOk = function (t, devId) {
     if (!t || !devId || typeof devId !== 'string') return true;
-    var d = NS.dev(devId); if (!d || !d.live) return true;
-    return String(t) <= NS.caseNow();
+    var d = NS.dev(devId);
+    var cutoff = d.live ? NS.caseNow() : d.now;
+    return !cutoff || String(t) <= cutoff;
   };
   NS.visible = function (rec, devId) {
     if (!rec) return false;
@@ -382,16 +413,60 @@
   };
 
   /* ---------- actions & events ---------- */
+  // Keep the rest of the exchange with its unsent line. Switching phones, closing
+  // a sheet or restoring the save can never stand in for tapping that line.
+  NS.prepareReplies = function (actions, source) {
+    var index = actions.findIndex(function (a) { return a.me && !a.confirmed; });
+    if (index < 0) return actions;
+    var action = actions[index];
+    var remaining = actions.slice(index + 1);
+    // A previous release queued split bubbles before it had a player-controlled outbox.
+    // Authorize only the remaining parts of this same line when the player chooses it.
+    if (action.chatCount > 1 && !action.chatFinal) {
+      var base = String(action.id || '').replace(/__p\d+$/, '');
+      for (var i = 0; i < remaining.length; i++) {
+        var next = remaining[i];
+        if (next.me !== action.me || next.chatFull !== action.chatFull || next.chatCount !== action.chatCount ||
+            next.chatIndex !== action.chatIndex + i + 1 || String(next.id || '').replace(/__p\d+$/, '') !== base) break;
+        remaining[i] = Object.assign({}, next, { confirmed: true });
+        if (next.chatFinal) break;
+      }
+    }
+    return actions.slice(0, index).concat({
+      d: action.d || 0,
+      offerReply: { thread: action.me, source: source || 'conversation',
+        line: Object.assign({}, action, { d: 0, confirmed: true }), rest: remaining }
+    });
+  };
+  function offerReply(draft) {
+    var id = 'reply_' + NS.uid();
+    NS.S.replyDrafts[id] = draft;
+    if (NS.ui && NS.ui.viewingThread && NS.ui.viewingThread() === draft.thread) return;
+    var conv = NS.liveConv(draft.thread);
+    NS.notify({ id: id, app: 'messages', title: 'Messages', x: 'A reply is ready on your work phone.',
+      go: conv ? { dev: NS.mainDev(), app: 'messages', r: { v: 'conv', id: conv.id } } : { app: 'evidence', thread: draft.thread },
+      live: true, silent: true });
+  }
+  NS.sendReplyDraft = function (id, index) {
+    var draft = NS.S.replyDrafts[id];
+    if (!draft || index !== 0 || NS.S.active !== NS.mainDev()) return false;
+    delete NS.S.replyDrafts[id];
+    NS.S.notifs = NS.S.notifs.filter(function (n) { return n.id !== id; });
+    NS.runActions([draft.line].concat(draft.rest), draft.source);
+    NS.save(); NS.emit('change');
+    return true;
+  };
   NS.runActions = function (acts, srcId) {
     if (!acts || !acts.length) return;
     var due = Date.now(), mult = window.NS_FAST || 1;
-    acts.forEach(function (a, i) {
+    NS.prepareReplies(acts, srcId).forEach(function (a, i) {
       due += (a.d || 0) * 1000 * mult;
       NS.S.pending.push({ src: srcId || 'x', i: i, a: a, due: due });
     });
     NS.save(); tick();
   };
   function doAction(a) {
+    if (a.offerReply) offerReply(a.offerReply);
     if (a.msg) {
       NS.pushThread(a.msg, { id: a.id, from: a.msg, x: a.x, img: a.img, att: a.att, doc: a.doc, aud: a.aud, silent: a.silent });
     }
@@ -454,12 +529,22 @@
   NS.requestsVisible = function () {
     return NS.list('requests', function (r) { return NS.okReal(r.req) && !NS.S.reqDone[r.id]; }).sort(function (a, b) { return (a.order || 0) - (b.order || 0); });
   };
+  NS.requestProof = function (r, keys) {
+    var selected = new Set(keys);
+    var met = (r.groups || []).map(function (g) { return g.any.some(function (key) { return selected.has(key); }); });
+    var paired = !r.proofPairs || r.proofPairs.some(function (pair) {
+      return pair.every(function (key) { return selected.has(key); });
+    });
+    return { met: met, paired: paired, ok: met.every(Boolean) && paired && selected.size >= (r.min || 1) };
+  };
   NS.submitRequest = function (rid, keys) {
-    var r = NS.rec('requests', rid); if (!r) return { ok: false };
-    var th = r.by || 'namjoon';
+    var r = NS.rec('requests', rid);
+    if (!r || NS.S.reqDone[rid] || !NS.okReal(r.req)) return { ok: false };
     var groups = r.groups || [];
-    var met = groups.map(function (g) { return (g.any || []).some(function (k) { return keys.indexOf(k) >= 0; }); });
-    var ok = met.every(Boolean) && keys.length >= (r.min || 1);
+    var proof = NS.requestProof(r, keys.filter(function (key) {
+      return NS.isSaved(key) && (!key.startsWith('audio:') || NS.has('heard:' + key.slice(6)));
+    }));
+    var met = proof.met, ok = proof.ok;
     NS.S.reqTries[rid] = (NS.S.reqTries[rid] || 0) + 1;
     if (ok) {
       NS.S.reqDone[rid] = Date.now();
@@ -468,7 +553,7 @@
     } else {
       var good = groups.filter(function (g, i) { return met[i]; }).map(function (g) { return g.label; });
       var miss = groups.filter(function (g, i) { return !met[i]; }).map(function (g) { return g.label; });
-      var txt = r.fail || '';
+      var txt = met.every(Boolean) && !proof.paired ? r.pairFeedback : r.fail || '';
       NS.S.reqFb = NS.S.reqFb || {};
       NS.S.reqFb[rid] = { good: good, miss: miss, x: txt, at: Date.now() };
     }
@@ -478,11 +563,16 @@
 
   /* ---------- dialogue choices ---------- */
   NS.dialoguesFor = function (thread) {
-    return NS.list('dialogues', function (d) { return (d.thread || 'namjoon') === thread && NS.S.chosen[d.id] === undefined && NS.okReal(d.req); }).sort(function (a, b) { return (a.order || 0) - (b.order || 0); });
+    var choices = NS.list('dialogues', function (d) { return (d.thread || 'namjoon') === thread && NS.S.chosen[d.id] === undefined && NS.okReal(d.req); }).sort(function (a, b) { return (a.order || 0) - (b.order || 0); });
+    var drafts = Object.entries(NS.S.replyDrafts || {}).filter(function (entry) { return entry[1].thread === thread; });
+    if (!drafts.length) return choices;
+    var first = drafts[0];
+    return [{ id: first[0], head: 'Send a reply', thread: thread, opts: [{ label: first[1].line.chatFull || first[1].line.x }] }];
   };
   NS.choose = function (did, idx) {
-    var d = NS.rec('dialogues', did); if (!d || NS.S.chosen[did] !== undefined) return;
-    var o = (d.opts || [])[idx]; if (!o) return;
+    if (NS.S.replyDrafts[did]) { NS.sendReplyDraft(did, idx); return; }
+    var d = NS.rec('dialogues', did); if (!d || !NS.okReal(d.req) || NS.S.chosen[did] !== undefined) return;
+    var o = (d.opts || [])[idx]; if (!o || !NS.okReal(o.req)) return;
     NS.S.chosen[did] = idx;
     if (!o.silent) NS.pushThread(d.thread || 'namjoon', { from: 'me', x: o.say || o.label });
     NS.flag('c:' + did); NS.flag('c:' + did + ':' + idx);
@@ -600,7 +690,7 @@
         /* requests */
         NS.list('requests').forEach(function (r) {
           if (S.reqDone[r.id] || !okR(r.req)) return;
-          var good = (r.groups || []).every(function (g) { return (g.any || []).some(function (k) { return keysAvail[k]; }); });
+          var good = NS.requestProof(r, Object.keys(keysAvail)).ok;
           if (good) { S.reqDone[r.id] = 1; f('req:' + r.id); changed = true; log.push('Request ' + r.id); applyActs(r.success); }
         });
         /* dialogues: take canonical / first option */
@@ -608,7 +698,7 @@
           if (S.chosen[d.id] !== undefined || !okR(d.req)) return;
           var idx = 0;
           (d.opts || []).forEach(function (o, i) { if (opts.path === 'alt' ? o.alt : o.canon) idx = i; });
-          var o = (d.opts || [])[idx]; if (!o) return;
+          var o = (d.opts || [])[idx]; if (!o || !NS.okReal(o.req)) return;
           S.chosen[d.id] = idx; f('c:' + d.id); f('c:' + d.id + ':' + idx); if (o.flag) [].concat(o.flag).forEach(f);
           changed = true; log.push('Choice ' + d.id + ' → ' + (o.label || idx)); applyActs(o.then);
         });

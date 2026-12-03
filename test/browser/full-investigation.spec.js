@@ -1,0 +1,246 @@
+/* Two fresh public readers, using app navigation, visible records and the same actions
+   as the controls. NS_FAST shortens inter-message delays; validate-pacing tests real delays. */
+'use strict';
+const assert = require('node:assert/strict');
+const { chromium, webkit } = require(process.env.PLAYWRIGHT || 'playwright');
+const engine = process.env.BROWSER === 'webkit' ? webkit : chromium;
+
+async function investigate({ language, ending, explore }) {
+  const N = window.NS, ui = N.ui;
+  const wait = ms => new Promise(resolve => setTimeout(resolve, ms));
+  const until = async (test, desc, limit = 5000) => {
+    const start = Date.now();
+    while (!test()) {
+      if (Date.now() - start > limit) throw Error(desc);
+      await wait(25);
+    }
+  };
+  const button = selector => document.querySelector(selector);
+  const input = selector => {
+    const el = button(selector);
+    if (!el || el.disabled) throw Error('Unavailable control ' + selector + ' on ' + N.S.active + ' ' + JSON.stringify(ui.route()));
+    el.click();
+  };
+  const work = N.mainDev();
+  async function phone(id) {
+    if (!N.devAuthorized(id)) return false;
+    if (N.S.active !== id) await new Promise(resolve => ui.switchDevice(id, resolve));
+    if (!N.D().unlocked) {
+      ui.unlockAttempt();
+      if (N.dev().passcode && !N.has('in:' + id)) {
+        for (const digit of String(N.dev().passcode)) input('.pass.on [data-a=pk][data-k="' + digit + '"]');
+      }
+      await until(() => N.D().unlocked, 'could not unlock ' + id);
+    }
+    return true;
+  }
+  async function settle(allowFinal = false) {
+    await phone(work);
+    for (let i = 0; i < 140; i++) {
+      await wait(35);
+      N.tick();
+      if (N.S.pending.length) continue;
+      const threads = [...new Set(['namjoon', ...Object.values(N.S.replyDrafts).map(d => d.thread)])];
+      let sent = false;
+      for (const thread of threads) {
+        const item = N.dialoguesFor(thread).find(d => d.id !== 'dl_final' || allowFinal);
+        if (!item) continue;
+        const conv = N.liveConv(thread);
+        if (conv) ui.openApp('messages', {reset:true, v:'conv', id:conv.id});
+        else ui.openEvidence({v:'thread', id:thread});
+        const found = item.opts.findIndex(o => item.id === 'dl_final' && ending === 'alt' ? o.alt : o.canon);
+        const choice = document.querySelector('[data-a=choose][data-d="' + item.id + '"][data-i="' + Math.max(found,0) + '"]');
+        if (!choice) throw Error('No visible choice for ' + item.id + ' in ' + thread);
+        choice.click();
+        sent = true;
+        break;
+      }
+      if (!sent) {
+        await wait(90);
+        if (!N.S.pending.length && !Object.keys(N.S.replyDrafts).length && !N.dialoguesFor('namjoon').some(d=>d.id!=='dl_final'||allowFinal)) return;
+      }
+    }
+    throw Error('Conversation did not finish ' + JSON.stringify(Object.values(N.S.replyDrafts).map(d => d.source)));
+  }
+  const watched = new Set();
+  async function recording(id) {
+    if (N.has('heard:' + id)) return true;
+    const rec = N.rec('audio',id);
+    if (!rec || !N.okReal(rec.req)) return false;
+    const owner = rec.device === 'evidence' ? work : rec.device;
+    if (!await phone(owner) || !N.visible(rec,owner)) return false;
+    N.openItem('audio:'+id);
+    const find = () => document.querySelector('[data-aid="'+id+'"]');
+    await until(find,'recording missing '+id);
+    const root = find(), tx = root.querySelector('.tx');
+    if (!tx) return false;
+    if (tx.hidden) root.querySelector('[data-a=pTx]').click();
+    for (const line of tx.querySelectorAll('[data-i]')) {
+      line.scrollIntoView({block:'center',behavior:'instant'}); await wait(52);
+    }
+    await until(()=>N.has('heard:'+id),'incomplete transcript '+id,1600);
+    watched.add(id);
+    return true;
+  }
+  function devicesFor(key) {
+    const [t,id,m] = key.split(':');
+    if (t === 't') return N.itemInfo(key) ? [work] : [];
+    if (t === 'm') {
+      const c=N.rec('convs',id);
+      return (c?.devices||[]).filter(d=>N.devAuthorized(d) && N.convsFor(d,c.app||'messages').some(x=>x.id===id) &&
+        (N.msgsFor(c,d).some(x=>x.id===m) || c.msgs.some(row=>row.id===m && row.draft && row.on===d && N.okReal(row.req) && N.timeOk(row.t,d))));
+    }
+    const r=N.rec(t,id);
+    if (!r || !N.okReal(r.req)) return [];
+    if (t==='posts') return N.devList().filter(d=>d.apps.includes(r.app) && N.visible(r,d.id) && r.t<=N.socialNow(d.id)).map(d=>d.id);
+    if (r.device==='evidence' || (!r.device && t==='web')) return [work];
+    return [].concat(r.device||work).filter(d=>N.devAuthorized(d) && N.visible(r,d));
+  }
+  async function collect(key,save=true) {
+    if (save && N.isSaved(key)) return true;
+    const [t,id] = key.split(':');
+    if (t==='audio' && !await recording(id)) return false;
+    for (const dev of devicesFor(key)) {
+      if (!await phone(dev)) continue;
+      const r=N.rec(t,id);
+      if (r?.deleted && !N.okReal(r.delReq||'never')) continue;
+      if (r?.hidden && t==='photos' && !N.okReal(N.dev(dev).hiddenReq||'never')) continue;
+      if (r?.lock && !N.has('solved:'+id)) continue;
+      if (t==='m' && N.rec('convs',id).draft?.[dev] && key.endsWith(':draft')) {
+        ui.openApp('messages',{reset:true,v:'conv',id});
+      } else N.openItem(key);
+      await wait(60);
+      let el=document.querySelector('[data-lp="'+key+'"]');
+      if (!el && (t==='m' || t==='t' || t==='posts')) continue;
+      if (t==='docs' && !document.querySelector('.paper[data-lp="'+key+'"]')) continue;
+      if (!save) return N.has('view:'+id) || !!el;
+      if (el) el.scrollIntoView({block:'center',behavior:'instant'});
+      // This is the action used by the bookmark and long-press menu.
+      if (N.saveItem(key)) return true;
+    }
+    return false;
+  }
+  async function flag(condition) {
+    if (N.okReal(condition)) return true;
+    for (const part of condition.split('|')) {
+      const colon=part.indexOf(':'), type=part.slice(0,colon), id=part.slice(colon+1);
+      if (type==='in') await phone(id);
+      if (type==='heard') await recording(id);
+      if (type==='saved' || type==='seen') await collect(id);
+      if (type==='view') {
+        const table=N.TABLES.find(t=>N.rec(t,id));
+        if (table) await collect(table+':'+id);
+      }
+      if (type==='search') N.searched(id);
+      if (N.okReal(condition)) return true;
+    }
+    return false;
+  }
+  async function eligible(record) {
+    for (const req of [].concat(record.req||[])) {
+      if (!await flag(req)) throw Error(record.id + ' cannot meet '+req+' at '+N.caseNow());
+    }
+  }
+  async function first(keys) {
+    for (const key of keys) if(await collect(key))return key;
+    throw Error('No available exhibit among '+keys.join(', ')+' at '+N.caseNow());
+  }
+  async function lead(id) {
+    const r=N.rec('requests',id);
+    await eligible(r);
+    let picks=[];
+    if (r.proofPairs) {
+      for (const k of r.proofPairs[1]) picks.push(await first([k]));
+    } else for (const g of r.groups) picks.push(await first(g.any));
+    await phone(work);ui.openEvidence({v:'request',id});
+    input('[data-a=attach][data-id="'+id+'"]');
+    for (const k of new Set(picks))input('[data-a=toggleSel][data-k="'+k+'"]');
+    input('#sendReq'); await until(()=>N.has('req:'+id),'lead rejected '+id);
+    await settle();console.log('QA lead '+id);
+  }
+  async function witness(id) {
+    const iv=N.rec('interviews',id);
+    await eligible(iv);
+    const picks={};
+    for (const step of iv.steps.filter(s=>s.type==='press')) picks[step.id]=await first(step.accept);
+    await phone(work);ui.openEvidence({v:'interview',id});
+    const action=async(a,i)=>{
+      const selector='.iv-actions [data-a="'+a+'"]'+(i===undefined?'':'[data-i="'+i+'"]');
+      await until(()=>button(selector),'missing '+id+' '+selector);
+      input(selector);await wait(55);
+    };
+    const read=async()=>{if(N.ivBusy(N.S.iv[id]))await action('ivReadNow');};
+    await read();
+    for(let i=0;i<(iv.steps[0].min||1);i++){await action('ivAsk',i);await read();}
+    await action('ivNext');await read();
+    for(const step of iv.steps.filter(s=>s.type==='press')){
+      await action('ivPresent');
+      input('[data-a=ivShow][data-k="'+picks[step.id]+'"]');await wait(55);await read();
+      await action('ivApproach',1);await read();await action('ivApproach',1);await read();
+    }
+    if(!N.has('iv:'+id))throw Error('Missing statement '+id);
+    await action('ivDoc');await until(()=>!!button('.paper[data-lp="docs:'+iv.doc+'"]'),'filed statement unavailable '+id);
+    console.log('QA witness '+id);
+  }
+  async function reconstruct() {
+    const d=N.rec('deduction','main');await eligible(d);const exhibits={};
+    for (const step of d.steps.filter(s=>s.type==='evidence'))exhibits[step.id]=await first(step.any);
+    await phone(work);ui.openEvidence({v:'deduce'});
+    for(const s of d.steps) {
+      const prefix='[data-q="'+s.id+'"]';
+      if(s.type==='text'||s.type==='long'){
+        const el=button('[data-ded="'+s.id+'"]');el.value=s.type==='text'?s.answers[0]:'The independent case records and the two statements support this reconstruction.';
+        el.dispatchEvent(new Event('input',{bubbles:true}));
+      }
+      if(s.type==='choice')input('[data-a=dedOpt]'+prefix+'[data-i="'+s.correct+'"]');
+      if(s.type==='evidence'){input('[data-a=dedPick]'+prefix);input('[data-a=dedToggle]'+prefix+'[data-k="'+exhibits[s.id]+'"]');input('[data-a=closeLayerRe]');}
+      if(s.type==='classify')s.items.forEach((it,i)=>input('[data-a=dedCls]'+prefix+'[data-i="'+i+'"][data-c="'+it.a+'"]'));
+    }
+    input('[data-a=dedSubmit]');if(!N.has('deduced'))throw Error('Reconstruction failed '+JSON.stringify(N.S.deduction.fb));
+    ui.closeOverlays();await settle();
+  }
+  await settle();
+  if (!await phone('jimin'))throw Error('Opening authorization absent');
+  await phone(work);await settle();await lead('r_last');
+  for(const id of (explore?['r_yoongi','r_photo']:['r_photo','r_yoongi']))await lead(id);
+  for(const id of ['iv_hoseok','iv_jaehyun','iv_yoongi','iv_taehyung'])await witness(id);
+  await lead('r_alibi');await lead('r_sehyun');await lead('r_inst');await lead('r_social');
+  await witness('iv_mingyu');
+  if(explore){await witness('iv_jungkook');await witness('iv_kang');await lead('r_photo_date');}
+  await lead('r_contra');if(explore)await lead('r_duty_copy');
+  await lead('r_family');await lead('r_night');await reconstruct();
+  for(const id of ['d_nj_official','d_nj_conf']){
+    await phone(work);ui.openApp('mail',{reset:true,v:'root'});
+    const mail=N.list('mails').find(m=>[].concat(m.att||[]).includes('d:'+id)&&[].concat(m.device).includes(work)&&N.visible(m,work));
+    if(!mail)throw Error('Missing report mail '+id);
+    ui.openApp('mail',{reset:true,v:'mail',id:mail.id});input('[data-a=att][data-id="'+id+'"]');
+    await until(()=>N.has('view:'+id),'report unread '+id);
+  }
+  await settle(true);await until(()=>N.has('epilogueDone'),'epilogue');
+  if(!await phone('namjoon'))throw Error('Epilogue phone unavailable');
+  if(language!==N.language()||N.S.ending!==ending)throw Error('Wrong language/ending');
+  return {ending,language,leads:Object.keys(N.S.reqDone).length,statements:Object.keys(N.S.ivFiledAt).length,
+    saved:N.S.savedOrder.length,transcripts:watched.size};
+}
+async function route(browser,opt) {
+  const page=await browser.newPage({viewport:opt.explore?{width:1280,height:900}:{width:375,height:667}});
+  const errors=[];page.on('pageerror',e=>errors.push(String(e)));
+  page.on('console',m=>{if(m.text().startsWith('QA '))console.log(opt.language,m.text());});
+  await page.addInitScript(()=>{window.NS_FAST=.002;});
+  try {
+    await page.goto(process.env.BASE_URL||'http://127.0.0.1:8765/');
+    await page.locator('[data-lang='+opt.language+']').click();
+    await page.locator('[data-i=start]').click();
+    await page.locator('[data-guide=menu]').click();
+    await page.locator('.ctx button').first().click();
+    await page.locator('[data-guide=next]').click();await page.locator('[data-guide=done]').click();
+    await page.locator('.brief .go.on').click();
+    const result=await page.evaluate(investigate,opt);assert.deepEqual(errors,[]);console.log('PASS fresh public investigation',result);
+  } finally {await page.close();}
+}
+(async()=>{
+  const browser=await engine.launch(engine===chromium&&process.env.CHROME?{executablePath:process.env.CHROME}:{});
+  try{const outcomes=await Promise.allSettled([route(browser,{language:'en',ending:'canon',explore:false}),route(browser,{language:'fr',ending:'alt',explore:true})]);
+    for(const r of outcomes)if(r.status==='rejected')throw r.reason;
+  }finally{await browser.close();}
+})().catch(err=>{console.error(err);process.exitCode=1;});

@@ -117,7 +117,17 @@ async function playEnding(browser, language, ending) {
     const option = ending === 'canon' ? 0 : 1;
     await page.locator(`[data-a=choose][data-d=dl_final][data-i="${option}"]`).click({ timeout: 6000 });
 
-    await page.clock.runFor(200_000);
+    // On the arrest route the command to the chief is a separate, player-selected message.
+    for (let step = 0; step < 16; step++) {
+      await page.clock.runFor(20_000);
+      if (await page.locator('.endcard.on').count() && await page.evaluate(()=>NS.devAuthorized('namjoon'))) break;
+      const drafts = await page.evaluate(() => Object.entries(NS.S.replyDrafts).map(([id,d])=>({id,thread:d.thread})));
+      for (const draft of drafts) {
+        await page.evaluate(thread=>NS.ui.go({dev:NS.mainDev(),app:'messages',r:{v:'conv',id:NS.liveConv(thread).id}}),draft.thread);
+        const choice = page.locator('[data-a=choose][data-d="'+draft.id+'"]');
+        if(await choice.count()) await choice.click();
+      }
+    }
     const card = page.locator('.endcard.on');
     await card.waitFor({ timeout: 6000 });
     const result = await page.evaluate(() => ({
