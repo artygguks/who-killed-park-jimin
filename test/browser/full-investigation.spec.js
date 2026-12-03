@@ -201,6 +201,27 @@ async function investigate({ language, ending, explore }) {
   }
   await settle();
   if (!await phone('jimin'))throw Error('Opening authorization absent');
+  // A full-screen photo must cover the gallery chrome in both languages and viewports.
+  ui.openApp('photos',{reset:true,v:'root',tab:'library'});
+  await wait(450);
+  const library=button('#os .appwin.on .stack > .view');
+  const gridPhoto=library?.querySelector('[data-a="photo"]');
+  if(!gridPhoto)throw Error('Gallery regression: missing photo');
+  const libraryScroll=library.querySelector('.scroll');
+  gridPhoto.scrollIntoView({block:'center',behavior:'instant'});
+  await wait(150);
+  const scrollBefore=libraryScroll.scrollTop;
+  gridPhoto.click();
+  await until(()=>button('#os .appwin.on .stack > .pview'),'Gallery regression: viewer missing');
+  const viewer=button('#os .appwin.on .stack > .pview');
+  if(getComputedStyle(library).visibility!=='hidden')throw Error('Gallery header still visible');
+  for(const name of ['close','info','save']){
+    const b=viewer.querySelector('[data-pv="'+name+'"]'),r=b.getBoundingClientRect();
+    if(!b.contains(document.elementFromPoint(r.x+r.width/2,r.y+r.height/2)))throw Error('Gallery chrome blocks viewer '+name);
+  }
+  viewer.querySelector('[data-pv="close"]').click();
+  if(button('.pview')||getComputedStyle(library).visibility==='hidden'||libraryScroll.scrollTop!==scrollBefore)throw Error('Gallery not restored after closing photo');
+  console.log('QA photo viewer hides gallery chrome and restores scroll');
   await phone(work);await settle();await lead('r_last');
   for(const id of (explore?['r_yoongi','r_photo']:['r_photo','r_yoongi']))await lead(id);
   for(const id of ['iv_hoseok','iv_jaehyun','iv_yoongi','iv_taehyung'])await witness(id);
