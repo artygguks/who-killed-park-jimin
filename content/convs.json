@@ -671,7 +671,9 @@
   "c_center": {
     "devices": [
       "jimin",
-      "hoseok"
+      "hoseok",
+      "jaehyun",
+      "mingyu"
     ],
     "members": [
       "jimin",
@@ -819,7 +821,9 @@
         "x": "bored. roof?",
         "delReq": "fullext",
         "del": [
-          "jimin"
+          "jimin",
+          "jaehyun",
+          "mingyu"
         ]
       },
       {
@@ -829,7 +833,9 @@
         "x": "if u leave that speaker in ur room again i swear",
         "delReq": "fullext",
         "del": [
-          "jimin"
+          "jimin",
+          "jaehyun",
+          "mingyu"
         ]
       },
       {
@@ -839,7 +845,9 @@
         "x": "10 min. main bldg",
         "delReq": "fullext",
         "del": [
-          "jimin"
+          "jimin",
+          "jaehyun",
+          "mingyu"
         ]
       },
       {
@@ -849,7 +857,9 @@
         "x": "that was insane lmao",
         "delReq": "fullext",
         "del": [
-          "jimin"
+          "jimin",
+          "jaehyun",
+          "mingyu"
         ]
       },
       {
@@ -859,7 +869,9 @@
         "x": "jae take that off the chat",
         "delReq": "fullext",
         "del": [
-          "jimin"
+          "jimin",
+          "jaehyun",
+          "mingyu"
         ]
       },
       {
@@ -869,7 +881,9 @@
         "x": "actually everyone clear tonight from this chat. now pls",
         "delReq": "fullext",
         "del": [
-          "jimin"
+          "jimin",
+          "jaehyun",
+          "mingyu"
         ]
       },
       {
@@ -1031,7 +1045,23 @@
         "x": "please"
       }
     ],
-    "id": "c_center"
+    "id": "c_center",
+    "reqOn": {
+      "jaehyun": [
+        "ev:e_witness_phones",
+        "req:r_social",
+        "view:d_cctv_2025",
+        "iv:iv_jaehyun",
+        "iv:iv_mingyu"
+      ],
+      "mingyu": [
+        "ev:e_witness_phones",
+        "req:r_social",
+        "view:d_cctv_2025",
+        "iv:iv_jaehyun",
+        "iv:iv_mingyu"
+      ]
+    }
   },
   "c_yoongi": {
     "devices": [
@@ -4144,7 +4174,7 @@
         "id": "wm06",
         "t": "2026-01-27T13:09",
         "f": "jaehyun",
-        "x": "he was yelling like i'd leaked his nudes or something"
+        "x": "he was yelling like i'd leaked his entire camera roll"
       },
       {
         "id": "wm07",
@@ -4216,7 +4246,7 @@
         "id": "wm18",
         "t": "2026-02-08T20:24",
         "f": "jaehyun",
-        "x": "he gets horny for a spreadsheet he'll live"
+        "x": "he gets excited about a spreadsheet. he'll live"
       },
       {
         "id": "wm19",
@@ -4337,6 +4367,732 @@
         "t": "2026-02-18T19:16",
         "f": "jaehyun",
         "x": "i'll come watch if you want"
+      }
+    ]
+  },
+  "c_jimin_jaehyun": {
+    "id": "c_jimin_jaehyun",
+    "devices": [
+      "jimin",
+      "jaehyun"
+    ],
+    "members": [
+      "jimin",
+      "jaehyun"
+    ],
+    "reqOn": {
+      "jaehyun": [
+        "ev:e_witness_phones",
+        "req:r_social",
+        "view:d_cctv_2025",
+        "iv:iv_jaehyun",
+        "iv:iv_mingyu"
+      ]
+    },
+    "receipt": {
+      "jaehyun": "Delivered"
+    },
+    "msgs": [
+      {
+        "id": "n1",
+        "f": "jaehyun",
+        "t": "2025-10-13T00:02",
+        "x": "happy birthday mr park. remember me when your dad buys you a country"
+      },
+      {
+        "id": "n2",
+        "f": "jimin",
+        "t": "2025-10-13T00:03",
+        "x": "you can have a small island"
+      },
+      {
+        "id": "n3",
+        "f": "jaehyun",
+        "t": "2025-10-13T00:03",
+        "x": "i accept"
+      },
+      {
+        "id": "n4",
+        "f": "jimin",
+        "t": "2025-10-13T00:04",
+        "x": "rent is due on the first"
+      },
+      {
+        "id": "n5",
+        "f": "jaehyun",
+        "t": "2025-12-12T15:40",
+        "x": "if i have to take one more photo of your father shaking someone's hand i'm dropping out"
+      },
+      {
+        "id": "n6",
+        "f": "jimin",
+        "t": "2025-12-12T15:41",
+        "x": "get in line"
+      },
+      {
+        "id": "n7",
+        "f": "jaehyun",
+        "t": "2025-12-12T15:42",
+        "x": "can we leave once the raffle ends"
+      },
+      {
+        "id": "n8",
+        "f": "jimin",
+        "t": "2025-12-12T15:43",
+        "x": "yeah i'll tell them i need you for something"
+      },
+      {
+        "id": "n9",
+        "f": "jaehyun",
+        "t": "2026-01-19T17:23",
+        "x": "black or silver"
+      },
+      {
+        "id": "n10",
+        "f": "jimin",
+        "t": "2026-01-19T17:24",
+        "x": "black. the silver one looks cheap"
+      },
+      {
+        "id": "n11",
+        "f": "jaehyun",
+        "t": "2026-01-19T17:24",
+        "x": "it costs MORE"
+      },
+      {
+        "id": "n12",
+        "f": "jimin",
+        "t": "2026-01-19T17:25",
+        "x": "then that's even worse"
+      },
+      {
+        "id": "n13",
+        "f": "jaehyun",
+        "t": "2026-01-27T13:08",
+        "x": "why is tae calling me again"
+      },
+      {
+        "id": "n14",
+        "f": "jimin",
+        "t": "2026-01-27T13:09",
+        "x": "just pick up. he's gonna keep going"
+      },
+      {
+        "id": "n15",
+        "f": "jaehyun",
+        "t": "2026-01-27T13:11",
+        "x": "he sounds like he actually hates me lol"
+      },
+      {
+        "id": "n16",
+        "f": "jimin",
+        "t": "2026-01-27T13:12",
+        "x": "he used to do that to me too. he'll get over it",
+        "del": [
+          "jimin"
+        ]
+      },
+      {
+        "id": "n17",
+        "f": "jaehyun",
+        "t": "2026-01-27T13:13",
+        "x": "yeah well it doesn't feel like he's getting over anything"
+      },
+      {
+        "id": "n18",
+        "f": "jimin",
+        "t": "2026-01-27T13:14",
+        "x": "don't bring it up at lunch tomorrow"
+      },
+      {
+        "id": "n19",
+        "f": "jaehyun",
+        "t": "2026-02-05T18:22",
+        "x": "did you get the pics i sent"
+      },
+      {
+        "id": "n20",
+        "f": "jimin",
+        "t": "2026-02-05T18:23",
+        "x": "yeah third one is good. can you send it without the filter"
+      },
+      {
+        "id": "n21",
+        "f": "jaehyun",
+        "t": "2026-02-05T18:23",
+        "x": "there is no filter that's just your face"
+      },
+      {
+        "id": "n22",
+        "f": "jimin",
+        "t": "2026-02-05T18:24",
+        "x": "oh shut up"
+      },
+      {
+        "id": "n23",
+        "f": "jaehyun",
+        "t": "2026-02-09T22:06",
+        "x": "u on tomorrow night"
+      },
+      {
+        "id": "n24",
+        "f": "jimin",
+        "t": "2026-02-09T22:08",
+        "x": "not sure. council stuff first"
+      },
+      {
+        "id": "n25",
+        "f": "jaehyun",
+        "t": "2026-02-09T22:08",
+        "x": "retiring you from the squad"
+      },
+      {
+        "id": "n26",
+        "f": "jimin",
+        "t": "2026-02-09T22:09",
+        "x": "devastating news for my family"
+      },
+      {
+        "id": "n27",
+        "f": "jaehyun",
+        "t": "2026-02-11T08:03",
+        "x": "jimin answer your phone man"
+      },
+      {
+        "id": "n28",
+        "f": "jaehyun",
+        "t": "2026-02-11T08:14",
+        "x": "please"
+      },
+      {
+        "id": "n29",
+        "f": "jaehyun",
+        "t": "2026-02-13T23:19",
+        "x": "i found that stupid picture from the raffle. you look ridiculous in it",
+        "del": [
+          "jimin"
+        ]
+      },
+      {
+        "id": "n30",
+        "f": "jaehyun",
+        "t": "2026-02-13T23:20",
+        "x": "sorry",
+        "del": [
+          "jimin"
+        ]
+      }
+    ]
+  },
+  "c_jimin_mingyu": {
+    "id": "c_jimin_mingyu",
+    "devices": [
+      "jimin",
+      "mingyu"
+    ],
+    "members": [
+      "jimin",
+      "mingyu"
+    ],
+    "reqOn": {
+      "mingyu": [
+        "ev:e_witness_phones",
+        "req:r_social",
+        "view:d_cctv_2025",
+        "iv:iv_jaehyun",
+        "iv:iv_mingyu"
+      ]
+    },
+    "receipt": {
+      "mingyu": "Delivered"
+    },
+    "msgs": [
+      {
+        "id": "n1",
+        "f": "mingyu",
+        "t": "2025-10-13T07:15",
+        "x": "happy birthday bro get downstairs i have something for you"
+      },
+      {
+        "id": "n2",
+        "f": "jimin",
+        "t": "2025-10-13T07:17",
+        "x": "if it's a basketball i'm going back to bed"
+      },
+      {
+        "id": "n3",
+        "f": "mingyu",
+        "t": "2025-10-13T07:18",
+        "x": "its breakfast you ingrate"
+      },
+      {
+        "id": "n4",
+        "f": "jimin",
+        "t": "2025-10-13T07:18",
+        "x": "LOVE U"
+      },
+      {
+        "id": "n5",
+        "f": "mingyu",
+        "t": "2025-12-04T18:24",
+        "x": "come shoot around i'm bored"
+      },
+      {
+        "id": "n6",
+        "f": "jimin",
+        "t": "2025-12-04T18:28",
+        "x": "im in a council meeting"
+      },
+      {
+        "id": "n7",
+        "f": "mingyu",
+        "t": "2025-12-04T18:28",
+        "x": "leave the government for ten minutes"
+      },
+      {
+        "id": "n8",
+        "f": "jimin",
+        "t": "2025-12-04T18:29",
+        "x": "don't tempt me"
+      },
+      {
+        "id": "n9",
+        "f": "mingyu",
+        "t": "2026-01-22T20:10",
+        "x": "do you think your dad knows what your actual schedule looks like"
+      },
+      {
+        "id": "n10",
+        "f": "jimin",
+        "t": "2026-01-22T20:12",
+        "x": "he has a version his assistant made"
+      },
+      {
+        "id": "n11",
+        "f": "mingyu",
+        "t": "2026-01-22T20:13",
+        "x": "that's insane"
+      },
+      {
+        "id": "n12",
+        "f": "jimin",
+        "t": "2026-01-22T20:13",
+        "x": "welcome to my life",
+        "del": [
+          "jimin"
+        ]
+      },
+      {
+        "id": "n13",
+        "f": "mingyu",
+        "t": "2026-01-27T13:19",
+        "x": "seoyoung was pissed at me after lunch"
+      },
+      {
+        "id": "n14",
+        "f": "jimin",
+        "t": "2026-01-27T13:20",
+        "x": "she'll be fine"
+      },
+      {
+        "id": "n15",
+        "f": "mingyu",
+        "t": "2026-01-27T13:20",
+        "x": "she wouldn't even look at me bro"
+      },
+      {
+        "id": "n16",
+        "f": "jimin",
+        "t": "2026-01-27T13:21",
+        "x": "give it a day. you didn't do anything she can't get over"
+      },
+      {
+        "id": "n17",
+        "f": "mingyu",
+        "t": "2026-01-27T13:23",
+        "x": "right",
+        "del": [
+          "mingyu"
+        ]
+      },
+      {
+        "id": "n18",
+        "f": "mingyu",
+        "t": "2026-02-04T19:31",
+        "x": "can you come to the game friday or are you busy being a politician again"
+      },
+      {
+        "id": "n19",
+        "f": "jimin",
+        "t": "2026-02-04T19:34",
+        "x": "send me the time"
+      },
+      {
+        "id": "n20",
+        "f": "mingyu",
+        "t": "2026-02-04T19:35",
+        "x": "6. wear something blue"
+      },
+      {
+        "id": "n21",
+        "f": "jimin",
+        "t": "2026-02-04T19:35",
+        "x": "i'm not wearing your jersey again"
+      },
+      {
+        "id": "n22",
+        "f": "mingyu",
+        "t": "2026-02-04T19:36",
+        "x": "fake friend"
+      },
+      {
+        "id": "n23",
+        "f": "mingyu",
+        "t": "2026-02-10T16:30",
+        "x": "any plans for food tonight"
+      },
+      {
+        "id": "n24",
+        "f": "jimin",
+        "t": "2026-02-10T16:40",
+        "x": "probably something from the vending machine later. got work to finish"
+      },
+      {
+        "id": "n25",
+        "f": "mingyu",
+        "t": "2026-02-10T16:41",
+        "x": "that is not a meal"
+      },
+      {
+        "id": "n26",
+        "f": "jimin",
+        "t": "2026-02-10T16:42",
+        "x": "thank you coach"
+      },
+      {
+        "id": "n27",
+        "f": "mingyu",
+        "t": "2026-02-11T08:18",
+        "x": "i'm calling you pick up"
+      },
+      {
+        "id": "n28",
+        "f": "mingyu",
+        "t": "2026-02-11T08:26",
+        "x": "bro"
+      },
+      {
+        "id": "n29",
+        "f": "mingyu",
+        "t": "2026-02-12T19:46",
+        "x": "they put your name on the board today",
+        "del": [
+          "jimin"
+        ]
+      },
+      {
+        "id": "n30",
+        "f": "mingyu",
+        "t": "2026-02-12T19:48",
+        "x": "i keep thinking i can tell you stuff",
+        "del": [
+          "jimin"
+        ]
+      }
+    ]
+  },
+  "c_w_jh_sol": {
+    "id": "c_w_jh_sol",
+    "devices": [
+      "jaehyun"
+    ],
+    "members": [
+      "jaehyun",
+      "sol"
+    ],
+    "req": [
+      "ev:e_witness_phones",
+      "req:r_social",
+      "view:d_cctv_2025",
+      "iv:iv_jaehyun",
+      "iv:iv_mingyu"
+    ],
+    "msgs": [
+      {
+        "id": "n1",
+        "f": "sol",
+        "t": "2026-01-20T16:10",
+        "x": "are the yearbook raws still on your card"
+      },
+      {
+        "id": "n2",
+        "f": "jaehyun",
+        "t": "2026-01-20T16:11",
+        "x": "yeah why"
+      },
+      {
+        "id": "n3",
+        "f": "sol",
+        "t": "2026-01-20T16:12",
+        "x": "you sent me 9 copies of the same photo and no group shot"
+      },
+      {
+        "id": "n4",
+        "f": "jaehyun",
+        "t": "2026-01-20T16:12",
+        "x": "that was an artistic choice"
+      },
+      {
+        "id": "n5",
+        "f": "sol",
+        "t": "2026-01-20T16:13",
+        "x": "i'm making the yearbook not your portfolio"
+      },
+      {
+        "id": "n6",
+        "f": "jaehyun",
+        "t": "2026-01-20T16:14",
+        "x": "ok fine i'll send the folder"
+      },
+      {
+        "id": "n7",
+        "f": "sol",
+        "t": "2026-02-12T12:06",
+        "x": "hey. you don't need to send the rest this week"
+      },
+      {
+        "id": "n8",
+        "f": "jaehyun",
+        "t": "2026-02-12T12:19",
+        "x": "can u keep the originals somewhere safe though"
+      },
+      {
+        "id": "n9",
+        "f": "sol",
+        "t": "2026-02-12T12:21",
+        "x": "of course"
+      }
+    ]
+  },
+  "c_w_mg_seoyoung": {
+    "id": "c_w_mg_seoyoung",
+    "devices": [
+      "mingyu"
+    ],
+    "members": [
+      "mingyu",
+      "seoyoung"
+    ],
+    "req": [
+      "ev:e_witness_phones",
+      "req:r_social",
+      "view:d_cctv_2025",
+      "iv:iv_jaehyun",
+      "iv:iv_mingyu"
+    ],
+    "msgs": [
+      {
+        "id": "n1",
+        "f": "mingyu",
+        "t": "2026-01-18T18:00",
+        "x": "do u have the form for the gym booking"
+      },
+      {
+        "id": "n2",
+        "f": "seoyoung",
+        "t": "2026-01-18T18:01",
+        "x": "the one in the email called GYM BOOKING FORM?"
+      },
+      {
+        "id": "n3",
+        "f": "mingyu",
+        "t": "2026-01-18T18:01",
+        "x": "i understand that you hate me"
+      },
+      {
+        "id": "n4",
+        "f": "seoyoung",
+        "t": "2026-01-18T18:02",
+        "x": "check your email ❤️"
+      },
+      {
+        "id": "n5",
+        "f": "mingyu",
+        "t": "2026-02-13T10:42",
+        "x": "are they keeping his council seat empty"
+      },
+      {
+        "id": "n6",
+        "f": "seoyoung",
+        "t": "2026-02-13T11:04",
+        "x": "for now. nobody wants to touch his stuff"
+      },
+      {
+        "id": "n7",
+        "f": "mingyu",
+        "t": "2026-02-13T11:06",
+        "x": "yeah"
+      },
+      {
+        "id": "n8",
+        "f": "seoyoung",
+        "t": "2026-02-13T11:10",
+        "x": "did you go back to practice yet?"
+      },
+      {
+        "id": "n9",
+        "f": "mingyu",
+        "t": "2026-02-13T11:11",
+        "x": "not yet"
+      }
+    ]
+  },
+  "c_w_mg_hobi": {
+    "id": "c_w_mg_hobi",
+    "devices": [
+      "mingyu",
+      "hoseok"
+    ],
+    "members": [
+      "mingyu",
+      "hoseok"
+    ],
+    "reqOn": {
+      "mingyu": [
+        "ev:e_witness_phones",
+        "req:r_social",
+        "view:d_cctv_2025",
+        "iv:iv_jaehyun",
+        "iv:iv_mingyu"
+      ]
+    },
+    "msgs": [
+      {
+        "id": "n1",
+        "f": "mingyu",
+        "t": "2026-02-05T18:15",
+        "x": "who told yuna i could help with dance"
+      },
+      {
+        "id": "n2",
+        "f": "hoseok",
+        "t": "2026-02-05T18:16",
+        "x": "ME HI"
+      },
+      {
+        "id": "n3",
+        "f": "mingyu",
+        "t": "2026-02-05T18:16",
+        "x": "i have two left feet"
+      },
+      {
+        "id": "n4",
+        "f": "hoseok",
+        "t": "2026-02-05T18:17",
+        "x": "u have two arms for carrying speakers tho 😘"
+      },
+      {
+        "id": "n5",
+        "f": "mingyu",
+        "t": "2026-02-05T18:18",
+        "x": "you people see me as free labour"
+      },
+      {
+        "id": "n6",
+        "f": "mingyu",
+        "t": "2026-02-11T16:23",
+        "x": "hobi are you in your room"
+      },
+      {
+        "id": "n7",
+        "f": "mingyu",
+        "t": "2026-02-11T16:24",
+        "x": "i can sit outside if you don't wanna open the door"
+      },
+      {
+        "id": "n8",
+        "f": "hoseok",
+        "t": "2026-02-11T16:49",
+        "x": "sorry i slept"
+      },
+      {
+        "id": "n9",
+        "f": "mingyu",
+        "t": "2026-02-11T16:50",
+        "x": "dont be sorry. want food?"
+      },
+      {
+        "id": "n10",
+        "f": "hoseok",
+        "t": "2026-02-11T16:52",
+        "x": "maybe later"
+      }
+    ]
+  },
+  "c_w_jh_seoyoung": {
+    "id": "c_w_jh_seoyoung",
+    "devices": [
+      "jaehyun"
+    ],
+    "members": [
+      "jaehyun",
+      "seoyoung"
+    ],
+    "req": [
+      "ev:e_witness_phones",
+      "req:r_social",
+      "view:d_cctv_2025",
+      "iv:iv_jaehyun",
+      "iv:iv_mingyu"
+    ],
+    "msgs": [
+      {
+        "id": "n1",
+        "f": "seoyoung",
+        "t": "2026-01-27T14:22",
+        "x": "can you stop acting like it disappeared from everyone's phone because it's off the account"
+      },
+      {
+        "id": "n2",
+        "f": "jaehyun",
+        "t": "2026-01-27T14:24",
+        "x": "okay what do you want me to do about that"
+      },
+      {
+        "id": "n3",
+        "f": "seoyoung",
+        "t": "2026-01-27T14:24",
+        "x": "start by deleting your own copy?"
+      },
+      {
+        "id": "n4",
+        "f": "jaehyun",
+        "t": "2026-01-27T14:27",
+        "x": "fine"
+      },
+      {
+        "id": "n5",
+        "f": "jaehyun",
+        "t": "2026-02-06T16:30",
+        "x": "did the council order hoodies already"
+      },
+      {
+        "id": "n6",
+        "f": "seoyoung",
+        "t": "2026-02-06T16:32",
+        "x": "yes and no you can't change the size for the fourth time"
+      },
+      {
+        "id": "n7",
+        "f": "jaehyun",
+        "t": "2026-02-06T16:33",
+        "x": "i wasn't gonna"
+      },
+      {
+        "id": "n8",
+        "f": "seoyoung",
+        "t": "2026-02-06T16:33",
+        "x": "sure"
       }
     ]
   }
