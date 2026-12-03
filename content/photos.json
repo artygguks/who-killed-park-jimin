@@ -11,7 +11,8 @@
       "Jeju 2023"
     ],
     "id": "p_wall_jeju",
-    "pending": true
+    "src": "media/beach.webp",
+    "alt": "A beach with visitors in the distance, seen from the sand."
   },
   "p_jeju_sunset": {
     "device": "jimin",
@@ -21,14 +22,15 @@
       "tone": "gold",
       "sun": true
     },
-    "cap": "Jeju sunset with hobi",
+    "cap": "jeju with hobi",
     "place": "Jeju, Hyeopjae",
     "albums": [
       "Favorites",
       "Jeju 2023"
     ],
     "id": "p_jeju_sunset",
-    "pending": true
+    "src": "https://dry7pvlp22cox.cloudfront.net/mrt-images-prod/2023/05/23/KpDi/riBzzVeuxJ.heic?quality=70.0&width=1080",
+    "alt": "Waves at the beach under an orange evening sky."
   },
   "p_jeju_group": {
     "device": "jimin",
@@ -330,7 +332,8 @@
     "cap": "late ramen",
     "place": "Hanseong Academy · Hall A",
     "id": "p_ramen",
-    "pending": true
+    "src": "https://assets.st-note.com/img/1682034731748-YNPh8AKxDA.jpg?fit=bounds&height=2000&quality=85&width=2000",
+    "alt": "Two cup noodles at a convenience store counter."
   },
   "p_coffee": {
     "device": "jimin",
@@ -343,8 +346,8 @@
     "cap": "",
     "place": "Hanseong Academy",
     "id": "p_coffee",
-    "pending": true,
-    "alt": "An iced coffee on a desk next to a laptop."
+    "alt": "A close-up of an iced coffee in a glass.",
+    "src": "media/coffee.webp"
   },
   "p_lib": {
     "device": "jimin",
@@ -1767,5 +1770,39 @@
     "albums": [
       "Recents"
     ]
+  },
+  "p_j_canteen_snap": {
+    "id": "p_j_canteen_snap",
+    "device": "jimin",
+    "t": "2025-11-06T12:36",
+    "src": "media/lunch.webp",
+    "cap": "",
+    "alt": "A school lunch tray with rice, seaweed soup and side dishes.",
+    "place": "Hanseong Academy"
+  },
+  "p_j_selfie_jan": {
+    "id": "p_j_selfie_jan",
+    "device": "jimin",
+    "t": "2026-01-18T16:43",
+    "src": "https://thethaovanhoa.mediacdn.vn/Upload/PQgc44ci4D5b7WtAo06jg/files/2021/11/anh5%2824%29.jpeg",
+    "cap": "",
+    "alt": "A casual dark-haired selfie in a black hoodie."
+  },
+  "p_j_train_snap": {
+    "id": "p_j_train_snap",
+    "device": "jimin",
+    "t": "2025-12-27T16:18",
+    "src": "media/train.webp",
+    "cap": "",
+    "alt": "A view of the railway on a winter afternoon."
+  },
+  "p_j_court_snap": {
+    "id": "p_j_court_snap",
+    "device": "jimin",
+    "t": "2026-02-02T17:25",
+    "src": "media/basket.webp",
+    "cap": "",
+    "alt": "A basketball hoop photographed from below.",
+    "place": "Hanseong Academy"
   }
 }

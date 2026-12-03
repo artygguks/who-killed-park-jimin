@@ -547,9 +547,7 @@
     "app": "glimpse",
     "by": "pf_seoyoung",
     "t": "2025-09-05T12:20",
-    "imgs": [
-      "p_real_jimin"
-    ],
+    "imgs": [],
     "x": "our new president has been in office for one day and i’m already down a pen",
     "likes": 506,
     "cmts": [
@@ -794,19 +792,19 @@
     "by": "pf_mingyu",
     "t": "2026-02-02T17:25",
     "imgs": [
-      "p_real_jimin-busan"
+      "p_j_court_snap"
     ],
-    "x": "he kept score for ten minutes and somehow he's in the team photo",
+    "x": "guess who got bored keeping score and started taking pictures",
     "likes": 420,
     "cmts": [
       {
         "by": "pf_jimin",
-        "x": "you asked me to stand there",
+        "x": "your handwriting was unreadable",
         "t": "2026-02-02T17:31"
       },
       {
         "by": "pf_mingyu",
-        "x": "for scale",
+        "x": "skill issue",
         "t": "2026-02-02T17:32"
       }
     ],
@@ -1384,19 +1382,19 @@
     "by": "pf_jimin",
     "t": "2026-02-02T18:06",
     "imgs": [
-      "p_real_jimin-busan"
+      "p_j_court_snap"
     ],
-    "x": "honorary team member apparently 🏀",
+    "x": "showed up for 10 minutes and they're making me keep score 🏀",
     "likes": 317,
     "cmts": [
       {
         "by": "pf_mingyu",
-        "x": "our 0 point king 😍",
+        "x": "our unpaid employee 😍",
         "t": "2026-02-02T18:11"
       },
       {
         "by": "pf_jimin",
-        "x": "my presence was worth 10 minimum",
+        "x": "you owe me lunch",
         "t": "2026-02-02T18:12"
       }
     ],
@@ -2953,5 +2951,38 @@
         "x": "oh so THIS is what you stopped walking for"
       }
     ]
+  },
+  "po_j_selfie_jan": {
+    "id": "po_j_selfie_jan",
+    "app": "glimpse",
+    "by": "pf_jimin",
+    "t": "2026-01-18T17:02",
+    "imgs": [
+      "p_j_selfie_jan"
+    ],
+    "x": "sunday 🤍",
+    "likes": 401
+  },
+  "ch_j_canteen_snap": {
+    "id": "ch_j_canteen_snap",
+    "app": "chirp",
+    "by": "pf_jimin_ch",
+    "t": "2025-11-06T12:40",
+    "imgs": [
+      "p_j_canteen_snap"
+    ],
+    "x": "why does the soup taste better when it's someone's birthday",
+    "likes": 13
+  },
+  "ch_j_late_ramen": {
+    "id": "ch_j_late_ramen",
+    "app": "chirp",
+    "by": "pf_jimin_ch",
+    "t": "2026-01-31T23:25",
+    "imgs": [
+      "p_ramen"
+    ],
+    "x": "hobi said he wasn't hungry. anyway we got two",
+    "likes": 8
   }
 }
