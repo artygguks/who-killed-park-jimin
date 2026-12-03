@@ -34,7 +34,7 @@ Your edits live in this browser only. Use **Overview & export → Export my chan
 
 - Real photos only: your own, friends' (with permission), or freely licensed ones from Wikimedia Commons, Unsplash, Pexels or Flickr's Creative Commons filter. Pinterest images usually aren't free to use: follow them back to the original first.
 - Keep faces of real people out of anything the story treats as a suspect or victim.
-- Write down where each picture came from in `author/ASSET-MANIFEST.md`.
+- Keep private records of image permissions and preserve any licence-required attribution in the existing Media credits.
 
 ## Interactive parts (pass 5)
 

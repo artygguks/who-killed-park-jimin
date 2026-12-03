@@ -1,4 +1,4 @@
-/* Packaged art with reviewed provenance. Keep permissions in author/ASSET-MANIFEST. */
+/* Packaged art with reviewed provenance. Keep permission records privately and retain any required Media credits. */
 'use strict';
 (function (NS) {
   const personal = new Map([
