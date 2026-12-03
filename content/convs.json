@@ -492,6 +492,54 @@
         "x": "🥹 ok"
       },
       {
+        "id": "crane1",
+        "f": "jihyun",
+        "t": "2026-01-17T14:08",
+        "x": "urgent are u good at claw machines"
+      },
+      {
+        "id": "crane2",
+        "f": "jimin",
+        "t": "2026-01-17T14:09",
+        "x": "i’m good at walking past them"
+      },
+      {
+        "id": "crane3",
+        "f": "jihyun",
+        "t": "2026-01-17T14:09",
+        "x": "there’s a duck wearing A SMALLER DUCK"
+      },
+      {
+        "id": "crane4",
+        "f": "jimin",
+        "t": "2026-01-17T14:10",
+        "x": "ok show me the duck"
+      },
+      {
+        "id": "crane5",
+        "f": "jihyun",
+        "t": "2026-01-17T14:26",
+        "x": "update it cost more than a real duck"
+      },
+      {
+        "id": "crane6",
+        "f": "jimin",
+        "t": "2026-01-17T14:28",
+        "x": "you have a price guy for real ducks?"
+      },
+      {
+        "id": "crane7",
+        "f": "jihyun",
+        "t": "2026-01-17T14:28",
+        "x": "please focus i left my bus money in the machine"
+      },
+      {
+        "id": "crane8",
+        "f": "jimin",
+        "t": "2026-01-17T14:30",
+        "x": "stay by the doors. i’ll come get you"
+      },
+      {
         "id": "n8",
         "f": "jihyun",
         "t": "2026-02-03T21:05",
@@ -584,6 +632,30 @@
       "jimin": 3
     },
     "msgs": [
+      {
+        "id": "perilla1",
+        "f": "jmom",
+        "t": "2026-01-31T08:41",
+        "x": "Did your brother tell you he made breakfast?"
+      },
+      {
+        "id": "perilla2",
+        "f": "jimin",
+        "t": "2026-01-31T08:43",
+        "x": "he told me he invented toast with perilla on it"
+      },
+      {
+        "id": "perilla3",
+        "f": "jmom",
+        "t": "2026-01-31T08:45",
+        "x": "Let him have this one."
+      },
+      {
+        "id": "perilla4",
+        "f": "jimin",
+        "t": "2026-01-31T08:46",
+        "x": "too late i asked for seconds. he’s taking bookings for sunday"
+      },
       {
         "id": "n1",
         "f": "jmom",
@@ -1470,6 +1542,30 @@
         "x": "perfect!! one less seat to argue about 😭"
       },
       {
+        "id": "speaker1",
+        "f": "hoseok",
+        "t": "2026-01-10T11:25",
+        "x": "your cable is in my bag sorry!! label says DO NOT BEND and i have some news"
+      },
+      {
+        "id": "speaker2",
+        "f": "yoongi",
+        "t": "2026-01-10T11:29",
+        "x": "does it play both sides"
+      },
+      {
+        "id": "speaker3",
+        "f": "hoseok",
+        "t": "2026-01-10T11:31",
+        "x": "yes??"
+      },
+      {
+        "id": "speaker4",
+        "f": "yoongi",
+        "t": "2026-01-10T11:31",
+        "x": "then bend it however you like"
+      },
+      {
         "id": "sure",
         "f": "yoongi",
         "t": "2026-02-13T21:58",
@@ -1724,7 +1820,8 @@
   },
   "c_hdance": {
     "devices": [
-      "hoseok"
+      "hoseok",
+      "mingyu"
     ],
     "members": [
       "hoseok",
@@ -1777,7 +1874,17 @@
         "x": "hobi?"
       }
     ],
-    "id": "c_hdance"
+    "id": "c_hdance",
+    "reqOn": {
+      "mingyu": [
+        "ev:e_witness_phones",
+        "req:r_social",
+        "view:d_cctv_2025",
+        "iv:iv_jaehyun",
+        "iv:iv_mingyu",
+        "dev:mingyu"
+      ]
+    }
   },
   "c_tk": {
     "devices": [
@@ -1865,6 +1972,36 @@
             "🥹"
           ]
         ]
+      },
+      {
+        "id": "freethrow1",
+        "f": "jungkook",
+        "t": "2026-02-03T12:24",
+        "x": "i made nine in a row at practice"
+      },
+      {
+        "id": "freethrow2",
+        "f": "taehyung",
+        "t": "2026-02-03T12:26",
+        "x": "what happened on ten"
+      },
+      {
+        "id": "freethrow3",
+        "f": "jungkook",
+        "t": "2026-02-03T12:26",
+        "x": "why do you hate good news"
+      },
+      {
+        "id": "freethrow4",
+        "f": "jungkook",
+        "t": "2026-02-03T12:27",
+        "x": "the ball hit my nose on the way back. happy?"
+      },
+      {
+        "id": "freethrow5",
+        "f": "taehyung",
+        "t": "2026-02-03T12:30",
+        "x": "very. also nine is a lot"
       },
       {
         "id": "n10",
@@ -2229,6 +2366,36 @@
         "f": "yoongi",
         "t": "2024-07-20T12:42",
         "x": "i remember looking round and nobody even putting their drink down"
+      },
+      {
+        "id": "amp1",
+        "f": "taehyung",
+        "t": "2025-11-28T16:10",
+        "x": "the left speaker on your amp hums"
+      },
+      {
+        "id": "amp2",
+        "f": "yoongi",
+        "t": "2025-11-28T16:12",
+        "x": "move your phone"
+      },
+      {
+        "id": "amp3",
+        "f": "taehyung",
+        "t": "2025-11-28T16:13",
+        "x": "that worked. embarrassing"
+      },
+      {
+        "id": "amp4",
+        "f": "yoongi",
+        "t": "2025-11-28T16:15",
+        "x": "i spent a whole afternoon taking it apart before i figured that out"
+      },
+      {
+        "id": "amp5",
+        "f": "taehyung",
+        "t": "2025-11-28T16:16",
+        "x": "i feel a lot better thank you"
       },
       {
         "id": "n4",
@@ -2682,6 +2849,36 @@
         "x": "SORRY two more lines i swear"
       },
       {
+        "id": "toast1",
+        "f": "minho_r",
+        "t": "2024-12-15T09:13",
+        "x": "which setting did you use on the toaster"
+      },
+      {
+        "id": "toast2",
+        "f": "sehyun",
+        "t": "2024-12-15T09:14",
+        "x": "why"
+      },
+      {
+        "id": "toast3",
+        "f": "minho_r",
+        "t": "2024-12-15T09:14",
+        "x": "i can see my reflection in my bread"
+      },
+      {
+        "id": "toast4",
+        "f": "sehyun",
+        "t": "2024-12-15T09:15",
+        "x": "seven. the numbers are minutes apparently"
+      },
+      {
+        "id": "toast5",
+        "f": "minho_r",
+        "t": "2024-12-15T09:18",
+        "x": "regional maths champion everyone"
+      },
+      {
         "id": "n3",
         "f": "minho_r",
         "t": "2025-02-01T08:30",
@@ -2809,6 +3006,42 @@
         "f": "sehyun",
         "t": "2024-10-08T22:42",
         "x": "don't. please. it'll get worse"
+      },
+      {
+        "id": "robot1",
+        "f": "dahye",
+        "t": "2024-12-11T16:27",
+        "x": "your robot is following my shoe"
+      },
+      {
+        "id": "robot2",
+        "f": "sehyun",
+        "t": "2024-12-11T16:27",
+        "x": "the stripe is black. the track is black. he’s working exactly as intended"
+      },
+      {
+        "id": "robot3",
+        "f": "dahye",
+        "t": "2024-12-11T16:28",
+        "x": "he followed me into the girls bathroom"
+      },
+      {
+        "id": "robot4",
+        "f": "sehyun",
+        "t": "2024-12-11T16:28",
+        "x": "ok so there is room for improvement"
+      },
+      {
+        "id": "robot5",
+        "f": "sehyun",
+        "t": "2024-12-11T16:30",
+        "x": "bring him back please i have to demonstrate him to funding people"
+      },
+      {
+        "id": "robot6",
+        "f": "dahye",
+        "t": "2024-12-11T16:31",
+        "x": "i’m keeping the shoe"
       },
       {
         "id": "n13",
@@ -3035,6 +3268,24 @@
     ],
     "msgs": [
       {
+        "id": "carafe1",
+        "f": "chief",
+        "t": "2026-01-15T07:43",
+        "x": "Are you near the kitchenette? Tell me the new coffee pot fits."
+      },
+      {
+        "id": "carafe2",
+        "f": "seokjin",
+        "t": "2026-01-15T07:46",
+        "x": "It fits. The cupboard won’t shut."
+      },
+      {
+        "id": "carafe3",
+        "f": "chief",
+        "t": "2026-01-15T07:48",
+        "x": "Turn it sideways before anyone from Finance comes in."
+      },
+      {
         "id": "extra_n1",
         "t": "2026-02-10T08:06",
         "f": "chief",
@@ -3109,6 +3360,30 @@
       "seokjin": 1
     },
     "msgs": [
+      {
+        "id": "mittens1",
+        "f": "mira",
+        "t": "2025-01-19T13:06",
+        "x": "I found your school mittens in the linen cupboard. Do you want them?"
+      },
+      {
+        "id": "mittens2",
+        "f": "seokjin",
+        "t": "2025-01-19T13:22",
+        "x": "Mom. My hands are bigger now."
+      },
+      {
+        "id": "mittens3",
+        "f": "mira",
+        "t": "2025-01-19T13:24",
+        "x": "They have your name sewn in. What am I supposed to do with that?"
+      },
+      {
+        "id": "mittens4",
+        "f": "seokjin",
+        "t": "2025-01-19T13:28",
+        "x": "Put them aside for me."
+      },
       {
         "id": "n1",
         "f": "mira",
@@ -3236,6 +3511,24 @@
     ],
     "msgs": [
       {
+        "id": "mandarin1",
+        "f": "namjoon",
+        "t": "2025-12-19T18:16",
+        "x": "Jiwoo says thanks for the mandarins. How many people do you think live here?"
+      },
+      {
+        "id": "mandarin2",
+        "f": "seokjin",
+        "t": "2025-12-19T18:19",
+        "x": "My mother packed them. Take it up with her."
+      },
+      {
+        "id": "mandarin3",
+        "f": "namjoon",
+        "t": "2025-12-19T18:20",
+        "x": "Absolutely not. We’ll eat them."
+      },
+      {
         "id": "offtoday",
         "f": "namjoon",
         "t": "2026-02-11T19:58",
@@ -3344,6 +3637,30 @@
     },
     "msgs": [
       {
+        "id": "puzzle1",
+        "f": "jiwoo",
+        "t": "2026-02-04T21:32",
+        "x": "did you finish the last four pieces after i went to bed"
+      },
+      {
+        "id": "puzzle2",
+        "f": "namjoon",
+        "t": "2026-02-04T21:35",
+        "x": "Three. I left you the window."
+      },
+      {
+        "id": "puzzle3",
+        "f": "jiwoo",
+        "t": "2026-02-04T21:36",
+        "x": "you left me a hole surrounded by beige"
+      },
+      {
+        "id": "puzzle4",
+        "f": "namjoon",
+        "t": "2026-02-04T21:38",
+        "x": "I did look for an interesting one."
+      },
+      {
         "id": "n1",
         "f": "jiwoo",
         "t": "2026-02-20T02:50",
@@ -3392,6 +3709,24 @@
     ],
     "msgs": [
       {
+        "id": "mandarin1",
+        "f": "namjoon",
+        "t": "2025-12-19T18:16",
+        "x": "Jiwoo says thanks for the mandarins. How many people do you think live here?"
+      },
+      {
+        "id": "mandarin2",
+        "f": "seokjin",
+        "t": "2025-12-19T18:19",
+        "x": "My mother packed them. Take it up with her."
+      },
+      {
+        "id": "mandarin3",
+        "f": "namjoon",
+        "t": "2025-12-19T18:20",
+        "x": "Absolutely not. We’ll eat them."
+      },
+      {
         "id": "n1",
         "f": "namjoon",
         "t": "2026-02-11T19:58",
@@ -3402,6 +3737,18 @@
         "f": "seokjin",
         "t": "2026-02-11T20:30",
         "x": "Fine. Just tired. See you tomorrow."
+      },
+      {
+        "id": "feb_n3",
+        "f": "namjoon",
+        "t": "2026-02-21T03:12",
+        "x": "The 2025 footage came through. It's in the file. You should see it too."
+      },
+      {
+        "id": "feb_n4",
+        "f": "seokjin",
+        "t": "2026-02-21T03:40",
+        "x": "I'll look in the morning."
       },
       {
         "id": "n3",
@@ -3622,6 +3969,36 @@
     "app": "glimpse",
     "msgs": [
       {
+        "id": "credits1",
+        "f": "jungkook",
+        "t": "2026-02-05T17:11",
+        "x": "in your story the credits go by so fast my mum thinks i directed it"
+      },
+      {
+        "id": "credits2",
+        "f": "taehyung",
+        "t": "2026-02-05T17:12",
+        "x": "congratulations on your debut"
+      },
+      {
+        "id": "credits3",
+        "f": "jungkook",
+        "t": "2026-02-05T17:13",
+        "x": "i carried a tripod"
+      },
+      {
+        "id": "credits4",
+        "f": "taehyung",
+        "t": "2026-02-05T17:14",
+        "x": "it has three legs and still needed you"
+      },
+      {
+        "id": "credits5",
+        "f": "jungkook",
+        "t": "2026-02-05T17:17",
+        "x": "can you send the still tho. she actually wants to keep it"
+      },
+      {
         "id": "n1",
         "f": "jungkook",
         "t": "2026-02-06T19:32",
@@ -3817,6 +4194,42 @@
       "yuna"
     ],
     "msgs": [
+      {
+        "id": "count1",
+        "f": "yuna",
+        "t": "2026-01-22T18:11",
+        "x": "the speaker cut out halfway and all twelve of them kept going"
+      },
+      {
+        "id": "count2",
+        "f": "hoseok",
+        "t": "2026-01-22T18:13",
+        "x": "SEE. this is why i make u clap it first"
+      },
+      {
+        "id": "count3",
+        "f": "yuna",
+        "t": "2026-01-22T18:14",
+        "x": "they were singing your little counts to themselves"
+      },
+      {
+        "id": "count4",
+        "f": "hoseok",
+        "t": "2026-01-22T18:14",
+        "x": "please tell me nobody did my voice"
+      },
+      {
+        "id": "count5",
+        "f": "yuna",
+        "t": "2026-01-22T18:16",
+        "x": "i need you to know it was a very good impression"
+      },
+      {
+        "id": "count6",
+        "f": "hoseok",
+        "t": "2026-01-22T18:20",
+        "x": "teaching elsewhere effective immediately"
+      },
       {
         "id": "n1",
         "t": "2026-02-10T20:35",
@@ -4882,6 +5295,30 @@
         "x": "ok fine i'll send the folder"
       },
       {
+        "id": "print1",
+        "f": "sol",
+        "t": "2026-01-23T17:22",
+        "x": "want me to put your name under the winter photos?"
+      },
+      {
+        "id": "print2",
+        "f": "jaehyun",
+        "t": "2026-01-23T17:24",
+        "x": "obviously"
+      },
+      {
+        "id": "print3",
+        "f": "sol",
+        "t": "2026-01-23T17:25",
+        "x": "even the one that’s mostly your glove"
+      },
+      {
+        "id": "print4",
+        "f": "jaehyun",
+        "t": "2026-01-23T17:26",
+        "x": "that one can be anonymous"
+      },
+      {
         "id": "n7",
         "f": "sol",
         "t": "2026-02-12T12:06",
@@ -4942,6 +5379,30 @@
         "f": "seoyoung",
         "t": "2026-01-18T18:02",
         "x": "check your email ❤️"
+      },
+      {
+        "id": "tape1",
+        "f": "mingyu",
+        "t": "2026-01-25T10:06",
+        "x": "have u still got the tape from sports day"
+      },
+      {
+        "id": "tape2",
+        "f": "seoyoung",
+        "t": "2026-01-25T10:08",
+        "x": "Which kind? Paper, double-sided or the red floor tape?"
+      },
+      {
+        "id": "tape3",
+        "f": "mingyu",
+        "t": "2026-01-25T10:09",
+        "x": "why is this an exam"
+      },
+      {
+        "id": "tape4",
+        "f": "mingyu",
+        "t": "2026-01-25T10:10",
+        "x": "the red one. the little kids keep shooting at the wrong basket"
       },
       {
         "id": "n5",

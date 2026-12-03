@@ -258,5 +258,33 @@
       "iv:iv_mingyu",
       "dev:mingyu"
     ]
+  },
+  "k_jae_sol": {
+    "id": "k_jae_sol",
+    "device": "jaehyun",
+    "char": "sol",
+    "name": "Sol · yearbook",
+    "avatar": "none"
+  },
+  "k_mg_hobi": {
+    "id": "k_mg_hobi",
+    "device": "mingyu",
+    "char": "hoseok",
+    "name": "Hobi",
+    "avatar": "none"
+  },
+  "k_mg_seo": {
+    "id": "k_mg_seo",
+    "device": "mingyu",
+    "char": "seoyoung",
+    "name": "Seoyoung",
+    "avatar": "none"
+  },
+  "k_h_yuna": {
+    "id": "k_h_yuna",
+    "device": "hoseok",
+    "char": "yuna",
+    "name": "Yuna · studio B",
+    "avatar": "none"
   }
 }

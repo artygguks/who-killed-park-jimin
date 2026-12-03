@@ -502,9 +502,13 @@
     "app": "chirp",
     "name": "Kim Mingyu",
     "handle": "gyu7",
-    "bio": "",
+    "bio": "court B if the floor is dry",
     "followers": 146,
-    "following": [],
+    "following": [
+      "pf_x_hoops",
+      "pf_x_jaehyun",
+      "pf_x_hoseok"
+    ],
     "char": "mingyu",
     "id": "pf_x_mingyu",
     "avatar": "none"
@@ -524,9 +528,13 @@
     "app": "chirp",
     "name": "Jaehyun",
     "handle": "jae_frames",
-    "bio": "",
+    "bio": "send me the original size",
     "followers": 146,
-    "following": [],
+    "following": [
+      "pf_x_sol",
+      "pf_x_mingyu",
+      "pf_x_seoyoung"
+    ],
     "char": "jaehyun",
     "id": "pf_x_jaehyun",
     "avatar": "none"

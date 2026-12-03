@@ -2293,5 +2293,55 @@
         "rel": "partial"
       }
     ]
+  },
+  "rp_noticeboard": {
+    "id": "rp_noticeboard",
+    "by": "latecommuter",
+    "t": "2026-02-12T13:20",
+    "title": "Where do you actually go if you’re a day student?",
+    "body": "The letter says there’s a quiet room after lessons. My bus still leaves at the same time. Has anyone asked whether you can go during lunch?",
+    "fr": {
+      "title": "On fait comment quand on est externe ?",
+      "body": "Le courrier parle d’une salle au calme après les cours. Mon bus passe toujours à la même heure. Quelqu’un a demandé si on pouvait y aller le midi ?"
+    },
+    "score": 34,
+    "flair": "Discussion",
+    "cites": [
+      "web:w_hanseong_parents"
+    ],
+    "rel": "partial",
+    "comments": [
+      {
+        "id": "bus",
+        "by": "paperclock",
+        "t": "2026-02-12T13:38",
+        "body": "The letter gives an email address. It only lists afternoon hours. If they answer you, could you post the hours here?",
+        "fr": {
+          "body": "Il y a un mail dans le courrier, mais seulement des horaires l’après-midi. S’ils te répondent, tu pourrais mettre les horaires ici ?"
+        },
+        "score": 12
+      },
+      {
+        "id": "wait",
+        "parent": "bus",
+        "by": "latecommuter",
+        "t": "2026-02-12T18:12",
+        "body": "emailed. got the auto reply. my mum’s going to ring when she finishes work",
+        "fr": {
+          "body": "j’ai envoyé un mail. réponse automatique. ma mère va appeler après le boulot"
+        },
+        "score": 8
+      },
+      {
+        "id": "privacy",
+        "by": "paperclock",
+        "t": "2026-02-12T19:02",
+        "body": "Somebody sent me a picture of the queue. Please stop. I was asking about opening times.",
+        "fr": {
+          "body": "Quelqu’un m’a envoyé une photo de la file. Arrêtez, s’il vous plaît. Je demandais les horaires."
+        },
+        "score": 27
+      }
+    ]
   }
 }
