@@ -7133,7 +7133,7 @@ Object.assign(window.NS_LOCALES.fr, {
   "delete her name from your story at least": "enlevez au moins son nom de votre story",
   "it's already in everyone's gc": "c’est déjà dans tous les groupes",
   "the school gives you a scholarship not a personality transplant": "l’école t’offre une bourse pas une nouvelle personnalité",
-  "CONFESSION #31\n\n“imagine telling everyone you got in on merit and then asking the teacher to round your 42 up to a pass.”": "CONFESSION Nº 31\n\n« imagine dire à tout le monde que t’as été admis au mérite puis demander au prof de te mettre la moyenne alors que t’as eu 8/20. »",
+  "CONFESSION #31\n\n“imagine telling everyone you got in on merit and then asking the teacher to round your 42 up to a pass.”": "CONFESSION Nº 31\n\n« imagine dire à tout le monde que t’as été admis au mérite puis demander au prof de te mettre la moyenne alors que t’as eu 42/100. »",
   "CONFESSION #31 “imagine telling everyone you got in on merit and then asking the teacher to round your 42 up to a pass.”": "CONFESSION Nº 31 « imagine dire à tout le monde que t’as été admis au mérite puis demander au prof de te mettre la moyenne alors que t’as eu 8/20. »",
   "42 is insane": "42 sur 100 c’est grave",
   "you're making fun of people for needing help now?": "maintenant vous vous moquez des gens qui ont besoin d’aide ?",
