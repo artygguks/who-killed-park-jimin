@@ -6802,3 +6802,22 @@ Object.assign(window.NS_LOCALES.fr, {
   "why are you counting": "pq tu comptes",
   "conveniently didn't publish the lower half of the board": "ils ont bien évité de publier la moitié basse du tableau"
 });
+
+/* expanded social conversations */
+Object.assign(window.NS_LOCALES.fr, {
+  "17!!!! sorry to hear about your approaching retirement": "17 ans !!!! mes condoléances pour ta retraite imminente",
+  "hobi how have you typed an essay at midnight": "hobi comment t’as tapé une dissertation à minuit",
+  "i don't know why i'm still sending you stuff": "je sais pas pourquoi je continue à t’envoyer des trucs",
+  "what film is that in your story": "c’est quelle pellicule dans ta story",
+  "portra 400. have like 2 frames left": "portra 400. il me reste genre 2 poses",
+  "the colour is so nice omg": "la couleur est trop belle omg",
+  "don't tell tae he'll start a dissertation": "dis rien à tae il va commencer une dissertation",
+  "the second slide HELLO??": "la deuxième photo ALLO ??",
+  "hobi says i'm not allowed to post the video": "hobi dit que j’ai pas le droit de poster la vidéo",
+  "send it to me privately im crying": "envoie la moi en privé je pleure",
+  "you're both getting blocked": "je vais vous bloquer tous les deux",
+  "your tweet about the scoreboard is doing numbers 💀": "ton tweet sur le tableau des scores fait des chiffres 💀",
+  "i have MUTED that word": "j’ai MASQUÉ ce mot",
+  "scoreboard scoreboard scoreboard": "tableau des scores tableau des scores tableau des scores",
+  "blocked on every platform soon": "bientôt bloqué sur toutes les plateformes"
+});
