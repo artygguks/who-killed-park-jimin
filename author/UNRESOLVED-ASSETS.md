@@ -2,7 +2,7 @@
 
 Nothing below is replaced yet. Each item shows in the game as an “image not recovered” card (or a transcript for recordings), so no clue is lost. Add the real file in `studio.html` → **Missing photos** or **Recordings**, then export the game.
 
-## Photos (91)
+## Photos (90)
 
 What the picture must show is the “Description”. Keep every detail in it that a clue depends on. Items marked EVIDENCE are saved by players to solve a request.
 
@@ -170,12 +170,6 @@ What the picture must show is the “Description”. Keep every detail in it tha
 - **Type:** photo
 - **Description:** one more chapter and i'm going home
 - **Used in:** Instagram post po_j_lib by parkjimin.13; EVIDENCE for request r_last (His last evening)
-
-### `p_jk_lunch` — photo
-- **Phone / owner:** jimin, hoseok · **Date:** 2026-01-27 12:33 · **Place:** Hanseong Academy · Dining hall
-- **Type:** photo
-- **Description:** A boy eating alone at a corner table, head down.
-- **Used in:** Instagram post po_u_jk by hanseong.unfiltered; message c_center:n32
 
 ### `p_nj_wall` — Busan, with Mom
 - **Phone / owner:** namjoon · **Date:** 2025-02-14 17:20 · **Place:** Busan, Haeundae

@@ -261,7 +261,12 @@
     });
     if (p.post) {
       b += '<rect x="0" y="40" width="300" height="560" fill="' + bg + '"/><circle cx="26" cy="62" r="12" fill="#c48"/><text x="44" y="66" font-size="11" font-weight="700" fill="' + fg + '" font-family="Arial">' + esc(p.post.by) + '</text>';
-      b += '<rect x="0" y="84" width="300" height="300" fill="#9a958d"/>' + silhouette(220, 360, 1.1, '#3b3f4a') + '<rect x="190" y="300" width="60" height="12" fill="#ddd"/>';
+      var postImage = p.post.img && NS.safeUrl(p.post.img);
+      if (postImage) {
+        b += '<image xmlns:xlink="http://www.w3.org/1999/xlink" x="0" y="84" width="300" height="300" preserveAspectRatio="xMidYMid slice" xlink:href="' + esc(postImage) + '"/>';
+      } else {
+        b += '<rect x="0" y="84" width="300" height="300" fill="#9a958d"/>' + silhouette(220, 360, 1.1, '#3b3f4a') + '<rect x="190" y="300" width="60" height="12" fill="#ddd"/>';
+      }
       b += '<text x="12" y="404" font-size="11" font-weight="700" fill="' + fg + '" font-family="Arial">♥ ' + esc(p.post.likes || '') + '</text>';
       b += typed(p.post.cap || '', 12, 424, 11, fg, 276, 1.4);
     }

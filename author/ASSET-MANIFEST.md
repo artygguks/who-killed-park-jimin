@@ -38,6 +38,7 @@ Every media file in `media/`, the game records that use it, and where it came fr
 | jimin.webp | p_real_jimin | Park Ji-min at an fansign on July 14, 2013.jpg | BulletProof7BTS | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Park_Ji-min_at_an_fansign_on_July_14,_2013.jpg |
 | jungkook.webp | p_real_jungkook; profile pf_jk | Jeon Jung-kook at an fansign on July 28, 2013.jpg | BulletProof7BTS | CC BY 4.0 | https://commons.wikimedia.org/wiki/File:Jeon_Jung-kook_at_an_fansign_on_July_28,_2013.jpg |
 | lunch.webp | p_real_lunch | A South Korean school lunch.jpg | 570cjk | CC BY-SA 3.0 | https://commons.wikimedia.org/wiki/File:A_South_Korean_school_lunch.jpg |
+| jk-lunch.webp | p_jk_lunch; p_jk_shot | JK eating alone at Hanseong | OpenAI image generation | User-approved generated fictional illustration; resized for mobile | |
 | milk.webp | p_real_milk; profile pf_i_yuna | Bananamilk.jpg | Jocelyndurrey | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Bananamilk.jpg |
 | ricecakes.webp | p_real_ricecakes; profile pf_i_bora | Korean snack-Tteokbokki-02.jpg | john wilbanks | CC BY-SA 2.0 | https://commons.wikimedia.org/wiki/File:Korean_snack-Tteokbokki-02.jpg |
 | river.webp | p_real_river; profile pf_dahye; playlist pl_t_walk | Han River, Seoul.jpg | Brit in Seoul | CC BY-SA 4.0 | https://commons.wikimedia.org/wiki/File:Han_River,_Seoul.jpg |
