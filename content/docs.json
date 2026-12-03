@@ -86,7 +86,7 @@
     "t": "2026-03-13T22:55",
     "kind": "Report",
     "conf": "CONFIDENTIAL · DRAFT · DO NOT FILE WITHOUT AUTHORISATION",
-    "body": "**Finding.** The evidence supports the conclusion that Park Jimin was killed by **Det. Kim Seokjin** on the evening of 10 February 2026, and that the scene was staged to resemble suicide.\n\n**Relationship.** Kim Seokjin is the older half-brother of Kim Sehyun (d. 15 Feb 2025). Family registry confirms the same mother, Kim Mira. Not disclosed to the department.\n\n**Motive.** Park Jimin spent eighteen minutes on the roof with Kim Sehyun and left eight minutes before the fall and led a sustained harassment campaign against him. Kim Seokjin compiled evidence privately and asked for the 2025 case to be reopened (Nov 2025). Refused.\n\n**Opportunity.** Vehicle 12가 3456 in the east visitor lot 19:41–21:47. Guard saw a detective badge with a student around 21:08 and reported it to Det. Kim S., who left it out of the statement. Deleted voice memo recorded in the same lot at 19:46. The deceased’s unsent draft at 21:09 describes being taken to the roof by a detective.\n\n**Staging.** Shoes placed at the edge. Post-mortem note on arm repositioning omitted from the interim summary.\n\n**After.** 11 Feb 03:10, two hours before the body was found, a message to the deceased brother’s number: “It’s done.”\n\n**Recommendation.** Arrest and charge.",
+    "body": "**Finding.** The evidence supports the conclusion that Park Jimin was killed by **Det. Kim Seokjin** on the evening of 10 February 2026, and that the scene was staged to resemble suicide.\n\n**Relationship.** Kim Seokjin is the older half-brother of Kim Sehyun (d. 15 Feb 2025). Family registry confirms the same mother, Kim Mira. Not disclosed to the department.\n\n**Motive.** The entrance camera places Jimin and two other students inside the main building for eighteen minutes. They left eight minutes before Sehyun’s estimated fall. What happened upstairs remains unverified at the date of this report. Private messages document sustained harassment. Seokjin collected records and asked the department to reopen the case in November 2025. It declined.\n\n**Opportunity.** Vehicle 12가 3456 in the east visitor lot 19:41–21:47. Guard saw a detective badge with a student around 21:08 and reported it to Det. Kim S., who left it out of the statement. Deleted voice memo recorded in the same lot at 19:46. The deceased’s unsent draft at 21:09 describes being taken to the roof by a detective.\n\n**Staging.** Shoes placed at the edge. Post-mortem note on arm repositioning omitted from the interim summary.\n\n**After.** 11 Feb 03:10, two hours before the body was found, a message to the deceased brother’s number: “It’s done.”\n\n**Recommendation.** Arrest and charge.",
     "id": "d_nj_conf"
   },
   "d_nj_timeline": {
@@ -284,7 +284,8 @@
     "req": "iv:iv_hoseok",
     "kind": "Statement",
     "body": "**Statement.** Hoseok describes being put down in company and receiving apologies in private. He still calls Jimin his friend.\n\n**Record.** A message was sent to Hoseok at 20:47. The exchange records what the two wrote. The circumstances of Jimin’s departure remain open.",
-    "id": "d_iv_hoseok"
+    "id": "d_iv_hoseok",
+    "filedBy": "iv_hoseok"
   },
   "d_iv_jaehyun": {
     "device": "evidence",
@@ -296,7 +297,8 @@
     "req": "iv:iv_jaehyun",
     "kind": "Statement",
     "body": "**Admissions.** Jaehyun says he published the 27 January photograph and used a caption sent by Jimin. His father attended the interview.\n\n**To check.** The group exchange distinguishes the person who supplied the wording from the account that displayed it. His gaming plans are a separate claim about 10 February.",
-    "id": "d_iv_jaehyun"
+    "id": "d_iv_jaehyun",
+    "filedBy": "iv_jaehyun"
   },
   "d_iv_yoongi": {
     "device": "evidence",
@@ -308,7 +310,8 @@
     "req": "iv:iv_yoongi",
     "kind": "Statement",
     "body": "**Statement.** Yoongi describes a student becoming unwell at the July 2024 party. He attributes the decision to send her home to Jimin.\n\n**Corroboration.** Contemporary messages contain a request for medical help. They do not establish the student’s diagnosis or identify everyone present when she left.",
-    "id": "d_iv_yoongi"
+    "id": "d_iv_yoongi",
+    "filedBy": "iv_yoongi"
   },
   "d_iv_taehyung": {
     "device": "evidence",
@@ -320,7 +323,8 @@
     "req": "iv:iv_taehyung",
     "kind": "Statement",
     "body": "**Clarification.** Taehyung says he was in his room and exchanging calculus problems with Jungkook. He describes his earlier omission as an attempt to keep the younger student out of the inquiry.\n\n**Record.** The exchange is timestamped. A room location is Taehyung’s account and needs its own support.",
-    "id": "d_iv_taehyung"
+    "id": "d_iv_taehyung",
+    "filedBy": "iv_taehyung"
   },
   "d_iv_mingyu": {
     "device": "evidence",
@@ -332,7 +336,8 @@
     "req": "iv:iv_mingyu",
     "kind": "Statement",
     "body": "**Admission.** Mingyu places himself, Jimin and Jaehyun inside the Main Building on 15 February 2025. He first described an evening watching a film.\n\n**Unverified.** He says he stayed on the stairs. The entrance camera covers the doorway. It cannot settle where each person went inside.",
-    "id": "d_iv_mingyu"
+    "id": "d_iv_mingyu",
+    "filedBy": "iv_mingyu"
   },
   "d_iv_jungkook": {
     "id": "d_iv_jungkook",
@@ -344,7 +349,8 @@
     "t": "2026-02-15T10:20",
     "req": "iv:iv_jungkook",
     "kind": "Statement",
-    "body": "**Direct observation.** Jungkook saw the post on his phone and later found it unavailable at the same link.\n\n**Reported to him.** Taehyung told him he intervened. Jungkook did not hear the call or identify who answered."
+    "body": "**Direct observation.** Jungkook saw the post on his phone and later found it unavailable at the same link.\n\n**Reported to him.** Taehyung told him he intervened. Jungkook did not hear the call or identify who answered.",
+    "filedBy": "iv_jungkook"
   },
   "d_iv_kang": {
     "id": "d_iv_kang",
@@ -356,6 +362,7 @@
     "t": "2026-02-18T16:00",
     "req": "iv:iv_kang",
     "kind": "Statement",
-    "body": "**Documentary record.** The school issued a written response to the transfer request.\n\n**Statement.** Kang cannot identify anyone who met the family or give a meeting date. Whether someone met them remains an open question."
+    "body": "**Documentary record.** The school issued a written response to the transfer request.\n\n**Statement.** Kang cannot identify anyone who met the family or give a meeting date. Whether someone met them remains an open question.",
+    "filedBy": "iv_kang"
   }
 }

@@ -32,10 +32,17 @@
     NS.emit('story');
     return st;
   };
-  NS.rec = function (t, id) { return NS.ST && NS.ST[t] ? NS.ST[t][id] : null; };
+  function datedStatement(record) {
+    if (!record || !record.filedBy || !NS.S || !NS.S.flags['iv:' + record.filedBy]) return record;
+    var at = (NS.S.ivFiledAt || {})[record.filedBy];
+    if (!at) at = [record.t, NS.caseNow()].sort()[0];
+    return Object.assign({}, record, { t: at });
+  }
+  NS.rec = function (t, id) { var record = NS.ST && NS.ST[t] ? NS.ST[t][id] : null;
+    return t === 'docs' ? datedStatement(record) : record; };
   NS.list = function (t, fn) {
     var o = (NS.ST && NS.ST[t]) || {}, out = [];
-    for (var k in o) { var r = o[k]; if (!r) continue; if (!r.id) r.id = k; if (!fn || fn(r)) out.push(r); }
+    for (var k in o) { var r = t === 'docs' ? datedStatement(o[k]) : o[k]; if (!r) continue; if (!r.id) r.id = k; if (!fn || fn(r)) out.push(r); }
     return out;
   };
   NS.char = function (id) { return NS.rec('characters', id) || { id: id, name: id, color: '#8e8e93' }; };
@@ -52,7 +59,7 @@
       threads: {}, unread: {}, lastThread: null,
       notifs: [], saved: {}, savedOrder: [], pnotes: [], theories: {},
       poiMark: {}, poiAdded: {}, poiNotes: {},
-      reqDone: {}, reqTries: {}, hintStep: {}, chosen: {}, iv: {}, board: { links: {}, slots: {} },
+      reqDone: {}, reqTries: {}, hintStep: {}, chosen: {}, iv: {}, ivFiledAt: {}, board: { links: {}, slots: {} },
       deduction: { answers: {}, done: false, tries: 0 },
       ending: null,
       settings: { theme: 'auto', text: 1, motion: true, vol: 0.55, mute: false, haptics: true },
@@ -104,6 +111,11 @@
     ['settings', 'stats', 'board', 'deduction'].forEach(function (k) { defaultsInto(s[k], fresh[k]); });
     if (/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:[0-5]\d$/.test(s.clock.t)) s.clock.t = s.clock.t.slice(0, 16);
     if (!/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}$/.test(s.clock.t) || !NS.pd(s.clock.t) || NS.iso(NS.pd(s.clock.t)) !== s.clock.t || !Number.isFinite(s.clock.at)) throw new Error('Invalid save clock.');
+    NS.list('interviews').forEach(function (iv) {
+      if (!s.flags['iv:' + iv.id] || s.ivFiledAt[iv.id]) return;
+      var doc = NS.ST.docs[iv.doc];
+      s.ivFiledAt[iv.id] = doc && doc.t < s.clock.t ? doc.t : s.clock.t;
+    });
     Object.keys(s.dev).forEach(function (id) {
       var d = defaultsInto(s.dev[id], deviceDefaults(), ['auth', 'unlocked']);
       Object.keys(d.nav).forEach(function (app) { if (!validStack(d.nav[app])) delete d.nav[app]; });
@@ -256,6 +268,10 @@
   var evTimer = null;
   NS.flag = function (f, quiet) {
     if (!f || NS.S.flags[f]) return false;
+    if (f.startsWith('iv:')) {
+      NS.S.ivFiledAt = NS.S.ivFiledAt || {};
+      NS.S.ivFiledAt[f.slice(3)] = NS.caseNow();
+    }
     NS.S.flags[f] = Date.now();
     NS.save();
     if (!quiet) NS.emit('flag', f);
@@ -403,10 +419,23 @@
     var index = actions.findIndex(function (a) { return a.me && !a.confirmed; });
     if (index < 0) return actions;
     var action = actions[index];
+    var remaining = actions.slice(index + 1);
+    // A previous release queued split bubbles before it had a player-controlled outbox.
+    // Authorize only the remaining parts of this same line when the player chooses it.
+    if (action.chatCount > 1 && !action.chatFinal) {
+      var base = String(action.id || '').replace(/__p\d+$/, '');
+      for (var i = 0; i < remaining.length; i++) {
+        var next = remaining[i];
+        if (next.me !== action.me || next.chatFull !== action.chatFull || next.chatCount !== action.chatCount ||
+            next.chatIndex !== action.chatIndex + i + 1 || String(next.id || '').replace(/__p\d+$/, '') !== base) break;
+        remaining[i] = Object.assign({}, next, { confirmed: true });
+        if (next.chatFinal) break;
+      }
+    }
     return actions.slice(0, index).concat({
       d: action.d || 0,
       offerReply: { thread: action.me, source: source || 'conversation',
-        line: Object.assign({}, action, { d: 0, confirmed: true }), rest: actions.slice(index + 1) }
+        line: Object.assign({}, action, { d: 0, confirmed: true }), rest: remaining }
     });
   };
   function offerReply(draft) {
@@ -500,12 +529,22 @@
   NS.requestsVisible = function () {
     return NS.list('requests', function (r) { return NS.okReal(r.req) && !NS.S.reqDone[r.id]; }).sort(function (a, b) { return (a.order || 0) - (b.order || 0); });
   };
+  NS.requestProof = function (r, keys) {
+    var selected = new Set(keys);
+    var met = (r.groups || []).map(function (g) { return g.any.some(function (key) { return selected.has(key); }); });
+    var paired = !r.proofPairs || r.proofPairs.some(function (pair) {
+      return pair.every(function (key) { return selected.has(key); });
+    });
+    return { met: met, paired: paired, ok: met.every(Boolean) && paired && selected.size >= (r.min || 1) };
+  };
   NS.submitRequest = function (rid, keys) {
-    var r = NS.rec('requests', rid); if (!r) return { ok: false };
-    var th = r.by || 'namjoon';
+    var r = NS.rec('requests', rid);
+    if (!r || NS.S.reqDone[rid] || !NS.okReal(r.req)) return { ok: false };
     var groups = r.groups || [];
-    var met = groups.map(function (g) { return (g.any || []).some(function (k) { return keys.indexOf(k) >= 0; }); });
-    var ok = met.every(Boolean) && keys.length >= (r.min || 1);
+    var proof = NS.requestProof(r, keys.filter(function (key) {
+      return NS.isSaved(key) && (!key.startsWith('audio:') || NS.has('heard:' + key.slice(6)));
+    }));
+    var met = proof.met, ok = proof.ok;
     NS.S.reqTries[rid] = (NS.S.reqTries[rid] || 0) + 1;
     if (ok) {
       NS.S.reqDone[rid] = Date.now();
@@ -514,7 +553,7 @@
     } else {
       var good = groups.filter(function (g, i) { return met[i]; }).map(function (g) { return g.label; });
       var miss = groups.filter(function (g, i) { return !met[i]; }).map(function (g) { return g.label; });
-      var txt = r.fail || '';
+      var txt = met.every(Boolean) && !proof.paired ? r.pairFeedback : r.fail || '';
       NS.S.reqFb = NS.S.reqFb || {};
       NS.S.reqFb[rid] = { good: good, miss: miss, x: txt, at: Date.now() };
     }
@@ -651,7 +690,7 @@
         /* requests */
         NS.list('requests').forEach(function (r) {
           if (S.reqDone[r.id] || !okR(r.req)) return;
-          var good = (r.groups || []).every(function (g) { return (g.any || []).some(function (k) { return keysAvail[k]; }); });
+          var good = NS.requestProof(r, Object.keys(keysAvail)).ok;
           if (good) { S.reqDone[r.id] = 1; f('req:' + r.id); changed = true; log.push('Request ' + r.id); applyActs(r.success); }
         });
         /* dialogues: take canonical / first option */
