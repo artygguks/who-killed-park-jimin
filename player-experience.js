@@ -497,3 +497,47 @@ document.head.append(style);
   const openItem=NS.openItem;
   NS.openItem=function(key){const p=String(key).split(":");if(p[0]==="docs"&&blocked(p.slice(1).join(":")))return;return openItem.apply(this,arguments);};
 })();
+
+
+/* Evidence relevance at the original source: only items the reader has bookmarked
+   receive a ring. Never expose the destination of a future clue. */
+(()=>{
+  "use strict";
+  const NS=window.NS;
+  const style=document.createElement('style');
+  style.id='wkpj-evidence-source-colors';
+  style.textContent=`
+    [data-evidence-ring="green"]{--evidence-ring:#34c759}
+    [data-evidence-ring="orange"]{--evidence-ring:#ff9500}
+    [data-evidence-ring="red"]{--evidence-ring:#ff3b30}
+    [data-evidence-ring="used"]{--evidence-ring:#8e8e93}
+    .bub[data-evidence-ring]{box-shadow:0 0 0 2px var(--evidence-ring)!important}
+    [data-evidence-ring]:not(.bub){outline:2px solid var(--evidence-ring);outline-offset:-2px}
+    [data-evidence-ring] .sv,
+    [data-evidence-ring] .ia.saved,
+    [data-evidence-ring] .ta .saved{color:var(--evidence-ring)!important}
+    .pfoot [data-evidence-ring]{outline-offset:0}
+  `;
+  document.head.append(style);
+  let frame=0;
+  function refresh(){
+    frame=0;
+    if(!NS.S||!NS.evidenceStatus)return;
+    const cache=new Map();
+    for(const el of document.querySelectorAll('[data-lp],[data-evidence-source]')){
+      const k=el.dataset.evidenceSource||el.dataset.lp;
+      // The collection and submission lists already have their own status badges.
+      const show=k&&!el.matches('.item')&&NS.isSaved(k);
+      if(!show){el.removeAttribute('data-evidence-ring');continue;}
+      if(!cache.has(k))cache.set(k,NS.evidenceStatus(k));
+      const status=cache.get(k);
+      if(el.dataset.evidenceRing!==status)el.dataset.evidenceRing=status;
+    }
+  }
+  function schedule(){if(!frame)frame=requestAnimationFrame(refresh);}
+  for(const event of ['view','saved','flag','change','clock','story'])NS.on(event,schedule);
+  // Photo viewers, context sheets and dynamically delivered bubbles are also mounted
+  // outside the normal app render cycle.
+  new MutationObserver(schedule).observe(document.body,{childList:true,subtree:true,attributes:true,attributeFilter:['data-lp','data-evidence-source']});
+  schedule();
+})();
