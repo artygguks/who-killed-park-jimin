@@ -7074,3 +7074,27 @@ Object.assign(window.NS_LOCALES.fr, {
   "talked to hyung. 3 more days. big case.\n\nthursday: turn in physics report\nfriday: call mom before her shift\nsaturday: hyung comes. talk to principal.\n\nthree days. do the next thing on the list.": "parlé à hyung. encore 3 jours. grosse affaire.\n\njeudi : rendre le devoir de physique\nvendredi : appeler maman avant son service\nsamedi : hyung vient. parler au proviseur.\n\ntrois jours. faire le prochain truc sur la liste.",
   "2025 file — questions I should have asked\n\n- students: who did he sit with? who did he avoid?\n- social accounts: request archives before they're removed\n- staff: any requests for a transfer, any reported harassment?\n- footage: ask for original records rather than a verbal account of whether they exist\n- cause and circumstances: keep the distinction clear\n\nI signed the closure. I didn't make those enquiries. Going through the paperwork again won't change that.": "dossier 2025 — questions que j’aurais dû poser\n\n- élèves : avec qui mangeait-il ? qui évitait-il ?\n- réseaux : demander les archives avant leur suppression\n- personnel : demandes de transfert, signalements de harcèlement ?\n- vidéos : demander les enregistrements originaux plutôt qu’une confirmation orale de leur existence\n- cause et circonstances : bien distinguer les deux\n\nJ’ai signé la clôture. Je n’ai pas mené ces vérifications. Relire le dossier ne changera rien à ça."
 });
+
+Object.assign(window.NS_LOCALES.fr, {
+  "Jeju": "Jeju",
+  "A beach with visitors in the distance, seen from the sand.": "Une plage avec des visiteurs au loin, vue depuis le sable.",
+  "": "",
+  "A close-up of an iced coffee in a glass.": "Un gros plan sur un café glacé dans un verre.",
+  "late ramen": "ramyeon tard le soir",
+  "Two cup noodles at a convenience store counter.": "Deux bols de nouilles instantanées au comptoir d'une supérette.",
+  "jeju with hobi": "jeju avec hobi",
+  "Waves at the beach under an orange evening sky.": "Des vagues sur la plage sous un ciel orangé.",
+  "A school lunch tray with rice, seaweed soup and side dishes.": "Un plateau-repas avec du riz, une soupe aux algues et des accompagnements.",
+  "A casual dark-haired selfie in a black hoodie.": "Un selfie décontracté, cheveux foncés et sweat noir.",
+  "A view of the railway on a winter afternoon.": "Une vue du chemin de fer un après-midi d'hiver.",
+  "A basketball hoop photographed from below.": "Un panier de basket photographié d'en dessous.",
+  "showed up for 10 minutes and they're making me keep score 🏀": "je suis venu 10 minutes et ils me font tenir le score 🏀",
+  "our unpaid employee 😍": "notre employé non payé 😍",
+  "you owe me lunch": "tu me dois un déjeuner",
+  "guess who got bored keeping score and started taking pictures": "devinez qui s'est lassé de compter les points et s'est mis à prendre des photos",
+  "your handwriting was unreadable": "ton écriture était illisible",
+  "skill issue": "problème de compétence",
+  "sunday 🤍": "dimanche 🤍",
+  "why does the soup taste better when it's someone's birthday": "pourquoi la soupe est meilleure quand c'est l'anniv de quelqu'un",
+  "hobi said he wasn't hungry. anyway we got two": "hobi a dit qu'il avait pas faim. bref on en a pris deux"
+});
