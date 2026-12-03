@@ -6953,3 +6953,36 @@ Object.assign(window.NS_LOCALES.fr, {
   "I want my dad. I'm serious. I can't do this.": "Je veux mon père. Je suis sérieux. Je peux pas faire ça.",
   "He grips the edge of his chair. Continuing aggressively will not help.": "Il agrippe le bord de sa chaise. Insister agressivement ne servira à rien."
 });
+
+Object.assign(window.NS_LOCALES.fr, {
+  "Can you please just give me a second? I can't think when you talk to me like that.": "Vous pouvez juste me laisser une seconde ? J’arrive pas à réfléchir quand vous me parlez comme ça.",
+  "What does that have to do with me? You're asking about us, aren't you?": "Ça a quoi à voir avec moi ? Vous me posez des questions sur nous, non ?",
+  "Sometimes he'd stop looking at me altogether. He'd talk to everyone at the table except me.": "Parfois il arrêtait carrément de me regarder. Il parlait à tous les gens à table sauf moi.",
+  "I'd spend the rest of the day trying to figure out what I'd done. Then he'd send me something stupid like a picture of his dinner, and we'd be fine again.": "Je passais le reste de la journée à essayer de comprendre ce que j’avais fait. Puis il m’envoyait un truc débile comme une photo de son dîner, et tout allait bien de nouveau.",
+  "I hated going to bed thinking he was mad at me. Does that make sense?": "Je détestais aller me coucher en pensant qu’il m’en voulait. Vous comprenez ?",
+  "Ask me like a normal person and I'll answer. I'm not five.": "Posez-moi la question normalement et je répondrai. J’ai pas cinq ans.",
+  "That's not a login screen. That's not even my account. What exactly are you showing me?": "C’est pas un écran de connexion. C’est même pas mon compte. Vous me montrez quoi exactement ?",
+  "Mingyu sent it to our chat first. I put it on the account. I thought we'd get a couple of funny replies and move on.": "Mingyu l’a d’abord envoyée dans notre groupe. Je l’ai mise sur le compte. Je pensais qu’on aurait deux trois réponses drôles et qu’on passerait à autre chose.",
+  "Then Tae called. I couldn't even get a word in. I took it down while he was still yelling at me.": "Puis Tae a appelé. J’arrivais même pas à en placer une. J’ai supprimé la photo alors qu’il me criait encore dessus.",
+  "I'm not going to sit here and talk shit about him just because you're getting angry.": "Je vais pas rester là à dire du mal de lui juste parce que vous vous énervez.",
+  "You're asking who wrote the caption. Where's the caption in that?": "Vous demandez qui a écrit la légende. Elle est où, la légende, là ?",
+  "He sent the caption and I used it word for word. He was always quicker than me at coming up with those things.": "Il a envoyé la légende et je l’ai reprise mot pour mot. Il était toujours plus rapide que moi pour inventer ces trucs-là.",
+  "I wanted people to think I was funny too. That's the stupid part, I guess.": "Je voulais qu’on me trouve drôle aussi. C’est ça le truc débile, je suppose.",
+  "I'm trying to answer you. If you're gonna shout over me, what's the point?": "J’essaie de vous répondre. Si c’est pour me crier dessus, à quoi bon ?",
+  "Different night. Different thing. Come on, detective.": "Autre soir. Autre histoire. Allez, inspecteur.",
+  "July. The sea house. A sophomore. I remember sitting there waiting for her to say something that made sense.": "En juillet. À la maison au bord de mer. Une fille de seconde. Je me rappelle avoir attendu qu’elle dise quelque chose de cohérent.",
+  "Tae wanted a hospital. Jimin said no. He put her in a car and sent her home. I didn't even get her number to check on her later.": "Tae voulait l’emmener à l’hôpital. Jimin a dit non. Il l’a mise dans une voiture et l’a renvoyée chez elle. J’ai même pas pris son numéro pour vérifier après.",
+  "I was the oldest one there. I could've made the call. That's on me.": "J’étais le plus âgé sur place. J’aurais pu appeler. C’est ma faute.",
+  "You keep talking about him like he's part of this. I'm not answering until you stop.": "Vous continuez à parler de lui comme s’il était mêlé à ça. Je répondrai pas tant que vous arrêterez pas.",
+  "That has nothing to do with where I was on Tuesday.": "Ça a rien à voir avec l’endroit où j’étais mardi.",
+  "Calculus. Seven and eight. He kept sending the same problem with a different answer. I remember because I'd already put my books away.": "Des maths. Sept et huit. Il renvoyait le même exercice avec une réponse différente. Je m’en souviens parce que j’avais déjà rangé mes livres.",
+  "He's sixteen. People have already decided what kind of kid he is. I wasn't giving them another reason to talk about him.": "Il a seize ans. Les gens ont déjà décidé quel genre de gamin c’était. J’allais pas leur donner une raison de plus de parler de lui.",
+  "Can you stop for a second? Please. I know what you're asking.": "Vous pouvez arrêter deux secondes ? S’il vous plaît. Je sais ce que vous me demandez.",
+  "I don't know how that's supposed to tell you where I was.": "Je comprends pas comment ça vous dit où j’étais.",
+  "It was Jimin's idea to go to the main building. I stayed on the stairs. I know that sounds like bullshit but that's where I was.": "C’était l’idée de Jimin d’aller au bâtiment principal. Je suis resté dans l’escalier. Je sais que ça ressemble à des conneries mais c’est là que j’étais.",
+  "I remember hearing them upstairs. I couldn't tell you what they were saying. I should've gone up, shouldn't I?": "Je me souviens les avoir entendus en haut. Je pourrais pas vous dire ce qu’ils disaient. J’aurais dû monter, hein ?",
+  "I want my dad here. I'm not saying anything else.": "Je veux mon père. Je dirai rien de plus.",
+  "Choose your response": "Choisissez votre réponse",
+  "How do you want to respond?": "Comment voulez-vous répondre ?",
+  "I need a minute. Stop.": "J’ai besoin d’une minute. Arrêtez."
+});
