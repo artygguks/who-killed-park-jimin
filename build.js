@@ -40,6 +40,30 @@ const media = new Set(fs.readdirSync(path.join(root,'media')).filter(f=>/\.(webp
 for (const audio of Object.values(story.audio)) if (audio.trackType==='archive' && audio.src) media.add(audio.src);
 const assets = {};
 for (const name of media) assets[name] = fs.readFileSync(path.join(root,name)).toString('base64');
+// Pack the reviewed Commons thumbnails into the Reader and Writer, including offline exports.
+// Local builds without network access can still render the original URLs online.
+// CI refuses to publish a release with a failed image download.
+const approvedPhotoUrls = new Set([
+  "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Hyeopjae.jpg/330px-Hyeopjae.jpg",
+  "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Jeju_Island_sunset1.jpg/500px-Jeju_Island_sunset1.jpg",
+  "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Seoul_city_skyline_at_night_from_Namsan_Mountain_(49174548523).jpg/330px-Seoul_city_skyline_at_night_from_Namsan_Mountain_(49174548523).jpg",
+  "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Cup_Ramyeon_inside.jpg/500px-Cup_Ramyeon_inside.jpg",
+  "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Korea-Busan-Haeundae-Beach-02.jpg/330px-Korea-Busan-Haeundae-Beach-02.jpg",
+  "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Coffee_while_working.jpg/500px-Coffee_while_working.jpg"
+]);
+const {execFileSync} = require('node:child_process');
+for (const photo of Object.values(story.photos)) {
+  const url = photo.src;
+  if (!approvedPhotoUrls.has(url) || assets[url]) continue;
+  try {
+    const bytes = execFileSync('curl', ['--fail','--silent','--show-error','--proto','=https','--max-time','15','--max-filesize','1000000','--user-agent','WKPJ photo packaging/1.0',url], {maxBuffer: 1000000});
+    if (bytes.length < 100 || bytes[0] !== 255 || bytes[1] !== 216 || bytes[bytes.length-2] !== 255 || bytes[bytes.length-1] !== 217) throw new Error('Expected JPEG thumbnail');
+    assets[url] = bytes.toString('base64');
+  } catch (error) {
+    if (process.env.GITHUB_ACTIONS === 'true') throw new Error('Cannot package reviewed photo '+photo.id+': '+error.message);
+    console.warn('Photo '+photo.id+' requires network access in this local build');
+  }
+}
 const inlineJSON = object => JSON.stringify(object).replace(/</g,'\\u003c');
 const template = read('src/index.template.html');
 const render = storyRows => template.replace(/@@FILE:([a-z0-9.-]+)@@/g, (token, file) => {

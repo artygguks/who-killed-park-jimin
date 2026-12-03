@@ -7074,3 +7074,12 @@ Object.assign(window.NS_LOCALES.fr, {
   "talked to hyung. 3 more days. big case.\n\nthursday: turn in physics report\nfriday: call mom before her shift\nsaturday: hyung comes. talk to principal.\n\nthree days. do the next thing on the list.": "parlé à hyung. encore 3 jours. grosse affaire.\n\njeudi : rendre le devoir de physique\nvendredi : appeler maman avant son service\nsamedi : hyung vient. parler au proviseur.\n\ntrois jours. faire le prochain truc sur la liste.",
   "2025 file — questions I should have asked\n\n- students: who did he sit with? who did he avoid?\n- social accounts: request archives before they're removed\n- staff: any requests for a transfer, any reported harassment?\n- footage: ask for original records rather than a verbal account of whether they exist\n- cause and circumstances: keep the distinction clear\n\nI signed the closure. I didn't make those enquiries. Going through the paperwork again won't change that.": "dossier 2025 — questions que j’aurais dû poser\n\n- élèves : avec qui mangeait-il ? qui évitait-il ?\n- réseaux : demander les archives avant leur suppression\n- personnel : demandes de transfert, signalements de harcèlement ?\n- vidéos : demander les enregistrements originaux plutôt qu’une confirmation orale de leur existence\n- cause et circonstances : bien distinguer les deux\n\nJ’ai signé la clôture. Je n’ai pas mené ces vérifications. Relire le dossier ne changera rien à ça."
 });
+
+Object.assign(window.NS_LOCALES.fr, {
+  "A view of the turquoise sea and dark rocks at Hyeopjae.": "Vue de la mer turquoise et des rochers sombres à Hyeopjae.",
+  "A red and orange sunset above low buildings on Jeju.": "Un coucher de soleil rouge et orange au-dessus des bâtiments de Jeju.",
+  "City lights seen through trees on Namsan at night.": "Les lumières de Séoul vues entre les arbres de Namsan, de nuit.",
+  "A close-up of instant noodles in an open cup.": "Un gros plan sur des nouilles instantanées dans un gobelet ouvert.",
+  "A wide view of the sand and sea at Haeundae.": "Une vue de la plage et de la mer à Haeundae.",
+  "A mug of coffee beside a lit desk lamp and computer.": "Une tasse de café près d'une lampe de bureau allumée et d'un ordinateur."
+});

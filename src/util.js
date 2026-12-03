@@ -27,6 +27,7 @@ NS.excerpt = function (value, limit) {
 NS.safeUrl = function (u) {
   if (!u) return '';
   u = String(u);
+  if (Object.prototype.hasOwnProperty.call(window.NS_EMBEDDED_MEDIA || {}, u)) return window.NS_EMBEDDED_MEDIA[u];
   if (/^media\/[a-z0-9_-]+\.(?:webp|mp3|jpe?g|png|mp4|m4a|webm|wav|ogg)$/i.test(u)) return window.NS_EMBEDDED_MEDIA?.[u] || u;
   if (/^data:image\//.test(u) || /^data:audio\//.test(u) || /^data:video\//.test(u) || /^blob:/.test(u) || /^\/_blob\//.test(u) || /^https:\/\//.test(u)) return u;
   return '';
