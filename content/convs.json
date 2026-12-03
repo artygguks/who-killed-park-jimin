@@ -29,7 +29,7 @@
         "id": "n2",
         "f": "hoseok",
         "t": "2025-10-13T00:00",
-        "x": "17 is crazy. basically one foot in the grave"
+        "x": "17!!!! sorry to hear about your approaching retirement"
       },
       {
         "id": "n3",
@@ -47,7 +47,7 @@
         "id": "n5",
         "f": "jimin",
         "t": "2025-10-13T00:14",
-        "x": "hobi i can hear your phone vibrating through the wall",
+        "x": "hobi how have you typed an essay at midnight",
         "tb": [
           [
             "hoseok",
@@ -1052,14 +1052,16 @@
         "req:r_social",
         "view:d_cctv_2025",
         "iv:iv_jaehyun",
-        "iv:iv_mingyu"
+        "iv:iv_mingyu",
+        "dev:jaehyun"
       ],
       "mingyu": [
         "ev:e_witness_phones",
         "req:r_social",
         "view:d_cctv_2025",
         "iv:iv_jaehyun",
-        "iv:iv_mingyu"
+        "iv:iv_mingyu",
+        "dev:mingyu"
       ]
     }
   },
@@ -1396,7 +1398,8 @@
   },
   "c_j_jaehyun_dm": {
     "devices": [
-      "jimin"
+      "jimin",
+      "jaehyun"
     ],
     "app": "glimpse",
     "members": [
@@ -1424,7 +1427,17 @@
         "x": "already did 💅"
       }
     ],
-    "id": "c_j_jaehyun_dm"
+    "id": "c_j_jaehyun_dm",
+    "reqOn": {
+      "jaehyun": [
+        "ev:e_witness_phones",
+        "req:r_social",
+        "view:d_cctv_2025",
+        "iv:iv_jaehyun",
+        "iv:iv_mingyu",
+        "dev:jaehyun"
+      ]
+    }
   },
   "c_hy": {
     "devices": [
@@ -3493,7 +3506,8 @@
   },
   "c_x_bus": {
     "devices": [
-      "jimin"
+      "jimin",
+      "mingyu"
     ],
     "members": [
       "jimin",
@@ -3532,7 +3546,17 @@
         "x": "blocked"
       }
     ],
-    "id": "c_x_bus"
+    "id": "c_x_bus",
+    "reqOn": {
+      "mingyu": [
+        "ev:e_witness_phones",
+        "req:r_social",
+        "view:d_cctv_2025",
+        "iv:iv_jaehyun",
+        "iv:iv_mingyu",
+        "dev:mingyu"
+      ]
+    }
   },
   "c_i_edits": {
     "devices": [
@@ -4386,7 +4410,8 @@
         "req:r_social",
         "view:d_cctv_2025",
         "iv:iv_jaehyun",
-        "iv:iv_mingyu"
+        "iv:iv_mingyu",
+        "dev:jaehyun"
       ]
     },
     "receipt": {
@@ -4569,7 +4594,7 @@
         "f": "jaehyun",
         "t": "2026-02-13T23:19",
         "x": "i found that stupid picture from the raffle. you look ridiculous in it",
-        "del": [
+        "hide": [
           "jimin"
         ]
       },
@@ -4577,8 +4602,8 @@
         "id": "n30",
         "f": "jaehyun",
         "t": "2026-02-13T23:20",
-        "x": "sorry",
-        "del": [
+        "x": "i don't know why i'm still sending you stuff",
+        "hide": [
           "jimin"
         ]
       }
@@ -4600,7 +4625,8 @@
         "req:r_social",
         "view:d_cctv_2025",
         "iv:iv_jaehyun",
-        "iv:iv_mingyu"
+        "iv:iv_mingyu",
+        "dev:mingyu"
       ]
     },
     "receipt": {
@@ -4786,7 +4812,7 @@
         "f": "mingyu",
         "t": "2026-02-12T19:46",
         "x": "they put your name on the board today",
-        "del": [
+        "hide": [
           "jimin"
         ]
       },
@@ -4795,7 +4821,7 @@
         "f": "mingyu",
         "t": "2026-02-12T19:48",
         "x": "i keep thinking i can tell you stuff",
-        "del": [
+        "hide": [
           "jimin"
         ]
       }
@@ -4815,7 +4841,8 @@
       "req:r_social",
       "view:d_cctv_2025",
       "iv:iv_jaehyun",
-      "iv:iv_mingyu"
+      "iv:iv_mingyu",
+      "dev:jaehyun"
     ],
     "msgs": [
       {
@@ -4888,7 +4915,8 @@
       "req:r_social",
       "view:d_cctv_2025",
       "iv:iv_jaehyun",
-      "iv:iv_mingyu"
+      "iv:iv_mingyu",
+      "dev:mingyu"
     ],
     "msgs": [
       {
@@ -4963,7 +4991,8 @@
         "req:r_social",
         "view:d_cctv_2025",
         "iv:iv_jaehyun",
-        "iv:iv_mingyu"
+        "iv:iv_mingyu",
+        "dev:mingyu"
       ]
     },
     "msgs": [
@@ -5043,7 +5072,8 @@
       "req:r_social",
       "view:d_cctv_2025",
       "iv:iv_jaehyun",
-      "iv:iv_mingyu"
+      "iv:iv_mingyu",
+      "dev:jaehyun"
     ],
     "msgs": [
       {
@@ -5093,6 +5123,162 @@
         "f": "seoyoung",
         "t": "2026-02-06T16:33",
         "x": "sure"
+      }
+    ]
+  },
+  "c_w_jh_ig_sol": {
+    "id": "c_w_jh_ig_sol",
+    "devices": [
+      "jaehyun"
+    ],
+    "members": [
+      "jaehyun",
+      "sol"
+    ],
+    "app": "glimpse",
+    "req": [
+      "ev:e_witness_phones",
+      "req:r_social",
+      "view:d_cctv_2025",
+      "iv:iv_jaehyun",
+      "iv:iv_mingyu",
+      "dev:jaehyun"
+    ],
+    "msgs": [
+      {
+        "id": "n1",
+        "t": "2026-02-02T18:24",
+        "f": "sol",
+        "x": "what film is that in your story"
+      },
+      {
+        "id": "n2",
+        "t": "2026-02-02T18:25",
+        "f": "jaehyun",
+        "x": "portra 400. have like 2 frames left"
+      },
+      {
+        "id": "n3",
+        "t": "2026-02-02T18:25",
+        "f": "sol",
+        "x": "the colour is so nice omg"
+      },
+      {
+        "id": "n4",
+        "t": "2026-02-02T18:26",
+        "f": "jaehyun",
+        "x": "don't tell tae he'll start a dissertation"
+      }
+    ]
+  },
+  "c_w_mg_ig_jimin": {
+    "id": "c_w_mg_ig_jimin",
+    "devices": [
+      "jimin",
+      "mingyu"
+    ],
+    "members": [
+      "jimin",
+      "mingyu"
+    ],
+    "app": "glimpse",
+    "reqOn": {
+      "mingyu": [
+        "ev:e_witness_phones",
+        "req:r_social",
+        "view:d_cctv_2025",
+        "iv:iv_jaehyun",
+        "iv:iv_mingyu",
+        "dev:mingyu"
+      ]
+    },
+    "msgs": [
+      {
+        "id": "n1",
+        "t": "2026-01-20T08:03",
+        "f": "mingyu",
+        "x": "the second slide HELLO??"
+      },
+      {
+        "id": "n2",
+        "t": "2026-01-20T08:04",
+        "f": "jimin",
+        "x": "hobi says i'm not allowed to post the video"
+      },
+      {
+        "id": "n3",
+        "t": "2026-01-20T08:04",
+        "f": "mingyu",
+        "x": "send it to me privately im crying"
+      },
+      {
+        "id": "n4",
+        "t": "2026-01-20T08:05",
+        "f": "jimin",
+        "x": "you're both getting blocked"
+      }
+    ]
+  },
+  "c_w_jh_x_mg": {
+    "id": "c_w_jh_x_mg",
+    "devices": [
+      "jaehyun",
+      "mingyu"
+    ],
+    "members": [
+      "jaehyun",
+      "mingyu"
+    ],
+    "app": "chirp",
+    "reqOn": {
+      "jaehyun": [
+        "ev:e_witness_phones",
+        "req:r_social",
+        "view:d_cctv_2025",
+        "iv:iv_jaehyun",
+        "iv:iv_mingyu",
+        "dev:jaehyun"
+      ],
+      "mingyu": [
+        "ev:e_witness_phones",
+        "req:r_social",
+        "view:d_cctv_2025",
+        "iv:iv_jaehyun",
+        "iv:iv_mingyu",
+        "dev:mingyu"
+      ]
+    },
+    "req": [
+      "ev:e_witness_phones",
+      "req:r_social",
+      "view:d_cctv_2025",
+      "iv:iv_jaehyun",
+      "iv:iv_mingyu"
+    ],
+    "msgs": [
+      {
+        "id": "n1",
+        "t": "2026-02-04T20:04",
+        "f": "jaehyun",
+        "x": "your tweet about the scoreboard is doing numbers 💀"
+      },
+      {
+        "id": "n2",
+        "t": "2026-02-04T20:06",
+        "f": "mingyu",
+        "x": "i have MUTED that word"
+      },
+      {
+        "id": "n3",
+        "t": "2026-02-04T20:07",
+        "f": "jaehyun",
+        "x": "scoreboard scoreboard scoreboard"
+      },
+      {
+        "id": "n4",
+        "t": "2026-02-04T20:07",
+        "f": "mingyu",
+        "x": "blocked on every platform soon"
       }
     ]
   }
