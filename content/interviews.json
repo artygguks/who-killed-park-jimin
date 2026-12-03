@@ -113,7 +113,121 @@
         "help": [
           "Look for a moment where Jimin shut Hoseok down in front of the others.",
           "Jimin's phone, Messages, “center table”, 27 January: Hoseok says the photo was “a bit much”. Save Jimin's answer."
-        ]
+        ],
+        "challenge": {
+          "denial": [
+            {
+              "w": "hoseok",
+              "x": "Wait. Where did you get that?"
+            },
+            {
+              "w": "hoseok",
+              "x": "You're reading it wrong. That's just how we talked. He was kidding."
+            },
+            {
+              "w": "sys",
+              "x": "Hoseok rubs his thumb across the edge of his sleeve."
+            }
+          ],
+          "rounds": [
+            [
+              {
+                "label": "You don't have to protect him here.",
+                "resolve": false,
+                "lines": [
+                  {
+                    "w": "me",
+                    "x": "I'm not asking you to stop loving him. I'm asking what it was like to be his friend."
+                  },
+                  {
+                    "w": "hoseok",
+                    "x": "...You make it sound like I was scared of him. I wasn't."
+                  }
+                ]
+              },
+              {
+                "label": "Then explain why you apologised.",
+                "resolve": false,
+                "lines": [
+                  {
+                    "w": "me",
+                    "x": "You said something reasonable. You ended up apologising. Why?"
+                  },
+                  {
+                    "w": "hoseok",
+                    "x": "Because I didn't want to fight! Jesus. Friends fight all the time."
+                  }
+                ]
+              },
+              {
+                "label": "Stop making excuses for him.",
+                "resolve": false,
+                "lines": [
+                  {
+                    "w": "me",
+                    "x": "Hoseok. He is dead. You can stop covering for him."
+                  },
+                  {
+                    "w": "hoseok",
+                    "x": "Don't fucking say it like that."
+                  },
+                  {
+                    "w": "sys",
+                    "x": "He pulls his chair back from the table."
+                  }
+                ]
+              }
+            ],
+            [
+              {
+                "label": "I'm sorry. Take a moment, then tell me what happened.",
+                "resolve": true,
+                "lines": [
+                  {
+                    "w": "me",
+                    "x": "I know this is difficult. Start with what happened after lunch. We can take our time."
+                  },
+                  {
+                    "w": "hoseok",
+                    "x": "...He'd always wait until we were alone."
+                  }
+                ]
+              },
+              {
+                "label": "What happened when you disagreed with him?",
+                "resolve": true,
+                "lines": [
+                  {
+                    "w": "me",
+                    "x": "Forget what the others thought. What happened between you two afterward?"
+                  },
+                  {
+                    "w": "hoseok",
+                    "x": "He'd get over it quicker if I said sorry first."
+                  }
+                ]
+              },
+              {
+                "label": "You're still lying to me.",
+                "resolve": false,
+                "lines": [
+                  {
+                    "w": "me",
+                    "x": "I'm getting tired of hearing the same excuse."
+                  },
+                  {
+                    "w": "hoseok",
+                    "x": "Then stop asking me! I don't know what you want from me!"
+                  },
+                  {
+                    "w": "sys",
+                    "x": "He falls silent. A different approach may help."
+                  }
+                ]
+              }
+            ]
+          ]
+        }
       }
     ],
     "outro": [
@@ -229,7 +343,117 @@
         "help": [
           "Find the moment the photo went up, in the chat where Jimin's friends talk.",
           "Jimin's phone, Messages, “center table”, 27 January at 12:34: “putting it on unfiltered lol. caption?” Save it."
-        ]
+        ],
+        "challenge": {
+          "denial": [
+            {
+              "w": "jaehyun",
+              "x": "Okay? It's a screenshot of a chat. That doesn't mean I actually posted it."
+            },
+            {
+              "w": "jaehyun",
+              "x": "We say dumb shit in there all the time."
+            }
+          ],
+          "rounds": [
+            [
+              {
+                "label": "Walk me through what you did.",
+                "resolve": false,
+                "lines": [
+                  {
+                    "w": "me",
+                    "x": "From the moment you saw it in the chat. Take me through it."
+                  },
+                  {
+                    "w": "jaehyun",
+                    "x": "I saved it. So what? Everyone saves stuff."
+                  }
+                ]
+              },
+              {
+                "label": "Your story doesn't fit the messages.",
+                "resolve": false,
+                "lines": [
+                  {
+                    "w": "me",
+                    "x": "You can tell me what happened or we can spend the rest of the afternoon going through this chat."
+                  },
+                  {
+                    "w": "jaehyun",
+                    "x": "Dad, seriously? Are you just gonna sit there?"
+                  },
+                  {
+                    "w": "sys",
+                    "x": "His father gestures for him to answer."
+                  }
+                ]
+              },
+              {
+                "label": "Enough. Stop wasting my time.",
+                "resolve": false,
+                "lines": [
+                  {
+                    "w": "me",
+                    "x": "I asked you a simple question. Stop playing dumb."
+                  },
+                  {
+                    "w": "jaehyun",
+                    "x": "I'm answering you! You just don't like the answer."
+                  }
+                ]
+              }
+            ],
+            [
+              {
+                "label": "Saving it and publishing it are different. Which did you do?",
+                "resolve": true,
+                "lines": [
+                  {
+                    "w": "me",
+                    "x": "I'm asking about your actions, not everybody else's. Did you publish it?"
+                  },
+                  {
+                    "w": "jaehyun",
+                    "x": "...Fuck."
+                  }
+                ]
+              },
+              {
+                "label": "You told them you were taking it down. Explain that.",
+                "resolve": true,
+                "lines": [
+                  {
+                    "w": "me",
+                    "x": "You knew when it went up, when it came down, and who wanted it removed. How?"
+                  },
+                  {
+                    "w": "jaehyun",
+                    "x": "All right, all right. It was me."
+                  }
+                ]
+              },
+              {
+                "label": "Maybe your father should answer for you.",
+                "resolve": false,
+                "lines": [
+                  {
+                    "w": "me",
+                    "x": "You've looked at him every time I've asked you something difficult."
+                  },
+                  {
+                    "w": "jaehyun",
+                    "x": "Leave my dad out of this. Jesus Christ."
+                  },
+                  {
+                    "w": "sys",
+                    "x": "Jaehyun folds his arms and stops answering."
+                  }
+                ]
+              }
+            ]
+          ]
+        }
       },
       {
         "type": "press",
@@ -277,7 +501,109 @@
         "help": [
           "Someone suggested those exact words a minute after Jaehyun asked for a caption.",
           "Same chat, 12:35: Jimin's message is the caption word for word. Save it."
-        ]
+        ],
+        "challenge": {
+          "denial": [
+            {
+              "w": "jaehyun",
+              "x": "That's just a suggestion. We all suggested shit. Doesn't mean that's what I used."
+            },
+            {
+              "w": "jaehyun",
+              "x": "Why does this even matter now?"
+            }
+          ],
+          "rounds": [
+            [
+              {
+                "label": "I want to understand how you two worked.",
+                "resolve": false,
+                "lines": [
+                  {
+                    "w": "me",
+                    "x": "Who decided what was funny enough to post?"
+                  },
+                  {
+                    "w": "jaehyun",
+                    "x": "Nobody decided. It was a group chat, not a fucking business."
+                  }
+                ]
+              },
+              {
+                "label": "Read the words again.",
+                "resolve": false,
+                "lines": [
+                  {
+                    "w": "me",
+                    "x": "Look at the wording. Then look at what appeared online."
+                  },
+                  {
+                    "w": "jaehyun",
+                    "x": "We had the same sense of humour. That's literally it."
+                  }
+                ]
+              },
+              {
+                "label": "Don't pretend you wrote it.",
+                "resolve": false,
+                "lines": [
+                  {
+                    "w": "me",
+                    "x": "You've already changed your story once. Don't make me ask a third time."
+                  },
+                  {
+                    "w": "jaehyun",
+                    "x": "Oh my God. He's not even here to defend himself."
+                  }
+                ]
+              }
+            ],
+            [
+              {
+                "label": "I'm asking who wrote it, not who deserves blame.",
+                "resolve": true,
+                "lines": [
+                  {
+                    "w": "me",
+                    "x": "Just the words. Who wrote them first?"
+                  },
+                  {
+                    "w": "jaehyun",
+                    "x": "...Jimin."
+                  }
+                ]
+              },
+              {
+                "label": "It matches word for word. Did you copy it?",
+                "resolve": true,
+                "lines": [
+                  {
+                    "w": "me",
+                    "x": "There's no need to guess. Did you copy his message?"
+                  },
+                  {
+                    "w": "jaehyun",
+                    "x": "Yeah. I did."
+                  }
+                ]
+              },
+              {
+                "label": "So everything was Jimin's fault?",
+                "resolve": false,
+                "lines": [
+                  {
+                    "w": "me",
+                    "x": "That's what you're trying to tell me?"
+                  },
+                  {
+                    "w": "jaehyun",
+                    "x": "No! Fuck, that's not what I said."
+                  }
+                ]
+              }
+            ]
+          ]
+        }
       }
     ],
     "outro": [
@@ -405,7 +731,109 @@
         "help": [
           "Something happened at the sea house party in July 2024. Three different people texted about it the next morning.",
           "Jimin's phone, Messages, Min Yoongi, 20 July 2024: “the sophomore girl from last night. she ok?” Save it."
-        ]
+        ],
+        "challenge": {
+          "denial": [
+            {
+              "w": "yoongi",
+              "x": "You weren't there. People exaggerate when they're drunk."
+            },
+            {
+              "w": "yoongi",
+              "x": "She went home. That's all I'm saying."
+            }
+          ],
+          "rounds": [
+            [
+              {
+                "label": "I'm asking about the girl, not your business.",
+                "resolve": false,
+                "lines": [
+                  {
+                    "w": "me",
+                    "x": "Was she able to leave on her own?"
+                  },
+                  {
+                    "w": "yoongi",
+                    "x": "...I don't remember exactly."
+                  }
+                ]
+              },
+              {
+                "label": "Why would someone ask for an ambulance?",
+                "resolve": false,
+                "lines": [
+                  {
+                    "w": "me",
+                    "x": "If everything was fine, why were people asking for medical help?"
+                  },
+                  {
+                    "w": "yoongi",
+                    "x": "Taehyung panics. He always did."
+                  }
+                ]
+              },
+              {
+                "label": "Bullshit, Yoongi.",
+                "resolve": false,
+                "lines": [
+                  {
+                    "w": "me",
+                    "x": "You knew something was wrong. Don't insult my intelligence."
+                  },
+                  {
+                    "w": "yoongi",
+                    "x": "Then write whatever the fuck you want. Why am I here?"
+                  }
+                ]
+              }
+            ],
+            [
+              {
+                "label": "Tell me what you personally saw.",
+                "resolve": true,
+                "lines": [
+                  {
+                    "w": "me",
+                    "x": "No assumptions. What was she doing when you saw her?"
+                  },
+                  {
+                    "w": "yoongi",
+                    "x": "She couldn't keep her eyes open. Okay?"
+                  }
+                ]
+              },
+              {
+                "label": "Who made the decision to send her home?",
+                "resolve": true,
+                "lines": [
+                  {
+                    "w": "me",
+                    "x": "Someone made that decision. I need to know who."
+                  },
+                  {
+                    "w": "yoongi",
+                    "x": "...Jimin. But I was there too."
+                  }
+                ]
+              },
+              {
+                "label": "You're protecting your own ass.",
+                "resolve": false,
+                "lines": [
+                  {
+                    "w": "me",
+                    "x": "That's all this is, isn't it?"
+                  },
+                  {
+                    "w": "yoongi",
+                    "x": "You done psychoanalysing me?"
+                  }
+                ]
+              }
+            ]
+          ]
+        }
       }
     ],
     "outro": [
@@ -521,7 +949,113 @@
         "help": [
           "Taehyung wasn't alone that evening. He was messaging someone the whole hour.",
           "Taehyung's phone, Messages, Jeon Jungkook, 10 February from 21:06: “yeah. send it”. Save it."
-        ]
+        ],
+        "challenge": {
+          "denial": [
+            {
+              "w": "taehyung",
+              "x": "Yeah, I texted someone. That doesn't mean I wasn't alone."
+            },
+            {
+              "w": "taehyung",
+              "x": "Why are you going through his messages?"
+            }
+          ],
+          "rounds": [
+            [
+              {
+                "label": "I'm trying to establish your whereabouts, not his.",
+                "resolve": false,
+                "lines": [
+                  {
+                    "w": "me",
+                    "x": "I don't need details about your relationship. Just the time and what you were doing."
+                  },
+                  {
+                    "w": "taehyung",
+                    "x": "Then why are we talking about him?"
+                  }
+                ]
+              },
+              {
+                "label": "You left out a witness who could help you.",
+                "resolve": false,
+                "lines": [
+                  {
+                    "w": "me",
+                    "x": "You could have told us this from the start. Why didn't you?"
+                  },
+                  {
+                    "w": "taehyung",
+                    "x": "Because you would've dragged him into it. Which is exactly what you're doing."
+                  }
+                ]
+              },
+              {
+                "label": "I'm not playing games with you.",
+                "resolve": false,
+                "lines": [
+                  {
+                    "w": "me",
+                    "x": "I'm losing patience, Taehyung. Answer the fucking question."
+                  },
+                  {
+                    "w": "taehyung",
+                    "x": "You want me to say I killed him or something? Because I didn't."
+                  }
+                ]
+              }
+            ],
+            [
+              {
+                "label": "We can verify the times without asking him about anything personal.",
+                "resolve": true,
+                "lines": [
+                  {
+                    "w": "me",
+                    "x": "Help me establish the facts. I'll keep the questions relevant."
+                  },
+                  {
+                    "w": "taehyung",
+                    "x": "...Fine. But don't make him explain why we were talking."
+                  }
+                ]
+              },
+              {
+                "label": "What were you doing when those messages were sent?",
+                "resolve": true,
+                "lines": [
+                  {
+                    "w": "me",
+                    "x": "Nine to ten. Start there. What were you doing?"
+                  },
+                  {
+                    "w": "taehyung",
+                    "x": "At my desk. Helping him with his homework."
+                  }
+                ]
+              },
+              {
+                "label": "If you won't answer, I'll go ask him myself.",
+                "resolve": false,
+                "lines": [
+                  {
+                    "w": "me",
+                    "x": "Maybe he'll be more willing to talk."
+                  },
+                  {
+                    "w": "taehyung",
+                    "x": "For fuck's sake, leave him alone."
+                  },
+                  {
+                    "w": "sys",
+                    "x": "Taehyung turns away. The question remains unanswered."
+                  }
+                ]
+              }
+            ]
+          ]
+        }
       }
     ],
     "outro": [
@@ -640,7 +1174,117 @@
         "help": [
           "Someone saw Jimin, Mingyu and Jaehyun that night, and wrote to Jimin about it a few hours later.",
           "Taehyung's chat with Jimin (Jimin's phone, Messages → Archived), 16 February 2025: “i saw you”. Save the next message."
-        ]
+        ],
+        "challenge": {
+          "denial": [
+            {
+              "w": "mingyu",
+              "x": "That's... Wait. That was a different night."
+            },
+            {
+              "w": "mingyu",
+              "x": "We went there all the time. I don't remember which day that was."
+            },
+            {
+              "w": "sys",
+              "x": "Mingyu keeps looking toward the door."
+            }
+          ],
+          "rounds": [
+            [
+              {
+                "label": "Take your time. Think about that evening.",
+                "resolve": false,
+                "lines": [
+                  {
+                    "w": "me",
+                    "x": "You said you were watching a movie. Do you remember leaving the house?"
+                  },
+                  {
+                    "w": "mingyu",
+                    "x": "I don't... I don't know. It's been a year."
+                  }
+                ]
+              },
+              {
+                "label": "The dates matter. Look at this again.",
+                "resolve": false,
+                "lines": [
+                  {
+                    "w": "me",
+                    "x": "I'm asking about February fifteenth. Not another night."
+                  },
+                  {
+                    "w": "mingyu",
+                    "x": "I know. I know what you're asking."
+                  }
+                ]
+              },
+              {
+                "label": "Stop changing your story.",
+                "resolve": false,
+                "lines": [
+                  {
+                    "w": "me",
+                    "x": "You told me pizza and a movie. Now you're saying you went to the building?"
+                  },
+                  {
+                    "w": "mingyu",
+                    "x": "That's not— I didn't say that!"
+                  }
+                ]
+              }
+            ],
+            [
+              {
+                "label": "Tell me what you remember, then we can stop.",
+                "resolve": true,
+                "lines": [
+                  {
+                    "w": "me",
+                    "x": "You don't have to guess. Start with what you know you did."
+                  },
+                  {
+                    "w": "mingyu",
+                    "x": "...We went there together."
+                  }
+                ]
+              },
+              {
+                "label": "Who was with you when you entered the building?",
+                "resolve": true,
+                "lines": [
+                  {
+                    "w": "me",
+                    "x": "You can tell me who was there without telling me what you didn't see."
+                  },
+                  {
+                    "w": "mingyu",
+                    "x": "Jimin. And Jae. And me."
+                  }
+                ]
+              },
+              {
+                "label": "I'm tired of this. You know exactly what happened.",
+                "resolve": false,
+                "lines": [
+                  {
+                    "w": "me",
+                    "x": "You keep pretending you can't remember."
+                  },
+                  {
+                    "w": "mingyu",
+                    "x": "I want my dad. I'm serious. I can't do this."
+                  },
+                  {
+                    "w": "sys",
+                    "x": "He grips the edge of his chair. Continuing aggressively will not help."
+                  }
+                ]
+              }
+            ]
+          ]
+        }
       }
     ],
     "outro": [
