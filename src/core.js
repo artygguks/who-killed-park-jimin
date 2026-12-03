@@ -59,7 +59,7 @@
       threads: {}, unread: {}, lastThread: null,
       notifs: [], saved: {}, savedOrder: [], pnotes: [], theories: {},
       poiMark: {}, poiAdded: {}, poiNotes: {},
-      reqDone: {}, reqTries: {}, hintStep: {}, chosen: {}, iv: {}, ivFiledAt: {}, board: { links: {}, slots: {} },
+      reqDone: {}, evidenceUsed: {}, reqTries: {}, hintStep: {}, chosen: {}, iv: {}, ivFiledAt: {}, board: { links: {}, slots: {} },
       deduction: { answers: {}, done: false, tries: 0 },
       ending: null,
       settings: { theme: 'auto', text: 1, motion: true, vol: 0.55, mute: false, haptics: true },
@@ -537,6 +537,45 @@
     });
     return { met: met, paired: paired, ok: met.every(Boolean) && paired && selected.size >= (r.min || 1) };
   };
+  // Keep the original bookmark and record only successful, relevant submissions.
+  NS.requestAccepts = function(r,k) {
+    return (r.groups||[]).some(g=>(g.any||[]).includes(k)) || (r.proofPairs||[]).some(p=>p.includes(k));
+  };
+  NS.markEvidenceUsed = function(k,context) {
+    var used=NS.S.evidenceUsed||(NS.S.evidenceUsed={});
+    if(!used[k])used[k]={};
+    used[k][context]=true;
+  };
+  NS.evidenceStatus = function(k,requestId,interviewId) {
+    var info=NS.itemInfo(k);
+    if(!info||info.optional)return 'red';
+    var active=false,future=false;
+    NS.list('requests').forEach(r=>{
+      if(NS.S.reqDone[r.id]||!NS.requestAccepts(r,k))return;
+      if(NS.okReal(r.req)&&(!requestId||requestId===r.id)&&!interviewId)active=true;
+      else future=true;
+    });
+    NS.list('interviews').forEach(iv=>{
+      var st=NS.S.iv[iv.id];
+      (iv.steps||[]).forEach((step,i)=>{
+        if(step.type!=='press'||!(step.accept||[]).includes(k)||st?.broke?.[step.id]||NS.has('iv:'+iv.id))return;
+        if(!requestId&&(!interviewId||interviewId===iv.id)&&NS.okReal(iv.req)&&st&&st.s===i&&!st.done&&!st.paused&&!st.confrontation)active=true;
+        else future=true;
+      });
+    });
+    var d=NS.rec('deduction','main');
+    if(d&&!NS.S.deduction.done&&(d.steps||[]).some(x=>x.type==='evidence'&&(x.any||[]).includes(k)))future=true;
+    if(active)return 'green';
+    if(future)return 'orange';
+    if(NS.S.evidenceUsed?.[k])return 'used';
+    return 'red';
+  };
+  NS.evidenceBadge = function(k,requestId,interviewId) {
+    var status=NS.evidenceStatus(k,requestId,interviewId);
+    var labels={green:['Ready to submit','Prête à envoyer'],orange:['Potentially useful later','Potentiellement utile plus tard'],red:['Not relevant to submissions','Non pertinente pour les envois'],used:['Used evidence','Preuve utilisée']};
+    var colors={green:'#269a53',orange:'#c47d12',red:'#d34b50',used:'#85858b'};
+    return '<small style="display:block;font-weight:600;color:'+colors[status]+'"><span aria-hidden="true">● </span>'+labels[status][NS.language()==='fr'?1:0]+'</small>';
+  };
   NS.submitRequest = function (rid, keys) {
     var r = NS.rec('requests', rid);
     if (!r || NS.S.reqDone[rid] || !NS.okReal(r.req)) return { ok: false };
@@ -547,6 +586,7 @@
     var met = proof.met, ok = proof.ok;
     NS.S.reqTries[rid] = (NS.S.reqTries[rid] || 0) + 1;
     if (ok) {
+      keys.filter(k=>NS.isSaved(k)&&NS.requestAccepts(r,k)&&(!k.startsWith('audio:')||NS.has('heard:'+k.slice(6)))).forEach(k=>NS.markEvidenceUsed(k,'req:'+rid));
       NS.S.reqDone[rid] = Date.now();
       NS.flag('req:' + rid);
       NS.runActions(r.success || [], 'req:' + rid);
