@@ -7083,3 +7083,17 @@ Object.assign(window.NS_LOCALES.fr, {
   "A wide view of the sand and sea at Haeundae.": "Une vue de la plage et de la mer à Haeundae.",
   "A mug of coffee beside a lit desk lamp and computer.": "Une tasse de café près d'une lampe de bureau allumée et d'un ordinateur."
 });
+
+/* Final dialogue polish: existing message IDs and dates are unchanged. */
+Object.assign(window.NS_LOCALES.fr, {
+  "I realised I hadn't heard you talk about him in ages. Did you two fall out?": "Je me suis rendu compte que ça faisait une éternité que tu ne me parlais plus de lui. Vous vous étiez disputés ?",
+  "A mother sent something in the parents’ chat. It’s a forum in English. People on there are saying the school switched the roof cameras off on purpose": "Une maman a envoyé un truc dans le groupe des parents. C'est un forum en anglais. Les gens dessus disent que le lycée a coupé exprès les caméras du toit",
+  "Half of these messages are screenshots of other messages. Have they actually told you anything at school?": "La moitié de ces messages sont des captures d'autres messages. Au lycée, ils vous ont dit quelque chose concrètement ?",
+  "Okay. I'll keep my phone on loud. Just send me a sticker or something when you feel up to it, sweetheart.": "D'accord. Je laisse la sonnerie de mon téléphone activée. Envoie-moi juste un sticker ou n'importe quoi quand tu te sentiras capable, mon cœur.",
+  "There was something about reporters in that email too. Has anybody tried speaking to you?": "Il y avait aussi un passage sur les journalistes dans ce mail. Quelqu'un a essayé de te parler ?",
+  "You did fine. You can walk away if they ask you again": "Tu as bien fait. S'ils te demandent encore, tu peux partir",
+  "Sorry, love. I got an old file out and completely missed the time. Go to sleep.": "Pardon, mon cœur. J'ai ressorti un vieux dossier et j'ai complètement perdu la notion du temps. Va dormir.",
+  "There are chairs at the restaurant too, you know. I sit when it's quiet. Did you have dinner?": "Il y a des chaises au restaurant aussi, tu sais. Je m'assois quand c'est calme. Tu as dîné ?",
+  "Off the record, have you seen that English-language forum? They're saying the school switched the cameras off on purpose. Parents are forwarding screenshots to each other": "En off, vous avez vu ce forum anglophone ? Ils disent que le lycée a coupé les caméras exprès. Les parents se transfèrent les captures entre eux",
+  "Had to ask. Thanks anyway": "Il fallait que je pose la question. Merci quand même"
+});
