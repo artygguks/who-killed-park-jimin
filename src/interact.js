@@ -15,13 +15,14 @@
     return '<span class="it">' + NS.ic.doc + '</span>';
   }
   function savedKeys() { return NS.S.savedOrder.slice().reverse().filter(function (k) { return NS.itemInfo(k); }); }
-  function pickRows(act, extra) {
+  function pickRows(act, extra, interviewId) {
     var keys = savedKeys();
+    if(interviewId)keys=keys.filter(k=>NS.evidenceStatus(k,undefined,interviewId)!=='used').sort((a,b)=>['green','orange','red','used'].indexOf(NS.evidenceStatus(a,undefined,interviewId))-['green','orange','red','used'].indexOf(NS.evidenceStatus(b,undefined,interviewId)));
     if (!keys.length) return NS.h.empty('Nothing saved yet', 'Long-press anything on any phone to save it, then come back.');
     return '<div class="searchf">' + NS.ic.search + '<input placeholder="Search saved evidence" data-ifilter="1"></div><div class="grp evi ipick">' + keys.map(function (k) {
       var info = NS.itemInfo(k), dv = info.dev && NS.dev(info.dev);
       var src = [dv && dv.label, ui.appName(info.app), info.t ? NS.fullDate(info.t) : ''].filter(Boolean).join(' · ');
-      return '<button class="item" data-a="' + act + '" data-k="' + esc(k) + '"' + (extra || '') + '>' + thumb(info) + '<span class="ib"><b>' + esc(info.title || '') + '</b><p>' + esc(info.text || '') + '</p><small>' + esc(src) + '</small></span></button>';
+      return '<button class="item" data-a="' + act + '" data-k="' + esc(k) + '"' + (extra || '') + '>' + thumb(info) + '<span class="ib"><b>' + esc(info.title || '') + '</b><p>' + esc(info.text || '') + '</p><small>' + esc(src) + '</small>' + (interviewId?NS.evidenceBadge(k,undefined,interviewId):'') + '</span></button>';
     }).join('') + '</div>';
   }
   function bindFilter(sheet) {
@@ -248,7 +249,7 @@
   };
   E.act.ivPresent = function (el) {
     var id = el.dataset.id;
-    var sh = ui.sheet({ title: 'Pick what to show him', html: pickRows('ivShow', ' data-id="' + esc(id) + '"') });
+    var sh = ui.sheet({ title: 'Pick what to show him', html: pickRows('ivShow', ' data-id="' + esc(id) + '"',id) });
     bindFilter(sh);
   };
   ui.actions.ivShow = function (el) {
@@ -261,6 +262,7 @@
     if (info?.optional) { ui.toast(NS.optionalEvidenceResponse(info)); return; }
     push(s, [{ w: 'ev', k: k }]);
     if ((step.accept || []).indexOf(k) >= 0) {
+      NS.markEvidenceUsed(k,'iv:'+iv.id+':'+step.id);
       if (step.challenge && step.challenge.rounds && step.challenge.rounds.length === 2) {
         s.confrontation = {id:step.id, round:0, used:[], evidence:k};
         push(s, step.challenge.denial);

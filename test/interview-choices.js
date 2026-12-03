@@ -7,7 +7,7 @@ const root = path.join(__dirname, '..');
 const interviews = require('../content/interviews.json');
 const flags = new Set();
 const NS = {
-  S: { iv: {}, savedOrder: [] }, M: { caseNo: 'QA' },
+  S: { iv: {}, savedOrder: [], evidenceUsed: {} }, M: { caseNo: 'QA' },
   apps: { evidence: { act: {}, render() {}, after() {} } },
   ui: { actions: {}, closeLayer() {}, rerender() {}, sound() {}, toast() {} },
   h: { nav: () => '', empty: () => '', av: () => '' },
@@ -15,6 +15,7 @@ const NS = {
   char: name => ({ name }), ic: {}, save() {},
   rec: (table, id) => table === 'interviews' ? interviews[id] : null,
   okReal: () => true, list: () => Object.values(interviews),
+  markEvidenceUsed(k, context) { (this.S.evidenceUsed[k] ||= {})[context] = true; },
   flag: key => flags.add(key), has: key => flags.has(key), itemInfo: key => ({ title: key })
 };
 const src = fs.readFileSync(path.join(root, 'src/interact.js'), 'utf8');
@@ -43,6 +44,7 @@ function exhibit(iv, step) {
   assert(!NS.S.iv[iv.id].confrontation);
   show(iv.id, step.accept[0]);
   assert.equal(NS.S.iv[iv.id].confrontation.round, 0);
+  assert(NS.S.evidenceUsed[step.accept[0]]['iv:'+iv.id+':'+step.id]);
   assert(!NS.S.iv[iv.id].broke[step.id]);
   assert(render(iv.id).includes('data-a="ivApproach"'));
 }
