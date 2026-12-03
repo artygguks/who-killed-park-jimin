@@ -80,11 +80,7 @@
       {
         "d": 5,
         "msg": "namjoon",
-        "x": "Two things I keep coming back to. Jungkook says someone posted a photo of him on 27 January, eating alone. And Yoongi calls Jimin “a customer”."
-      },
-      {
-        "d": 3,
-        "flag": "ask_leads"
+        "x": "The interview recordings are on your work phone. Review them before we decide which leads to follow."
       }
     ],
     "id": "r_last"
@@ -257,12 +253,12 @@
       {
         "d": 4,
         "msg": "namjoon",
-        "x": "No. But Taehyung keeps writing to someone called Sehyun. In his notes. In his drafts."
+        "x": "No. Keep reviewing his messages and notes; there may be more context."
       },
       {
         "d": 3,
         "msg": "namjoon",
-        "x": "Jungkook said the name too. “The last scholarship student.”"
+        "x": "Check the earlier interviews as well."
       }
     ],
     "id": "r_alibi"
@@ -477,18 +473,18 @@
       {
         "d": 3,
         "msg": "namjoon",
-        "x": "22:52, he goes in alone. 22:57, three more follow. 23:15, the three leave, laughing. 23:23, he falls."
+        "x": "Check the timestamps in the recovered footage."
       },
       {
         "d": 3,
         "msg": "namjoon",
         "doc": "d_cctv_2025",
-        "x": "Enhanced, it’s probably Kim Mingyu, Lee Jaehyun and Park Jimin. Eight minutes after they left, he fell."
+        "x": "The enhanced footage analysis is attached. Read it carefully."
       },
       {
         "d": 5,
         "msg": "namjoon",
-        "x": "Something else. The school has a record of him asking to transfer. It was never in the police file. The first time anyone asked for his student records was me, two days ago."
+        "x": "There is also an archive access log. Compare it with the original file."
       },
       {
         "d": 2,
@@ -533,9 +529,8 @@
         "label": "A record showing it couldn’t have been known then",
         "any": [
           "docs:d_access_log",
-          "docs:d_file2025",
           "docs:d_stmt_librarian",
-          "notes:n_sjw_roof"
+          "docs:d_inc_report"
         ]
       }
     ],
@@ -596,7 +591,22 @@
         "flag": "ask_photos"
       }
     ],
-    "id": "r_contra"
+    "id": "r_contra",
+    "proofPairs": [
+      [
+        "t:t_transfer",
+        "docs:d_access_log"
+      ],
+      [
+        "t:t_alone",
+        "docs:d_stmt_librarian"
+      ],
+      [
+        "notes:n_sjw_roof",
+        "docs:d_inc_report"
+      ]
+    ],
+    "pairFeedback": "Those records concern different claims. Choose a statement, then attach the dated source that tests that particular statement."
   },
   "r_family": {
     "order": 9,
@@ -687,31 +697,26 @@
     "req": "fullext",
     "title": "February 10",
     "ask": "Put him at Hanseong that night, with Jimin, and show he knew where Jimin would be.",
-    "brief": "Show **Seokjin at Hanseong that evening**, **something that puts him with Jimin**, and that **he knew where Jimin would be**.",
+    "brief": "Separate three things: evidence of the visitor’s arrival, an account placing a student with him, and a record that names Jimin’s routine. The guard can describe an encounter. He cannot identify both faces.",
     "groups": [
       {
         "label": "Seokjin at Hanseong that evening",
         "any": [
           "audio:a_sj_parking",
-          "docs:d_parking",
-          "docs:d_guard2"
+          "docs:d_parking"
         ]
       },
       {
-        "label": "Something that puts him with Jimin",
+        "label": "An account linking the student and the visitor",
         "any": [
           "m:c_jh:draft",
           "docs:d_guard2"
         ]
       },
       {
-        "label": "He knew where Jimin would be",
+        "label": "A record that identifies Jimin’s routine",
         "any": [
-          "notes:n_sj_s",
-          "t:t_alone",
-          "notes:n_sjw_roof",
-          "photos:p_sj_lot",
-          "web:w_hanseong_lib"
+          "notes:n_sj_s"
         ]
       }
     ],

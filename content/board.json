@@ -4,14 +4,15 @@
     "char": "jimin",
     "x": 50,
     "y": 46,
-    "id": "pin_jimin"
+    "id": "pin_jimin",
+    "req": "introDone"
   },
   "pin_hoseok": {
     "type": "pin",
     "char": "hoseok",
     "x": 18,
     "y": 18,
-    "req": "phase:2",
+    "req": "saved:m:c_jh:lib|seen:m:c_jh:lib|saved:m:c_jh:here|seen:m:c_jh:here|heard:a_int_hoseok",
     "id": "pin_hoseok"
   },
   "pin_taehyung": {
@@ -19,7 +20,7 @@
     "char": "taehyung",
     "x": 82,
     "y": 18,
-    "req": "phase:2",
+    "req": "heard:a_int_tae|saved:m:c_jt:end|seen:m:c_jt:end|saved:m:c_center:down|seen:m:c_center:down",
     "id": "pin_taehyung"
   },
   "pin_jungkook": {
@@ -27,7 +28,7 @@
     "char": "jungkook",
     "x": 84,
     "y": 50,
-    "req": "phase:2",
+    "req": "heard:a_int_jk|saved:m:c_center:post|seen:m:c_center:post",
     "id": "pin_jungkook"
   },
   "pin_yoongi": {
@@ -35,7 +36,7 @@
     "char": "yoongi",
     "x": 16,
     "y": 50,
-    "req": "phase:2",
+    "req": "heard:a_int_yoongi|saved:m:c_yoongi:favors|seen:m:c_yoongi:favors|saved:m:c_yoongi:wait|seen:m:c_yoongi:wait",
     "id": "pin_yoongi"
   },
   "pin_jaehyun": {
@@ -43,7 +44,7 @@
     "char": "jaehyun",
     "x": 68,
     "y": 80,
-    "req": "read:c_center|phase:3",
+    "req": "saved:m:c_center:post|seen:m:c_center:post|saved:m:c_center:cap|seen:m:c_center:cap|saved:m:c_j_jaehyun_dm:n1|seen:m:c_j_jaehyun_dm:n1",
     "id": "pin_jaehyun"
   },
   "pin_mingyu": {
@@ -51,7 +52,7 @@
     "char": "mingyu",
     "x": 32,
     "y": 80,
-    "req": "read:c_center|phase:3",
+    "req": "saved:m:c_center:n32|seen:m:c_center:n32|saved:m:c_jt:saw|seen:m:c_jt:saw|saved:docs:d_cctv_2025|seen:docs:d_cctv_2025|view:d_cctv_2025",
     "id": "pin_mingyu"
   },
   "pin_sehyun": {
@@ -59,7 +60,7 @@
     "char": "sehyun",
     "x": 50,
     "y": 12,
-    "req": "req:r_sehyun|read:c_jt|view:d_stmt_jk",
+    "req": "heard:a_int_jk|saved:m:c_jt:name|seen:m:c_jt:name|saved:notes:n_tae_letter|seen:notes:n_tae_letter|view:n_tae_letter|saved:web:w_courier_2025|seen:web:w_courier_2025|view:w_courier_2025",
     "id": "pin_sehyun"
   },
   "pin_seokjin": {
@@ -67,7 +68,10 @@
     "char": "seokjin",
     "x": 50,
     "y": 88,
-    "req": "in:seokjin",
+    "req": [
+      "in:seokjin",
+      "view:d_registry"
+    ],
     "id": "pin_seokjin"
   },
   "ln_library": {

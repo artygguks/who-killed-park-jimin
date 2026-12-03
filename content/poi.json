@@ -3,26 +3,36 @@
     "order": 1,
     "char": "hoseok",
     "section": "poi",
-    "req": "req:r_last",
+    "req": "saved:m:c_jh:lib|seen:m:c_jh:lib|saved:m:c_jh:here|seen:m:c_jh:here|heard:a_int_hoseok",
     "rel": "Best friend since age twelve",
     "lines": [
       {
         "k": "Background",
-        "x": "Friends with Jimin since Jimin stopped three boys from shoving him around in a middle-school courtyard. Organises Jimin’s cars, parties and calendar."
+        "x": "Friends with Jimin since Jimin stopped three boys from shoving him around in a middle-school courtyard. Organises Jimin’s cars, parties and calendar.",
+        "req": [
+          "heard:a_int_hoseok"
+        ]
       },
       {
         "k": "Statement",
-        "req": "view:d_stmt_hoseok|heard:a_int_hoseok",
+        "req": [
+          "heard:a_int_hoseok"
+        ],
         "x": "“Jimin was perfect.”"
       },
       {
         "k": "Whereabouts, 10 Feb",
-        "req": "read:c_jh",
+        "req": [
+          "saved:m:c_jh:here|seen:m:c_jh:here",
+          "saved:m:c_jh:n36|seen:m:c_jh:n36"
+        ],
         "x": "Library just after 21:00 (Jimin already gone). Jimin’s door at 22:48. Bed. All in his own messages."
       },
       {
         "k": "What he left out",
-        "req": "in:hoseok",
+        "req": [
+          "view:n_h_night"
+        ],
         "x": "A pattern of public humiliation, private apology and gratitude. His own note: he can’t remember Jimin ever asking about his life."
       }
     ],
@@ -32,26 +42,35 @@
     "order": 2,
     "char": "taehyung",
     "section": "poi",
-    "req": "phase:2",
+    "req": "heard:a_int_tae|saved:m:c_jt:end|seen:m:c_jt:end|saved:m:c_center:down|seen:m:c_center:down",
     "rel": "Former close friend",
     "lines": [
       {
         "k": "Statement",
-        "x": "“He got what he deserved.”"
+        "x": "“He got what he deserved.”",
+        "req": [
+          "heard:a_int_tae"
+        ]
       },
       {
         "k": "Motive",
-        "req": "read:c_jt|view:n_tae_letter",
+        "req": [
+          "saved:m:c_jt:end|seen:m:c_jt:end|saved:notes:n_tae_letter|seen:notes:n_tae_letter|view:n_tae_letter"
+        ],
         "x": "Hostility toward Jimin since February 2025. Guilt about Kim Sehyun."
       },
       {
         "k": "Withheld",
-        "req": "view:n_tae_letter|read:c_jt",
+        "req": [
+          "saved:m:c_jt:saw|seen:m:c_jt:saw|saved:notes:n_tae_letter|seen:notes:n_tae_letter|view:n_tae_letter|heard:a_tae_conf"
+        ],
         "x": "Saw Jimin, Mingyu and Jaehyun walk into the Main Building the night Sehyun died. Told no one."
       },
       {
         "k": "Whereabouts, 10 Feb",
-        "req": "req:r_alibi",
+        "req": [
+          "req:r_alibi"
+        ],
         "x": "Hall B from 18:41 to 07:12 (keycard). Messaging Jungkook 21:06–21:52."
       }
     ],
@@ -61,16 +80,21 @@
     "order": 3,
     "char": "jungkook",
     "section": "poi",
-    "req": "phase:2",
+    "req": "heard:a_int_jk|saved:m:c_center:post|seen:m:c_center:post",
     "rel": "Scholarship student · humiliated on 27 Jan",
     "lines": [
       {
         "k": "Statement",
-        "x": "“Jimin drew the line.” Admits he thought about wanting Jimin gone."
+        "x": "“Jimin drew the line.” Admits he thought about wanting Jimin gone.",
+        "req": [
+          "heard:a_int_jk"
+        ]
       },
       {
         "k": "Whereabouts, 10 Feb",
-        "req": "req:r_alibi",
+        "req": [
+          "req:r_alibi"
+        ],
         "x": "Signed in at Building C at 20:58. Doing calculus with Taehyung by message until 21:52."
       }
     ],
@@ -80,21 +104,28 @@
     "order": 4,
     "char": "yoongi",
     "section": "poi",
-    "req": "phase:2",
+    "req": "heard:a_int_yoongi|saved:m:c_yoongi:favors|seen:m:c_yoongi:favors|saved:m:c_yoongi:wait|seen:m:c_yoongi:wait",
     "rel": "Supplier to Jimin’s parties",
     "lines": [
       {
         "k": "Statement",
-        "x": "“He loved himself too much” to have jumped. Told Hoseok: “someone killed him.”"
+        "x": "“He loved himself too much” to have jumped. Told Hoseok: “someone killed him.”",
+        "req": [
+          "heard:a_int_yoongi"
+        ]
       },
       {
         "k": "Last contact",
-        "req": "read:c_yoongi",
+        "req": [
+          "saved:m:c_yoongi:wait|seen:m:c_yoongi:wait|saved:m:c_yoongi:dont|seen:m:c_yoongi:dont"
+        ],
         "x": "7 Feb: Jimin ordered for the 20th; Yoongi said he was out of stock."
       },
       {
         "k": "Whereabouts, 10 Feb",
-        "req": "req:r_yoongi",
+        "req": [
+          "req:r_yoongi"
+        ],
         "x": "Min Corporation dinner, Gangnam, 19:00 until after midnight. Forty guests."
       }
     ],
@@ -104,21 +135,28 @@
     "order": 5,
     "char": "kang",
     "section": "poi",
-    "req": "view:ml_j_cam|heard:a_int_kang|phase:3",
+    "req": "saved:mails:ml_j_cam|seen:mails:ml_j_cam|view:ml_j_cam|heard:a_int_kang",
     "rel": "Principal, Hanseong Academy",
     "lines": [
       {
         "k": "Cameras",
-        "x": "Roof cameras out of service from around 1 February. Technician booked for the 16th."
+        "x": "Roof cameras out of service from around 1 February. Technician booked for the 16th.",
+        "req": [
+          "saved:mails:ml_j_cam|seen:mails:ml_j_cam|view:ml_j_cam|heard:a_int_kang"
+        ]
       },
       {
         "k": "First morning",
-        "req": "heard:a_int_kang",
+        "req": [
+          "heard:a_int_kang"
+        ],
         "x": "Called the death “a scandal”, then corrected himself to “a tragedy”."
       },
       {
         "k": "2025",
-        "req": "req:r_inst",
+        "req": [
+          "req:r_inst"
+        ],
         "x": "His office refused Kim Sehyun’s transfer request two weeks before Sehyun died."
       }
     ],
@@ -128,16 +166,22 @@
     "order": 6,
     "char": "mingyu",
     "section": "poi",
-    "req": "phase:6",
+    "req": "saved:m:c_center:n32|seen:m:c_center:n32|saved:m:c_jt:saw|seen:m:c_jt:saw|saved:docs:d_cctv_2025|seen:docs:d_cctv_2025|view:d_cctv_2025",
     "rel": "In Jimin’s circle · cam 04, 15 Feb 2025",
     "lines": [
       {
         "k": "2025",
-        "x": "Probably one of the three who entered after Sehyun and left eight minutes before he fell."
+        "x": "Probably one of the three who entered after Sehyun and left eight minutes before he fell.",
+        "req": [
+          "view:d_cctv_2025"
+        ]
       },
       {
         "k": "2026",
-        "x": "Nothing places him on the roof on 10 February."
+        "x": "Nothing places him on the roof on 10 February.",
+        "req": [
+          "req:r_night"
+        ]
       }
     ],
     "id": "poi_mingyu"
@@ -146,16 +190,23 @@
     "order": 7,
     "char": "jaehyun",
     "section": "poi",
-    "req": "phase:6",
+    "req": "saved:m:c_center:post|seen:m:c_center:post|saved:m:c_center:cap|seen:m:c_center:cap|saved:m:c_j_jaehyun_dm:n1|seen:m:c_j_jaehyun_dm:n1",
     "rel": "Runs “hanseong.unfiltered” · cam 04, 15 Feb 2025",
     "lines": [
       {
         "k": "2025",
-        "x": "Probably one of the three. Ran the account that posted the photos."
+        "x": "Probably one of the three. Ran the account that posted the photos.",
+        "req": [
+          "view:d_cctv_2025",
+          "req:r_photo"
+        ]
       },
       {
         "k": "2026",
-        "x": "Nothing places him on the roof on 10 February."
+        "x": "Nothing places him on the roof on 10 February.",
+        "req": [
+          "req:r_night"
+        ]
       }
     ],
     "id": "poi_jaehyun"
@@ -168,16 +219,24 @@
     "lines": [
       {
         "k": "Assignment",
-        "x": "Lead on 2026-HS-0211. Fifteen years on the force. On scene at 05:47 on 11 February."
+        "x": "Lead on 2026-HS-0211. Fifteen years on the force. On scene at 05:47 on 11 February.",
+        "req": [
+          "view:d_inc_report"
+        ]
       },
       {
         "k": "Personnel",
-        "req": "view:ml_sjw_hr",
+        "req": [
+          "view:ml_sjw_hr"
+        ],
         "x": "Badge 4417. Emergency contact: Kim M. (mother), 010-4471-2208. On-duty car 12가 3456."
       },
       {
         "k": "This phone",
-        "x": "Everything you are reading is his."
+        "x": "Everything you are reading is his.",
+        "req": [
+          "introDone"
+        ]
       }
     ],
     "id": "inv_seokjin"
@@ -190,11 +249,16 @@
     "lines": [
       {
         "k": "Assignment",
-        "x": "Assisting on 2026-HS-0211."
+        "x": "Assisting on 2026-HS-0211.",
+        "req": [
+          "introDone"
+        ]
       },
       {
         "k": "2025",
-        "req": "ev:e_nj_file",
+        "req": [
+          "view:d_file2025"
+        ],
         "x": "On leave in Busan when Kim Sehyun died. Countersigned the closure when he came back."
       }
     ],

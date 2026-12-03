@@ -8,6 +8,10 @@
     "doc": "d_iv_hoseok",
     "intro": [
       {
+        "w": "me",
+        "x": "Hoseok, this is Detective Kim Seokjin. I have a few more questions about Jimin."
+      },
+      {
         "w": "sys",
         "x": "Jung Hoseok has agreed to talk again. Det. Kim Seokjin leads. You choose his questions."
       },
@@ -22,7 +26,7 @@
         "min": 1,
         "qs": [
           {
-            "q": "What made you leave the library that night?",
+            "q": "What did you do when you got to the library?",
             "a": [
               {
                 "w": "hoseok",
@@ -297,6 +301,10 @@
     "req": "phase:2",
     "doc": "d_iv_jaehyun",
     "intro": [
+      {
+        "w": "me",
+        "x": "Jaehyun, Detective Kim Seokjin here. I need to ask you about the cafeteria photograph."
+      },
       {
         "w": "sys",
         "x": "Lee Jaehyun came in with his father, who sits in the corner checking his phone."
@@ -747,6 +755,10 @@
     "doc": "d_iv_yoongi",
     "intro": [
       {
+        "w": "me",
+        "x": "Yoongi, this is Detective Kim Seokjin. Can we go over Jimin’s parties again?"
+      },
+      {
         "w": "sys",
         "x": "Min Yoongi came back on his own. No lawyer. He says he doesn't need one."
       },
@@ -1004,9 +1016,11 @@
         "req": "heard:a_int_yoongi",
         "sources": [
           [
+            "m:c_ty:amp1",
             "m:c_ty:amp2"
           ],
           [
+            "m:c_hy:speaker1",
             "m:c_hy:speaker4"
           ]
         ],
@@ -1028,6 +1042,10 @@
     "req": "in:taehyung",
     "doc": "d_iv_taehyung",
     "intro": [
+      {
+        "w": "me",
+        "x": "Taehyung, Detective Kim Seokjin. I need to clarify your statement."
+      },
       {
         "w": "sys",
         "x": "Kim Taehyung answers every question looking at the window."
@@ -1301,6 +1319,10 @@
     "req": "req:r_sehyun",
     "doc": "d_iv_mingyu",
     "intro": [
+      {
+        "w": "me",
+        "x": "Mingyu, this is Detective Kim Seokjin. I need to ask you about February last year."
+      },
       {
         "w": "sys",
         "x": "Kim Mingyu, Jimin's teammate. He keeps his jacket zipped the whole time."
@@ -2019,11 +2041,11 @@
             "mails:ml_s_counsel_auto"
           ]
         ],
-        "q": "A pupil follows these instructions and gets the automatic reply. What appointment can they put in their calendar?",
+        "q": "The desk offered a paper slip. His email got an automatic reply. Which one gives him a time to come in?",
         "lines": [
           {
             "w": "kang",
-            "x": "None yet. They would have to wait for a second message. I see why you’re asking for that one."
+            "x": "Neither one. For a booked appointment there would be a date and a member of staff. I can check the diary."
           }
         ]
       }

@@ -2,77 +2,100 @@
   "tl_od": {
     "t": "2024-07-20T03:00",
     "kind": "claim",
-    "req": "read:c_jt|read:c_yoongi|read:c_ht",
+    "req": [
+      "saved:m:c_ht:hosp|seen:m:c_ht:hosp|saved:m:c_ty:n1|seen:m:c_ty:n1|saved:m:c_jt:couldhave|seen:m:c_jt:couldhave"
+    ],
     "x": "Overdose at the sea house. Jimin refuses to call a hospital. The girl survives.",
     "id": "tl_od"
   },
   "tl_tr1": {
     "t": "2025-01-04T21:45",
     "kind": "fact",
-    "req": "req:r_inst",
+    "req": [
+      "saved:mails:ml_s_transfer|seen:mails:ml_s_transfer|view:ml_s_transfer|saved:notes:n_s_transfer|seen:notes:n_s_transfer|view:n_s_transfer|saved:photos:p_s_transfer|seen:photos:p_s_transfer|view:p_s_transfer"
+    ],
     "x": "Kim Sehyun asks to transfer out of Hanseong.",
     "id": "tl_tr1"
   },
   "tl_tr2": {
     "t": "2025-02-01T16:55",
     "kind": "fact",
-    "req": "req:r_inst",
+    "req": [
+      "saved:mails:ml_s_denial|seen:mails:ml_s_denial|view:ml_s_denial"
+    ],
     "x": "Transfer refused: “mid-semester transfers cannot be processed.”",
     "id": "tl_tr2"
   },
   "tl_call": {
     "t": "2025-02-12T23:52",
     "kind": "fact",
-    "req": "req:r_family",
+    "req": [
+      "saved:calls:k_s_0212|seen:calls:k_s_0212|view:k_s_0212|saved:calls:k_sj_0212|seen:calls:k_sj_0212|view:k_sj_0212",
+      "saved:m:c_s_hyung:3days|seen:m:c_s_hyung:3days"
+    ],
     "x": "Sehyun calls his older brother. Fourteen minutes. “3 more days.”",
     "id": "tl_call"
   },
   "tl_s1": {
     "t": "2025-02-15T22:52",
     "kind": "fact",
-    "req": "phase:6",
+    "req": [
+      "view:d_cctv_2025"
+    ],
     "x": "Kim Sehyun enters the Main Building alone (cam 04).",
     "id": "tl_s1"
   },
   "tl_s2": {
     "t": "2025-02-15T22:57",
     "kind": "fact",
-    "req": "phase:6",
+    "req": [
+      "view:d_cctv_2025"
+    ],
     "x": "Three students follow him in: probably Mingyu, Jaehyun and Jimin.",
     "id": "tl_s2"
   },
   "tl_s3": {
     "t": "2025-02-15T23:15",
     "kind": "fact",
-    "req": "phase:6",
+    "req": [
+      "view:d_cctv_2025"
+    ],
     "x": "The three leave, laughing.",
     "id": "tl_s3"
   },
   "tl_s4": {
     "t": "2025-02-15T23:23",
     "kind": "fact",
-    "req": "req:r_sehyun",
+    "req": [
+      "saved:web:w_courier_2025|seen:web:w_courier_2025|view:w_courier_2025|saved:docs:d_file2025|seen:docs:d_file2025|view:d_file2025"
+    ],
     "x": "Kim Sehyun falls from the roof (estimate).",
     "id": "tl_s4"
   },
   "tl_s5": {
     "t": "2025-02-18T17:00",
     "kind": "fact",
-    "req": "req:r_sehyun",
+    "req": [
+      "view:d_file2025"
+    ],
     "x": "The 2025 case is closed as suicide after three days.",
     "id": "tl_s5"
   },
   "tl_tae": {
     "t": "2025-02-16T09:40",
     "kind": "fact",
-    "req": "read:c_jt",
+    "req": [
+      "saved:m:c_jt:end|seen:m:c_jt:end"
+    ],
     "x": "Taehyung ends his friendship with Jimin: “don’t text me again.”",
     "id": "tl_tae"
   },
   "tl_chief": {
     "t": "2025-11-17T08:02",
     "kind": "fact",
-    "req": "view:ml_sj_chief2",
+    "req": [
+      "view:ml_sj_chief2"
+    ],
     "x": "The Chief refuses to reopen the 2025 case: “Bullying isn’t murder.”",
     "id": "tl_chief"
   },
@@ -80,8 +103,7 @@
     "t": "2025-11-03T14:20",
     "kind": "fact",
     "req": [
-      "view:n_sjw_roof",
-      "req:r_social"
+      "view:n_sjw_roof"
     ],
     "x": "A note on the Hanseong roof’s camera blind spot is created on Seokjin’s work phone.",
     "id": "tl_note"
@@ -89,98 +111,127 @@
   "tl_jk": {
     "t": "2026-01-27T12:35",
     "kind": "fact",
-    "req": "req:r_photo",
+    "req": [
+      "heard:a_int_jk",
+      "saved:m:c_center:post|seen:m:c_center:post|saved:m:c_center:cap|seen:m:c_center:cap|saved:m:c_center:down|seen:m:c_center:down"
+    ],
     "x": "Jungkook’s photo is posted with Jimin’s caption. Taken down 20 minutes later.",
     "id": "tl_jk"
   },
   "tl_cam": {
     "t": "2026-02-03T09:14",
     "kind": "fact",
-    "req": "view:ml_j_cam",
+    "req": [
+      "view:ml_j_cam"
+    ],
     "x": "Roof-access cameras reported out of service.",
     "id": "tl_cam"
   },
   "tl_car_in": {
     "t": "2026-02-10T19:41",
     "kind": "fact",
-    "req": "view:d_parking",
+    "req": [
+      "view:d_parking"
+    ],
     "x": "Car 12가 3456 (Kim Seokjin) enters the east visitor lot.",
     "id": "tl_car_in"
   },
   "tl_lib": {
     "t": "2026-02-10T20:47",
     "kind": "fact",
-    "req": "in:jimin",
+    "req": [
+      "saved:m:c_jh:lib|seen:m:c_jh:lib"
+    ],
     "x": "Jimin to Hoseok: “library till 9. still coming by after?”",
     "id": "tl_lib"
   },
   "tl_post": {
     "t": "2026-02-10T20:58",
     "kind": "fact",
-    "req": "in:jimin",
+    "req": [
+      "saved:posts:po_j_lib|seen:posts:po_j_lib|view:po_j_lib|saved:photos:p_lib|seen:photos:p_lib|view:p_lib"
+    ],
     "x": "Jimin’s last post, from the library.",
     "id": "tl_post"
   },
   "tl_tod": {
     "t": "2026-02-10T21:00",
     "kind": "fact",
-    "req": "view:d_autopsy",
+    "req": [
+      "view:d_autopsy"
+    ],
     "x": "Estimated time-of-death window opens (21:00–22:30).",
     "id": "tl_tod"
   },
   "tl_badge": {
     "t": "2026-02-10T21:08",
     "kind": "claim",
-    "req": "view:d_guard2",
+    "req": [
+      "view:d_guard2"
+    ],
     "x": "Night guard sees a detective badge with a student heading upstairs.",
     "id": "tl_badge"
   },
   "tl_draft": {
     "t": "2026-02-10T21:09",
     "kind": "fact",
-    "req": "fullext",
+    "req": [
+      "saved:m:c_jh:draft|seen:m:c_jh:draft"
+    ],
     "x": "Jimin starts typing to Hoseok: “some detective just stopped me… roof”. Never sent.",
     "id": "tl_draft"
   },
   "tl_hos": {
     "t": "2026-02-10T21:12",
     "kind": "fact",
-    "req": "req:r_last",
+    "req": [
+      "saved:m:c_jh:here|seen:m:c_jh:here"
+    ],
     "x": "Hoseok at the library: “im here where r u”. Jimin is gone.",
     "id": "tl_hos"
   },
   "tl_car_out": {
     "t": "2026-02-10T21:47",
     "kind": "fact",
-    "req": "view:d_parking",
+    "req": [
+      "view:d_parking"
+    ],
     "x": "Car 12가 3456 leaves.",
     "id": "tl_car_out"
   },
   "tl_done": {
     "t": "2026-02-11T03:10",
     "kind": "fact",
-    "req": "saved:m:c_s_hyung:done|req:r_night",
+    "req": [
+      "saved:m:c_s_hyung:done|seen:m:c_s_hyung:done"
+    ],
     "x": "“It’s done.” sent to Kim Sehyun’s old number.",
     "id": "tl_done"
   },
   "tl_found": {
     "t": "2026-02-11T05:20",
     "kind": "fact",
-    "req": "introDone",
+    "req": [
+      "introDone"
+    ],
     "x": "Park Jimin found in the main courtyard by the night guard.",
     "id": "tl_found"
   },
   "tl_arrive": {
     "t": "2026-02-11T05:47",
     "kind": "fact",
-    "req": "view:d_inc_report",
+    "req": [
+      "view:d_inc_report"
+    ],
     "x": "Det. Kim Seokjin arrives at the scene.",
     "id": "tl_arrive"
   },
   "tl_dahye": {
     "t": "2025-02-15T22:31",
     "kind": "fact",
-    "req": "read:c_s_dahye",
+    "req": [
+      "saved:m:c_s_dahye:oneword|seen:m:c_s_dahye:oneword"
+    ],
     "x": "Dahye to Sehyun: “please just text me back. even one word”",
     "id": "tl_dahye"
   }
