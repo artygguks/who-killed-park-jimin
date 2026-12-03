@@ -228,7 +228,10 @@
     "t": "2026-02-20T02:47",
     "created": "2026-02-20T02:20",
     "body": "2025 file — questions I should have asked\n\n- students: who did he sit with? who did he avoid?\n- social accounts: request archives before they're removed\n- staff: any requests for a transfer, any reported harassment?\n- footage: ask for original records rather than a verbal account of whether they exist\n- cause and circumstances: keep the distinction clear\n\nI signed the closure. I didn't make those enquiries. Going through the paperwork again won't change that.",
-    "id": "n_nj_list"
+    "id": "n_nj_list",
+    "sharedWith": [
+      "namjoon_work"
+    ]
   },
   "n_nj_law": {
     "device": "namjoon",
@@ -236,7 +239,10 @@
     "t": "2026-03-12T01:10",
     "pinned": true,
     "body": "If I arrest him:\n- the law is upheld\n- it becomes a spectacle. the mayor’s son, murdered by a detective\n- Sehyun becomes a footnote in someone else’s trial\n\nIf I don’t:\n- a man who killed a seventeen-year-old walks away\n- I become what I’ve spent my career trying to stop\n- and the system that failed Sehyun gets to call itself fair one more time\n\nThere isn’t a right answer. There’s the one I can live with.\n\nI don’t know which one that is yet.",
-    "id": "n_nj_law"
+    "id": "n_nj_law",
+    "sharedWith": [
+      "namjoon_work"
+    ]
   },
   "n_nj_after": {
     "device": "namjoon",
@@ -522,5 +528,81 @@
     "t": "2026-02-08T11:28",
     "title": "saturday kids",
     "body": "red tape = their basket\nbring small ball. last week one kid couldn’t get both hands round ours"
+  },
+  "n_njw_start": {
+    "id": "n_njw_start",
+    "device": "namjoon_work",
+    "t": "2026-02-11T08:25",
+    "title": "First morning",
+    "body": "Separate the scene photographs from the statements. Who actually saw the fall? At the moment, nobody in the file. The school is already talking about a tragedy as if the circumstances were settled."
+  },
+  "n_njw_exam": {
+    "id": "n_njw_exam",
+    "device": "namjoon_work",
+    "t": "2026-02-11T22:30",
+    "title": "Post-mortem wording",
+    "body": "The examiner gives a window, not a minute. Don't let a narrow reconstruction turn an estimate into a fact. Keep the original phrasing in the brief."
+  },
+  "n_njw_students": {
+    "id": "n_njw_students",
+    "device": "namjoon_work",
+    "t": "2026-02-13T18:45",
+    "title": "Interview room",
+    "body": "Hoseok looked at the door every time the conversation shifted to Jimin. Could be worried about the other students hearing. Could be something else. Need to follow up privately, without putting words in his mouth."
+  },
+  "n_njw_feb15": {
+    "id": "n_njw_feb15",
+    "device": "namjoon_work",
+    "t": "2026-02-15T10:20",
+    "title": "Sunday",
+    "body": "Seokjin is off today. I can finish the administrative follow-ups without him. Don't call unless it really is urgent. Also: buy the coffee Jiwoo asked for."
+  },
+  "n_njw_2025": {
+    "id": "n_njw_2025",
+    "device": "namjoon_work",
+    "t": "2026-02-19T23:59",
+    "title": "Old file, new questions",
+    "body": "The 2025 file is open again on my desk. I need original footage and the underlying records, not another summary of my own conclusion. I remember how quickly we wanted that case finished.",
+    "req": "phase:5"
+  },
+  "n_njw_footage": {
+    "id": "n_njw_footage",
+    "device": "namjoon_work",
+    "t": "2026-02-21T03:05",
+    "title": "Camera 04",
+    "body": "The camera identifies an entrance and a time. It does not show me everything that happened on the roof. Keep that distinction when asking the students about the evening.",
+    "req": "phase:6"
+  },
+  "n_njw_recheck": {
+    "id": "n_njw_recheck",
+    "device": "namjoon_work",
+    "t": "2026-03-04T13:10",
+    "title": "Compare records",
+    "body": "Put the lot log next to the guard's new statement and the extraction. Three sources, different limits. A badge is not a positive identification. The chronology needs to stand even if I take the names out of it.",
+    "req": "fullext"
+  },
+  "n_njw_reports": {
+    "id": "n_njw_reports",
+    "device": "namjoon_work",
+    "t": "2026-03-13T23:01",
+    "title": "Before sending",
+    "body": "Two versions are on the phone. One describes what can be established in the official file. The other sets out the reconstruction and what remains uncertain. Read them both again before doing anything irreversible.",
+    "req": "ev:e_confront"
+  },
+  "n_njw_alt": {
+    "id": "n_njw_alt",
+    "device": "namjoon_work",
+    "t": "2026-03-14T11:30",
+    "title": "Handover",
+    "body": "The case against a colleague is no longer mine to handle alone. Preserve the records and separate my personal knowledge of him from what the file establishes.",
+    "req": "ending:alt"
+  },
+  "n_njw_canon": {
+    "id": "n_njw_canon",
+    "device": "namjoon_work",
+    "t": "2026-03-14T09:10",
+    "title": "Filed",
+    "body": "The receipt is in Mail. The archive still exists. I thought I would feel different after the report was filed.",
+    "req": "ending:canon"
   }
 }

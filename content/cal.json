@@ -186,7 +186,10 @@
     "start": "2026-02-11T05:47",
     "end": "2026-02-11T09:00",
     "color": "#0a84ff",
-    "id": "ev_sjw_scene"
+    "id": "ev_sjw_scene",
+    "sharedWith": [
+      "namjoon_work"
+    ]
   },
   "ev_sjw_int1": {
     "device": "seokjin_work",
@@ -194,7 +197,10 @@
     "start": "2026-02-11T11:00",
     "end": "2026-02-11T15:00",
     "color": "#0a84ff",
-    "id": "ev_sjw_int1"
+    "id": "ev_sjw_int1",
+    "sharedWith": [
+      "namjoon_work"
+    ]
   },
   "ev_sjw_int2": {
     "device": "seokjin_work",
@@ -202,7 +208,10 @@
     "start": "2026-02-13T10:00",
     "end": "2026-02-13T16:30",
     "color": "#0a84ff",
-    "id": "ev_sjw_int2"
+    "id": "ev_sjw_int2",
+    "sharedWith": [
+      "namjoon_work"
+    ]
   },
   "ev_sjw_sun": {
     "device": "seokjin_work",
@@ -318,7 +327,10 @@
     "title": "Compare the two lab receipts",
     "notes": "Copy requested, copy released. Two different times. Use both in the reconstruction.",
     "color": "#5088b0",
-    "id": "ev_stamps"
+    "id": "ev_stamps",
+    "sharedWith": [
+      "namjoon_work"
+    ]
   },
   "ev_dinner": {
     "device": "namjoon",
@@ -439,5 +451,37 @@
     "end": "2026-02-04T17:10",
     "place": "Yearbook",
     "color": "#5080aa"
+  },
+  "ev_njw_brief": {
+    "id": "ev_njw_brief",
+    "device": "namjoon_work",
+    "start": "2026-02-11T08:45",
+    "title": "Scene briefing",
+    "notes": "Witness list / scene records",
+    "color": "#5088b0"
+  },
+  "ev_njw_follow": {
+    "id": "ev_njw_follow",
+    "device": "namjoon_work",
+    "start": "2026-02-15T10:00",
+    "title": "Administrative follow-ups",
+    "notes": "Finish outstanding requests while Kim is off.",
+    "color": "#5088b0"
+  },
+  "ev_njw_archive": {
+    "id": "ev_njw_archive",
+    "device": "namjoon_work",
+    "start": "2026-02-20T09:00",
+    "title": "Archive request",
+    "notes": "Compare the 2025 file with the originals.",
+    "color": "#5088b0"
+  },
+  "ev_njw_report": {
+    "id": "ev_njw_report",
+    "device": "namjoon_work",
+    "start": "2026-03-13T18:00",
+    "title": "Report review",
+    "notes": "Read working and official versions separately.",
+    "color": "#5088b0"
   }
 }

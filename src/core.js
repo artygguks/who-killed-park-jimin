@@ -303,7 +303,7 @@
   NS.devAuthorized = function (id) {
     var d = NS.dev(id); if (!d || !d.owner) return false;
     if (NS.preview.all) return true;
-    return NS.has('dev:' + id) || id === (NS.M.startDevice || 'jimin');
+    return NS.has('dev:' + id) || id === (NS.M.startDevice || 'jimin') || (id === 'namjoon_work' && NS.has('dev:namjoon') && NS.has('epilogueDone'));
   };
   NS.devList = function () {
     return NS.list('devices', function (d) { return NS.devAuthorized(d.id); }).sort(function (a, b) { return (NS.S.flags['dev:' + a.id] || 0) - (NS.S.flags['dev:' + b.id] || 0) || (a.order || 0) - (b.order || 0); });

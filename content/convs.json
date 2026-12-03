@@ -3184,7 +3184,8 @@
   },
   "c_sjw_nj": {
     "devices": [
-      "seokjin_work"
+      "seokjin_work",
+      "namjoon_work"
     ],
     "members": [
       "seokjin",
@@ -3192,7 +3193,8 @@
     ],
     "live": "namjoon",
     "pin": {
-      "seokjin_work": true
+      "seokjin_work": true,
+      "namjoon_work": true
     },
     "msgs": [
       {
@@ -3557,7 +3559,8 @@
   },
   "c_nj_tae": {
     "devices": [
-      "namjoon"
+      "namjoon",
+      "namjoon_work"
     ],
     "members": [
       "namjoon",
@@ -4379,7 +4382,8 @@
   },
   "c_sms_nj_lab": {
     "devices": [
-      "namjoon"
+      "namjoon",
+      "namjoon_work"
     ],
     "members": [
       "namjoon",
@@ -4421,7 +4425,8 @@
   },
   "c_sms_nj_guard": {
     "devices": [
-      "namjoon"
+      "namjoon",
+      "namjoon_work"
     ],
     "members": [
       "namjoon",
@@ -5740,6 +5745,156 @@
         "t": "2026-02-04T20:07",
         "f": "mingyu",
         "x": "blocked on every platform soon"
+      }
+    ]
+  },
+  "c_njw_chief": {
+    "id": "c_njw_chief",
+    "devices": [
+      "namjoon_work"
+    ],
+    "members": [
+      "namjoon",
+      "chief"
+    ],
+    "msgs": [
+      {
+        "id": "n1",
+        "t": "2026-02-11T05:30",
+        "f": "chief",
+        "x": "Get to Hanseong. The school has already called upstairs."
+      },
+      {
+        "id": "n2",
+        "t": "2026-02-11T05:31",
+        "f": "namjoon",
+        "x": "Has a family liaison been assigned?"
+      },
+      {
+        "id": "n3",
+        "t": "2026-02-11T05:32",
+        "f": "chief",
+        "x": "Working on it. Kim is on his way."
+      },
+      {
+        "id": "n4",
+        "t": "2026-02-11T08:18",
+        "f": "chief",
+        "x": "Anything I can tell the office?"
+      },
+      {
+        "id": "n5",
+        "t": "2026-02-11T08:22",
+        "f": "namjoon",
+        "x": "That we have a scene and we're working it. Please leave the cause out for now."
+      },
+      {
+        "id": "n6",
+        "t": "2026-02-13T18:14",
+        "f": "chief",
+        "x": "Have you got enough to rule anything out?"
+      },
+      {
+        "id": "n7",
+        "t": "2026-02-13T18:21",
+        "f": "namjoon",
+        "x": "Not yet. Two witnesses have described the same school completely differently."
+      },
+      {
+        "id": "n8",
+        "t": "2026-02-20T08:12",
+        "f": "chief",
+        "x": "I saw your request for the old file. Keep me informed."
+      },
+      {
+        "id": "n9",
+        "t": "2026-02-20T08:16",
+        "f": "namjoon",
+        "x": "Of course. I want to compare the original records before drawing anything from it."
+      },
+      {
+        "id": "n10",
+        "t": "2026-03-13T19:11",
+        "f": "chief",
+        "x": "I need something I can sign tonight."
+      },
+      {
+        "id": "n11",
+        "t": "2026-03-13T19:19",
+        "f": "namjoon",
+        "x": "I'll send the report when it's ready."
+      }
+    ]
+  },
+  "c_njw_lab_early": {
+    "id": "c_njw_lab_early",
+    "devices": [
+      "namjoon_work"
+    ],
+    "members": [
+      "namjoon",
+      "lab"
+    ],
+    "msgs": [
+      {
+        "id": "n1",
+        "t": "2026-02-11T09:18",
+        "f": "namjoon",
+        "x": "Can you keep the original scene exports separate from the copies for the report?"
+      },
+      {
+        "id": "n2",
+        "t": "2026-02-11T09:30",
+        "f": "lab",
+        "x": "Yes. I'll label the working copies. Any particular concern?"
+      },
+      {
+        "id": "n3",
+        "t": "2026-02-11T09:34",
+        "f": "namjoon",
+        "x": "No, just don't want a crop ending up as the only version we have."
+      },
+      {
+        "id": "n4",
+        "t": "2026-02-11T22:12",
+        "f": "lab",
+        "x": "The preliminary report is out. Examiner's wording is unchanged."
+      },
+      {
+        "id": "n5",
+        "t": "2026-02-11T22:14",
+        "f": "namjoon",
+        "x": "Thanks. I'll make sure we keep the qualification in our summary."
+      }
+    ]
+  },
+  "c_njw_guard_early": {
+    "id": "c_njw_guard_early",
+    "devices": [
+      "namjoon_work"
+    ],
+    "members": [
+      "namjoon",
+      "guard"
+    ],
+    "msgs": [
+      {
+        "id": "n1",
+        "t": "2026-02-12T08:30",
+        "f": "namjoon",
+        "x": "Mr Choi, a quick administrative question. Is the incident log handwritten or entered on a computer?"
+      },
+      {
+        "id": "n2",
+        "t": "2026-02-12T08:42",
+        "f": "guard",
+        "x": "Handwritten. The office types the monthly summary."
+      },
+      {
+        "id": "n3",
+        "t": "2026-02-12T08:46",
+        "f": "namjoon",
+        "x": "Thank you. Please retain the original pages in case we need them."
       }
     ]
   }

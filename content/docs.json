@@ -8,7 +8,10 @@
     "t": "2026-02-11T09:30",
     "kind": "Report",
     "body": "**Date/time reported:** Wednesday 11 February 2026, 05:22\n**Reported by:** Choi Byungho, night security, Hanseong Academy\n**Location:** Main courtyard, Hanseong Academy\n**Deceased:** Park Jimin, male, 17, student\n\n**Circumstances.** Body discovered by security during 05:00 rounds. Lead investigator (Det. Kim S.) on scene 05:47. Assisting: Det. Kim N.\n\n**Scene.** Deceased supine in the main courtyard below the east edge of the Main Building (6 storeys). School uniform intact, blazer buttoned. No visible signs of struggle.\n\n**Roof.** Access door at 6F maintenance stairwell found **unlocked**. A pair of dark sneakers placed side by side at the east wall. No note located.\n\n**Cameras.** Roof-access cameras out of service since approx. 1 February (school facilities notice). No footage.\n\n**Initial assessment.** Fall from height. Manner to be determined.",
-    "id": "d_inc_report"
+    "id": "d_inc_report",
+    "sharedWith": [
+      "namjoon_work"
+    ]
   },
   "d_autopsy": {
     "device": "seokjin_work",
@@ -19,7 +22,10 @@
     "t": "2026-02-11T22:05",
     "kind": "Medical",
     "body": "**Cause of death:** blunt force injuries consistent with a fall from height (approx. 18 m).\n\n**Estimated time of death:** 10 February, between 21:00 and 22:30.\n\n**Toxicology (prelim):** negative for alcohol and common drugs.\n\n**Defensive injuries:** none observed.\n\n**Note:** the settled pattern of the body is not fully consistent with the final position of the upper limbs as found. **Repositioning of the arms within the first hour after death cannot be excluded.**\n\nFull report to follow.",
-    "id": "d_autopsy"
+    "id": "d_autopsy",
+    "sharedWith": [
+      "namjoon_work"
+    ]
   },
   "d_summary_sj": {
     "device": "seokjin_work",
@@ -41,7 +47,10 @@
     "t": "2026-02-12T09:40",
     "kind": "Statement",
     "body": "**Q:** Was Park Jimin in the library on the evening of 10 February?\n**A:** Yes. He came most Tuesdays and Thursdays and sat on the second floor.\n\n**Q:** When did he leave?\n**A:** I don’t know. I didn’t see him go. We close at ten, and students don’t sign out. The gate only counts people coming in.\n\n**Q:** Did anyone come looking for him?\n**A:** Jung Hoseok, a little after nine. He asked if Jimin was upstairs. I said I thought so. He came back down a few minutes later and left.\n\n**Q:** Anything unusual?\n**A:** No. A quiet night.",
-    "id": "d_stmt_librarian"
+    "id": "d_stmt_librarian",
+    "sharedWith": [
+      "namjoon_work"
+    ]
   },
   "d_guard1": {
     "device": "seokjin_work",
@@ -52,7 +61,10 @@
     "t": "2026-02-11T09:10",
     "kind": "Statement",
     "body": "**Q:** You were on duty on 10 February?\n**A:** From 20:00, at the Main Building desk.\n\n**Q:** Anything unusual that night?\n**A:** No. Teachers, a couple of visitors. Nothing unusual.\n\n**Q:** Did you see Park Jimin?\n**A:** I don’t think so.\n\n**Q:** Your rounds?\n**A:** 05:00. I found him at about 05:20 and called it in.",
-    "id": "d_guard1"
+    "id": "d_guard1",
+    "sharedWith": [
+      "namjoon_work"
+    ]
   },
   "d_file2025": {
     "device": "seokjin_work",
@@ -64,7 +76,10 @@
     "t": "2025-02-18T17:00",
     "kind": "Closed file",
     "body": "**Deceased:** Kim Sehyun, male, 17, student (scholarship)\n**Date:** Saturday 15 February 2025\n**Reported:** 23:47 · **Estimated time of death:** 23:23\n**Location:** Main courtyard, Hanseong Academy\n**Investigating officer:** Det. Park Insoo · countersigned on return from leave: Det. Kim Namjoon\n\n**Scene.** Shoes found on the roof, placed side by side. No signs of struggle. No witnesses. No note.\n\n**Statements**\n- **Mr. Han (chemistry):** quiet, excellent grades, kept to himself. “These students face enormous pressure.”\n- **Lee Minho (roommate):** “He seemed fine. Maybe stressed about exams.”\n- **Principal Kang:** “A devastating loss… academic pressure affects all students regardless of background.”\n\n**Device.** Mobile phone imaged 16 Feb 2025 and archived. *Not examined: no indication of relevance.*\n\n**Conclusion.** Suicide. Academic pressure. Case closed 18 February 2025.\n\n*(Three days. No student interviews. No social media review. No footage requested.)*",
-    "id": "d_file2025"
+    "id": "d_file2025",
+    "sharedWith": [
+      "namjoon_work"
+    ]
   },
   "d_nj_official": {
     "device": "namjoon",
@@ -75,7 +90,10 @@
     "t": "2026-03-13T22:40",
     "kind": "Report",
     "body": "**Subject:** Park Jimin, 17\n**Investigating officers:** Det. Kim Seokjin (lead), Det. Kim Namjoon\n\n**Findings.** The deceased fell from the roof of the Main Building, Hanseong Academy, on the evening of 10 February 2026. Evidence at the scene is consistent with a self-inflicted fall. Toxicology negative. No defensive injuries. No witnesses. Roof cameras out of service.\n\nInterviews describe a student under significant social and family pressure.\n\n**Conclusion.** Suicide. **No signs of foul play.**\n\n**Recommendation.** Case closed. Hanseong Academy to review student wellbeing provision.",
-    "id": "d_nj_official"
+    "id": "d_nj_official",
+    "sharedWith": [
+      "namjoon_work"
+    ]
   },
   "d_nj_conf": {
     "device": "namjoon",
@@ -87,7 +105,10 @@
     "kind": "Report",
     "conf": "CONFIDENTIAL · DRAFT · DO NOT FILE WITHOUT AUTHORISATION",
     "body": "**Finding.** The evidence supports the conclusion that Park Jimin was killed by **Det. Kim Seokjin** on the evening of 10 February 2026, and that the scene was staged to resemble suicide.\n\n**Relationship.** Kim Seokjin is the older half-brother of Kim Sehyun (d. 15 Feb 2025). Family registry confirms the same mother, Kim Mira. Not disclosed to the department.\n\n**Motive.** The entrance camera records three people entering together and leaving eighteen minutes later. Taehyung identifies Jimin among them. Mingyu places himself and Jimin in the building. They left eight minutes before Sehyun’s estimated fall. What happened upstairs remains unverified at the date of this report. Private messages document sustained harassment. Seokjin collected records and asked the department to reopen the case in November 2025. It declined.\n\n**Opportunity.** Vehicle 12가 3456 in the east visitor lot 19:41–21:47. Guard saw a detective badge with a student around 21:08 and reported it to Det. Kim S., who left it out of the statement. Deleted voice memo recorded in the same lot at 19:46. The deceased’s unsent draft at 21:09 describes being taken to the roof by a detective.\n\n**Staging.** Shoes placed at the edge. Post-mortem note on arm repositioning omitted from the interim summary.\n\n**After.** 11 Feb 03:10, two hours before the body was found, a message to the deceased brother’s number: “It’s done.”\n\n**Recommendation.** Arrest and charge.",
-    "id": "d_nj_conf"
+    "id": "d_nj_conf",
+    "sharedWith": [
+      "namjoon_work"
+    ]
   },
   "d_nj_timeline": {
     "device": "namjoon",
@@ -98,7 +119,10 @@
     "t": "2026-03-05T01:00",
     "kind": "Notes",
     "body": "| Time | Event | Source |\n|---|---|---|\n| 19:41 | Seokjin’s car enters the east visitor lot | parking log |\n| 19:46 | Voice memo: “I’m just going to talk to him.” | personal phone (deleted) |\n| 20:47 | Jimin to Hoseok: library till 9 | messages |\n| 20:58 | Jimin posts from the library | Instagram |\n| ~21:05 | Jimin leaves the library | inferred (Hoseok 21:12) |\n| 21:08 | Guard sees a detective badge with a student | guard re-interview |\n| 21:09 | Jimin’s unsent draft: “some detective… roof” | keyboard cache |\n| 21:12 | Hoseok at the library: “where r u” | messages |\n| ~21:20 | Fall (ToD window 21:00–22:30) | post-mortem |\n| 21:47 | Seokjin’s car leaves | parking log |\n| 03:10 | “It’s done.” to Sehyun’s number | personal phone |\n| 05:20 | Body found | guard |\n| 05:47 | Seokjin “arrives” | incident report |",
-    "id": "d_nj_timeline"
+    "id": "d_nj_timeline",
+    "sharedWith": [
+      "namjoon_work"
+    ]
   },
   "d_stmt_tae": {
     "device": "evidence",
@@ -110,7 +134,10 @@
     "req": "phase:2",
     "kind": "Summary",
     "body": "**Kim Taehyung, 17.** Former close friend of the deceased; says they have not been friends “since last year”.\n\n- Describes Jimin as someone who “knew exactly where to press on people until they broke”.\n- Said: **“He got what he deserved.”**\n- Recalled Jimin mocking scholarship students publicly from age 14.\n- Visibly carrying guilt about something he would not name.\n\n*Assessment:* hostile to the deceased. Withholding. Worth following.",
-    "id": "d_stmt_tae"
+    "id": "d_stmt_tae",
+    "sharedWith": [
+      "namjoon_work"
+    ]
   },
   "d_stmt_jk": {
     "device": "evidence",
@@ -122,7 +149,10 @@
     "req": "phase:2",
     "kind": "Summary",
     "body": "**Jeon Jungkook, 16.** Scholarship student, six months at Hanseong. Lives in Building C.\n\n- On 27 January he saw a phone raised at the centre table. Later he saw a picture of his tray and the empty chair on the unfiltered account. The caption ended in “even charity has limits”. About 200 likes before it disappeared.\n- Taehyung texted him. The post was gone when he looked again. Jungkook could name people at the table. He could not identify who typed the caption or removed the post.\n- When Jungkook arrived at school, Taehyung warned him about the group. Jungkook learned about Kim Sehyun from other students in Building C. They never met.\n- He noticed he could eat lunch again without scanning the room. He asked whether the detective would write that down.",
-    "id": "d_stmt_jk"
+    "id": "d_stmt_jk",
+    "sharedWith": [
+      "namjoon_work"
+    ]
   },
   "d_stmt_hoseok": {
     "device": "evidence",
@@ -134,7 +164,10 @@
     "req": "phase:2",
     "kind": "Summary",
     "body": "**Jung Hoseok, 17.** Best friend of the deceased since age 12.\n\n- Fiercely defensive: **“Jimin was perfect.”**\n- Says Jimin “chose” him when he was being bullied at twelve.\n- On 10 Feb: went to the library just after 21:00 as Jimin asked. Jimin wasn’t there. Knocked on his door at 22:48. Went to bed.\n\n*Assessment:* grieving, credible on movements, leaving things out about the friendship.",
-    "id": "d_stmt_hoseok"
+    "id": "d_stmt_hoseok",
+    "sharedWith": [
+      "namjoon_work"
+    ]
   },
   "d_stmt_yoongi": {
     "device": "evidence",
@@ -146,7 +179,10 @@
     "req": "phase:2",
     "kind": "Summary",
     "body": "**Min Yoongi, 19.** Graduated 2025. Son of Min Corporation CEO Min Sangwook.\n\n- Supplied drugs and alcohol to Jimin’s parties (“party favours”). Calls Jimin “a customer”.\n- Last saw him 7 Feb: Jimin wanted to order for a party on the 20th. Yoongi said he was out of stock.\n- Certain it wasn’t suicide: **“He loved himself too much.”**\n- Claims an alibi for 10 Feb: Min Corporation dinner, Gangnam.\n\n*Assessment:* guarded, but not evasive about the night itself.",
-    "id": "d_stmt_yoongi"
+    "id": "d_stmt_yoongi",
+    "sharedWith": [
+      "namjoon_work"
+    ]
   },
   "d_access_log": {
     "device": "evidence",
@@ -158,7 +194,10 @@
     "req": "phase:6",
     "kind": "Log",
     "body": "| Date | Action | By |\n|---|---|---|\n| 16 Feb 2025 | Device imaged and archived | Det. Park Insoo |\n| — | *no access for 12 months* | — |\n| 15 Feb 2026, 21:52 | Released to case 2026-HS-0211 | authorised by Det. Kim Seokjin |\n\n**Records requests, Hanseong Academy student services (Kim Sehyun):**\n\n| Date | Requested by |\n|---|---|\n| 19 Feb 2026 | Det. Kim Namjoon (first request on record) |\n\n*Before 15 February 2026, no police record anywhere contained Kim Sehyun’s transfer request.*",
-    "id": "d_access_log"
+    "id": "d_access_log",
+    "sharedWith": [
+      "namjoon_work"
+    ]
   },
   "d_cctv_2025": {
     "device": "evidence",
@@ -175,7 +214,10 @@
       "p_cctv3"
     ],
     "body": "Archived from the school’s camera 04 (Main Building, east entrance). Recovered from a deep backup on the contractor’s side, at the request of Det. Kim N.\n\n| Time | Event |\n|---|---|\n| 22:52 | One figure enters alone (consistent with Kim Sehyun) |\n| 22:57 | Three figures enter |\n| 23:15 | The three leave, laughing |\n| 23:23 | Estimated time of the fall (not in frame) |\n\n**Enhanced identification (probable):** Kim Mingyu (tall, broad), Lee Jaehyun (styled hair), **Park Jimin** (partially obscured).\n\nEighteen minutes. Eight minutes after they left, he fell.",
-    "id": "d_cctv_2025"
+    "id": "d_cctv_2025",
+    "sharedWith": [
+      "namjoon_work"
+    ]
   },
   "d_tae_conf": {
     "device": "evidence",
@@ -190,7 +232,10 @@
       "a_tae_conf"
     ],
     "body": "Kim Taehyung came to the station on his own.\n\n- Heard Jimin say “someone should teach him his place” in the library (18 Jan 2025).\n- Saw the tray incident (25 Jan) and the bathroom (1 Feb) and did nothing.\n- On 15 Feb 2025, around 22:55, saw **Jimin, Mingyu and Jaehyun** walk into the Main Building from his window. Heard sirens about forty minutes later.\n- **Did not see what happened on the roof.** His account of the roof is something he has imagined, and he says so.\n- Asked whether the person who killed Jimin, if someone did, would be arrested.",
-    "id": "d_tae_conf"
+    "id": "d_tae_conf",
+    "sharedWith": [
+      "namjoon_work"
+    ]
   },
   "d_registry": {
     "device": "evidence",
@@ -206,7 +251,10 @@
     "kind": "Registry",
     "conf": "RESTRICTED",
     "body": "**Kim Mira** (b. 1966)\n\n| Child | Born | Father | Notes |\n|---|---|---|---|\n| **Kim Seokjin** | 4 Dec 1992 | Kim Taewoo (div. 1998) | — |\n| **Choi Sehyun** | 15 Aug 2007 | Choi Donghyun (d. 2019) | Name changed to **Kim Sehyun**, 2020 (mother’s surname) |\n\nSame mother. Different fathers. **Half-brothers.**",
-    "id": "d_registry"
+    "id": "d_registry",
+    "sharedWith": [
+      "namjoon_work"
+    ]
   },
   "d_guard2": {
     "device": "evidence",
@@ -218,7 +266,10 @@
     "req": "fullext",
     "kind": "Statement",
     "body": "**Q:** In February you told us “a couple of visitors”. Who?\n**A:** Around nine, a man showed me a police badge. He said he had follow-up questions about an old case and the student was with him. Polite boy. I looked at the badge, not the face.\n\n**Q:** Did you tell anyone?\n**A:** I told the detective who took my statement that morning. He said it would have been one of their team, and not to worry about it.\n\n**Q:** Which detective?\n**A:** The older one. Kim.\n\n*(This is not in the 11 February statement.)*",
-    "id": "d_guard2"
+    "id": "d_guard2",
+    "sharedWith": [
+      "namjoon_work"
+    ]
   },
   "d_parking": {
     "device": "evidence",
@@ -230,7 +281,10 @@
     "req": "fullext",
     "kind": "Log",
     "body": "Plate-recognition camera, east visitor lot (not connected to the Main Building system).\n\n| Plate | In | Out |\n|---|---|---|\n| 34나 8812 (staff) | 07:58 | 18:30 |\n| 51다 0021 (delivery) | 16:10 | 16:24 |\n| **12가 3456** | **19:41** | **21:47** |\n| 22라 9090 (staff) | 20:02 | 22:15 |\n\n*12가 3456 is registered to Kim Seokjin (personnel record, on-duty parking).*",
-    "id": "d_parking"
+    "id": "d_parking",
+    "sharedWith": [
+      "namjoon_work"
+    ]
   },
   "d_fullext": {
     "device": "evidence",
@@ -242,7 +296,10 @@
     "req": "fullext",
     "kind": "Lab note",
     "body": "Full physical extraction completed at the request of Det. Kim N.\n\nRecovered:\n- an **unsent draft** in the conversation with Jung Hoseok (keyboard cache, typed 10 Feb 21:09)\n- messages deleted on this device from 15 Feb 2025 in the group “center table 🍽”\n- deleted messages from 16 Feb 2025 in the conversation with Kim Taehyung\n- one photo from Recently Deleted (27 Jan 2026)\n\nThe working copy has been updated.",
-    "id": "d_fullext"
+    "id": "d_fullext",
+    "sharedWith": [
+      "namjoon_work"
+    ]
   },
   "d_closure": {
     "device": "evidence",
@@ -257,7 +314,10 @@
     ],
     "kind": "Notice",
     "body": "**Case 2026-HS-0211 · Park Jimin**\n\nStatus: **closed**.\nManner of death: suicide.\nFindings: **no signs of foul play.**\n\nSigned: Det. Kim Namjoon\nCountersigned: Chief Supt. Oh Taesik",
-    "id": "d_closure"
+    "id": "d_closure",
+    "sharedWith": [
+      "namjoon_work"
+    ]
   },
   "d_arrest": {
     "device": "evidence",
@@ -272,7 +332,10 @@
     ],
     "kind": "Charge",
     "body": "**Accused:** Kim Seokjin, 33, detective (suspended)\n**Charge:** murder of Park Jimin, 17, on 10 February 2026\n**Related:** obstruction; concealment of a family relationship to a related case (KSH-2025-0215)\n\nArresting officer: Det. Kim Namjoon.",
-    "id": "d_arrest"
+    "id": "d_arrest",
+    "sharedWith": [
+      "namjoon_work"
+    ]
   },
   "d_iv_hoseok": {
     "device": "evidence",
@@ -285,7 +348,10 @@
     "kind": "Statement",
     "body": "**Statement.** Hoseok describes being put down in company and receiving apologies in private. He still calls Jimin his friend.\n\n**Record.** A message was sent to Hoseok at 20:47. The exchange records what the two wrote. The circumstances of Jimin’s departure remain open.",
     "id": "d_iv_hoseok",
-    "filedBy": "iv_hoseok"
+    "filedBy": "iv_hoseok",
+    "sharedWith": [
+      "namjoon_work"
+    ]
   },
   "d_iv_jaehyun": {
     "device": "evidence",
@@ -298,7 +364,10 @@
     "kind": "Statement",
     "body": "**Admissions.** Jaehyun says he published the 27 January photograph and used a caption sent by Jimin. His father attended the interview.\n\n**To check.** The group exchange distinguishes the person who supplied the wording from the account that displayed it. His gaming plans are a separate claim about 10 February.",
     "id": "d_iv_jaehyun",
-    "filedBy": "iv_jaehyun"
+    "filedBy": "iv_jaehyun",
+    "sharedWith": [
+      "namjoon_work"
+    ]
   },
   "d_iv_yoongi": {
     "device": "evidence",
@@ -311,7 +380,10 @@
     "kind": "Statement",
     "body": "**Statement.** Yoongi describes a student becoming unwell at the July 2024 party. He attributes the decision to send her home to Jimin.\n\n**Corroboration.** Contemporary messages contain a request for medical help. They do not establish the student’s diagnosis or identify everyone present when she left.",
     "id": "d_iv_yoongi",
-    "filedBy": "iv_yoongi"
+    "filedBy": "iv_yoongi",
+    "sharedWith": [
+      "namjoon_work"
+    ]
   },
   "d_iv_taehyung": {
     "device": "evidence",
@@ -324,7 +396,10 @@
     "kind": "Statement",
     "body": "**Clarification.** Taehyung says he was in his room and exchanging calculus problems with Jungkook. He describes his earlier omission as an attempt to keep the younger student out of the inquiry.\n\n**Record.** The exchange is timestamped. A room location is Taehyung’s account and needs its own support.",
     "id": "d_iv_taehyung",
-    "filedBy": "iv_taehyung"
+    "filedBy": "iv_taehyung",
+    "sharedWith": [
+      "namjoon_work"
+    ]
   },
   "d_iv_mingyu": {
     "device": "evidence",
@@ -337,7 +412,10 @@
     "kind": "Statement",
     "body": "**Admission.** Mingyu places himself, Jimin and Jaehyun inside the Main Building on 15 February 2025. He first described an evening watching a film.\n\n**Unverified.** He says he stayed on the stairs. The entrance camera covers the doorway. It cannot settle where each person went inside.",
     "id": "d_iv_mingyu",
-    "filedBy": "iv_mingyu"
+    "filedBy": "iv_mingyu",
+    "sharedWith": [
+      "namjoon_work"
+    ]
   },
   "d_iv_jungkook": {
     "id": "d_iv_jungkook",
@@ -350,7 +428,10 @@
     "req": "iv:iv_jungkook",
     "kind": "Statement",
     "body": "**Direct observation.** Jungkook saw the post on his phone and later found it unavailable at the same link.\n\n**Reported to him.** Taehyung told him he intervened. Jungkook did not hear the call or identify who answered.",
-    "filedBy": "iv_jungkook"
+    "filedBy": "iv_jungkook",
+    "sharedWith": [
+      "namjoon_work"
+    ]
   },
   "d_iv_kang": {
     "id": "d_iv_kang",
@@ -363,6 +444,9 @@
     "req": "iv:iv_kang",
     "kind": "Statement",
     "body": "**Documentary record.** The school issued a written response to the transfer request.\n\n**Statement.** Kang cannot identify anyone who met the family or give a meeting date. Whether someone met them remains an open question.",
-    "filedBy": "iv_kang"
+    "filedBy": "iv_kang",
+    "sharedWith": [
+      "namjoon_work"
+    ]
   }
 }

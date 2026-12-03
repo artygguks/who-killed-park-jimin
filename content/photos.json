@@ -840,7 +840,10 @@
     },
     "alt": "The stone courtyard at dawn, crossed by police tape. A yellow evidence marker. No person is visible.",
     "id": "p_sjw_court",
-    "pending": true
+    "pending": true,
+    "sharedWith": [
+      "namjoon_work"
+    ]
   },
   "p_sjw_shoes": {
     "device": "seokjin_work",
@@ -858,7 +861,10 @@
     },
     "alt": "A pair of dark sneakers placed side by side at the foot of the roof wall, laces tied. Evidence marker 3.",
     "id": "p_sjw_shoes",
-    "pending": true
+    "pending": true,
+    "sharedWith": [
+      "namjoon_work"
+    ]
   },
   "p_sjw_door": {
     "device": "seokjin_work",
@@ -872,7 +878,10 @@
     "place": "Hanseong Academy · Main Building, 6F",
     "alt": "The roof access door with a camera above it whose status light is off.",
     "id": "p_sjw_door",
-    "pending": true
+    "pending": true,
+    "sharedWith": [
+      "namjoon_work"
+    ]
   },
   "p_sjw_wall": {
     "device": "seokjin_work",
@@ -885,7 +894,10 @@
     "cap": "Scene 5 · east wall, looking north",
     "place": "Hanseong Academy · Main Building roof",
     "id": "p_sjw_wall",
-    "pending": true
+    "pending": true,
+    "sharedWith": [
+      "namjoon_work"
+    ]
   },
   "p_sj_wall": {
     "device": "seokjin",
@@ -1098,7 +1110,10 @@
     "cap": "left on his desk, under the badge",
     "place": "Station, 4F",
     "alt": "A handwritten letter from Seokjin to Namjoon, saying he is leaving and does not regret what he did.",
-    "id": "p_nj_letter"
+    "id": "p_nj_letter",
+    "sharedWith": [
+      "namjoon_work"
+    ]
   },
   "p_nj_badge": {
     "device": "namjoon",
@@ -1112,7 +1127,10 @@
     },
     "cap": "his desk",
     "place": "Station, 4F",
-    "id": "p_nj_badge"
+    "id": "p_nj_badge",
+    "sharedWith": [
+      "namjoon_work"
+    ]
   },
   "p_nj_plaque": {
     "device": "namjoon",
@@ -1142,7 +1160,10 @@
     "cap": "cam 04 · 22:52",
     "alt": "CCTV still, 22:52: a single figure entering the Main Building.",
     "id": "p_cctv1",
-    "pending": true
+    "pending": true,
+    "sharedWith": [
+      "namjoon_work"
+    ]
   },
   "p_cctv2": {
     "device": "evidence",
@@ -1161,7 +1182,10 @@
     "cap": "cam 04 · 22:57 (enhanced)",
     "alt": "CCTV still, 22:57: three figures entering, boxed and labelled with probable initials.",
     "id": "p_cctv2",
-    "pending": true
+    "pending": true,
+    "sharedWith": [
+      "namjoon_work"
+    ]
   },
   "p_cctv3": {
     "device": "evidence",
@@ -1175,7 +1199,10 @@
     "cap": "cam 04 · 23:15",
     "alt": "CCTV still, 23:15: three figures leaving.",
     "id": "p_cctv3",
-    "pending": true
+    "pending": true,
+    "sharedWith": [
+      "namjoon_work"
+    ]
   },
   "p_news_courtyard": {
     "device": "world",

@@ -738,7 +738,10 @@
         "x": "The facilities office. I’ll have them send you the request as it was filed."
       }
     ],
-    "id": "a_int_kang"
+    "id": "a_int_kang",
+    "sharedWith": [
+      "namjoon_work"
+    ]
   },
   "a_int_tae": {
     "device": "seokjin_work",
@@ -820,7 +823,10 @@
         "x": "You asked what I thought of him. I answered. I wasn't there on Tuesday."
       }
     ],
-    "id": "a_int_tae"
+    "id": "a_int_tae",
+    "sharedWith": [
+      "namjoon_work"
+    ]
   },
   "a_int_jk": {
     "device": "seokjin_work",
@@ -947,7 +953,10 @@
         "x": "You can tell me how it felt, Jungkook. I’ll write down what you actually said."
       }
     ],
-    "id": "a_int_jk"
+    "id": "a_int_jk",
+    "sharedWith": [
+      "namjoon_work"
+    ]
   },
   "a_int_yoongi": {
     "device": "seokjin_work",
@@ -1039,7 +1048,10 @@
         "x": "His secretary has the seating plan. She put me next to him. She’ll remember."
       }
     ],
-    "id": "a_int_yoongi"
+    "id": "a_int_yoongi",
+    "sharedWith": [
+      "namjoon_work"
+    ]
   },
   "a_int_hoseok": {
     "device": "seokjin_work",
@@ -1131,7 +1143,10 @@
         "x": "No. I left my ringer on. That's the stupid thing. I thought he'd wake me up with a call."
       }
     ],
-    "id": "a_int_hoseok"
+    "id": "a_int_hoseok",
+    "sharedWith": [
+      "namjoon_work"
+    ]
   },
   "a_sj_vm_s": {
     "device": "seokjin",
@@ -1496,7 +1511,10 @@
         "x": "I don't know why that's the part I can't stop thinking about."
       }
     ],
-    "id": "a_nj_247"
+    "id": "a_nj_247",
+    "sharedWith": [
+      "namjoon_work"
+    ]
   },
   "a_tae_conf": {
     "device": "evidence",
@@ -2087,7 +2105,10 @@
         "x": "Both in ink. There. Now I can go eat."
       }
     ],
-    "id": "a_printer"
+    "id": "a_printer",
+    "sharedWith": [
+      "namjoon_work"
+    ]
   },
   "a_int_jaehyun": {
     "id": "a_int_jaehyun",
@@ -2185,6 +2206,9 @@
         "who": "namjoon",
         "x": "All right. If you remember anything else, let us know."
       }
+    ],
+    "sharedWith": [
+      "namjoon_work"
     ]
   },
   "a_int_mingyu": {
@@ -2283,6 +2307,9 @@
         "who": "namjoon",
         "x": "Take your time. We can stop here."
       }
+    ],
+    "sharedWith": [
+      "namjoon_work"
     ]
   }
 }

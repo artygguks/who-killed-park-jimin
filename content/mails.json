@@ -200,7 +200,10 @@
       "d:d_autopsy"
     ],
     "body": "Preliminary summary attached. Full report to follow in 10–14 days.",
-    "id": "ml_sjw_lab"
+    "id": "ml_sjw_lab",
+    "sharedWith": [
+      "namjoon_work"
+    ]
   },
   "ml_sjw_kang": {
     "device": "seokjin_work",
@@ -249,7 +252,10 @@
     "subj": "Approved holding statement",
     "t": "2026-02-11T11:50",
     "body": "“Police are investigating the death of a 17-year-old student at a private school in Seoul. There is no further information at this time.”",
-    "id": "ml_sjw_press"
+    "id": "ml_sjw_press",
+    "sharedWith": [
+      "namjoon_work"
+    ]
   },
   "ml_sj_contractor": {
     "device": "seokjin",
@@ -331,7 +337,10 @@
     "subj": "Annual leave approved: 13–17 February 2025",
     "t": "2025-02-10T11:05",
     "body": "Det. Kim Namjoon,\n\nYour annual leave from **Thursday 13 February** to **Monday 17 February 2025** (family, Busan) has been approved.\n\nOpen files will be covered by Det. Park Insoo during your absence. Please countersign any closures on your return.\n\nPersonnel Office",
-    "id": "ml_nj_leave"
+    "id": "ml_nj_leave",
+    "sharedWith": [
+      "namjoon_work"
+    ]
   },
   "ml_nj_chief1": {
     "device": "namjoon",
@@ -343,7 +352,10 @@
     "subj": "2026-HS-0211 · deadline",
     "t": "2026-03-02T08:10",
     "body": "Namjoon,\n\nThe Mayor’s office calls me twice a day. I need the final report on my desk by **Friday 13 March**.\n\nKeep it tight. The family has been through enough.\n\nOh",
-    "id": "ml_nj_chief1"
+    "id": "ml_nj_chief1",
+    "sharedWith": [
+      "namjoon_work"
+    ]
   },
   "ml_nj_records": {
     "device": "namjoon",
@@ -355,7 +367,10 @@
     "t": "2026-03-14T00:02",
     "req": "ending:canon",
     "body": "The following document was deleted by **KIM NAMJOON** and will not be attached to the case record:\n\n- Final report — 2026-HS-0211 (confidential) · draft\n\nDeleted drafts can be restored by a records administrator for 30 days.",
-    "id": "ml_nj_records"
+    "id": "ml_nj_records",
+    "sharedWith": [
+      "namjoon_work"
+    ]
   },
   "ml_nj_chief2": {
     "device": "namjoon",
@@ -368,7 +383,10 @@
     "t": "2026-03-14T09:02",
     "req": "ending:canon",
     "body": "Received. Clean work, both of you.\n\nThe Mayor’s office has been informed. The case is closed as of today.\n\nTake a few days.\n\nOh",
-    "id": "ml_nj_chief2"
+    "id": "ml_nj_chief2",
+    "sharedWith": [
+      "namjoon_work"
+    ]
   },
   "ml_daily_j_library": {
     "id": "ml_daily_j_library",
@@ -511,7 +529,10 @@
     "to": "kim.namjoon@metro-police.example",
     "toName": "Kim Namjoon",
     "subj": "Training materials: report writing",
-    "body": "The updated report-writing reference materials have been added to the internal learning portal. Previous versions remain available in the archive.\n\nTraining Office"
+    "body": "The updated report-writing reference materials have been added to the internal learning portal. Previous versions remain available in the archive.\n\nTraining Office",
+    "sharedWith": [
+      "namjoon_work"
+    ]
   },
   "ml_daily_nj_newsletter": {
     "id": "ml_daily_nj_newsletter",
@@ -533,6 +554,60 @@
     "to": "kim.namjoon@metro-police.example",
     "toName": "Kim Namjoon",
     "subj": "Annual health screening",
-    "body": "Annual health screenings for staff run from 1 to 30 September. Please book a slot through the personnel portal.\n\nPersonnel Office"
+    "body": "Annual health screenings for staff run from 1 to 30 September. Please book a slot through the personnel portal.\n\nPersonnel Office",
+    "sharedWith": [
+      "namjoon_work"
+    ]
+  },
+  "ml_njw_assignment": {
+    "id": "ml_njw_assignment",
+    "device": "namjoon_work",
+    "to": "kim.namjoon@metro-police.example",
+    "toName": "Kim Namjoon",
+    "from": "oh.taesik@metro-police.example",
+    "fromName": "Chief Supt. Oh Taesik",
+    "fromChar": "chief",
+    "subj": "Hanseong · initial coordination",
+    "t": "2026-02-11T05:40",
+    "body": "Namjoon,\n\nCoordinate the witness list and scene documentation with Kim. Route family communications through the designated liaison. I will handle the press office.\n\nOh"
+  },
+  "ml_njw_archive": {
+    "id": "ml_njw_archive",
+    "device": "namjoon_work",
+    "to": "kim.namjoon@metro-police.example",
+    "toName": "Kim Namjoon",
+    "from": "records@metro-police.example",
+    "fromName": "Records System",
+    "fromChar": "lab",
+    "subj": "KSH-2025-0215 · request logged",
+    "t": "2026-02-20T09:25",
+    "body": "Your archive request has been logged. The requested records are for comparison with the current investigation. The original file remains retained under its existing reference.",
+    "req": "phase:5"
+  },
+  "ml_njw_working": {
+    "id": "ml_njw_working",
+    "device": "namjoon_work",
+    "to": "kim.namjoon@metro-police.example",
+    "toName": "Kim Namjoon",
+    "from": "records@metro-police.example",
+    "fromName": "Records System",
+    "fromChar": "lab",
+    "subj": "2026-HS-0211 · supplementary material",
+    "t": "2026-03-04T13:05",
+    "body": "The supplementary material is available in the working case folder. Please distinguish the original records from investigator annotations when exporting a report.",
+    "req": "fullext"
+  },
+  "ml_njw_alt": {
+    "id": "ml_njw_alt",
+    "device": "namjoon_work",
+    "to": "kim.namjoon@metro-police.example",
+    "toName": "Kim Namjoon",
+    "from": "oh.taesik@metro-police.example",
+    "fromName": "Chief Supt. Oh Taesik",
+    "fromChar": "chief",
+    "subj": "Case handover",
+    "t": "2026-03-14T12:15",
+    "body": "Namjoon,\n\nRetain the complete working file and correspondence. The matter will be handled through the assigned team. Do not discuss it outside the formal process.\n\nOh",
+    "req": "ending:alt"
   }
 }

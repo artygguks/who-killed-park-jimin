@@ -27,7 +27,7 @@
     ui.toast(pair[fr ? 1 : 0]);
   }
 
-  function devHas(devId, rec) { if (!rec.device) return true; return Array.isArray(rec.device) ? rec.device.indexOf(devId) >= 0 : rec.device === devId; }
+  function devHas(devId, rec) { if ((rec.sharedWith || []).includes(devId)) return true; if (!rec.device) return true; return Array.isArray(rec.device) ? rec.device.indexOf(devId) >= 0 : rec.device === devId; }
   function items(table, devId, extra) { return NS.list(table, function (r) { return devHas(devId, r) && NS.visible(r, devId) && (!extra || extra(r)); }); }
   NS.items = items;
   function byT(a, b) { return (a.t || a.start || '').localeCompare(b.t || b.start || ''); }
@@ -340,9 +340,10 @@
       return true;
     });
     /* a live conversation: what arrives during play is merged in, in case time */
-    if (c.live && devId === NS.mainDev() && NS.S) {
-      var owner = NS.dev(devId).owner, lv = [];
+    if (c.live && (devId === NS.mainDev() || (devId === 'namjoon_work' && c.live === 'namjoon')) && NS.S) {
+      var owner = NS.dev(NS.mainDev()).owner, lv = [];
       (NS.S.threads[c.live] || []).forEach(function (tm) {
+        if (devId !== NS.mainDev() && (tm.from === 'sys' || (!NS.preview.all && !NS.timeOk(tm.t, devId)))) return;
         var f = tm.from === 'me' ? owner : tm.from, tk = 't:' + tm.id, docs = tm.doc ? [].concat(tm.doc) : [];
         if (tm.img) lv.push({ id: tm.id + '_i', f: f, t: tm.t, img: tm.img, tkey: tk, live: true });
         if (tm.x || tm.aud || (!tm.img && !docs.length)) lv.push({ id: tm.id, f: f, t: tm.t, x: tm.x, aud: tm.aud, tkey: tk, live: true });
