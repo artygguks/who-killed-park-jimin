@@ -10,6 +10,16 @@ const ctx = { window: {}, Date, JSON, Set, Map, setTimeout: () => 0, clearTimeou
 for (const name of ['util', 'core', 'locale-data', 'edition-fr']) vm.runInNewContext(fs.readFileSync('src/'+name+'.js','utf8'),ctx);
 const N = ctx.window.NS, fr = ctx.window.NS_LOCALES.fr;
 N.BASE = publicStory; N.mergeStory(); N.S = N.freshState();
+// Exercise the real document renderer, not just the filing timestamp.
+ctx.document = {addEventListener() {}};
+ctx.window.addEventListener = () => {};
+N.ui = {actions:{}}; N.apps = {};
+N.h = {nav:()=>'', empty:x=>x, lp:()=>'', icbtn:()=>'', photoUrl:()=>''};
+vm.runInNewContext(fs.readFileSync('src/apps.js','utf8'),ctx);
+N.docLocked = id => {const d=N.rec('docs',id);return !!(d?.req&&!N.okReal(d.req));};
+const renderStatement = (id,dev,back='Case Files') => N.docView({v:'doc',id},{devId:dev},back);
+const readable = html => html.includes('class="docwrap"') && !html.includes('Document unavailable');
+
 function find(key) {
   const [table,id,sub]=key.split(':');
   return table === 'm' ? story.convs[id]?.msgs.find(m => m.id === sub) : story[table]?.[id];
@@ -27,7 +37,13 @@ for (const iv of Object.values(publicStory.interviews)) {
     for(const choice of choices) assert(fr[choice.label], 'Untranslated option '+choice.label);
   }
   // An early completed statement can be read on the minute at which its flag is filed.
-  N.setClock('2026-02-13T23:10'); N.flag('iv:'+iv.id);
+  N.setClock('2026-02-13T23:10');
+  for(const dev of Object.keys(publicStory.devices))assert(!readable(renderStatement(iv.doc,dev)),iv.id+' visible before filing on '+dev);
+  N.flag('iv:'+iv.id);
+  for(const dev of Object.keys(publicStory.devices))assert(readable(renderStatement(iv.doc,dev)),iv.id+' unavailable on '+dev);
+  N.setClock('2026-02-11T14:14');
+  assert(readable(renderStatement(iv.doc,N.mainDev())),iv.id+' disappeared after case-clock rollback');
+  assert(!readable(renderStatement(iv.doc,'jimin','Files')),iv.id+' leaked into private Files');
   assert.equal(N.rec('docs',iv.doc).t,'2026-02-13T23:10');
   N.setClock('2026-03-14T00:02');
   assert.equal(N.list('docs').find(d=>d.id===iv.doc).t,'2026-02-13T23:10');
