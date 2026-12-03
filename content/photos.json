@@ -11,7 +11,8 @@
       "Jeju 2023"
     ],
     "id": "p_wall_jeju",
-    "pending": true
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Hyeopjae.jpg/330px-Hyeopjae.jpg",
+    "alt": "A view of the turquoise sea and dark rocks at Hyeopjae."
   },
   "p_jeju_sunset": {
     "device": "jimin",
@@ -28,7 +29,8 @@
       "Jeju 2023"
     ],
     "id": "p_jeju_sunset",
-    "pending": true
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Jeju_Island_sunset1.jpg/500px-Jeju_Island_sunset1.jpg",
+    "alt": "A red and orange sunset above low buildings on Jeju."
   },
   "p_jeju_group": {
     "device": "jimin",
@@ -233,7 +235,8 @@
     "cap": "nye",
     "place": "Seoul, Namsan",
     "id": "p_city_night",
-    "pending": true
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Seoul_city_skyline_at_night_from_Namsan_Mountain_(49174548523).jpg/330px-Seoul_city_skyline_at_night_from_Namsan_Mountain_(49174548523).jpg",
+    "alt": "City lights seen through trees on Namsan at night."
   },
   "p_snow": {
     "device": "jimin",
@@ -331,7 +334,8 @@
     "cap": "late ramen",
     "place": "Hanseong Academy · Hall A",
     "id": "p_ramen",
-    "pending": true
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Cup_Ramyeon_inside.jpg/500px-Cup_Ramyeon_inside.jpg",
+    "alt": "A close-up of instant noodles in an open cup."
   },
   "p_coffee": {
     "device": "jimin",
@@ -1061,7 +1065,8 @@
     "cap": "Busan, with Mom",
     "place": "Busan, Haeundae",
     "id": "p_nj_wall",
-    "pending": true
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Korea-Busan-Haeundae-Beach-02.jpg/330px-Korea-Busan-Haeundae-Beach-02.jpg",
+    "alt": "A wide view of the sand and sea at Haeundae."
   },
   "p_nj_coffee": {
     "device": "namjoon",
@@ -1074,7 +1079,8 @@
     "cap": "",
     "place": "Station, 4F",
     "id": "p_nj_coffee",
-    "pending": true
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Coffee_while_working.jpg/500px-Coffee_while_working.jpg",
+    "alt": "A mug of coffee beside a lit desk lamp and computer."
   },
   "p_nj_bench": {
     "device": "namjoon",
@@ -1278,7 +1284,10 @@
     "id": "p_real_ricecakes"
   },
   "p_real_lunch": {
-    "device": "world",
+    "device": [
+      "world",
+      "jimin"
+    ],
     "t": "2026-02-04T00:00",
     "src": "media/lunch.webp",
     "alt": "Rice, seaweed soup and small side dishes in a divided metal lunch tray.",
@@ -1341,7 +1350,10 @@
     "id": "p_real_basket"
   },
   "p_real_film": {
-    "device": "world",
+    "device": [
+      "world",
+      "taehyung"
+    ],
     "t": "2025-01-02T00:00",
     "src": "media/film.webp",
     "alt": "A strip of brown film extending from a yellow 35 mm canister.",
@@ -1362,7 +1374,10 @@
     "id": "p_real_river"
   },
   "p_real_stream": {
-    "device": "world",
+    "device": [
+      "world",
+      "taehyung"
+    ],
     "t": "2025-10-18T00:00",
     "src": "media/stream.webp",
     "alt": "A path beside Cheonggyecheon with trees between the water and the towers.",
