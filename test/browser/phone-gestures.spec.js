@@ -39,7 +39,8 @@ async function drag(page, cdp, selector, dy, hold = 0) {
     await page.mouse.up();
   }
   // Give native input dispatch and the phone's CSS transition time to finish.
-  await page.waitForTimeout(450);
+  // CDP input and compositor transitions use the real browser clock.
+  await new Promise(resolve => setTimeout(resolve, 550));
 }
 
 async function run(browser) {
@@ -58,6 +59,7 @@ async function run(browser) {
   const shown = selector => locate(selector).waitFor({ state: 'visible', timeout: 8000 });
   const app = name => `.app-ic[data-app="${name}"]`;
   const closeControlCentre = async () => {
+    await new Promise(resolve => setTimeout(resolve, 350));
     await locate('.ccenter .bgblur').tap({ position: { x: 12, y: 650 } });
     await wait(() => !document.querySelector('.ccenter.on'));
     await page.waitForTimeout(450);
@@ -77,7 +79,13 @@ async function run(browser) {
 
     await drag(page, cdp, '.homezone .homebar', -180);
     await wait(() => NS.D().unlocked);
-    await locate(app('safari')).tap();
+    const safari = locate(app('safari'));
+    await wait(() => {
+      const icon = document.querySelector('.app-ic[data-app="safari"]');
+      const box = icon.getBoundingClientRect();
+      return icon.contains(document.elementFromPoint(box.x + box.width/2, box.y + box.height/2));
+    });
+    await safari.tap();await wait(() => NS.D().app === 'safari');
 
     await tap('.tzR');
     await shown('.ccenter.on');
@@ -106,6 +114,7 @@ async function run(browser) {
     await locate('.switcher [data-d=jimin]').tap();
     await page.clock.runFor(800);
     await wait(() => NS.S.active === 'jimin');
+    await wait(() => getComputedStyle(document.querySelector('.lock')).transform === 'none');
     const notifications = locate('.lock .lnotifs');
     const scrollTop = await notifications.evaluate(list => list.scrollHeight > list.clientHeight ? list.scrollTop : 0);
     assert.ok(scrollTop > 0, 'earlier lock screen notifications have a scrollable extent');

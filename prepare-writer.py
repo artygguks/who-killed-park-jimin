@@ -12,6 +12,8 @@ import tempfile
 
 root = Path(__file__).resolve().parent
 s = (root / "studio.html").read_text(encoding="utf-8")
+s = re.sub(r'<script id="private-reader-export">.*?</script>\s*', '', s, flags=re.S)
+studio_source = s
 js = (root / "writer-inline.js").read_text(encoding="utf-8")
 
 def replace(old, new):
@@ -49,6 +51,7 @@ assert release.count(external) == 1
 release = release.replace(external, '<script>' + (root / 'player-experience.js').read_text().replace('</script', '<\\/script') + '</script>')
 projection = (root / 'src/reader-release.js').read_text()
 portable = '<script id="private-reader-export">' + projection + '\nwindow.NS.author.readerTemplate=' + json.dumps(release, ensure_ascii=False).replace('<','\\u003c') + ';</script>'
+(root / 'studio.html').write_text(studio_source.replace('</body>', portable + '\n</body>'), encoding='utf-8')
 assert "NS_LOCAL_STUDIO = true" in js
 gh = (root / "writer-github.js").read_text(encoding="utf-8")
 replace("</body>", portable + '\n<script id="writer-inline">' + js + '</script>\n<script id="writer-github">' + gh + '</script>\n</body>')

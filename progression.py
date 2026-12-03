@@ -38,7 +38,7 @@ for table,records in story.items():
     for rid,value in records.items():
         raw=json.dumps(value,ensure_ascii=False,separators=(',',':')).encode()
         rows.append({'k':table+'/'+rid,'x':base64.b64encode(bytes(v^key[i%len(key)] for i,v in enumerate(raw))).decode()})
-print('Discovery audit: all 12 leads, 5 follow-ups, 33 board entries, 26 timeline entries, 9 people files.')
+print('Discovery audit:', ', '.join(f'{len(story[t])} {name}' for t, name in [('requests','leads'), ('interviews','follow-ups'), ('board','board entries'), ('timeline','timeline entries'), ('poi','people files')]))
 # French strings for the revised, non-spoiling dialogue and controls.
 translations={
  'The interview recordings are on your work phone. Review them before we decide which leads to follow.':'Les enregistrements des auditions sont sur ton téléphone pro. Écoute-les avant qu’on décide quelles pistes suivre.',

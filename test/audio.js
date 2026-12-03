@@ -6,6 +6,11 @@ const root=path.join(__dirname,'..');
 const story=require('./story.plain.json');
 const src=['locale-data','edition-fr'].map(name=>fs.readFileSync(path.join(root,'src',name+'.js'),'utf8')).join('\n');
 const {fr}=vm.runInNewContext(src+';window.NS_LOCALES',{window:{}});
+const milliseconds = timestamp => {
+  const match = /^(\d{2}):(\d{2}):(\d{2}),(\d{3})$/.exec(timestamp);
+  assert(match,'Invalid SRT timestamp '+timestamp);
+  return ((Number(match[1])*60+Number(match[2]))*60+Number(match[3]))*1000+Number(match[4]);
+};
 const original=require('./interview-scripts.sha256.json');
 const ko=require('../recording-scripts/ko.json');
 const phrase=(line,lang)=>lang==='en'?line.x:line.x==='The true one.'?'La vraie.':fr[line.x]||line.x;
@@ -27,6 +32,9 @@ for(const [id,rec] of Object.entries(story.audio)){
     const cues=fs.readFileSync(file,'utf8').trim().split(/\n\n+/);
     assert.equal(cues.length,rec.lines.length,id+' '+lang+' subtitle count');
     cues.forEach((cue,i)=>{
+      const [start,end] = cue.split('\n')[1].split(' --> ').map(milliseconds);
+      assert.equal(start,Math.round(rec.lines[i].s*1000),id+' '+lang+' cue start '+i);
+      assert.equal(end,i+1<rec.lines.length ? Math.round(rec.lines[i+1].s*1000)-200 : Math.round(rec.dur*1000),id+' '+lang+' cue end '+i);
       const text=lang==='ko'?ko[id][i]:phrase(rec.lines[i],lang);
       assert.ok(cue.endsWith(text),id+' '+lang+' cue '+(i+1)+' text');
     });
