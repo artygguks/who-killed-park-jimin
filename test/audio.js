@@ -4,7 +4,7 @@
 const fs=require('node:fs'),path=require('node:path'),vm=require('node:vm'),crypto=require('node:crypto'),assert=require('node:assert/strict');
 const root=path.join(__dirname,'..');
 const story=require('./story.plain.json');
-const src=fs.readFileSync(path.join(root,'src/locale-data.js'),'utf8');
+const src=['locale-data','edition-fr'].map(name=>fs.readFileSync(path.join(root,'src',name+'.js'),'utf8')).join('\n');
 const {fr}=vm.runInNewContext(src+';window.NS_LOCALES',{window:{}});
 const original=require('./interview-scripts.sha256.json');
 const ko=require('../recording-scripts/ko.json');

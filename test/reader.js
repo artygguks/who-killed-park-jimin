@@ -9,7 +9,7 @@ const ctx = {console,document,Date,Intl,JSON,Math,setTimeout:()=>0,clearTimeout:
   MutationObserver:class {observe() {}},atob:s=>Buffer.from(s,'base64').toString('binary')};
 ctx.window = ctx;
 vm.createContext(ctx);
-for (const file of ['util','core','locale-data','reader']) {
+for (const file of ['util','core','locale-data','edition-fr','reader']) {
   vm.runInContext(fs.readFileSync(path.join(root,'src',file+'.js'),'utf8'),ctx,{filename:file+'.js'});
 }
 const NS = ctx.NS, story = JSON.parse(fs.readFileSync(path.join(root,'test/story.plain.json')));

@@ -132,41 +132,37 @@
           "rounds": [
             [
               {
-                "label": "You don't have to protect him here.",
+                "label": "I'm not asking you to stop loving him. I'm asking what it was like to be his friend.",
                 "resolve": false,
                 "lines": [
-                  {
-                    "w": "me",
-                    "x": "I'm not asking you to stop loving him. I'm asking what it was like to be his friend."
-                  },
                   {
                     "w": "hoseok",
                     "x": "...You make it sound like I was scared of him. I wasn't."
                   }
-                ]
+                ],
+                "effect": {
+                  "trust": 2,
+                  "strain": -1
+                }
               },
               {
-                "label": "Then explain why you apologised.",
+                "label": "You said something reasonable. You ended up apologising. Why?",
                 "resolve": false,
                 "lines": [
-                  {
-                    "w": "me",
-                    "x": "You said something reasonable. You ended up apologising. Why?"
-                  },
                   {
                     "w": "hoseok",
                     "x": "Because I didn't want to fight! Jesus. Friends fight all the time."
                   }
-                ]
+                ],
+                "effect": {
+                  "trust": 0,
+                  "strain": 1
+                }
               },
               {
-                "label": "Stop making excuses for him.",
+                "label": "Hoseok. He is dead. You can stop covering for him.",
                 "resolve": false,
                 "lines": [
-                  {
-                    "w": "me",
-                    "x": "Hoseok. He is dead. You can stop covering for him."
-                  },
                   {
                     "w": "hoseok",
                     "x": "Don't fucking say it like that."
@@ -175,18 +171,33 @@
                     "w": "sys",
                     "x": "He pulls his chair back from the table."
                   }
-                ]
+                ],
+                "effect": {
+                  "trust": -1,
+                  "strain": 3
+                }
+              },
+              {
+                "silent": true,
+                "label": "Wait for the witness to speak.",
+                "lines": [
+                  {
+                    "w": "hoseok",
+                    "x": "I kept the good texts. Is that weird?",
+                    "beat": "hesitate"
+                  }
+                ],
+                "effect": {
+                  "trust": 1,
+                  "strain": -1
+                }
               }
             ],
             [
               {
-                "label": "I'm sorry. Take a moment, then tell me what happened.",
+                "label": "I know this is difficult. Start with what happened after lunch. We can take our time.",
                 "resolve": true,
                 "lines": [
-                  {
-                    "w": "me",
-                    "x": "I know this is difficult. Start with what happened after lunch. We can take our time."
-                  },
                   {
                     "w": "hoseok",
                     "x": "...He'd always wait until we were alone."
@@ -194,27 +205,21 @@
                 ]
               },
               {
-                "label": "What happened when you disagreed with him?",
+                "label": "Forget what the others thought. What happened between you two afterward?",
                 "resolve": true,
                 "lines": [
-                  {
-                    "w": "me",
-                    "x": "Forget what the others thought. What happened between you two afterward?"
-                  },
                   {
                     "w": "hoseok",
                     "x": "He'd get over it quicker if I said sorry first."
                   }
-                ]
+                ],
+                "maxStrain": 1,
+                "breakOnRefusal": false
               },
               {
-                "label": "You're still lying to me.",
+                "label": "I'm getting tired of hearing the same excuse.",
                 "resolve": false,
                 "lines": [
-                  {
-                    "w": "me",
-                    "x": "I'm getting tired of hearing the same excuse."
-                  },
                   {
                     "w": "hoseok",
                     "x": "Then stop asking me! I don't know what you want from me!"
@@ -223,7 +228,11 @@
                     "w": "sys",
                     "x": "He falls silent. A different approach may help."
                   }
-                ]
+                ],
+                "effect": {
+                  "trust": -1,
+                  "strain": 1
+                }
               }
             ]
           ],
@@ -239,7 +248,8 @@
               "x": "What does that have to do with me? You're asking about us, aren't you?"
             }
           ]
-        }
+        },
+        "revisit": "Can we go back to that lunch?"
       }
     ],
     "outro": [
@@ -248,7 +258,36 @@
         "x": "If you find out what happened, will you tell me? Before it's on the news?"
       }
     ],
-    "id": "iv_hoseok"
+    "id": "iv_hoseok",
+    "resumeLabel": "Could we start with what you remember about him?",
+    "pauseNote": "Hoseok steps outside with the adult who accompanied him.",
+    "resume": [
+      {
+        "w": "hoseok",
+        "x": "Yeah. I want to finish what I was saying."
+      }
+    ],
+    "addenda": [
+      {
+        "id": "warmup",
+        "req": "heard:a_int_hoseok",
+        "sources": [
+          [
+            "m:c_sms_warmup:n1"
+          ],
+          [
+            "cal:ev_life_hoseok"
+          ]
+        ],
+        "q": "You let Yuna lead warm-up. Who was counting when you left rehearsal that night?",
+        "lines": [
+          {
+            "w": "hoseok",
+            "x": "Yuna. I always say they needed me there. They’d already done the ending three times. I was the one who wanted to be somewhere."
+          }
+        ]
+      }
+    ]
   },
   "iv_jaehyun": {
     "order": 2,
@@ -370,27 +409,23 @@
           "rounds": [
             [
               {
-                "label": "Walk me through what you did.",
+                "label": "From the moment you saw it in the chat. Take me through it.",
                 "resolve": false,
                 "lines": [
-                  {
-                    "w": "me",
-                    "x": "From the moment you saw it in the chat. Take me through it."
-                  },
                   {
                     "w": "jaehyun",
                     "x": "I saved it. So what? Everyone saves stuff."
                   }
-                ]
+                ],
+                "effect": {
+                  "trust": 0,
+                  "strain": 0
+                }
               },
               {
-                "label": "Your story doesn't fit the messages.",
+                "label": "You can tell me what happened or we can spend the rest of the afternoon going through this chat.",
                 "resolve": false,
                 "lines": [
-                  {
-                    "w": "me",
-                    "x": "You can tell me what happened or we can spend the rest of the afternoon going through this chat."
-                  },
                   {
                     "w": "jaehyun",
                     "x": "Dad, seriously? Are you just gonna sit there?"
@@ -399,32 +434,47 @@
                     "w": "sys",
                     "x": "His father gestures for him to answer."
                   }
-                ]
+                ],
+                "effect": {
+                  "trust": 1,
+                  "strain": 0
+                }
               },
               {
-                "label": "Enough. Stop wasting my time.",
+                "label": "I asked you a simple question. Stop playing dumb.",
                 "resolve": false,
                 "lines": [
-                  {
-                    "w": "me",
-                    "x": "I asked you a simple question. Stop playing dumb."
-                  },
                   {
                     "w": "jaehyun",
                     "x": "I'm answering you! You just don't like the answer."
                   }
-                ]
+                ],
+                "effect": {
+                  "trust": -2,
+                  "strain": 2
+                }
+              },
+              {
+                "silent": true,
+                "label": "Wait for the witness to speak.",
+                "lines": [
+                  {
+                    "w": "jaehyun",
+                    "x": "Is that thing still running?",
+                    "beat": "hesitate"
+                  }
+                ],
+                "effect": {
+                  "trust": 0,
+                  "strain": -1
+                }
               }
             ],
             [
               {
-                "label": "Saving it and publishing it are different. Which did you do?",
+                "label": "I'm asking about your actions, not everybody else's. Did you publish it?",
                 "resolve": true,
                 "lines": [
-                  {
-                    "w": "me",
-                    "x": "I'm asking about your actions, not everybody else's. Did you publish it?"
-                  },
                   {
                     "w": "jaehyun",
                     "x": "...Fuck."
@@ -432,27 +482,21 @@
                 ]
               },
               {
-                "label": "You told them you were taking it down. Explain that.",
+                "label": "You knew when it went up, when it came down, and who wanted it removed. How?",
                 "resolve": true,
                 "lines": [
-                  {
-                    "w": "me",
-                    "x": "You knew when it went up, when it came down, and who wanted it removed. How?"
-                  },
                   {
                     "w": "jaehyun",
                     "x": "All right, all right. It was me."
                   }
-                ]
+                ],
+                "maxStrain": 1,
+                "breakOnRefusal": false
               },
               {
-                "label": "Maybe your father should answer for you.",
+                "label": "You've looked at him every time I've asked you something difficult.",
                 "resolve": false,
                 "lines": [
-                  {
-                    "w": "me",
-                    "x": "You've looked at him every time I've asked you something difficult."
-                  },
                   {
                     "w": "jaehyun",
                     "x": "Leave my dad out of this. Jesus Christ."
@@ -461,7 +505,11 @@
                     "w": "sys",
                     "x": "Jaehyun folds his arms and stops answering."
                   }
-                ]
+                ],
+                "effect": {
+                  "trust": -1,
+                  "strain": 1
+                }
               }
             ]
           ],
@@ -477,7 +525,8 @@
               "x": "That's not a login screen. That's not even my account. What exactly are you showing me?"
             }
           ]
-        }
+        },
+        "revisit": "Let’s go back to who published the photo."
       },
       {
         "type": "press",
@@ -540,57 +589,68 @@
           "rounds": [
             [
               {
-                "label": "I want to understand how you two worked.",
+                "label": "Who decided what was funny enough to post?",
                 "resolve": false,
                 "lines": [
-                  {
-                    "w": "me",
-                    "x": "Who decided what was funny enough to post?"
-                  },
                   {
                     "w": "jaehyun",
                     "x": "Nobody decided. It was a group chat, not a fucking business."
                   }
-                ]
+                ],
+                "effect": {
+                  "trust": 0,
+                  "strain": 0
+                }
               },
               {
-                "label": "Read the words again.",
+                "label": "Look at the wording. Then look at what appeared online.",
                 "resolve": false,
                 "lines": [
-                  {
-                    "w": "me",
-                    "x": "Look at the wording. Then look at what appeared online."
-                  },
                   {
                     "w": "jaehyun",
                     "x": "We had the same sense of humour. That's literally it."
                   }
-                ]
+                ],
+                "effect": {
+                  "trust": 1,
+                  "strain": 0
+                }
               },
               {
-                "label": "Don't pretend you wrote it.",
+                "label": "You've already changed your story once. Don't make me ask a third time.",
                 "resolve": false,
                 "lines": [
-                  {
-                    "w": "me",
-                    "x": "You've already changed your story once. Don't make me ask a third time."
-                  },
                   {
                     "w": "jaehyun",
                     "x": "Oh my God. He's not even here to defend himself."
                   }
-                ]
+                ],
+                "effect": {
+                  "trust": -2,
+                  "strain": 2
+                }
+              },
+              {
+                "silent": true,
+                "label": "Wait for the witness to speak.",
+                "lines": [
+                  {
+                    "w": "jaehyun",
+                    "x": "Is that thing still running?",
+                    "beat": "hesitate"
+                  }
+                ],
+                "effect": {
+                  "trust": 0,
+                  "strain": -1
+                }
               }
             ],
             [
               {
-                "label": "I'm asking who wrote it, not who deserves blame.",
+                "label": "Just the words. Who wrote them first?",
                 "resolve": true,
                 "lines": [
-                  {
-                    "w": "me",
-                    "x": "Just the words. Who wrote them first?"
-                  },
                   {
                     "w": "jaehyun",
                     "x": "...Jimin."
@@ -598,32 +658,30 @@
                 ]
               },
               {
-                "label": "It matches word for word. Did you copy it?",
+                "label": "There's no need to guess. Did you copy his message?",
                 "resolve": true,
                 "lines": [
-                  {
-                    "w": "me",
-                    "x": "There's no need to guess. Did you copy his message?"
-                  },
                   {
                     "w": "jaehyun",
                     "x": "Yeah. I did."
                   }
-                ]
+                ],
+                "maxStrain": 1,
+                "breakOnRefusal": false
               },
               {
-                "label": "So everything was Jimin's fault?",
+                "label": "That's what you're trying to tell me?",
                 "resolve": false,
                 "lines": [
-                  {
-                    "w": "me",
-                    "x": "That's what you're trying to tell me?"
-                  },
                   {
                     "w": "jaehyun",
                     "x": "No! Fuck, that's not what I said."
                   }
-                ]
+                ],
+                "effect": {
+                  "trust": -1,
+                  "strain": 1
+                }
               }
             ]
           ],
@@ -639,7 +697,8 @@
               "x": "You're asking who wrote the caption. Where's the caption in that?"
             }
           ]
-        }
+        },
+        "revisit": "I want to separate the caption from the photograph."
       }
     ],
     "outro": [
@@ -648,7 +707,36 @@
         "x": "Are we done? My dad has a meeting."
       }
     ],
-    "id": "iv_jaehyun"
+    "id": "iv_jaehyun",
+    "resumeLabel": "Is it all right to continue with your father here?",
+    "pauseNote": "The recorder stops while Jaehyun speaks privately with his father.",
+    "resume": [
+      {
+        "w": "jaehyun",
+        "x": "Ask me. He didn’t post anything."
+      }
+    ],
+    "addenda": [
+      {
+        "id": "byline",
+        "req": "heard:a_int_jaehyun",
+        "sources": [
+          [
+            "m:c_w_jh_sol:print1"
+          ],
+          [
+            "notes:n_life_jaehyun"
+          ]
+        ],
+        "q": "Why sign the yearbook pictures and leave your name off that account?",
+        "lines": [
+          {
+            "w": "jaehyun",
+            "x": "Because with the yearbook I wanted my mum to show people. God. That sounds worse out loud."
+          }
+        ]
+      }
+    ]
   },
   "iv_yoongi": {
     "order": 3,
@@ -782,71 +870,85 @@
           "rounds": [
             [
               {
-                "label": "I'm asking about the girl, not your business.",
+                "label": "Was she able to leave on her own?",
                 "resolve": false,
                 "lines": [
-                  {
-                    "w": "me",
-                    "x": "Was she able to leave on her own?"
-                  },
                   {
                     "w": "yoongi",
                     "x": "...I don't remember exactly."
                   }
-                ]
+                ],
+                "effect": {
+                  "trust": 0,
+                  "strain": 0
+                }
               },
               {
-                "label": "Why would someone ask for an ambulance?",
+                "label": "If everything was fine, why were people asking for medical help?",
                 "resolve": false,
                 "lines": [
-                  {
-                    "w": "me",
-                    "x": "If everything was fine, why were people asking for medical help?"
-                  },
                   {
                     "w": "yoongi",
                     "x": "Taehyung panics. He always did."
                   }
-                ]
+                ],
+                "effect": {
+                  "trust": 1,
+                  "strain": -1
+                }
               },
               {
-                "label": "Bullshit, Yoongi.",
+                "label": "You knew something was wrong. Don't insult my intelligence.",
                 "resolve": false,
                 "lines": [
-                  {
-                    "w": "me",
-                    "x": "You knew something was wrong. Don't insult my intelligence."
-                  },
                   {
                     "w": "yoongi",
                     "x": "Then write whatever the fuck you want. Why am I here?"
                   }
-                ]
+                ],
+                "effect": {
+                  "trust": 0,
+                  "strain": 1
+                }
+              },
+              {
+                "silent": true,
+                "label": "Wait for the witness to speak.",
+                "lines": [
+                  {
+                    "w": "yoongi",
+                    "x": "You can leave that running all afternoon. Whose name is going beside this?",
+                    "beat": "hesitate"
+                  }
+                ],
+                "effect": {
+                  "trust": 0,
+                  "strain": -1
+                }
               }
             ],
             [
               {
-                "label": "Tell me what you personally saw.",
+                "label": "No assumptions. What was she doing when you saw her?",
                 "resolve": true,
                 "lines": [
-                  {
-                    "w": "me",
-                    "x": "No assumptions. What was she doing when you saw her?"
-                  },
                   {
                     "w": "yoongi",
                     "x": "She couldn't keep her eyes open. Okay?"
                   }
+                ],
+                "minTrust": 1,
+                "refusal": [
+                  {
+                    "w": "yoongi",
+                    "x": "Saw her where? I was in the kitchen for half of it. Ask me about a minute I was actually in the room."
+                  }
                 ]
               },
               {
-                "label": "Who made the decision to send her home?",
+                "label": "Someone made that decision. I need to know who.",
                 "resolve": true,
                 "lines": [
-                  {
-                    "w": "me",
-                    "x": "Someone made that decision. I need to know who."
-                  },
                   {
                     "w": "yoongi",
                     "x": "...Jimin. But I was there too."
@@ -854,13 +956,9 @@
                 ]
               },
               {
-                "label": "You're protecting your own ass.",
+                "label": "That's all this is, isn't it?",
                 "resolve": false,
                 "lines": [
-                  {
-                    "w": "me",
-                    "x": "That's all this is, isn't it?"
-                  },
                   {
                     "w": "yoongi",
                     "x": "You done psychoanalysing me?"
@@ -881,7 +979,8 @@
               "x": "Different night. Different thing. Come on, detective."
             }
           ]
-        }
+        },
+        "revisit": "I have another question about the girl in July."
       }
     ],
     "outro": [
@@ -890,7 +989,36 @@
         "x": "Write down that I came in on my own. Not that it'll matter."
       }
     ],
-    "id": "iv_yoongi"
+    "id": "iv_yoongi",
+    "resumeLabel": "Do you want to put anything else on the record?",
+    "pauseNote": "Yoongi takes his jacket to the corridor. The recorder is off.",
+    "resume": [
+      {
+        "w": "yoongi",
+        "x": "Only if you write down who actually saw what."
+      }
+    ],
+    "addenda": [
+      {
+        "id": "volume",
+        "req": "heard:a_int_yoongi",
+        "sources": [
+          [
+            "m:c_ty:amp2"
+          ],
+          [
+            "m:c_hy:speaker4"
+          ]
+        ],
+        "q": "Two people still came to you over broken speakers. Did they come to see you, too?",
+        "lines": [
+          {
+            "w": "yoongi",
+            "x": "Hoseok used to stay till the end of the record. Tae put the sleeve back in the wrong order. Funny what you miss."
+          }
+        ]
+      }
+    ]
   },
   "iv_taehyung": {
     "order": 4,
@@ -1012,57 +1140,68 @@
           "rounds": [
             [
               {
-                "label": "I'm trying to establish your whereabouts, not his.",
+                "label": "I don't need details about your relationship. Just the time and what you were doing.",
                 "resolve": false,
                 "lines": [
-                  {
-                    "w": "me",
-                    "x": "I don't need details about your relationship. Just the time and what you were doing."
-                  },
                   {
                     "w": "taehyung",
                     "x": "Then why are we talking about him?"
                   }
-                ]
+                ],
+                "effect": {
+                  "trust": 2,
+                  "strain": -1
+                }
               },
               {
-                "label": "You left out a witness who could help you.",
+                "label": "You could have told us this from the start. Why didn't you?",
                 "resolve": false,
                 "lines": [
-                  {
-                    "w": "me",
-                    "x": "You could have told us this from the start. Why didn't you?"
-                  },
                   {
                     "w": "taehyung",
                     "x": "Because you would've dragged him into it. Which is exactly what you're doing."
                   }
-                ]
+                ],
+                "effect": {
+                  "trust": 0,
+                  "strain": 0
+                }
               },
               {
-                "label": "I'm not playing games with you.",
+                "label": "I'm losing patience, Taehyung. Answer the fucking question.",
                 "resolve": false,
                 "lines": [
-                  {
-                    "w": "me",
-                    "x": "I'm losing patience, Taehyung. Answer the fucking question."
-                  },
                   {
                     "w": "taehyung",
                     "x": "You want me to say I killed him or something? Because I didn't."
                   }
-                ]
+                ],
+                "effect": {
+                  "trust": -2,
+                  "strain": 3
+                }
+              },
+              {
+                "silent": true,
+                "label": "Wait for the witness to speak.",
+                "lines": [
+                  {
+                    "w": "taehyung",
+                    "x": "I’d like to know which part you’re putting in his school file.",
+                    "beat": "hesitate"
+                  }
+                ],
+                "effect": {
+                  "trust": 0,
+                  "strain": -1
+                }
               }
             ],
             [
               {
-                "label": "We can verify the times without asking him about anything personal.",
+                "label": "Help me establish the facts. I'll keep the questions relevant.",
                 "resolve": true,
                 "lines": [
-                  {
-                    "w": "me",
-                    "x": "Help me establish the facts. I'll keep the questions relevant."
-                  },
                   {
                     "w": "taehyung",
                     "x": "...Fine. But don't make him explain why we were talking."
@@ -1070,27 +1209,21 @@
                 ]
               },
               {
-                "label": "What were you doing when those messages were sent?",
+                "label": "Nine to ten. Start there. What were you doing?",
                 "resolve": true,
                 "lines": [
-                  {
-                    "w": "me",
-                    "x": "Nine to ten. Start there. What were you doing?"
-                  },
                   {
                     "w": "taehyung",
                     "x": "At my desk. Helping him with his homework."
                   }
-                ]
+                ],
+                "maxStrain": 1,
+                "breakOnRefusal": false
               },
               {
-                "label": "If you won't answer, I'll go ask him myself.",
+                "label": "Maybe he'll be more willing to talk.",
                 "resolve": false,
                 "lines": [
-                  {
-                    "w": "me",
-                    "x": "Maybe he'll be more willing to talk."
-                  },
                   {
                     "w": "taehyung",
                     "x": "For fuck's sake, leave him alone."
@@ -1099,7 +1232,11 @@
                     "w": "sys",
                     "x": "Taehyung turns away. The question remains unanswered."
                   }
-                ]
+                ],
+                "effect": {
+                  "trust": -1,
+                  "strain": 1
+                }
               }
             ]
           ],
@@ -1115,7 +1252,8 @@
               "x": "That has nothing to do with where I was on Tuesday."
             }
           ]
-        }
+        },
+        "revisit": "Can we go over the times on Tuesday?"
       }
     ],
     "outro": [
@@ -1124,7 +1262,36 @@
         "x": "Leave Jungkook out of whatever you write."
       }
     ],
-    "id": "iv_taehyung"
+    "id": "iv_taehyung",
+    "resumeLabel": "Can we continue with the times?",
+    "pauseNote": "Taehyung steps outside. The accompanying adult stays with him.",
+    "resume": [
+      {
+        "w": "taehyung",
+        "x": "The times. Fine."
+      }
+    ],
+    "addenda": [
+      {
+        "id": "credits",
+        "req": "heard:a_int_tae",
+        "sources": [
+          [
+            "m:c_i_borrow:credits5"
+          ],
+          [
+            "notes:n_life_taehyung"
+          ]
+        ],
+        "q": "If Jungkook wants the photograph, who decides which copy goes to his mother?",
+        "lines": [
+          {
+            "w": "taehyung",
+            "x": "He does. I gave him both. I nearly picked one for him and he said, “Do you want my mum’s number too?” Fair enough."
+          }
+        ]
+      }
+    ]
   },
   "iv_mingyu": {
     "order": 5,
@@ -1253,57 +1420,68 @@
           "rounds": [
             [
               {
-                "label": "Take your time. Think about that evening.",
+                "label": "You said you were watching a movie. Do you remember leaving the house?",
                 "resolve": false,
                 "lines": [
-                  {
-                    "w": "me",
-                    "x": "You said you were watching a movie. Do you remember leaving the house?"
-                  },
                   {
                     "w": "mingyu",
                     "x": "I don't... I don't know. It's been a year."
                   }
-                ]
+                ],
+                "effect": {
+                  "trust": 1,
+                  "strain": -1
+                }
               },
               {
-                "label": "The dates matter. Look at this again.",
+                "label": "I'm asking about February fifteenth. Not another night.",
                 "resolve": false,
                 "lines": [
-                  {
-                    "w": "me",
-                    "x": "I'm asking about February fifteenth. Not another night."
-                  },
                   {
                     "w": "mingyu",
                     "x": "I know. I know what you're asking."
                   }
-                ]
+                ],
+                "effect": {
+                  "trust": 1,
+                  "strain": 0
+                }
               },
               {
-                "label": "Stop changing your story.",
+                "label": "You told me pizza and a movie. Now you're saying you went to the building?",
                 "resolve": false,
                 "lines": [
-                  {
-                    "w": "me",
-                    "x": "You told me pizza and a movie. Now you're saying you went to the building?"
-                  },
                   {
                     "w": "mingyu",
                     "x": "That's not— I didn't say that!"
                   }
-                ]
+                ],
+                "effect": {
+                  "trust": -2,
+                  "strain": 3
+                }
+              },
+              {
+                "silent": true,
+                "label": "Wait for the witness to speak.",
+                "lines": [
+                  {
+                    "w": "mingyu",
+                    "x": "Could you turn the paper so I can read it properly?",
+                    "beat": "hesitate"
+                  }
+                ],
+                "effect": {
+                  "trust": 1,
+                  "strain": -1
+                }
               }
             ],
             [
               {
-                "label": "Tell me what you remember, then we can stop.",
+                "label": "You don't have to guess. Start with what you know you did.",
                 "resolve": true,
                 "lines": [
-                  {
-                    "w": "me",
-                    "x": "You don't have to guess. Start with what you know you did."
-                  },
                   {
                     "w": "mingyu",
                     "x": "...We went there together."
@@ -1311,36 +1489,28 @@
                 ]
               },
               {
-                "label": "Who was with you when you entered the building?",
+                "label": "You can tell me who was there without telling me what you didn't see.",
                 "resolve": true,
                 "lines": [
-                  {
-                    "w": "me",
-                    "x": "You can tell me who was there without telling me what you didn't see."
-                  },
                   {
                     "w": "mingyu",
                     "x": "Jimin. And Jae. And me."
                   }
-                ]
+                ],
+                "maxStrain": 1,
+                "breakOnRefusal": true
               },
               {
-                "label": "I'm tired of this. You know exactly what happened.",
+                "label": "You keep pretending you can't remember.",
                 "resolve": false,
                 "lines": [
                   {
-                    "w": "me",
-                    "x": "You keep pretending you can't remember."
-                  },
-                  {
                     "w": "mingyu",
-                    "x": "I want my dad. I'm serious. I can't do this."
-                  },
-                  {
-                    "w": "sys",
-                    "x": "He grips the edge of his chair. Continuing aggressively will not help."
+                    "x": "I want my dad. Can you turn that off until he gets here?",
+                    "beat": "interrupt"
                   }
-                ]
+                ],
+                "pause": true
               }
             ]
           ],
@@ -1356,7 +1526,8 @@
               "x": "I don't know how that's supposed to tell you where I was."
             }
           ]
-        }
+        },
+        "revisit": "Can we return to the evening of the fifteenth?"
       }
     ],
     "outro": [
@@ -1365,6 +1536,497 @@
         "x": "Mingyu's father arrives. The interview ends."
       }
     ],
-    "id": "iv_mingyu"
+    "id": "iv_mingyu",
+    "resumeLabel": "Your father is here. Are you happy to continue?",
+    "pauseNote": "The recording stops. Mingyu is given privacy to speak with his father.",
+    "resume": [
+      {
+        "w": "mingyu",
+        "x": "Yeah. Dad, can you let me answer it this time?"
+      }
+    ],
+    "addenda": [
+      {
+        "id": "court",
+        "req": "heard:a_int_mingyu",
+        "sources": [
+          [
+            "m:c_w_mg_seoyoung:tape4"
+          ],
+          [
+            "cal:ev_life_mingyu"
+          ]
+        ],
+        "q": "Is the Saturday group the same group you meant when you said “on court” on Tuesday?",
+        "lines": [
+          {
+            "w": "mingyu",
+            "x": "No. Saturdays are the little kids. They couldn’t tell you anything about Tuesday. Please don’t pull them out of class for me."
+          }
+        ]
+      }
+    ]
+  },
+  "iv_jungkook": {
+    "id": "iv_jungkook",
+    "who": "jungkook",
+    "order": 6,
+    "title": "Follow-up · Jeon Jungkook",
+    "sub": "Student welfare room · adult of his choice present",
+    "req": "req:r_alibi",
+    "optional": true,
+    "recording": "a_int_jk",
+    "doc": "d_iv_jungkook",
+    "intro": [
+      {
+        "w": "me",
+        "x": "Can I check something with you before it gets written up?"
+      },
+      {
+        "w": "jungkook",
+        "x": "Can I see what you wrote? Last time everyone told me what the picture meant. It was my lunch."
+      }
+    ],
+    "outro": [
+      {
+        "w": "jungkook",
+        "x": "Can I have the copy with that bit fixed? I’d like my mum to see it."
+      }
+    ],
+    "steps": [
+      {
+        "type": "ask",
+        "min": 1,
+        "qs": [
+          {
+            "q": "Where were you sitting when you sent the maths problem?",
+            "a": [
+              {
+                "w": "jungkook",
+                "x": "At my desk. You can see the stupid dent in the wood in every picture I take of my work."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "press",
+        "id": "scope",
+        "claim": [
+          {
+            "w": "me",
+            "x": "What did you actually see Taehyung do about the post?"
+          },
+          {
+            "w": "jungkook",
+            "x": "He got it taken down. I told you that."
+          }
+        ],
+        "press": [
+          {
+            "w": "me",
+            "x": "Did you hear the call yourself?"
+          },
+          {
+            "w": "jungkook",
+            "x": "I was in Building C. He could’ve been on the moon for all I knew."
+          }
+        ],
+        "skip": [
+          {
+            "w": "jungkook",
+            "x": "Leave the link in there. It was my picture."
+          }
+        ],
+        "accept": [
+          "m:c_tk:tookdown",
+          "m:c_center:down",
+          "m:c_j_jaehyun_dm:n3"
+        ],
+        "ok": [
+          {
+            "w": "jungkook",
+            "x": "I didn’t hear who answered. If the person who posted it says who called, ask them how they know. You can quote me on what happened on my screen."
+          }
+        ],
+        "challenge": {
+          "wrong": [
+            {
+              "w": "jungkook",
+              "x": "I can talk about my account. I can’t tell you who had somebody else’s phone."
+            }
+          ],
+          "denial": [
+            {
+              "w": "jungkook",
+              "x": "That’s Tae telling me it would go. Where do you want me to look?"
+            }
+          ],
+          "repair": [
+            {
+              "w": "jungkook",
+              "x": "I’ll wait for you to cross out “witnessed the call.” Then I’ll answer.",
+              "beat": "hesitate"
+            }
+          ],
+          "rounds": [
+            [
+              {
+                "label": "What did your own screen show?",
+                "lines": [
+                  {
+                    "w": "jungkook",
+                    "x": "The post was there. I refreshed and it was gone."
+                  }
+                ],
+                "resolve": false,
+                "effect": {
+                  "trust": 2,
+                  "strain": -1
+                }
+              },
+              {
+                "label": "Did you hear the call yourself?",
+                "lines": [
+                  {
+                    "w": "jungkook",
+                    "x": "I was in Building C. He could’ve been on the moon for all I knew."
+                  }
+                ],
+                "resolve": false,
+                "effect": {
+                  "trust": 1,
+                  "strain": 0
+                }
+              },
+              {
+                "label": "Were you just repeating his story, then?",
+                "lines": [
+                  {
+                    "w": "jungkook",
+                    "x": "Is that how you’re going to write it? Like I made it up?"
+                  }
+                ],
+                "resolve": false,
+                "effect": {
+                  "trust": -2,
+                  "strain": 2
+                }
+              },
+              {
+                "silent": true,
+                "label": "Wait for the witness to speak.",
+                "lines": [
+                  {
+                    "w": "jungkook",
+                    "x": "Can I say it again? With me doing the talking this time?",
+                    "beat": "hesitate"
+                  }
+                ],
+                "effect": {
+                  "trust": 1,
+                  "strain": -1
+                }
+              }
+            ],
+            [
+              {
+                "label": "Tell me what you could put your name to.",
+                "lines": [
+                  {
+                    "w": "jungkook",
+                    "x": "I opened the same link twice. Second time I got an error."
+                  }
+                ],
+                "resolve": true
+              },
+              {
+                "label": "Which part did you learn from him afterwards?",
+                "lines": [
+                  {
+                    "w": "jungkook",
+                    "x": "That he rang somebody. He told me."
+                  }
+                ],
+                "resolve": true,
+                "maxStrain": 1,
+                "breakOnRefusal": true
+              },
+              {
+                "label": "Are you sure he even helped?",
+                "lines": [
+                  {
+                    "w": "jungkook",
+                    "x": "Do I have to be grateful the right way now too?"
+                  }
+                ],
+                "resolve": false,
+                "effect": {
+                  "trust": -1,
+                  "strain": 1
+                }
+              }
+            ]
+          ]
+        }
+      }
+    ],
+    "resumeLabel": "Is this wording clearer?",
+    "pauseNote": "Jungkook takes a break with the adult he chose.",
+    "resume": [
+      {
+        "w": "jungkook",
+        "x": "Yes. I want my answer in my own words."
+      }
+    ],
+    "addenda": [
+      {
+        "id": "credit",
+        "req": "heard:a_int_jk",
+        "sources": [
+          [
+            "m:c_i_borrow:credits3"
+          ],
+          [
+            "web:w_hanseong_film"
+          ]
+        ],
+        "q": "The school programme only names the director. What did you want your mother to see?",
+        "lines": [
+          {
+            "w": "jungkook",
+            "x": "My own name at the end. I carried one stupid tripod and there it was, big as everyone else’s. I liked that."
+          }
+        ]
+      }
+    ]
+  },
+  "iv_kang": {
+    "id": "iv_kang",
+    "who": "kang",
+    "order": 7,
+    "title": "Follow-up · Kang Minho",
+    "sub": "School office · records interview",
+    "req": "req:r_inst",
+    "optional": true,
+    "recording": "a_int_kang",
+    "doc": "d_iv_kang",
+    "intro": [
+      {
+        "w": "me",
+        "x": "I have the family’s correspondence now. Can we go through one entry?"
+      },
+      {
+        "w": "kang",
+        "x": "Of course. I asked the office to leave me the correspondence register."
+      }
+    ],
+    "outro": [
+      {
+        "w": "kang",
+        "x": "I would like to read the wording before I sign."
+      }
+    ],
+    "steps": [
+      {
+        "type": "ask",
+        "min": 1,
+        "qs": [
+          {
+            "q": "Who answers the address on your school website?",
+            "a": [
+              {
+                "w": "kang",
+                "x": "Student Services shares the inbox. They bring urgent matters to me. That was the arrangement then as well."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "press",
+        "id": "scope",
+        "claim": [
+          {
+            "w": "me",
+            "x": "Who met the student after the transfer request?"
+          },
+          {
+            "w": "kang",
+            "x": "A case marked handled would normally indicate that somebody had met the family."
+          }
+        ],
+        "press": [
+          {
+            "w": "me",
+            "x": "Which field gives the meeting date?"
+          },
+          {
+            "w": "kang",
+            "x": "There’s a field for the date of the response."
+          }
+        ],
+        "skip": [
+          {
+            "w": "kang",
+            "x": "I’ll leave the register with reception."
+          }
+        ],
+        "accept": [
+          "mails:ml_s_denial",
+          "mails:ml_s_transfer",
+          "photos:p_s_transfer"
+        ],
+        "ok": [
+          {
+            "w": "kang",
+            "x": "I cannot give you a date for a meeting or the name of a person who attended one. The reply was entered. The register supports that much."
+          }
+        ],
+        "challenge": {
+          "wrong": [
+            {
+              "w": "kang",
+              "x": "I can answer for the school register. Is that an entry from it?"
+            }
+          ],
+          "denial": [
+            {
+              "w": "kang",
+              "x": "This is correspondence. The field our office uses has a rather wider meaning than you’re suggesting."
+            }
+          ],
+          "repair": [
+            {
+              "w": "kang",
+              "x": "I can speak to the form. Questions about the family’s feelings should go to them.",
+              "beat": "hesitate"
+            }
+          ],
+          "rounds": [
+            [
+              {
+                "label": "I realise how much paper lands on your desk.",
+                "lines": [
+                  {
+                    "w": "kang",
+                    "x": "Quite. We had close to a thousand pupils that year."
+                  }
+                ],
+                "resolve": false,
+                "effect": {
+                  "trust": 0,
+                  "strain": 0
+                }
+              },
+              {
+                "label": "Which field gives the meeting date?",
+                "lines": [
+                  {
+                    "w": "kang",
+                    "x": "There’s a field for the date of the response."
+                  }
+                ],
+                "resolve": false,
+                "effect": {
+                  "trust": 1,
+                  "strain": 0
+                }
+              },
+              {
+                "label": "Please stop speaking on behalf of the family.",
+                "lines": [
+                  {
+                    "w": "kang",
+                    "x": "I had understood you were asking about our procedure."
+                  }
+                ],
+                "resolve": false,
+                "effect": {
+                  "trust": 1,
+                  "strain": 0
+                }
+              },
+              {
+                "silent": true,
+                "label": "Wait for the witness to speak.",
+                "lines": [
+                  {
+                    "w": "kang",
+                    "x": "I’m quite happy to wait while you consult your notes.",
+                    "beat": "hesitate"
+                  }
+                ],
+                "effect": {
+                  "trust": 0,
+                  "strain": -1
+                }
+              }
+            ],
+            [
+              {
+                "label": "What would you have done in their place?",
+                "lines": [
+                  {
+                    "w": "kang",
+                    "x": "I hardly think it would be fair for me to speculate."
+                  }
+                ],
+                "resolve": false
+              },
+              {
+                "label": "Did you meet him yourself?",
+                "lines": [
+                  {
+                    "w": "kang",
+                    "x": "I signed the outgoing letter. That is the action I can date."
+                  }
+                ],
+                "resolve": true
+              },
+              {
+                "label": "Read me the name beside “appointment”.",
+                "lines": [
+                  {
+                    "w": "kang",
+                    "x": "There’s no entry with that name."
+                  }
+                ],
+                "resolve": true
+              }
+            ]
+          ]
+        }
+      }
+    ],
+    "resumeLabel": "Shall we return to the entry?",
+    "pauseNote": "The principal asks for a clean copy of the form.",
+    "resume": [
+      {
+        "w": "kang",
+        "x": "I have the same form in front of me now."
+      }
+    ],
+    "addenda": [
+      {
+        "id": "counter",
+        "req": "heard:a_int_kang",
+        "sources": [
+          [
+            "web:w_student_desk_2024"
+          ],
+          [
+            "mails:ml_s_counsel_auto"
+          ]
+        ],
+        "q": "A pupil follows these instructions and gets the automatic reply. What appointment can they put in their calendar?",
+        "lines": [
+          {
+            "w": "kang",
+            "x": "None yet. They would have to wait for a second message. I see why you’re asking for that one."
+          }
+        ]
+      }
+    ]
   }
 }

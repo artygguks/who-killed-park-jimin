@@ -27,7 +27,7 @@ gate(R['r_alibi'], 'heard:a_int_tae')
 gate(R['r_sehyun'], 'in:taehyung','req:r_alibi','heard:a_int_jk',discovered('m:c_jt:saw','m:c_jt:name','notes:n_tae_letter'))
 gate(R['r_inst'],discovered('mails:ml_s_transfer','mails:ml_s_counsel1','mails:ml_s_counsel2','notes:n_s_transfer','photos:p_s_transfer'))
 gate(R['r_social'],'view:d_file2025')
-gate(R['r_contra'],'view:d_cctv_2025','view:d_access_log','req:r_yoongi',*['iv:'+i for i in I])
+gate(R['r_contra'],'view:d_cctv_2025','view:d_access_log','req:r_yoongi',*['iv:'+i for i, iv in I.items() if not iv.get('optional')])
 gate(R['r_family'],'heard:a_tae_conf','heard:a_sj_vm_s','view:d_tae_conf')
 gate(R['r_night'],'heard:a_sj_parking','view:d_registry','view:d_parking','view:d_guard2',discovered('m:c_jh:draft'))
 gate(R['r_photo_date'],discovered('posts:ch_carcorr','posts:ch_carsalllook'))
@@ -48,7 +48,8 @@ ig={
  'iv_mingyu':['in:sehyun','view:d_cctv_2025','heard:a_int_jk']
 }
 for rid,iv in I.items():
-    gate(iv,*ig[rid])
+    gate(iv, *ig.get(rid, []))
+    if iv.get('recording'): gate(iv, 'heard:'+iv['recording'])
     for step in iv.get('steps',[]):
         if step.get('type')=='press':
             # Avoid circular dependencies: an interview never requires its own final statement.
@@ -64,7 +65,8 @@ for rid,iv in I.items():
       'iv_taehyung':'Taehyung, Detective Kim Seokjin. I need to clarify your statement.',
       'iv_mingyu':'Mingyu, this is Detective Kim Seokjin. I need to ask you about February last year.'
     }
-    iv['intro']=[{'w':'me','x':opening[rid]}]+[x for x in old if x.get('w')!='sys']
+    if rid in opening and not any(line.get('w')=='me' for line in old):
+        iv['intro']=[{'w':'me','x':opening[rid]}]+old
     # Preserve the old introduction as contextual metadata, not a fictional incoming text.
     if intro:iv['sub']=iv.get('sub') or intro['x']
 # No phase-only reveal of the photograph or the customer clue.

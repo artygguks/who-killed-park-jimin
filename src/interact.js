@@ -30,10 +30,42 @@
   }
 
   /* =================== follow-up interviews =================== */
-  function ivList() { return NS.list('interviews', function (x) { return NS.okReal(x.req); }).sort(function (a, b) { return (a.order || 0) - (b.order || 0); }); }
-  function ivState(id) { st(); var s = NS.S.iv[id]; if (!s) s = NS.S.iv[id] = { s: -1, asked: {}, log: [], tries: 0, help: 0, pressed: {}, broke: {}, skipped: {}, done: false }; return s; }
+  function available(iv) { return !!iv && ((NS.canEdit && NS.preview && NS.preview.all) || NS.okReal(iv.req)); }
+  function ivList() { return NS.list('interviews', available).sort(function (a, b) { return (a.order || 0) - (b.order || 0); }); }
+  function ivState(id) {
+    st();
+    var s = NS.S.iv[id];
+    if (!s) s = NS.S.iv[id] = { s: -1, asked: {}, log: [], tries: 0, help: 0, pressed: {}, broke: {}, skipped: {}, done: false };
+    if (!s.stance) s.stance = { trust: 0, strain: s.confrontation && s.confrontation.friction ? 2 : 0 };
+    if (!s.addenda) s.addenda = {};
+    return s;
+  }
+  function changeStance(s, effect) {
+    ['trust', 'strain'].forEach(function (key) {
+      s.stance[key] = Math.max(-3, Math.min(3, s.stance[key] + Number(effect && effect[key] || 0)));
+    });
+  }
+  function advance(iv, s) {
+    s.s++;
+    while (iv.steps[s.s] && iv.steps[s.s].type === 'press' && s.broke[iv.steps[s.s].id]) s.s++;
+    enter(iv, s);
+  }
+  function availableAddenda(iv, s) {
+    return (iv.addenda || []).filter(function (a) {
+      return !s.addenda[a.id] && (!a.req || NS.okReal(a.req)) && a.sources.every(function (group) {
+        return group.some(function (key) { return NS.S.savedOrder.indexOf(key) >= 0; });
+      });
+    });
+  }
+  function control(action, iv, text, value, primary) {
+    return '<button class="chip ' + (primary ? 'primary' : 'glass') + '" data-a="' + action + '" data-id="' + esc(iv.id) +
+      '"' + (value == null ? '' : ' data-i="' + esc(String(value)) + '"') + '>' + esc(text) + '</button>';
+  }
   function presses(iv) { return (iv.steps || []).filter(function (x) { return x.type === 'press'; }); }
-  function push(s, lines) { (lines || []).forEach(function (l) { s.log.push({ w: l.w, x: l.x, k: l.k }); }); }
+  function push(s, lines) {
+    if (NS.ivQueue) NS.ivQueue(s, lines);
+    else (lines || []).forEach(function (l) { s.log.push(Object.assign({}, l)); });
+  }
   function enter(iv, s) {
     var step = (iv.steps || [])[s.s];
     s.tries = 0; s.help = 0; s.confrontation = null;
@@ -43,13 +75,13 @@
   function finish(iv, s) {
     if (s.done) return;
     s.done = true;
-    push(s, iv.outro);
     var all = presses(iv).every(function (p) { return s.broke[p.id]; });
     if (all) {
-      NS.flag('iv:' + iv.id);
-      if (iv.doc) s.log.push({ w: 'sys', x: 'Statement added to Case Files.' });
+      push(s, iv.outro);
+      if (NS.ivFlag) NS.ivFlag(s, 'iv:' + iv.id); else NS.flag('iv:' + iv.id);
+      if (iv.doc) push(s, [{ w: 'sys', x: 'Statement added to Case Files.' }]);
       ui.sound && ui.sound('unlock');
-    } else s.log.push({ w: 'sys', x: 'The interview ended before you caught every lie. Start over to try again.' });
+    } else push(s, [{ w: 'sys', x: 'Session closed. You can reopen an outstanding question from this transcript.' }]);
   }
   function start(iv) {
     var s = ivState(iv.id);
@@ -58,10 +90,10 @@
   }
   function interviewsView() {
     var list = ivList();
-    var html = h.nav({ back: 'Evidence', title: 'Interviews' }) + '<div class="scroll evi">' + big('Follow-up interviews', 'Question people again. Choose what Seokjin asks, and present what you\'ve saved when someone lies.') +
+    var html = h.nav({ back: 'Evidence', title: 'Interviews' }) + '<div class="scroll evi">' + big('Follow-up interviews', 'Return to a statement, ask about a detail or bring in a saved exhibit.') +
       '<div class="grp">' + (list.length ? list.map(function (iv) {
         var s = NS.S.iv && NS.S.iv[iv.id], won = NS.has('iv:' + iv.id);
-        var stat = won ? 'Statement in Case Files' : s && s.done ? 'Done' : s && s.s >= 0 ? 'In progress' : 'New';
+        var stat = won ? 'Statement in Case Files' : s && (s.paused || s.done) ? 'Open questions' : s && s.s >= 0 ? 'In progress' : 'New';
         return '<button class="row ivrow" data-a="ivOpen" data-id="' + esc(iv.id) + '">' + '<span class="iv-file-icon">' + NS.ic.doc + '</span><span class="rb"><span class="rt">' + esc(iv.title) + '</span><span class="rs">' + esc(iv.sub || '') + '</span></span><span class="ivst' + (won ? ' won' : stat === 'New' ? ' new' : '') + '">' + (won ? NS.ic.check : '') + esc(stat) + '</span></button>';
       }).join('') : NS.h.empty('No follow-ups yet', 'Review the recordings on Seokjin’s work phone, collect evidence and complete the available leads. Follow-up interviews will appear here when you have enough information.')) + '</div>' +
       '<button class="bigbtn sec" data-a="reviewCaseRecordings">' + NS.ic.wave + ' Open Voice Memos</button></div>';
@@ -81,80 +113,135 @@
   NS.ivTranscriptSpeaker = transcriptSpeaker;
   function interviewView(r) {
     var iv = NS.rec('interviews', r.id);
-    if (!iv || !NS.okReal(iv.req)) return view(h.nav({ back: '' }) + NS.h.empty('Interview unavailable'));
+    if (!available(iv)) return view(h.nav({ back: '' }) + NS.h.empty('Interview unavailable'));
     var s = start(iv), step = (iv.steps || [])[s.s];
     var chips = '';
-    if (s.done) {
-      chips = (NS.has('iv:' + iv.id) && iv.doc ? '<button class="chip primary" data-a="ivDoc" data-id="' + esc(iv.doc) + '">' + NS.ic.doc + ' Read the statement</button>' : '') + '<button class="chip glass" data-a="ivReset" data-id="' + esc(iv.id) + '">Start over</button>';
+    if (s.paused) {
+      chips = control('ivResume', iv, iv.resumeLabel || 'Ready to talk again?', null, true);
+    } else if (s.done) {
+      if (NS.has('iv:' + iv.id) && iv.doc) chips += '<button class="chip primary" data-a="ivDoc" data-id="' + esc(iv.doc) + '">Read the statement</button>';
+      iv.steps.forEach(function (topic, i) {
+        if (topic.type === 'press' && !s.broke[topic.id]) chips += control('ivRevisit', iv, topic.revisit || topic.claim[0].x, i, true);
+      });
+      availableAddenda(iv, s).forEach(function (a) { chips += control('ivAddendum', iv, a.q, a.id); });
+      chips += control('ivReset', iv, 'Start over');
     } else if (step && step.type === 'ask') {
       var asked = 0;
-      chips = (step.qs || []).map(function (q, i) { if (s.asked[s.s + ':' + i]) { asked++; return ''; } return '<button class="chip glass" data-a="ivAsk" data-id="' + esc(iv.id) + '" data-i="' + i + '">' + esc(q.q) + '</button>'; }).join('');
-      if (asked >= (step.min || 1)) chips += '<button class="chip primary" data-a="ivNext" data-id="' + esc(iv.id) + '">Move on ›</button>';
+      (step.qs || []).forEach(function (q, i) {
+        if (s.asked[s.s + ':' + i]) asked++;
+        else chips += control('ivAsk', iv, q.q, i);
+      });
+      if (asked >= (step.min || 1)) chips += control('ivNext', iv, 'Move on ›', null, true);
     } else if (step && step.type === 'press') {
       var phase = s.confrontation, challenge = step.challenge;
       if (phase && phase.id === step.id && challenge) {
-        var choices = challenge.rounds[phase.round] || [];
-        chips = '<div class="chiphead">' + esc(NS.tr('Choose your response')) + '</div>' +
-          choices.map(function (opt, i) {
-            if (phase.used.indexOf(i) >= 0) return '';
-            return '<button class="chip glass" data-a="ivApproach" data-id="' + esc(iv.id) + '" data-i="' + i + '">' + esc(opt.label) + '</button>';
-          }).join('');
+        chips = '<div class="chiphead">' + esc(NS.tr('Choose your response')) + '</div>';
+        (challenge.rounds[phase.round] || []).forEach(function (opt, i) {
+          if (phase.used.indexOf(i) < 0) chips += control('ivApproach', iv, opt.label, i);
+        });
       } else {
-        chips = '<div class="chiphead">' + esc(NS.tr('How do you want to respond?')) + '</div><button class="chip primary" data-a="ivPresent" data-id="' + esc(iv.id) + '">' + NS.ic.bookmarkFill.replace(/20/g, '15') + ' Present evidence</button>' +
-          (s.pressed[step.id] ? '' : '<button class="chip glass" data-a="ivPress" data-id="' + esc(iv.id) + '">Press him</button>');
+        chips = control('ivPresent', iv, 'Present evidence', null, true);
+        if (!s.pressed[step.id] && step.press && step.press.length) chips += control('ivPress', iv, step.press[0].x);
       }
-      chips += '<button class="chip glass quiet" data-a="ivSkip" data-id="' + esc(iv.id) + '">Let it go</button>';
+      chips += control('ivSkip', iv, step.defer || 'We can leave that open.');
     }
+    if (!s.done && !s.paused) chips += control('ivPause', iv, 'Let’s take a break.');
     var busy = !!(NS.ivBusy && NS.ivBusy(s));
-    if (busy) chips = '';
+    if (busy) chips = control('ivReadNow', iv, 'Show this passage');
     var subject = NS.char(iv.who).name || iv.title;
-    var status = busy ? 'Transcribing…' : s.done ? 'Interview ended' : 'Awaiting your next question';
+    var status = busy ? 'Transcribing…' : s.paused ? 'Recording paused' : s.done ? 'Interview ended' : 'Awaiting your next question';
     var html = h.nav({ back: 'Interviews', title: 'Transcript', always: true, right: '' }) +
       '<div class="iv-meta"><div class="iv-kicker"><span>METROPOLITAN POLICE</span><span data-verbatim>' + esc(NS.M.caseNo || '') + '</span></div>' +
       '<h2 data-verbatim>' + esc(subject) + '</h2><p>' + esc(iv.sub || '') + '</p><div class="iv-metadata"><span>Follow-up interview</span><span>Interviewer: Det. Kim Seokjin</span></div></div>' +
       '<div class="scroll iv-scroll"><div class="ivtranscript"><div class="iv-paper-head"><span>INTERVIEW TRANSCRIPT</span><span>Q / A</span></div>' +
       s.log.map(transcriptLine).join('') + (NS.ivPacingMarkup ? NS.ivPacingMarkup(s, iv) : '') + '</div></div>' +
-      '<div class="iv-actions"><div class="iv-status"><span class="iv-status-dot' + (!s.done || busy ? ' live' : '') + '"></span>' + (!s.done || busy ? '<b class="iv-rec" data-verbatim>REC</b>' : '') + '<span>' + esc(status) + '</span></div>' +
+      '<div class="iv-actions"><div class="iv-status"><span class="iv-status-dot' + ((!s.done && !s.paused) || busy ? ' live' : '') + '"></span>' + ((!s.done && !s.paused) || busy ? '<b class="iv-rec" data-verbatim>REC</b>' : '') + '<span>' + esc(status) + '</span></div>' +
       (chips ? '<div class="iv-choices">' + chips + '</div>' : '') + '</div>';
     return view(html, { bottom: true, cls: 'ivv' });
   }
   function rerenderBottom() { NS.save(); ui.rerender(); setTimeout(function () { var sc = document.querySelector('#os .appwin.on .view .scroll'); if (sc) sc.scrollTop = sc.scrollHeight; }, 30); }
-  function ivAct(fn) { return function (el) { var iv = NS.rec('interviews', el.dataset.id); if (!iv || !NS.okReal(iv.req)) return; var s = ivState(iv.id); fn(iv, s, el); rerenderBottom(); }; }
+  function ivAct(fn) { return function (el) { var iv = NS.rec('interviews', el.dataset.id); if (!available(iv)) return; var s = ivState(iv.id); if ((NS.ivBusy && NS.ivBusy(s)) || (s.paused && fn !== resumeSession)) return; fn(iv, s, el); rerenderBottom(); }; }
   E.act.ivOpen = function (el) { ui.push({ v: 'interview', id: el.dataset.id }); };
   E.act.ivDoc = function (el) { ui.push({ v: 'doc', id: el.dataset.id }); };
   E.act.ivAsk = ivAct(function (iv, s, el) {
     var step = iv.steps[s.s], q = step && (step.qs || [])[+el.dataset.i]; if (s.done || !q || step.type!=='ask' || s.asked[s.s + ':' + el.dataset.i]) return;
     s.asked[s.s + ':' + el.dataset.i] = 1;
-    s.log.push({ w: 'me', x: q.q }); push(s, q.a);
+    push(s, [{ w: 'me', x: q.q }]); push(s, q.a);
   });
   E.act.ivNext = ivAct(function (iv, s) { var step=iv.steps[s.s]; if(s.done || !step || step.type!=='ask' || (step.qs||[]).filter(function(q,i){return s.asked[s.s+':'+i];}).length<(step.min||1))return; s.s++; enter(iv, s); });
   E.act.ivPress = ivAct(function (iv, s) { var step = iv.steps[s.s]; if (!step || step.type !== 'press' || s.done || s.confrontation || s.pressed[step.id]) return; s.pressed[step.id] = 1; push(s, step.press); });
   function resolveChallenge(iv, s, step) {
     s.broke[step.id] = 1; push(s, step.ok);
     ui.sound && ui.sound('unlock');
-    s.s++; enter(iv, s);
+    delete s.skipped[step.id];
+    advance(iv, s);
   }
   E.act.ivApproach = ivAct(function (iv, s, el) {
     var step = iv.steps[s.s], phase = s.confrontation;
     if (s.done || !step || step.type !== 'press' || !phase || phase.id !== step.id || !step.challenge) return;
     var i = Number(el.dataset.i), opt = (step.challenge.rounds[phase.round] || [])[i];
     if (!opt || phase.used.indexOf(i) >= 0) return;
-    if (phase.round === 0) {
-      push(s, opt.lines);
-      phase.round = 1; phase.used = []; phase.friction = i === 2;
+    var refusal = (opt.minTrust != null && s.stance.trust < opt.minTrust) ||
+      (opt.maxStrain != null && s.stance.strain > opt.maxStrain);
+    var spoken = opt.silent ? { w: 'sys', x: opt.label, beat: 'silence' } : { w: 'me', x: opt.label };
+    push(s, [spoken]);
+    if (refusal) {
+      phase.used.push(i);
+      push(s, opt.refusal || step.challenge.repair);
+      if (opt.breakOnRefusal) pauseSession(iv, s, false);
       return;
     }
-    phase.used.push(i);
-    if (phase.friction && i === 1 && opt.resolve) {
-      push(s, (opt.lines || []).slice(0, 1));
-      push(s, step.challenge.repair || [{w:iv.who,x:"I need a minute. Stop."}]);
-      return;
-    }
+    changeStance(s, opt.effect);
     push(s, opt.lines);
-    if (opt.resolve) { resolveChallenge(iv, s, step); return; }
-    phase.friction = true;
+    if (phase.round === 0) { phase.round = 1; phase.used = []; return; }
+    phase.used.push(i);
+    if (opt.pause) { pauseSession(iv, s, false); return; }
+    if (opt.resolve) resolveChallenge(iv, s, step);
   });
-  E.act.ivSkip = ivAct(function (iv, s) { var step = iv.steps[s.s]; if(s.done || !step || step.type!=='press')return; s.skipped[step.id] = 1; push(s, step.skip); s.log.push({ w: 'sys', x: 'You let it go. He looks relieved.' }); s.s++; enter(iv, s); });
+  function pauseSession(iv, s, chosen) {
+    if (s.paused || s.done) return;
+    s.paused = true;
+    if (chosen) push(s, [{ w: 'me', x: 'Let’s take a break.' }]);
+    push(s, [{ w: 'sys', x: iv.pauseNote || 'Recording paused.', beat: 'silence' }]);
+  }
+  function resumeSession(iv, s) {
+    if (!s.paused) return;
+    s.paused = false;
+    s.stance.strain = 0;
+    if (s.confrontation) s.confrontation.used = [];
+    push(s, [{ w: 'me', x: iv.resumeLabel || 'Ready to talk again?' }]);
+    push(s, iv.resume || [{ w: 'sys', x: 'Recording resumed.' }]);
+  }
+  E.act.ivPause = ivAct(function (iv, s) { pauseSession(iv, s, true); });
+  E.act.ivResume = ivAct(resumeSession);
+  E.act.ivReadNow = function (el) {
+    var iv = NS.rec('interviews', el.dataset.id);
+    if (!available(iv) || !NS.ivReadNow) return;
+    NS.ivReadNow(ivState(iv.id)); rerenderBottom();
+  };
+  E.act.ivRevisit = ivAct(function (iv, s, el) {
+    var index = Number(el.dataset.i), topic = iv.steps[index];
+    if (!s.done || !topic || topic.type !== 'press' || s.broke[topic.id]) return;
+    s.done = false; s.s = index; s.stance.strain = 0;
+    push(s, [{ w: 'sys', x: 'Supplementary session opened.' }]); enter(iv, s);
+  });
+  E.act.ivAddendum = ivAct(function (iv, s, el) {
+    var a = availableAddenda(iv, s).find(function (x) { return x.id === el.dataset.i; });
+    if (!s.done || !a) return;
+    s.addenda[a.id] = true;
+    push(s, [{ w: 'sys', x: 'Supplementary session opened.' }]);
+    a.sources.forEach(function (group) { push(s, [{ w: 'ev', k: group.find(function (k) { return NS.S.savedOrder.indexOf(k) >= 0; }) }]); });
+    push(s, [{ w: 'me', x: a.q }]); push(s, a.lines);
+    push(s, [{ w: 'sys', x: 'End of supplement.' }]);
+  });
+  E.act.ivSkip = ivAct(function (iv, s) {
+    var step = iv.steps[s.s];
+    if (s.done || !step || step.type !== 'press') return;
+    s.skipped[step.id] = 1;
+    push(s, [{ w: 'me', x: step.defer || 'We can leave that open.' }]);
+    push(s, step.skip);
+    advance(iv, s);
+  });
   E.act.ivReset = function (el) {
     var iv = NS.rec('interviews', el.dataset.id); if (!iv) return;
     ui.dialog({ title: 'Start over', text: iv.title, buttons: [{ label: 'Cancel' }, { label: 'Start over', pri: true, fn: function () { delete NS.S.iv[iv.id]; rerenderBottom(); } }] });
@@ -165,25 +252,25 @@
     bindFilter(sh);
   };
   ui.actions.ivShow = function (el) {
-    var iv = NS.rec('interviews', el.dataset.id); if (!iv || !NS.okReal(iv.req)) return;
+    var iv = NS.rec('interviews', el.dataset.id); if (!available(iv)) return;
     var s = ivState(iv.id), step = iv.steps[s.s], k = el.dataset.k;
     ui.closeLayer();
-    if (s.done || !step || step.type !== 'press' || s.confrontation) return;
+    if (s.paused || s.done || (NS.ivBusy && NS.ivBusy(s)) || !step || step.type !== 'press' || s.confrontation) return;
     var info = NS.itemInfo(k);
     if (!info || NS.S.savedOrder.indexOf(k) < 0) return;
     if (info?.optional) { ui.toast(NS.optionalEvidenceResponse(info)); return; }
-    s.log.push({ w: 'ev', k: k });
+    push(s, [{ w: 'ev', k: k }]);
     if ((step.accept || []).indexOf(k) >= 0) {
       if (step.challenge && step.challenge.rounds && step.challenge.rounds.length === 2) {
-        s.confrontation = {id:step.id, round:0, used:[], friction:false, evidence:k};
+        s.confrontation = {id:step.id, round:0, used:[], evidence:k};
         push(s, step.challenge.denial);
       } else resolveChallenge(iv, s, step);
     } else {
       s.tries++;
       if (step.challenge && step.challenge.wrong) push(s, step.challenge.wrong);
-      else s.log.push({ w: 'sys', x: step.bad || 'That doesn\'t prove anything.' });
+      else push(s, [{ w: 'sys', x: step.bad || 'That doesn\'t prove anything.' }]);
       var helps = step.help || [];
-      if (s.tries >= 2 && s.help < helps.length && s.help < s.tries - 1) { s.log.push({ w: 'sys', x: '💡 ' + NS.tr('Pointer') + ': ' + NS.tr(helps[s.help]) }); s.help++; }
+      if (s.tries >= 2 && s.help < helps.length && s.help < s.tries - 1) { push(s, [{ w: 'sys', x: '💡 ' + NS.tr('Pointer') + ': ' + NS.tr(helps[s.help]) }]); s.help++; }
       ui.sound && ui.sound('err');
     }
     rerenderBottom();
