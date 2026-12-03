@@ -119,7 +119,7 @@
     return view(html, { bottom: true, cls: 'ivv' });
   }
   function rerenderBottom() { NS.save(); ui.rerender(); setTimeout(function () { var sc = document.querySelector('#os .appwin.on .view .scroll'); if (sc) sc.scrollTop = sc.scrollHeight; }, 30); }
-  function ivAct(fn) { return function (el) { var iv = NS.rec('interviews', el.dataset.id); if (!iv) return; var s = ivState(iv.id); fn(iv, s, el); rerenderBottom(); }; }
+  function ivAct(fn) { return function (el) { var iv = NS.rec('interviews', el.dataset.id); if (!iv || !NS.okReal(iv.req)) return; var s = ivState(iv.id); fn(iv, s, el); rerenderBottom(); }; }
   E.act.ivOpen = function (el) { ui.push({ v: 'interview', id: el.dataset.id }); };
   E.act.ivDoc = function (el) { ui.push({ v: 'doc', id: el.dataset.id }); };
   E.act.ivAsk = ivAct(function (iv, s, el) {
@@ -165,7 +165,7 @@
     bindFilter(sh);
   };
   ui.actions.ivShow = function (el) {
-    var iv = NS.rec('interviews', el.dataset.id); if (!iv) return;
+    var iv = NS.rec('interviews', el.dataset.id); if (!iv || !NS.okReal(iv.req)) return;
     var s = ivState(iv.id), step = iv.steps[s.s], k = el.dataset.k;
     ui.closeLayer();
     if (s.done || !step || step.type !== 'press' || s.confrontation) return;
@@ -180,7 +180,8 @@
       } else resolveChallenge(iv, s, step);
     } else {
       s.tries++;
-      s.log.push({ w: 'sys', x: step.bad || 'That doesn\'t prove anything.' });
+      if (step.challenge && step.challenge.wrong) push(s, step.challenge.wrong);
+      else s.log.push({ w: 'sys', x: step.bad || 'That doesn\'t prove anything.' });
       var helps = step.help || [];
       if (s.tries >= 2 && s.help < helps.length && s.help < s.tries - 1) { s.log.push({ w: 'sys', x: '💡 ' + NS.tr('Pointer') + ': ' + NS.tr(helps[s.help]) }); s.help++; }
       ui.sound && ui.sound('err');
