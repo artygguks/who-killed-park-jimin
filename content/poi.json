@@ -34,6 +34,14 @@
           "view:n_h_night"
         ],
         "x": "A pattern of public humiliation, private apology and gratitude. His own note: he can’t remember Jimin ever asking about his life."
+      },
+      {
+        "k": "Possible motive",
+        "req": [
+          "saved:m:c_jh:mot_h4|seen:m:c_jh:mot_h4",
+          "saved:notes:n_h_motive|seen:notes:n_h_motive|view:n_h_motive"
+        ],
+        "x": "Jimin threatened to withdraw support for his dance application unless he put the party first. Hoseok wanted to argue in person that evening. His movements after the library remain uncorroborated."
       }
     ],
     "id": "poi_hoseok"
@@ -127,6 +135,14 @@
           "req:r_yoongi"
         ],
         "x": "Min Corporation dinner, Gangnam, 19:00 until after midnight. Forty guests."
+      },
+      {
+        "k": "Possible motive",
+        "req": [
+          "saved:m:c_yoongi:mot_y3|seen:m:c_yoongi:mot_y3",
+          "saved:notes:n_j_motive_y|seen:notes:n_j_motive_y|view:n_j_motive_y"
+        ],
+        "x": "Jimin used the July party messages to pressure Yoongi into supplying another party. Exposure could implicate Yoongi and damage his family. The threat is a motive, not proof he left the dinner."
       }
     ],
     "id": "poi_yoongi"
@@ -182,6 +198,14 @@
         "req": [
           "req:r_night"
         ]
+      },
+      {
+        "k": "Possible motive",
+        "req": [
+          "saved:m:c_jimin_mingyu:mot_m4|seen:m:c_jimin_mingyu:mot_m4",
+          "saved:notes:n_mg_motive|seen:notes:n_mg_motive|view:n_mg_motive"
+        ],
+        "x": "Jimin wanted Mingyu to take sole responsibility for the previous incident. Mingyu feared losing his coach's trust and university prospects. His roommate's presence does not establish a continuous alibi."
       }
     ],
     "id": "poi_mingyu"
@@ -207,6 +231,14 @@
         "req": [
           "req:r_night"
         ]
+      },
+      {
+        "k": "Possible motive",
+        "req": [
+          "saved:m:c_jimin_jaehyun:mot_j6|seen:m:c_jimin_jaehyun:mot_j6",
+          "saved:notes:n_jae_motive|seen:notes:n_jae_motive|view:n_jae_motive"
+        ],
+        "x": "Jimin threatened to identify Jaehyun as the account operator if questioned by the school. Jaehyun feared expulsion and requested a meeting that evening. The start of his gaming session is unverified."
       }
     ],
     "id": "poi_jaehyun"
