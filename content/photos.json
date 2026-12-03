@@ -276,7 +276,7 @@
     "deleted": true,
     "delReq": "fullext",
     "id": "p_jk_lunch",
-    "pending": true
+    "src": "media/jk-lunch.webp"
   },
   "p_jk_shot": {
     "device": "jimin",
@@ -288,7 +288,8 @@
       "post": {
         "by": "hanseong.unfiltered",
         "likes": "237",
-        "cap": "Scholarship student aesthetic: eating alone because even charity has limits"
+        "cap": "Scholarship student aesthetic: eating alone because even charity has limits",
+        "img": "media/jk-lunch.webp"
       }
     },
     "cap": "Screenshot",
