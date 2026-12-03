@@ -22,15 +22,15 @@
         "min": 1,
         "qs": [
           {
-            "q": "Walk me through Tuesday night again.",
+            "q": "What made you leave the library that night?",
             "a": [
               {
                 "w": "hoseok",
-                "x": "He texted me at quarter to nine. Library till nine, come by after."
+                "x": "I got there at twelve past nine. His chair was empty. I thought he was avoiding me."
               },
               {
                 "w": "hoseok",
-                "x": "I got there at twelve past. His chair was empty. I texted him, I waited, then I went to his room. Quarter to eleven I was knocking on his door. Then I went to bed."
+                "x": "I didn't want to get on his nerves, so I waited before going to his room. I knocked at quarter to eleven. I wish I'd stayed there."
               }
             ]
           },
@@ -44,11 +44,11 @@
             ]
           },
           {
-            "q": "How did you two become friends?",
+            "q": "What did you feel you owed Jimin?",
             "a": [
               {
                 "w": "hoseok",
-                "x": "We were twelve. Some boys had me against a wall and he made them stop. Then he sat with me at lunch. Every day after that."
+                "x": "Everything, I guess. When we were twelve he got those boys off me. After that I didn't have to ask anyone if a seat was taken. You remember things like that."
               }
             ]
           }
@@ -60,11 +60,11 @@
         "claim": [
           {
             "w": "me",
-            "x": "What was he like to you?"
+            "x": "Could you disagree with him in front of his friends?"
           },
           {
             "w": "hoseok",
-            "x": "He was perfect. He never treated me badly. Not once."
+            "x": "Of course. He was my best friend. I could say anything to him."
           }
         ],
         "accept": [
@@ -82,25 +82,25 @@
         "ok": [
           {
             "w": "hoseok",
-            "x": "…"
+            "x": "...Can you put the phone down for a second?"
           },
           {
             "w": "hoseok",
-            "x": "He'd say things in front of everyone. Little things. Then he'd text me sorry after, like nothing happened."
+            "x": "Sometimes I'd be halfway through saying something and he'd look at me like that. And I'd know I'd embarrassed him. Even if I hadn't done anything."
           },
           {
             "w": "hoseok",
-            "x": "And I'd say it was fine. I always said it was fine."
+            "x": "Then he'd be nice again when we were alone. I kept waiting for that version of him. Sorry. This is really weird to talk about."
           }
         ],
         "press": [
           {
             "w": "me",
-            "x": "Not once?"
+            "x": "Even at lunch that day?"
           },
           {
             "w": "hoseok",
-            "x": "Not once. You didn't know him."
+            "x": "Why do you keep asking me like I'm supposed to say something bad about him?"
           }
         ],
         "bad": "Hoseok looks at it and shakes his head. “That's not about me.”",
@@ -147,33 +147,33 @@
         "min": 1,
         "qs": [
           {
-            "q": "Tell me about hanseong.unfiltered.",
+            "q": "How does a photo end up on hanseong.unfiltered?",
             "a": [
               {
                 "w": "jaehyun",
-                "x": "It's a gossip account. Everyone follows it. Teachers follow it."
+                "x": "People send them stuff all day. You can literally do it between classes. It's not some underground operation."
               },
               {
                 "w": "jaehyun",
-                "x": "Doesn't mean I run it."
+                "x": "Before you ask, following an account isn't the same as owning it."
               }
             ]
           },
           {
-            "q": "Where were you on Tuesday night?",
+            "q": "You said you were gaming Tuesday. Could anyone confirm that?",
             "a": [
               {
                 "w": "jaehyun",
-                "x": "My room. Gaming till like two. Ask anyone on my floor, I was loud."
+                "x": "Ask my floor. I was in my room until about two, and the walls here are made of paper. Someone must've heard me."
               }
             ]
           },
           {
-            "q": "How did you hear about Jimin?",
+            "q": "Did Mingyu contact you privately after the group chat found out?",
             "a": [
               {
                 "w": "jaehyun",
-                "x": "The group chat. Mingyu just kept typing his name."
+                "x": "Yeah. He kept asking if they'd got the wrong person. I had no idea what to say to him. What would you say?"
               }
             ]
           }
@@ -202,11 +202,11 @@
         "ok": [
           {
             "w": "jaehyun",
-            "x": "…Okay. I posted it. Mingyu sent it to the chat and I put it up."
+            "x": "Okay, I put it up. Mingyu sent it to our chat first. Happy?"
           },
           {
             "w": "jaehyun",
-            "x": "It's a joke account. That's the whole point of it."
+            "x": "People had already seen it before I posted it. I know that's a shit excuse. I'm telling you how it happened."
           }
         ],
         "press": [
@@ -250,11 +250,11 @@
         "ok": [
           {
             "w": "jaehyun",
-            "x": "Fine. Jimin wrote it. I copied it word for word."
+            "x": "...That's Jimin's message. Yeah. I copied it."
           },
           {
             "w": "jaehyun",
-            "x": "He always wrote the good ones. He just never wanted his name on them."
+            "x": "He could say whatever he wanted in the chat. I was the idiot who put it where everyone could see. Does that answer it?"
           }
         ],
         "press": [
@@ -311,20 +311,20 @@
         "min": 1,
         "qs": [
           {
-            "q": "How did you know Jimin?",
+            "q": "Why did he keep your number after you graduated?",
             "a": [
               {
                 "w": "yoongi",
-                "x": "Same school, two years apart. Then he found out what I could get."
+                "x": "We weren't mates. I was useful to him. There's a difference."
               }
             ]
           },
           {
-            "q": "When did you last see him?",
+            "q": "What did he do when you turned him down on the seventh?",
             "a": [
               {
                 "w": "yoongi",
-                "x": "Saturday. The seventh. He wanted stuff for a party on the twentieth. I told him I was out."
+                "x": "He still had a party to sort out for the twentieth. Told him I was out. I'm sure he thought I'd change my mind."
               }
             ]
           },
@@ -374,15 +374,15 @@
         "ok": [
           {
             "w": "yoongi",
-            "x": "…July. The sea house. A sophomore. She took too much and couldn't stay awake."
+            "x": "July. Sea house. A sophomore. I remember trying to get her to look at me and she couldn't keep her eyes open."
           },
           {
             "w": "yoongi",
-            "x": "Taehyung said hospital. Jimin said no. He put her in a car and sent her home."
+            "x": "Tae wanted a hospital. Jimin said no. He put her in a car, sent her home."
           },
           {
             "w": "yoongi",
-            "x": "I should have called someone myself. I didn't."
+            "x": "I was the oldest one there. I could've made the call. That's on me."
           }
         ],
         "press": [
@@ -439,29 +439,29 @@
         "min": 1,
         "qs": [
           {
-            "q": "Why did you stop being friends?",
+            "q": "When you stopped speaking to Jimin, did anybody ask you why?",
             "a": [
               {
                 "w": "taehyung",
-                "x": "He did something I couldn't keep watching. Ask me about it another time."
+                "x": "People asked what I'd done to piss him off. Nobody asked what he'd done to anybody else."
               }
             ]
           },
           {
-            "q": "Why did you get the photo taken down?",
+            "q": "Why call Jaehyun rather than report the lunch picture to the school?",
             "a": [
               {
                 "w": "taehyung",
-                "x": "Because I'd watched it happen once already and done nothing."
+                "x": "The school would've spent two days finding the right form. Jaehyun could delete it in two seconds. I'd already watched that shit happen to someone else."
               }
             ]
           },
           {
-            "q": "What's Jungkook to you?",
+            "q": "Does Jungkook know what happened between you and Jimin?",
             "a": [
               {
                 "w": "taehyung",
-                "x": "Someone who deserved one person at this school on his side."
+                "x": "He knows enough to stay away from them. I'm trying to get him through school, not make him sit through the worst year of mine."
               }
             ]
           }
@@ -494,11 +494,11 @@
         "ok": [
           {
             "w": "taehyung",
-            "x": "…Fine. I was helping Jungkook with calculus. Problem seven, then eight."
+            "x": "Right. Fine. We were doing calculus over text. Seven and eight. He couldn't get the sign right on seven."
           },
           {
             "w": "taehyung",
-            "x": "I didn't say because I didn't want his name anywhere near this. He's sixteen."
+            "x": "He already has half the school staring at him. He's sixteen. I didn't want you dragging him back in here just to ask where I was."
           }
         ],
         "press": [
@@ -555,29 +555,29 @@
         "min": 1,
         "qs": [
           {
-            "q": "Where were you on Tuesday night?",
+            "q": "Who can account for you after basketball practice?",
             "a": [
               {
                 "w": "mingyu",
-                "x": "Court till eight, shower, my room. My roommate was there all night."
+                "x": "My roommate. Court finished at eight, I showered and went straight back. He was there when I got in."
               }
             ]
           },
           {
-            "q": "Who took the lunch photo of Jungkook?",
+            "q": "What happened before you sent the lunch picture to your friends?",
             "a": [
               {
                 "w": "mingyu",
-                "x": "…Me. I sent it to the chat. I didn't think Jae would actually post it."
+                "x": "I took it. He was sitting by himself and I thought the guys would laugh. I sent it in the chat. I wasn't thinking about Jae posting it for the whole school to see."
               }
             ]
           },
           {
-            "q": "Did you know Kim Sehyun?",
+            "q": "Did you ever speak to Sehyun outside class?",
             "a": [
               {
                 "w": "mingyu",
-                "x": "Not really. The scholarship guy. He used to correct Mr Lee in calc."
+                "x": "I knew him from calc. He used to correct Mr Lee. I don't think I ever asked him anything that wasn't about school."
               }
             ]
           }
@@ -609,11 +609,11 @@
         "ok": [
           {
             "w": "mingyu",
-            "x": "…"
+            "x": "...Can I see that again?"
           },
           {
             "w": "mingyu",
-            "x": "We weren't at Jimin's. We went to the main building. It was Jimin's idea. I stayed on the stairs, I swear."
+            "x": "Okay. We went to the main building. It was Jimin's idea. I stayed on the stairs. That's where I was, I swear."
           },
           {
             "w": "mingyu",
