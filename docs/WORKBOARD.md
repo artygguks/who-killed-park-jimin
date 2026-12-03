@@ -51,6 +51,8 @@ Order of work, from the author's priorities: story faithfulness â†’ chronology â
 
 ## Done
 
+- #86 Ultimate Edition in [#87](https://github.com/artygguks/who-killed-park-jimin/pull/87). The [release record](ULTIMATE-RELEASE.md) covers the phone and interview changes, Writer export, both endings and independent browser testing.
+
 - #1 Locked interview summaries and French interface fixes.
 - #2 Source of truth in the repo, checked deploys, Writer publishes to GitHub.
 - #29 Endgame Mail attachment access, merged in #32.

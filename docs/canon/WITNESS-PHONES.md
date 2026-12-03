@@ -1,5 +1,7 @@
 # Supplemental witnesses: Jaehyun and Mingyu (#57)
 
+The [Ultimate Edition record](ULTIMATE-EDITION.md) updates the nine-device inventory, independent proof pairings, witness knowledge, and seven follow-up sessions for release #87.
+
 Author requested two individual recovered phones, a private two-person conversation and initial Voice Memos interviews. The six approved original recordings and five interactive follow-ups are unchanged.
 
 - **13 Feb 2026, 12:05 / 13:10:** initial interviews, respectively. Both between the existing Yoongi and Hoseok interviews, available after r_last. These statements are unverified claims, not confirmed alibis. No new required proof, summary documents or audio files.
