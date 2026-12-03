@@ -36,7 +36,7 @@
   function push(s, lines) { (lines || []).forEach(function (l) { s.log.push({ w: l.w, x: l.x, k: l.k }); }); }
   function enter(iv, s) {
     var step = (iv.steps || [])[s.s];
-    s.tries = 0; s.help = 0;
+    s.tries = 0; s.help = 0; s.confrontation = null;
     if (!step) { finish(iv, s); return; }
     if (step.type === 'press') push(s, step.claim);
   }
@@ -91,9 +91,19 @@
       chips = (step.qs || []).map(function (q, i) { if (s.asked[s.s + ':' + i]) { asked++; return ''; } return '<button class="chip glass" data-a="ivAsk" data-id="' + esc(iv.id) + '" data-i="' + i + '">' + esc(q.q) + '</button>'; }).join('');
       if (asked >= (step.min || 1)) chips += '<button class="chip primary" data-a="ivNext" data-id="' + esc(iv.id) + '">Move on ›</button>';
     } else if (step && step.type === 'press') {
-      chips = '<div class="chiphead">He\'s lying. Show him something that proves it.</div><button class="chip primary" data-a="ivPresent" data-id="' + esc(iv.id) + '">' + NS.ic.bookmarkFill.replace(/20/g, '15') + ' Present evidence</button>' +
-        (s.pressed[step.id] ? '' : '<button class="chip glass" data-a="ivPress" data-id="' + esc(iv.id) + '">Press him</button>') +
-        '<button class="chip glass quiet" data-a="ivSkip" data-id="' + esc(iv.id) + '">Let it go</button>';
+      var phase = s.confrontation, challenge = step.challenge;
+      if (phase && phase.id === step.id && challenge) {
+        var choices = challenge.rounds[phase.round] || [];
+        chips = '<div class="chiphead">' + esc(NS.tr('Choose your response')) + '</div>' +
+          choices.map(function (opt, i) {
+            if (phase.used.indexOf(i) >= 0) return '';
+            return '<button class="chip glass" data-a="ivApproach" data-id="' + esc(iv.id) + '" data-i="' + i + '">' + esc(opt.label) + '</button>';
+          }).join('');
+      } else {
+        chips = '<div class="chiphead">' + esc(NS.tr('How do you want to respond?')) + '</div><button class="chip primary" data-a="ivPresent" data-id="' + esc(iv.id) + '">' + NS.ic.bookmarkFill.replace(/20/g, '15') + ' Present evidence</button>' +
+          (s.pressed[step.id] ? '' : '<button class="chip glass" data-a="ivPress" data-id="' + esc(iv.id) + '">Press him</button>');
+      }
+      chips += '<button class="chip glass quiet" data-a="ivSkip" data-id="' + esc(iv.id) + '">Let it go</button>';
     }
     var busy = !!(NS.ivBusy && NS.ivBusy(s));
     if (busy) chips = '';
@@ -113,13 +123,38 @@
   E.act.ivOpen = function (el) { ui.push({ v: 'interview', id: el.dataset.id }); };
   E.act.ivDoc = function (el) { ui.push({ v: 'doc', id: el.dataset.id }); };
   E.act.ivAsk = ivAct(function (iv, s, el) {
-    var step = iv.steps[s.s], q = (step.qs || [])[+el.dataset.i]; if (!q) return;
+    var step = iv.steps[s.s], q = step && (step.qs || [])[+el.dataset.i]; if (s.done || !q || step.type!=='ask' || s.asked[s.s + ':' + el.dataset.i]) return;
     s.asked[s.s + ':' + el.dataset.i] = 1;
     s.log.push({ w: 'me', x: q.q }); push(s, q.a);
   });
-  E.act.ivNext = ivAct(function (iv, s) { s.s++; enter(iv, s); });
-  E.act.ivPress = ivAct(function (iv, s) { var step = iv.steps[s.s]; s.pressed[step.id] = 1; push(s, step.press); });
-  E.act.ivSkip = ivAct(function (iv, s) { var step = iv.steps[s.s]; s.skipped[step.id] = 1; push(s, step.skip); s.log.push({ w: 'sys', x: 'You let it go. He looks relieved.' }); s.s++; enter(iv, s); });
+  E.act.ivNext = ivAct(function (iv, s) { var step=iv.steps[s.s]; if(s.done || !step || step.type!=='ask' || (step.qs||[]).filter(function(q,i){return s.asked[s.s+':'+i];}).length<(step.min||1))return; s.s++; enter(iv, s); });
+  E.act.ivPress = ivAct(function (iv, s) { var step = iv.steps[s.s]; if (!step || step.type !== 'press' || s.done || s.confrontation || s.pressed[step.id]) return; s.pressed[step.id] = 1; push(s, step.press); });
+  function resolveChallenge(iv, s, step) {
+    s.broke[step.id] = 1; push(s, step.ok);
+    ui.sound && ui.sound('unlock');
+    s.s++; enter(iv, s);
+  }
+  E.act.ivApproach = ivAct(function (iv, s, el) {
+    var step = iv.steps[s.s], phase = s.confrontation;
+    if (s.done || !step || step.type !== 'press' || !phase || phase.id !== step.id || !step.challenge) return;
+    var i = Number(el.dataset.i), opt = (step.challenge.rounds[phase.round] || [])[i];
+    if (!opt || phase.used.indexOf(i) >= 0) return;
+    if (phase.round === 0) {
+      push(s, opt.lines);
+      phase.round = 1; phase.used = []; phase.friction = i === 2;
+      return;
+    }
+    phase.used.push(i);
+    if (phase.friction && i === 1 && opt.resolve) {
+      push(s, (opt.lines || []).slice(0, 1));
+      push(s, step.challenge.repair || [{w:iv.who,x:"I need a minute. Stop."}]);
+      return;
+    }
+    push(s, opt.lines);
+    if (opt.resolve) { resolveChallenge(iv, s, step); return; }
+    phase.friction = true;
+  });
+  E.act.ivSkip = ivAct(function (iv, s) { var step = iv.steps[s.s]; if(s.done || !step || step.type!=='press')return; s.skipped[step.id] = 1; push(s, step.skip); s.log.push({ w: 'sys', x: 'You let it go. He looks relieved.' }); s.s++; enter(iv, s); });
   E.act.ivReset = function (el) {
     var iv = NS.rec('interviews', el.dataset.id); if (!iv) return;
     ui.dialog({ title: 'Start over', text: iv.title, buttons: [{ label: 'Cancel' }, { label: 'Start over', pri: true, fn: function () { delete NS.S.iv[iv.id]; rerenderBottom(); } }] });
@@ -133,14 +168,16 @@
     var iv = NS.rec('interviews', el.dataset.id); if (!iv) return;
     var s = ivState(iv.id), step = iv.steps[s.s], k = el.dataset.k;
     ui.closeLayer();
-    if (!step || step.type !== 'press') return;
+    if (s.done || !step || step.type !== 'press' || s.confrontation) return;
     var info = NS.itemInfo(k);
+    if (!info || NS.S.savedOrder.indexOf(k) < 0) return;
     if (info?.optional) { ui.toast(NS.optionalEvidenceResponse(info)); return; }
     s.log.push({ w: 'ev', k: k });
     if ((step.accept || []).indexOf(k) >= 0) {
-      s.broke[step.id] = 1; push(s, step.ok);
-      ui.sound && ui.sound('unlock');
-      s.s++; enter(iv, s);
+      if (step.challenge && step.challenge.rounds && step.challenge.rounds.length === 2) {
+        s.confrontation = {id:step.id, round:0, used:[], friction:false, evidence:k};
+        push(s, step.challenge.denial);
+      } else resolveChallenge(iv, s, step);
     } else {
       s.tries++;
       s.log.push({ w: 'sys', x: step.bad || 'That doesn\'t prove anything.' });
