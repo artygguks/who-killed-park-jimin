@@ -161,6 +161,76 @@ function validateComment(comments,id,parent){
   }
   return true;
 }
+// Work on the list locally until Save changes. Removing a slide never deletes
+// the underlying photo; replacing one creates a separate world photo.
+function postPhotosEditor(post,status,setBusy,selectedIndex){
+  const original=(post.imgs||[]).slice();
+  let rows=original.map(id=>({id})), dirty=false, busy=false;
+  const initialSelection=rows[selectedIndex];
+  const fieldset=document.createElement('fieldset');
+  fieldset.className='wi-order wi-post-photos';
+  const legend=document.createElement('legend');legend.textContent='Post photos';
+  const list=document.createElement('div'),count=document.createElement('p');
+  const add=document.createElement('input');add.type='file';add.accept='image/*';add.multiple=true;
+  const label=document.createElement('label');label.textContent='Add photos (select multiple)';label.append(add);
+  fieldset.append(legend,count,list,label);
+  const control=(name,action,disabled=false)=>{
+    const b=document.createElement('button');b.type='button';b.textContent=name;
+    b.disabled=disabled||busy;b.onclick=action;return b;
+  };
+  async function upload(files,row){
+    if(busy||!files.length)return;
+    busy=true;setBusy(true);render();
+    let failures=0,added=0;
+    try{
+      for(const file of files){
+        try{
+          const url=await NS.author.imageFile(file);
+          if(row)row.url=url;else rows.push({url});
+          dirty=true;added++;
+        }catch{failures++;}
+      }
+      status.textContent=(added?added+' photo(s) ready to save. ':'')+(failures?failures+' could not be read; try JPEG or PNG.':'');
+    }finally{busy=false;setBusy(false);render();}
+  }
+  function render(){
+    count.textContent=rows.length+' photo'+(rows.length===1?'':'s')+' · order shown below';
+    list.replaceChildren();
+    rows.forEach((row,index)=>{
+      const item=document.createElement('div');item.className='wi-order-row wi-photo-row';
+      const img=document.createElement('img');img.src=row.url||h.photoUrl(row.id);img.alt='Photo '+(index+1);img.loading='lazy';
+      const name=document.createElement('span');name.textContent='Photo '+(index+1)+(row.url?' · new upload':'')+(row===initialSelection?' · selected':'');
+      const replace=document.createElement('input');replace.type='file';replace.accept='image/*';replace.hidden=true;
+      replace.onchange=()=>{const file=replace.files[0];if(file)upload([file],row);};
+      const move=offset=>{const i=index+offset;[rows[index],rows[i]]=[rows[i],rows[index]];dirty=true;render();};
+      const actions=document.createElement('div');actions.className='wi-photo-actions';
+      actions.append(control('↑',()=>move(-1),index===0),control('↓',()=>move(1),index===rows.length-1),
+        control('Replace',()=>replace.click()),control('Remove',()=>{rows.splice(index,1);dirty=true;render();}));
+      ['Move photo '+(index+1)+' up','Move photo '+(index+1)+' down','Replace photo '+(index+1),'Remove photo '+(index+1)].forEach((a,i)=>actions.children[i].setAttribute('aria-label',a));
+      item.append(img,name,actions,replace);list.append(item);
+    });
+    add.disabled=busy;
+  }
+  add.onchange=()=>{const files=Array.from(add.files||[]);add.value='';upload(files);};
+  render();
+  return {element:fieldset,get dirty(){return dirty;},
+    apply(fresh,records){
+      if(!dirty)return true;
+      if(JSON.stringify(fresh.imgs||[])!==JSON.stringify(original)){
+        status.textContent='The photo list changed. Reopen this post before saving.';return false;
+      }
+      const used=new Set();
+      fresh.imgs=rows.map(row=>{
+        if(!row.url)return row.id;
+        let id;do{id=NS.uid('p_studio');}while(used.has(id)||rec('photos',id));used.add(id);
+        const old=row.id?rec('photos',row.id):null;
+        records['photos/'+id]={id,device:'world',t:fresh.t,cap:old?.cap||'',alt:old?.alt||'Instagram photo',src:row.url,studioReplaced:true};
+        return id;
+      });
+      return true;
+    }
+  };
+}
 function open(t){
 if(document.getElementById('wi-dialog'))return;
 if(!t)return notify('Open the item you want to edit first');
@@ -177,9 +247,12 @@ const boolFields=new Set(['mod','removed','resolve','pause','breakOnRefusal']);
 const jsonErrors=new Set();
 const fields=interviewFields[t.type]|| (t.forumUser?['name','about']:t.commentId?['by','body','t','score','parent','mod','removed','cites','rel','authorNote']:isMsg?['x','f','t']:isOpt?['label']:musicTrack?['title','artist','album','year','added','addedBy']:musicEntry?['playlist','track','t']:fieldSets[t.table]||[]);
 const appImages=musicTrack?['cover','artistImage']:musicPlaylist?['cover']:musicProfile||t.forumUser?['avatar']:forumCommunity?['banner','avatar']:forumPost?['image']:[];
-const imageFields=t.appImage&&appImages.includes(t.appImage)?[t.appImage]:appImages.length?appImages:t.field==='postImage'?['postImage']:t.field?['avatar','banner','src'].includes(t.field)?[t.field]:[]:({contacts:['avatar'],characters:['avatar'],profiles:['avatar','banner'],convs:isMsg?[]:['avatar'],photos:['src'],devices:['wallpaper']}[t.table]||[]);
+const instagramPost=t.table==='posts'&&base.app==='glimpse'&&!base.story&&!t.path.length;
+const imageFields=instagramPost?[]:t.appImage&&appImages.includes(t.appImage)?[t.appImage]:appImages.length?appImages:t.field==='postImage'?['postImage']:t.field?['avatar','banner','src'].includes(t.field)?[t.field]:[]:({contacts:['avatar'],characters:['avatar'],profiles:['avatar','banner'],convs:isMsg?[]:['avatar'],photos:['src'],devices:['wallpaper']}[t.table]||[]);
 const modal=document.createElement('div');modal.id='wi-dialog';modal.innerHTML='<section role="dialog" aria-modal="true"><header><b>Edit here</b><button type="button" data-close aria-label="Close">×</button></header><div class="wi-info">'+esc(t.table+' / '+t.id+(isMsg?' / '+t.messageId:''))+'</div><div class="wi-fields"></div><div class="wi-images"></div><div class="wi-status" aria-live="polite"></div><footer><button type="button" data-more>Full record</button><button type="button" data-close>Cancel</button><button type="button" data-save>Save changes</button></footer></section>';
 document.body.append(modal);const fieldsBox=modal.querySelector('.wi-fields'),images=modal.querySelector('.wi-images'),status=modal.querySelector('.wi-status');const changes={};let pending=false;
+const photoEditor=instagramPost?postPhotosEditor(base,status,busy=>{pending=busy;modal.querySelector('[data-save]').disabled=busy;},t.index):null;
+if(photoEditor)images.append(photoEditor.element);
 for(const f of fields){
   const label=document.createElement('label');
   label.textContent=names[f]||f;
@@ -249,7 +322,8 @@ if(forumCommunity&&Object.hasOwn(changes,'name')&&!/^[a-zA-Z0-9_]{3,21}$/.test(c
 }
 if(t.type && (!dest || JSON.stringify(dest)!==JSON.stringify(obj))){status.textContent='This branch changed. Reopen it before editing.';return;}
 Object.assign(dest,changes);const records={};if(inlineFr&&french.length){dest.fr={...dest.fr};for(const item of french)dest.fr[item.f]=item.value;records[t.table+'/'+t.id]=fresh;}for(const [f,url] of Object.entries(uploaded)){if(f==='postImage'){const p=clone(rec('photos',t.photo));if(!p)continue;p.id='p_studio_'+t.id+'_'+t.index;p.device='world';p.src=url;delete p.pending;p.studioReplaced=true;fresh.imgs[t.index]=p.id;records['photos/'+p.id]=p;}else if(f==='wallpaper'){fresh.wallpaper={...fresh.wallpaper,img:url};}else{dest[f]=url;if(t.table==='photos'){delete dest.pending;dest.studioReplaced=true;}}}
-if(Object.keys(changes).length||Object.keys(uploaded).length)records[t.table+'/'+t.id]=fresh;
+if(photoEditor&&!photoEditor.apply(fresh,records))return;
+if(Object.keys(changes).length||Object.keys(uploaded).length||photoEditor?.dirty)records[t.table+'/'+t.id]=fresh;
 if(!inlineFr&&!musicTrack&&!musicEntry&&(french.length||Object.keys(changes).some(f=>typeof obj[f]==='string'&&(NS.M.frenchEdits?.[obj[f]]!==undefined||window.NS_LOCALES?.fr?.[obj[f]]!==undefined)))){const meta=clone(NS.M);meta.frenchEdits={...meta.frenchEdits};for(const f of Object.keys(changes)){const original=obj[f];if(typeof original==='string'&&typeof changes[f]==='string'&&changes[f]!==original){const translation=meta.frenchEdits[original]??window.NS_LOCALES?.fr?.[original];if(translation!==undefined)meta.frenchEdits[changes[f]]=translation;}}for(const item of french)meta.frenchEdits[changes[item.f]??obj[item.f]]=item.value;records['meta/'+meta.id]=meta;}
 if(t.type==='line' && changes.x && NS.S.iv?.[t.id]){
   for(const entry of NS.S.iv[t.id].log)if(entry.w===obj.w && entry.x===obj.x){entry.x=changes.x;if(changes.w)entry.w=changes.w;}
@@ -276,6 +350,6 @@ const init=ST.init;ST.init=function(){
   document.body.classList.add('st-phone');NS.ui.fit();update();
 };
 document.addEventListener('click',e=>{if(document.getElementById('wi-dialog')||!editing||!NS.preview.studio||!e.target.closest('#os')||e.target.closest('#layer,.dlg,.nav,.phone-back,.socbar,.homebar,[data-a="restart"],[data-a="back"],[data-a="phoneBack"],[data-a="tab"],[data-a="openApp"],[data-a="switcher"]'))return;const t=target(e.target);if(!t)return;e.preventDefault();e.stopImmediatePropagation();open(t);},true);
-const style=document.createElement('style');style.id='writer-inline-style';style.textContent='#wi-bar{display:none;position:fixed;z-index:10001;left:50%;bottom:max(8px,env(safe-area-inset-bottom));transform:translateX(-50%);gap:5px;padding:6px;border:1px solid #ffffff35;border-radius:16px;background:#202124ed;color:white;box-shadow:0 6px 25px #0005;white-space:nowrap}body.studio-on #wi-bar{display:flex}#wi-bar{max-width:calc(100vw - 16px);flex-wrap:wrap;justify-content:center;white-space:normal}#wi-bar select{border:1px solid #ffffff35;border-radius:10px;background:#303238;color:white;font:600 13px system-ui;padding:9px;max-width:150px}#wi-bar button,#wi-dialog button{border:0;border-radius:10px;padding:10px;background:#43454b;color:white;font:600 13px system-ui;cursor:pointer}#wi-bar button:disabled{opacity:.35}#wi-bar [data-mode],#wi-dialog [data-save]{background:#1967d2}#wi-dialog{position:fixed;inset:0;z-index:10002;background:#0006;display:grid;place-items:center;padding:12px;font:15px system-ui;color:#eee}#wi-dialog section{width:min(440px,100%);max-height:85dvh;overflow:auto;background:#202124;border:1px solid #53565b;border-radius:20px;padding:15px;box-shadow:0 15px 60px #0008}#wi-dialog header,#wi-dialog footer{display:flex;gap:8px;align-items:center;justify-content:space-between}#wi-dialog .wi-info{font-size:12px;color:#aab1bb;margin:6px 0 12px;overflow-wrap:anywhere}#wi-dialog label{display:block;font-size:13px;font-weight:600;margin:12px 0}#wi-dialog input,#wi-dialog textarea{display:block;width:100%;margin-top:5px;padding:10px;border:1px solid #666;background:#303238;color:white;border-radius:9px;font:16px system-ui;box-sizing:border-box}#wi-dialog .wi-status{font-size:13px;margin:9px 0;color:#a8cdfb}#wi-dialog .wi-order{border:1px solid #666;border-radius:8px;margin:12px 0;padding:8px}#wi-dialog .wi-order-row{display:flex;align-items:center;gap:4px;padding:4px 0}#wi-dialog .wi-order-row span{flex:1;min-width:0;overflow-wrap:anywhere}#wi-dialog .wi-order-row button:disabled{opacity:.35}#wi-dialog input[type=checkbox]{width:auto;margin:8px 0}#wi-dialog select{max-width:100%;margin:8px 5px 8px 0}.wi-editing #os [data-w-record],.wi-editing #os [data-lp],.wi-editing #os [data-w-contact],.wi-editing #os [data-w-profile]{cursor:crosshair}';
+const style=document.createElement('style');style.id='writer-inline-style';style.textContent='#wi-bar{display:none;position:fixed;z-index:10001;left:50%;bottom:max(8px,env(safe-area-inset-bottom));transform:translateX(-50%);gap:5px;padding:6px;border:1px solid #ffffff35;border-radius:16px;background:#202124ed;color:white;box-shadow:0 6px 25px #0005;white-space:nowrap}body.studio-on #wi-bar{display:flex}#wi-bar{max-width:calc(100vw - 16px);flex-wrap:wrap;justify-content:center;white-space:normal}#wi-bar select{border:1px solid #ffffff35;border-radius:10px;background:#303238;color:white;font:600 13px system-ui;padding:9px;max-width:150px}#wi-bar button,#wi-dialog button{border:0;border-radius:10px;padding:10px;background:#43454b;color:white;font:600 13px system-ui;cursor:pointer}#wi-bar button:disabled{opacity:.35}#wi-bar [data-mode],#wi-dialog [data-save]{background:#1967d2}#wi-dialog{position:fixed;inset:0;z-index:10002;background:#0006;display:grid;place-items:center;padding:12px;font:15px system-ui;color:#eee}#wi-dialog section{width:min(440px,100%);max-height:85dvh;overflow:auto;background:#202124;border:1px solid #53565b;border-radius:20px;padding:15px;box-shadow:0 15px 60px #0008}#wi-dialog header,#wi-dialog footer{display:flex;gap:8px;align-items:center;justify-content:space-between}#wi-dialog .wi-info{font-size:12px;color:#aab1bb;margin:6px 0 12px;overflow-wrap:anywhere}#wi-dialog label{display:block;font-size:13px;font-weight:600;margin:12px 0}#wi-dialog input,#wi-dialog textarea{display:block;width:100%;margin-top:5px;padding:10px;border:1px solid #666;background:#303238;color:white;border-radius:9px;font:16px system-ui;box-sizing:border-box}#wi-dialog .wi-status{font-size:13px;margin:9px 0;color:#a8cdfb}#wi-dialog .wi-order{border:1px solid #666;border-radius:8px;margin:12px 0;padding:8px}#wi-dialog .wi-order-row{display:flex;align-items:center;gap:4px;padding:4px 0}#wi-dialog .wi-order-row span{flex:1;min-width:0;overflow-wrap:anywhere}#wi-dialog .wi-order-row button:disabled{opacity:.35}#wi-dialog .wi-photo-row{flex-wrap:wrap;border-bottom:1px solid #ffffff20;padding:8px 0}#wi-dialog .wi-photo-row img{width:64px;height:64px;object-fit:cover;border-radius:8px}#wi-dialog .wi-photo-actions{display:flex;flex-wrap:wrap;gap:4px}#wi-dialog .wi-photo-row button{padding:7px}#wi-dialog .wi-photo-row input[hidden]{display:none}#wi-dialog .wi-post-photos p{font-size:13px;color:#aab1bb}#wi-dialog input[type=checkbox]{width:auto;margin:8px 0}#wi-dialog select{max-width:100%;margin:8px 5px 8px 0}.wi-editing #os [data-w-record],.wi-editing #os [data-lp],.wi-editing #os [data-w-contact],.wi-editing #os [data-w-profile]{cursor:crosshair}';
 document.head.append(style);
 })(window.NS);
