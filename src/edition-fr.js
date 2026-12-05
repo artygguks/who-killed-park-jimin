@@ -321,5 +321,8 @@ Object.assign(window.NS_LOCALES.fr, {
   "feb 13": "13 février",
   "If any of this touches something in your own life, please reach out to someone you trust or to a local helpline. Your progress saves automatically in this browser.": "Si cette histoire fait écho à quelque chose dans votre vie, parlez-en à une personne de confiance ou contactez une ligne d’écoute près de chez vous. Votre progression est enregistrée automatiquement dans ce navigateur.",
   "If you are struggling, help is available. Speak to someone you trust or contact a local helpline.": "Si vous traversez une période difficile, vous pouvez trouver de l’aide. Parlez-en à une personne de confiance ou contactez une ligne d’écoute près de chez vous.",
-  "Jung Hoseok says the same. He went to meet him just after nine and Jimin was already gone.": "Jung Hoseok dit pareil. Il avait rendez-vous avec lui juste après neuf heures et Jimin était déjà parti"
+  "Jung Hoseok says the same. He went to meet him just after nine and Jimin was already gone.": "Jung Hoseok dit pareil. Il avait rendez-vous avec lui juste après neuf heures et Jimin était déjà parti",
+  "Folders": "Dossiers",
+  "Edit": "Modifier",
+  "No additional text": "Aucun texte supplémentaire"
 });
