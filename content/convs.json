@@ -5742,5 +5742,219 @@
         "x": "blocked on every platform soon"
       }
     ]
+  },
+  "c_w_jh_dad": {
+    "id": "c_w_jh_dad",
+    "devices": [
+      "jaehyun"
+    ],
+    "members": [
+      "jaehyun",
+      "jh_dad"
+    ],
+    "req": [
+      "ev:e_witness_phones",
+      "req:r_social",
+      "view:d_cctv_2025",
+      "iv:iv_jaehyun",
+      "iv:iv_mingyu",
+      "dev:jaehyun"
+    ],
+    "msgs": [
+      {
+        "id": "n1",
+        "f": "jh_dad",
+        "t": "2026-02-07T18:40",
+        "x": "Seven o’clock. Navy jacket."
+      },
+      {
+        "id": "n2",
+        "f": "jaehyun",
+        "t": "2026-02-07T18:44",
+        "x": "i know"
+      },
+      {
+        "id": "n3",
+        "f": "jh_dad",
+        "t": "2026-02-11T10:12",
+        "x": "Your mother told me. Was he a friend of yours?"
+      },
+      {
+        "id": "n4",
+        "f": "jaehyun",
+        "t": "2026-02-11T10:31",
+        "x": "yes"
+      },
+      {
+        "id": "n5",
+        "f": "jh_dad",
+        "t": "2026-02-11T10:33",
+        "x": "I’m sorry. Stay in your room until the school says otherwise."
+      },
+      {
+        "id": "n6",
+        "f": "jh_dad",
+        "t": "2026-02-13T09:48",
+        "x": "The school called. The police want to speak to some students today."
+      },
+      {
+        "id": "n7",
+        "f": "jh_dad",
+        "t": "2026-02-13T09:49",
+        "x": "If they ask you anything you are unsure about, you wait for me."
+      },
+      {
+        "id": "n8",
+        "f": "jaehyun",
+        "t": "2026-02-13T09:55",
+        "x": "dad its literally just questions. they said parents dont need to come"
+      },
+      {
+        "id": "n9",
+        "f": "jh_dad",
+        "t": "2026-02-13T09:56",
+        "x": "Then call me the moment it’s over."
+      },
+      {
+        "id": "n10",
+        "f": "jh_dad",
+        "t": "2026-02-13T13:29",
+        "x": "Well?"
+      },
+      {
+        "id": "n11",
+        "f": "jh_dad",
+        "t": "2026-02-13T13:40",
+        "x": "Next time I am in the room. That is not a discussion."
+      },
+      {
+        "id": "n12",
+        "f": "jh_dad",
+        "t": "2026-02-17T20:02",
+        "x": "Have you eaten?"
+      },
+      {
+        "id": "n13",
+        "f": "jaehyun",
+        "t": "2026-02-17T20:40",
+        "x": "yeah"
+      }
+    ]
+  },
+  "c_w_mg_mom": {
+    "id": "c_w_mg_mom",
+    "devices": [
+      "mingyu"
+    ],
+    "members": [
+      "mingyu",
+      "mg_mom"
+    ],
+    "req": [
+      "ev:e_witness_phones",
+      "req:r_social",
+      "view:d_cctv_2025",
+      "iv:iv_jaehyun",
+      "iv:iv_mingyu",
+      "dev:mingyu"
+    ],
+    "msgs": [
+      {
+        "id": "n1",
+        "f": "mg_mom",
+        "t": "2026-02-02T08:10",
+        "x": "Did you take your vitamins"
+      },
+      {
+        "id": "n2",
+        "f": "mingyu",
+        "t": "2026-02-02T08:31",
+        "x": "yes"
+      },
+      {
+        "id": "n3",
+        "f": "mg_mom",
+        "t": "2026-02-02T08:31",
+        "x": "Liar 😊"
+      },
+      {
+        "id": "n4",
+        "f": "mg_mom",
+        "t": "2026-02-11T09:58",
+        "x": "Mingyu-ya. Another mother just called me. Is it Jimin? Your Jimin?"
+      },
+      {
+        "id": "n5",
+        "f": "mg_mom",
+        "t": "2026-02-11T10:15",
+        "x": "I’m coming Saturday. Don’t argue."
+      },
+      {
+        "id": "n6",
+        "f": "mingyu",
+        "t": "2026-02-11T10:16",
+        "x": "ok"
+      },
+      {
+        "id": "n7",
+        "f": "mg_mom",
+        "t": "2026-02-13T13:46",
+        "x": "Did the police speak to you?"
+      },
+      {
+        "id": "n8",
+        "f": "mingyu",
+        "t": "2026-02-13T13:48",
+        "x": "yeah. it was fine. mostly about some lunch thing"
+      },
+      {
+        "id": "n9",
+        "f": "mg_mom",
+        "t": "2026-02-13T13:49",
+        "x": "Do you want Appa there next time?"
+      },
+      {
+        "id": "n10",
+        "f": "mingyu",
+        "t": "2026-02-13T13:52",
+        "x": "there’s not gonna be a next time mom"
+      },
+      {
+        "id": "n11",
+        "f": "mingyu",
+        "t": "2026-02-14T09:05",
+        "x": "i cancelled the kids today. couldnt do it"
+      },
+      {
+        "id": "n12",
+        "f": "mg_mom",
+        "t": "2026-02-14T09:06",
+        "x": "That’s okay. They’ll still be there next week."
+      },
+      {
+        "id": "n13",
+        "f": "mg_mom",
+        "t": "2026-02-14T12:30",
+        "x": "Outside your building. Come down, I brought food"
+      },
+      {
+        "id": "n14",
+        "f": "mingyu",
+        "t": "2026-02-14T12:31",
+        "x": "omw"
+      },
+      {
+        "id": "n15",
+        "f": "mingyu",
+        "t": "2026-02-18T19:20",
+        "x": "went to the court today"
+      },
+      {
+        "id": "n16",
+        "f": "mg_mom",
+        "t": "2026-02-18T19:21",
+        "x": "Good boy 🥹"
+      }
+    ]
   }
 }

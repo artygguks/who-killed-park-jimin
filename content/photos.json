@@ -1783,5 +1783,174 @@
     "albums": [
       "Recents"
     ]
+  },
+  "p_jae_fair": {
+    "id": "p_jae_fair",
+    "device": "jaehyun",
+    "t": "2025-12-12T18:32",
+    "gen": {
+      "s": "people",
+      "n": 3,
+      "place": "restaurant",
+      "tone": "gold",
+      "center": 1
+    },
+    "alt": "Three people under warm string lights at the winter fundraiser, turned away from the camera.",
+    "albums": [
+      "Recents"
+    ],
+    "pending": true,
+    "cap": "raffle"
+  },
+  "p_jae_window": {
+    "id": "p_jae_window",
+    "device": "jaehyun",
+    "t": "2026-01-16T16:58",
+    "gen": {
+      "s": "sky",
+      "tone": "gold",
+      "sun": true
+    },
+    "alt": "Late sun through a classroom window.",
+    "albums": [
+      "Recents"
+    ],
+    "pending": true,
+    "cap": "16:58"
+  },
+  "p_jae_hoodie": {
+    "id": "p_jae_hoodie",
+    "device": "jaehyun",
+    "t": "2026-02-06T16:20",
+    "gen": {
+      "s": "text",
+      "text": "Order confirmed ✓\n\nCouncil hoodie — black\nSize L\n\nPick up: council office",
+      "bg": "#f2f2f7",
+      "size": 20,
+      "fg": "#111111"
+    },
+    "alt": "A screenshot of a hoodie order confirmation.",
+    "albums": [
+      "Recents"
+    ]
+  },
+  "p_jae_storage": {
+    "id": "p_jae_storage",
+    "device": "jaehyun",
+    "t": "2026-02-08T11:20",
+    "gen": {
+      "s": "text",
+      "text": "iPhone Storage\n\n231.4 GB of 256 GB used\n\nPhotos · 142 GB\nSystem Data · 41 GB\nMessages · 18 GB",
+      "bg": "#1c1c1e",
+      "size": 18
+    },
+    "alt": "A screenshot of an almost full phone storage screen.",
+    "albums": [
+      "Recents"
+    ]
+  },
+  "p_jae_city": {
+    "id": "p_jae_city",
+    "device": "jaehyun",
+    "t": "2026-02-14T01:12",
+    "gen": {
+      "s": "city",
+      "tone": "night"
+    },
+    "alt": "City lights at night from a high window.",
+    "albums": [
+      "Recents"
+    ],
+    "pending": true
+  },
+  "p_mg_win": {
+    "id": "p_mg_win",
+    "device": "mingyu",
+    "t": "2026-01-09T20:41",
+    "gen": {
+      "s": "gym"
+    },
+    "alt": "An empty gym after a game, the lights still on.",
+    "albums": [
+      "Recents"
+    ],
+    "pending": true,
+    "cap": "61–58 🏀"
+  },
+  "p_mg_score": {
+    "id": "p_mg_score",
+    "device": "mingyu",
+    "t": "2026-01-30T21:40",
+    "gen": {
+      "s": "text",
+      "text": "HOME 54\nGUEST 56",
+      "bg": "#111111",
+      "size": 34
+    },
+    "alt": "A scoreboard: home 54, guest 56.",
+    "albums": [
+      "Recents"
+    ]
+  },
+  "p_mg_tteok": {
+    "id": "p_mg_tteok",
+    "device": "mingyu",
+    "t": "2026-02-05T18:30",
+    "gen": {
+      "s": "food",
+      "kind": "tteok"
+    },
+    "alt": "A plate of tteokbokki.",
+    "albums": [
+      "Recents"
+    ],
+    "pending": true,
+    "cap": "bribe accepted"
+  },
+  "p_mg_card": {
+    "id": "p_mg_card",
+    "device": "mingyu",
+    "t": "2026-02-07T12:10",
+    "gen": {
+      "s": "paper",
+      "title": "FOR COACH GYU",
+      "text": "you are the best coach\n(after coach yoon)\n🏀🏀🏀",
+      "hand": "from Ara"
+    },
+    "alt": "A child’s drawing for “Coach Gyu”.",
+    "albums": [
+      "Recents"
+    ],
+    "cap": "framing this"
+  },
+  "p_jae_plan": {
+    "id": "p_jae_plan",
+    "device": "jaehyun",
+    "t": "2026-02-09T21:30",
+    "gen": {
+      "s": "paper",
+      "title": "WINTER — p. 42",
+      "text": "fair (2) — raffle + stage\ncouncil (retake!!)\nbasketball (??)\ndance — TBC w/ hobi",
+      "hand": "J."
+    },
+    "alt": "A hand-drawn plan for a yearbook page.",
+    "albums": [
+      "Recents"
+    ]
+  },
+  "p_mg_drills": {
+    "id": "p_mg_drills",
+    "device": "mingyu",
+    "t": "2026-01-31T10:20",
+    "gen": {
+      "s": "paper",
+      "title": "SAT DRILLS",
+      "text": "1. form shooting — 5 min\n2. red tape relay\n3. free throws — losers pick up the balls",
+      "hand": "Coach Yoon"
+    },
+    "alt": "A drill sheet for the Saturday children’s session.",
+    "albums": [
+      "Recents"
+    ]
   }
 }
