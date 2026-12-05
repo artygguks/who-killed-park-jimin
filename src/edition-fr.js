@@ -1,5 +1,45 @@
 /* Additional French text for witness sessions and phone extractions. */
 
+/* French glossary pass (Claude, final review): police “interview” is « audition », the east visitor lot is a car park,
+   yearbook is « album de promo », film roll is « pellicule », the sea house is « la maison de la mer ». Placed first so
+   it overrides locale-data.js without touching blocks other open PRs edit. */
+Object.assign(window.NS_LOCALES.fr, {
+  "03:10 “It’s done.” · 05:20 body found · 05:47 Seokjin arrives · interviews (Taehyung, Jungkook)": "03:10 « C’est fait. » · 05:20 découverte du corps · 05:47 arrivée de Seokjin · auditions (Taehyung, Jungkook)",
+  "Access door at 6F maintenance stairwell found": "Porte d’accès trouvée dans l’escalier de service du 6e niveau",
+  "Access: maintenance stairwell from 6F. Door lock unreliable.": "Accès : escalier de service depuis le 6e niveau. Serrure peu fiable.",
+  "Declined while in an interview room.": "Refusé pendant une audition.",
+  "Det. Kim Namjoon added 3 documents to Case Files: lab note, night guard re-interview, east visitor lot plate log.": "Le Dét. Kim Namjoon a ajouté 3 documents aux dossiers d’enquête : note du laboratoire, nouvelle audition du gardien de nuit, relevé des plaques du parking visiteurs est.",
+  "Family records for KSH-2025-0215 released at the request of Det. Kim Namjoon. A family relation certificate was added to Case Files.": "Documents d’état civil liés à KSH-2025-0215 communiqués à la demande du Dét. Kim Namjoon. Un certificat de relations familiales a été ajouté aux dossiers d’enquête.",
+  "East visitor lot": "Parking visiteurs est",
+  "east visitor lot": "parking visiteurs est",
+  "East visitor lot — plate log, 10 Feb 2026": "Parking visiteurs est — relevé des plaques, 10 février 2026",
+  "Hanseong Academy · east visitor lot": "Académie Hanseong · parking visiteurs est",
+  "Seokjin’s car enters the east visitor lot": "La voiture de Seokjin entre au parking visiteurs est",
+  "Interview room 3": "Salle d’audition 3",
+  "Station · Interview room 3": "Commissariat · salle d’audition 3",
+  "Interview summaries": "Résumés d’audition",
+  "Interview summary": "Résumé d’audition",
+  "+ interview summaries.": "+ résumés d’audition.",
+  "guard re-interview": "Nouvelle audition du gardien",
+  "Read the interview": "Lire l’audition",
+  "Jungkook’s interview summary mentions a photo posted on 27 January. Who was talking about it that day?": "Le résumé d’audition de Jungkook parle d’une photo publiée le 27 janvier. Qui en parlait ce jour-là ?",
+  "The new Case Files (plate log, guard re-interview), the deleted voice memo on his personal phone, and the unsent draft in Jimin’s chat with Hoseok. The plate is in his own personnel email.": "Les nouveaux documents du dossier (relevé des plaques, nouvelle audition du gardien), le mémo vocal supprimé de son téléphone personnel et le brouillon jamais envoyé dans la conversation de Jimin avec Hoseok. La plaque figure dans son propre mail du service du personnel.",
+  "[x] interviews: Kim T., Jeon J. (Wed)": "[x] auditions : Kim T., Jeon J. (mer.)",
+  "(Three days. No student interviews. No social media review. No footage requested.)": "(Trois jours. Aucune audition d’élève. Aucune vérification des réseaux sociaux. Aucune vidéo demandée.)",
+  "Sea house party (19 months before). A sophomore overdoses; Jimin refuses a hospital. Taehyung and Yoongi there": "Soirée à la maison de la mer (19 mois avant). Une élève de seconde fait une overdose ; Jimin refuse l’hôpital. Taehyung et Yoongi sont là",
+  "cars → sea house": "voitures → maison de la mer",
+  "roll 11": "pellicule 11",
+  "mingyu, jaehyun, seoyoung (for appearances), hobi (cars), the yearbook girls, the debate guys": "mingyu, jaehyun, seoyoung (pour la façade), hobi (voitures), les filles de l’album de promo, les gars du club de débat",
+  "hanseong ’27 · yearbook photographer 📸 · shoots film": "hanseong ’27 · photographe de l’album de promo 📸 · argentique",
+  "yearbook photos 📸 ask before you post someone’s face pls": "photos de l’album de promo 📸 demandez avant de poster le visage de quelqu’un svp",
+  "yearbook contender. miracle nobody blinked": "candidate pour l’album de promo. miracle personne a cligné des yeux",
+  "are the yearbook raws still on your card": "les raws de l’album de promo sont encore sur ta carte",
+  "i'm making the yearbook not your portfolio": "je fais l’album de promo pas ton portfolio",
+  "stop dming me for yearbook slots im begging. sol has a list. i have a camera and no administrative skills": "arrêtez de me dm pour les créneaux de l’album de promo je vous en supplie. sol a une liste. moi j’ai un appareil et zéro compétence administrative",
+  "yearbook portraits start monday. take your lanyard off BEFORE you sit down. save me 8 hours of photoshop": "portraits de l’album de promo lundi. retirez votre badge AVANT de vous asseoir. épargnez-moi 8 heures de photoshop",
+  "**Q:** In February you told us “a couple of visitors”. Who?\n**A:** Around nine, a man showed me a police badge. He said he had follow-up questions about an old case and the student was with him. Polite boy. I looked at the badge, not the face.\n\n**Q:** Did you tell anyone?\n**A:** I told the detective who took my statement that morning. He said it would have been one of their team, and not to worry about it.\n\n**Q:** Which detective?\n**A:** The older one. Kim.\n\n*(This is not in the 11 February statement.)*": "**Q :** En février, vous avez parlé de « deux ou trois visiteurs ». De qui s’agissait-il ?\n**R :** Vers neuf heures, un homme m’a montré sa carte de police. Il disait avoir d’autres questions sur une ancienne affaire. L’élève qui était avec lui était poli. J’ai regardé la carte, pas le visage de l’homme.\n\n**Q :** Vous en avez parlé à quelqu’un ?\n**R :** Au policier qui a pris ma déposition ce matin-là. Il m’a dit que ça devait être un collègue et que je n’avais pas à m’en faire.\n\n**Q :** Lequel des deux inspecteurs ?\n**R :** Le plus âgé. Kim.\n\n*Ce passage ne figure pas dans la déposition du 11 février.*"
+});
+
 Object.assign(window.NS_LOCALES.fr, {
   "Selected conversations, social accounts, notes, calendar and Safari history": "Conversations, comptes sociaux, notes, calendrier et historique Safari sélectionnés",
   "send me the original size": "envoie la photo en taille originale",
