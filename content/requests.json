@@ -269,12 +269,12 @@
       "req:r_photo",
       "read:c_jt|view:d_stmt_jk|view:n_tae_letter|search:sehyun|heard:a_int_jk"
     ],
-    "title": "Kim Sehyun",
+    "title": "Choi Sehyun",
     "ask": "A name keeps coming up. Find out what happened to him, and what links him to Jimin.",
-    "brief": "The name **Kim Sehyun** keeps coming up. Find a record of **what happened to him**, and something that **ties Jimin to him**.",
+    "brief": "The name **Choi Sehyun** keeps coming up. Find a record of **what happened to him**, and something that **ties Jimin to him**.",
     "groups": [
       {
-        "label": "What happened to Kim Sehyun",
+        "label": "What happened to Choi Sehyun",
         "any": [
           "web:w_courier_2025",
           "web:w_hanseong_stmt25",
@@ -304,7 +304,7 @@
       {
         "d": 2,
         "msg": "namjoon",
-        "x": "Kim Sehyun. Do you remember that one?"
+        "x": "Choi Sehyun. Do you remember that one?"
       },
       {
         "d": 4,
@@ -340,7 +340,7 @@
       {
         "d": 8,
         "device": "sehyun",
-        "x": "Archived device KSH-2025-0215 (Kim Sehyun, 2025) released to the case by Det. Kim Seokjin."
+        "x": "Archived device CSH-2025-0215 (Choi Sehyun, 2025) released to the case by Det. Kim Seokjin."
       },
       {
         "d": 4,
@@ -663,7 +663,7 @@
         "notify": {
           "app": "evidence",
           "title": "Evidence",
-          "x": "Family records for KSH-2025-0215 released at the request of Det. Kim Namjoon. A family relation certificate was added to Case Files.",
+          "x": "Family records for CSH-2025-0215 released at the request of Det. Kim Namjoon. A family relation certificate was added to Case Files.",
           "go": {
             "dev": "sehyun",
             "app": "messages",

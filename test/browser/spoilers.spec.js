@@ -32,7 +32,7 @@ const URL_=process.env.BASE_URL||'http://localhost:8765/';
     const search=async q=>{const i=p.locator('input[aria-label=Address]');await i.click();await i.fill(q);await i.press('Enter');await p.waitForTimeout(1200);return p.innerText('body');};
     const text=await search('sehyun');
     assert.ok(/Search results/i.test(text),'search results page not shown');
-    assert.ok(/Kim Sehyun wins the regional mathematics olympiad/.test(text),'fair-play name page should still match');
+    assert.ok(/Choi Sehyun wins the regional mathematics olympiad/.test(text),'fair-play name page should still match');
     assert.ok(text.includes('Student, 17, dies in fall at Gangnam private school'),'searching Sehyun at the start should find the 2025 article');
     assert.ok(!/locked|unavailable|not yet/i.test(text.replace(/Lab still can.t get into his phone/,'')),'search must not show a locked message');
     console.log('ok - at the start, searching "sehyun" finds the 2025 article (normal UI only)');
