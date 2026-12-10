@@ -6,6 +6,13 @@
     "caseLine": "Found in the main courtyard at 05:20, Wednesday 11 February. Fall from height. Digital material under examination.",
     "caseStart": "2026-02-11T14:14",
     "startDevice": "seokjin_work",
+    "briefTitle": "Det. Kim Seokjin’s iPhone",
+    "briefCta": "Pick up the phone",
+    "warnIntro": "This is an interactive mystery about the death of a teenager at an elite school. It deals seriously with:",
+    "fictionNote": "This is a fictional adaptation of No Signs of Foul Play (Or, Why Park Jimin Had to Die). The case, characters, accounts and posts belong to this story. The photographs and archival voice clips are credited in Settings.",
+    "supportNote": "If any of this touches something in your own life, please reach out to someone you trust or to a local helpline. Your progress saves automatically in this browser.",
+    "credits": "Adapted from No Signs of Foul Play (Or, Why Park Jimin Had to Die). The case takes place in a fictional Seoul. All social accounts and messages belong to the fictional case. The AO3 bookshelf includes original BTS fanfiction and a link to the author’s profile.",
+    "id": "main",
     "phases": [
       "Status · unexplained death",
       "Status · active investigation",
@@ -19,9 +26,54 @@
       "Status · decision pending",
       "Status · closed"
     ],
+    "warnings": [
+      "Murder, and a death presented as suicide",
+      "References to suicide (nothing is shown or described in detail)",
+      "Bullying, psychological abuse and manipulation",
+      "Grief, guilt, trauma and complicity",
+      "Drug use at parties, including an overdose",
+      "Institutional corruption"
+    ],
+    "spoilerWords": [
+      "half-brother",
+      "half brother",
+      "Choi Sehyun",
+      "same mother"
+    ],
+    "searchKeywords": [
+      "sehyun",
+      "kim sehyun",
+      "hanseong",
+      "scholarship",
+      "bamboo forest",
+      "unfiltered"
+    ],
     "appNames": {
       "glimpse": "Instagram",
       "chirp": "X"
+    },
+    "appIcons": {
+      "messages": "media/icon-messages.webp",
+      "phone": "media/icon-phone.webp",
+      "photos": "media/icon-photos.webp",
+      "calendar": "media/icon-calendar.webp",
+      "notes": "media/icon-notes.webp",
+      "mail": "media/icon-mail.webp",
+      "files": "media/icon-files.webp",
+      "safari": "media/icon-safari.webp",
+      "settings": "media/icon-settings.webp",
+      "voicememos": "media/icon-voicememos.webp",
+      "contacts": "media/icon-contacts.webp",
+      "glimpse": "media/icon-instagram.webp",
+      "chirp": "media/icon-x.webp",
+      "spotify": "media/icon-spotify.png",
+      "reddit": "media/icon-reddit.png"
+    },
+    "frenchEdits": {
+      "prkjmn": "parkjimin.13",
+      "Jimin♣️": "Jimin♣️",
+      "an honour to represent you all this year! let's make it a good one 🤍": "C’est un honneur pour moi de vous représenter cette année. Faisons-en une belle année 🤍",
+      "home cooked food > everything": "les plats maison > tout le reste"
     },
     "threads": [
       {
@@ -56,52 +108,6 @@
         "x": "You can read anything. Now and then, you’ll choose what he says. Save what matters, and work out what happened to Park Jimin."
       }
     ],
-    "briefTitle": "Det. Kim Seokjin’s iPhone",
-    "briefCta": "Pick up the phone",
-    "warnIntro": "This is an interactive mystery about the death of a teenager at an elite school. It deals seriously with:",
-    "warnings": [
-      "Murder, and a death presented as suicide",
-      "References to suicide (nothing is shown or described in detail)",
-      "Bullying, psychological abuse and manipulation",
-      "Grief, guilt, trauma and complicity",
-      "Drug use at parties, including an overdose",
-      "Institutional corruption"
-    ],
-    "fictionNote": "This is a fictional adaptation of No Signs of Foul Play (Or, Why Park Jimin Had to Die). The case, characters, accounts and posts belong to this story. The photographs and archival voice clips are credited in Settings.",
-    "supportNote": "If any of this touches something in your own life, please reach out to someone you trust or to a local helpline. Your progress saves automatically in this browser.",
-    "credits": "Adapted from No Signs of Foul Play (Or, Why Park Jimin Had to Die). The case takes place in a fictional Seoul. All social accounts and messages belong to the fictional case. The AO3 bookshelf includes original BTS fanfiction and a link to the author’s profile.",
-    "spoilerWords": [
-      "half-brother",
-      "half brother",
-      "Choi Sehyun",
-      "same mother"
-    ],
-    "searchKeywords": [
-      "sehyun",
-      "kim sehyun",
-      "hanseong",
-      "scholarship",
-      "bamboo forest",
-      "unfiltered"
-    ],
-    "id": "main",
-    "appIcons": {
-      "messages": "media/icon-messages.webp",
-      "phone": "media/icon-phone.webp",
-      "photos": "media/icon-photos.webp",
-      "calendar": "media/icon-calendar.webp",
-      "notes": "media/icon-notes.webp",
-      "mail": "media/icon-mail.webp",
-      "files": "media/icon-files.webp",
-      "safari": "media/icon-safari.webp",
-      "settings": "media/icon-settings.webp",
-      "voicememos": "media/icon-voicememos.webp",
-      "contacts": "media/icon-contacts.webp",
-      "glimpse": "media/icon-instagram.webp",
-      "chirp": "media/icon-x.webp",
-      "spotify": "media/icon-spotify.png",
-      "reddit": "media/icon-reddit.png"
-    },
     "mediaCredits": [
       {
         "asset": "basket",
