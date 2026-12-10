@@ -1391,24 +1391,41 @@
       : '<div class="dm-compose x"><span class="dm-tools">' + SI.image + '</span><button class="dm-fld" data-a="ro" data-block="send">Start a message</button></div>';
     return view(head + '<div class="scroll notop"><div class="chat">' + intro + (out.length ? out.join('') : '<div class="sys">No messages in this backup.</div>') + '</div></div>' + composer, { bottom: true, cls: (ig ? 'igdm' : 'xdm') + ' sdm' });
   }
+  // A story record retains its evidence identity across its individual photo slides.
+  NS.storySlides = function (stories) {
+    return stories.flatMap(function (s) {
+      var ids = s.imgs && s.imgs.length ? s.imgs : [null];
+      return ids.map(function (id, index) { return { story: s, photo: id, index: index }; });
+    });
+  };
   function openStory(pid, hl) {
     var devId = NS.S.active, me = myProfile('glimpse', devId);
     var ss = profPosts(pid, devId, me && me.id === pid, { story: true }).filter(function (s) { return hl ? s.hl === hl : !s.hl; }).sort(byT);
-    if (!ss.length) return;
-    var host = document.querySelector('#os .appwin.on .stack'); var w = document.createElement('div'); w.className = 'story'; host.appendChild(w);
+    var slides = NS.storySlides(ss);
+    if (!slides.length) return;
+    var host = document.querySelector('#os .appwin.on .stack');
+    if (!host) return;
+     var w = document.createElement('div'); w.className = 'story'; host.appendChild(w);
     var i = 0, t0 = 0, timer = null;
     ui._darkTop = true; ui.renderStatus();
     function draw() {
-      var s = ss[i]; NS.viewed('posts', s.id);
-      w.innerHTML = '<div class="sbars">' + ss.map(function (x, j) { return '<i class="' + (j < i ? 'done' : '') + '"><b' + (j === i ? ' class="cur"' : '') + '></b></i>'; }).join('') + '</div><div class="shd">' + profAv(pid, 32) + '<span data-verbatim>' + esc(profName(pid)) + '</span><span style="opacity:.6;font-weight:400;margin-left:6px">' + vb(agoShort(s.t, NS.socialNow(devId))) + '</span><span style="flex:1"></span><button data-sv="1" style="padding:6px">' + (NS.isSaved('posts:' + s.id) ? NS.ic.bookmarkFill : NS.ic.bookmark) + '</button><button data-x="1" style="padding:6px">' + NS.ic.close + '</button></div><div class="simg" style="background-image:url(\'' + (s.imgs && s.imgs[0] ? h.photoUrl(s.imgs[0]) : '') + '\')"' + h.lp('posts:' + s.id) + '>' + (s.x ? '<div class="stext">' + esc(s.x) + '</div>' : '') + '</div>';
+      var slide = slides[i], s = slide.story; NS.viewed('posts', s.id);
+      w.innerHTML = '<div class="sbars">' + slides.map(function (x, j) { return '<i class="' + (j < i ? 'done' : '') + '"><b' + (j === i ? ' class="cur"' : '') + '></b></i>'; }).join('') + '</div><div class="shd">' + profAv(pid, 32) + '<span data-verbatim>' + esc(profName(pid)) + '</span><span style="opacity:.6;font-weight:400;margin-left:6px">' + vb(agoShort(s.t, NS.socialNow(devId))) + '</span><span style="flex:1"></span><button data-sv="1" style="padding:6px">' + (NS.isSaved('posts:' + s.id) ? NS.ic.bookmarkFill : NS.ic.bookmark) + '</button><button data-x="1" style="padding:6px">' + NS.ic.close + '</button></div><div class="simg" data-story-id="' + esc(s.id) + '" data-story-index="' + slide.index + '" style="background-image:url(\'' + (slide.photo ? h.photoUrl(slide.photo) : '') + '\')"' + h.lp('posts:' + s.id) + '>' + (s.x ? '<div class="stext">' + esc(s.x) + '</div>' : '') + '</div>';
       t0 = Date.now();
     }
     function close() { clearInterval(timer); w.remove(); ui._darkTop = false; ui.renderStatus(); }
-    timer = setInterval(function () { var b = w.querySelector('b.cur'); var p = (Date.now() - t0) / 6000; if (b) b.style.width = Math.min(100, p * 100) + '%'; if (p >= 1) { if (i < ss.length - 1) { i++; draw(); } else close(); } }, 60);
+    timer = setInterval(function () {
+      if (!w.isConnected) { clearInterval(timer); if (!document.querySelector('#os .story')) { ui._darkTop = false; ui.renderStatus(); } return; }
+      // Authors need time to select and edit a slide; normal readers retain timed playback.
+      if (NS.canEdit && document.body.classList.contains('wi-editing')) { t0 = Date.now(); return; }
+      var b = w.querySelector('b.cur'); var p = (Date.now() - t0) / 6000;
+      if (b) b.style.width = Math.min(100, p * 100) + '%';
+      if (p >= 1) { if (i < slides.length - 1) { i++; draw(); } else close(); }
+    }, 60);
     w.addEventListener('click', function (e) {
       if (e.target.closest('[data-x]')) { close(); return; }
-      if (e.target.closest('[data-sv]')) { var k = 'posts:' + ss[i].id; if (NS.isSaved(k)) NS.unsaveItem(k); else { NS.saveItem(k); ui.toast('Saved to Evidence', NS.ic.bookmarkFill); } draw(); return; }
-      var rc = w.getBoundingClientRect(); if (e.clientX - rc.left < rc.width / 3) { if (i > 0) { i--; draw(); } } else { if (i < ss.length - 1) { i++; draw(); } else close(); }
+      if (e.target.closest('[data-sv]')) { var k = 'posts:' + slides[i].story.id; if (NS.isSaved(k)) NS.unsaveItem(k); else { NS.saveItem(k); ui.toast('Saved to Evidence', NS.ic.bookmarkFill); } draw(); return; }
+      var rc = w.getBoundingClientRect(); if (e.clientX - rc.left < rc.width / 3) { if (i > 0) { i--; draw(); } } else { if (i < slides.length - 1) { i++; draw(); } else close(); }
     });
     draw();
   }

@@ -24,7 +24,8 @@ if(t==='reddit'&&rest.length){
 if(t==='rposts'&&rest.length){const commentId=rest.join(':');const i=rec(t,id)?.comments?.findIndex(c=>c.id===commentId);return i>=0?{...ref(t,id,['comments',i]),commentId}:null;}
 if((t==='playlists'||t==='listening')&&rest.length){const root=rec(t,id),fields=t==='playlists'?['tracks']:['liked','recent'];for(const field of fields){const index=(root?.[field]||[]).findIndex(item=>item.id===rest.join(':'));if(index>=0)return {...ref(t,id,[field,index]),musicId:rest.join(':'),musicField:field};}return null;}
 return ref(t,id);}
-function current(){const a=NS.D().app;if(!a)return ref('devices',NS.S.active);const r=NS.ui.route();if(a==='spotify'){if(r?.v==='track')return keyTarget(r.entryKey||'playlists:'+r.id+':'+r.track);if(r?.v==='playlist')return ref('playlists',r.id);const l=NS.list('listening',x=>x.device===NS.S.active)[0];if(l)return ref('listening',l.id);}if(a==='reddit')return r?.v==='post'?ref('rposts',r.id):ref('reddit','main');const map={messages:{conv:'convs',info:'convs'},glimpse:{post:'posts',profile:'profiles',dm:'convs'},chirp:{post:'posts',profile:'profiles',dm:'convs'},notes:{note:'notes'},mail:{mail:'mails'},files:{doc:'docs'},safari:{page:'web'},voicememos:{memo:'audio'},phone:{contact:'contacts',call:'calls',vm:'audio'},evidence:{interview:'interviews',request:'requests',doc:'docs',web:'web'},calendar:{event:'cal'}};
+function storyTarget(el){const slide=el?.closest('.simg[data-story-id]');const t=slide&&ref('posts',slide.dataset.storyId);return t?{...t,index:Number(slide.dataset.storyIndex)}:null;}
+function current(){const visibleStory=storyTarget(document.querySelector('#os .story .simg'));if(visibleStory)return visibleStory;const a=NS.D().app;if(!a)return ref('devices',NS.S.active);const r=NS.ui.route();if(a==='spotify'){if(r?.v==='track')return keyTarget(r.entryKey||'playlists:'+r.id+':'+r.track);if(r?.v==='playlist')return ref('playlists',r.id);const l=NS.list('listening',x=>x.device===NS.S.active)[0];if(l)return ref('listening',l.id);}if(a==='reddit')return r?.v==='post'?ref('rposts',r.id):ref('reddit','main');const map={messages:{conv:'convs',info:'convs'},glimpse:{post:'posts',profile:'profiles',dm:'convs'},chirp:{post:'posts',profile:'profiles',dm:'convs'},notes:{note:'notes'},mail:{mail:'mails'},files:{doc:'docs'},safari:{page:'web'},voicememos:{memo:'audio'},phone:{contact:'contacts',call:'calls',vm:'audio'},evidence:{interview:'interviews',request:'requests',doc:'docs',web:'web'},calendar:{event:'cal'}};
 return r?.id&&map[a]?.[r.v]?ref(map[a][r.v],r.id):null;}
 function fromImage(el){const img=el.closest('img');if(!img)return null;const post=el.closest('[data-lp^="posts:"]');let t=post&&keyTarget(post.dataset.lp);const action=el.closest('[data-a="glOpen"],[data-a="chOpen"],[data-a="sharedPost"]');if(!t&&action)t=ref('posts',action.dataset.id);if(!t&&current()?.table==='posts')t=current();const src=img.getAttribute('src');if(t?.table==='posts'){const p=rootRecord(t), matches=(p.imgs||[]).map((id,i)=>({id,i})).filter(x=>h.photoUrl(x.id)===src);if(matches.length===1)return {...t,field:'postImage',index:matches[0].i,photo:matches[0].id};}
 const direct=el.closest('[data-a="openPhoto"]');if(direct&&rec('photos',direct.dataset.id))return ref('photos',direct.dataset.id,[],'src');
@@ -58,6 +59,7 @@ function interviewTarget(el) {
   return matches.length===1?matches[0]:screen;
 }
 function target(el){
+const story=storyTarget(el);if(story)return story;
 const interview=interviewTarget(el);if(interview)return interview;
 let n=el.closest('[data-w-record]');
 if(n){
@@ -169,10 +171,10 @@ function postPhotosEditor(post,status,setBusy,selectedIndex){
   const initialSelection=rows[selectedIndex];
   const fieldset=document.createElement('fieldset');
   fieldset.className='wi-order wi-post-photos';
-  const legend=document.createElement('legend');legend.textContent='Post photos';
+  const legend=document.createElement('legend');legend.textContent=post.story?'Story slides':'Post photos';
   const list=document.createElement('div'),count=document.createElement('p');
   const add=document.createElement('input');add.type='file';add.accept='image/*';add.multiple=true;
-  const label=document.createElement('label');label.textContent='Add photos (select multiple)';label.append(add);
+  const label=document.createElement('label');label.textContent=post.story?'Add story slides (select multiple)':'Add photos (select multiple)';label.append(add);
   fieldset.append(legend,count,list,label);
   const control=(name,action,disabled=false)=>{
     const b=document.createElement('button');b.type='button';b.textContent=name;
@@ -194,7 +196,7 @@ function postPhotosEditor(post,status,setBusy,selectedIndex){
     }finally{busy=false;setBusy(false);render();}
   }
   function render(){
-    count.textContent=rows.length+' photo'+(rows.length===1?'':'s')+' · order shown below';
+    count.textContent=rows.length+(post.story?' slide':' photo')+(rows.length===1?'':'s')+' · order shown below';
     list.replaceChildren();
     rows.forEach((row,index)=>{
       const item=document.createElement('div');item.className='wi-order-row wi-photo-row';
@@ -245,9 +247,9 @@ const interviewFields={line:['w','x','beat'],question:['q','a'],approach:['label
 const jsonFields=new Set(['steps','addenda','resume','lines','effect','refusal','claim','press','skip','ok','accept','sources','a','apps','home','lock']);
 const boolFields=new Set(['mod','removed','resolve','pause','breakOnRefusal']);
 const jsonErrors=new Set();
-const fields=interviewFields[t.type]|| (t.forumUser?['name','about']:t.commentId?['by','body','t','score','parent','mod','removed','cites','rel','authorNote']:isMsg?['x','f','t']:isOpt?['label']:musicTrack?['title','artist','album','year','added','addedBy']:musicEntry?['playlist','track','t']:fieldSets[t.table]||[]);
+const fields=t.table==='posts'&&base.story?['x','t','hl']:interviewFields[t.type]|| (t.forumUser?['name','about']:t.commentId?['by','body','t','score','parent','mod','removed','cites','rel','authorNote']:isMsg?['x','f','t']:isOpt?['label']:musicTrack?['title','artist','album','year','added','addedBy']:musicEntry?['playlist','track','t']:fieldSets[t.table]||[]);
 const appImages=musicTrack?['cover','artistImage']:musicPlaylist?['cover']:musicProfile||t.forumUser?['avatar']:forumCommunity?['banner','avatar']:forumPost?['image']:[];
-const instagramPost=t.table==='posts'&&base.app==='glimpse'&&!base.story&&!t.path.length;
+const instagramPost=t.table==='posts'&&base.app==='glimpse'&&!t.path.length;
 const imageFields=instagramPost?[]:t.appImage&&appImages.includes(t.appImage)?[t.appImage]:appImages.length?appImages:t.field==='postImage'?['postImage']:t.field?['avatar','banner','src'].includes(t.field)?[t.field]:[]:({contacts:['avatar'],characters:['avatar'],profiles:['avatar','banner'],convs:isMsg?[]:['avatar'],photos:['src'],devices:['wallpaper']}[t.table]||[]);
 const modal=document.createElement('div');modal.id='wi-dialog';modal.innerHTML='<section role="dialog" aria-modal="true"><header><b>Edit here</b><button type="button" data-close aria-label="Close">×</button></header><div class="wi-info">'+esc(t.table+' / '+t.id+(isMsg?' / '+t.messageId:''))+'</div><div class="wi-fields"></div><div class="wi-images"></div><div class="wi-status" aria-live="polite"></div><footer><button type="button" data-more>Full record</button><button type="button" data-close>Cancel</button><button type="button" data-save>Save changes</button></footer></section>';
 document.body.append(modal);const fieldsBox=modal.querySelector('.wi-fields'),images=modal.querySelector('.wi-images'),status=modal.querySelector('.wi-status');const changes={};let pending=false;
@@ -255,7 +257,7 @@ const photoEditor=instagramPost?postPhotosEditor(base,status,busy=>{pending=busy
 if(photoEditor)images.append(photoEditor.element);
 for(const f of fields){
   const label=document.createElement('label');
-  label.textContent=names[f]||f;
+  label.textContent=base.story&&f==='hl'?'Highlight name (empty = regular story)':base.story&&f==='x'?'Caption (shared across slides)':names[f]||f;
   const input=document.createElement(textAreas.has(f)||jsonFields.has(f)?'textarea':'input');
   if(input.tagName==='TEXTAREA')input.rows=4;
   if(boolFields.has(f)){
@@ -295,10 +297,10 @@ if(musicPlaylist||musicProfile){
     fieldsBox.append(recordListEditor(field,obj[field]||[],catalog,labelFor,rows=>{changes[field]=rows;}));
   }
 }
-let french=[];for(const f of fields.filter(f=>['q','resumeLabel','pauseNote','revisit','x','label','body','title','sub','bio','name','subj','notes','note','ask','brief','desc','description','about'].includes(f)&&(typeof obj[f]==='string'||f==='about'&&t.forumUser)&&(obj[f]||musicPlaylist||t.forumUser)&&!musicTrack&&!musicEntry&&!(forumCommunity&&f==='name')&&!(t.forumUser&&f==='name'))){let label=document.createElement('label');label.textContent='French — '+(names[f]||f);let input=document.createElement('textarea');input.rows=3;input.value=inlineFr?(obj.fr?.[f]??obj[f]??''):(NS.M.frenchEdits?.[obj[f]]??window.NS_LOCALES?.fr?.[obj[f]]??obj[f]);label.append(input);fieldsBox.append(label);input.oninput=()=>{const hit=french.find(x=>x.f===f);if(hit)hit.value=input.value;else french.push({f,value:input.value});};}
+let french=[];for(const f of fields.filter(f=>['q','resumeLabel','pauseNote','revisit','x','label','body','title','sub','bio','name','subj','notes','note','ask','brief','desc','description','about'].includes(f)&&(typeof obj[f]==='string'||f==='about'&&t.forumUser)&&(obj[f]||musicPlaylist||t.forumUser||base.story&&f==='x')&&!musicTrack&&!musicEntry&&!(forumCommunity&&f==='name')&&!(t.forumUser&&f==='name'))){let label=document.createElement('label');label.textContent='French — '+(names[f]||f);let input=document.createElement('textarea');input.rows=3;input.value=inlineFr?(obj.fr?.[f]??obj[f]??''):(NS.M.frenchEdits?.[obj[f]]??window.NS_LOCALES?.fr?.[obj[f]]??obj[f]);label.append(input);fieldsBox.append(label);input.oninput=()=>{const hit=french.find(x=>x.f===f);if(hit)hit.value=input.value;else french.push({f,value:input.value});};}
 if(!fields.length&&!imageFields.length)fieldsBox.textContent='Open the full record to edit this item.';
 let uploaded={};for(const f of imageFields){const label=document.createElement('label');label.textContent=names[f]||'Replace '+f;const inp=document.createElement('input');inp.type='file';inp.accept='image/*';label.append(inp);images.append(label);inp.onchange=async()=>{if(!inp.files[0])return;pending=true;modal.querySelector('[data-save]').disabled=true;status.textContent='Reading picture…';try{uploaded[f]=await NS.author.imageFile(inp.files[0]);status.textContent='Picture ready to save';}catch(e){status.textContent='Could not read the image. Try JPEG or PNG.';}finally{pending=false;modal.querySelector('[data-save]').disabled=false;}};}
-const close=()=>modal.remove();modal.querySelectorAll('[data-close]').forEach(b=>b.onclick=close);modal.querySelector('[data-more]').onclick=()=>{close();ST.editKey(t.table+':'+t.id);document.body.classList.remove('st-phone');};
+const close=()=>modal.remove();modal.querySelectorAll('[data-close]').forEach(b=>b.onclick=close);if(t.seed&&base.story)modal.querySelector('[data-more]').hidden=true;modal.querySelector('[data-more]').onclick=()=>{close();ST.editKey(t.table+':'+t.id);document.body.classList.remove('st-phone');};
 if(t.table==='convs'){
 const add=document.createElement('button');add.type='button';add.textContent='Add message';fieldsBox.append(add);
 add.onclick=()=>{const c=clone(rootRecord(t));const old=c.msgs||[];const m=isMsg?obj:old[old.length-1];const sender=m?.f||(c.members||[])[0];const time=m?.t||NS.dev(NS.S.active).now;if(!sender||!time){status.textContent='Use Full record to add a message with sender and date.';return;}const id='studio_'+Date.now().toString(36)+'_'+Math.random().toString(36).slice(2,8);const msg={id,f:sender,t:time,x:'New message'};const ix=isMsg?old.findIndex(x=>x.id===t.messageId)+1:old.length;c.msgs=old.slice();c.msgs.splice(ix,0,msg);commit({['convs/'+c.id]:c});close();open({...ref('convs',c.id,['msgs',ix]),messageId:id});};
@@ -323,23 +325,36 @@ if(forumCommunity&&Object.hasOwn(changes,'name')&&!/^[a-zA-Z0-9_]{3,21}$/.test(c
 if(t.type && (!dest || JSON.stringify(dest)!==JSON.stringify(obj))){status.textContent='This branch changed. Reopen it before editing.';return;}
 Object.assign(dest,changes);const records={};if(inlineFr&&french.length){dest.fr={...dest.fr};for(const item of french)dest.fr[item.f]=item.value;records[t.table+'/'+t.id]=fresh;}for(const [f,url] of Object.entries(uploaded)){if(f==='postImage'){const p=clone(rec('photos',t.photo));if(!p)continue;p.id='p_studio_'+t.id+'_'+t.index;p.device='world';p.src=url;delete p.pending;p.studioReplaced=true;fresh.imgs[t.index]=p.id;records['photos/'+p.id]=p;}else if(f==='wallpaper'){fresh.wallpaper={...fresh.wallpaper,img:url};}else{dest[f]=url;if(t.table==='photos'){delete dest.pending;dest.studioReplaced=true;}}}
 if(photoEditor&&!photoEditor.apply(fresh,records))return;
-if(Object.keys(changes).length||Object.keys(uploaded).length||photoEditor?.dirty)records[t.table+'/'+t.id]=fresh;
+if(t.seed&&fresh.story&&!(fresh.imgs||[]).length&&!fresh.x?.trim()){status.textContent='Add at least one photo or caption before saving.';return;}
+if(Object.keys(changes).length||Object.keys(uploaded).length||photoEditor?.dirty||t.seed&&fresh.story)records[t.table+'/'+t.id]=fresh;
 if(!inlineFr&&!musicTrack&&!musicEntry&&(french.length||Object.keys(changes).some(f=>typeof obj[f]==='string'&&(NS.M.frenchEdits?.[obj[f]]!==undefined||window.NS_LOCALES?.fr?.[obj[f]]!==undefined)))){const meta=clone(NS.M);meta.frenchEdits={...meta.frenchEdits};for(const f of Object.keys(changes)){const original=obj[f];if(typeof original==='string'&&typeof changes[f]==='string'&&changes[f]!==original){const translation=meta.frenchEdits[original]??window.NS_LOCALES?.fr?.[original];if(translation!==undefined)meta.frenchEdits[changes[f]]=translation;}}for(const item of french)meta.frenchEdits[changes[item.f]??obj[item.f]]=item.value;records['meta/'+meta.id]=meta;}
 if(t.type==='line' && changes.x && NS.S.iv?.[t.id]){
   for(const entry of NS.S.iv[t.id].log)if(entry.w===obj.w && entry.x===obj.x){entry.x=changes.x;if(changes.w)entry.w=changes.w;}
 }
 if(Object.keys(records).length)commit(records);close();notify('Draft updated');};
 }
+function addStory(){
+  if(NS.D().app!=='glimpse')return notify('Open Instagram to add a story');
+  const currentStory=storyTarget(document.querySelector('#os .story .simg'));
+  const existing=currentStory&&rootRecord(currentStory), route=NS.ui.route();
+  const profile=existing?rec('profiles',existing.by):route?.v==='profile'?rec('profiles',route.id):NS.list('profiles',p=>p.app==='glimpse'&&p.char===NS.dev(NS.S.active).owner)[0];
+  if(!profile||profile.app!=='glimpse')return notify('Open the Instagram profile first');
+  const id=NS.uid('po_studio_story');
+  const seed={id,app:'glimpse',by:profile.id,story:true,t:existing?.t||NS.socialNow(NS.S.active),x:'',imgs:[]};
+  // A new slide set created inside a highlight inherits its visibility conditions.
+  if(existing)for(const k of ['hl','req','archived','deleted','delReq'])if(existing[k]!==undefined)seed[k]=clone(existing[k]);
+  open({table:'posts',id,path:[],seed});
+}
 let bar;
 function update(){if(!bar)return;bar.querySelector('[data-mode]').textContent=editing?'Done editing':'Edit on phone';bar.querySelector('[data-undo]').disabled=!undo.length;bar.querySelector('[data-redo]').disabled=!redo.length;document.body.classList.toggle('wi-editing',editing);}
-function toggle(){editing=!editing;update();if(editing){NS.preview.all=true;document.body.classList.add('st-phone');if(NS.D().app)NS.ui.rerender();else NS.ui.renderAll();NS.ui.fit();notify('Tap the item you want to edit');}}
+function toggle(){editing=!editing;update();if(editing){NS.preview.all=true;document.body.classList.add('st-phone');if(!document.querySelector('#os .story .simg')){if(NS.D().app)NS.ui.rerender();else NS.ui.renderAll();}NS.ui.fit();notify('Tap the item you want to edit');}}
 const init=ST.init;ST.init=function(){
   init.apply(this,arguments);if(bar||!NS.canEdit)return;
   bar=document.createElement('div');bar.id='wi-bar';
-  bar.innerHTML='<select data-phone aria-label="Choose phone"></select><button data-studio>Studio</button><button data-mode>Edit on phone</button><button data-undo>Undo</button><button data-redo>Redo</button><button data-screen>Edit screen</button>';
+  bar.innerHTML='<select data-phone aria-label="Choose phone"></select><button data-studio>Studio</button><button data-mode>Edit on phone</button><button data-undo>Undo</button><button data-redo>Redo</button><button data-screen>Edit screen</button><button data-add-story hidden>Add story</button>';
   document.body.append(bar);
   const phones=bar.querySelector('[data-phone]');
-  const syncPhones=()=>{phones.replaceChildren(...NS.list('devices').sort((a,b)=>(a.order||0)-(b.order||0)).map(d=>new Option(d.short||d.label,d.id)));phones.value=NS.S.active;};
+  const syncPhones=()=>{phones.replaceChildren(...NS.list('devices').sort((a,b)=>(a.order||0)-(b.order||0)).map(d=>new Option(d.short||d.label,d.id)));phones.value=NS.S.active;bar.querySelector('[data-add-story]').hidden=NS.D().app!=='glimpse';};
   syncPhones();NS.on('view',syncPhones);
   phones.onchange=()=>{NS.preview.all=true;document.body.classList.add('st-phone');NS.ui.switchDevice(phones.value,()=>{syncPhones();NS.ui.fit();});};
   bar.querySelector('[data-studio]').onclick=()=>{if(document.body.classList.contains('st-phone'))ST.open();else{document.body.classList.add('st-phone');NS.ui.fit();}};
@@ -347,9 +362,10 @@ const init=ST.init;ST.init=function(){
   bar.querySelector('[data-undo]').onclick=()=>history(undo,redo);
   bar.querySelector('[data-redo]').onclick=()=>history(redo,undo);
   bar.querySelector('[data-screen]').onclick=()=>open(current());
+  bar.querySelector('[data-add-story]').onclick=addStory;
   document.body.classList.add('st-phone');NS.ui.fit();update();
 };
-document.addEventListener('click',e=>{if(document.getElementById('wi-dialog')||!editing||!NS.preview.studio||!e.target.closest('#os')||e.target.closest('#layer,.dlg,.nav,.phone-back,.socbar,.homebar,[data-a="restart"],[data-a="back"],[data-a="phoneBack"],[data-a="tab"],[data-a="openApp"],[data-a="switcher"]'))return;const t=target(e.target);if(!t)return;e.preventDefault();e.stopImmediatePropagation();open(t);},true);
+document.addEventListener('click',e=>{if(document.getElementById('wi-dialog')||!editing||!NS.preview.studio||!e.target.closest('#os')||e.target.closest('#layer,.dlg,.nav,.phone-back,.socbar,.homebar,[data-a="restart"],[data-a="back"],[data-a="phoneBack"],[data-a="tab"],[data-a="openApp"],[data-a="switcher"]'))return;if(e.target.closest('[data-a="story"],.story .shd,.story .sbars'))return;const t=target(e.target);if(!t)return;e.preventDefault();e.stopImmediatePropagation();open(t);},true);
 const style=document.createElement('style');style.id='writer-inline-style';style.textContent='#wi-bar{display:none;position:fixed;z-index:10001;left:50%;bottom:max(8px,env(safe-area-inset-bottom));transform:translateX(-50%);gap:5px;padding:6px;border:1px solid #ffffff35;border-radius:16px;background:#202124ed;color:white;box-shadow:0 6px 25px #0005;white-space:nowrap}body.studio-on #wi-bar{display:flex}#wi-bar{max-width:calc(100vw - 16px);flex-wrap:wrap;justify-content:center;white-space:normal}#wi-bar select{border:1px solid #ffffff35;border-radius:10px;background:#303238;color:white;font:600 13px system-ui;padding:9px;max-width:150px}#wi-bar button,#wi-dialog button{border:0;border-radius:10px;padding:10px;background:#43454b;color:white;font:600 13px system-ui;cursor:pointer}#wi-bar button:disabled{opacity:.35}#wi-bar [data-mode],#wi-dialog [data-save]{background:#1967d2}#wi-dialog{position:fixed;inset:0;z-index:10002;background:#0006;display:grid;place-items:center;padding:12px;font:15px system-ui;color:#eee}#wi-dialog section{width:min(440px,100%);max-height:85dvh;overflow:auto;background:#202124;border:1px solid #53565b;border-radius:20px;padding:15px;box-shadow:0 15px 60px #0008}#wi-dialog header,#wi-dialog footer{display:flex;gap:8px;align-items:center;justify-content:space-between}#wi-dialog .wi-info{font-size:12px;color:#aab1bb;margin:6px 0 12px;overflow-wrap:anywhere}#wi-dialog label{display:block;font-size:13px;font-weight:600;margin:12px 0}#wi-dialog input,#wi-dialog textarea{display:block;width:100%;margin-top:5px;padding:10px;border:1px solid #666;background:#303238;color:white;border-radius:9px;font:16px system-ui;box-sizing:border-box}#wi-dialog .wi-status{font-size:13px;margin:9px 0;color:#a8cdfb}#wi-dialog .wi-order{border:1px solid #666;border-radius:8px;margin:12px 0;padding:8px}#wi-dialog .wi-order-row{display:flex;align-items:center;gap:4px;padding:4px 0}#wi-dialog .wi-order-row span{flex:1;min-width:0;overflow-wrap:anywhere}#wi-dialog .wi-order-row button:disabled{opacity:.35}#wi-dialog .wi-photo-row{flex-wrap:wrap;border-bottom:1px solid #ffffff20;padding:8px 0}#wi-dialog .wi-photo-row img{width:64px;height:64px;object-fit:cover;border-radius:8px}#wi-dialog .wi-photo-actions{display:flex;flex-wrap:wrap;gap:4px}#wi-dialog .wi-photo-row button{padding:7px}#wi-dialog .wi-photo-row input[hidden]{display:none}#wi-dialog .wi-post-photos p{font-size:13px;color:#aab1bb}#wi-dialog input[type=checkbox]{width:auto;margin:8px 0}#wi-dialog select{max-width:100%;margin:8px 5px 8px 0}.wi-editing #os [data-w-record],.wi-editing #os [data-lp],.wi-editing #os [data-w-contact],.wi-editing #os [data-w-profile]{cursor:crosshair}';
 document.head.append(style);
 })(window.NS);
