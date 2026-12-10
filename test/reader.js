@@ -15,6 +15,9 @@ for (const file of ['util','core','locale-data','edition-fr','reader']) {
 const NS = ctx.NS, story = JSON.parse(fs.readFileSync(path.join(root,'test/story.plain.json')));
 NS.BASE = story; NS.mergeStory(); NS.S = NS.freshState();
 assert.deepEqual(Object.keys(ctx.NS_LOCALES).sort(), ['fr']);
+// Story translations may be authored in the Writer and saved in meta/main.
+// Match the runtime dictionary: Writer overrides take precedence over bundled strings.
+const frenchStory = Object.assign(Object.create(null), ctx.NS_LOCALES.fr, story.meta.main.frenchEdits || {});
 // Tutorial content is bilingual, generic and deliberately separate from story/evidence.
 assert.equal(NS.guideCopy.length,11);
 for(const pair of NS.guideCopy){assert.equal(pair.length,2);assert.ok(pair.every(x=>typeof x==='string'&&x.trim().length>0));assert.ok(pair.every(x=>!/(Sehyun|Seokjin|Jimin|Namjoon|\b20\d\d\b)/i.test(x)));}
@@ -66,7 +69,7 @@ for(const id of story.web.w_courier_updates.pressEntries) {
  const p=story.posts[id];assert.ok(p,id);assert.ok(!story.profiles[p.by].private,id);
 }
 for(const w of Object.values(story.web).filter(w=>!w.archive)){
-  assert.ok(ctx.NS_LOCALES.fr[w.body],w.id+' French body');
+  assert.ok(frenchStory[w.body],w.id+' French body');
 }
 assert.ok(story.cal.ev_sjw_off);
 for(const owner of ['jimin','taehyung']) for(const app of socials) {
@@ -85,7 +88,7 @@ for (const lang of ['en','fr']) {
   assert.equal(NS.language(),lang);
   assert.equal(document.documentElement.lang,lang);
   if (lang!=='en') for (const line of storyLines) {
-    if (line && /[a-z]/i.test(line)) assert.ok(ctx.NS_LOCALES[lang][line],lang+' missing: '+line);
+    if (line && /[a-z]/i.test(line)) assert.ok(frenchStory[line],lang+' missing: '+line);
   }
   for (const c of Object.values(story.convs)) for (const m of c.msgs) {
     if (m.f==='sys' || !m.x) continue;
@@ -97,13 +100,17 @@ for (const lang of ['en','fr']) {
   }
 }
 NS.setLanguage('fr');
+// Check the actual reader uses the saved Writer overrides, not just the test dictionary.
+for (const [source, translated] of Object.entries(story.meta.main.frenchEdits || {})) {
+  assert.equal(NS.tr(source), translated, 'Writer French override: '+source);
+}
 // The source and Writer must have the same native interface strings as the release.
 for(const [en,fr] of Object.entries({'Swipe up to open':'Balayez vers le haut pour ouvrir','Swipe up to unlock':'Balayez vers le haut pour déverrouiller','To:':'À :','Open Messages':'Ouvrir dans Messages','Sent':'Envoyés','Office of the Principal':'Bureau du proviseur'})){
   assert.equal(ctx.NS_LOCALES.fr[en],fr,'source localization: '+en);
 }
 for(const table of ['web','docs','notes','mails']) for(const r of Object.values(story[table])) {
   if(!r.body||r.archive)continue;
-  assert.ok(ctx.NS_LOCALES.fr[r.body],table+'/'+r.id+' complete French text');
+  assert.ok(frenchStory[r.body],table+'/'+r.id+' complete French text');
 }
 assert.ok(NS.md(story.docs.d_stmt_jk.body).includes('avant d’être supprimée'));
 assert.ok(NS.md(story.docs.d_stmt_hoseok.body).includes('Hoseok s’est rendu à la bibliothèque'));
