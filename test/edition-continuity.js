@@ -18,6 +18,14 @@ N.h = {nav:()=>'', empty:x=>x, lp:()=>'', icbtn:()=>'', photoUrl:()=>''};
 vm.runInNewContext(fs.readFileSync('src/apps.js','utf8'),ctx);
 N.docLocked = id => {const d=N.rec('docs',id);return !!(d?.req&&!N.okReal(d.req));};
 const renderStatement = (id,dev,back='Case Files') => N.docView({v:'doc',id},{devId:dev},back);
+// Multiple photos in one Instagram story must produce separate, ordered frames,
+ // while all frames retain the original evidence ID and text-only stories still work.
+const frameStory = {id:'sample-story',imgs:['a','b','c'],x:'caption'};
+const frames = N.storySlides([frameStory,{id:'text-story',x:'text only'}]);
+assert.equal(JSON.stringify(frames.map(f=>[f.story.id,f.photo,f.index])),JSON.stringify([
+  ['sample-story','a',0],['sample-story','b',1],['sample-story','c',2],['text-story',null,0]
+]));
+assert.equal(frames[1].story,frameStory);
 const readable = html => html.includes('class="docwrap"') && !html.includes('Document unavailable');
 
 function find(key) {
