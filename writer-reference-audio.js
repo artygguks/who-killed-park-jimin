@@ -315,7 +315,7 @@
     if(s.url)URL.revokeObjectURL(s.url);
     s.status.textContent='Reference timing audition stopped.';
   }
-  document.addEventListener('visibilitychange',()=>{if(document.hidden){stopAudition();releaseReferenceNode();if(reference)reference.cue=-2;}});
+  document.addEventListener('visibilitychange',()=>{if(document.hidden){stopAudition();if(reference?.native){P.stop();return;}releaseReferenceNode();if(reference)reference.cue=-2;}});
   function startAudition(panel){
     stopAudition();P.stop();document.querySelectorAll('.ref-audio').forEach(x=>x.pause());
     const a=NS.rec('audio',panel.dataset.aid);if(!a)return;
