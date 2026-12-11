@@ -2,7 +2,7 @@
 const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict');
 const script=fs.readFileSync('writer-reference-audio.js','utf8');
 const silent=fs.readFileSync('player-experience.js','utf8');
-function setup(enabled,storage){
+function setup(enabled,storage,bundled,search=''){
   const events={},played=[],stopped=[],gains=[];
   const files=[{name:'Taehyung 01 4.00s.mp3',size:1,arrayBuffer:async()=>new ArrayBuffer(4)},
                {name:'Namjoon 01 3.00s.mp3',size:2,arrayBuffer:async()=>new ArrayBuffer(3)}];
@@ -39,7 +39,7 @@ function setup(enabled,storage){
   const P={html:()=>'<div class="player"><div class="memo-body"></div></div>',dur:a=>a.dur};
   const rec={id:'a_demo',dur:9,lines:[{s:0,who:'taehyung',x:'Fictional line'},{s:4,who:'sfx',x:'[pause]'},{s:6,who:'namjoon',x:'Another fictional line'}]};
   const NS={player:P,esc:x=>x,rec:()=>rec,language:()=> 'en',S:{settings:{vol:.65}}};
-  vm.runInNewContext(script,{window:{NS,NS_LOCAL_STUDIO:enabled,AudioContext:Ctx,indexedDB,addEventListener(){}},File:LocalFile,atob:x=>Buffer.from(x,'base64').toString('binary'),location:{search:''},URLSearchParams,URL:{createObjectURL:()=> 'blob:test',revokeObjectURL(){}},document:doc,MutationObserver:class{observe(){}},setTimeout,clearTimeout,performance});
+  vm.runInNewContext(script,{window:{NS,NS_LOCAL_STUDIO:enabled,NS_BUNDLED_REFERENCE_PACK:bundled,AudioContext:Ctx,indexedDB,addEventListener(){}},File:LocalFile,atob:x=>Buffer.from(x,'base64').toString('binary'),location:{search},URLSearchParams,URL:{createObjectURL:()=> 'blob:test',revokeObjectURL(){}},document:doc,MutationObserver:class{observe(){}},setTimeout,clearTimeout,performance});
   return {P,rec,files,events,played,stopped,panel};
 }
 (async()=>{
@@ -75,5 +75,16 @@ function setup(enabled,storage){
   await reload.events.click[0]({target:{closest:q=>q==='.ref-clear'?{}:null}});
   assert.equal(storage.rows.length,0,'explicit clear removes local audio bank');
   const cleared=setup(true,storage);await new Promise(resolve=>setImmediate(resolve));cleared.P.referenceStart(root,cleared.rec);cleared.P.referenceSync(root,cleared.rec,0,1);assert.equal(cleared.played.length,0);
-  console.log('PASS: opt-in, disclosure, speaker cues, pause/seek/speed, pack import, persistence and explicit removal.');
+  const bundledPack=JSON.parse(await pack.text()),automatic=setup(false,{rows:[]},bundledPack);
+  await new Promise(resolve=>setImmediate(resolve));
+  automatic.P.referenceStart(root,automatic.rec);automatic.P.referenceSync(root,automatic.rec,0,1);
+  assert.equal(automatic.played.length,1,'bundled audio plays in Reader with no import');
+  assert.ok(automatic.P.html(automatic.rec.id).includes('ready to play'));
+  assert.ok(automatic.P.html(automatic.rec.id).includes('Subtitles are not their translation.'));
+  assert.equal(setup(false,{rows:[]},bundledPack,'?referenceAudio=0').P.referenceStart,undefined,'explicit silent mode');
+  await automatic.events.click[0]({target:{closest:q=>q==='.ref-clear'?{}:null}});
+  await new Promise(resolve=>setImmediate(resolve));
+  automatic.P.referenceStart(root,automatic.rec);automatic.P.referenceSync(root,automatic.rec,0,1);
+  assert.equal(automatic.played.length,2,'clearing local extras leaves included audio');
+  console.log('PASS: automatic bundled playback, disclosure, speaker cues, pause/seek/speed, pack import, persistence and removal.');
 })().catch(err=>{console.error(err);process.exitCode=1;});

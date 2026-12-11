@@ -1,11 +1,14 @@
-/* Optional private reference audio. Clips persist in this browser's IndexedDB only; never uploaded. */
+/* Edited reference speech for the fictional timing preview, plus optional browser-local extras. */
 (() => {
   'use strict';
   const NS=window.NS;
-  if(!NS?.player || (!window.NS_LOCAL_STUDIO && new URLSearchParams(location.search).get('referenceAudio')!=='1'))return;
+  const bundled=window.NS_BUNDLED_REFERENCE_PACK;
+  const mode=new URLSearchParams(location.search).get('referenceAudio');
+  if(!NS?.player || mode==='0' || (!bundled && !window.NS_LOCAL_STUDIO && mode!=='1'))return;
   const P=NS.player, original=P.html, files=new Map(), banks=new Map(), urls=new Set();
   let audition=null, reference=null, context=null;
-  const decoded=new WeakMap();
+  const decoded=new WeakMap(), included=new WeakSet();
+  let bundledCount=0;
   let cacheState='loading',cacheError=false,cacheEpoch=0,cacheWrite=Promise.resolve();
   const maxClipBytes=12*1024*1024,maxBankBytes=32*1024*1024,maxClips=96;
   const dbName='wkpj-private-reference-audio-v1';
@@ -51,6 +54,7 @@
   function bankStatus(){
     const n=[...banks.values()].reduce((sum,b)=>sum+b.length,0);
     const fr=NS.language()==='fr';
+    if(bundledCount)return n+(fr?' extraits de référence · '+banks.size+' groupes de voix · inclus':' reference clips · '+banks.size+' voice groups · ready to play')+(n>bundledCount?(fr?' (+ extraits locaux)':' (+ local extras)'):'');
     if(cacheState==='loading'&&!n)return fr?'Chargement des références locales…':'Loading saved reference clips…';
     if(!n)return fr?'Aucun extrait importé. Importe le pack pour entendre les références.':'No reference clips loaded. Import the private pack to hear reference audio.';
     return n+(fr?' extraits de référence · '+banks.size+' groupes de voix':' reference clips · '+banks.size+' voice groups')+(cacheError?(fr?' · session uniquement':' · this session only'):(fr?' · stockage local':' · stored locally'));
@@ -58,7 +62,7 @@
   function updateBankStatus(){document.querySelectorAll('.ref-bank-status').forEach(el=>{el.textContent=bankStatus();});}
   function refreshAll(){document.querySelectorAll('.wkpj-reference').forEach(refresh);updateBankStatus();}
   function persistBank(){
-    const snapshot=[...banks.entries()].flatMap(([speaker,bank])=>bank.map(file=>({speaker,file})));
+    const snapshot=[...banks.entries()].flatMap(([speaker,bank])=>bank.filter(file=>!included.has(file)).map(file=>({speaker,file})));
     cacheWrite=cacheWrite.catch(()=>{}).then(async()=>{try{await dbWrite(snapshot);cacheError=false;}catch{cacheError=true;}updateBankStatus();});
     return cacheWrite;
   }
@@ -70,7 +74,9 @@
   }
   async function importPack(file){
     if(file.size>48*1024*1024)throw Error('Reference pack too large');
-    const data=JSON.parse(await file.text());
+    return loadPack(JSON.parse(await file.text()),false);
+  }
+  function loadPack(data,isBundled){
     if(data.format!=='wkpj-reference-pack-v1'||!Array.isArray(data.clips)||data.clips.length>maxClips)throw Error('Invalid WKPJ reference pack');
     // Validate the entire pack before installing any of it.
     let bytes=0;
@@ -80,8 +86,12 @@
       if(!b.length||b.length>maxClipBytes||(bytes+=b.length)>maxBankBytes)throw Error('Reference pack exceeds local storage limit');
       return {speaker:c.speaker,file:new File([b],c.name,{type:'audio/mpeg'})};
     });
-    let count=0;for(const r of rows)if(addClip(r.speaker,r.file))count++;
+    let count=0;for(const r of rows)if(addClip(r.speaker,r.file)){if(isBundled)included.add(r.file);count++;}
     return count;
+  }
+  function loadBundled(){
+    if(!bundled)return;
+    try{bundledCount=loadPack(bundled,true);}catch(err){console.error('Bundled reference audio could not load',err);}
   }
   function defaultSpeaker(a){
     const who=(a.lines||[]).map(l=>l.who);
@@ -94,12 +104,12 @@
     if(!a)return html;
     const selected=defaultSpeaker(a);
     // Always label the fiction and real-world reference speech separately.
-    html=html.replace('<div class="memo-body">','<div class="memo-body"><div class="ref-disclosure" role="note" style="font-size:12px;padding:8px;margin-bottom:8px;border:1px solid #8887;border-radius:8px">'+esc(NS.language()==='fr'?'Aperçu de référence local : les voix importées ne disent pas le dialogue fictif. Les sous-titres ne sont pas leur traduction.':'Local reference preview: imported voices do not speak the fictional dialogue. Subtitles are not their translation.')+'</div><p class="ref-bank-status" role="status" style="font-size:12px;padding:0 8px">'+esc(bankStatus())+'</p>');
+    html=html.replace('<div class="memo-body">','<div class="memo-body"><div class="ref-disclosure" role="note" style="font-size:12px;padding:8px;margin-bottom:8px;border:1px solid #8887;border-radius:8px">'+esc(NS.language()==='fr'?'Aperçu sonore fictif : extraits d’entretiens réels montés au rythme du jeu. Les voix ne disent pas le dialogue fictif et les sous-titres ne sont pas leur traduction.':'Fictional audio preview: edited real interview excerpts timed to the game. The voices do not speak the fictional dialogue. Subtitles are not their translation.')+'</div><p class="ref-bank-status" role="status" style="font-size:12px;padding:0 8px">'+esc(bankStatus())+'</p>');
     const panel='<details class="wkpj-reference" style="margin:12px 0;padding:10px;border:1px solid #8885;border-radius:12px">'+
-      '<summary>Private reference audio / Audio de référence privé</summary>'+
-      '<p style="font-size:12px">Original interview excerpts for private timing preview. Not fictional dialogue, evidence or a translation. Files never leave this browser.</p>'+
-      '<p style="font-size:12px">Import the private pack once on this device and website, then use normal Play. Clips are saved locally across reloads when browser storage is available.</p>'+
-      '<label>Import private pack or short MP3s <input class="ref-import" type="file" accept="audio/*,.mp3,.json,application/json" multiple></label> <button type="button" class="ref-clear">Clear saved reference audio</button>'+
+      '<summary>Reference audio settings / Réglages des références audio</summary>'+
+      '<p style="font-size:12px">Edited interview excerpts for timing preview. Not fictional dialogue, evidence or a translation. Any extra files you import stay in this browser.</p>'+
+      '<p style="font-size:12px">The included excerpts are ready automatically. Press normal Play. Additional imports are optional and stay local to this website.</p>'+
+      '<label>Import private pack or short MP3s <input class="ref-import" type="file" accept="audio/*,.mp3,.json,application/json" multiple></label> <button type="button" class="ref-clear">Clear extra saved audio</button>'+
       '<label style="display:block;margin:8px 0">Voice <select class="ref-speaker">'+speakers.map(s=>'<option value="'+s+'"'+(s===selected?' selected':'')+'>'+esc(names[s])+'</option>').join('')+'</select></label>'+
       '<p class="ref-status" role="status" style="font-size:12px"></p>'+
       '<audio class="ref-audio" controls preload="none" style="width:100%" playsinline></audio>'+
@@ -137,11 +147,11 @@
   });
   document.addEventListener('click',async e=>{
     const button=e.target.closest?.('.ref-clear');if(!button)return;
-    if(typeof window.confirm==='function'&&!window.confirm('Remove locally saved reference audio from this browser?'))return;
+    if(typeof window.confirm==='function'&&!window.confirm('Remove extra locally saved audio? The included reference clips will remain.'))return;
     cacheEpoch++;stopAudition();P.referenceStop();banks.clear();files.clear();
     document.querySelectorAll('.wkpj-reference').forEach(panel=>{const a=panel.querySelector('.ref-audio');a.pause();a.removeAttribute('src');});
     for(const url of urls)URL.revokeObjectURL(url);urls.clear();
-    refreshAll();await persistBank();
+    loadBundled();refreshAll();await persistBank();
   });
   document.addEventListener('toggle',e=>{if(e.target.matches?.('.wkpj-reference')&&e.target.open)refresh(e.target);},true);
   document.addEventListener('click',e=>{
@@ -299,6 +309,6 @@
     }
   });
   observer.observe(document.body,{childList:true,subtree:true});
-  restoreBank();
+  loadBundled();restoreBank();
   window.addEventListener('pagehide',()=>{stopAudition();for(const url of urls)URL.revokeObjectURL(url);urls.clear();});
 })();
