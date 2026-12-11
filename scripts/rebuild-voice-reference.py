@@ -10,7 +10,7 @@ from pathlib import Path
 from collections import defaultdict
 
 MEMBERS = {
-    "namjoon": ("rm", "namjoon", "all day"),
+    "namjoon": ("namjoon", "all day"),
     "yoongi": ("suga",),
     "seokjin": ("jin talks", "jin weverse"),
     "jimin": ("jimin talks",),
@@ -24,6 +24,7 @@ NOTICE = "Edited real reference speech for a fictional production; subtitles are
 
 def speaker_for(path):
     name=path.name.lower()
+    if re.search(r"\brm\b",name): return "namjoon"
     # match longer member names before Jin or Jimin.
     for speaker, patterns in MEMBERS.items():
         if any(p in name for p in patterns): return speaker
