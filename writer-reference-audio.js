@@ -3,11 +3,12 @@
   'use strict';
   const NS=window.NS;
   if(!NS?.player || !window.NS_LOCAL_STUDIO)return;
-  const P=NS.player, original=P.html, files=new Map(), urls=new Set();
+  const P=NS.player, original=P.html, files=new Map(), banks=new Map(), urls=new Set();
+  let audition=null;
   const speakers=['taehyung','jungkook','hoseok','jimin','seokjin','yoongi','namjoon','other'];
   const names={taehyung:'Taehyung',jungkook:'Jungkook',hoseok:'Hoseok',jimin:'Jimin',seokjin:'Seokjin',yoongi:'Yoongi',namjoon:'Namjoon',other:'Other voices'};
   function identify(name){
-    if(/natural korean conversation/i.test(name))return 'other';
+    if(/natural korean conversation|^other\b/i.test(name))return 'other';
     if(/\bRM\b|namjoon/i.test(name))return 'namjoon';
     if(/\bSuga\b|yoongi/i.test(name))return 'yoongi';
     if(/\bJin\b|seokjin/i.test(name))return 'seokjin';
@@ -35,7 +36,7 @@
       '<p class="ref-status" role="status" style="font-size:12px"></p>'+
       '<audio class="ref-audio" controls preload="none" style="width:100%" playsinline></audio>'+
       '<div style="font-size:12px;margin-top:8px">Optional excerpt (seconds; duration fitting limited to 0.85–1.15×): <label>Start <input class="ref-start" type="number" min="0" step="0.1" value="0" style="width:65px"></label> <label>End <input class="ref-end" type="number" min="0" step="0.1" placeholder="end" style="width:65px"></label> <button type="button" class="ref-play">Play excerpt</button></div></details>';
-    return html+panel.replace('class="wkpj-reference"','class="wkpj-reference" data-duration="'+Number(P.dur(a)||0)+'"');
+    return html+panel.replace('class="wkpj-reference"','class="wkpj-reference" data-aid="'+esc(aid)+'" data-duration="'+Number(P.dur(a)||0)+'"').replace('</details>','<p style="font-size:12px">Timing audition: speaker turns only. Excerpts do not say the fictional lines.</p><button type="button" class="ref-timed">Audition timing</button> <button type="button" class="ref-stop">Stop</button><div class="ref-cue" role="status" style="font-size:12px"></div></details>');
   };
   function refresh(panel){
     const player=panel.querySelector('.ref-audio'),speaker=panel.querySelector('.ref-speaker').value,file=files.get(speaker);
@@ -52,7 +53,8 @@
     const panel=e.target.closest?.('.wkpj-reference');if(!panel)return;
     if(e.target.matches('.ref-import')){
       const unknown=[];
-      for(const file of e.target.files||[]){const speaker=identify(file.name);if(speaker)files.set(speaker,file);else unknown.push(file);}
+      stopAudition();
+      for(const file of e.target.files||[]){const speaker=identify(file.name);if(speaker){if(!files.has(speaker))files.set(speaker,file);const bank=banks.get(speaker)||[];if(!bank.some(x=>x.name===file.name&&x.size===file.size))bank.push(file);banks.set(speaker,bank);}else unknown.push(file);}
       if(unknown.length===1)files.set(panel.querySelector('.ref-speaker').value,unknown[0]);
       e.target.value='';
       document.querySelectorAll('.wkpj-reference').forEach(refresh);
@@ -61,7 +63,11 @@
   });
   document.addEventListener('toggle',e=>{if(e.target.matches?.('.wkpj-reference')&&e.target.open)refresh(e.target);},true);
   document.addEventListener('click',e=>{
+    const timed=e.target.closest?.('.ref-timed'),stop=e.target.closest?.('.ref-stop');
+    if(stop){stopAudition();return;}
+    if(timed){startAudition(timed.closest('.wkpj-reference'));return;}
     const button=e.target.closest?.('.ref-play');if(!button)return;
+    stopAudition();
     const panel=button.closest('.wkpj-reference');refresh(panel);
     const audio=panel.querySelector('.ref-audio');if(!audio.getAttribute('src'))return;
     const start=Math.max(0,Number(panel.querySelector('.ref-start').value)||0);
@@ -81,7 +87,37 @@
     if(!e.target.matches?.('.ref-audio'))return;
     P.stop();document.querySelectorAll('.ref-audio').forEach(a=>{if(a!==e.target)a.pause();});
   },true);
+  function stopAudition(){
+    if(!audition)return;
+    const s=audition;audition=null;clearTimeout(s.timer);s.audio.pause();s.audio.removeAttribute('src');
+    if(s.url)URL.revokeObjectURL(s.url);
+    s.status.textContent='Reference timing audition stopped.';
+  }
+  function startAudition(panel){
+    stopAudition();P.stop();document.querySelectorAll('.ref-audio').forEach(x=>x.pause());
+    const a=NS.rec('audio',panel.dataset.aid);if(!a)return;
+    const lines=a.lines||[],duration=P.dur(a),status=panel.querySelector('.ref-cue');
+    const audio=new Audio();audio.preload='auto';audio.preservesPitch=true;
+    const s=audition={audio,status,panel,url:null,timer:null,started:performance.now(),index:0,counts:new Map()};
+    function next(){
+      if(audition!==s)return;
+      if(!panel.isConnected||s.index>=lines.length){stopAudition();return;}
+      const i=s.index++,line=lines[i],slot=Math.max(0,(lines[i+1]?.s??duration)-line.s),speaker=speakers.includes(line.who)?line.who:'other';
+      audio.pause();audio.removeAttribute('src');if(s.url){URL.revokeObjectURL(s.url);s.url=null;}
+      const bank=banks.get(speaker)||[],n=s.counts.get(speaker)||0;
+      if(line.who==='sfx'||/^\s*[.…]+\s*$/.test(line.x||'')){status.textContent='Pause / room tone · '+slot.toFixed(1)+' s';}
+      else if(bank.length){
+        const file=bank[n%bank.length];s.counts.set(speaker,n+1);s.url=URL.createObjectURL(file);audio.src=s.url;audio.playbackRate=1;
+        status.textContent='Reference: '+names[speaker]+' · '+slot.toFixed(1)+' s (not dialogue)';
+        audio.play()?.catch(()=>{if(audition===s)status.textContent='Playback blocked: tap Audition timing again.';});
+      }else status.textContent='No local reference for '+names[speaker]+' · '+slot.toFixed(1)+' s';
+      const end=(lines[i+1]?.s??duration)*1000;
+      s.timer=setTimeout(next,Math.max(0,end-(performance.now()-s.started)));
+    }
+    if(lines.length&&lines[0].s>0)s.timer=setTimeout(next,lines[0].s*1000);else next();
+  }
   const observer=new MutationObserver(records=>{
+    if(audition&&!audition.panel.isConnected)stopAudition();
     for(const r of records)for(const n of r.removedNodes){
       if(n.nodeType!==1)continue;
       const audios=n.matches?.('.ref-audio')?[n]:[...n.querySelectorAll('.ref-audio')];
@@ -89,5 +125,5 @@
     }
   });
   observer.observe(document.body,{childList:true,subtree:true});
-  window.addEventListener('pagehide',()=>{for(const url of urls)URL.revokeObjectURL(url);urls.clear();});
+  window.addEventListener('pagehide',()=>{stopAudition();for(const url of urls)URL.revokeObjectURL(url);urls.clear();});
 })();
