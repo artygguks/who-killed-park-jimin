@@ -9,7 +9,7 @@
     "intro": [
       {
         "w": "me",
-        "x": "Hoseok, this is Detective Kim Seokjin. I have a few more questions about Jimin."
+        "x": "Hoseok, thank you for coming back. I need to clarify a few things from your statement."
       },
       {
         "w": "sys",
@@ -17,7 +17,7 @@
       },
       {
         "w": "hoseok",
-        "x": "I already told the other detective everything."
+        "x": "I already went through all this with the other detective."
       }
     ],
     "steps": [
@@ -34,7 +34,7 @@
               },
               {
                 "w": "hoseok",
-                "x": "I didn't want to get on his nerves, so I waited before going to his room. I knocked at quarter to eleven. I wish I'd stayed there."
+                "x": "I thought he was pissed off with me, so I left it for a bit. I knocked on his door at about quarter to eleven. I should've stayed."
               }
             ]
           },
@@ -43,7 +43,7 @@
             "a": [
               {
                 "w": "hoseok",
-                "x": "Everyone? He posted from the library right before nine. And Seoyoung was supposed to pick up a folder from him."
+                "x": "Pretty much everyone. He posted from there just before nine. Seoyoung was meant to get a folder off him too."
               }
             ]
           },
@@ -52,7 +52,7 @@
             "a": [
               {
                 "w": "hoseok",
-                "x": "Everything, I guess. When we were twelve he got those boys off me. After that I didn't have to ask anyone if a seat was taken. You remember things like that."
+                "x": "I don't know. We were twelve when those boys were picking on me and he told them to fuck off. After that I just sat with him. It was easier."
               }
             ]
           }
@@ -68,7 +68,7 @@
           },
           {
             "w": "hoseok",
-            "x": "Of course. He was my best friend. I could say anything to him."
+            "x": "Yeah? He was my best friend. I could talk to him about anything."
           }
         ],
         "accept": [
@@ -90,11 +90,11 @@
           },
           {
             "w": "hoseok",
-            "x": "I'd spend the rest of the day trying to figure out what I'd done. Then he'd send me something stupid like a picture of his dinner, and we'd be fine again."
+            "x": "I'd be checking my phone all day. Then he'd send me a picture of his food or something and act like nothing had happened."
           },
           {
             "w": "hoseok",
-            "x": "I hated going to bed thinking he was mad at me. Does that make sense?"
+            "x": "I just didn't want him to be mad at me. Especially when I went to bed. I don't know how to explain it."
           }
         ],
         "press": [
@@ -136,7 +136,7 @@
           "rounds": [
             [
               {
-                "label": "I'm not asking you to stop loving him. I'm asking what it was like to be his friend.",
+                "label": "I'm asking about what happened between you two, not whether he was a good friend.",
                 "resolve": false,
                 "lines": [
                   {
@@ -307,7 +307,7 @@
         "lines": [
           {
             "w": "hoseok",
-            "x": "I was going to tell him to arrange his own cars. I had the audition confirmation on my phone. I wanted him to look at it for once."
+            "x": "I was going to tell him to sort the cars out himself. I had the audition email on my phone. I just wanted him to actually read it."
           },
           {
             "w": "me",
@@ -315,7 +315,7 @@
           },
           {
             "w": "hoseok",
-            "x": "I walked around campus. I was angry. I kept thinking he'd come out and we'd have the same stupid argument again."
+            "x": "I walked around campus for a while. I was pissed off. I kept thinking he'd come out of the library and we'd start arguing again."
           },
           {
             "w": "me",
@@ -323,7 +323,7 @@
           },
           {
             "w": "hoseok",
-            "x": "No. I wanted to be alone. I know what that sounds like."
+            "x": "No. I was on my own. That's what you're asking, right?"
           }
         ]
       }
@@ -339,7 +339,7 @@
     "intro": [
       {
         "w": "me",
-        "x": "Jaehyun, Detective Kim Seokjin here. I need to ask you about the cafeteria photograph."
+        "x": "Jaehyun, I'd like to go through the photo that was taken in the cafeteria."
       },
       {
         "w": "sys",
@@ -360,7 +360,7 @@
             "a": [
               {
                 "w": "jaehyun",
-                "x": "People send them stuff all day. You can literally do it between classes. It's not some underground operation."
+                "x": "People DM that account constantly. You can send a picture in the middle of class. Anyone can do it."
               },
               {
                 "w": "jaehyun",
@@ -373,7 +373,7 @@
             "a": [
               {
                 "w": "jaehyun",
-                "x": "Ask my floor. I was in my room until about two, and the walls here are made of paper. Someone must've heard me."
+                "x": "Ask anyone on my floor. I was in my room till like two. The walls are so thin they hear everything anyway."
               }
             ]
           },
@@ -398,7 +398,7 @@
           },
           {
             "w": "jaehyun",
-            "x": "Not me. I saw it like everyone else."
+            "x": "It wasn't me. I saw it when it went up."
           }
         ],
         "accept": [
@@ -411,7 +411,7 @@
         "ok": [
           {
             "w": "jaehyun",
-            "x": "Mingyu sent it to our chat first. I put it on the account. I thought we'd get a couple of funny replies and move on."
+            "x": "Mingyu sent it in our group chat. I posted it, alright? I thought people would laugh and that would be it."
           },
           {
             "w": "jaehyun",
@@ -467,7 +467,7 @@
                 }
               },
               {
-                "label": "You can tell me what happened or we can spend the rest of the afternoon going through this chat.",
+                "label": "We can go through the rest of the conversation if it helps. Start with the picture.",
                 "resolve": false,
                 "lines": [
                   {
@@ -485,7 +485,7 @@
                 }
               },
               {
-                "label": "I asked you a simple question. Stop playing dumb.",
+                "label": "You've seen the message. I'm asking what you did next.",
                 "resolve": false,
                 "lines": [
                   {
@@ -591,11 +591,11 @@
         "ok": [
           {
             "w": "jaehyun",
-            "x": "He sent the caption and I used it word for word. He was always quicker than me at coming up with those things."
+            "x": "Jimin sent it. I copied the whole thing. He was better at coming up with captions than me."
           },
           {
             "w": "jaehyun",
-            "x": "I wanted people to think I was funny too. That's the stupid part, I guess."
+            "x": "I wanted people to think I'd written it. I know. It's fucking embarrassing."
           }
         ],
         "press": [
@@ -796,7 +796,7 @@
         "lines": [
           {
             "w": "jaehyun",
-            "x": "He was going to say it was all my account. All my idea. Then he'd go back to smiling for the school website."
+            "x": "He was gonna tell the school I ran it and everything was my idea. He would've been fine. I'd have been fucked."
           },
           {
             "w": "me",
@@ -812,7 +812,7 @@
           },
           {
             "w": "jaehyun",
-            "x": "I said I was playing until two. I couldn't tell you exactly when I started. Ask the guys I played with."
+            "x": "I said I played till two. I don't remember when I got on. Ask the guys who were in the game."
           }
         ]
       }
@@ -828,7 +828,7 @@
     "intro": [
       {
         "w": "me",
-        "x": "Yoongi, this is Detective Kim Seokjin. Can we go over Jimin’s parties again?"
+        "x": "Yoongi, I'd like to ask a few more questions about the parties Jimin organised."
       },
       {
         "w": "sys",
@@ -836,7 +836,7 @@
       },
       {
         "w": "yoongi",
-        "x": "Again? I already gave you my whole Tuesday."
+        "x": "Again? I already told you where I was on Tuesday."
       }
     ],
     "steps": [
@@ -849,7 +849,7 @@
             "a": [
               {
                 "w": "yoongi",
-                "x": "We weren't mates. I was useful to him. There's a difference."
+                "x": "He wanted something from me. We weren't friends."
               }
             ]
           },
@@ -858,7 +858,7 @@
             "a": [
               {
                 "w": "yoongi",
-                "x": "He still had a party to sort out for the twentieth. Told him I was out. I'm sure he thought I'd change my mind."
+                "x": "He wanted stuff for the twentieth. I told him I was out. He wouldn't fucking drop it."
               }
             ]
           },
@@ -887,7 +887,7 @@
           },
           {
             "w": "yoongi",
-            "x": "No. Nobody. It was a party, not a crime scene."
+            "x": "No. Nobody got hurt. It was just a party."
           }
         ],
         "accept": [
@@ -908,15 +908,15 @@
         "ok": [
           {
             "w": "yoongi",
-            "x": "July. The sea house. A sophomore. I remember sitting there waiting for her to say something that made sense."
+            "x": "July. At the house. One of the sophomores. She was on the floor and she couldn't really talk."
           },
           {
             "w": "yoongi",
-            "x": "Tae wanted a hospital. Jimin said no. He put her in a car and sent her home. I didn't even get her number to check on her later."
+            "x": "Tae said we needed to take her to hospital. Jimin wouldn't. He sent her home in a car. I didn't even have her number to see if she was alright afterwards."
           },
           {
             "w": "yoongi",
-            "x": "I was the oldest one there. I could've made the call. That's on me."
+            "x": "I was the oldest there. I should've called someone. I know that."
           }
         ],
         "press": [
@@ -926,7 +926,7 @@
           },
           {
             "w": "yoongi",
-            "x": "Nobody you can put in a file."
+            "x": "That's what I said."
           }
         ],
         "bad": "Yoongi glances at it. “That's not what you think it is.”",
@@ -1001,7 +1001,7 @@
                 "lines": [
                   {
                     "w": "yoongi",
-                    "x": "You can leave that running all afternoon. Whose name is going beside this?",
+                    "x": "Who's actually going to see this recording?",
                     "beat": "hesitate"
                   }
                 ],
@@ -1135,11 +1135,11 @@
           },
           {
             "w": "yoongi",
-            "x": "Because he always answered. Inside a minute. He liked you knowing he was watching his phone."
+            "x": "Because he always replied. Straight away, usually. He had his phone on him all the time."
           },
           {
             "w": "yoongi",
-            "x": "When he didn’t, I thought he was making me sweat. I went to bed angry. That’s it."
+            "x": "I thought he was ignoring me on purpose. I was pissed off and I went to bed. That's all."
           }
         ]
       },
@@ -1163,11 +1163,11 @@
         "lines": [
           {
             "w": "yoongi",
-            "x": "...He told me he’d deleted them. The morning after. I believed him for a year and a half."
+            "x": "He said he'd deleted them. The next morning. For a year and a half I thought they were gone."
           },
           {
             "w": "yoongi",
-            "x": "He was never going to the police. He wanted me to keep turning up with a bag, and he wanted me to know I couldn’t say no."
+            "x": "I don't think he wanted the police involved. He wanted me to keep supplying him. If I said no, he'd bring up July again."
           },
           {
             "w": "me",
@@ -1175,11 +1175,11 @@
           },
           {
             "w": "yoongi",
-            "x": "Send them to my father. Post them. He liked having the choice more than doing it."
+            "x": "Send them to my dad. Post them somewhere. I didn't know what the fuck he was going to do."
           },
           {
             "w": "yoongi",
-            "x": "He said his dad could deal with it and asked if mine could. He was right. Mine can’t."
+            "x": "He told me his dad would sort it out if it got out. Then he asked me if mine would do the same. No. He wouldn't."
           }
         ]
       },
@@ -1200,19 +1200,19 @@
         "lines": [
           {
             "w": "yoongi",
-            "x": "Because I’m nineteen and I sold things to kids, and one of them nearly didn’t wake up. That’s what’s in those pictures."
+            "x": "Because I'm nineteen. I sold drugs to kids. One of them ended up on the floor and wouldn't wake up properly. That's what he had on me."
           },
           {
             "w": "yoongi",
-            "x": "I’ve got a university place. My father’s name is on a building. If that gets out, it’s the only thing anyone ever knows about me."
+            "x": "I've got a place at university. You know who my dad is. If people see that shit, I'm fucked. My dad will be dragged into it too."
           },
           {
             "w": "me",
-            "x": "That’s a reason to want him quiet."
+            "x": "So you were worried about what he might disclose."
           },
           {
             "w": "yoongi",
-            "x": "It’s a reason to want him out of my life. I didn’t want him dead. You’ll write it down the same way either way."
+            "x": "I wanted him to leave me alone. I didn't want him dead. Are you even going to put that bit in?"
           }
         ]
       },
@@ -1254,7 +1254,7 @@
     "intro": [
       {
         "w": "me",
-        "x": "Taehyung, Detective Kim Seokjin. I need to clarify your statement."
+        "x": "Taehyung, I need to check a few details from your earlier statement."
       },
       {
         "w": "sys",
@@ -1262,7 +1262,7 @@
       },
       {
         "w": "taehyung",
-        "x": "I didn't kill him. I just didn't like him. Those are different things."
+        "x": "I didn't like him. That doesn't mean I killed him."
       }
     ],
     "steps": [
@@ -1284,7 +1284,7 @@
             "a": [
               {
                 "w": "taehyung",
-                "x": "The school would've spent two days finding the right form. Jaehyun could delete it in two seconds. I'd already watched that shit happen to someone else."
+                "x": "Because the school would've done fuck all. Jaehyun could take it down right then. I'd seen them do it to someone else before."
               }
             ]
           },
@@ -1293,7 +1293,7 @@
             "a": [
               {
                 "w": "taehyung",
-                "x": "He knows enough to stay away from them. I'm trying to get him through school, not make him sit through the worst year of mine."
+                "x": "He knows to stay away from them. That's enough. He's only just got here."
               }
             ]
           }
@@ -1309,7 +1309,7 @@
           },
           {
             "w": "taehyung",
-            "x": "In my room. Alone. You'll have to take my word for it."
+            "x": "In my room. By myself."
           }
         ],
         "accept": [
@@ -1326,11 +1326,11 @@
         "ok": [
           {
             "w": "taehyung",
-            "x": "Calculus. Seven and eight. He kept sending the same problem with a different answer. I remember because I'd already put my books away."
+            "x": "Homework. Calc. Questions seven and eight. He kept getting different answers to seven. I'd already put my books away."
           },
           {
             "w": "taehyung",
-            "x": "He's sixteen. People have already decided what kind of kid he is. I wasn't giving them another reason to talk about him."
+            "x": "He's sixteen. People talk about him enough as it is. I didn't want his name in any of this."
           }
         ],
         "press": [
@@ -1396,7 +1396,7 @@
                 }
               },
               {
-                "label": "I'm losing patience, Taehyung. Answer the fucking question.",
+                "label": "Taehyung, I need you to answer the question.",
                 "resolve": false,
                 "lines": [
                   {
@@ -1415,7 +1415,7 @@
                 "lines": [
                   {
                     "w": "taehyung",
-                    "x": "I’d like to know which part you’re putting in his school file.",
+                    "x": "Is any of this going in his school file?",
                     "beat": "hesitate"
                   }
                 ],
@@ -1515,7 +1515,7 @@
         "lines": [
           {
             "w": "taehyung",
-            "x": "He does. I gave him both. I nearly picked one for him and he said, “Do you want my mum’s number too?” Fair enough."
+            "x": "He does. I sent him both copies. He can choose which one to give her."
           }
         ]
       }
@@ -1531,7 +1531,7 @@
     "intro": [
       {
         "w": "me",
-        "x": "Mingyu, this is Detective Kim Seokjin. I need to ask you about February last year."
+        "x": "Mingyu, I need to ask you about the fifteenth of February last year."
       },
       {
         "w": "sys",
@@ -1552,7 +1552,7 @@
             "a": [
               {
                 "w": "mingyu",
-                "x": "My roommate. Court finished at eight, I showered and went straight back. He was there when I got in."
+                "x": "My roommate. We finished at eight, I showered and went back. He was there already."
               }
             ]
           },
@@ -1561,7 +1561,7 @@
             "a": [
               {
                 "w": "mingyu",
-                "x": "I took it. He was sitting by himself and I thought the guys would laugh. I sent it in the chat. I wasn't thinking about Jae posting it for the whole school to see."
+                "x": "I took it. He was sitting on his own. I sent it to the guys because I thought they'd find it funny. I didn't think Jae was gonna post it."
               }
             ]
           },
@@ -1602,11 +1602,11 @@
         "ok": [
           {
             "w": "mingyu",
-            "x": "It was Jimin's idea to go to the main building. I stayed on the stairs. I know that sounds like bullshit but that's where I was."
+            "x": "Jimin said we should go to the main building. I stayed on the stairs. I swear, I didn't go up with them."
           },
           {
             "w": "mingyu",
-            "x": "I remember hearing them upstairs. I couldn't tell you what they were saying. I should've gone up, shouldn't I?"
+            "x": "I could hear them upstairs. I couldn't make out what they were saying. I just stayed there."
           },
           {
             "w": "mingyu",
@@ -1813,7 +1813,7 @@
         "lines": [
           {
             "w": "mingyu",
-            "x": "Last year. The building. He'd said we'd all keep the same story. Suddenly he was acting like I could take the blame for everything."
+            "x": "About last year. At the main building. We'd agreed on what to say and then he wanted me to say I was there on my own."
           },
           {
             "w": "me",
@@ -1821,7 +1821,7 @@
           },
           {
             "w": "mingyu",
-            "x": "About my coach. The scouts. My dad finding out what we did. I couldn't even look at him properly after that text."
+            "x": "Yeah, the coach and the scouts. And my dad. If he finds out what we did... I don't even know."
           },
           {
             "w": "me",
@@ -1848,11 +1848,11 @@
     "intro": [
       {
         "w": "me",
-        "x": "Can I check something with you before it gets written up?"
+        "x": "I'd like to check something in your statement before we file it."
       },
       {
         "w": "jungkook",
-        "x": "Can I see what you wrote? Last time everyone told me what the picture meant. It was my lunch."
+        "x": "Can I read it this time? Last time everyone kept telling me what happened. It was a picture of me eating lunch."
       }
     ],
     "outro": [
@@ -1871,7 +1871,7 @@
             "a": [
               {
                 "w": "jungkook",
-                "x": "At my desk. You can see the stupid dent in the wood in every picture I take of my work."
+                "x": "At my desk. There's a dent in it. It's in like every picture of my homework."
               }
             ]
           }
@@ -1897,7 +1897,7 @@
           },
           {
             "w": "jungkook",
-            "x": "I was in Building C. He could’ve been on the moon for all I knew."
+            "x": "No, I was in Building C. I wasn't with him."
           }
         ],
         "skip": [
@@ -1914,7 +1914,7 @@
         "ok": [
           {
             "w": "jungkook",
-            "x": "I didn’t hear who answered. If the person who posted it says who called, ask them how they know. You can quote me on what happened on my screen."
+            "x": "I didn't hear the call. Ask the person who posted it. All I saw was the post disappear off my screen."
           }
         ],
         "challenge": {
@@ -1958,7 +1958,7 @@
                 "lines": [
                   {
                     "w": "jungkook",
-                    "x": "I was in Building C. He could’ve been on the moon for all I knew."
+                    "x": "No, I was in Building C. I wasn't with him."
                   }
                 ],
                 "resolve": false,
@@ -1987,7 +1987,7 @@
                 "lines": [
                   {
                     "w": "jungkook",
-                    "x": "Can I say it again? With me doing the talking this time?",
+                    "x": "Can I just explain what I saw?",
                     "beat": "hesitate"
                   }
                 ],
@@ -1999,7 +1999,7 @@
             ],
             [
               {
-                "label": "Tell me what you could put your name to.",
+                "label": "Tell me exactly what you saw yourself.",
                 "lines": [
                   {
                     "w": "jungkook",
@@ -2063,7 +2063,7 @@
         "lines": [
           {
             "w": "jungkook",
-            "x": "My own name at the end. I carried one stupid tripod and there it was, big as everyone else’s. I liked that."
+            "x": "My name in the credits. I just carried a tripod, but he put me in there with everybody else. I wanted her to see it."
           }
         ]
       }
@@ -2082,7 +2082,7 @@
     "intro": [
       {
         "w": "me",
-        "x": "I have the family’s correspondence now. Can we go through one entry?"
+        "x": "We've obtained the correspondence with the family. I'd like you to clarify one entry in the register."
       },
       {
         "w": "kang",
@@ -2105,7 +2105,7 @@
             "a": [
               {
                 "w": "kang",
-                "x": "Student Services shares the inbox. They bring urgent matters to me. That was the arrangement then as well."
+                "x": "The Student Services team monitors that inbox. Urgent correspondence is referred to me. The procedure was the same at the time."
               }
             ]
           }
@@ -2148,7 +2148,7 @@
         "ok": [
           {
             "w": "kang",
-            "x": "I cannot give you a date for a meeting or the name of a person who attended one. The reply was entered. The register supports that much."
+            "x": "I have a date for the written response. There is no meeting date and no attendee recorded. I cannot confirm that a meeting took place."
           }
         ],
         "challenge": {
@@ -2161,7 +2161,7 @@
           "denial": [
             {
               "w": "kang",
-              "x": "This is correspondence. The field our office uses has a rather wider meaning than you’re suggesting."
+              "x": "That is a correspondence register. 'Handled' does not necessarily mean an appointment was held."
             }
           ],
           "repair": [
