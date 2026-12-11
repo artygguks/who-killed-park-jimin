@@ -16,6 +16,7 @@ node test/contextual-feedback.js
 node test/interview-entry.js
 node test/interview-choices.js
 node test/edition-continuity.js
+node test/yoongi-arc.js
 touch .nojekyll
 python3 prepare-player.py   # reader release in _site/, runs validate-progression.cjs and validate-pacing.cjs
 node test/reddit.js         # public sources, gates and Writer field stripping

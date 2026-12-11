@@ -290,6 +290,42 @@
             "x": "Yuna. I always say they needed me there. They’d already done the ending three times. I was the one who wanted to be somewhere."
           }
         ]
+      },
+      {
+        "id": "recommendation",
+        "req": "heard:a_int_hoseok",
+        "sources": [
+          [
+            "m:c_jh:mot_h4",
+            "m:c_jh:mot_h7"
+          ],
+          [
+            "notes:n_h_motive"
+          ]
+        ],
+        "q": "You told him you were done letting him decide everything. Was that why you went to the library?",
+        "lines": [
+          {
+            "w": "hoseok",
+            "x": "I was going to tell him to arrange his own cars. I had the audition confirmation on my phone. I wanted him to look at it for once."
+          },
+          {
+            "w": "me",
+            "x": "What did you do between leaving the library and knocking on his door?"
+          },
+          {
+            "w": "hoseok",
+            "x": "I walked around campus. I was angry. I kept thinking he'd come out and we'd have the same stupid argument again."
+          },
+          {
+            "w": "me",
+            "x": "Did anyone stay with you during that time?"
+          },
+          {
+            "w": "hoseok",
+            "x": "No. I wanted to be alone. I know what that sounds like."
+          }
+        ]
       }
     ]
   },
@@ -743,6 +779,42 @@
             "x": "Because with the yearbook I wanted my mum to show people. God. That sounds worse out loud."
           }
         ]
+      },
+      {
+        "id": "account_pressure",
+        "req": "heard:a_int_jaehyun",
+        "sources": [
+          [
+            "m:c_jimin_jaehyun:mot_j6",
+            "m:c_jimin_jaehyun:mot_j7"
+          ],
+          [
+            "notes:n_jae_motive"
+          ]
+        ],
+        "q": "You wanted to see him in person that evening. Why were you worried about being expelled?",
+        "lines": [
+          {
+            "w": "jaehyun",
+            "x": "He was going to say it was all my account. All my idea. Then he'd go back to smiling for the school website."
+          },
+          {
+            "w": "me",
+            "x": "Did you meet him?"
+          },
+          {
+            "w": "jaehyun",
+            "x": "He said he was busy. I went back to my room. I started a game later."
+          },
+          {
+            "w": "me",
+            "x": "So you can't establish when you started playing?"
+          },
+          {
+            "w": "jaehyun",
+            "x": "I said I was playing until two. I couldn't tell you exactly when I started. Ask the guys I played with."
+          }
+        ]
       }
     ]
   },
@@ -1029,6 +1101,144 @@
           {
             "w": "yoongi",
             "x": "Hoseok used to stay till the end of the record. Tae put the sleeve back in the wrong order. Funny what you miss."
+          }
+        ]
+      },
+      {
+        "id": "y_texts",
+        "req": "heard:a_int_yoongi",
+        "sources": [
+          [
+            "m:c_yoongi:y_done",
+            "m:c_yoongi:y_done2",
+            "m:c_yoongi:y_jm",
+            "m:c_yoongi:y_answer"
+          ],
+          [
+            "audio:a_int_yoongi",
+            "docs:d_stmt_yoongi"
+          ]
+        ],
+        "q": "You told us Saturday was the last time. You texted him four times on Tuesday night, from half nine.",
+        "lines": [
+          {
+            "w": "yoongi",
+            "x": "I said the last time I saw him."
+          },
+          {
+            "w": "yoongi",
+            "x": "I was at my father’s dinner. I sent those from the table. Ask anyone at table three."
+          },
+          {
+            "w": "me",
+            "x": "Why “answer me” at midnight?"
+          },
+          {
+            "w": "yoongi",
+            "x": "Because he always answered. Inside a minute. He liked you knowing he was watching his phone."
+          },
+          {
+            "w": "yoongi",
+            "x": "When he didn’t, I thought he was making me sweat. I went to bed angry. That’s it."
+          }
+        ]
+      },
+      {
+        "id": "blackmail",
+        "req": "heard:a_int_yoongi",
+        "sources": [
+          [
+            "m:c_yoongi:mot_y3",
+            "m:c_yoongi:mot_y5",
+            "m:c_yoongi:y_img2",
+            "m:c_yoongi:y_8d",
+            "m:c_yoongi:y_dec3"
+          ],
+          [
+            "notes:n_j_motive_y",
+            "photos:p_j_y_shot1"
+          ]
+        ],
+        "q": "He kept your messages from the sea house. He sent you one on Sunday night.",
+        "lines": [
+          {
+            "w": "yoongi",
+            "x": "...He told me he’d deleted them. The morning after. I believed him for a year and a half."
+          },
+          {
+            "w": "yoongi",
+            "x": "He was never going to the police. He wanted me to keep turning up with a bag, and he wanted me to know I couldn’t say no."
+          },
+          {
+            "w": "me",
+            "x": "What did you think he’d do with them?"
+          },
+          {
+            "w": "yoongi",
+            "x": "Send them to my father. Post them. He liked having the choice more than doing it."
+          },
+          {
+            "w": "yoongi",
+            "x": "He said his dad could deal with it and asked if mine could. He was right. Mine can’t."
+          }
+        ]
+      },
+      {
+        "id": "y_future",
+        "req": "heard:a_int_yoongi",
+        "sources": [
+          [
+            "m:c_hy:y_h1",
+            "m:c_hy:y_h3"
+          ],
+          [
+            "m:c_ty:y_t3",
+            "m:c_ty:y_t4"
+          ]
+        ],
+        "q": "You asked Hoseok whether Jimin kept screenshots. You told Taehyung not to mention them to us.",
+        "lines": [
+          {
+            "w": "yoongi",
+            "x": "Because I’m nineteen and I sold things to kids, and one of them nearly didn’t wake up. That’s what’s in those pictures."
+          },
+          {
+            "w": "yoongi",
+            "x": "I’ve got a university place. My father’s name is on a building. If that gets out, it’s the only thing anyone ever knows about me."
+          },
+          {
+            "w": "me",
+            "x": "That’s a reason to want him quiet."
+          },
+          {
+            "w": "yoongi",
+            "x": "It’s a reason to want him out of my life. I didn’t want him dead. You’ll write it down the same way either way."
+          }
+        ]
+      },
+      {
+        "id": "y_dinner",
+        "req": "ev:e_y_alibi",
+        "sources": [
+          [
+            "docs:d_yoongi_alibi",
+            "photos:p_y_seating"
+          ],
+          [
+            "m:c_yoongi:y_done",
+            "m:c_yoongi:y_done2",
+            "m:c_yoongi:y_answer"
+          ]
+        ],
+        "q": "Min Corporation sent the photographer’s set and the valet log.",
+        "lines": [
+          {
+            "w": "yoongi",
+            "x": "So now you know where I was."
+          },
+          {
+            "w": "yoongi",
+            "x": "Do you know where he was?"
           }
         ]
       }
@@ -1584,6 +1794,42 @@
           {
             "w": "mingyu",
             "x": "No. Saturdays are the little kids. They couldn’t tell you anything about Tuesday. Please don’t pull them out of class for me."
+          }
+        ]
+      },
+      {
+        "id": "coach_pressure",
+        "req": "heard:a_int_mingyu",
+        "sources": [
+          [
+            "m:c_jimin_mingyu:mot_m4",
+            "m:c_jimin_mingyu:mot_m6"
+          ],
+          [
+            "notes:n_mg_motive"
+          ]
+        ],
+        "q": "What did he mean when he told you to say you went there alone?",
+        "lines": [
+          {
+            "w": "mingyu",
+            "x": "Last year. The building. He'd said we'd all keep the same story. Suddenly he was acting like I could take the blame for everything."
+          },
+          {
+            "w": "me",
+            "x": "Were you worried about your basketball future?"
+          },
+          {
+            "w": "mingyu",
+            "x": "About my coach. The scouts. My dad finding out what we did. I couldn't even look at him properly after that text."
+          },
+          {
+            "w": "me",
+            "x": "Was your roommate with you all night?"
+          },
+          {
+            "w": "mingyu",
+            "x": "He was there when I came in. He went to get food later. I don't remember when. I wasn't keeping track of him."
           }
         ]
       }

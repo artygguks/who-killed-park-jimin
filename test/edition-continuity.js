@@ -56,6 +56,20 @@ for (const iv of Object.values(publicStory.interviews)) {
   N.setClock('2026-03-14T00:02');
   assert.equal(N.list('docs').find(d=>d.id===iv.doc).t,'2026-02-13T23:10');
 }
+// Four optional suspect-motive chains use genuinely separate, pre-death records.
+for (const [id,addendum,note] of [
+  ['iv_hoseok','recommendation','n_h_motive'],
+  ['iv_yoongi','blackmail','n_j_motive_y'],
+  ['iv_jaehyun','account_pressure','n_jae_motive'],
+  ['iv_mingyu','coach_pressure','n_mg_motive']
+]) {
+  const iv=publicStory.interviews[id], extra=iv.addenda.find(a=>a.id===addendum);
+  assert(extra && extra.sources.length===2, id+' missing motive confrontation');
+  assert(extra.sources[0].every(key=>key.startsWith('m:') && find(key).t<'2026-02-10T20:47'),id+' missing contemporary dispute');
+  assert(extra.sources[1].includes('notes:'+note) && find('notes:'+note).t<'2026-02-10T20:47',id+' missing independent note');
+  assert(fr[extra.q] && extra.lines.every(l=>fr[l.x]),id+' missing French confrontation');
+  assert(!iv.req.join(' ').includes('mot_')&&!iv.req.join(' ').includes(note),id+' optional motive must not become an interview unlock requirement');
+}
 const required = Object.values(publicStory.interviews).filter(i=>!i.optional);
 assert.equal(required.length,5);
 for(const i of Object.values(publicStory.interviews))assert.equal(publicStory.requests.r_contra.req.includes('iv:'+i.id),!i.optional);

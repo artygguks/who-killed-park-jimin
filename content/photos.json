@@ -687,7 +687,7 @@
     "gen": {
       "s": "cert",
       "title": "Regional Mathematics Olympiad",
-      "name": "Kim Sehyun",
+      "name": "Choi Sehyun",
       "text": "First Prize, Senior Division · Seoul Region · 2023"
     },
     "cap": "1st!!",
@@ -785,8 +785,8 @@
       "s": "paper",
       "head": "HANSEONG ACADEMY · STUDENT SERVICES",
       "title": "Request for transfer",
-      "text": "Student: Kim Sehyun (scholarship)\nReason: personal circumstances\nRequested effective: immediately\n\nI would like to transfer as soon as possible.",
-      "hand": "Kim Sehyun"
+      "text": "Student: Choi Sehyun (scholarship)\nReason: personal circumstances\nRequested effective: immediately\n\nI would like to transfer as soon as possible.",
+      "hand": "Choi Sehyun"
     },
     "cap": "copy of my request",
     "place": "Hanseong Academy",
@@ -934,7 +934,7 @@
       "s": "paper",
       "head": "HANSEONG ACADEMY",
       "title": "Letter of admission",
-      "text": "Dear Kim Sehyun,\nWe are delighted to offer you a place with a full scholarship…",
+      "text": "Dear Choi Sehyun,\nWe are delighted to offer you a place with a full scholarship…",
       "hand": "hyung look!!!"
     },
     "cap": "he sent this 4 times",
@@ -1131,7 +1131,7 @@
     "req": "ending:canon",
     "gen": {
       "s": "plaque",
-      "name": "KIM SEHYUN",
+      "name": "CHOI SEHYUN",
       "dates": "2007 – 2025",
       "text": "“Perseverance is the bridge between who we are and who we hope to be.”",
       "flowers": true
@@ -3024,5 +3024,60 @@
     "albums": [
       "Recents"
     ]
+  },
+  "p_j_y_shot1": {
+    "id": "p_j_y_shot1",
+    "device": "jimin",
+    "t": "2024-07-19T23:46",
+    "hidden": true,
+    "gen": {
+      "s": "screenshot",
+      "time": "23:46",
+      "title": "Y.",
+      "lines": [
+        {
+          "x": "she's not waking up properly"
+        },
+        {
+          "x": "it's what i brought. it's mine"
+        },
+        {
+          "x": "if anyone asks i was never here tonight"
+        }
+      ]
+    },
+    "cap": "",
+    "alt": "Screenshot of Jimin’s chat with “Y.”, 19 July 2024. Three messages from Y., 23:41–23:44: “she's not waking up properly” · “it's what i brought. it's mine” · “if anyone asks i was never here tonight”.",
+    "meta": {
+      "file": "IMG_2208.PNG",
+      "extra": [
+        [
+          "Album",
+          "Hidden"
+        ]
+      ]
+    }
+  },
+  "p_y_seating": {
+    "id": "p_y_seating",
+    "device": "evidence",
+    "t": "2026-02-10T18:00",
+    "gen": {
+      "s": "paper",
+      "title": "MIN CORPORATION · 10.02.2026 · TABLE 3",
+      "text": "Min Sangwook (CEO)\nMin Yoongi\nYoon Hyejin (CFO)\nPark Daesung\nLee Sora\nKang Minjae\nChoi Hyunwoo\nJeon Ara",
+      "hand": "arr. 19:10 — dep. 00:38 (valet)"
+    },
+    "cap": "",
+    "alt": "Seating plan for table three at the Min Corporation dinner, 10 February 2026. Min Yoongi is seated next to his father. A handwritten note: “arr. 19:10 — dep. 00:38 (valet)”."
+  },
+  "p_y_frame": {
+    "id": "p_y_frame",
+    "device": "evidence",
+    "t": "2026-02-10T21:33",
+    "pending": true,
+    "place": "Gangnam · Min Corporation dinner",
+    "cap": "Event photographer, frame 0412 · 21:33",
+    "alt": "Event photographer’s frame, 21:33, Min Corporation dinner in a Gangnam hotel ballroom. Table three, white cloth, place cards. Min Yoongi (black hair, dark suit, no tie) sits beside his father with his phone held low under the table edge, looking down at it. Other guests mid-conversation; a waiter blurred in the foreground. Warm ballroom light, slight motion blur."
   }
 }

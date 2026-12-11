@@ -105,7 +105,7 @@
       ],
       "help": [
         "It's a date. Six digits, like a phone passcode: day, month, year.",
-        "The night Kim Sehyun died: 15 February 2025. Try 150225."
+        "The night Choi Sehyun died: 15 February 2025. Try 150225."
       ]
     }
   },
@@ -149,7 +149,7 @@
     "device": "sehyun",
     "title": "draft — transfer request",
     "t": "2025-01-03T23:58",
-    "body": "Dear Principal Kang,\n\nI would like to request a transfer to another school as soon as possible. ~~I am being~~ ~~Some students~~ For personal reasons.\n\nI am grateful for the scholarship. ~~I just can’t~~\n\nKim Sehyun",
+    "body": "Dear Principal Kang,\n\nI would like to request a transfer to another school as soon as possible. ~~I am being~~ ~~Some students~~ For personal reasons.\n\nI am grateful for the scholarship. ~~I just can’t~~\n\nChoi Sehyun",
     "id": "n_s_transfer"
   },
   "n_s_3days": {
@@ -522,5 +522,33 @@
     "t": "2026-02-08T11:28",
     "title": "saturday kids",
     "body": "red tape = kids basket\nbring the small ball saturday. that one kid could barely hold ours last week"
+  },
+  "n_h_motive": {
+    "id": "n_h_motive",
+    "device": "hoseok",
+    "t": "2026-02-10T18:39",
+    "title": "audition",
+    "body": "20th. 9am. confirmation already sent.\n\nhe said he'd get his dad to write the letter in december. i didn't even ask for it. now it's apparently something i owe him for.\n\nhe has no idea how close i am to just walking away."
+  },
+  "n_j_motive_y": {
+    "id": "n_j_motive_y",
+    "device": "jimin",
+    "t": "2026-02-07T17:26",
+    "title": "Y / 20th",
+    "body": "Y says he's out. funny how he suddenly has a conscience.\n\nstill have july. if he wants to make this a problem, his dad can see it too."
+  },
+  "n_jae_motive": {
+    "id": "n_jae_motive",
+    "device": "jaehyun",
+    "t": "2026-02-10T19:02",
+    "title": "account",
+    "body": "i've got screenshots of him sending captions. if the school calls me in i'm showing them.\n\nwhy the fuck am i the only one who has to worry about getting kicked out"
+  },
+  "n_mg_motive": {
+    "id": "n_mg_motive",
+    "device": "mingyu",
+    "t": "2026-02-10T17:24",
+    "title": "coach",
+    "body": "coach said the university scouts are coming next month.\n\nif anybody asks about last february i'm telling the truth. i can't keep being scared of what jimin might say first."
   }
 }

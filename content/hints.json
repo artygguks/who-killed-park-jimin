@@ -64,7 +64,7 @@
     "steps": [
       "You’ve heard the name Sehyun. Look him up. Safari searches the web from his phone, or from Jimin’s or Taehyung’s.",
       "You need a record of what happened to him, and something tying Jimin to him. Taehyung’s archived chat with Jimin (Jimin’s phone, Messages → Archived) is a good place to look.",
-      "Search “Kim Sehyun” in Safari and save the Courier brief. Save Taehyung’s “i saw you” message about the main building. Attach both."
+      "Search “Choi Sehyun” in Safari and save the Courier brief. Save Taehyung’s “i saw you” message about the main building. Attach both."
     ],
     "id": "h_sehyun"
   },
@@ -178,6 +178,17 @@
     "steps": [
       "Look through Jimin’s phone first. When you’re ready, return to Seokjin’s work phone.",
       "Open Messages and send Namjoon an update using one of the proposed replies. He’ll give you the first lead."
+    ]
+  },
+  "h_y_motive": {
+    "order": 30,
+    "req": "req:r_yoongi",
+    "until": "req:r_y_motive|ev:e_y_alibi",
+    "id": "h_y_motive",
+    "steps": [
+      "Optional. Yoongi says Saturday was the end of it. Was it?",
+      "Jimin’s chat with “Y.” keeps going after Saturday. His Hidden album has something from July 2024. Hoseok and Taehyung each heard from Yoongi that week.",
+      "Save the July screenshot (Hidden album) or Jimin’s note “Y / 20th”, and one of Yoongi’s messages on the 10th (“i'm done…”). Attach them to the lead."
     ]
   }
 }

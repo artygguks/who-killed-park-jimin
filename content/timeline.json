@@ -14,7 +14,7 @@
     "req": [
       "saved:mails:ml_s_transfer|seen:mails:ml_s_transfer|view:ml_s_transfer|saved:notes:n_s_transfer|seen:notes:n_s_transfer|view:n_s_transfer|saved:photos:p_s_transfer|seen:photos:p_s_transfer|view:p_s_transfer"
     ],
-    "x": "Kim Sehyun asks to transfer out of Hanseong.",
+    "x": "Choi Sehyun asks to transfer out of Hanseong.",
     "id": "tl_tr1"
   },
   "tl_tr2": {
@@ -42,7 +42,7 @@
     "req": [
       "view:d_cctv_2025"
     ],
-    "x": "Kim Sehyun enters the Main Building alone (cam 04).",
+    "x": "Choi Sehyun enters the Main Building alone (cam 04).",
     "id": "tl_s1"
   },
   "tl_s2": {
@@ -69,7 +69,7 @@
     "req": [
       "saved:web:w_courier_2025|seen:web:w_courier_2025|view:w_courier_2025|saved:docs:d_file2025|seen:docs:d_file2025|view:d_file2025"
     ],
-    "x": "Kim Sehyun falls from the roof (estimate).",
+    "x": "Choi Sehyun falls from the roof (estimate).",
     "id": "tl_s4"
   },
   "tl_s5": {
@@ -205,7 +205,7 @@
     "req": [
       "saved:m:c_s_hyung:done|seen:m:c_s_hyung:done"
     ],
-    "x": "“It’s done.” sent to Kim Sehyun’s old number.",
+    "x": "“It’s done.” sent to Choi Sehyun’s old number.",
     "id": "tl_done"
   },
   "tl_found": {
@@ -234,5 +234,41 @@
     ],
     "x": "Dahye to Sehyun: “please just text me back. even one word”",
     "id": "tl_dahye"
+  },
+  "tl_y_july": {
+    "t": "2024-07-19T23:46",
+    "kind": "fact",
+    "id": "tl_y_july",
+    "req": [
+      "saved:photos:p_j_y_shot1|seen:photos:p_j_y_shot1|view:p_j_y_shot1"
+    ],
+    "x": "Jimin screenshots Yoongi’s messages from the sea house. The next morning he tells Yoongi they’re deleted."
+  },
+  "tl_y_press": {
+    "t": "2026-02-08T22:20",
+    "kind": "fact",
+    "id": "tl_y_press",
+    "req": [
+      "saved:m:c_yoongi:y_img2|seen:m:c_yoongi:y_img2|saved:m:c_yoongi:y_img|seen:m:c_yoongi:y_img"
+    ],
+    "x": "Jimin sends Yoongi one of the July screenshots: “just so we remember it the same way.”"
+  },
+  "tl_y_text": {
+    "t": "2026-02-10T21:33",
+    "kind": "fact",
+    "id": "tl_y_text",
+    "req": [
+      "saved:m:c_yoongi:y_done|seen:m:c_yoongi:y_done|saved:m:c_yoongi:y_answer|seen:m:c_yoongi:y_answer"
+    ],
+    "x": "Yoongi texts Jimin: “i'm done.” Four messages by midnight. None are read."
+  },
+  "tl_y_dinner": {
+    "t": "2026-02-10T19:10",
+    "kind": "fact",
+    "id": "tl_y_dinner",
+    "req": [
+      "ev:e_y_alibi"
+    ],
+    "x": "Yoongi is seated at table three at the Min Corporation dinner in Gangnam until 00:38."
   }
 }

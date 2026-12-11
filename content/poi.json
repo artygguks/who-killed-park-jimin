@@ -34,6 +34,14 @@
           "view:n_h_night"
         ],
         "x": "A pattern of public humiliation, private apology and gratitude. His own note: he can’t remember Jimin ever asking about his life."
+      },
+      {
+        "k": "Possible motive",
+        "req": [
+          "saved:m:c_jh:mot_h4|seen:m:c_jh:mot_h4",
+          "saved:notes:n_h_motive|seen:notes:n_h_motive|view:n_h_motive"
+        ],
+        "x": "Jimin threatened to withdraw support for his dance application unless he put the party first. Hoseok wanted to argue in person that evening. His movements after the library remain uncorroborated."
       }
     ],
     "id": "poi_hoseok"
@@ -57,7 +65,7 @@
         "req": [
           "saved:m:c_jt:end|seen:m:c_jt:end|saved:notes:n_tae_letter|seen:notes:n_tae_letter|view:n_tae_letter"
         ],
-        "x": "Hostility toward Jimin since February 2025. Guilt about Kim Sehyun."
+        "x": "Hostility toward Jimin since February 2025. Guilt about Choi Sehyun."
       },
       {
         "k": "Withheld",
@@ -109,9 +117,16 @@
     "lines": [
       {
         "k": "Statement",
-        "x": "“He loved himself too much” to have jumped. Told Hoseok: “someone killed him.”",
+        "x": "Calls Jimin “a customer”. Won’t guess at his state of mind: “I wouldn’t have expected it.”",
         "req": [
           "heard:a_int_yoongi"
+        ]
+      },
+      {
+        "k": "To Hoseok, 13 Feb",
+        "x": "“I'm sure of it, someone killed him.”",
+        "req": [
+          "saved:m:c_hy:sure|seen:m:c_hy:sure"
         ]
       },
       {
@@ -119,14 +134,37 @@
         "req": [
           "saved:m:c_yoongi:wait|seen:m:c_yoongi:wait|saved:m:c_yoongi:dont|seen:m:c_yoongi:dont"
         ],
-        "x": "7 Feb: Jimin ordered for the 20th; Yoongi said he was out of stock."
+        "x": "He says Saturday 7 Feb: Jimin ordered for the 20th and he said he was out."
+      },
+      {
+        "k": "Tuesday night",
+        "x": "Four texts to Jimin, 21:33 to 23:58, none read: “i'm done. send it to whoever you want” … “answer me”.",
+        "req": [
+          "saved:m:c_yoongi:y_done|seen:m:c_yoongi:y_done|saved:m:c_yoongi:y_answer|seen:m:c_yoongi:y_answer"
+        ]
       },
       {
         "k": "Whereabouts, 10 Feb",
         "req": [
-          "req:r_yoongi"
+          "heard:a_int_yoongi",
+          "!ev:e_y_alibi"
         ],
-        "x": "Min Corporation dinner, Gangnam, 19:00 until after midnight. Forty guests."
+        "x": "Says he was at his father’s company dinner in Gangnam, 19:00 until after midnight. Not yet confirmed."
+      },
+      {
+        "k": "Whereabouts, 10 Feb",
+        "x": "Confirmed by Min Corporation: table three from 19:10, phone in hand at 21:33, car brought round at 00:38.",
+        "req": [
+          "ev:e_y_alibi"
+        ]
+      },
+      {
+        "k": "Possible motive",
+        "req": [
+          "saved:m:c_yoongi:mot_y3|seen:m:c_yoongi:mot_y3|saved:photos:p_j_y_shot1|seen:photos:p_j_y_shot1|req:r_y_motive",
+          "saved:notes:n_j_motive_y|seen:notes:n_j_motive_y|view:n_j_motive_y|saved:m:c_yoongi:y_done|seen:m:c_yoongi:y_done|req:r_y_motive"
+        ],
+        "x": "Jimin kept screenshots from the July 2024 party and used them to keep Yoongi supplying. Exposure would follow Yoongi to his father and his university place."
       }
     ],
     "id": "poi_yoongi"
@@ -157,7 +195,7 @@
         "req": [
           "req:r_inst"
         ],
-        "x": "His office refused Kim Sehyun’s transfer request two weeks before Sehyun died."
+        "x": "His office refused Choi Sehyun’s transfer request two weeks before Sehyun died."
       }
     ],
     "id": "poi_kang"
@@ -182,6 +220,14 @@
         "req": [
           "req:r_night"
         ]
+      },
+      {
+        "k": "Possible motive",
+        "req": [
+          "saved:m:c_jimin_mingyu:mot_m4|seen:m:c_jimin_mingyu:mot_m4",
+          "saved:notes:n_mg_motive|seen:notes:n_mg_motive|view:n_mg_motive"
+        ],
+        "x": "Jimin wanted Mingyu to take sole responsibility for the previous incident. Mingyu feared losing his coach's trust and university prospects. His roommate's presence does not establish a continuous alibi."
       }
     ],
     "id": "poi_mingyu"
@@ -207,6 +253,14 @@
         "req": [
           "req:r_night"
         ]
+      },
+      {
+        "k": "Possible motive",
+        "req": [
+          "saved:m:c_jimin_jaehyun:mot_j6|seen:m:c_jimin_jaehyun:mot_j6",
+          "saved:notes:n_jae_motive|seen:notes:n_jae_motive|view:n_jae_motive"
+        ],
+        "x": "Jimin threatened to identify Jaehyun as the account operator if questioned by the school. Jaehyun feared expulsion and requested a meeting that evening. The start of his gaming session is unverified."
       }
     ],
     "id": "poi_jaehyun"
@@ -259,7 +313,7 @@
         "req": [
           "view:d_file2025"
         ],
-        "x": "On leave in Busan when Kim Sehyun died. Countersigned the closure when he came back."
+        "x": "On leave in Busan when Choi Sehyun died. Countersigned the closure when he came back."
       }
     ],
     "id": "inv_namjoon"
