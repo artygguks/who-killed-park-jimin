@@ -91,15 +91,15 @@
     "phone": "010-1013-0013",
     "birthday": "October 13",
     "id": "k_h_jimin",
-    "avatar": "media/avatar-jimin.webp"
+    "avatar": "media/writer-c24cb8f3f0c08803.jpg"
   },
   "k_h_yoongi": {
     "device": "hoseok",
     "char": "yoongi",
-    "name": "Min Yoongi",
+    "name": "Yoongi",
     "phone": "010-9002-3009",
     "id": "k_h_yoongi",
-    "avatar": "media/avatar-yoongi.webp"
+    "avatar": "media/writer-b7dbf18cc4b87a6e.jpg"
   },
   "k_t_jk": {
     "device": "taehyung",
@@ -288,6 +288,41 @@
     "device": "hoseok",
     "char": "yuna",
     "name": "Yuna · studio B",
-    "avatar": "media/milk.webp"
+    "avatar": "media/writer-56fe3258fc1b10fe.jpg"
+  },
+  "k_hoseok_hmom": {
+    "id": "k_hoseok_hmom",
+    "device": "hoseok",
+    "char": "hmom",
+    "name": "Mom",
+    "avatar": "media/writer-3f951ccf56e51c2d.jpg"
+  },
+  "k_hoseok_taehyung": {
+    "id": "k_hoseok_taehyung",
+    "device": "hoseok",
+    "char": "taehyung",
+    "name": "Taehyung",
+    "avatar": "media/writer-9e0829dd3210d6df.jpg"
+  },
+  "k_hoseok_mingyu": {
+    "id": "k_hoseok_mingyu",
+    "device": "hoseok",
+    "char": "mingyu",
+    "name": "Mingyu",
+    "avatar": "media/writer-c596262b885ee4e5.jpg"
+  },
+  "k_hoseok_jaehyun": {
+    "id": "k_hoseok_jaehyun",
+    "device": "hoseok",
+    "char": "jaehyun",
+    "name": "Jaehyun",
+    "avatar": "media/writer-1dc0c8051dd75450.jpg"
+  },
+  "k_hoseok_seoyoung": {
+    "id": "k_hoseok_seoyoung",
+    "device": "hoseok",
+    "char": "seoyoung",
+    "name": "Seoyoung",
+    "avatar": "media/writer-188eb12409f7ff8c.jpg"
   }
 }

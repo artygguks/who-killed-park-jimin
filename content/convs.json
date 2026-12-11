@@ -801,6 +801,9 @@
     "id": "c_appa"
   },
   "c_center": {
+    "group": true,
+    "name": "center table 🍽",
+    "id": "c_center",
     "devices": [
       "jimin",
       "hoseok",
@@ -814,10 +817,26 @@
       "jaehyun",
       "seoyoung"
     ],
-    "group": true,
-    "name": "center table 🍽",
     "unread": {
       "jimin": 6
+    },
+    "reqOn": {
+      "jaehyun": [
+        "ev:e_witness_phones",
+        "req:r_social",
+        "view:d_cctv_2025",
+        "iv:iv_jaehyun",
+        "iv:iv_mingyu",
+        "dev:jaehyun"
+      ],
+      "mingyu": [
+        "ev:e_witness_phones",
+        "req:r_social",
+        "view:d_cctv_2025",
+        "iv:iv_jaehyun",
+        "iv:iv_mingyu",
+        "dev:mingyu"
+      ]
     },
     "msgs": [
       {
@@ -1177,25 +1196,7 @@
         "x": "please"
       }
     ],
-    "id": "c_center",
-    "reqOn": {
-      "jaehyun": [
-        "ev:e_witness_phones",
-        "req:r_social",
-        "view:d_cctv_2025",
-        "iv:iv_jaehyun",
-        "iv:iv_mingyu",
-        "dev:jaehyun"
-      ],
-      "mingyu": [
-        "ev:e_witness_phones",
-        "req:r_social",
-        "view:d_cctv_2025",
-        "iv:iv_jaehyun",
-        "iv:iv_mingyu",
-        "dev:mingyu"
-      ]
-    }
+    "avatar": "media/writer-aed6351f32eb9a04.jpg"
   },
   "c_yoongi": {
     "devices": [
@@ -1937,6 +1938,7 @@
     "id": "c_ht"
   },
   "c_hmom": {
+    "id": "c_hmom",
     "devices": [
       "hoseok"
     ],
@@ -2069,9 +2071,12 @@
         "x": "Come home this weekend. Please. Dad will drive."
       }
     ],
-    "id": "c_hmom"
+    "avatar": "media/writer-3f951ccf56e51c2d.jpg"
   },
   "c_hdance": {
+    "group": true,
+    "name": "dance club 🕺 (seniors)",
+    "id": "c_hdance",
     "devices": [
       "hoseok",
       "mingyu"
@@ -2081,8 +2086,6 @@
       "seoyoung",
       "mingyu"
     ],
-    "group": true,
-    "name": "dance club 🕺 (seniors)",
     "msgs": [
       {
         "id": "n1",
@@ -2127,7 +2130,6 @@
         "x": "hobi?"
       }
     ],
-    "id": "c_hdance",
     "reqOn": {
       "mingyu": [
         "ev:e_witness_phones",
@@ -2137,7 +2139,8 @@
         "iv:iv_mingyu",
         "dev:mingyu"
       ]
-    }
+    },
+    "avatar": "media/writer-eaf38d32f6c06902.jpg"
   },
   "c_tk": {
     "devices": [
