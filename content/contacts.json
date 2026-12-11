@@ -6,7 +6,7 @@
     "phone": "010-5521-0218",
     "birthday": "February 18",
     "id": "k_j_hoseok",
-    "avatar": "none"
+    "avatar": "media/avatar-hoseok.webp"
   },
   "k_j_tae": {
     "device": "jimin",
@@ -15,7 +15,7 @@
     "phone": "010-7730-1230",
     "note": "",
     "id": "k_j_tae",
-    "avatar": "none"
+    "avatar": "media/avatar-taehyung.webp"
   },
   "k_j_jihyun": {
     "device": "jimin",
@@ -49,7 +49,7 @@
     "phone": "010-9002-3009",
     "note": "no texts. calls only.",
     "id": "k_j_yoongi",
-    "avatar": "none"
+    "avatar": "media/avatar-yoongi.webp"
   },
   "k_j_mingyu": {
     "device": "jimin",
@@ -57,7 +57,7 @@
     "name": "Mingyu",
     "phone": "010-4406-0406",
     "id": "k_j_mingyu",
-    "avatar": "none"
+    "avatar": "media/basket.webp"
   },
   "k_j_jaehyun": {
     "device": "jimin",
@@ -65,7 +65,7 @@
     "name": "Jaehyun",
     "phone": "010-6631-0731",
     "id": "k_j_jaehyun",
-    "avatar": "none"
+    "avatar": "media/writer-dda458f48ad19b70.jpg"
   },
   "k_j_seoyoung": {
     "device": "jimin",
@@ -73,7 +73,7 @@
     "name": "Seoyoung (council)",
     "phone": "010-3318-0505",
     "id": "k_j_seoyoung",
-    "avatar": "none"
+    "avatar": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%20120%22%3E%3Crect%20width%3D%22120%22%20height%3D%22120%22%20fill%3D%22%238d697a%22%2F%3E%3Ctext%20x%3D%2260%22%20y%3D%2265%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-weight%3D%22700%22%20font-size%3D%2239%22%20fill%3D%22%23ffffff%22%3ESY%3C%2Ftext%3E%3C%2Fsvg%3E"
   },
   "k_j_kang": {
     "device": "jimin",
@@ -91,7 +91,7 @@
     "phone": "010-1013-0013",
     "birthday": "October 13",
     "id": "k_h_jimin",
-    "avatar": "none"
+    "avatar": "media/avatar-jimin.webp"
   },
   "k_h_yoongi": {
     "device": "hoseok",
@@ -99,7 +99,7 @@
     "name": "Min Yoongi",
     "phone": "010-9002-3009",
     "id": "k_h_yoongi",
-    "avatar": "none"
+    "avatar": "media/avatar-yoongi.webp"
   },
   "k_t_jk": {
     "device": "taehyung",
@@ -107,7 +107,7 @@
     "name": "Jungkook",
     "phone": "010-0901-1997",
     "id": "k_t_jk",
-    "avatar": "none"
+    "avatar": "media/avatar-jungkook.webp"
   },
   "k_t_jimin": {
     "device": "taehyung",
@@ -116,7 +116,7 @@
     "phone": "010-1013-0013",
     "note": "don’t",
     "id": "k_t_jimin",
-    "avatar": "none"
+    "avatar": "media/avatar-jimin.webp"
   },
   "k_t_nj": {
     "device": "taehyung",
@@ -124,7 +124,7 @@
     "name": "Det. Kim Namjoon",
     "phone": "02-555-0112 (ext. 4)",
     "id": "k_t_nj",
-    "avatar": "none"
+    "avatar": "media/avatar-namjoon.webp"
   },
   "k_s_mom": {
     "device": "sehyun",
@@ -140,21 +140,24 @@
     "name": "Hyung",
     "phone": "Restricted (family)",
     "note": "Withheld by archive policy",
-    "id": "k_s_hyung"
+    "id": "k_s_hyung",
+    "avatar": "media/avatar-seokjin.webp"
   },
   "k_s_minho": {
     "device": "sehyun",
     "char": "minho_r",
     "name": "Minho (roommate)",
     "phone": "010-2276-1108",
-    "id": "k_s_minho"
+    "id": "k_s_minho",
+    "avatar": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%20120%22%3E%3Crect%20width%3D%22120%22%20height%3D%22120%22%20fill%3D%22%2343574f%22%2F%3E%3Ctext%20x%3D%2260%22%20y%3D%2265%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-weight%3D%22700%22%20font-size%3D%2239%22%20fill%3D%22%23ffffff%22%3Em.%3C%2Ftext%3E%3C%2Fsvg%3E"
   },
   "k_s_dahye": {
     "device": "sehyun",
     "char": "dahye",
     "name": "Dahye",
     "phone": "010-8812-0303",
-    "id": "k_s_dahye"
+    "id": "k_s_dahye",
+    "avatar": "media/river.webp"
   },
   "k_sj_s": {
     "device": "seokjin",
@@ -163,7 +166,7 @@
     "phone": "010-0815-2007",
     "birthday": "August 15, 2007",
     "id": "k_sj_s",
-    "avatar": "none"
+    "avatar": "media/books.webp"
   },
   "k_sj_mom": {
     "device": "seokjin",
@@ -179,7 +182,7 @@
     "name": "Namjoon",
     "phone": "010-3212-0912",
     "id": "k_sj_nj",
-    "avatar": "none"
+    "avatar": "media/avatar-namjoon.webp"
   },
   "k_sjw_nj": {
     "device": "seokjin_work",
@@ -211,7 +214,7 @@
     "name": "Seokjin",
     "phone": "010-7704-1204",
     "id": "k_nj_sj",
-    "avatar": "none"
+    "avatar": "media/avatar-seokjin.webp"
   },
   "k_nj_tae": {
     "device": "namjoon",
@@ -219,7 +222,7 @@
     "name": "Kim Taehyung",
     "phone": "010-7730-1230",
     "id": "k_nj_tae",
-    "avatar": "none"
+    "avatar": "media/avatar-taehyung.webp"
   },
   "k_nj_wife": {
     "device": "namjoon",
@@ -235,7 +238,7 @@
     "char": "mingyu",
     "name": "gyu",
     "phone": "010-4406-0406",
-    "avatar": "none",
+    "avatar": "media/basket.webp",
     "req": [
       "req:r_social",
       "view:d_cctv_2025",
@@ -250,7 +253,7 @@
     "char": "jaehyun",
     "name": "Jae",
     "phone": "010-6631-0731",
-    "avatar": "none",
+    "avatar": "media/writer-dda458f48ad19b70.jpg",
     "req": [
       "req:r_social",
       "view:d_cctv_2025",
@@ -264,27 +267,27 @@
     "device": "jaehyun",
     "char": "sol",
     "name": "Sol · yearbook",
-    "avatar": "none"
+    "avatar": "media/film.webp"
   },
   "k_mg_hobi": {
     "id": "k_mg_hobi",
     "device": "mingyu",
     "char": "hoseok",
     "name": "Hobi",
-    "avatar": "none"
+    "avatar": "media/avatar-hoseok.webp"
   },
   "k_mg_seo": {
     "id": "k_mg_seo",
     "device": "mingyu",
     "char": "seoyoung",
     "name": "Seoyoung",
-    "avatar": "none"
+    "avatar": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%20120%22%3E%3Crect%20width%3D%22120%22%20height%3D%22120%22%20fill%3D%22%238d697a%22%2F%3E%3Ctext%20x%3D%2260%22%20y%3D%2265%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-weight%3D%22700%22%20font-size%3D%2239%22%20fill%3D%22%23ffffff%22%3ESY%3C%2Ftext%3E%3C%2Fsvg%3E"
   },
   "k_h_yuna": {
     "id": "k_h_yuna",
     "device": "hoseok",
     "char": "yuna",
     "name": "Yuna · studio B",
-    "avatar": "none"
+    "avatar": "media/milk.webp"
   }
 }

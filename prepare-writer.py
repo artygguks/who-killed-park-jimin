@@ -58,6 +58,9 @@ replace("</body>", portable + '\n<script id="writer-inline">' + js + '</script>\
 
 out = root / "writer-preview"
 out.mkdir(exist_ok=True)
+# Author-only local reference audio. Never include it in the portable Reader template.
+reference_audio = (root / "writer-reference-audio.js").read_text(encoding="utf-8")
+replace("</body>", '<script id="private-reference-audio">' + reference_audio + '</script>\n</body>')
 (out / "index.html").write_text(s, encoding="utf-8")
 shutil.copytree(root / "media", out / "media", dirs_exist_ok=True, ignore=shutil.ignore_patterns("*.mp3", "*.wav", "*.m4a", "*.ogg"))
 # Validate all scripts if Node is present.

@@ -7,7 +7,7 @@
     ],
     "title": "His last evening",
     "ask": "Where Jimin spent the evening of the 10th, and who he was last in contact with.",
-    "brief": "Namjoon wants a starting point, and so do you: **where Jimin was** on the evening of Tuesday 10 February, and **who he was last in touch with** before his phone went quiet.",
+    "brief": "Start with Tuesday evening, 10 February. Find evidence of **where Jimin spent the evening** and **who he was in contact with before his phone went quiet**.",
     "groups": [
       {
         "label": "Where he spent the evening",
@@ -49,7 +49,7 @@
       {
         "d": 4,
         "msg": "namjoon",
-        "x": "Hoseok Jung says the same. He went to meet him just after nine and Jimin was already gone."
+        "x": "Jung Hoseok says he arrived just after nine. Their usual table was empty. He didn't see Jimin leave."
       },
       {
         "d": 3,
@@ -75,12 +75,12 @@
           "d_stmt_hoseok",
           "d_stmt_yoongi"
         ],
-        "x": "Interview summaries are in Case Files. Four people. They don’t agree on who Jimin was."
+        "x": "I've put the four interview summaries in Case Files. There are some pretty different accounts of Jimin."
       },
       {
         "d": 5,
         "msg": "namjoon",
-        "x": "The interview recordings are on your work phone. Review them before we decide which leads to follow."
+        "x": "Listen to the recordings on your work phone before we decide which leads to prioritise."
       }
     ],
     "id": "r_last"
@@ -172,8 +172,8 @@
     "order": 3,
     "req": "phase:2",
     "title": "Min Yoongi’s part",
-    "ask": "What Yoongi supplied, and his last contact with Jimin before the 10th.",
-    "brief": "Yoongi calls Jimin “a customer”. Find **what he supplied**, and **their last contact before the 10th**.",
+    "ask": "What Yoongi supplied to Jimin, and what they discussed on 7 February.",
+    "brief": "Yoongi says he knew Jimin “from parties” and that what people brought wasn’t his business. Find **what he supplied** and **their exchange on 7 February**.",
     "groups": [
       {
         "label": "What he supplied to Jimin",
@@ -181,13 +181,12 @@
           "m:c_yoongi:favors",
           "m:c_yoongi:lucky",
           "m:c_yoongi:decisions",
-          "audio:a_int_yoongi",
-          "docs:d_stmt_yoongi",
-          "docs:d_iv_yoongi"
+          "docs:d_iv_yoongi",
+          "photos:p_j_y_shot1"
         ]
       },
       {
-        "label": "Their last contact before the 10th",
+        "label": "Their exchange on 7 February",
         "any": [
           "m:c_yoongi:wait",
           "m:c_yoongi:dont",
@@ -199,17 +198,17 @@
       {
         "d": 2,
         "me": "namjoon",
-        "x": "He sold to a party crowd and Jimin turned it into a currency. It’s ugly. It isn’t this."
+        "x": "He was supplying Jimin's parties. Jimin knew how to use that against him."
       },
       {
         "d": 4,
         "me": "namjoon",
-        "x": "His alibi holds. His father’s company dinner in Gangnam, seven until after midnight. Forty guests, a photographer and a valet log."
+        "x": "He claims he was at his father's company dinner that night. Around forty guests. Still needs checking."
       },
       {
         "d": 3,
         "msg": "namjoon",
-        "x": "You checked fast."
+        "x": "I'll request the seating plan from Min Corporation. They may take a while to respond."
       }
     ],
     "id": "r_yoongi"
@@ -253,7 +252,7 @@
       {
         "d": 4,
         "msg": "namjoon",
-        "x": "No. Keep reviewing his messages and notes; there may be more context."
+        "x": "Agreed. Keep looking through his phone anyway. We still need to understand his relationship with Jimin."
       },
       {
         "d": 3,
@@ -269,12 +268,12 @@
       "req:r_photo",
       "read:c_jt|view:d_stmt_jk|view:n_tae_letter|search:sehyun|heard:a_int_jk"
     ],
-    "title": "Kim Sehyun",
+    "title": "Choi Sehyun",
     "ask": "A name keeps coming up. Find out what happened to him, and what links him to Jimin.",
-    "brief": "The name **Kim Sehyun** keeps coming up. Find a record of **what happened to him**, and something that **ties Jimin to him**.",
+    "brief": "The name **Choi Sehyun** keeps coming up. Find a record of **what happened to him**, and something that **ties Jimin to him**.",
     "groups": [
       {
-        "label": "What happened to Kim Sehyun",
+        "label": "What happened to Choi Sehyun",
         "any": [
           "web:w_courier_2025",
           "web:w_hanseong_stmt25",
@@ -304,7 +303,7 @@
       {
         "d": 2,
         "msg": "namjoon",
-        "x": "Kim Sehyun. Do you remember that one?"
+        "x": "Choi Sehyun. Do you remember that one?"
       },
       {
         "d": 4,
@@ -320,7 +319,7 @@
         "d": 5,
         "me": "namjoon",
         "id": "t_transfer",
-        "x": "Scholarship student, top of his year in mathematics, wanted to be an engineer. He asked to transfer out six weeks before he died. The school told him to wait until the end of the year."
+        "x": "Scholarship student. Top of his year in maths. He wanted to be an engineer. He requested a transfer six weeks before he died, but the school told him to wait until the end of the year."
       },
       {
         "d": 3,
@@ -330,7 +329,7 @@
       {
         "d": 5,
         "msg": "namjoon",
-        "x": "How do you remember all that?"
+        "x": "You remember that much about the case?"
       },
       {
         "d": 6,
@@ -340,7 +339,7 @@
       {
         "d": 8,
         "device": "sehyun",
-        "x": "Archived device KSH-2025-0215 (Kim Sehyun, 2025) released to the case by Det. Kim Seokjin."
+        "x": "Archived device CSH-2025-0215 (Choi Sehyun, 2025) released to the case by Det. Kim Seokjin."
       },
       {
         "d": 4,
@@ -359,7 +358,7 @@
     "req": "in:sehyun",
     "title": "What the school knew",
     "ask": "Did Sehyun ask anyone for help? What did the school do?",
-    "brief": "Show that **he asked for help**, and **what the school answered**.",
+    "brief": "Look for **a request for help from Sehyun** and **the school's response**.",
     "groups": [
       {
         "label": "He asked for help",
@@ -384,12 +383,12 @@
       {
         "d": 2,
         "msg": "namjoon",
-        "x": "He asked the counsellor for help in December and got an auto-reply. He asked to leave in January and was told to wait."
+        "x": "He contacted the counselling office in December. Automatic reply. Then he requested a transfer in January and they told him to wait."
       },
       {
         "d": 3,
         "msg": "namjoon",
-        "x": "Two weeks after the refusal he was dead, and Kang’s statement at the time says “academic pressure”."
+        "x": "He died two weeks after the refusal. Kang's statement blamed academic pressure."
       },
       {
         "d": 4,
@@ -404,7 +403,7 @@
       {
         "d": 4,
         "msg": "namjoon",
-        "x": "I know. I’m pulling it anyway."
+        "x": "I know it's closed. I want to see the file."
       },
       {
         "d": 1,
@@ -418,7 +417,7 @@
     "order": 7,
     "req": "ev:e_nj_file",
     "title": "What the 2025 file missed",
-    "ask": "If Sehyun was being bullied, show it. And show who was behind it.",
+    "ask": "What evidence of bullying was missing from the 2025 file, and what was Jimin's involvement?",
     "brief": "The 2025 file never mentions bullying. Show **the bullying it missed**, and **Jimin’s part in it**.",
     "groups": [
       {
@@ -452,12 +451,12 @@
       {
         "d": 2,
         "msg": "namjoon",
-        "x": "This should have been in the file a year ago."
+        "x": "None of this is in the 2025 file. It should have been."
       },
       {
         "d": 3,
         "msg": "namjoon",
-        "x": "I asked the school’s security contractor for anything archived from that night. They said it had been overwritten. I asked them to look again, harder."
+        "x": "I asked the school's security contractor to check its archives. They said the footage had been overwritten. I've asked them to check the backups as well."
       },
       {
         "d": 1,
@@ -468,7 +467,7 @@
         "d": 7,
         "msg": "namjoon",
         "img": "p_cctv2",
-        "x": "They found it. A deep backup of camera 04, the east entrance."
+        "x": "They've found a backup. Camera 04, east entrance."
       },
       {
         "d": 3,
@@ -479,7 +478,7 @@
         "d": 3,
         "msg": "namjoon",
         "doc": "d_cctv_2025",
-        "x": "The enhanced footage analysis is attached. Read it carefully."
+        "x": "I've attached the footage analysis. Check it against the statements."
       },
       {
         "d": 5,
@@ -514,7 +513,7 @@
     "order": 8,
     "req": "req:r_social",
     "title": "Something doesn’t add up",
-    "ask": "Find where what was recorded and when it could have been known don’t line up.",
+    "ask": "Compare the dates of the statements and records. Was information known before it was officially obtained?",
     "brief": "Go back over what you’ve found: what was written, what was kept, and when.\n\nShow **something that was known before any record of it**, and **a record that shows it couldn’t have been known then**.",
     "groups": [
       {
@@ -663,7 +662,7 @@
         "notify": {
           "app": "evidence",
           "title": "Evidence",
-          "x": "Family records for KSH-2025-0215 released at the request of Det. Kim Namjoon. A family relation certificate was added to Case Files.",
+          "x": "Family records for CSH-2025-0215 released at the request of Det. Kim Namjoon. A family relation certificate was added to Case Files.",
           "go": {
             "dev": "sehyun",
             "app": "messages",
@@ -733,7 +732,7 @@
     "req": "in:taehyung",
     "title": "The date on the car photo",
     "ask": "Does the picture circulating outside school belong to February?",
-    "brief": "An account on X is circulating a car photo as if it were taken on the night of **10 February**. Find who recognised something in it, and a dated original.",
+    "brief": "The photo is being shared on X as if it were taken on **10 February**. Find a message identifying a detail in the image and the dated original.",
     "groups": [
       {
         "label": "Someone who recognised it",
@@ -757,7 +756,7 @@
     "req": "in:seokjin",
     "title": "Two versions of a rota",
     "ask": "Who was on duty on the tenth? Check the amendment against a second source.",
-    "brief": "The Chief had a different printout. Compare the approved calendar entry with the exchange about which sheet the duty desk was using.",
+    "brief": "Compare the approved change to the duty rota with the messages about which version the duty desk was using.",
     "groups": [
       {
         "label": "The calendar amendment",
@@ -776,5 +775,58 @@
     ],
     "success": [],
     "id": "r_duty_copy"
+  },
+  "r_y_motive": {
+    "order": 13,
+    "req": "req:r_yoongi",
+    "id": "r_y_motive",
+    "title": "What Jimin had on Yoongi",
+    "ask": "What Jimin was holding over Yoongi, and how Yoongi answered it.",
+    "brief": "Yoongi says Saturday was the end of it. Find **what Jimin was holding over him** and **how Yoongi answered it**.",
+    "groups": [
+      {
+        "label": "What Jimin was holding over him",
+        "any": [
+          "photos:p_j_y_shot1",
+          "m:c_yoongi:y_img",
+          "m:c_yoongi:y_img2",
+          "m:c_yoongi:mot_y1",
+          "m:c_yoongi:mot_y3",
+          "m:c_yoongi:mot_y5",
+          "m:c_yoongi:y_dec3",
+          "notes:n_j_motive_y"
+        ]
+      },
+      {
+        "label": "How Yoongi answered it",
+        "any": [
+          "m:c_yoongi:y_8a",
+          "m:c_yoongi:y_8c",
+          "m:c_yoongi:y_done",
+          "m:c_yoongi:y_done2",
+          "m:c_yoongi:y_jm",
+          "m:c_yoongi:y_answer",
+          "m:c_hy:y_h1",
+          "m:c_ty:y_t4"
+        ]
+      }
+    ],
+    "success": [
+      {
+        "d": 2,
+        "me": "namjoon",
+        "x": "Jimin kept screenshots from the July party and used them to keep Yoongi supplying."
+      },
+      {
+        "d": 4,
+        "me": "namjoon",
+        "x": "On the night, half nine, Yoongi texts him “i'm done.” By midnight it’s “answer me”."
+      },
+      {
+        "d": 4,
+        "msg": "namjoon",
+        "x": "That gives us a motive, but those messages alone don't place him at the school. His whereabouts have to be established independently."
+      }
+    ]
   }
 }

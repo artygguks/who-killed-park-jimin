@@ -314,7 +314,7 @@
   "sl_2100": {
     "type": "slot",
     "t": "≈ 21:00",
-    "label": "A man with a badge walks a student in",
+    "label": "Guard recalls a man with a police badge and a student",
     "req": "fullext",
     "accept": [
       "docs:d_guard2"
@@ -345,7 +345,7 @@
   "sl_2112": {
     "type": "slot",
     "t": "21:12",
-    "label": "Hoseok arrives. Jimin is gone",
+    "label": "Hoseok arrives and cannot find Jimin",
     "accept": [
       "m:c_jh:here",
       "m:c_jh:n34"

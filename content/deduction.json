@@ -41,13 +41,13 @@
             "m": [
               "hoseok"
             ],
-            "x": "Hoseok was at the library just after nine, then knocking on Jimin’s door. Everything he did that night is in his own messages."
+            "x": "Hoseok says he went to the library after nine and knocked on Jimin’s door later. His messages leave gaps, but they do not establish that he was on the roof."
           },
           {
             "m": [
               "yoongi"
             ],
-            "x": "Yoongi was at a company dinner in Gangnam with forty witnesses."
+            "x": "The dinner records corroborate Yoongi’s alibi. His dispute with Jimin establishes a possible motive, not his presence at Hanseong."
           },
           {
             "m": [
@@ -207,11 +207,11 @@
         ],
         "items": [
           {
-            "x": "Park Jimin entered the Main Building five minutes after Kim Sehyun on the night Sehyun died.",
+            "x": "Park Jimin entered the Main Building five minutes after Choi Sehyun on the night Sehyun died.",
             "a": "Established"
           },
           {
-            "x": "Kim Seokjin and Kim Sehyun were half-brothers.",
+            "x": "Kim Seokjin and Choi Sehyun were half-brothers.",
             "a": "Established"
           },
           {
@@ -232,6 +232,10 @@
           },
           {
             "x": "Drugs from Yoongi caused Jimin’s fall.",
+            "a": "Unsupported"
+          },
+          {
+            "x": "Min Yoongi was on the roof with Jimin that night.",
             "a": "Unsupported"
           }
         ],

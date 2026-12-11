@@ -52,11 +52,7 @@
     enter(iv, s);
   }
   function availableAddenda(iv, s) {
-    return (iv.addenda || []).filter(function (a) {
-      return !s.addenda[a.id] && (!a.req || NS.okReal(a.req)) && a.sources.every(function (group) {
-        return group.some(function (key) { return NS.S.savedOrder.indexOf(key) >= 0; });
-      });
-    });
+    return (iv.addenda || []).filter(function (a) { return !s.addenda[a.id] && NS.addendumReady(iv, a); });
   }
   function control(action, iv, text, value, primary) {
     return '<button class="chip ' + (primary ? 'primary' : 'glass') + '" data-a="' + action + '" data-id="' + esc(iv.id) +
@@ -231,7 +227,7 @@
     if (!s.done || !a) return;
     s.addenda[a.id] = true;
     push(s, [{ w: 'sys', x: 'Supplementary session opened.' }]);
-    a.sources.forEach(function (group) { push(s, [{ w: 'ev', k: group.find(function (k) { return NS.S.savedOrder.indexOf(k) >= 0; }) }]); });
+    a.sources.forEach(function (group) { var k = group.find(function (key) { return NS.S.savedOrder.indexOf(key) >= 0; }); NS.markEvidenceUsed(k, 'iv:' + iv.id + ':' + a.id); push(s, [{ w: 'ev', k: k }]); });
     push(s, [{ w: 'me', x: a.q }]); push(s, a.lines);
     push(s, [{ w: 'sys', x: 'End of supplement.' }]);
   });

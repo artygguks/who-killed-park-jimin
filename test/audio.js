@@ -51,10 +51,10 @@ for(const [id,rec] of Object.entries(story.audio)){
   }
 }
 assert.equal(Object.keys(original).length,6);
-assert.equal(turns,102);
+assert.equal(turns,116); // 102 originals; Yoongi’s recording rewritten at the author’s request (16 → 30 turns), 11 Dec 2026
 assert.ok(Object.keys(original).every(id=>story.audio[id]?.kind==='interview'));
 assert.ok(['a_int_jaehyun','a_int_mingyu'].every(id=>story.audio[id]?.kind==='interview'));
 assert.equal(story.audio.a_int_tae.lines[0].x,'How would you describe your friendship with Jimin now?');
 const media=fs.readdirSync(path.join(root,'media'));
 assert.ok(!media.some(f=>/^live-.*\.mp3$/.test(f)),'livestream mixes still in media/');
-console.log('Verified '+Object.keys(story.audio).length+' recordings ('+transcripts+' transcript-only, '+recorded+' recorded), 102 original bilingual interview turns, Korean scripts and KO/EN/FR subtitle files.');
+console.log('Verified '+Object.keys(story.audio).length+' recordings ('+transcripts+' transcript-only, '+recorded+' recorded), '+turns+' original bilingual interview turns, Korean scripts and KO/EN/FR subtitle files.');
