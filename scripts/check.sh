@@ -8,6 +8,7 @@ node test/solve.js
 node test/reader.js
 node test/spotify.js
 node test/audio.js
+node test/reference-audio.js
 node test/chronology.js
 node test/save-state.js
 node test/restart-dialog.js

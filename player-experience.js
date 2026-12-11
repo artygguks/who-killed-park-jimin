@@ -7,6 +7,7 @@
   const label=(root,on)=>{const b=root.querySelector(".pp");b.innerHTML=on?NS.ic.pause:NS.ic.play;b.setAttribute("aria-label",NS.tr(on?"Pause":"Play"));};
   P.syncVolume=()=>{};
   P.stop=function(){
+    P.referenceStop?.();
     const s=P.cur;if(!s)return;
     P.cur=null;cancelAnimationFrame(s.frame||0);
     label(s.root,false);ui.island(null);if(NS.S)NS.save();
@@ -39,6 +40,7 @@
     function paint(value,caption){
       const sec=Math.max(0,Math.min(duration,value)),p=sec/duration;
       root._pos=sec;
+      if(P.cur?.root===root)P.referenceSync?.(root,a,sec,rate());
       root.querySelector(".pc").textContent=NS.dur(sec);
       root.querySelector(".pr").textContent="-"+NS.dur(duration-sec);
       wave.querySelector(".ph").style.left=(p*100)+"%";
@@ -54,11 +56,12 @@
       sub.textContent=all[j]?.text||"";
       tx.forEach((r,k)=>r.classList.toggle("cur",i===k));
     }
-    root._seek=sec=>paint(sec,true);
+    root._seek=sec=>{P.referenceSeek?.();paint(sec,true);};
     root._play=()=>{
       P.stop();if(root._pos>=duration-.05)paint(0,true);
       const s=P.cur={root,last:performance.now(),frame:0};
       label(root,true);ui.island({kind:"audio"});NS.viewed("audio",a.id);
+      P.referenceStart?.(root,a);
       paint(root._pos,true);
       function tick(now){
         if(P.cur!==s)return;
