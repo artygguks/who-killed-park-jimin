@@ -157,24 +157,48 @@
     "app": "glimpse",
     "by": "pf_jimin",
     "story": true,
-    "hl": "jeju",
+    "hl": "jeju🌊",
     "t": "2023-08-05T19:55",
-    "imgs": [
-      "p_jeju_sunset"
-    ],
     "x": "",
-    "id": "po_j_st1"
+    "id": "po_j_st1",
+    "imgs": [
+      "p_studio_mxivhb917y45",
+      "p_studio_mxivhb92b54l",
+      "p_studio_mxivhb92dv3p",
+      "p_studio_mxivhb92cuwj",
+      "p_studio_mxivhb92oc8j",
+      "p_studio_mxivhb9218al",
+      "p_studio_mxivhb92458q",
+      "p_studio_mxivhb92n6m4",
+      "p_studio_mxivhb920bnf",
+      "p_studio_mxivhb92b7mj",
+      "p_studio_mxivhb92kfly",
+      "p_studio_mxivhb92yjhp",
+      "p_studio_mxivhb92n6dd",
+      "p_studio_mxivhb92qqaq",
+      "p_studio_mxivhb92ugk2",
+      "p_studio_mxivhb92li41",
+      "p_studio_mxivhb92k8f0",
+      "p_studio_mxivhb92owr8",
+      "p_studio_mxivhb927og5",
+      "p_studio_mxivhb92vguq"
+    ]
   },
   "po_j_st2": {
     "app": "glimpse",
     "by": "pf_jimin",
     "story": true,
-    "hl": "16",
+    "hl": "16🤍",
     "t": "2024-10-13T21:10",
-    "x": "sixteen 🤍",
+    "x": "",
     "id": "po_j_st2",
     "imgs": [
-      "p_bday16"
+      "p_studio_mxiuuhqo3psz",
+      "p_studio_mxiuuhqo71e3",
+      "p_studio_mxiuuhqohm0m",
+      "p_studio_mxiuuhqozu34",
+      "p_studio_mxiuuhqoehwa",
+      "p_studio_mxiuuhqoumrk"
     ]
   },
   "po_u_jk": {
@@ -726,11 +750,14 @@
     "app": "glimpse",
     "by": "pf_hoseok",
     "t": "2026-01-13T19:18",
-    "imgs": [
-      "p_real_hoseok"
-    ],
     "x": "yuna said one normal picture for the dance page. this is as normal as i get",
     "likes": 305,
+    "id": "po_pose",
+    "imgs": [
+      "p_studio_mxj0j8t5ctk3",
+      "p_studio_mxj0j8t5m7ft",
+      "p_studio_mxj0j8t5swv1"
+    ],
     "cmts": [
       {
         "by": "pf_i_yuna",
@@ -742,8 +769,7 @@
         "x": "she’s already made it her lock screen",
         "t": "2026-01-13T19:29"
       }
-    ],
-    "id": "po_pose"
+    ]
   },
   "po_coffee": {
     "app": "glimpse",
@@ -2517,7 +2543,11 @@
     "x": "my people 💛 so proud of us",
     "likes": 312,
     "imgs": [
-      "p6_hs_showcase"
+      "p_studio_mxj0gn956p4v",
+      "p_studio_mxj0gn95c5kp",
+      "p_studio_mxj0gn95r0vm",
+      "p_studio_mxj0gn95ft5b",
+      "p_studio_mxj0gn95a4dw"
     ],
     "cmts": [
       {
@@ -2539,10 +2569,14 @@
     "t": "2026-01-24T15:00",
     "x": "weekends w my favourites",
     "likes": 198,
-    "imgs": [
-      "p6_hs_tteok"
-    ],
     "place": "Bora’s Snack Bar",
+    "imgs": [
+      "p_studio_mxj0pr6s0tp0",
+      "p_studio_mxj0pr6sd2m6",
+      "p_studio_mxj0pr6syf06",
+      "p_studio_mxj0pr6s6vcd",
+      "p_studio_mxj0pr6slh7y"
+    ],
     "cmts": [
       {
         "by": "pf_i_bora",
@@ -3011,10 +3045,10 @@
     "t": "2023-08-05T20:20",
     "x": "bro took 200 pictures and somehow this is the only one i look decent in",
     "likes": 184,
+    "place": "Jeju, Hyeopjae",
     "imgs": [
-      "p_ig_h_jeju"
-    ],
-    "place": "Jeju, Hyeopjae"
+      "p_studio_mxj01utce8r7"
+    ]
   },
   "po_h_river": {
     "id": "po_h_river",
@@ -3023,10 +3057,13 @@
     "t": "2025-10-18T18:05",
     "x": "needed that",
     "likes": 127,
+    "place": "Seoul, Ttukseom",
     "imgs": [
-      "p_ig_h_river"
-    ],
-    "place": "Seoul, Ttukseom"
+      "p_studio_mxj05cvlvd0u",
+      "p_studio_mxj05cvldukh",
+      "p_studio_mxj05cvlu2x1",
+      "p_studio_mxj08ejdtc41"
+    ]
   },
   "po_h_studio": {
     "id": "po_h_studio",
@@ -3035,10 +3072,11 @@
     "t": "2026-02-06T20:05",
     "x": "basically paying rent here atp",
     "likes": 242,
+    "place": "Hanseong · Studio B",
     "imgs": [
-      "p_ig_h_studio"
-    ],
-    "place": "Hanseong · Studio B"
+      "p_studio_mxj0qwjtytm1",
+      "p_studio_mxj0qwjtdbx5"
+    ]
   },
   "po_h_library_snacks": {
     "id": "po_h_library_snacks",
@@ -3047,10 +3085,12 @@
     "t": "2026-02-10T21:00",
     "x": "feeding the academic weapon",
     "likes": 203,
+    "place": "Hanseong · Hall C convenience store",
     "imgs": [
-      "p_ig_h_library_snacks"
-    ],
-    "place": "Hanseong · Hall C convenience store"
+      "p_studio_mxj0wcwjtzcj",
+      "p_studio_mxj0wcwjyhpq",
+      "p_studio_mxj0wcwjg8q2"
+    ]
   },
   "po_jh_mingyu": {
     "id": "po_jh_mingyu",
