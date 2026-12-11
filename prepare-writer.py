@@ -4,6 +4,7 @@ It starts from studio.html, which already switches the editor on, and adds the i
 The result goes to writer-preview/ and is never put in _site or published by Pages.
 """
 from pathlib import Path
+from reference_pack import reference_script
 import json
 import shutil
 import subprocess
@@ -68,9 +69,9 @@ cut = '  // Do not load or play recordings, even when an older save contains the
 assert player_source.count(cut) == 1
 author_player = player_source.split(cut,1)[0] + "})();\n"
 replace("</body>", '<script id="private-timed-player">' + author_player + '</script>\n</body>')
-# Local-only audition code; neither original MP3s nor imported audio are exported.
+# The same labeled reference bank ships in Writer and portable Reader; locally imported extras do not.
 reference_audio = (root / "writer-reference-audio.js").read_text(encoding="utf-8")
-replace("</body>", '<script id="private-reference-audio">' + reference_audio + '</script>\n</body>')
+replace("</body>", reference_script() + '<script id="private-reference-audio">' + reference_audio + '</script>\n</body>')
 (out / "index.html").write_text(s, encoding="utf-8")
 shutil.copytree(root / "media", out / "media", dirs_exist_ok=True, ignore=shutil.ignore_patterns("*.mp3", "*.wav", "*.m4a", "*.ogg"))
 # Validate all scripts if Node is present.
