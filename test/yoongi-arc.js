@@ -9,7 +9,8 @@ for(const f of ['util.js','core.js']) vm.runInContext(fs.readFileSync(path.join(
 const NS=ctx.NS; NS.BASE=JSON.parse(fs.readFileSync(path.join(__dirname,'story.plain.json'),'utf8')); NS.mergeStory(); NS.S=NS.freshState();
 const ST=NS.ST;
 global.window={NS_LOCALES:{fr:{}}}; require('../src/locale-data.js'); require('../src/edition-fr.js');
-const fr=global.window.NS_LOCALES.fr;
+// Match the Reader's runtime dictionary, including author-approved story overrides.
+const fr=Object.assign(Object.create(null),global.window.NS_LOCALES.fr,ST.meta.main.frenchEdits||{});
 const find=key=>{const [t,id,sub]=key.split(':');return t==='m'?ST.convs[id]?.msgs.find(m=>m.id===sub):ST[t]?.[id];};
 
 // 1. Optional: nothing required depends on the motive lead; the alibi does not depend on it either.
