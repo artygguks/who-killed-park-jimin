@@ -39,9 +39,17 @@
       "pf_jimin",
       "pf_mingyu",
       "pf_jaehyun",
-      "pf_seoyoung"
+      "pf_seoyoung",
+      "pf_i_yuna",
+      "pf_i_nari",
+      "pf_i_sol",
+      "pf_i_school",
+      "pf_i_council",
+      "pf_i_bora",
+      "pf_unfiltered"
     ],
-    "avatar": "media/writer-813a29526e1d587b.jpg"
+    "avatar": "media/writer-813a29526e1d587b.jpg",
+    "followingCount": 384
   },
   "pf_jaehyun": {
     "app": "glimpse",
@@ -54,9 +62,18 @@
     "following": [
       "pf_jimin",
       "pf_unfiltered",
-      "pf_mingyu"
+      "pf_mingyu",
+      "pf_hoseok",
+      "pf_seoyoung",
+      "pf_i_sol",
+      "pf_i_hoops",
+      "pf_i_school",
+      "pf_i_council",
+      "pf_i_yuna",
+      "pf_i_bora"
     ],
-    "avatar": "media/writer-dda458f48ad19b70.jpg"
+    "avatar": "media/writer-dda458f48ad19b70.jpg",
+    "followingCount": 327
   },
   "pf_mingyu": {
     "app": "glimpse",
@@ -67,10 +84,19 @@
     "followers": 3300,
     "following": [
       "pf_jimin",
-      "pf_jaehyun"
+      "pf_jaehyun",
+      "pf_hoseok",
+      "pf_seoyoung",
+      "pf_unfiltered",
+      "pf_i_hoops",
+      "pf_i_school",
+      "pf_i_nari",
+      "pf_i_sol",
+      "pf_i_bora"
     ],
     "id": "pf_mingyu",
-    "avatar": "media/basket.webp"
+    "avatar": "media/basket.webp",
+    "followingCount": 296
   },
   "pf_seoyoung": {
     "app": "glimpse",
@@ -81,10 +107,19 @@
     "followers": 980,
     "following": [
       "pf_jimin",
-      "pf_hoseok"
+      "pf_hoseok",
+      "pf_jaehyun",
+      "pf_mingyu",
+      "pf_i_yuna",
+      "pf_i_nari",
+      "pf_i_council",
+      "pf_i_school",
+      "pf_i_sol",
+      "pf_unfiltered"
     ],
     "id": "pf_seoyoung",
-    "avatar": "none"
+    "avatar": "none",
+    "followingCount": 301
   },
   "pf_unfiltered": {
     "app": "glimpse",
@@ -194,10 +229,15 @@
     "bio": "hanseong ’27 · scholarship · swimming",
     "followers": 140,
     "following": [
-      "pf_tae"
+      "pf_tae",
+      "pf_i_school",
+      "pf_i_bora",
+      "pf_i_library",
+      "pf_i_sol"
     ],
     "id": "pf_jk",
-    "avatar": "media/jungkook.webp"
+    "avatar": "media/jungkook.webp",
+    "followingCount": 89
   },
   "pf_sehyun": {
     "app": "glimpse",
@@ -216,7 +256,8 @@
       "pf_i_minho"
     ],
     "id": "pf_sehyun",
-    "avatar": "none"
+    "avatar": "none",
+    "followingCount": 112
   },
   "pf_dahye": {
     "app": "glimpse",
@@ -226,10 +267,17 @@
     "bio": "robotics · scholarship kid & proud",
     "followers": 300,
     "following": [
-      "pf_sehyun"
+      "pf_sehyun",
+      "pf_i_minho",
+      "pf_i_library",
+      "pf_i_school",
+      "pf_i_eunji",
+      "pf_i_nari",
+      "pf_i_bora"
     ],
     "id": "pf_dahye",
-    "avatar": "media/river.webp"
+    "avatar": "media/river.webp",
+    "followingCount": 173
   },
   "pf_i_nari": {
     "app": "glimpse",
@@ -237,10 +285,21 @@
     "handle": "nari.second",
     "bio": "hanseong ’27 · orchestra, 2nd violin 🎻",
     "followers": 341,
-    "following": [],
+    "following": [
+      "pf_jimin",
+      "pf_hoseok",
+      "pf_seoyoung",
+      "pf_i_yuna",
+      "pf_i_sol",
+      "pf_dahye",
+      "pf_i_school",
+      "pf_i_library",
+      "pf_unfiltered"
+    ],
     "avatar": "media/rosin.webp",
     "char": "nari",
-    "id": "pf_i_nari"
+    "id": "pf_i_nari",
+    "followingCount": 218
   },
   "pf_x_nari": {
     "app": "chirp",
@@ -259,10 +318,20 @@
     "handle": "yuna.eight",
     "bio": "hanseong ’26 · dance club 💃 · studio B forever",
     "followers": 682,
-    "following": [],
+    "following": [
+      "pf_hoseok",
+      "pf_seoyoung",
+      "pf_jimin",
+      "pf_jaehyun",
+      "pf_i_nari",
+      "pf_i_sol",
+      "pf_i_school",
+      "pf_unfiltered"
+    ],
     "avatar": "media/milk.webp",
     "char": "yuna",
-    "id": "pf_i_yuna"
+    "id": "pf_i_yuna",
+    "followingCount": 324
   },
   "pf_x_yuna": {
     "app": "chirp",
@@ -281,10 +350,22 @@
     "handle": "sol.contact",
     "bio": "hanseong ’27 · yearbook photographer 📸 · shoots film",
     "followers": 273,
-    "following": [],
+    "following": [
+      "pf_jaehyun",
+      "pf_jimin",
+      "pf_seoyoung",
+      "pf_mingyu",
+      "pf_i_nari",
+      "pf_i_yuna",
+      "pf_i_school",
+      "pf_i_library",
+      "pf_i_council",
+      "pf_unfiltered"
+    ],
     "avatar": "none",
     "char": "sol",
-    "id": "pf_i_sol"
+    "id": "pf_i_sol",
+    "followingCount": 201
   },
   "pf_x_sol": {
     "app": "chirp",
@@ -303,10 +384,16 @@
     "handle": "eunji.packs",
     "bio": "Mom of 3 · two at Hanseong Academy · Seoul",
     "followers": 195,
-    "following": [],
+    "following": [
+      "pf_i_school",
+      "pf_i_council",
+      "pf_i_library",
+      "pf_i_bora"
+    ],
     "avatar": "media/flowers.webp",
     "char": "eunji",
-    "id": "pf_i_eunji"
+    "id": "pf_i_eunji",
+    "followingCount": 148
   },
   "pf_x_eunji": {
     "app": "chirp",
@@ -325,10 +412,16 @@
     "handle": "boras.counter",
     "bio": "Tteokbokki & hotteok across the road from Hanseong Academy 🍢 Open 7am–7pm, closed Mondays",
     "followers": 419,
-    "following": [],
+    "following": [
+      "pf_i_school",
+      "pf_i_hoops",
+      "pf_i_eunji",
+      "pf_hoseok"
+    ],
     "avatar": "media/ricecakes.webp",
     "char": "bora",
-    "id": "pf_i_bora"
+    "id": "pf_i_bora",
+    "followingCount": 96
   },
   "pf_i_school": {
     "app": "glimpse",
@@ -336,11 +429,16 @@
     "handle": "hanseong.academy",
     "bio": "Official account of Hanseong Academy, Seoul · Est. 1921 · Notices from the school office",
     "followers": 8412,
-    "following": [],
+    "following": [
+      "pf_i_council",
+      "pf_i_library",
+      "pf_i_hoops"
+    ],
     "avatar": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20120%20120%22%3E%3Crect%20width%3D%22120%22%20height%3D%22120%22%20fill%3D%22%2313284b%22/%3E%3Cpath%20d%3D%22M60%2018%2092%2029v25c0%2021-14%2033-32%2040C42%2087%2028%2075%2028%2054V29z%22%20fill%3D%22%2313284b%22%20stroke%3D%22%23c9a14a%22%20stroke-width%3D%224%22/%3E%3Cpath%20d%3D%22M47%2040v36M73%2040v36M47%2058h26%22%20stroke%3D%22%23e9d39a%22%20stroke-width%3D%226%22%20fill%3D%22none%22/%3E%3C/svg%3E",
     "char": "school",
     "id": "pf_i_school",
-    "verified": true
+    "verified": true,
+    "followingCount": 28
   },
   "pf_x_school": {
     "app": "chirp",
@@ -363,9 +461,17 @@
     "handle": "hanseong.council",
     "bio": "Hanseong Academy Student Council 🗳️ Room B14 · open at lunch · DM us your ideas",
     "followers": 1237,
-    "following": [],
+    "following": [
+      "pf_i_school",
+      "pf_i_library",
+      "pf_i_hoops",
+      "pf_jimin",
+      "pf_seoyoung",
+      "pf_i_eunji"
+    ],
     "avatar": "none",
-    "id": "pf_i_council"
+    "id": "pf_i_council",
+    "followingCount": 67
   },
   "pf_x_council": {
     "app": "chirp",
@@ -384,9 +490,17 @@
     "handle": "hanseong.hoops",
     "bio": "Hanseong Academy basketball 🏀 Practice Mon/Wed/Fri after the last bell",
     "followers": 598,
-    "following": [],
+    "following": [
+      "pf_i_school",
+      "pf_i_council",
+      "pf_mingyu",
+      "pf_jimin",
+      "pf_jaehyun",
+      "pf_i_bora"
+    ],
     "avatar": "none",
-    "id": "pf_i_hoops"
+    "id": "pf_i_hoops",
+    "followingCount": 83
   },
   "pf_x_hoops": {
     "app": "chirp",
@@ -405,9 +519,13 @@
     "handle": "hanseong.stacks",
     "bio": "Hanseong Academy Library 📚 Mon–Fri 8am–10pm · Senior study on the 2nd floor",
     "followers": 854,
-    "following": [],
+    "following": [
+      "pf_i_school",
+      "pf_i_council"
+    ],
     "avatar": "media/shelves.webp",
-    "id": "pf_i_library"
+    "id": "pf_i_library",
+    "followingCount": 24
   },
   "pf_x_library": {
     "app": "chirp",
@@ -556,9 +674,16 @@
     "handle": "minho_draws",
     "bio": "",
     "followers": 87,
-    "following": [],
+    "following": [
+      "pf_sehyun",
+      "pf_dahye",
+      "pf_i_library",
+      "pf_i_school",
+      "pf_i_bora"
+    ],
     "char": "minho_r",
     "id": "pf_i_minho",
-    "avatar": "none"
+    "avatar": "none",
+    "followingCount": 101
   }
 }
