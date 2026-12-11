@@ -1,0 +1,26 @@
+name: Audit Korean reference clips (no deployment)
+on:
+  push:
+    branches: [chatgpt/korean-reference-audio-audit]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends ffmpeg
+          python -m pip install faster-whisper==1.1.1
+      - run: python scripts/audit-korean-reference.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: screened-korean-candidates
+          path: audio-audit
+          retention-days: 7
