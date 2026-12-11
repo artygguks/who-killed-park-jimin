@@ -107,7 +107,12 @@
       const bank=banks.get(speaker)||[],n=s.counts.get(speaker)||0;
       if(line.who==='sfx'||/^\s*[.…]+\s*$/.test(line.x||'')){status.textContent='Pause / room tone · '+slot.toFixed(1)+' s';}
       else if(bank.length){
-        const file=bank[n%bank.length];s.counts.set(speaker,n+1);s.url=URL.createObjectURL(file);audio.src=s.url;audio.playbackRate=1;
+        // Prepared excerpts carry their duration in the filename. Prefer a whole
+        // phrase that fits the slot; rotate ties so the audition is less repetitive.
+        const ranked=bank.map((file,j)=>{const d=Number(file.name.match(/\s(\d+(?:\.\d+)?)s\.mp3$/i)?.[1]);return {file,d,score:Number.isFinite(d)?Math.abs(d-slot)+Math.max(0,d-slot*1.12)*4:100,rotate:(j-n%bank.length+bank.length)%bank.length};}).sort((x,y)=>x.score-y.score||x.rotate-y.rotate);
+        const choice=ranked[0],file=choice.file;
+        s.counts.set(speaker,n+1);s.url=URL.createObjectURL(file);audio.src=s.url;
+        audio.playbackRate=Number.isFinite(choice.d)&&slot>0?Math.max(.9,Math.min(1.12,choice.d/slot)):1;
         status.textContent='Reference: '+names[speaker]+' · '+slot.toFixed(1)+' s (not dialogue)';
         audio.play()?.catch(()=>{if(audition===s)status.textContent='Playback blocked: tap Audition timing again.';});
       }else status.textContent='No local reference for '+names[speaker]+' · '+slot.toFixed(1)+' s';
