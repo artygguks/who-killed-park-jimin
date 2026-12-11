@@ -172,7 +172,7 @@
     "cap": "first council meeting as president",
     "place": "Hanseong Academy",
     "id": "p_council",
-    "pending": true
+    "src": "media/writer-290946c86f3f3827.jpg"
   },
   "p_lunch_center": {
     "device": "jimin",
@@ -200,7 +200,7 @@
       "Favorites"
     ],
     "id": "p_bday17",
-    "pending": true
+    "src": "media/writer-96c4c8aa6b66559b.jpg"
   },
   "p_courtyard_sunset": {
     "device": "jimin",
@@ -369,7 +369,7 @@
       ]
     },
     "id": "p_lib",
-    "pending": true
+    "src": "media/writer-f4b0bd54aa530c47.jpg"
   },
   "p_hidden_sehyun": {
     "device": "jimin",
@@ -2936,5 +2936,93 @@
     "t": "2024-10-12T12:01",
     "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Homemade_Dosirak.jpg/330px-Homemade_Dosirak.jpg",
     "alt": "Opened homemade lunch containers spread across a table."
+  },
+  "p_gallery_jimin_library_extra": {
+    "id": "p_gallery_jimin_library_extra",
+    "device": "jimin",
+    "t": "2026-02-10T20:57",
+    "src": "media/writer-542886416d24cf13.jpg",
+    "cap": "",
+    "alt": "Instagram photo",
+    "albums": [
+      "Recents"
+    ]
+  },
+  "p_gallery_jimin_birthday_extra": {
+    "id": "p_gallery_jimin_birthday_extra",
+    "device": "jimin",
+    "t": "2025-10-13T21:00",
+    "src": "media/writer-310303fadafa347c.jpg",
+    "cap": "",
+    "alt": "Instagram photo",
+    "albums": [
+      "Recents"
+    ]
+  },
+  "p_gallery_hoseok_tteok": {
+    "id": "p_gallery_hoseok_tteok",
+    "device": "hoseok",
+    "t": "2026-01-24T14:59",
+    "src": "media/writer-hoseok-20260124-tteokbokki.webp",
+    "cap": "",
+    "alt": "Instagram photo",
+    "albums": [
+      "Recents"
+    ]
+  },
+  "p_gallery_hoseok_food": {
+    "id": "p_gallery_hoseok_food",
+    "device": "hoseok",
+    "t": "2026-02-10T20:55",
+    "src": "media/writer-9bb9f41cfde2afe1.jpg",
+    "cap": "",
+    "alt": "Instagram photo",
+    "albums": [
+      "Recents"
+    ]
+  },
+  "p_gallery_jaehyun_night": {
+    "id": "p_gallery_jaehyun_night",
+    "device": "jaehyun",
+    "t": "2025-11-16T22:04",
+    "src": "media/writer-6e4267468fd7a5cb.jpg",
+    "cap": "",
+    "alt": "Instagram photo",
+    "albums": [
+      "Recents"
+    ]
+  },
+  "p_gallery_jaehyun_window": {
+    "id": "p_gallery_jaehyun_window",
+    "device": "jaehyun",
+    "t": "2026-01-16T16:58",
+    "src": "media/writer-2eb30df6eeb8d0eb.jpg",
+    "cap": "",
+    "alt": "Instagram photo",
+    "albums": [
+      "Recents"
+    ]
+  },
+  "p_gallery_jaehyun_fit": {
+    "id": "p_gallery_jaehyun_fit",
+    "device": "jaehyun",
+    "t": "2026-01-20T18:09",
+    "src": "media/writer-6b1f3c13d6579d66.jpg",
+    "cap": "",
+    "alt": "Instagram photo",
+    "albums": [
+      "Recents"
+    ]
+  },
+  "p_gallery_jaehyun_cafe": {
+    "id": "p_gallery_jaehyun_cafe",
+    "device": "jaehyun",
+    "t": "2025-12-28T15:14",
+    "src": "media/writer-7d5d33be3684809d.jpg",
+    "cap": "",
+    "alt": "Instagram photo",
+    "albums": [
+      "Recents"
+    ]
   }
 }
