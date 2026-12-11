@@ -428,7 +428,8 @@
     "by": "pf_sehyun",
     "t": "2023-11-26T10:00",
     "imgs": [
-      "p_s_cert"
+      "p_s_cert",
+      "p_s_candidate_circuit"
     ],
     "x": "national round next!!! 🏅",
     "likes": 104,
@@ -450,7 +451,8 @@
     "by": "pf_sehyun",
     "t": "2024-08-13T21:00",
     "imgs": [
-      "p_s_kaist"
+      "p_s_kaist",
+      "p_s_wall"
     ],
     "x": "KAIST week 1 📓",
     "likes": 66,
@@ -2627,7 +2629,8 @@
     "x": "THAT'S MY TEAM 🏀",
     "likes": 420,
     "imgs": [
-      "p6_mg_win"
+      "p6_mg_win",
+      "p_mg_candidate_court"
     ],
     "cmts": [
       {
@@ -3013,7 +3016,8 @@
     "by": "pf_sehyun",
     "t": "2024-10-12T12:03",
     "imgs": [
-      "p_real_gimbap"
+      "p_real_gimbap",
+      "p_s_lunchbox"
     ],
     "x": "mum packed enough for the entire club. applications open",
     "likes": 32,
@@ -3178,6 +3182,43 @@
     "likes": 57,
     "imgs": [
       "p_ta_preview_mirror"
+    ],
+    "cmts": []
+  },
+  "po_jk_ordinary_nov": {
+    "id": "po_jk_ordinary_nov",
+    "app": "glimpse",
+    "by": "pf_jk",
+    "t": "2025-11-06T20:19",
+    "x": "dinner was 5k and honestly worth every won",
+    "likes": 22,
+    "imgs": [
+      "p_jk_candidate_food"
+    ],
+    "cmts": []
+  },
+  "po_jk_jan_dump": {
+    "id": "po_jk_jan_dump",
+    "app": "glimpse",
+    "by": "pf_jk",
+    "t": "2026-01-21T19:10",
+    "x": "jan so far",
+    "likes": 29,
+    "imgs": [
+      "p_real_snow",
+      "p_real_train"
+    ],
+    "cmts": []
+  },
+  "po_s_march_walk": {
+    "id": "po_s_march_walk",
+    "app": "glimpse",
+    "by": "pf_sehyun",
+    "t": "2024-03-16T21:24",
+    "x": "finally got to help mum out today",
+    "likes": 31,
+    "imgs": [
+      "p_s_street"
     ],
     "cmts": []
   }
