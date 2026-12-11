@@ -172,8 +172,8 @@
     "order": 3,
     "req": "phase:2",
     "title": "Min Yoongi’s part",
-    "ask": "What Yoongi supplied, and his last contact with Jimin before the 10th.",
-    "brief": "Yoongi calls Jimin “a customer”. Find **what he supplied**, and **their last contact before the 10th**.",
+    "ask": "What Yoongi supplied to Jimin, and what they discussed on 7 February.",
+    "brief": "Yoongi calls Jimin a customer. Find **what he supplied** and **their exchange on 7 February**.",
     "groups": [
       {
         "label": "What he supplied to Jimin",
@@ -187,7 +187,7 @@
         ]
       },
       {
-        "label": "Their last contact before the 10th",
+        "label": "Their exchange on 7 February",
         "any": [
           "m:c_yoongi:wait",
           "m:c_yoongi:dont",
@@ -199,17 +199,17 @@
       {
         "d": 2,
         "me": "namjoon",
-        "x": "He sold to a party crowd and Jimin turned it into a currency. It’s ugly."
+        "x": "He was supplying Jimin's parties. Jimin knew how to use that against him."
       },
       {
         "d": 4,
         "me": "namjoon",
-        "x": "He says he was at his father’s company dinner all night. Forty guests. I haven’t confirmed it."
+        "x": "He claims he was at his father's company dinner that night. Around forty guests. Still needs checking."
       },
       {
         "d": 3,
         "msg": "namjoon",
-        "x": "I’ll ask Min Corporation for the seating plan. Their lawyers will take their time."
+        "x": "I'll request the seating plan from Min Corporation. They may take a while to respond."
       }
     ],
     "id": "r_yoongi"
@@ -826,7 +826,7 @@
       {
         "d": 4,
         "msg": "namjoon",
-        "x": "That’s motive, and he was reaching for Jimin inside the window. It isn’t presence. Nobody writes his name anywhere until the dinner is nailed down."
+        "x": "That gives us a motive, but those messages alone don't place him at the school. His whereabouts have to be established independently."
       }
     ]
   }
