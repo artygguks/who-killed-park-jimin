@@ -357,7 +357,8 @@
     "by": "pf_tae",
     "t": "2025-10-21T20:00",
     "imgs": [
-      "p_t_film1"
+      "p_t_film1",
+      "p_ta_preview_read"
     ],
     "x": "",
     "likes": 41,
@@ -368,7 +369,8 @@
     "by": "pf_tae",
     "t": "2026-02-05T21:00",
     "imgs": [
-      "p_t_film3"
+      "p_t_film3",
+      "p_ta_preview_cafe"
     ],
     "x": "borrowed table / feb",
     "likes": 63,
@@ -628,6 +630,8 @@
     "by": "pf_tae",
     "t": "2025-10-08T19:03",
     "imgs": [
+      "p_ta_preview_glasses",
+      "p_ta_preview_drink",
       "p_real_taehyung"
     ],
     "x": "pretty sure i left lunch wearing someone else's glasses",
@@ -651,7 +655,8 @@
     "by": "pf_tae",
     "t": "2025-10-18T09:44",
     "imgs": [
-      "p_real_stream"
+      "p_real_stream",
+      "p_ta_preview_rain"
     ],
     "x": "roll 11 / took the long way back",
     "likes": 102,
@@ -3026,7 +3031,8 @@
     "by": "pf_tae",
     "t": "2026-02-08T15:22",
     "imgs": [
-      "p_real_train"
+      "p_real_train",
+      "p_ta_preview_hall"
     ],
     "x": "one more for the end of the roll",
     "likes": 76,
@@ -3143,5 +3149,36 @@
       "p_studio_mxj45cmf2w0i",
       "p_studio_mxj45cmfigw0"
     ]
+  },
+  "po_ta_winter_dump": {
+    "id": "po_ta_winter_dump",
+    "app": "glimpse",
+    "by": "pf_tae",
+    "t": "2026-02-07T20:14",
+    "x": "cold as hell",
+    "likes": 68,
+    "imgs": [
+      "p_ta_preview_winter",
+      "p_t_film2"
+    ],
+    "cmts": [
+      {
+        "by": "pf_jk",
+        "x": "you literally refused to wear gloves",
+        "t": "2026-02-07T20:24"
+      }
+    ]
+  },
+  "po_ta_summer_dump": {
+    "id": "po_ta_summer_dump",
+    "app": "glimpse",
+    "by": "pf_tae",
+    "t": "2025-07-14T21:06",
+    "x": "been a minute",
+    "likes": 57,
+    "imgs": [
+      "p_ta_preview_mirror"
+    ],
+    "cmts": []
   }
 }
