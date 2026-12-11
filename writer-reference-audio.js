@@ -1,4 +1,4 @@
-/* Optional local reference audio. Files stay in this browser session; never saved or uploaded. */
+/* Optional private reference audio. Clips persist in this browser's IndexedDB only; never uploaded. */
 (() => {
   'use strict';
   const NS=window.NS;
@@ -6,6 +6,9 @@
   const P=NS.player, original=P.html, files=new Map(), banks=new Map(), urls=new Set();
   let audition=null, reference=null, context=null;
   const decoded=new WeakMap();
+  let cacheState='loading',cacheError=false,cacheEpoch=0,cacheWrite=Promise.resolve();
+  const maxClipBytes=12*1024*1024,maxBankBytes=32*1024*1024,maxClips=96;
+  const dbName='wkpj-private-reference-audio-v1';
   const speakers=['taehyung','jungkook','hoseok','jimin','seokjin','yoongi','namjoon','other'];
   const names={taehyung:'Taehyung',jungkook:'Jungkook',hoseok:'Hoseok',jimin:'Jimin',seokjin:'Seokjin',yoongi:'Yoongi',namjoon:'Namjoon',other:'Other voices'};
   function identify(name){
@@ -19,6 +22,67 @@
     if(/\bV Talks\b|taehyung/i.test(name))return 'taehyung';
     return null;
   }
+  function addClip(speaker,file){
+    if(!speakers.includes(speaker)||!file||!file.name||file.size<1||file.size>maxClipBytes)return false;
+    const bank=banks.get(speaker)||[];
+    if(bank.some(x=>x.name===file.name&&x.size===file.size))return true;
+    const count=[...banks.values()].reduce((n,b)=>n+b.length,0);
+    const total=[...banks.values()].flat().reduce((n,f)=>n+f.size,0);
+    if(count>=maxClips||total+file.size>maxBankBytes)return false;
+    bank.push(file);banks.set(speaker,bank);if(!files.has(speaker))files.set(speaker,file);
+    decode(file);return true;
+  }
+  function dbOpen(){
+    return new Promise((resolve,reject)=>{
+      if(!window.indexedDB){reject(Error('Local audio storage unavailable'));return;}
+      const req=window.indexedDB.open(dbName,1);
+      req.onupgradeneeded=()=>{if(!req.result.objectStoreNames.contains('bank'))req.result.createObjectStore('bank');};
+      req.onsuccess=()=>resolve(req.result);req.onerror=()=>reject(req.error);req.onblocked=()=>reject(Error('Audio storage blocked'));
+    });
+  }
+  async function dbRead(){
+    const db=await dbOpen();
+    try{return await new Promise((resolve,reject)=>{const tx=db.transaction('bank','readonly'),r=tx.objectStore('bank').get('clips');r.onsuccess=()=>resolve(r.result||[]);r.onerror=()=>reject(r.error);tx.onabort=()=>reject(tx.error);});}finally{db.close();}
+  }
+  async function dbWrite(rows){
+    const db=await dbOpen();
+    try{await new Promise((resolve,reject)=>{const tx=db.transaction('bank','readwrite');tx.oncomplete=resolve;tx.onerror=()=>reject(tx.error);tx.onabort=()=>reject(tx.error);tx.objectStore('bank').put(rows,'clips');});}finally{db.close();}
+  }
+  function bankStatus(){
+    const n=[...banks.values()].reduce((sum,b)=>sum+b.length,0);
+    const fr=NS.language()==='fr';
+    if(cacheState==='loading'&&!n)return fr?'Chargement des références locales…':'Loading saved reference clips…';
+    if(!n)return fr?'Aucun extrait importé. Importe le pack pour entendre les références.':'No reference clips loaded. Import the private pack to hear reference audio.';
+    return n+(fr?' extraits de référence · '+banks.size+' groupes de voix':' reference clips · '+banks.size+' voice groups')+(cacheError?(fr?' · session uniquement':' · this session only'):(fr?' · stockage local':' · stored locally'));
+  }
+  function updateBankStatus(){document.querySelectorAll('.ref-bank-status').forEach(el=>{el.textContent=bankStatus();});}
+  function refreshAll(){document.querySelectorAll('.wkpj-reference').forEach(refresh);updateBankStatus();}
+  function persistBank(){
+    const snapshot=[...banks.entries()].flatMap(([speaker,bank])=>bank.map(file=>({speaker,file})));
+    cacheWrite=cacheWrite.catch(()=>{}).then(async()=>{try{await dbWrite(snapshot);cacheError=false;}catch{cacheError=true;}updateBankStatus();});
+    return cacheWrite;
+  }
+  async function restoreBank(){
+    const epoch=cacheEpoch;
+    try{const rows=await dbRead();if(epoch===cacheEpoch&&Array.isArray(rows))for(const r of rows)addClip(r.speaker,r.file);}
+    catch{cacheError=true;}
+    finally{cacheState='ready';refreshAll();}
+  }
+  async function importPack(file){
+    if(file.size>48*1024*1024)throw Error('Reference pack too large');
+    const data=JSON.parse(await file.text());
+    if(data.format!=='wkpj-reference-pack-v1'||!Array.isArray(data.clips)||data.clips.length>maxClips)throw Error('Invalid WKPJ reference pack');
+    // Validate the entire pack before installing any of it.
+    let bytes=0;
+    const rows=data.clips.map(c=>{
+      if(!speakers.includes(c.speaker)||typeof c.name!=='string'||c.name.length>150||!/^.+\.mp3$/i.test(c.name)||typeof c.data!=='string'||c.data.length>maxClipBytes*1.4)throw Error('Invalid reference clip');
+      const raw=atob(c.data),b=Uint8Array.from(raw,x=>x.charCodeAt(0));
+      if(!b.length||b.length>maxClipBytes||(bytes+=b.length)>maxBankBytes)throw Error('Reference pack exceeds local storage limit');
+      return {speaker:c.speaker,file:new File([b],c.name,{type:'audio/mpeg'})};
+    });
+    let count=0;for(const r of rows)if(addClip(r.speaker,r.file))count++;
+    return count;
+  }
   function defaultSpeaker(a){
     const who=(a.lines||[]).map(l=>l.who);
     const suspect=who.find(w=>speakers.includes(w)&&!['namjoon','seokjin'].includes(w));
@@ -30,12 +94,12 @@
     if(!a)return html;
     const selected=defaultSpeaker(a);
     // Always label the fiction and real-world reference speech separately.
-    html=html.replace('<div class="memo-body">','<div class="memo-body"><div class="ref-disclosure" role="note" style="font-size:12px;padding:8px;margin-bottom:8px;border:1px solid #8887;border-radius:8px">'+esc(NS.language()==='fr'?'Aperçu de référence local : les voix importées ne disent pas le dialogue fictif. Les sous-titres ne sont pas leur traduction.':'Local reference preview: imported voices do not speak the fictional dialogue. Subtitles are not their translation.')+'</div>');
+    html=html.replace('<div class="memo-body">','<div class="memo-body"><div class="ref-disclosure" role="note" style="font-size:12px;padding:8px;margin-bottom:8px;border:1px solid #8887;border-radius:8px">'+esc(NS.language()==='fr'?'Aperçu de référence local : les voix importées ne disent pas le dialogue fictif. Les sous-titres ne sont pas leur traduction.':'Local reference preview: imported voices do not speak the fictional dialogue. Subtitles are not their translation.')+'</div><p class="ref-bank-status" role="status" style="font-size:12px;padding:0 8px">'+esc(bankStatus())+'</p>');
     const panel='<details class="wkpj-reference" style="margin:12px 0;padding:10px;border:1px solid #8885;border-radius:12px">'+
       '<summary>Private reference audio / Audio de référence privé</summary>'+
       '<p style="font-size:12px">Original interview excerpts for private timing preview. Not fictional dialogue, evidence or a translation. Files never leave this browser.</p>'+
-      '<p style="font-size:12px">Import the prepared clips once in this tab, then press the normal Play button. Pause, seek and speed follow the recording timeline.</p>'+
-      '<label>Import reference MP3s <input class="ref-import" type="file" accept="audio/*,.mp3" multiple></label>'+
+      '<p style="font-size:12px">Import the private pack once on this device and website, then use normal Play. Clips are saved locally across reloads when browser storage is available.</p>'+
+      '<label>Import private pack or short MP3s <input class="ref-import" type="file" accept="audio/*,.mp3,.json,application/json" multiple></label> <button type="button" class="ref-clear">Clear saved reference audio</button>'+
       '<label style="display:block;margin:8px 0">Voice <select class="ref-speaker">'+speakers.map(s=>'<option value="'+s+'"'+(s===selected?' selected':'')+'>'+esc(names[s])+'</option>').join('')+'</select></label>'+
       '<p class="ref-status" role="status" style="font-size:12px"></p>'+
       '<audio class="ref-audio" controls preload="none" style="width:100%" playsinline></audio>'+
@@ -53,18 +117,31 @@
     }
     panel.querySelector('.ref-status').textContent=file?file.name:'No local reference loaded for '+names[speaker]+'.';
   }
-  document.addEventListener('change',e=>{
+  document.addEventListener('change',async e=>{
     const panel=e.target.closest?.('.wkpj-reference');if(!panel)return;
     if(e.target.matches('.ref-import')){
-      const unknown=[];
-      stopAudition();
-      for(const file of e.target.files||[]){const speaker=identify(file.name);if(speaker){if(!files.has(speaker))files.set(speaker,file);const bank=banks.get(speaker)||[];if(!bank.some(x=>x.name===file.name&&x.size===file.size))bank.push(file);banks.set(speaker,bank);}else unknown.push(file);}
-      if(unknown.length===1){const speaker=panel.querySelector('.ref-speaker').value;files.set(speaker,unknown[0]);const bank=banks.get(speaker)||[];bank.push(unknown[0]);banks.set(speaker,bank);}
-      e.target.value='';
-      for(const bank of banks.values())for(const file of bank)decode(file);
-      document.querySelectorAll('.wkpj-reference').forEach(refresh);
+      const unknown=[],rejected=[];
+      const incoming=[...(e.target.files||[])];e.target.value='';
+      stopAudition();P.referenceStop();
+      for(const file of incoming){
+        if(/\.json$/i.test(file.name)){try{await importPack(file);}catch(err){rejected.push(err.message);}continue;}
+        const speaker=identify(file.name);
+        if(speaker){if(!addClip(speaker,file))rejected.push(file.name);}else unknown.push(file);
+      }
+      if(unknown.length===1){const speaker=panel.querySelector('.ref-speaker').value;if(!addClip(speaker,unknown[0]))rejected.push(unknown[0].name);}
+      refreshAll();await persistBank();
       if(unknown.length>1)panel.querySelector('.ref-status').textContent='Some filenames could not be matched. Import them individually with the corresponding voice selected.';
+      else if(rejected.length)panel.querySelector('.ref-status').textContent='Could not import: '+rejected.join(', ');
+      else panel.querySelector('.ref-status').textContent=bankStatus();
     }else if(e.target.matches('.ref-speaker'))refresh(panel);
+  });
+  document.addEventListener('click',async e=>{
+    const button=e.target.closest?.('.ref-clear');if(!button)return;
+    if(typeof window.confirm==='function'&&!window.confirm('Remove locally saved reference audio from this browser?'))return;
+    cacheEpoch++;stopAudition();P.referenceStop();banks.clear();files.clear();
+    document.querySelectorAll('.wkpj-reference').forEach(panel=>{const a=panel.querySelector('.ref-audio');a.pause();a.removeAttribute('src');});
+    for(const url of urls)URL.revokeObjectURL(url);urls.clear();
+    refreshAll();await persistBank();
   });
   document.addEventListener('toggle',e=>{if(e.target.matches?.('.wkpj-reference')&&e.target.open)refresh(e.target);},true);
   document.addEventListener('click',e=>{
@@ -125,7 +202,7 @@
   P.referenceStart=function(root,a){
     P.referenceStop();stopAudition();
     document.querySelectorAll('.ref-audio').forEach(x=>x.pause());
-    if(!banks.size)return;
+    if(!banks.size&&cacheState!=='loading')return;
     const ctx=audioContext();if(!ctx)return;
     const status=root.querySelector('.ref-disclosure');
     reference={root,aid:a.id,cue:-2,last:null,rate:null,node:null,gain:null};
@@ -153,7 +230,7 @@
     if(line.who==='sfx'||/^\s*[.…]+\s*$/.test(line.x||'')||slot<=0)return;
     const speaker=speakers.includes(line.who)?line.who:'other';
     const bank=banks.get(speaker)||[];
-    if(!bank.length)return;
+    if(!bank.length){if(cacheState==='loading')r.cue=-2;return;}
     const candidates=bank.map((file,j)=>({j,entry:decode(file)}));
     const ready=candidates.filter(x=>x.entry.buffer).map(x=>{
       const d=x.entry.buffer.duration;
@@ -222,5 +299,6 @@
     }
   });
   observer.observe(document.body,{childList:true,subtree:true});
+  restoreBank();
   window.addEventListener('pagehide',()=>{stopAudition();for(const url of urls)URL.revokeObjectURL(url);urls.clear();});
 })();
