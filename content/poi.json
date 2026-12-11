@@ -117,7 +117,7 @@
     "lines": [
       {
         "k": "Statement",
-        "x": "Calls Jimin “a customer”. Won’t guess at his state of mind: “I wouldn’t have expected it.”",
+        "x": "Knew Jimin “from parties”; says they were barely in touch. On the sea house: “What people brought isn’t my business.”",
         "req": [
           "heard:a_int_yoongi"
         ]
@@ -134,7 +134,7 @@
         "req": [
           "saved:m:c_yoongi:wait|seen:m:c_yoongi:wait|saved:m:c_yoongi:dont|seen:m:c_yoongi:dont"
         ],
-        "x": "He says Saturday 7 Feb: Jimin ordered for the 20th and he said he was out."
+        "x": "He says Saturday 7 Feb: Jimin wanted him at a party on the 20th and he said no. Nothing since, he says."
       },
       {
         "k": "Tuesday night",

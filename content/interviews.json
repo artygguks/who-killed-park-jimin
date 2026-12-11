@@ -1119,15 +1119,23 @@
             "docs:d_stmt_yoongi"
           ]
         ],
-        "q": "You told us Saturday was the last time. You texted him four times on Tuesday night, from half nine.",
+        "q": "You told us you didn’t message him after Saturday. You texted him four times on Tuesday night, from half nine.",
         "lines": [
           {
             "w": "yoongi",
-            "x": "I said the last time I saw him."
+            "x": "...Yeah. I lied about that."
           },
           {
             "w": "yoongi",
             "x": "I was at my father’s dinner. I sent those from the table. Ask anyone at table three."
+          },
+          {
+            "w": "me",
+            "x": "Why lie?"
+          },
+          {
+            "w": "yoongi",
+            "x": "Because of the way you’re looking at me right now."
           },
           {
             "w": "me",
@@ -1809,7 +1817,7 @@
             "notes:n_mg_motive"
           ]
         ],
-        "q": "What did he mean when he told you to say you went there alone?",
+        "q": "What did he mean when he told you to say you went in there on your own?",
         "lines": [
           {
             "w": "mingyu",

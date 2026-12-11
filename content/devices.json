@@ -108,13 +108,6 @@
         "count": 2
       },
       {
-        "app": "messages",
-        "title": "Y.",
-        "x": "answer me",
-        "t": "2026-02-10T23:58",
-        "count": 4
-      },
-      {
         "app": "phone",
         "title": "Dad",
         "x": "6 missed calls",
@@ -211,6 +204,7 @@
       "notes",
       "calendar",
       "settings",
+      "glimpse",
       "safari",
       "voicememos"
     ],
@@ -225,6 +219,7 @@
         "notes",
         "calendar",
         "settings",
+        "glimpse",
         "safari",
         "voicememos"
       ]
@@ -245,7 +240,7 @@
       "yuna": "Yuna · studio B"
     },
     "restricted": {},
-    "backup": "Partial backup · Messages, Photos, Notes, Calendar, Safari history and Voice Memos",
+    "backup": "Partial backup · Messages, Photos, Notes, Calendar, Safari history, Instagram and Voice Memos",
     "lock": [
       {
         "app": "messages",
@@ -399,14 +394,14 @@
   },
   "sehyun": {
     "owner": "sehyun",
-    "label": "Choi Sehyun · archived iPhone",
+    "label": "Kim Sehyun · archived iPhone",
     "short": "Sehyun",
     "order": 4,
     "model": "iPhone 11",
     "os": "18.3",
     "capacity": "64 GB",
     "free": "3.1 GB",
-    "source": "Archived image · 2025 inquiry CSH-2025-0215",
+    "source": "Archived image · 2025 inquiry KSH-2025-0215",
     "sub": "Imaged 16 Feb 2025 · released from the archive to this case",
     "theme": "light",
     "battery": 9,
@@ -689,7 +684,7 @@
     "recentSearches": [
       {
         "t": "2026-02-15T23:02",
-        "q": "choi sehyun hanseong"
+        "q": "kim sehyun hanseong"
       },
       {
         "t": "2026-02-15T07:51",
@@ -780,7 +775,7 @@
       },
       {
         "t": "2026-02-20T02:52",
-        "q": "choi sehyun 2025"
+        "q": "kim sehyun 2025"
       },
       {
         "t": "2026-02-19T10:04",

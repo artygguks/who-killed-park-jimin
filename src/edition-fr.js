@@ -367,3 +367,8 @@ Object.assign(window.NS_LOCALES.fr, {
   "yearbook portraits start monday. take your lanyard off BEFORE you sit down. save me 8 hours of photoshop": "portraits de l’album de promo lundi. retirez votre badge AVANT de vous asseoir. épargnez-moi 8 heures de photoshop",
   "**Q:** In February you told us “a couple of visitors”. Who?\n**A:** Around nine, a man showed me a police badge. He said he had follow-up questions about an old case and the student was with him. Polite boy. I looked at the badge, not the face.\n\n**Q:** Did you tell anyone?\n**A:** I told the detective who took my statement that morning. He said it would have been one of their team, and not to worry about it.\n\n**Q:** Which detective?\n**A:** The older one. Kim.\n\n*(This is not in the 11 February statement.)*": "**Q :** En février, vous avez parlé de « deux ou trois visiteurs ». De qui s’agissait-il ?\n**R :** Vers neuf heures, un homme m’a montré sa carte de police. Il disait avoir d’autres questions sur une ancienne affaire. L’élève qui était avec lui était poli. J’ai regardé la carte, pas le visage de l’homme.\n\n**Q :** Vous en avez parlé à quelqu’un ?\n**R :** Au policier qui a pris ma déposition ce matin-là. Il m’a dit que ça devait être un collègue et que je n’avais pas à m’en faire.\n\n**Q :** Lequel des deux inspecteurs ?\n**R :** Le plus âgé. Kim.\n\n*Ce passage ne figure pas dans la déposition du 11 février.*"
 });
+
+/* Hoseok's backup now includes Instagram (Claude, isolated fix). */
+Object.assign(window.NS_LOCALES.fr, {
+  "Partial backup · Messages, Photos, Notes, Calendar, Safari history, Instagram and Voice Memos": "Sauvegarde partielle · Messages, Photos, Notes, Calendrier, Historique Safari, Instagram et Mémoires vocales"
+});

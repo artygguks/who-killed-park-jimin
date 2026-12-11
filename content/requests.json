@@ -173,7 +173,7 @@
     "req": "phase:2",
     "title": "Min Yoongi’s part",
     "ask": "What Yoongi supplied to Jimin, and what they discussed on 7 February.",
-    "brief": "Yoongi calls Jimin a customer. Find **what he supplied** and **their exchange on 7 February**.",
+    "brief": "Yoongi says he knew Jimin “from parties” and that what people brought wasn’t his business. Find **what he supplied** and **their exchange on 7 February**.",
     "groups": [
       {
         "label": "What he supplied to Jimin",
@@ -181,9 +181,8 @@
           "m:c_yoongi:favors",
           "m:c_yoongi:lucky",
           "m:c_yoongi:decisions",
-          "audio:a_int_yoongi",
-          "docs:d_stmt_yoongi",
-          "docs:d_iv_yoongi"
+          "docs:d_iv_yoongi",
+          "photos:p_j_y_shot1"
         ]
       },
       {
