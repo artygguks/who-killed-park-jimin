@@ -80,4 +80,15 @@ assert.ok(!Object.entries(fr).some(([k,v])=>/Kim Sehyun|김세현/.test(k+v)),'o
   NS.S.flags['req:r_yoongi']=1;
   assert.equal(NS.evidenceStatus('m:c_ty:y_t4'),'green');
 }
-console.log('Yoongi arc: optional motive, suspicion before alibi in both endings, card switch, French, Choi surname and supplement colours passed.');
+// 8. The rewritten recording carries checkable lies; the evidence answers them. Mingyu's exchange names no stranger.
+{
+  const said=ST.audio.a_int_yoongi.lines.map(l=>l.x).join(' ');
+  for(const lie of ["We weren't in touch much after I graduated.","I didn't hear from him and I didn't message him.","What people brought isn't my business."]) assert.ok(said.includes(lie),'recording lost: '+lie);
+  assert.ok(said.includes("I didn't drive anywhere"),'the alibi claim must stay in the recording');
+  const after=ST.convs.c_yoongi.msgs.filter(m=>m.t>'2026-02-07T18:00'&&m.t<'2026-02-11');
+  assert.ok(after.some(m=>m.f==='yoongi')&&after.some(m=>m.f==='jimin'),'contact after Saturday must exist on both sides');
+  assert.ok(!ST.requests.r_yoongi.groups[0].any.includes('audio:a_int_yoongi'),'the recording no longer admits supplying');
+  assert.ok(!JSON.stringify(ST.convs.c_jimin_mingyu).includes('some kid'),'unexplained person in Mingyu’s exchange');
+  assert.ok(ST.characters.counselor,'Ms Ahn must be an existing character');
+}
+console.log('Yoongi arc: optional motive, suspicion before alibi in both endings, card switch, French, Choi surname supplement colours, recording lies and Mingyu’s exchange passed.');

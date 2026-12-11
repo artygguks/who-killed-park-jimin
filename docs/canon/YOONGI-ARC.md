@@ -16,7 +16,12 @@ Branch `claude/yoongi-arc-choi`. It reconciles #106 (Choi Sehyun) and #100 (inde
 | 8 Feb: Jimin sent one screenshot and a deadline (“tell me by friday”) | **True** | `c_yoongi:y_img`, `y_img2`, `y_8a–y_8d` |
 | 9 Feb: Yoongi asked Hoseok whether Jimin keeps screenshots; Jimin told Hoseok to know nothing about July | **True.** Hoseok knows almost nothing. | `c_hy:y_h1–y_h4`, `c_jh:y_jh1–y_jh3` |
 | 10 Feb: Yoongi texted Jimin four times between 21:33 and 23:58, all unread | **True** | `c_yoongi:y_done`, `y_done2`, `y_jm`, `y_answer`; Jimin’s lock screen |
-| Yoongi in his first interview: Saturday was the last time | **Misleading but literally true** (“the last time I *saw* him”). He omits the threat and the texts. | `a_int_yoongi` vs the texts (`iv_yoongi` supplement `y_texts`) |
+| First interview (rewritten 11 Dec, author-authorised): “We weren't in touch much after I graduated.” | **Lie** | `c_yoongi` Sept/Dec 2025 and 7–8 Feb |
+| “What people brought isn't my business.” | **Lie** (deflection) | `c_yoongi:favors`, `n2` (“same as last time?”), the July screenshot |
+| “I didn't hear from him and I didn't message him.” (after Saturday) | **Lie** | `c_yoongi:y_img…y_8d` (8 Feb), `y_done…y_answer` (10 Feb); supplement `y_texts`: “...Yeah. I lied about that.” |
+| “Was there anything between you two we should hear from you first?” “...No.” | **Lie** | the blackmail (`mot_y*`, `y_8*`, note, screenshot) |
+| “I didn't drive anywhere, if that's what you mean.” | **True** (sounds defensive) | `d_yoongi_alibi` |
+| “Do you have to call my father about this?” | **True fear**, half a motive | supplement `y_future` |
 | 13 Feb: Yoongi told Taehyung not to mention the screenshots to the police | **True.** Taehyung watched Jimin take them. | `c_ty:y_t1–y_t5` |
 | “I’m sure of it, someone killed him.” | **Yoongi’s belief, correct but without knowledge** | `c_hy:sure` |
 | Yoongi had a motive to want Jimin silenced | **Inference** (the evidence supports it) | `r_y_motive`, `iv_yoongi` supplements |
@@ -50,7 +55,11 @@ Branch `claude/yoongi-arc-choi`. It reconciles #106 (Choi Sehyun) and #100 (inde
    - The “Y.” thread ends with four unread texts on the night, “answer me” at 23:58.
    - The lock screen shows “Y. · answer me (4)”.
    - This is the first reason to suspect him.
-2. **Yoongi’s recording (phase 2).** He calls Jimin a customer, says Saturday was the last time, and gives a dinner alibi in his own words.
+2. **Yoongi’s recording (phase 2), rewritten at the author’s request.**
+   - Thirty turns: evasive (“from parties”, “what people brought isn’t my business”) and lying about contact (“I didn’t hear from him and I didn’t message him”). He denies anything between them.
+   - He gives the dinner alibi with a defensive “I didn’t drive anywhere” and a worried “Do you have to call my father?”.
+   - Every lie is checkable on Jimin’s phone. The summary `d_stmt_yoongi` ends: “Check what he says about contact against Park Jimin’s phone.”
+   - Seokjin asks two of the pressing questions. That is the culprit quietly keeping a suspect warm, never stated anywhere.
 3. **`r_yoongi` (required).**
    - The player proves what he supplied and the 7 Feb contact.
    - Namjoon **does not** confirm the alibi; he asks Min Corporation for the seating plan.
@@ -109,7 +118,13 @@ Branch `claude/yoongi-arc-choi`. It reconciles #106 (Choi Sehyun) and #100 (inde
 - `hints`: `h_y_motive`
 - Deduction `cls`: one item (“Min Yoongi was on the roof with Jimin that night.” → Unsupported)
 
-**Changed:**
+**Changed (11 Dec, second pass):**
+- `audio:a_int_yoongi`: rewritten, 16 → 30 turns, 192 s. Korean script, KO/EN/FR subtitles, `.md` script and `test/interview-scripts.sha256.json` regenerated; the turn count in `test/audio.js` is updated with a dated note.
+- `d_stmt_yoongi`, `poi_yoongi` Statement and Last contact, and the `r_yoongi` brief now follow the new recording. `r_yoongi` group 1 no longer accepts the recording or its summary, since he no longer admits supplying; it accepts the July screenshot instead.
+- `iv_yoongi.addenda.y_texts`: answers the direct lie (“...Yeah. I lied about that.”).
+- **Mingyu** (`c_jimin_mingyu:mot_m1`, `m3`, `m4`; `iv_mingyu.addenda.coach_pressure.q`): the unnamed “kid” is gone. The trigger is now the counsellor’s one-year check-ins with his year (Ahn Jiwon; the peer-support review is already on Seoyoung’s 9 Feb council agenda). Mingyu nearly told her; Jimin tells him that, if it ever comes out, he went in on his own. Motive and evidence keys are unchanged.
+
+**Changed (first pass):**
 - `c_yoongi:mot_y1–7`: re-timed 17:14–17:20, after the refusal
 - `notes:n_j_motive_y`: 17:26; “still have july” now matches the deleted chat
 - `r_yoongi` success: no longer clears him
