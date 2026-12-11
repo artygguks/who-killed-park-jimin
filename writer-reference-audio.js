@@ -4,7 +4,8 @@
   const NS=window.NS;
   if(!NS?.player || (!window.NS_LOCAL_STUDIO && new URLSearchParams(location.search).get('referenceAudio')!=='1'))return;
   const P=NS.player, original=P.html, files=new Map(), banks=new Map(), urls=new Set();
-  let audition=null;
+  let audition=null, reference=null, context=null;
+  const decoded=new WeakMap();
   const speakers=['taehyung','jungkook','hoseok','jimin','seokjin','yoongi','namjoon','other'];
   const names={taehyung:'Taehyung',jungkook:'Jungkook',hoseok:'Hoseok',jimin:'Jimin',seokjin:'Seokjin',yoongi:'Yoongi',namjoon:'Namjoon',other:'Other voices'};
   function identify(name){
@@ -25,12 +26,15 @@
   }
   const esc=NS.esc;
   P.html=function(aid,opts){
-    const html=original.call(this,aid,opts),a=NS.rec('audio',aid);
+    let html=original.call(this,aid,opts);const a=NS.rec('audio',aid);
     if(!a)return html;
     const selected=defaultSpeaker(a);
+    // Always label the fiction and real-world reference speech separately.
+    html=html.replace('<div class="memo-body">','<div class="memo-body"><div class="ref-disclosure" role="note" style="font-size:12px;padding:8px;margin-bottom:8px;border:1px solid #8887;border-radius:8px">'+esc(NS.language()==='fr'?'Aperçu de référence local : les voix importées ne disent pas le dialogue fictif. Les sous-titres ne sont pas leur traduction.':'Local reference preview: imported voices do not speak the fictional dialogue. Subtitles are not their translation.')+'</div>');
     const panel='<details class="wkpj-reference" style="margin:12px 0;padding:10px;border:1px solid #8885;border-radius:12px">'+
       '<summary>Private reference audio / Audio de référence privé</summary>'+
       '<p style="font-size:12px">Original interview excerpts for private timing preview. Not fictional dialogue, evidence or a translation. Files never leave this browser.</p>'+
+      '<p style="font-size:12px">Import the prepared clips once in this tab, then press the normal Play button. Pause, seek and speed follow the recording timeline.</p>'+
       '<label>Import reference MP3s <input class="ref-import" type="file" accept="audio/*,.mp3" multiple></label>'+
       '<label style="display:block;margin:8px 0">Voice <select class="ref-speaker">'+speakers.map(s=>'<option value="'+s+'"'+(s===selected?' selected':'')+'>'+esc(names[s])+'</option>').join('')+'</select></label>'+
       '<p class="ref-status" role="status" style="font-size:12px"></p>'+
@@ -57,6 +61,7 @@
       for(const file of e.target.files||[]){const speaker=identify(file.name);if(speaker){if(!files.has(speaker))files.set(speaker,file);const bank=banks.get(speaker)||[];if(!bank.some(x=>x.name===file.name&&x.size===file.size))bank.push(file);banks.set(speaker,bank);}else unknown.push(file);}
       if(unknown.length===1){const speaker=panel.querySelector('.ref-speaker').value;files.set(speaker,unknown[0]);const bank=banks.get(speaker)||[];bank.push(unknown[0]);banks.set(speaker,bank);}
       e.target.value='';
+      for(const bank of banks.values())for(const file of bank)decode(file);
       document.querySelectorAll('.wkpj-reference').forEach(refresh);
       if(unknown.length>1)panel.querySelector('.ref-status').textContent='Some filenames could not be matched. Import them individually with the corresponding voice selected.';
     }else if(e.target.matches('.ref-speaker'))refresh(panel);
@@ -87,13 +92,99 @@
     if(!e.target.matches?.('.ref-audio'))return;
     stopAudition();P.stop();document.querySelectorAll('.ref-audio').forEach(a=>{if(a!==e.target)a.pause();});
   },true);
+  function audioContext(){
+    if(context)return context;
+    const AC=window.AudioContext||window.webkitAudioContext;
+    if(!AC)return null;
+    try{return context=new AC();}catch{return null;}
+  }
+  function decode(file){
+    if(decoded.has(file))return decoded.get(file);
+    const ctx=audioContext(),entry={buffer:null,done:false};
+    decoded.set(file,entry);
+    if(!ctx){entry.done=true;return entry;}
+    file.arrayBuffer().then(b=>ctx.decodeAudioData(b)).then(buffer=>{
+      entry.buffer=buffer;entry.done=true;
+    }).catch(()=>{entry.done=true;});
+    return entry;
+  }
+  function releaseReferenceNode(){
+    const r=reference;if(!r?.node)return;
+    const node=r.node,gain=r.gain;
+    r.node=null;r.gain=null;
+    try{
+      const now=context.currentTime;
+      gain.gain.cancelScheduledValues(now);
+      gain.gain.setTargetAtTime(0,now,.008);
+      node.stop(now+.035);
+    }catch{}
+  }
+  P.referenceStop=function(){
+    releaseReferenceNode();reference=null;
+  };
+  P.referenceStart=function(root,a){
+    P.referenceStop();stopAudition();
+    document.querySelectorAll('.ref-audio').forEach(x=>x.pause());
+    if(!banks.size)return;
+    const ctx=audioContext();if(!ctx)return;
+    const status=root.querySelector('.ref-disclosure');
+    reference={root,aid:a.id,cue:-2,last:null,rate:null,node:null,gain:null};
+    if(ctx.state!=='running')ctx.resume().catch(()=>{if(status)status.textContent='Reference audio could not start. Tap Pause and Play to retry. Captions are fictional dialogue, not translations.';});
+  };
+  P.referenceSeek=function(){
+    if(reference){releaseReferenceNode();reference.cue=-2;reference.last=null;}
+  };
+  P.referenceSync=function(root,a,sec,rate){
+    const r=reference;
+    if(!r||r.root!==root||r.aid!==a.id||!context)return;
+    if(document.hidden||context.state!=='running'){releaseReferenceNode();r.cue=-2;return;}
+    const lines=a.lines||[];
+    let i=-1;while(i+1<lines.length&&lines[i+1].s<=sec+.01)i++;
+    const changed=r.cue!==i||r.rate!==rate||(r.last!==null&&Math.abs(sec-r.last)>.45);
+    r.last=sec;
+    const settings=NS.S?.settings||{},volume=settings.mute?0:(Number.isFinite(settings.vol)?Math.max(0,Math.min(1,settings.vol)):.65);
+    if(!changed){
+      if(r.gain&&r.volume!==volume){r.gain.gain.setTargetAtTime(volume,context.currentTime,.015);r.volume=volume;}
+      return;
+    }
+    releaseReferenceNode();r.cue=i;r.rate=rate;r.volume=volume;
+    if(i<0||sec>=P.dur(a)-.02)return;
+    const line=lines[i],slot=(lines[i+1]?.s??P.dur(a))-line.s;
+    if(line.who==='sfx'||/^\s*[.…]+\s*$/.test(line.x||'')||slot<=0)return;
+    const speaker=speakers.includes(line.who)?line.who:'other';
+    const bank=banks.get(speaker)||[];
+    if(!bank.length)return;
+    const candidates=bank.map((file,j)=>({j,entry:decode(file)}));
+    const ready=candidates.filter(x=>x.entry.buffer).map(x=>{
+      const d=x.entry.buffer.duration;
+      return {...x,d,score:Math.abs(d-slot)+Math.max(0,d-slot*1.12)*4,rotate:(x.j-i%bank.length+bank.length)%bank.length};
+    }).sort((x,y)=>x.score-y.score||x.rotate-y.rotate);
+    if(!ready.length){if(candidates.some(x=>!x.entry.done))r.cue=-2;return;}
+    const choice=ready[0],elapsed=Math.max(0,sec-line.s);
+    const fit=Math.max(.9,Math.min(1.12,choice.d/slot));
+    const offset=elapsed*fit,remaining=Math.min(choice.d-offset,(slot-elapsed)*fit);
+    if(remaining<=.025||rate<=0)return;
+    try{
+      const node=context.createBufferSource(),gain=context.createGain(),now=context.currentTime;
+      node.buffer=choice.entry.buffer;node.playbackRate.value=fit*rate;
+      node.connect(gain);gain.connect(context.destination);
+      const realDuration=remaining/(fit*rate),fade=Math.min(.025,realDuration/3);
+      gain.gain.setValueAtTime(0,now);
+      gain.gain.linearRampToValueAtTime(volume,now+fade);
+      gain.gain.setValueAtTime(volume,now+Math.max(fade,realDuration-fade));
+      gain.gain.linearRampToValueAtTime(0,now+realDuration);
+      r.node=node;r.gain=gain;
+      node.onended=()=>{try{node.disconnect();gain.disconnect();}catch{}if(r.node===node){r.node=null;r.gain=null;}};
+      node.start(now,offset,remaining);
+    }catch{r.node=null;r.gain=null;}
+  };
   function stopAudition(){
     if(!audition)return;
     const s=audition;audition=null;clearTimeout(s.timer);s.audio.pause();s.audio.removeAttribute('src');
     if(s.url)URL.revokeObjectURL(s.url);
     s.status.textContent='Reference timing audition stopped.';
   }
-  document.addEventListener('visibilitychange',()=>{if(document.hidden)stopAudition();});
+  document.addEventListener('visibilitychange',()=>{if(document.hidden){stopAudition();releaseReferenceNode();if(reference)reference.cue=-2;}});
   function startAudition(panel){
     stopAudition();P.stop();document.querySelectorAll('.ref-audio').forEach(x=>x.pause());
     const a=NS.rec('audio',panel.dataset.aid);if(!a)return;
