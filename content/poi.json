@@ -117,9 +117,16 @@
     "lines": [
       {
         "k": "Statement",
-        "x": "“He loved himself too much” to have jumped. Told Hoseok: “someone killed him.”",
+        "x": "Calls Jimin “a customer”. Won’t guess at his state of mind: “I wouldn’t have expected it.”",
         "req": [
           "heard:a_int_yoongi"
+        ]
+      },
+      {
+        "k": "To Hoseok, 13 Feb",
+        "x": "“I'm sure of it, someone killed him.”",
+        "req": [
+          "saved:m:c_hy:sure|seen:m:c_hy:sure"
         ]
       },
       {
@@ -127,22 +134,37 @@
         "req": [
           "saved:m:c_yoongi:wait|seen:m:c_yoongi:wait|saved:m:c_yoongi:dont|seen:m:c_yoongi:dont"
         ],
-        "x": "7 Feb: Jimin ordered for the 20th; Yoongi said he was out of stock."
+        "x": "He says Saturday 7 Feb: Jimin ordered for the 20th and he said he was out."
+      },
+      {
+        "k": "Tuesday night",
+        "x": "Four texts to Jimin, 21:33 to 23:58, none read: “i'm done. send it to whoever you want” … “answer me”.",
+        "req": [
+          "saved:m:c_yoongi:y_done|seen:m:c_yoongi:y_done|saved:m:c_yoongi:y_answer|seen:m:c_yoongi:y_answer"
+        ]
       },
       {
         "k": "Whereabouts, 10 Feb",
         "req": [
-          "req:r_yoongi"
+          "heard:a_int_yoongi",
+          "!ev:e_y_alibi"
         ],
-        "x": "Min Corporation dinner, Gangnam, 19:00 until after midnight. Forty guests."
+        "x": "Says he was at his father’s company dinner in Gangnam, 19:00 until after midnight. Not yet confirmed."
+      },
+      {
+        "k": "Whereabouts, 10 Feb",
+        "x": "Confirmed by Min Corporation: table three from 19:10, phone in hand at 21:33, car brought round at 00:38.",
+        "req": [
+          "ev:e_y_alibi"
+        ]
       },
       {
         "k": "Possible motive",
         "req": [
-          "saved:m:c_yoongi:mot_y3|seen:m:c_yoongi:mot_y3",
-          "saved:notes:n_j_motive_y|seen:notes:n_j_motive_y|view:n_j_motive_y"
+          "saved:m:c_yoongi:mot_y3|seen:m:c_yoongi:mot_y3|saved:photos:p_j_y_shot1|seen:photos:p_j_y_shot1|req:r_y_motive",
+          "saved:notes:n_j_motive_y|seen:notes:n_j_motive_y|view:n_j_motive_y|saved:m:c_yoongi:y_done|seen:m:c_yoongi:y_done|req:r_y_motive"
         ],
-        "x": "Jimin used the July party messages to pressure Yoongi into supplying another party. Exposure could implicate Yoongi and damage his family. The threat is a motive, not proof he left the dinner."
+        "x": "Jimin kept screenshots from the July 2024 party and used them to keep Yoongi supplying. Exposure would follow Yoongi to his father and his university place."
       }
     ],
     "id": "poi_yoongi"

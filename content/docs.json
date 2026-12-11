@@ -145,7 +145,7 @@
     "t": "2026-02-13T11:20",
     "req": "phase:2",
     "kind": "Summary",
-    "body": "**Min Yoongi, 19.** Graduated 2025. Son of Min Corporation CEO Min Sangwook.\n\n- Supplied drugs and alcohol to Jimin’s parties (“party favours”). Calls Jimin “a customer”.\n- Last saw him 7 Feb: Jimin wanted to order for a party on the 20th. Yoongi said he was out of stock.\n- Certain it wasn’t suicide: **“He loved himself too much.”**\n- Claims an alibi for 10 Feb: Min Corporation dinner, Gangnam.\n\n*Assessment:* guarded, but not evasive about the night itself.",
+    "body": "**Min Yoongi, 19.** Graduated 2025. Son of Min Corporation CEO Min Sangwook.\n\n- Calls Jimin “a customer”. Brought “what he asked for” to the sea house parties; Jimin introduced him as a friend when parents were around. Would not say what he brought.\n- Last saw him Saturday 7 Feb. Jimin was already arranging a party for the 20th. Yoongi said he was out of stock. Jimin was annoyed.\n- Would not guess at Jimin’s state of mind: “From what I knew of him, I wouldn’t have expected it.”\n- Claims an alibi for 10 Feb: his father’s company dinner in Gangnam, 19:00 until after midnight, seated next to his father. The secretary has the seating plan.\n\n*Assessment:* guarded, but not evasive about the night itself.",
     "id": "d_stmt_yoongi"
   },
   "d_access_log": {
@@ -364,5 +364,21 @@
     "kind": "Statement",
     "body": "**Documentary record.** The school issued a written response to the transfer request.\n\n**Statement.** Kang cannot identify anyone who met the family or give a meeting date. Whether someone met them remains an open question.",
     "filedBy": "iv_kang"
+  },
+  "d_yoongi_alibi": {
+    "device": "evidence",
+    "org": "Metropolitan Police · Major Crimes",
+    "title": "Min Corporation dinner — confirmation of attendance",
+    "folder": "Records",
+    "ref": "Det. Kim N.",
+    "t": "2026-02-20T16:20",
+    "req": "ev:e_y_alibi",
+    "kind": "Record",
+    "id": "d_yoongi_alibi",
+    "imgs": [
+      "p_y_seating",
+      "p_y_frame"
+    ],
+    "body": "**Min Corporation — annual dinner, 10 Feb 2026, Gangnam.** Supplied through the company’s lawyers on request.\n\n| Source | What it shows |\n|---|---|\n| Seating plan, table 3 | Min Yoongi beside his father, Min Sangwook |\n| Event photographer, 214 frames | Yoongi at table 3 in frames from 19:12 to 00:21; phone in hand at 21:33 |\n| Hotel valet log | Car requested 00:31, brought round 00:38 |\n| Lobby camera (hotel) | No exit by Yoongi between 19:10 and 00:36 |\n\n**Note (Det. Kim N.).** The 21:33 frame matches the first of his four messages to Park Jimin that night. He sent them from the table. Gangnam to Hanseong is at least forty minutes each way. He was not at the school."
   }
 }

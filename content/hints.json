@@ -179,5 +179,16 @@
       "Look through Jimin’s phone first. When you’re ready, return to Seokjin’s work phone.",
       "Open Messages and send Namjoon an update using one of the proposed replies. He’ll give you the first lead."
     ]
+  },
+  "h_y_motive": {
+    "order": 30,
+    "req": "req:r_yoongi",
+    "until": "req:r_y_motive|ev:e_y_alibi",
+    "id": "h_y_motive",
+    "steps": [
+      "Optional. Yoongi says Saturday was the end of it. Was it?",
+      "Jimin’s chat with “Y.” keeps going after Saturday. His Hidden album has something from July 2024. Hoseok and Taehyung each heard from Yoongi that week.",
+      "Save the July screenshot (Hidden album) or Jimin’s note “Y / 20th”, and one of Yoongi’s messages on the 10th (“i'm done…”). Attach them to the lead."
+    ]
   }
 }

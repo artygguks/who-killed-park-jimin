@@ -234,5 +234,41 @@
     ],
     "x": "Dahye to Sehyun: “please just text me back. even one word”",
     "id": "tl_dahye"
+  },
+  "tl_y_july": {
+    "t": "2024-07-19T23:46",
+    "kind": "fact",
+    "id": "tl_y_july",
+    "req": [
+      "saved:photos:p_j_y_shot1|seen:photos:p_j_y_shot1|view:p_j_y_shot1"
+    ],
+    "x": "Jimin screenshots Yoongi’s messages from the sea house. The next morning he tells Yoongi they’re deleted."
+  },
+  "tl_y_press": {
+    "t": "2026-02-08T22:20",
+    "kind": "fact",
+    "id": "tl_y_press",
+    "req": [
+      "saved:m:c_yoongi:y_img2|seen:m:c_yoongi:y_img2|saved:m:c_yoongi:y_img|seen:m:c_yoongi:y_img"
+    ],
+    "x": "Jimin sends Yoongi one of the July screenshots: “just so we remember it the same way.”"
+  },
+  "tl_y_text": {
+    "t": "2026-02-10T21:33",
+    "kind": "fact",
+    "id": "tl_y_text",
+    "req": [
+      "saved:m:c_yoongi:y_done|seen:m:c_yoongi:y_done|saved:m:c_yoongi:y_answer|seen:m:c_yoongi:y_answer"
+    ],
+    "x": "Yoongi texts Jimin: “i'm done.” Four messages by midnight. None are read."
+  },
+  "tl_y_dinner": {
+    "t": "2026-02-10T19:10",
+    "kind": "fact",
+    "id": "tl_y_dinner",
+    "req": [
+      "ev:e_y_alibi"
+    ],
+    "x": "Yoongi is seated at table three at the Min Corporation dinner in Gangnam until 00:38."
   }
 }

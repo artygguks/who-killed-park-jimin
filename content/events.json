@@ -632,5 +632,31 @@
         "flag": "ask_leads"
       }
     ]
+  },
+  "e_y_alibi": {
+    "order": 20,
+    "when": [
+      "req:r_yoongi",
+      "req:r_social"
+    ],
+    "id": "e_y_alibi",
+    "do": [
+      {
+        "d": 2,
+        "x": "Min Corporation’s lawyers finally sent the dinner. Seating plan, the photographer’s set, the valet log.",
+        "msg": "namjoon"
+      },
+      {
+        "d": 4,
+        "x": "Table three, next to his father, 19:10 to 00:38. There’s a frame at 21:33 with his phone under the table. That’s his first text to Jimin.",
+        "doc": "d_yoongi_alibi",
+        "msg": "namjoon"
+      },
+      {
+        "d": 3,
+        "x": "He lied to us about the rest. He wasn’t on that roof.",
+        "msg": "namjoon"
+      }
+    ]
   }
 }

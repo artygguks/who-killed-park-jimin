@@ -1,0 +1,58 @@
+'use strict';
+// Yoongi's blackmail arc (#112): suspicion comes before the alibi, the motive lead stays optional,
+// every source exists, and the People card switches from claim to confirmation.
+const fs=require('node:fs'),vm=require('node:vm'),path=require('node:path'),assert=require('node:assert/strict');
+const ctx={console,setTimeout:()=>0,clearTimeout:()=>0,setInterval:()=>0,Date,JSON,Math,encodeURIComponent,decodeURIComponent,escape,unescape,btoa:s=>Buffer.from(s,'binary').toString('base64'),atob:s=>Buffer.from(s,'base64').toString('binary')};
+ctx.window=ctx; ctx.localStorage={getItem:()=>null,setItem:()=>{},removeItem:()=>{}};
+vm.createContext(ctx);
+for(const f of ['util.js','core.js']) vm.runInContext(fs.readFileSync(path.join(__dirname,'../src',f),'utf8'),ctx,{filename:f});
+const NS=ctx.NS; NS.BASE=JSON.parse(fs.readFileSync(path.join(__dirname,'story.plain.json'),'utf8')); NS.mergeStory(); NS.S=NS.freshState();
+const ST=NS.ST;
+global.window={NS_LOCALES:{fr:{}}}; require('../src/locale-data.js'); require('../src/edition-fr.js');
+const fr=global.window.NS_LOCALES.fr;
+const find=key=>{const [t,id,sub]=key.split(':');return t==='m'?ST.convs[id]?.msgs.find(m=>m.id===sub):ST[t]?.[id];};
+
+// 1. Optional: nothing required depends on the motive lead; the alibi does not depend on it either.
+const r=ST.requests.r_y_motive; assert.ok(r,'r_y_motive missing');
+for(const x of Object.values(ST.requests)) assert.ok(!JSON.stringify(x.req||'').includes('r_y_motive'),x.id+' must not require the optional Yoongi lead');
+assert.ok(!JSON.stringify(ST.interviews.iv_yoongi.req).includes('y_'),'follow-up must not need the new evidence');
+assert.deepEqual(ST.events.e_y_alibi.when,['req:r_yoongi','req:r_social']);
+// 2. Every source exists, and the blackmail predates the death.
+for(const g of r.groups) for(const k of g.any) assert.ok(find(k),'missing '+k);
+for(const a of ST.interviews.iv_yoongi.addenda) for(const k of a.sources.flat()) assert.ok(find(k),a.id+' missing '+k);
+for(const k of r.groups[0].any) assert.ok((find(k).t||'')<'2026-02-10T20:47','leverage must predate the death: '+k);
+assert.equal(ST.photos.p_j_y_shot1.hidden,true);
+// 3. Suspicion first, clearance later, in both endings.
+for(const ending of ['canon','alt']){
+  const res=NS.solve({path:ending});
+  assert.ok(res.flags['ev:e_y_alibi'],ending+': the alibi never arrived');
+  assert.ok(res.flags['ending:'+ending],ending+': ending not reached');
+  const alibi=res.seenAt['docs/d_yoongi_alibi'];
+  assert.ok(res.seen['convs/c_yoongi']&&res.seenAt['photos/p_j_y_shot1'],ending+': the leverage and the 10 Feb texts must be reachable');
+  assert.ok(res.seenAt['photos/p_j_y_shot1']<alibi,ending+': leverage must surface before the alibi');
+  assert.ok(res.flags['req:r_y_motive'],ending+': the optional motive lead cannot be completed');
+  assert.ok(String(alibi)>='2026-02-21T02:58',ending+': alibi confirmed before the footage turns the case ('+alibi+')');
+}
+// 4. People card: claim until the event, confirmation after.
+const lines=ST.poi.poi_yoongi.lines.filter(l=>l.k==='Whereabouts, 10 Feb');
+assert.equal(lines.length,2);
+NS.S=NS.freshState(); NS.S.flags['heard:a_int_yoongi']=1;
+assert.deepEqual(lines.map(l=>NS.ok(l.req)),[true,false]);
+NS.S.flags['ev:e_y_alibi']=1;
+assert.deepEqual(lines.map(l=>NS.ok(l.req)),[false,true]);
+// 5. French for every new line the player can read.
+const strings=[r.title,r.ask,r.brief,...r.groups.map(g=>g.label),...r.success.map(s=>s.x),...ST.events.e_y_alibi.do.map(s=>s.x),
+  ST.docs.d_yoongi_alibi.title,ST.docs.d_yoongi_alibi.body,ST.photos.p_j_y_shot1.alt,ST.photos.p_y_frame.alt,
+  ...ST.interviews.iv_yoongi.addenda.flatMap(a=>[a.q,...a.lines.map(l=>l.x)]),
+  ...ST.poi.poi_yoongi.lines.map(l=>l.x),...ST.hints.h_y_motive.steps,
+  ...['c_yoongi','c_hy','c_jh','c_ty'].flatMap(c=>ST.convs[c].msgs.filter(m=>m.id.startsWith('y_')&&m.x).map(m=>m.x))];
+for(const s of strings) assert.ok(fr[s],'Untranslated: '+s.slice(0,80));
+// 6. Sehyun's surname: Choi everywhere the player can read; the planned change only in the registry.
+const blob=JSON.stringify(ST);
+assert.ok(!/Kim Sehyun|김세현/.test(blob),'old surname remains in the story');
+for(const [t,recs] of Object.entries(ST)) for(const [id,rec] of Object.entries(recs||{})){
+  if(t==='bible'||(t==='docs'&&id==='d_registry')||t==='meta')continue;
+  assert.ok(!/surname change|take his mother’s surname|changer de nom/i.test(JSON.stringify(rec)),t+'/'+id+' reveals the planned surname change');
+}
+assert.ok(!Object.entries(fr).some(([k,v])=>/Kim Sehyun|김세현/.test(k+v)),'old surname remains in French');
+console.log('Yoongi arc: optional motive, suspicion before alibi in both endings, card switch, French and Choi surname passed.');

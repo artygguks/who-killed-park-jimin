@@ -1105,38 +1105,140 @@
         ]
       },
       {
+        "id": "y_texts",
+        "req": "heard:a_int_yoongi",
+        "sources": [
+          [
+            "m:c_yoongi:y_done",
+            "m:c_yoongi:y_done2",
+            "m:c_yoongi:y_jm",
+            "m:c_yoongi:y_answer"
+          ],
+          [
+            "audio:a_int_yoongi",
+            "docs:d_stmt_yoongi"
+          ]
+        ],
+        "q": "You told us Saturday was the last time. You texted him four times on Tuesday night, from half nine.",
+        "lines": [
+          {
+            "w": "yoongi",
+            "x": "I said the last time I saw him."
+          },
+          {
+            "w": "yoongi",
+            "x": "I was at my father’s dinner. I sent those from the table. Ask anyone at table three."
+          },
+          {
+            "w": "me",
+            "x": "Why “answer me” at midnight?"
+          },
+          {
+            "w": "yoongi",
+            "x": "Because he always answered. Inside a minute. He liked you knowing he was watching his phone."
+          },
+          {
+            "w": "yoongi",
+            "x": "When he didn’t, I thought he was making me sweat. I went to bed angry. That’s it."
+          }
+        ]
+      },
+      {
         "id": "blackmail",
         "req": "heard:a_int_yoongi",
         "sources": [
           [
             "m:c_yoongi:mot_y3",
-            "m:c_yoongi:mot_y5"
+            "m:c_yoongi:mot_y5",
+            "m:c_yoongi:y_img2",
+            "m:c_yoongi:y_8d",
+            "m:c_yoongi:y_dec3"
           ],
           [
-            "notes:n_j_motive_y"
+            "notes:n_j_motive_y",
+            "photos:p_j_y_shot1"
           ]
         ],
-        "q": "You said you were out of stock. Why did he bring up your father and the messages from July?",
+        "q": "He kept your messages from the sea house. He sent you one on Sunday night.",
         "lines": [
           {
             "w": "yoongi",
-            "x": "Because I told him I was finished. He wanted me to supply his next party, and I wanted nothing to do with it."
-          },
-          {
-            "w": "me",
-            "x": "What did you think he'd do with the messages?"
+            "x": "...He told me he’d deleted them. The morning after. I believed him for a year and a half."
           },
           {
             "w": "yoongi",
-            "x": "Send them to my dad. Or the police if he thought it would get me moving. His own father would make it disappear for him."
+            "x": "He was never going to the police. He wanted me to keep turning up with a bag, and he wanted me to know I couldn’t say no."
           },
           {
             "w": "me",
-            "x": "You had a reason to want him quiet."
+            "x": "What did you think he’d do with them?"
           },
           {
             "w": "yoongi",
-            "x": "I had a reason to want him out of my life. Go ask the people at the dinner whether I left."
+            "x": "Send them to my father. Post them. He liked having the choice more than doing it."
+          },
+          {
+            "w": "yoongi",
+            "x": "He said his dad could deal with it and asked if mine could. He was right. Mine can’t."
+          }
+        ]
+      },
+      {
+        "id": "y_future",
+        "req": "heard:a_int_yoongi",
+        "sources": [
+          [
+            "m:c_hy:y_h1",
+            "m:c_hy:y_h3"
+          ],
+          [
+            "m:c_ty:y_t3",
+            "m:c_ty:y_t4"
+          ]
+        ],
+        "q": "You asked Hoseok whether Jimin kept screenshots. You told Taehyung not to mention them to us.",
+        "lines": [
+          {
+            "w": "yoongi",
+            "x": "Because I’m nineteen and I sold things to kids, and one of them nearly didn’t wake up. That’s what’s in those pictures."
+          },
+          {
+            "w": "yoongi",
+            "x": "I’ve got a university place. My father’s name is on a building. If that gets out, it’s the only thing anyone ever knows about me."
+          },
+          {
+            "w": "me",
+            "x": "That’s a reason to want him quiet."
+          },
+          {
+            "w": "yoongi",
+            "x": "It’s a reason to want him out of my life. I didn’t want him dead. You’ll write it down the same way either way."
+          }
+        ]
+      },
+      {
+        "id": "y_dinner",
+        "req": "ev:e_y_alibi",
+        "sources": [
+          [
+            "docs:d_yoongi_alibi",
+            "photos:p_y_seating"
+          ],
+          [
+            "m:c_yoongi:y_done",
+            "m:c_yoongi:y_done2",
+            "m:c_yoongi:y_answer"
+          ]
+        ],
+        "q": "Min Corporation sent the photographer’s set and the valet log.",
+        "lines": [
+          {
+            "w": "yoongi",
+            "x": "So now you know where I was."
+          },
+          {
+            "w": "yoongi",
+            "x": "Do you know where he was?"
           }
         ]
       }

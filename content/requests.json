@@ -199,17 +199,17 @@
       {
         "d": 2,
         "me": "namjoon",
-        "x": "He sold to a party crowd and Jimin turned it into a currency. It’s ugly. It isn’t this."
+        "x": "He sold to a party crowd and Jimin turned it into a currency. It’s ugly."
       },
       {
         "d": 4,
         "me": "namjoon",
-        "x": "His alibi holds. His father’s company dinner in Gangnam, seven until after midnight. Forty guests, a photographer and a valet log."
+        "x": "He says he was at his father’s company dinner all night. Forty guests. I haven’t confirmed it."
       },
       {
         "d": 3,
         "msg": "namjoon",
-        "x": "You checked fast."
+        "x": "I’ll ask Min Corporation for the seating plan. Their lawyers will take their time."
       }
     ],
     "id": "r_yoongi"
@@ -776,5 +776,58 @@
     ],
     "success": [],
     "id": "r_duty_copy"
+  },
+  "r_y_motive": {
+    "order": 13,
+    "req": "req:r_yoongi",
+    "id": "r_y_motive",
+    "title": "What Jimin had on Yoongi",
+    "ask": "What Jimin was holding over Yoongi, and how Yoongi answered it.",
+    "brief": "Yoongi says Saturday was the end of it. Find **what Jimin was holding over him** and **how Yoongi answered it**.",
+    "groups": [
+      {
+        "label": "What Jimin was holding over him",
+        "any": [
+          "photos:p_j_y_shot1",
+          "m:c_yoongi:y_img",
+          "m:c_yoongi:y_img2",
+          "m:c_yoongi:mot_y1",
+          "m:c_yoongi:mot_y3",
+          "m:c_yoongi:mot_y5",
+          "m:c_yoongi:y_dec3",
+          "notes:n_j_motive_y"
+        ]
+      },
+      {
+        "label": "How Yoongi answered it",
+        "any": [
+          "m:c_yoongi:y_8a",
+          "m:c_yoongi:y_8c",
+          "m:c_yoongi:y_done",
+          "m:c_yoongi:y_done2",
+          "m:c_yoongi:y_jm",
+          "m:c_yoongi:y_answer",
+          "m:c_hy:y_h1",
+          "m:c_ty:y_t4"
+        ]
+      }
+    ],
+    "success": [
+      {
+        "d": 2,
+        "me": "namjoon",
+        "x": "Jimin kept screenshots from the July party and used them to keep Yoongi supplying."
+      },
+      {
+        "d": 4,
+        "me": "namjoon",
+        "x": "On the night, half nine, Yoongi texts him “i'm done.” By midnight it’s “answer me”."
+      },
+      {
+        "d": 4,
+        "msg": "namjoon",
+        "x": "That’s motive, and he was reaching for Jimin inside the window. It isn’t presence. Nobody writes his name anywhere until the dinner is nailed down."
+      }
+    ]
   }
 }

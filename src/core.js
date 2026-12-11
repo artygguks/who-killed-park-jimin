@@ -563,6 +563,15 @@
         else future=true;
       });
     });
+    // Optional follow-up supplements (addenda) are a real use for an exhibit too.
+    NS.list('interviews').forEach(iv=>{
+      var st=NS.S.iv[iv.id];
+      (iv.addenda||[]).forEach(a=>{
+        if(st?.addenda?.[a.id]||!(a.sources||[]).some(g=>g.includes(k)))return;
+        if(!requestId&&(!interviewId||interviewId===iv.id)&&NS.has('iv:'+iv.id)&&(!a.req||NS.okReal(a.req)))active=true;
+        else future=true;
+      });
+    });
     var d=NS.rec('deduction','main');
     if(d&&!NS.S.deduction.done&&(d.steps||[]).some(x=>x.type==='evidence'&&(x.any||[]).includes(k)))future=true;
     if(active)return 'green';
