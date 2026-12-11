@@ -58,7 +58,17 @@ replace("</body>", portable + '\n<script id="writer-inline">' + js + '</script>\
 
 out = root / "writer-preview"
 out.mkdir(exist_ok=True)
-# Author-only local reference audio. Never include it in the portable Reader template.
+# Use the same timed player in the author preview (not the other Reader-only patches).
+# The controls must also be present when a recording has no actual audio asset.
+replace("    if(!NS.audioUrl(a.src))return transcriptBody(a);\n","")
+replace("    return '<audio class=\"memo-media\" preload=\"none\" playsinline></audio>'+\n      '<div class=\"wave\"","    return '<div class=\"wave\"")
+replace("      '<button class=\"memo-unmute\" data-a=\"pUnmute\" hidden>'+esc(NS.tr('Turn sound on'))+'</button>'+\n","")
+player_source = (root / "player-experience.js").read_text(encoding="utf-8")
+cut = '  // Do not load or play recordings, even when an older save contains their references.'
+assert player_source.count(cut) == 1
+author_player = player_source.split(cut,1)[0] + "})();\n"
+replace("</body>", '<script id="private-timed-player">' + author_player + '</script>\n</body>')
+# Local-only audition code; neither original MP3s nor imported audio are exported.
 reference_audio = (root / "writer-reference-audio.js").read_text(encoding="utf-8")
 replace("</body>", '<script id="private-reference-audio">' + reference_audio + '</script>\n</body>')
 (out / "index.html").write_text(s, encoding="utf-8")
