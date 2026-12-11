@@ -9,7 +9,7 @@
     "subj": "Urgent: classes suspended Wednesday 11 February",
     "t": "2026-02-11T07:30",
     "unread": true,
-    "body": "Dear students,\n\nFollowing an incident on campus early this morning, all classes are suspended today, Wednesday 11 February.\n\nPlease remain in your residence halls. Counsellors are available in Hall A from 9:00. Do not speak to members of the press.\n\nWe will share more information as soon as we are able.\n\nOffice of the Principal\nHanseong Academy",
+    "body": "Dear students,\n\nAll classes are suspended today, Wednesday 11 February, following an incident on campus this morning.\n\nPlease remain in your residence halls until further notice. Counsellors will be available in Hall A from 9:00. Students are asked not to speak to the press.\n\nWe will provide a further update when possible.\n\nOffice of the Principal\nHanseong Academy",
     "id": "ml_j_suspend"
   },
   "ml_j_cam": {
@@ -42,7 +42,7 @@
     "fromName": "Office of the Mayor · Communications",
     "subj": "Herald profile: talking points for Friday",
     "t": "2026-02-02T17:30",
-    "body": "Jimin,\n\nTalking points for Friday’s profile, approved by the Mayor:\n\n- Leadership through service\n- Hanseong’s tradition of excellence and inclusion\n- The scholarship programme (“the best of Hanseong is open to all”)\n- Family: say your father taught you that public life is a duty\n\nAvoid: universities, parties, anything about last year.\n\nComms team",
+    "body": "Jimin,\n\nApproved talking points for Friday's profile:\n\n- Service and student leadership\n- Academic excellence and inclusion at Hanseong\n- Scholarship programme: “the best of Hanseong is open to all”\n- Family: public service as a duty, something your father has always taught you\n\nPlease steer clear of university applications, parties and last year's events. The Mayor has signed off on the above.\n\nComms",
     "id": "ml_j_herald"
   },
   "ml_j_council": {
@@ -54,7 +54,7 @@
     "fromChar": "seoyoung",
     "subj": "Council agenda: Thursday 12th",
     "t": "2026-02-09T21:40",
-    "body": "Hi Jimin,\n\nAgenda for Thursday:\n1. Winter gala budget\n2. Peer support programme review (it’s been a year)\n3. Dining hall seating complaints, again\n\nOn 3: a few of the scholarship students wrote in. I think we should actually talk about it this time.\n\nSeoyoung",
+    "body": "Hi Jimin,\n\nFor Thursday:\n1. Winter gala budget\n2. Peer support programme review (one year)\n3. Dining hall seating complaints\n\nCan we leave enough time for point 3 please? We've had more emails from scholarship students and I don't want us to postpone it again.\n\nThanks,\nSeoyoung",
     "id": "ml_j_council"
   },
   "ml_j_wellness": {
@@ -66,7 +66,7 @@
     "fromChar": "kang",
     "subj": "Introducing our Peer Support Programme",
     "t": "2025-03-10T08:00",
-    "body": "Dear Hanseong community,\n\nFollowing the recent loss of a member of our community, I am proud to introduce our new Peer Support Programme and expanded counselling hours.\n\nAcademic pressure affects all students, regardless of background. We will continue to set the standard for student wellbeing.\n\nPrincipal Kang Minho",
+    "body": "Dear students, parents and staff,\n\nFollowing the recent loss of a student, the Academy is introducing a Peer Support Programme and extending counselling hours.\n\nAcademic pressure is a concern for students from all backgrounds. Hanseong remains committed to providing a supportive learning environment.\n\nPrincipal Kang Minho",
     "id": "ml_j_wellness"
   },
   "ml_j_lego": {
@@ -82,31 +82,31 @@
   },
   "ml_s_schol": {
     "device": "sehyun",
-    "to": "sehyun.kim@hanseong.ac.kr",
-    "toName": "Kim Sehyun",
+    "to": "sehyun.choi@hanseong.ac.kr",
+    "toName": "Choi Sehyun",
     "from": "scholarships@hanseong.ac.kr",
     "fromName": "Hanseong Scholarship Office",
     "subj": "Your scholarship agreement",
     "t": "2023-01-12T10:00",
-    "body": "Dear Kim Sehyun,\n\nCongratulations. Your full scholarship is confirmed, subject to:\n\n- A GPA of 3.7 or above each semester\n- Exemplary conduct\n- Participation in Academy promotional activities when requested\n\nGuardian on file: **Kim Mira** · 010-4471-2208\n\nWe are proud to welcome students of exceptional merit, whatever their background.\n\nScholarship Office",
+    "body": "Dear Choi Sehyun,\n\nCongratulations. Your full scholarship is confirmed, subject to:\n\n- A GPA of 3.7 or above each semester\n- Exemplary conduct\n- Participation in Academy promotional activities when requested\n\nGuardian on file: **Kim Mira** · 010-4471-2208\n\nWe are proud to welcome students of exceptional merit, whatever their background.\n\nScholarship Office",
     "id": "ml_s_schol"
   },
   "ml_s_counsel1": {
     "device": "sehyun",
     "to": "counselling@hanseong.ac.kr",
     "toName": "Counselling Office",
-    "from": "sehyun.kim@hanseong.ac.kr",
-    "fromName": "Kim Sehyun",
+    "from": "sehyun.choi@hanseong.ac.kr",
+    "fromName": "Choi Sehyun",
     "box": "sent",
     "subj": "Can I make an appointment?",
     "t": "2024-12-03T23:40",
-    "body": "Hello,\n\nCould I make an appointment this week? It’s about some things happening with other students. I don’t want anyone to get in trouble. I just don’t know what to do.\n\nThank you,\nKim Sehyun",
+    "body": "Hello,\n\nWould it be possible to see someone this week? I've been having some problems with other students. I'd rather it didn't get reported to anyone if possible. I just wanted to speak to someone about it.\n\nThank you,\nChoi Sehyun",
     "id": "ml_s_counsel1"
   },
   "ml_s_counsel_auto": {
     "device": "sehyun",
-    "to": "sehyun.kim@hanseong.ac.kr",
-    "toName": "Kim Sehyun",
+    "to": "sehyun.choi@hanseong.ac.kr",
+    "toName": "Choi Sehyun",
     "from": "counselling@hanseong.ac.kr",
     "fromName": "Counselling Office",
     "subj": "Automatic reply: Can I make an appointment?",
@@ -118,61 +118,61 @@
     "device": "sehyun",
     "to": "counselling@hanseong.ac.kr",
     "toName": "Counselling Office",
-    "from": "sehyun.kim@hanseong.ac.kr",
-    "fromName": "Kim Sehyun",
+    "from": "sehyun.choi@hanseong.ac.kr",
+    "fromName": "Choi Sehyun",
     "box": "sent",
     "subj": "Re: Can I make an appointment?",
     "t": "2025-01-13T22:10",
-    "body": "Hello again. Is there any time now that the break is over?\n\nKim Sehyun",
+    "body": "Hello,\n\nI'm following up on my previous email. Are there any appointments available now that the winter break is over?\n\nThank you,\nChoi Sehyun",
     "id": "ml_s_counsel2"
   },
   "ml_s_transfer": {
     "device": "sehyun",
     "to": "principal@hanseong.ac.kr",
     "toName": "Office of the Principal",
-    "from": "sehyun.kim@hanseong.ac.kr",
-    "fromName": "Kim Sehyun",
+    "from": "sehyun.choi@hanseong.ac.kr",
+    "fromName": "Choi Sehyun",
     "box": "sent",
     "subj": "Request for transfer",
     "t": "2025-01-04T21:45",
     "att": [
       "p:p_s_transfer"
     ],
-    "body": "Dear Principal Kang,\n\nI would like to request a transfer to another school as soon as possible, for personal reasons. My signed request is attached.\n\nI am grateful for the scholarship.\n\nKim Sehyun",
+    "body": "Dear Principal Kang,\n\nI would like to request a transfer to another school as soon as possible, for personal reasons. My signed request is attached.\n\nI am grateful for the scholarship.\n\nChoi Sehyun",
     "id": "ml_s_transfer"
   },
   "ml_s_denial": {
     "device": "sehyun",
-    "to": "sehyun.kim@hanseong.ac.kr",
-    "toName": "Kim Sehyun",
+    "to": "sehyun.choi@hanseong.ac.kr",
+    "toName": "Choi Sehyun",
     "from": "principal@hanseong.ac.kr",
     "fromName": "Office of the Principal",
     "fromChar": "kang",
     "subj": "Re: Request for transfer",
     "t": "2025-02-01T16:55",
-    "body": "Dear Kim Sehyun,\n\nThank you for your request. Mid-semester transfers cannot be processed under Academy policy. Your request may be resubmitted at the end of the academic year.\n\nWe remind scholarship students that withdrawing mid-year may affect the terms of their award.\n\nFor wellbeing support, please see our Peer Mentors.\n\nOn behalf of Principal Kang Minho",
+    "body": "Dear Choi Sehyun,\n\nThank you for your request. Mid-semester transfers cannot be processed under Academy policy. Your request may be resubmitted at the end of the academic year.\n\nWe remind scholarship students that withdrawing mid-year may affect the terms of their award.\n\nFor wellbeing support, please see our Peer Mentors.\n\nOn behalf of Principal Kang Minho",
     "id": "ml_s_denial"
   },
   "ml_s_kaist": {
     "device": "sehyun",
-    "to": "sehyun.kim@hanseong.ac.kr",
-    "toName": "Kim Sehyun",
+    "to": "sehyun.choi@hanseong.ac.kr",
+    "toName": "Choi Sehyun",
     "from": "camp@kaist-summer.example",
     "fromName": "KAIST Summer Camp",
     "subj": "Accepted: Structures & Robotics",
     "t": "2024-08-20T12:55",
-    "body": "Congratulations, Kim Sehyun! You have been accepted to the Structures & Robotics summer camp.",
+    "body": "Congratulations, Choi Sehyun! You have been accepted to the Structures & Robotics summer camp.",
     "id": "ml_s_kaist"
   },
   "ml_s_olymp": {
     "device": "sehyun",
-    "to": "sehyun.kim@hanseong.ac.kr",
-    "toName": "Kim Sehyun",
+    "to": "sehyun.choi@hanseong.ac.kr",
+    "toName": "Choi Sehyun",
     "from": "olympiad@math-seoul.example",
     "fromName": "Seoul Mathematics Olympiad",
     "subj": "Preliminary results: national round",
     "t": "2024-11-24T09:00",
-    "body": "Dear Kim Sehyun, you have qualified for the national round. Congratulations.",
+    "body": "Dear Choi Sehyun, you have qualified for the national round. Congratulations.",
     "id": "ml_s_olymp"
   },
   "ml_sjw_chief": {
@@ -184,7 +184,7 @@
     "fromChar": "chief",
     "subj": "Hanseong — mayor’s office",
     "t": "2026-02-11T08:38",
-    "body": "Seokjin,\n\nThe Mayor’s office wants a holding statement by noon. Confirm a death, confirm an investigation, nothing else.\n\nYou’re lead. Namjoon assists. Do this one by the book.\n\nOh",
+    "body": "Seokjin,\n\nThe Mayor's office is requesting a holding statement by noon. Confirm the death and that an investigation is underway. No further details at this stage.\n\nYou are lead investigator, with Namjoon assisting. Follow standard procedure.\n\nOh",
     "id": "ml_sjw_chief"
   },
   "ml_sjw_lab": {
@@ -199,7 +199,7 @@
     "att": [
       "d:d_autopsy"
     ],
-    "body": "Preliminary summary attached. Full report to follow in 10–14 days.",
+    "body": "Preliminary findings attached. The full report is expected within 10–14 days.\n\nPlease contact the laboratory if you require clarification.",
     "id": "ml_sjw_lab"
   },
   "ml_sjw_kang": {
@@ -211,7 +211,7 @@
     "fromChar": "kang",
     "subj": "Records for Park Jimin",
     "t": "2026-02-11T13:15",
-    "body": "Detective Kim,\n\nStudent Services will send the requested records under separate cover. The register shows no disciplinary entries for Park Jimin and no counselling appointments in his name.\n\nWe trust these will be handled with the discretion the family has asked for.\n\nKang Minho",
+    "body": "Detective Kim,\n\nThe requested records will be forwarded separately by Student Services. Our register contains no disciplinary entries for Park Jimin, nor any record of a counselling appointment in his name.\n\nWe appreciate your discretion in view of the family's request for privacy.\n\nKang Minho",
     "id": "ml_sjw_kang"
   },
   "ml_sjw_hr": {
@@ -232,12 +232,12 @@
     "from": "kim.namjoon@metro-police.example",
     "fromName": "Kim Namjoon",
     "fromChar": "namjoon",
-    "subj": "KSH-2025-0215 (the 2025 file)",
+    "subj": "CSH-2025-0215 (the 2025 file)",
     "t": "2026-02-19T23:55",
     "att": [
       "d:d_file2025"
     ],
-    "body": "Attached. Read it and tell me I’m wrong.\n\nNo student interviews. No social media. Nobody looked at his phone. Closed in three days.\n\nN.",
+    "body": "Attached the 2025 file. Can you look through it when you get a chance?\n\nNo student interviews, no social media records, no examination of the phone. Case closed in three days.\n\nAm I missing something?\nN.",
     "id": "ml_sjw_nj"
   },
   "ml_sjw_press": {
@@ -272,12 +272,12 @@
     "from": "seokjin.kim.private@mailbox.example",
     "fromName": "Kim Seokjin",
     "box": "sent",
-    "subj": "Request to reopen KSH-2025-0215",
+    "subj": "Request to reopen CSH-2025-0215",
     "t": "2025-11-14T23:10",
     "att": [
       "p:p_sj_cctv"
     ],
-    "body": "Sir,\n\nI’m asking you to reopen the Kim Sehyun case.\n\nI have footage of three students entering the building five minutes after him and leaving eight minutes before he fell. I have screenshots of a months-long harassment campaign. I have a denied transfer request. One of the three is Park Jimin.\n\nI know who his father is. That’s why I’m sending this to you personally.\n\nKim Seokjin",
+    "body": "Sir,\n\nI’m asking you to reopen the Choi Sehyun case.\n\nI have footage of three students entering the building five minutes after him and leaving eight minutes before he fell. I have screenshots of a months-long harassment campaign. I have a denied transfer request. One of the three is Park Jimin.\n\nI know who his father is. That’s why I’m sending this to you personally.\n\nKim Seokjin",
     "id": "ml_sj_chief1"
   },
   "ml_sj_chief2": {
@@ -287,7 +287,7 @@
     "from": "oh.taesik@metro-police.example",
     "fromName": "Chief Supt. Oh Taesik",
     "fromChar": "chief",
-    "subj": "Re: Request to reopen KSH-2025-0215",
+    "subj": "Re: Request to reopen CSH-2025-0215",
     "t": "2025-11-17T08:02",
     "body": "The case is closed, Seokjin.\n\nThe mayor’s son can’t be investigated without concrete proof of a crime. Bullying isn’t murder.\n\nYou’re too close to this. I don’t know why and I don’t want to. Take some leave.\n\nOh",
     "id": "ml_sj_chief2"
@@ -306,7 +306,7 @@
       "d:d_nj_official",
       "d:d_nj_conf"
     ],
-    "body": "Both drafts.\n\nOne of them goes to the Chief at nine tomorrow.",
+    "body": "Both versions attached.\n\nI need one ready to send to the Chief tomorrow at nine.",
     "id": "ml_sjw_reports"
   },
   "ml_sjw_closed": {
@@ -319,7 +319,7 @@
     "subj": "Re: Final report — 2026-HS-0211",
     "t": "2026-03-14T09:02",
     "req": "ending:canon",
-    "body": "Received. Clean work, both of you.\n\nThe Mayor’s office has been informed. The case is closed as of today.\n\nTake a few days.\n\nOh",
+    "body": "Received. Good work.\n\nThe Mayor's office has been informed. The case is closed effective today.\n\nTake a few days off.\n\nOh",
     "id": "ml_sjw_closed"
   },
   "ml_nj_leave": {
@@ -342,7 +342,7 @@
     "fromChar": "chief",
     "subj": "2026-HS-0211 · deadline",
     "t": "2026-03-02T08:10",
-    "body": "Namjoon,\n\nThe Mayor’s office calls me twice a day. I need the final report on my desk by **Friday 13 March**.\n\nKeep it tight. The family has been through enough.\n\nOh",
+    "body": "Namjoon,\n\nThe Mayor's office has been calling twice a day. I need the final report by Friday 13 March.\n\nKeep the report to the relevant findings. The family has been through enough.\n\nOh",
     "id": "ml_nj_chief1"
   },
   "ml_nj_records": {
@@ -367,7 +367,7 @@
     "subj": "Re: Final report — 2026-HS-0211",
     "t": "2026-03-14T09:02",
     "req": "ending:canon",
-    "body": "Received. Clean work, both of you.\n\nThe Mayor’s office has been informed. The case is closed as of today.\n\nTake a few days.\n\nOh",
+    "body": "Received. Good work.\n\nThe Mayor's office has been informed. The case is closed effective today.\n\nTake a few days off.\n\nOh",
     "id": "ml_nj_chief2"
   },
   "ml_daily_j_library": {
@@ -379,7 +379,7 @@
     "to": "jimin.park@hanseong.ac.kr",
     "toName": "Park Jimin",
     "subj": "Library reminder: renewal available",
-    "body": "Dear Park Jimin,\n\nYou have one item approaching its return date. If nobody has reserved it, you may renew it through the student portal.\n\nThank you,\nLibrary Services"
+    "body": "Hello Jimin,\n\nOne of your library loans is due soon. To renew it, sign in to the student portal and select My Loans. You can renew an item provided it has not been reserved by another reader.\n\nHanseong Library"
   },
   "ml_daily_j_portal": {
     "id": "ml_daily_j_portal",
@@ -390,7 +390,7 @@
     "to": "jimin.park@hanseong.ac.kr",
     "toName": "Park Jimin",
     "subj": "Student portal maintenance",
-    "body": "Dear students,\n\nWe have scheduled routine maintenance of the student portal. Please download any materials you need before the next maintenance window. Your existing account credentials will remain unchanged.\n\nIT Services"
+    "body": "Dear students,\n\nThe student portal will be unavailable during scheduled maintenance. Please download any files you need in advance. You will be able to sign in with your usual account once service resumes.\n\nIT Services"
   },
   "ml_daily_j_tailor": {
     "id": "ml_daily_j_tailor",
@@ -401,7 +401,7 @@
     "to": "jimin.park@hanseong.ac.kr",
     "toName": "Park Jimin",
     "subj": "Your alterations receipt",
-    "body": "Thank you for visiting our atelier. Your receipt is available in your customer account. Please keep this email for your records.\n\nWe hope to see you again."
+    "body": "Thank you for your visit. Your receipt is now available in your online customer account.\n\nWe look forward to welcoming you back."
   },
   "ml_daily_j_lunch": {
     "id": "ml_daily_j_lunch",
@@ -412,7 +412,7 @@
     "to": "jimin.park@hanseong.ac.kr",
     "toName": "Park Jimin",
     "subj": "February dining menu",
-    "body": "Dear students,\n\nThe February dining menu is now available on the student portal. Please contact Dining Services about any dietary requirements.\n\nDining Services"
+    "body": "Dear students,\n\nThe February menu is available on the student portal. If you have any dietary requirements, please get in touch with Dining Services.\n\nDining Services"
   },
   "ml_daily_s_library": {
     "id": "ml_daily_s_library",
@@ -420,10 +420,10 @@
     "t": "2025-01-20T08:15",
     "from": "library@hanseong.ac.kr",
     "fromName": "Hanseong Library",
-    "to": "sehyun.kim@hanseong.ac.kr",
-    "toName": "Kim Sehyun",
+    "to": "sehyun.choi@hanseong.ac.kr",
+    "toName": "Choi Sehyun",
     "subj": "Your library loan has been renewed",
-    "body": "Dear Kim Sehyun,\n\nYour online renewal has been processed successfully. You can view the updated return date in your library account.\n\nLibrary Services"
+    "body": "Dear Choi Sehyun,\n\nYour online renewal has been processed successfully. You can view the updated return date in your library account.\n\nLibrary Services"
   },
   "ml_daily_s_worksheet": {
     "id": "ml_daily_s_worksheet",
@@ -431,8 +431,8 @@
     "t": "2024-11-19T15:45",
     "from": "maths@hanseong.ac.kr",
     "fromName": "Mathematics Department",
-    "to": "sehyun.kim@hanseong.ac.kr",
-    "toName": "Kim Sehyun",
+    "to": "sehyun.choi@hanseong.ac.kr",
+    "toName": "Choi Sehyun",
     "subj": "Practice worksheet uploaded",
     "body": "Dear students,\n\nThe additional practice worksheet is available in the course folder. It is optional and will not be graded. Solutions will be added to the same folder.\n\nMathematics Department"
   },
@@ -442,8 +442,8 @@
     "t": "2025-01-09T08:42",
     "from": "it@hanseong.ac.kr",
     "fromName": "Hanseong IT",
-    "to": "sehyun.kim@hanseong.ac.kr",
-    "toName": "Kim Sehyun",
+    "to": "sehyun.choi@hanseong.ac.kr",
+    "toName": "Choi Sehyun",
     "subj": "Storage quota reminder",
     "body": "Dear student,\n\nPlease remove duplicate or obsolete files from your school storage account before the end of term. You can check your remaining storage in the portal settings.\n\nIT Services"
   },
@@ -456,7 +456,7 @@
     "to": "kim.seokjin@metro-police.example",
     "toName": "Kim Seokjin",
     "subj": "Annual information security refresher",
-    "body": "Colleagues,\n\nThe annual information security refresher is available on the internal learning portal. Staff who have already completed it do not need to register again.\n\nTraining Office"
+    "body": "All staff,\n\nThe annual information security refresher is now open on the learning portal. Staff who have completed this year's module are not required to enrol again.\n\nTraining Office"
   },
   "ml_daily_sjw_printer": {
     "id": "ml_daily_sjw_printer",
@@ -467,7 +467,7 @@
     "to": "kim.seokjin@metro-police.example",
     "toName": "Kim Seokjin",
     "subj": "Printer service completed",
-    "body": "The shared office printer has been serviced. If print jobs continue to stall, remove them from the queue and submit a support ticket.\n\nIT Helpdesk"
+    "body": "Hello,\n\nMaintenance on the shared office printer is complete. If a job gets stuck, please cancel it from the print queue before raising a ticket with IT.\n\nIT Helpdesk"
   },
   "ml_daily_sjw_canteen": {
     "id": "ml_daily_sjw_canteen",
@@ -478,7 +478,7 @@
     "to": "kim.seokjin@metro-police.example",
     "toName": "Kim Seokjin",
     "subj": "Staff cafeteria notice",
-    "body": "The staff cafeteria has updated its payment terminals. Existing staff cards remain valid. Contact Administration if your card does not scan.\n\nThank you."
+    "body": "Dear colleagues,\n\nNew payment terminals have been installed in the staff cafeteria. Your existing staff card will continue to work. Please contact Administration if you experience any problems scanning your card.\n\nThank you."
   },
   "ml_daily_sj_building": {
     "id": "ml_daily_sj_building",
@@ -489,7 +489,7 @@
     "to": "seokjin.kim.private@mailbox.example",
     "toName": "Kim Seokjin",
     "subj": "Reminder: common areas",
-    "body": "Dear residents,\n\nPlease keep the shared corridors clear of delivery boxes and umbrellas. Items should be stored inside your apartment.\n\nBuilding Management"
+    "body": "Dear residents,\n\nA reminder that delivery boxes and umbrellas must not be left in the common corridors. Please store these items inside your apartment.\n\nThank you for your cooperation.\nBuilding Management"
   },
   "ml_daily_sj_bill": {
     "id": "ml_daily_sj_bill",
@@ -500,7 +500,7 @@
     "to": "seokjin.kim.private@mailbox.example",
     "toName": "Kim Seokjin",
     "subj": "Your monthly statement is ready",
-    "body": "Your latest monthly statement is available in your account. No action is required if automatic payment is enabled.\n\nThis is an automated message."
+    "body": "Your monthly statement is ready. Sign in to your account to view it.\n\nIf you pay by automatic debit, you do not need to do anything.\n\nPlease do not reply to this automated email."
   },
   "ml_daily_nj_training": {
     "id": "ml_daily_nj_training",
@@ -511,7 +511,7 @@
     "to": "kim.namjoon@metro-police.example",
     "toName": "Kim Namjoon",
     "subj": "Training materials: report writing",
-    "body": "The updated report-writing reference materials have been added to the internal learning portal. Previous versions remain available in the archive.\n\nTraining Office"
+    "body": "Colleagues,\n\nThe revised report-writing guidance has been uploaded to the internal learning portal. Earlier editions can still be accessed under Archive.\n\nTraining Office"
   },
   "ml_daily_nj_newsletter": {
     "id": "ml_daily_nj_newsletter",
@@ -522,7 +522,7 @@
     "to": "kim.namjoon@metro-police.example",
     "toName": "Kim Namjoon",
     "subj": "July reading list",
-    "body": "Our July reading selection is available in store: architecture, essays, translated fiction and new paperbacks.\n\nHappy reading,\nSeoul Books"
+    "body": "New in store this July: books on architecture, essays, fiction in translation and our latest paperbacks.\n\nSee you in the bookshop!\nSeoul Books"
   },
   "ml_daily_nj_admin": {
     "id": "ml_daily_nj_admin",
@@ -533,6 +533,6 @@
     "to": "kim.namjoon@metro-police.example",
     "toName": "Kim Namjoon",
     "subj": "Annual health screening",
-    "body": "Annual health screenings for staff run from 1 to 30 September. Please book a slot through the personnel portal.\n\nPersonnel Office"
+    "body": "Dear colleagues,\n\nThe annual staff health screenings will take place from 1 to 30 September. Please select an appointment through the personnel portal.\n\nPersonnel Office"
   }
 }

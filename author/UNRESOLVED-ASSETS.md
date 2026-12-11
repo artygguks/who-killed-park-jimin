@@ -2,7 +2,7 @@
 
 Nothing below is replaced yet. Each item shows in the game as an “image not recovered” card (or a transcript for recordings), so no clue is lost. Add the real file in `studio.html` → **Missing photos** or **Recordings**, then export the game.
 
-## Photos (90)
+## Photos (95)
 
 What the picture must show is the “Description”. Keep every detail in it that a clue depends on. Items marked EVIDENCE are saved by players to solve a request.
 
@@ -505,6 +505,31 @@ What the picture must show is the “Description”. Keep every detail in it tha
 - **Type:** photo
 - **Description:** A memorial plaque on a corridor wall, a jar of loose flowers on the floor beneath it.
 - **Used in:** Instagram post po_wall by hanseong.academy
+
+### `p_jae_fair` — raffle
+- **Phone / owner:** jaehyun · **Date:** 2025-12-12 18:32
+- **Type:** personal photo (Claude, final review: added so the witness phone feels lived-in; optional)
+- **Description:** Three people under warm string lights at the winter fundraiser, turned away from the camera. No faces needed.
+
+### `p_jae_window` — 16:58
+- **Phone / owner:** jaehyun · **Date:** 2026-01-16 16:58
+- **Type:** personal photo (Claude, final review: added so the witness phone feels lived-in; optional)
+- **Description:** Late sun through a classroom window. No faces needed.
+
+### `p_jae_city` — (no caption)
+- **Phone / owner:** jaehyun · **Date:** 2026-02-14 01:12
+- **Type:** personal photo (Claude, final review: added so the witness phone feels lived-in; optional)
+- **Description:** City lights at night from a high window. No faces needed.
+
+### `p_mg_win` — 61–58 🏀
+- **Phone / owner:** mingyu · **Date:** 2026-01-09 20:41
+- **Type:** personal photo (Claude, final review: added so the witness phone feels lived-in; optional)
+- **Description:** An empty gym after a game, the lights still on. No faces needed.
+
+### `p_mg_tteok` — bribe accepted
+- **Phone / owner:** mingyu · **Date:** 2026-02-05 18:30
+- **Type:** personal photo (Claude, final review: added so the witness phone feels lived-in; optional)
+- **Description:** A plate of tteokbokki. No faces needed.
 
 ## CCTV notes
 

@@ -18,7 +18,7 @@
     ],
     "until": "req:r_last",
     "steps": [
-      "Namjoon asked for Jimin’s last evening. What did Jimin post or say on the 10th, and who answered?",
+      "Find Jimin's last messages and posts from 10 February. Who was he arranging to see?",
       "Jimin’s chat with Hoseok has his last message, and Hoseok’s unanswered ones. His last Instagram post is from the library too.",
       "Long-press Jimin’s “library till 9” message to Hoseok and choose Save. Then Evidence → Leads → His last evening → Attach evidence."
     ],
@@ -31,7 +31,7 @@
     "steps": [
       "Jungkook’s interview summary mentions a photo posted on 27 January. Who was talking about it that day?",
       "The group chat “center table 🍽” (on Jimin’s phone and on Hoseok’s) has all of it: who posted, who wrote the caption, who got it taken down.",
-      "Save Jaehyun’s “posting to unfiltered. caption?”, Jimin’s caption message and Jaehyun’s “taehyung just called me screaming”, then attach them to the lead."
+      "Save Jaehyun's message announcing the post, Jimin's caption, and Jaehyun's message about Taehyung calling. Attach all three to the lead."
     ],
     "id": "h_photo"
   },
@@ -51,7 +51,7 @@
     "req": "in:taehyung",
     "until": "req:r_alibi",
     "steps": [
-      "What was Taehyung doing on the night of the 10th? His phone will say.",
+      "Check Taehyung's messages from the evening of 10 February.",
       "Look at his messages with Jungkook that night. They’re timestamped from 20:58 to 21:52.",
       "Save Jungkook’s “signed in at building C” message and any of Taehyung’s replies between 21:08 and 21:52, then attach them."
     ],
@@ -64,7 +64,7 @@
     "steps": [
       "You’ve heard the name Sehyun. Look him up. Safari searches the web from his phone, or from Jimin’s or Taehyung’s.",
       "You need a record of what happened to him, and something tying Jimin to him. Taehyung’s archived chat with Jimin (Jimin’s phone, Messages → Archived) is a good place to look.",
-      "Search “Kim Sehyun” in Safari and save the Courier brief. Save Taehyung’s “i saw you” message about the main building. Attach both."
+      "Search “Choi Sehyun” in Safari and save the Courier brief. Save Taehyung’s “i saw you” message about the main building. Attach both."
     ],
     "id": "h_sehyun"
   },
@@ -139,9 +139,9 @@
     "req": "deduced",
     "until": "confronted",
     "steps": [
-      "Keep his phone close. Watch Messages.",
+      "Check Messages on Seokjin's work phone for an update.",
       "It’s late on 4 March. Someone is coming to his door.",
-      "Nothing to do but wait. It takes about a minute."
+      "Leave the conversation open until the next message arrives. It takes about a minute."
     ],
     "id": "h_wait"
   },
@@ -162,7 +162,7 @@
     "until": "ending:canon|ending:alt",
     "steps": [
       "Namjoon asked him one question. Choose his answer in Messages.",
-      "There’s no wrong answer. There are only consequences. Saying nothing is an answer too.",
+      "Both choices are valid. They lead to different endings.",
       "Open Messages → Namjoon and choose."
     ],
     "id": "h_final"
@@ -178,6 +178,17 @@
     "steps": [
       "Look through Jimin’s phone first. When you’re ready, return to Seokjin’s work phone.",
       "Open Messages and send Namjoon an update using one of the proposed replies. He’ll give you the first lead."
+    ]
+  },
+  "h_y_motive": {
+    "order": 30,
+    "req": "req:r_yoongi",
+    "until": "req:r_y_motive|ev:e_y_alibi",
+    "id": "h_y_motive",
+    "steps": [
+      "Optional. Yoongi says Saturday was the end of it. Was it?",
+      "Jimin’s chat with “Y.” keeps going after Saturday. His Hidden album has something from July 2024. Hoseok and Taehyung each heard from Yoongi that week.",
+      "Save the July screenshot (Hidden album) or Jimin’s note “Y / 20th”, and one of Yoongi’s messages on the 10th (“i'm done…”). Attach them to the lead."
     ]
   }
 }

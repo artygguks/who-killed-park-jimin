@@ -41,7 +41,7 @@
     "url": "hanseong.ac.kr/library",
     "t": "2025-09-01T00:00",
     "title": "Library: opening hours and evening study",
-    "body": "**Term-time hours**\nMonday to Friday, 08:00–22:00 · Saturday, 10:00–17:00\n\n**Senior study evenings**\nThe second-floor reading room is kept for seniors on **Tuesday and Thursday evenings, 18:00–21:00**. Younger students can use the ground floor.\n\n**After 21:00**\nThe desk closes at 21:00. The ground floor stays open until 22:00. The entrance gate counts people coming in; you do not need to sign out.\n\n**Study rooms**\nRooms 1–4 can be booked at the desk for up to three hours. Please bring the key back when your booking ends.\n\n**Visitors**\nVisitors must sign in at the Main Building security desk before coming to the library.",
+    "body": "**Opening hours (term time)**\nMon–Fri: 08:00–22:00\nSat: 10:00–17:00\n\n**Evening study**\nThe second-floor reading room is reserved for senior students from **18:00 to 21:00 on Tuesdays and Thursdays**. Other students may study on the ground floor.\n\n**After 21:00**\nThe library desk closes at 21:00; the ground floor remains open until 22:00. Entry is counted automatically at the gate. There is no sign-out requirement.\n\n**Study rooms 1–4**\nBook at the desk (maximum three hours). Return the key when you leave.\n\nVisitors must register at the Main Building security desk.",
     "style": "school",
     "kw": [
       "library",
@@ -97,7 +97,7 @@
     "url": "hanseong.ac.kr",
     "t": "2021-01-01T00:00",
     "title": "Hanseong Academy",
-    "body": "Hanseong Academy, Gangnam. Founded 1921. News, notices for families, and practical information for students.",
+    "body": "Hanseong Academy · Gangnam, Seoul\nEstablished 1921\n\nSchool news, parent notices, term dates and information for current students.",
     "style": "school",
     "kw": [
       "Hanseong Academy",
@@ -161,12 +161,12 @@
     "hidden": true,
     "kw": [
       "sehyun",
-      "kim sehyun",
+      "choi sehyun",
       "hanseong 2025",
       "statement 2025",
       "scholarship student death"
     ],
-    "req": "search:sehyun|search:kim sehyun|search:hanseong 2025|search:scholarship student death",
+    "req": "search:sehyun|search:choi sehyun|search:hanseong 2025|search:scholarship student death",
     "rank": 3,
     "body": "This is a devastating loss for our school community.\n\nSehyun was a promising student, a **scholarship recipient** who represented the best of what Hanseong Academy strives to achieve: excellence through merit, opportunity through dedication.\n\nHis death is a reminder that **academic pressure affects all students regardless of background**. We are implementing additional counselling resources and reviewing our mental health support to ensure this is not repeated.\n\nOur thoughts are with his family during this difficult time.\n\n*This page was removed from the school website in April 2025.*",
     "id": "w_hanseong_stmt25",
@@ -206,7 +206,7 @@
     "url": "seoulcourier.example",
     "t": "2023-01-01T00:00",
     "title": "The Seoul Courier",
-    "body": "News from Seoul, every day since 1952. Education, city hall, transport and the neighbourhoods in between.",
+    "body": "Independent reporting from Seoul since 1952.\nCity Hall · Education · Transport · Local news",
     "style": "news",
     "kw": [
       "Seoul Courier",
@@ -280,20 +280,20 @@
     "hidden": true,
     "kw": [
       "sehyun",
-      "kim sehyun",
+      "choi sehyun",
       "student died 2025",
       "hanseong 2025",
       "scholarship student death",
       "hanseong fall",
       "2025 hanseong"
     ],
-    "req": "search:sehyun|search:kim sehyun|search:hanseong 2025|search:scholarship student death|search:hanseong fall|search:student died 2025|search:2025 hanseong",
+    "req": "search:sehyun|search:choi sehyun|search:hanseong 2025|search:scholarship student death|search:hanseong fall|search:student died 2025|search:2025 hanseong",
     "hist": {
       "seokjin": "2025-02-17T07:58",
       "taehyung": "2025-02-17T08:20"
     },
     "rank": 7,
-    "body": "A 17-year-old student died after a fall from a building at Hanseong Academy late on Saturday, police said.\n\nThe student, identified by classmates as **Kim Sehyun**, was a scholarship student in his final years at the school.\n\nPolice said there were no suspicious circumstances. The school said it would increase counselling provision.\n\n*If you are struggling, help is available. Speak to someone you trust or contact a local helpline.*",
+    "body": "A 17-year-old student died after a fall from a building at Hanseong Academy late on Saturday, police said.\n\nThe student, identified by classmates as **Choi Sehyun**, was a scholarship student in his final years at the school.\n\nPolice said there were no suspicious circumstances. The school said it would increase counselling provision.\n\n*If you are struggling, help is available. Speak to someone you trust or contact a local helpline.*",
     "id": "w_courier_2025"
   },
   "w_snu": {
@@ -332,7 +332,7 @@
       "footage",
       "anonymous tip"
     ],
-    "body": "Video from a roof camera that Hanseong Academy said was not working on the night a scholarship student died in February 2025 has been sent to the school’s board, after an anonymous tip pointed to a backup server few knew existed.\n\nThe footage appears to show three students surrounding **Kim Sehyun**, 17, near the roof’s edge for eighteen minutes, and one of them gesturing toward the drop. It then shows Kim alone at the edge for eight more minutes.\n\nSources identified one of the three as **Park Jimin**, the Mayor’s son, who died at the same school last month.\n\nThe 2025 case was closed in three days.",
+    "body": "Video from a roof camera that Hanseong Academy said was not working on the night a scholarship student died in February 2025 has been sent to the school’s board, after an anonymous tip pointed to a backup server few knew existed.\n\nThe footage appears to show three students surrounding **Choi Sehyun**, 17, near the roof’s edge for most of a quarter of an hour, and one of them gesturing toward the drop. It then shows Choi alone at the edge for several minutes more.\n\nSources identified one of the three as **Park Jimin**, the Mayor’s son, who died at the same school last month.\n\nThe 2025 case was closed in three days.",
     "id": "w_courier_tip"
   },
   "w_courier_resign": {
@@ -346,7 +346,7 @@
     "t": "2026-03-18T10:00",
     "req": "epi1",
     "img": "p_news_mayor",
-    "body": "“I am deeply sorry for the failures that occurred under my oversight,” Mayor Park said in a brief statement at City Hall. “The loss of Kim Sehyun should never have happened.”\n\nHe said he would step down immediately to focus on his family.\n\nHe took no questions.",
+    "body": "“I am deeply sorry for the failures that occurred under my oversight,” Mayor Park said in a brief statement at City Hall. “The loss of Choi Sehyun should never have happened.”\n\nHe said he would step down immediately to focus on his family.\n\nHe took no questions.",
     "id": "w_courier_resign"
   },
   "w_hanseong_review": {
@@ -356,7 +356,7 @@
     "title": "Our commitment to every student",
     "t": "2026-03-19T09:00",
     "req": "epi1|epiA1",
-    "body": "Hanseong Academy has commissioned an independent review of its anti-bullying policies, appointed a dedicated counsellor for scholarship students, and will hold a memorial assembly for Kim Sehyun on Monday 23 March.\n\nWe are committed to accountability, reform and lasting change.\n\n— The Board of Governors",
+    "body": "Hanseong Academy has commissioned an independent review of its anti-bullying policies, appointed a dedicated counsellor for scholarship students, and will hold a memorial assembly for Choi Sehyun on Monday 23 March.\n\nWe are committed to accountability, reform and lasting change.\n\n— The Board of Governors",
     "id": "w_hanseong_review",
     "section": "News"
   },
@@ -365,12 +365,12 @@
     "url": "seoulcourier.example/2026/09/14/hanseong-plaque",
     "style": "news",
     "section": "Seoul",
-    "title": "Six months on, Hanseong remembers Kim Sehyun",
+    "title": "Six months on, Hanseong remembers Choi Sehyun",
     "by": "By Moon Iseul",
     "t": "2026-09-14T09:00",
     "req": "ending:canon",
     "img": "p_nj_plaque",
-    "body": "A bronze plaque now hangs in the main hall of Hanseong Academy bearing the name of Kim Sehyun, the scholarship student who died there in February 2025.\n\nThe school’s new anti-bullying policy runs to forty pages. Students say the scholarship counsellor, appointed in April, is “the first adult here who actually notices”.\n\n“His name is on the wall now,” said one student. “People walk past it. Some of them stop.”\n\nThe police investigation into the death of Park Jimin, the Mayor’s son, was closed in March. No signs of foul play were found.",
+    "body": "A bronze plaque now hangs in the main hall of Hanseong Academy bearing the name of Choi Sehyun, the scholarship student who died there in February 2025.\n\nThe school’s new anti-bullying policy runs to forty pages. Students say the scholarship counsellor, appointed in April, is “the first adult here who actually notices”.\n\n“His name is on the wall now,” said one student. “People walk past it. Some of them stop.”\n\nThe police investigation into the death of Park Jimin, the Mayor’s son, was closed in March. No signs of foul play were found.",
     "id": "w_courier_plaque"
   },
   "w_courier_arrest": {
@@ -383,7 +383,7 @@
     "by": "By Moon Iseul and Yoo Dabin",
     "t": "2026-03-14T09:30",
     "req": "ending:alt",
-    "body": "A police detective was arrested on Saturday in connection with the death of Park Jimin, 17, the son of Mayor Park Geunhee.\n\nKim Seokjin, 33, who led the original investigation, was charged with murder. Police said he was the older half-brother of Kim Sehyun, a Hanseong student who died in 2025.\n\nThe Mayor’s office described the arrest as “justice for our son”.",
+    "body": "A police detective was arrested on Saturday in connection with the death of Park Jimin, 17, the son of Mayor Park Geunhee.\n\nKim Seokjin, 33, who led the original investigation, was charged with murder. Police said he was the older half-brother of Choi Sehyun, a Hanseong student who died in 2025.\n\nThe Mayor’s office described the arrest as “justice for our son”.",
     "id": "w_courier_arrest"
   },
   "w_courier_trial": {
@@ -396,7 +396,7 @@
     "t": "2026-09-14T09:00",
     "req": "ending:alt",
     "img": "p_news_mayor",
-    "body": "The trial of Kim Seokjin, the former detective accused of killing Park Jimin, will open in October.\n\nThe case has divided the city. Hanseong Academy, which has since unveiled a memorial plaque to Kim Sehyun, declined to comment.\n\nMr. Park, who resigned as mayor in March, is expected to attend every day.",
+    "body": "The trial of Kim Seokjin, the former detective accused of killing Park Jimin, will open in October.\n\nThe case has divided the city. Hanseong Academy, which has since unveiled a memorial plaque to Choi Sehyun, declined to comment.\n\nMr. Park, who resigned as mayor in March, is expected to attend every day.",
     "id": "w_courier_trial"
   },
   "w_gate": {
@@ -426,7 +426,7 @@
     "url": "sorae.example/reservations",
     "t": "2025-09-01T12:00",
     "title": "Reservations",
-    "body": "Lunch 11:30–14:30 · Dinner 17:30–22:00 · Closed Mondays\n\n**Private rooms** for 4 to 10 guests can be reserved by phone. Saturday evenings book up about a week ahead.\n\n**Celebrations.** You are welcome to bring a cake. Tell us when you book and we will keep it cold.",
+    "body": "**Opening hours**\nLunch 11:30–14:30 | Dinner 17:30–22:00\nClosed Mondays.\n\n**Reservations**\nPrivate dining rooms seat 4–10 guests. Please call to reserve. We recommend booking at least one week ahead for Saturday evenings.\n\nCelebrating a birthday? Let us know when booking if you plan to bring a cake. We can refrigerate it until your table is ready.",
     "style": "news",
     "kw": [
       "Sorae",
@@ -470,7 +470,7 @@
     "url": "hanseong.ac.kr/clubs/dance",
     "t": "2026-01-20T12:00",
     "title": "Dance club: spring showcase rehearsals",
-    "body": "The spring showcase is on **Friday 20 March** in Hall A.\n\n**Rehearsals** are on Tuesdays and Thursdays, 18:30–20:30, in Studio B. Seniors stay on for the closing number when needed.\n\n**Leads:** Jung Hoseok and Baek Yuna.\n\nStudio B’s second speaker is away for repair. Please bring your own if you want to practise outside rehearsal times.",
+    "body": "**Spring showcase — Friday 20 March, Hall A**\n\nRehearsals: Tuesday and Thursday, 18:30–20:30, Studio B. Senior dancers may be asked to stay for the closing number.\n\nRehearsal leads: Jung Hoseok and Baek Yuna.\n\nEquipment update: one of the Studio B speakers is being repaired. Students using the studio outside rehearsal times should bring their own speaker.",
     "style": "school",
     "kw": [
       "dance club",
@@ -516,14 +516,14 @@
     "site": "Hanseong Academy",
     "url": "hanseong.ac.kr/news/olympiad-2023",
     "t": "2023-11-26T09:00",
-    "title": "Kim Sehyun wins the regional mathematics olympiad",
-    "body": "Congratulations to Kim Sehyun, who took first place for Hanseong at the regional mathematics olympiad on Saturday.\n\nFor the final problem he compared the loads on two supports by drawing a single triangle. His solution is on display in the library for anyone who would like to try the problem first.",
+    "title": "Choi Sehyun wins the regional mathematics olympiad",
+    "body": "Congratulations to Choi Sehyun on taking first place at Saturday's regional mathematics olympiad.\n\nHis solution to the final problem used a single triangular diagram to compare the loads on two supports. The solution is displayed in the library. Students are encouraged to attempt the question before reading it.",
     "style": "school",
     "kw": [
       "olympiad",
       "regional olympiad",
       "maths",
-      "Kim Sehyun",
+      "Choi Sehyun",
       "scholarship"
     ],
     "hist": {
@@ -537,7 +537,7 @@
     "url": "seongbukflowers.example",
     "t": "2025-12-01T10:00",
     "title": "Opening hours and orders",
-    "body": "Open every day from 7:00. Sundays until 13:00.\n\n**Columbarium bouquets.** White chrysanthemums, wrapped plain, are ready from opening time. You don’t need to order ahead.\n\n**Orders** for weddings and events need three days’ notice.",
+    "body": "Open daily from 07:00. Sunday closing time: 13:00.\n\nWhite chrysanthemum bouquets for columbarium visits are available every morning, wrapped without decoration. No advance booking needed.\n\nFor weddings and events, please place your order at least three days in advance.",
     "style": "news",
     "kw": [
       "white chrysanthemums",
@@ -984,7 +984,7 @@
     "url": "hanseong.ac.kr/arts/film-night",
     "t": "2026-01-26T12:00",
     "title": "Film night: “Windows”",
-    "body": "The film elective presents its winter screening on **Friday 6 February, 18:00, Hall A**.\n\n“Windows” is a short film made from 35mm stills by **Kim Taehyung** (Year 12). It was shot on school buses, in the library and on the walk from the west gate over one term.\n\nAlso showing: two documentaries by Year 11 students. Free entry. Families welcome.",
+    "body": "**Winter screening · 6 February, 18:00 · Hall A**\n\nThe film elective invites families and students to an evening of short films.\n\nProgramme: “Windows”, by Kim Taehyung (Year 12), a short assembled from 35mm photographs taken on the buses, in the library and on the walk from the west gate over the course of one term. Two Year 11 documentaries follow.\n\nAdmission free.",
     "style": "school",
     "kw": [
       "film night",
@@ -1007,7 +1007,7 @@
     "url": "hanseong.ac.kr/news/sport-january",
     "t": "2026-01-30T16:00",
     "title": "Sport round-up: January",
-    "body": "**Basketball.** Hanseong beat Daewon 61–58 on 9 January. Kim Mingyu scored 22 points, including the last four.\n\n**Swimming.** In his first meet for the school, Year 11 student Jeon Jungkook came second in the 100m freestyle. The relay team finished fourth.\n\n**Next month.** The basketball team plays at home on 21 February. Supporters welcome.",
+    "body": "**Basketball**\nHanseong defeated Daewon 61–58 on 9 January. Kim Mingyu contributed 22 points, scoring the final four.\n\n**Swimming**\nJeon Jungkook (Year 11) placed second in the 100m freestyle at his first meet representing Hanseong. Our relay team came fourth.\n\n**Next fixture**\nHome basketball game, 21 February. Supporters are welcome.",
     "style": "school",
     "kw": [
       "sport",
@@ -1028,14 +1028,14 @@
     "url": "hanseong.ac.kr/news/robotics-prize",
     "t": "2024-05-03T09:00",
     "title": "Robotics club takes regional engineering prize",
-    "body": "Hanseong’s robotics club won the regional engineering prize on Saturday with a model truss bridge that held 4.2 kg, more than forty times its own weight.\n\nThe team: **Kim Sehyun**, **Yoon Dahye** and **Lee Minho**. Kim designed the bridge, Yoon built the test rig, and Lee drew the load diagrams the judges asked to keep.\n\nThe bridge is on display in the library until the end of term.",
+    "body": "Hanseong’s robotics club won the regional engineering prize on Saturday with a model truss bridge that held 4.2 kg, more than forty times its own weight.\n\nThe team: **Choi Sehyun**, **Yoon Dahye** and **Lee Minho**. Choi designed the bridge, Yoon built the test rig, and Lee drew the load diagrams the judges asked to keep.\n\nThe bridge is on display in the library until the end of term.",
     "style": "school",
     "kw": [
       "robotics",
       "robotics club",
       "engineering prize",
       "bridge",
-      "Kim Sehyun",
+      "Choi Sehyun",
       "Yoon Dahye",
       "Lee Minho",
       "Dahye",
@@ -1054,7 +1054,7 @@
     "url": "admissions.seoularts.example/dance-2027",
     "t": "2025-11-01T09:00",
     "title": "Dance (2027 entry): auditions",
-    "body": "Applications for the 2027 dance programme open on 1 April and close on 30 June.\n\n**Audition day** includes a ballet class, a contemporary class and a solo of up to two minutes that you choreograph yourself.\n\n**Scholarships** are available. Ask about them before you apply; it will not affect your audition.",
+    "body": "**2027 Dance programme — applications**\nApplications: 1 April–30 June.\n\nAuditions consist of ballet, contemporary dance and a self-choreographed solo (maximum two minutes).\n\nScholarships are available. Applicants may contact Admissions for further information before applying. Scholarship enquiries will not affect the assessment of an audition.",
     "style": "school",
     "kw": [
       "dance audition",
@@ -1103,6 +1103,6 @@
       "permanence",
       "vie scolaire"
     ],
-    "body": "**Winter term**\nRoom 104 takes appointment slips until 16:30 on weekdays. Fold yours once and put it in the tray marked Student Services. Write a time when you can leave class.\n\nFor a quiet place to wait, ask the librarian for the side reading room. The desk cannot confirm an appointment on the day a slip is handed in."
+    "body": "**Student Services — winter term**\n\nRoom 104: appointment slips accepted on weekdays until 16:30. Fold the slip once and leave it in the Student Services tray. Please indicate when you are available to leave class.\n\nThe side reading room is available to students who need a quiet place to wait; ask at the library desk.\n\nSubmitting a slip does not guarantee a same-day appointment."
   }
 }

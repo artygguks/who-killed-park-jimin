@@ -175,7 +175,7 @@
   "ev_sjw_off": {
     "device": "seokjin_work",
     "title": "Off (personal)",
-    "start": "2026-02-10T00:00",
+    "start": "2026-02-11T00:00",
     "allDay": true,
     "color": "#8e8e93",
     "id": "ev_sjw_off"
@@ -231,7 +231,7 @@
   "ev_sj_off": {
     "device": "seokjin",
     "title": "Off",
-    "start": "2026-02-10T00:00",
+    "start": "2026-02-11T00:00",
     "allDay": true,
     "color": "#8e8e93",
     "id": "ev_sj_off"
@@ -248,7 +248,7 @@
     "device": "seokjin_work",
     "start": "2026-02-09T16:30",
     "title": "Collect the amended duty sheet",
-    "notes": "Duty office. Tuesday off is on the new sheet. The Chief still has the first printout",
+    "notes": "Pick up revised rota from duty office. Swap approved. Chief still has the old copy.",
     "color": "#5088b0",
     "place": "Duty desk",
     "id": "ev_desk_rota"
@@ -257,7 +257,7 @@
     "device": "seokjin_work",
     "start": "2026-02-11T13:40",
     "title": "Return the interview-room keys",
-    "notes": "Two brass keys issued for Hall A. One interview ran into the next slot. Leave the amended sheet in the folder.",
+    "notes": "Return both brass keys (Hall A). Interview ran over. Revised rota goes in the folder.",
     "color": "#5088b0",
     "place": "Hall A",
     "id": "ev_desk_return"
@@ -266,7 +266,7 @@
     "device": "jimin",
     "start": "2026-02-10T18:00",
     "title": "Budget folder for Seoyoung",
-    "notes": "Senior study, 2F. If she hasn’t come by 9, leave it at the desk. Hoseok after 9",
+    "notes": "2F senior study. leave folder at desk if she isn't here by 9. hobi coming after",
     "color": "#5088b0",
     "end": "2026-02-10T21:00",
     "id": "ev_slip"
@@ -283,7 +283,7 @@
     "device": "taehyung",
     "start": "2026-02-10T16:00",
     "title": "Pick up roll 12",
-    "notes": "Desk closes at five. I wrote my name on the envelope and Jungkook’s on the receipt. They belong to the same roll.",
+    "notes": "desk closes 5. envelope under my name, receipt under jungkook's. same roll",
     "color": "#5088b0",
     "id": "ev_film_collect"
   },
@@ -291,7 +291,7 @@
     "device": "taehyung",
     "start": "2026-02-10T21:00",
     "title": "Problem set · text JK",
-    "notes": "Separate dorm rooms. He’ll send the page when he gets in. He has the problem with the two triangles. I have the wrong answer.",
+    "notes": "in our own rooms. jk will send the page when he's back. two triangles. check my answer again",
     "color": "#5088b0",
     "end": "2026-02-10T22:00",
     "id": "ev_tae_study"
@@ -300,7 +300,7 @@
     "device": "sehyun",
     "start": "2025-01-15T12:25",
     "title": "Library · Ms Seo stamps my copy",
-    "notes": "Bring both copies of the transfer request. She’ll date-stamp mine and sign it",
+    "notes": "bring both copies of transfer form. ask ms seo to stamp and sign mine",
     "color": "#5088b0",
     "id": "ev_returncopy"
   },
@@ -308,7 +308,7 @@
     "device": "seokjin",
     "start": "2026-02-08T10:00",
     "title": "Pick up the envelope",
-    "notes": "Restaurant before lunch service. Mom keeps the spare receipts under the green lid.",
+    "notes": "restaurant before lunch. spare receipts under the green lid",
     "color": "#5088b0",
     "id": "ev_envelopes"
   },
@@ -316,7 +316,7 @@
     "device": "namjoon",
     "start": "2026-03-04T09:15",
     "title": "Compare the two lab receipts",
-    "notes": "Copy requested, copy released. Two different times. Use both in the reconstruction.",
+    "notes": "Check both lab receipts: time requested ≠ time released.",
     "color": "#5088b0",
     "id": "ev_stamps"
   },
@@ -324,7 +324,7 @@
     "device": "namjoon",
     "start": "2026-03-13T20:00",
     "title": "Dinner with Jiwoo",
-    "notes": "She changed it to eight. Ring if you’re still at your desk. She’s stopped setting the table twice.",
+    "notes": "8 now. call Jiwoo if I'm still at work. Don't make her set the table twice again.",
     "color": "#5088b0",
     "id": "ev_dinner"
   },
@@ -439,5 +439,239 @@
     "end": "2026-02-04T17:10",
     "place": "Yearbook",
     "color": "#5080aa"
+  },
+  "ev_w_jh_fair": {
+    "id": "ev_w_jh_fair",
+    "device": "jaehyun",
+    "title": "Winter fundraiser — photos",
+    "start": "2025-12-12T17:00",
+    "end": "2025-12-12T21:30",
+    "color": "#a99bd0",
+    "req": [
+      "ev:e_witness_phones",
+      "req:r_social",
+      "view:d_cctv_2025",
+      "iv:iv_jaehyun",
+      "iv:iv_mingyu",
+      "dev:jaehyun"
+    ],
+    "place": "West gym"
+  },
+  "ev_w_jh_yb": {
+    "id": "ev_w_jh_yb",
+    "device": "jaehyun",
+    "title": "Yearbook meeting",
+    "start": "2026-01-26T16:00",
+    "end": "2026-01-26T17:00",
+    "color": "#a99bd0",
+    "req": [
+      "ev:e_witness_phones",
+      "req:r_social",
+      "view:d_cctv_2025",
+      "iv:iv_jaehyun",
+      "iv:iv_mingyu",
+      "dev:jaehyun"
+    ],
+    "place": "Media room"
+  },
+  "ev_w_jh_dinner": {
+    "id": "ev_w_jh_dinner",
+    "device": "jaehyun",
+    "title": "Dinner — Dad’s colleagues",
+    "start": "2026-02-07T19:00",
+    "end": "2026-02-07T21:30",
+    "color": "#a99bd0",
+    "req": [
+      "ev:e_witness_phones",
+      "req:r_social",
+      "view:d_cctv_2025",
+      "iv:iv_jaehyun",
+      "iv:iv_mingyu",
+      "dev:jaehyun"
+    ],
+    "place": "Gangnam"
+  },
+  "ev_w_jh_school": {
+    "id": "ev_w_jh_school",
+    "device": "jaehyun",
+    "title": "School office",
+    "start": "2026-02-13T12:00",
+    "end": "2026-02-13T12:30",
+    "color": "#a99bd0",
+    "req": [
+      "ev:e_witness_phones",
+      "req:r_social",
+      "view:d_cctv_2025",
+      "iv:iv_jaehyun",
+      "iv:iv_mingyu",
+      "dev:jaehyun"
+    ],
+    "notes": "call dad after"
+  },
+  "ev_w_jh_due": {
+    "id": "ev_w_jh_due",
+    "device": "jaehyun",
+    "title": "Yearbook: winter pages due",
+    "start": "2026-02-13T17:00",
+    "end": "2026-02-13T17:30",
+    "color": "#a99bd0",
+    "req": [
+      "ev:e_witness_phones",
+      "req:r_social",
+      "view:d_cctv_2025",
+      "iv:iv_jaehyun",
+      "iv:iv_mingyu",
+      "dev:jaehyun"
+    ]
+  },
+  "ev_w_jh_sea": {
+    "id": "ev_w_jh_sea",
+    "device": "jaehyun",
+    "title": "sea house 🌊",
+    "start": "2026-02-20T19:00",
+    "end": "2026-02-21T12:00",
+    "color": "#a99bd0",
+    "req": [
+      "ev:e_witness_phones",
+      "req:r_social",
+      "view:d_cctv_2025",
+      "iv:iv_jaehyun",
+      "iv:iv_mingyu",
+      "dev:jaehyun"
+    ]
+  },
+  "ev_w_mg_away": {
+    "id": "ev_w_mg_away",
+    "device": "mingyu",
+    "title": "Away game 🏀",
+    "start": "2026-02-06T18:00",
+    "end": "2026-02-06T20:00",
+    "color": "#e3a34a",
+    "req": [
+      "ev:e_witness_phones",
+      "req:r_social",
+      "view:d_cctv_2025",
+      "iv:iv_jaehyun",
+      "iv:iv_mingyu",
+      "dev:mingyu"
+    ],
+    "notes": "bus 16:30 main gate. jimin coming??"
+  },
+  "ev_w_mg_prac1": {
+    "id": "ev_w_mg_prac1",
+    "device": "mingyu",
+    "title": "Practice",
+    "start": "2026-02-10T18:00",
+    "end": "2026-02-10T20:00",
+    "color": "#e3a34a",
+    "req": [
+      "ev:e_witness_phones",
+      "req:r_social",
+      "view:d_cctv_2025",
+      "iv:iv_jaehyun",
+      "iv:iv_mingyu",
+      "dev:mingyu"
+    ],
+    "place": "Gym"
+  },
+  "ev_w_mg_prac2": {
+    "id": "ev_w_mg_prac2",
+    "device": "mingyu",
+    "title": "Practice",
+    "start": "2026-02-12T18:00",
+    "end": "2026-02-12T20:00",
+    "color": "#e3a34a",
+    "req": [
+      "ev:e_witness_phones",
+      "req:r_social",
+      "view:d_cctv_2025",
+      "iv:iv_jaehyun",
+      "iv:iv_mingyu",
+      "dev:mingyu"
+    ],
+    "place": "Gym"
+  },
+  "ev_w_mg_kids2": {
+    "id": "ev_w_mg_kids2",
+    "device": "mingyu",
+    "title": "Kids’ free throws",
+    "start": "2026-02-14T10:30",
+    "end": "2026-02-14T12:00",
+    "color": "#e3a34a",
+    "req": [
+      "ev:e_witness_phones",
+      "req:r_social",
+      "view:d_cctv_2025",
+      "iv:iv_jaehyun",
+      "iv:iv_mingyu",
+      "dev:mingyu"
+    ],
+    "notes": "cancelled — texted the parents"
+  },
+  "ev_w_mg_calc": {
+    "id": "ev_w_mg_calc",
+    "device": "mingyu",
+    "title": "calc quiz (mr lee)",
+    "start": "2026-02-17T09:00",
+    "end": "2026-02-17T10:00",
+    "color": "#e3a34a",
+    "req": [
+      "ev:e_witness_phones",
+      "req:r_social",
+      "view:d_cctv_2025",
+      "iv:iv_jaehyun",
+      "iv:iv_mingyu",
+      "dev:mingyu"
+    ]
+  },
+  "ev_w_mg_sea": {
+    "id": "ev_w_mg_sea",
+    "device": "mingyu",
+    "title": "sea house 🌊",
+    "start": "2026-02-20T19:00",
+    "end": "2026-02-21T12:00",
+    "color": "#e3a34a",
+    "req": [
+      "ev:e_witness_phones",
+      "req:r_social",
+      "view:d_cctv_2025",
+      "iv:iv_jaehyun",
+      "iv:iv_mingyu",
+      "dev:mingyu"
+    ]
+  },
+  "ev_w_mg_home": {
+    "id": "ev_w_mg_home",
+    "device": "mingyu",
+    "title": "Home game vs Daewon",
+    "start": "2026-02-21T14:00",
+    "end": "2026-02-21T16:00",
+    "color": "#e3a34a",
+    "req": [
+      "ev:e_witness_phones",
+      "req:r_social",
+      "view:d_cctv_2025",
+      "iv:iv_jaehyun",
+      "iv:iv_mingyu",
+      "dev:mingyu"
+    ],
+    "place": "Gym",
+    "notes": "POSTPONED — coach says practice instead, same time"
+  },
+  "ev_w_mg_mom": {
+    "id": "ev_w_mg_mom",
+    "device": "mingyu",
+    "title": "Mom 🎂",
+    "start": "2026-03-03T09:00",
+    "end": "2026-03-03T10:00",
+    "color": "#e3a34a",
+    "req": [
+      "ev:e_witness_phones",
+      "req:r_social",
+      "view:d_cctv_2025",
+      "iv:iv_jaehyun",
+      "iv:iv_mingyu",
+      "dev:mingyu"
+    ]
   }
 }

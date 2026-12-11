@@ -39,7 +39,7 @@
       {
         "d": 8,
         "msg": "namjoon",
-        "x": "We recovered his messages and a few other apps. Look at the group chat from Hoseok’s side. You’ll see things that aren’t on Jimin’s phone."
+        "x": "The backup includes his messages and a few other apps. Check his copy of the group chat against Jimin's."
       }
     ],
     "id": "e_h_in"
@@ -73,7 +73,7 @@
       {
         "d": 4,
         "me": "namjoon",
-        "x": "Be careful with it. It’s someone’s whole life."
+        "x": "Only use what we need for the case. He was a kid."
       }
     ],
     "id": "e_s_in"
@@ -89,7 +89,7 @@
       {
         "d": 1,
         "msg": "namjoon",
-        "x": "I pulled the 2025 file. It’s in your inbox."
+        "x": "I've pulled the 2025 file. Check your inbox."
       },
       {
         "d": 3,
@@ -104,7 +104,7 @@
       {
         "d": 4,
         "msg": "namjoon",
-        "x": "If he was being bullied, I want to see it. And I want to know who was behind it."
+        "x": "If the bullying allegations are true, we need records that establish what happened and who was involved."
       },
       {
         "d": 9,
@@ -330,7 +330,7 @@
         "notify": {
           "app": "news",
           "title": "Hanseong Academy",
-          "x": "An independent review, a counsellor for scholarship students, and a memorial assembly for Kim Sehyun",
+          "x": "An independent review, a counsellor for scholarship students, and a memorial assembly for Choi Sehyun",
           "go": {
             "app": "evidence",
             "r": {
@@ -347,7 +347,7 @@
       {
         "d": 2,
         "msg": "namjoon",
-        "x": "Taehyung texted me from the memorial assembly. Kang read a speech. Then a scholarship student walked up to the microphone without being asked and said, “Kim Sehyun was my friend.” Then others did."
+        "x": "Taehyung texted me from the memorial assembly. Kang read a speech. Then a scholarship student walked up to the microphone without being asked and said, “Choi Sehyun was my friend.” Then others did."
       },
       {
         "d": 3,
@@ -389,7 +389,7 @@
         "notify": {
           "app": "news",
           "title": "The Seoul Courier",
-          "x": "Six months on, Hanseong remembers Kim Sehyun",
+          "x": "Six months on, Hanseong remembers Choi Sehyun",
           "go": {
             "app": "evidence",
             "r": {
@@ -630,6 +630,32 @@
       {
         "d": 1,
         "flag": "ask_leads"
+      }
+    ]
+  },
+  "e_y_alibi": {
+    "order": 20,
+    "when": [
+      "req:r_yoongi",
+      "req:r_social"
+    ],
+    "id": "e_y_alibi",
+    "do": [
+      {
+        "d": 2,
+        "x": "Min Corporation has responded. We've got the seating plan, the event photos and the valet log.",
+        "msg": "namjoon"
+      },
+      {
+        "d": 4,
+        "x": "Table three, next to his father, 19:10 to 00:38. There’s a frame at 21:33 with his phone under the table. That’s his first text to Jimin.",
+        "doc": "d_yoongi_alibi",
+        "msg": "namjoon"
+      },
+      {
+        "d": 3,
+        "x": "His account of his dealings with Jimin was incomplete. But the dinner records support his alibi.",
+        "msg": "namjoon"
       }
     ]
   }

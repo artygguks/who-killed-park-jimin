@@ -123,3 +123,23 @@ const family=story.convs.c_s_hyung, key='m:'+family.id+':'+family.msgs[0].id;
 assert.equal(NS.itemInfo(key),null);
 NS.flag('req:r_family',true);assert.ok(NS.itemInfo(key));
 console.log('Reader checks passed in English and French, including both endings in each language.');
+
+// Temporary external visual references stay in the private Writer, never as Reader hotlinks.
+{
+  const project = require('../src/reader-record');
+  const ids = ["p_ta_preview_glasses","p_ta_preview_drink","p_ta_preview_rain","p_ta_preview_cafe","p_ta_preview_winter","p_ta_preview_hall","p_ta_preview_read","p_ta_preview_mirror","p_mg_candidate_court","p_feed_jk_self","p_feed_mg_night","p_feed_mg_shoes","p_feed_jk_notes","p_feed_yuna_practice","p_feed_nari_music","p_feed_dahye_robot","p_feed_sy_friends"];
+  for (const id of ids) {
+    const photo=story.photos[id];
+    assert.ok(photo,id);
+    const projected=JSON.parse(project('photos',photo));
+    assert.equal(projected.id,id);
+    if(/^https?:\/\//i.test(photo.src||'')) {
+      assert.equal(projected.src,undefined,id);
+      assert.equal(projected.pending,true,id);
+      assert.ok(photo.src,id+' original remains in Writer');
+    }
+    const replacement={...photo,src:'media/writer-approved.jpg',pending:false};
+    assert.deepEqual(JSON.parse(project('photos',replacement)),replacement,id+' author replacement must publish');
+  }
+  assert.deepEqual(JSON.parse(project('photos',story.photos.p_real_taehyung)),story.photos.p_real_taehyung);
+}

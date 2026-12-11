@@ -15,7 +15,7 @@ No music. No added effects. Leave a natural pause between a question and its ans
 
 | # | Speaker | 한국어 (record this) | English subtitle | Sous-titre français |
 |---|---|---|---|---|
-| 1 | Kim Taehyung | 자. 김태형. 김세현에 대해서요. | Okay. Kim Taehyung. About Kim Sehyun. | Bon. Kim Taehyung. À propos de Kim Sehyun. |
+| 1 | Kim Taehyung | 자. 김태형. 최세현에 대해서요. | Okay. Kim Taehyung. About Choi Sehyun. | Bon. Kim Taehyung. À propos de Choi Sehyun. |
 | 2 | Kim Taehyung | 아니. 이렇게 시작하는 게 아닌데. | No. That's not how you start. | Non. C’est pas comme ça qu’on commence. |
 | 3 | Kim Taehyung | 왜 일 년이나 걸렸는지 어떻게 설명하지. | I don't know how to explain why it took me a year. | Je sais pas comment expliquer pourquoi il m’a fallu un an. |
 | 4 | Kim Taehyung | 그날 밤에 세 명이 본관에 들어가는 걸 봤어요. 누군지 알았고 제 방에서 보였어요. | I saw three people go into the main building that night. I knew who they were. I could see them from my room. | J’ai vu trois personnes entrer dans le bâtiment principal ce soir-là. Je savais qui c’était. Je les voyais depuis ma chambre. |
