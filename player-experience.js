@@ -56,7 +56,7 @@
       sub.textContent=all[j]?.text||"";
       tx.forEach((r,k)=>r.classList.toggle("cur",i===k));
     }
-    root._seek=sec=>paint(sec,true);
+    root._seek=sec=>{P.referenceSeek?.();paint(sec,true);};
     root._play=()=>{
       P.stop();if(root._pos>=duration-.05)paint(0,true);
       const s=P.cur={root,last:performance.now(),frame:0};
