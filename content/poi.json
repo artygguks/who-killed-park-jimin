@@ -8,7 +8,7 @@
     "lines": [
       {
         "k": "Background",
-        "x": "Friends with Jimin since Jimin stopped three boys from shoving him around in a middle-school courtyard. Organises Jimin’s cars, parties and calendar.",
+        "x": "Friends with Jimin since age twelve, when Jimin made some boys leave him alone in a middle-school courtyard. Organises Jimin’s cars, parties and calendar.",
         "req": [
           "heard:a_int_hoseok"
         ]
@@ -18,7 +18,7 @@
         "req": [
           "heard:a_int_hoseok"
         ],
-        "x": "“Jimin was perfect.”"
+        "x": "“He was always good to me.” Won’t discuss the students who were afraid of Jimin."
       },
       {
         "k": "Whereabouts, 10 Feb",
@@ -93,7 +93,7 @@
     "lines": [
       {
         "k": "Statement",
-        "x": "“Jimin drew the line.” Admits he thought about wanting Jimin gone.",
+        "x": "Saw a phone come up at Jimin’s table on 27 Jan. Can say who was there, not who typed the caption. Since Jimin died he eats lunch without looking around first, and feels horrible for noticing.",
         "req": [
           "heard:a_int_jk"
         ]
