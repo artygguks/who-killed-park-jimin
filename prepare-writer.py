@@ -47,8 +47,9 @@ release, count = re.subn(r'window\.NS_STORY_ROWS=\[.*?\];</script>', 'window.NS_
 assert count == 1
 release, count = re.subn(r'<script>/\* Pictures are packed.*?</script>', '<script>window.NS_EMBEDDED_MEDIA=@@PORTABLE_MEDIA@@;</script>', release, count=1, flags=re.S)
 assert count == 1
-external = '<script src="player-experience.js"></script>'
-assert release.count(external) == 1
+external_scripts = re.findall(r'<script src="player-experience\.js(?:\?v=[0-9a-f]+)?"></script>', release)
+assert len(external_scripts) == 1
+external = external_scripts[0]
 release = release.replace(external, '<script>' + (root / 'player-experience.js').read_text().replace('</script', '<\\/script') + '</script>')
 projection = (root / 'src/reader-release.js').read_text()
 portable = '<script id="private-reader-export">' + projection + '\nwindow.NS.author.readerTemplate=' + json.dumps(release, ensure_ascii=False).replace('<','\\u003c') + ';</script>'
