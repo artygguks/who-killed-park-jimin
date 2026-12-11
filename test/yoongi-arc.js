@@ -92,4 +92,8 @@ assert.ok(!Object.entries(fr).some(([k,v])=>/Kim Sehyun|김세현/.test(k+v)),'o
   assert.ok(!JSON.stringify(ST.convs.c_jimin_mingyu).includes('some kid'),'unexplained person in Mingyu’s exchange');
   assert.ok(ST.characters.counselor,'Ms Ahn must be an existing character');
 }
-console.log('Yoongi arc: optional motive, suspicion before alibi in both endings, card switch, French, Choi surname supplement colours, recording lies and Mingyu’s exchange passed.');
+// 9. Seokjin's calendars don't announce the murder date: the stale day off is Wednesday; only the rota exchange shows the swap.
+for(const id of ['ev_sjw_off','ev_sj_off']) assert.equal(ST.cal[id].start.slice(0,10),'2026-02-11',id+' must stay on the pre-swap day');
+assert.ok(!/tuesday/i.test(ST.cal.ev_desk_rota.notes||''),'the rota pickup must not name the day');
+assert.ok(ST.convs.c_sjw_chief.msgs.some(m=>m.id==='extra_rota'&&m.t.startsWith('2026-02-10')),'the swap must still be discoverable on the 10th');
+console.log('Yoongi arc: optional motive, suspicion before alibi in both endings, card switch, French, Choi surname supplement colours, recording lies Mingyu’s exchange and Seokjin’s calendar passed.');

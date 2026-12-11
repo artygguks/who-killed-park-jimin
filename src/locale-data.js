@@ -7516,3 +7516,8 @@ Object.assign(window.NS_LOCALES.fr, {
   "What did he mean when he told you to say you went in there on your own?": "Qu’est-ce qu’il voulait dire quand il vous a dit de dire que vous y étiez allé tout seul ?",
   "Yoongi says he knew Jimin “from parties” and that what people brought wasn’t his business. Find **what he supplied** and **their exchange on 7 February**.": "Yoongi dit qu’il connaissait Jimin « des soirées » et que ce que les gens apportaient n’était pas ses affaires. Trouve **ce qu’il fournissait** et **leur échange du 7 février**."
 });
+
+// Seokjin's stale calendar versus amended rota.
+Object.assign(window.NS_LOCALES.fr, {
+  "Pick up revised rota from duty office. Swap approved. Chief still has the old copy.": "Récupérer le planning modifié au bureau de permanence. Échange validé. Le chef a encore l’ancien exemplaire."
+});
