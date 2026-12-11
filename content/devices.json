@@ -204,6 +204,7 @@
       "notes",
       "calendar",
       "settings",
+      "glimpse",
       "safari",
       "voicememos"
     ],
@@ -218,6 +219,7 @@
         "notes",
         "calendar",
         "settings",
+        "glimpse",
         "safari",
         "voicememos"
       ]
@@ -238,7 +240,7 @@
       "yuna": "Yuna · studio B"
     },
     "restricted": {},
-    "backup": "Partial backup · Messages, Photos, Notes, Calendar, Safari history and Voice Memos",
+    "backup": "Partial backup · Messages, Photos, Notes, Calendar, Safari history, Instagram and Voice Memos",
     "lock": [
       {
         "app": "messages",

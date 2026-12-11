@@ -299,3 +299,8 @@ Object.assign(window.NS_LOCALES.fr, {
   "There is still an open question in this file.": "Il reste une question en suspens dans ce dossier.",
   "**#1184 · 2026-02-11** — is anyone else just… relieved. i’m not proud of it\n\n**#1185** — delete this before someone screenshots it\n\n**#1179 · 2026-01-27** — does anyone else get photographed eating alone or is it just the new kids\n\n**#0861 · 2025-02-17** — he asked for help. he asked the school to let him leave. they said wait. ask them why\n\n**#0862** — who is “he”\n\n**#0863** — you know who\n\n**#0602 · 2024-10-09** — the account posting photos of scholarship students needs to stop. we know who runs it": "**#1184 · 11 février 2026** — y a que moi qui ressens du soulagement ? ça me fait honte\n\n**#1185** — supprime avant que quelqu’un fasse une capture\n\n**#1179 · 27 janvier 2026** — ça vous arrive aussi qu’on vous prenne en photo quand vous mangez seuls ou c’est réservé aux nouveaux\n\n**#0861 · 17 février 2025** — il a demandé de l’aide. il a demandé au lycée de le laisser partir. on lui a dit d’attendre. demandez-leur pourquoi\n\n**#0862** — « il » qui ?\n\n**#0863** — tu sais très bien\n\n**#0602 · 9 octobre 2024** — le compte qui poste des photos des boursiers faut vraiment que ça s’arrête. on sait qui le tient"
 });
+
+/* Hoseok's backup now includes Instagram (Claude, isolated fix). */
+Object.assign(window.NS_LOCALES.fr, {
+  "Partial backup · Messages, Photos, Notes, Calendar, Safari history, Instagram and Voice Memos": "Sauvegarde partielle · Messages, Photos, Notes, Calendrier, Historique Safari, Instagram et Mémoires vocales"
+});
