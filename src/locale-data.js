@@ -7149,3 +7149,17 @@ Object.assign(window.NS_LOCALES.fr, {
   "A casual dance studio mirror shot with bags, sneakers and water bottles scattered around.": "Une photo prise dans le miroir du studio de danse, avec des sacs, des baskets et des bouteilles d’eau éparpillés.",
   "Two triangle kimbap and a banana milk on a convenience store counter.": "Deux kimbap triangulaires et un lait à la banane sur le comptoir d’une supérette."
 });
+
+/* Jaehyun's lifestyle Instagram posts. */
+Object.assign(window.NS_LOCALES.fr, {
+  "home eventually": "rentré chez moi, enfin",
+  "worst company best free food": "pire compagnie, meilleure bouffe gratuite",
+  "this and complaining got me through the week": "ça et râler, c’est ce qui m’a fait tenir la semaine",
+  "sol said this looked expensive so now i have to live up to it": "sol a dit que ça faisait cher donc maintenant faut que j’assure",
+  "rare instance of me being in front of the camera": "rare moment où je suis devant l’objectif",
+  "A slightly blurry candid phone photo of Seoul at night, streetlights from the passenger seat.": "Une photo de Séoul de nuit un peu floue, prise depuis le siège passager, avec les lampadaires.",
+  "A casual candid photo of Mingyu or Jaehyun and Mingyu hanging out, black hair and everyday clothes.": "Une photo prise sur le vif de Mingyu ou de Jaehyun et Mingyu ensemble, cheveux noirs et vêtements de tous les jours.",
+  "Iced coffee, a notebook and keys on a cafe table, casual phone photo.": "Un café glacé, un carnet et des clés sur une table de café, photo prise au téléphone.",
+  "A casual full-body outfit photo of Jaehyun with black hair in a hallway, elevator or outside.": "Une photo de la tenue de Jaehyun en pied, cheveux noirs, dans un couloir, un ascenseur ou dehors.",
+  "A casual mirror selfie of Jaehyun with black hair in a stylish everyday outfit.": "Un selfie de Jaehyun dans un miroir, cheveux noirs et tenue de tous les jours soignée."
+});
