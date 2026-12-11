@@ -18,6 +18,9 @@ const NS = {
   markEvidenceUsed(k, context) { (this.S.evidenceUsed[k] ||= {})[context] = true; },
   flag: key => flags.add(key), has: key => flags.has(key), itemInfo: key => ({ title: key })
 };
+// The supplement eligibility rule lives in core.js; load exactly that block so both sides share it.
+const core = fs.readFileSync(path.join(root, 'src/core.js'), 'utf8');
+new Function('NS', core.slice(core.indexOf('/* addendum-rule:start */'), core.indexOf('/* addendum-rule:end */')))(NS);
 const src = fs.readFileSync(path.join(root, 'src/interact.js'), 'utf8');
 new Function('window', 'document', 'setTimeout', src)({ NS }, { querySelector: () => null }, () => 0);
 const E = NS.apps.evidence;

@@ -546,6 +546,13 @@
     if(!used[k])used[k]={};
     used[k][context]=true;
   };
+  /* addendum-rule:start */
+  // One eligibility rule for interview supplements, shared by the Interview Room and the evidence colours.
+  NS.addendumAsked = function(iv,a){ var st=NS.S.iv&&NS.S.iv[iv.id]; return !!(st&&st.addenda&&st.addenda[a.id]); };
+  NS.addendumSourcesMet = function(a,extra){ return (a.sources||[]).every(g=>g.some(key=>key===extra||NS.S.savedOrder.indexOf(key)>=0)); };
+  NS.addendumReady = function(iv,a){ return !NS.addendumAsked(iv,a)&&(!a.req||NS.okReal(a.req))&&NS.addendumSourcesMet(a); };
+  NS.addendumOpen = function(iv,a){ var st=NS.S.iv&&NS.S.iv[iv.id]; return !!(st&&st.done&&!st.paused&&NS.has('iv:'+iv.id)&&!NS.addendumAsked(iv,a)&&(!a.req||NS.okReal(a.req))); };
+  /* addendum-rule:end */
   NS.evidenceStatus = function(k,requestId,interviewId) {
     var info=NS.itemInfo(k);
     if(!info||info.optional)return 'red';
@@ -563,12 +570,11 @@
         else future=true;
       });
     });
-    // Optional follow-up supplements (addenda) are a real use for an exhibit too.
+    // Optional follow-up supplements (addenda): green only when saving this exhibit opens one now.
     NS.list('interviews').forEach(iv=>{
-      var st=NS.S.iv[iv.id];
       (iv.addenda||[]).forEach(a=>{
-        if(st?.addenda?.[a.id]||!(a.sources||[]).some(g=>g.includes(k)))return;
-        if(!requestId&&(!interviewId||interviewId===iv.id)&&NS.has('iv:'+iv.id)&&(!a.req||NS.okReal(a.req)))active=true;
+        if(!(a.sources||[]).some(g=>g.includes(k))||NS.addendumAsked(iv,a))return;
+        if(!requestId&&(!interviewId||interviewId===iv.id)&&NS.addendumOpen(iv,a)&&NS.addendumSourcesMet(a,k))active=true;
         else future=true;
       });
     });

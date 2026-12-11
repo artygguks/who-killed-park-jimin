@@ -55,4 +55,29 @@ for(const [t,recs] of Object.entries(ST)) for(const [id,rec] of Object.entries(r
   assert.ok(!/surname change|take his mother’s surname|changer de nom/i.test(JSON.stringify(rec)),t+'/'+id+' reveals the planned surname change');
 }
 assert.ok(!Object.entries(fr).some(([k,v])=>/Kim Sehyun|김세현/.test(k+v)),'old surname remains in French');
-console.log('Yoongi arc: optional motive, suspicion before alibi in both endings, card switch, French and Choi surname passed.');
+// 7. Supplement colours (Astra's review of #113): orange → green → used, one rule with the Interview Room.
+{
+  const k='m:c_ty:y_t3', partner='m:c_hy:y_h3', iv=ST.interviews.iv_yoongi, a=iv.addenda.find(x=>x.id==='y_future');
+  assert.ok(a.sources[1].includes(k)&&a.sources[0].includes(partner));
+  for(const x of Object.values(ST.requests)) assert.ok(!NS.requestAccepts(x,k),'pick an exhibit used only by the supplement');
+  NS.S=NS.freshState();
+  const save=key=>{NS.S.savedOrder.push(key);NS.S.flags['saved:'+key]=1;};
+  for(const f of ['heard:a_int_yoongi','phase:2','in:hoseok']) NS.S.flags[f]=1;
+  save(k);
+  assert.equal(NS.evidenceStatus(k),'orange','before the follow-up');
+  NS.S.flags['iv:iv_yoongi']=1; NS.S.iv.iv_yoongi={s:2,done:true,addenda:{},broke:{}};
+  assert.equal(NS.evidenceStatus(k),'orange','partner source still missing');
+  assert.equal(NS.addendumReady(iv,a),false);
+  save(partner);
+  assert.equal(NS.evidenceStatus(k),'green','pair complete, session closed');
+  assert.equal(NS.addendumReady(iv,a),true);
+  NS.S.iv.iv_yoongi.done=false;
+  assert.equal(NS.evidenceStatus(k),'orange','reopened session: not usable until it closes');
+  NS.S.iv.iv_yoongi.done=true; NS.S.iv.iv_yoongi.addenda.y_future=true; NS.markEvidenceUsed(k,'iv:iv_yoongi:y_future');
+  assert.equal(NS.evidenceStatus(k),'used','after the supplement');
+  assert.equal(NS.addendumReady(iv,a),false);
+  // An exhibit that an open lead accepts keeps the lead's colour.
+  NS.S.flags['req:r_yoongi']=1;
+  assert.equal(NS.evidenceStatus('m:c_ty:y_t4'),'green');
+}
+console.log('Yoongi arc: optional motive, suspicion before alibi in both endings, card switch, French, Choi surname and supplement colours passed.');
