@@ -11,10 +11,10 @@
   const decoded=new WeakMap(), included=new WeakSet();
   let bundledCount=0;
   let cacheState='loading',cacheError=false,cacheEpoch=0,cacheWrite=Promise.resolve();
-  const maxClipBytes=12*1024*1024,maxBankBytes=32*1024*1024,maxClips=96;
+  const maxClipBytes=12*1024*1024,maxBankBytes=32*1024*1024,maxClips=384;
   const dbName='wkpj-private-reference-audio-v1';
-  const speakers=['taehyung','jungkook','hoseok','jimin','seokjin','yoongi','namjoon','other'];
-  const names={taehyung:'Taehyung',jungkook:'Jungkook',hoseok:'Hoseok',jimin:'Jimin',seokjin:'Seokjin',yoongi:'Yoongi',namjoon:'Namjoon',other:'Other voices'};
+  const speakers=['taehyung','jungkook','hoseok','jimin','seokjin','yoongi','namjoon','other','mayor','sehyun','kang','seoyoung','mira','yuna','jaehyun','mingyu'];
+  const names={taehyung:'Taehyung',jungkook:'Jungkook',hoseok:'Hoseok',jimin:'Jimin',seokjin:'Seokjin',yoongi:'Yoongi',namjoon:'Namjoon',other:'Other voices',mayor:'Mayor',sehyun:'Sehyun',kang:'Kang',seoyoung:'Seoyoung',mira:'Mira',yuna:'Yuna',jaehyun:'Jaehyun',mingyu:'Mingyu'};
   function identify(name){
     if(/natural korean conversation|^other\b/i.test(name))return 'other';
     if(/\bRM\b|namjoon/i.test(name))return 'namjoon';
@@ -239,6 +239,7 @@
       try{audio.play()?.catch(fail);}catch{fail();}
       return;
     }
+    if(bundled?.reviewed)return; // Never fall back to a different or unreviewed voice.
     if(!banks.size&&cacheState!=='loading')return;
     const ctx=audioContext();if(!ctx)return;
     const status=root.querySelector('.ref-disclosure');
