@@ -34,8 +34,8 @@
       '<label style="display:block;margin:8px 0">Voice <select class="ref-speaker">'+speakers.map(s=>'<option value="'+s+'"'+(s===selected?' selected':'')+'>'+esc(names[s])+'</option>').join('')+'</select></label>'+
       '<p class="ref-status" role="status" style="font-size:12px"></p>'+
       '<audio class="ref-audio" controls preload="none" style="width:100%" playsinline></audio>'+
-      '<div style="font-size:12px;margin-top:8px">Optional excerpt (seconds): <label>Start <input class="ref-start" type="number" min="0" step="0.1" value="0" style="width:65px"></label> <label>End <input class="ref-end" type="number" min="0" step="0.1" placeholder="end" style="width:65px"></label> <button type="button" class="ref-play">Play excerpt</button></div></details>';
-    return html+panel;
+      '<div style="font-size:12px;margin-top:8px">Optional excerpt (seconds; duration fitting limited to 0.85–1.15×): <label>Start <input class="ref-start" type="number" min="0" step="0.1" value="0" style="width:65px"></label> <label>End <input class="ref-end" type="number" min="0" step="0.1" placeholder="end" style="width:65px"></label> <button type="button" class="ref-play">Play excerpt</button></div></details>';
+    return html+panel.replace('class="wkpj-reference"','class="wkpj-reference" data-duration="'+Number(P.dur(a)||0)+'"');
   };
   function refresh(panel){
     const player=panel.querySelector('.ref-audio'),speaker=panel.querySelector('.ref-speaker').value,file=files.get(speaker);
@@ -68,6 +68,10 @@
     const end=Number(panel.querySelector('.ref-end').value)||Infinity;
     if(end<=start){panel.querySelector('.ref-status').textContent='End must be after start.';return;}
     audio.dataset.end=String(end);
+    // Fit a private excerpt to the recording length where possible; no false translation is shown.
+    const target=Number(panel.dataset.duration);
+    if(Number.isFinite(end)&&target>0)audio.playbackRate=Math.max(.85,Math.min(1.15,(end-start)/target));
+    else audio.playbackRate=1;
     try{audio.currentTime=start;audio.play()?.catch(()=>{});}catch{}
   });
   document.addEventListener('timeupdate',e=>{
