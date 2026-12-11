@@ -3,6 +3,7 @@
   'use strict';
   const NS=window.NS;
   const bundled=window.NS_BUNDLED_REFERENCE_PACK;
+  const continuous=window.NS_CONTINUOUS_REFERENCE_TRACKS||{};
   const mode=new URLSearchParams(location.search).get('referenceAudio');
   if(!NS?.player || mode==='0' || (!bundled && !window.NS_LOCAL_STUDIO && mode!=='1'))return;
   const P=NS.player, original=P.html, files=new Map(), banks=new Map(), urls=new Set();
@@ -33,7 +34,8 @@
     const total=[...banks.values()].flat().reduce((n,f)=>n+f.size,0);
     if(count>=maxClips||total+file.size>maxBankBytes)return false;
     bank.push(file);banks.set(speaker,bank);if(!files.has(speaker))files.set(speaker,file);
-    decode(file);return true;
+    // Native mixed tracks do not require decoding every clip on page load.
+    if(!Object.keys(continuous).length)decode(file);return true;
   }
   function dbOpen(){
     return new Promise((resolve,reject)=>{
@@ -104,7 +106,7 @@
     if(!a)return html;
     const selected=defaultSpeaker(a);
     // Always label the fiction and real-world reference speech separately.
-    html=html.replace('<div class="memo-body">','<div class="memo-body"><div class="ref-disclosure" role="note" style="font-size:12px;padding:8px;margin-bottom:8px;border:1px solid #8887;border-radius:8px">'+esc(NS.language()==='fr'?'Aperçu sonore fictif : extraits d’entretiens réels montés au rythme du jeu. Les voix ne disent pas le dialogue fictif et les sous-titres ne sont pas leur traduction.':'Fictional audio preview: edited real interview excerpts timed to the game. The voices do not speak the fictional dialogue. Subtitles are not their translation.')+'</div><p class="ref-bank-status" role="status" style="font-size:12px;padding:0 8px">'+esc(bankStatus())+'</p>');
+    html=html.replace('<div class="memo-body">','<div class="memo-body"><div class="ref-disclosure" role="note" style="font-size:12px;padding:8px;margin-bottom:8px;border:1px solid #8887;border-radius:8px">'+esc(NS.language()==='fr'?'Aperçu sonore fictif : extraits d’entretiens réels montés au rythme du jeu. Les voix ne disent pas le dialogue fictif et les sous-titres ne sont pas leur traduction.':'Fictional audio preview: edited real interview excerpts timed to the game. The voices do not speak the fictional dialogue. Subtitles are not their translation.')+'</div><p class="ref-bank-status" role="status" style="font-size:12px;padding:0 8px">'+esc(bankStatus())+'</p><button class="ref-enable" type="button" style="font-size:12px;margin:4px 8px">'+esc(NS.language()==='fr'?'Activer le son':'Turn sound on')+'</button>');
     const panel='<details class="wkpj-reference" style="margin:12px 0;padding:10px;border:1px solid #8885;border-radius:12px">'+
       '<summary>Reference audio settings / Réglages des références audio</summary>'+
       '<p style="font-size:12px">Edited interview excerpts for timing preview. Not fictional dialogue, evidence or a translation. Any extra files you import stay in this browser.</p>'+
@@ -155,6 +157,14 @@
   });
   document.addEventListener('toggle',e=>{if(e.target.matches?.('.wkpj-reference')&&e.target.open)refresh(e.target);},true);
   document.addEventListener('click',e=>{
+    const enable=e.target.closest?.('.ref-enable');
+    if(enable){
+      const settings=NS.S?.settings;if(settings){settings.mute=false;if(!settings.vol)settings.vol=.65;NS.save?.();}
+      const root=enable.closest('.player');
+      if(root&&P.cur?.root===root){P.referenceStart(root,NS.rec('audio',root.dataset.aid));P.referenceSync(root,NS.rec('audio',root.dataset.aid),root._pos||0,Number(settings?.playbackRate)||1);}
+      else if(root){P.bind(root);root._play?.();}
+      return;
+    }
     const timed=e.target.closest?.('.ref-timed'),stop=e.target.closest?.('.ref-stop');
     if(stop){stopAudition();return;}
     if(timed){startAudition(timed.closest('.wkpj-reference'));return;}
@@ -207,23 +217,57 @@
     }catch{}
   }
   P.referenceStop=function(){
+    if(reference?.native){reference.native.pause();reference.native.removeAttribute('src');}
     releaseReferenceNode();reference=null;
   };
   P.referenceStart=function(root,a){
     P.referenceStop();stopAudition();
     document.querySelectorAll('.ref-audio').forEach(x=>x.pause());
+    if(continuous[a.id]){
+      const audio=new Audio('data:audio/mpeg;base64,'+continuous[a.id]);
+      audio.preload='auto';audio.playsInline=true;audio.preservesPitch=true;
+      const settings=NS.S?.settings||{};
+      audio.muted=!!settings.mute;audio.volume=Number.isFinite(settings.vol)?Math.max(0,Math.min(1,settings.vol)):.65;
+      audio.playbackRate=[1,.85,.75].includes(Number(settings.playbackRate))?Number(settings.playbackRate):1;
+      const status=root.querySelector('.memo-status');
+      const r=reference={root,aid:a.id,native:audio,seek:true,last:null};
+      const fail=()=>{r.failed=true;if(reference===r&&status)status.textContent=NS.language()==='fr'?'Son bloqué. Appuyez sur Activer le son.':'Audio blocked. Tap Turn sound on.';};
+      audio.addEventListener('loadedmetadata',()=>{if(reference===r){audio.currentTime=Math.min(root._pos||0,Math.max(0,audio.duration-.02));r.seek=false;}},{once:true});
+      audio.addEventListener('error',fail);
+      if(status)status.textContent=audio.muted||audio.volume===0?(NS.language()==='fr'?'Son coupé.':'Sound muted.'):'';
+      // Call from the actual Play gesture. Native MP3 avoids suspended AudioContext and per-cue decoding.
+      try{audio.play()?.catch(fail);}catch{fail();}
+      return;
+    }
     if(!banks.size&&cacheState!=='loading')return;
     const ctx=audioContext();if(!ctx)return;
     const status=root.querySelector('.ref-disclosure');
     reference={root,aid:a.id,cue:-2,last:null,rate:null,node:null,gain:null};
     if(ctx.state!=='running')ctx.resume().catch(()=>{if(status)status.textContent='Reference audio could not start. Tap Pause and Play to retry. Captions are fictional dialogue, not translations.';});
   };
+  P.referenceClock=function(root,a){
+    const r=reference;
+    if(!r||r.root!==root||r.aid!==a.id||!r.native||r.failed)return null;
+    if(r.native.ended)return P.dur(a);
+    if(r.seek||r.native.readyState<2)return root._pos||0;
+    return r.native.currentTime;
+  };
   P.referenceSeek=function(){
-    if(reference){releaseReferenceNode();reference.cue=-2;reference.last=null;}
+    if(reference){if(reference.native)reference.seek=true;else{releaseReferenceNode();reference.cue=-2;}reference.last=null;}
   };
   P.referenceSync=function(root,a,sec,rate){
     const r=reference;
-    if(!r||r.root!==root||r.aid!==a.id||!context)return;
+    if(!r||r.root!==root||r.aid!==a.id)return;
+    if(r.native){
+      const audio=r.native,settings=NS.S?.settings||{};
+      audio.muted=!!settings.mute;audio.volume=Number.isFinite(settings.vol)?Math.max(0,Math.min(1,settings.vol)):.65;
+      if(audio.playbackRate!==rate)audio.playbackRate=rate;
+      if(audio.readyState>0&&Number.isFinite(audio.duration)&&(r.seek||Math.abs(audio.currentTime-sec)>.65)){
+        audio.currentTime=Math.max(0,Math.min(sec,audio.duration-.02));r.seek=false;
+      }
+      return;
+    }
+    if(!context)return;
     if(document.hidden||context.state!=='running'){releaseReferenceNode();r.cue=-2;return;}
     const lines=a.lines||[];
     let i=-1;while(i+1<lines.length&&lines[i+1].s<=sec+.01)i++;
@@ -271,7 +315,7 @@
     if(s.url)URL.revokeObjectURL(s.url);
     s.status.textContent='Reference timing audition stopped.';
   }
-  document.addEventListener('visibilitychange',()=>{if(document.hidden){stopAudition();releaseReferenceNode();if(reference)reference.cue=-2;}});
+  document.addEventListener('visibilitychange',()=>{if(document.hidden){stopAudition();if(reference?.native){P.stop();return;}releaseReferenceNode();if(reference)reference.cue=-2;}});
   function startAudition(panel){
     stopAudition();P.stop();document.querySelectorAll('.ref-audio').forEach(x=>x.pause());
     const a=NS.rec('audio',panel.dataset.aid);if(!a)return;

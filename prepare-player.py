@@ -40,7 +40,9 @@ assert count>=21, count
 exec(Path('progression.py').read_text())
 match=re.search(pattern,s)
 s=s[:match.start(1)]+json.dumps(rows,ensure_ascii=False,separators=(',',':'))+s[match.end(1):]
-replace("</body>",'<script src="player-experience.js"></script>\n</body>')
+import hashlib
+player_version = hashlib.sha256(Path("player-experience.js").read_bytes()).hexdigest()[:16]
+replace("</body>",'<script src="player-experience.js?v='+player_version+'"></script>\n</body>')
 out=Path("_site");out.mkdir(exist_ok=True)
 (out/"index.html").write_text(s)
 shutil.copyfile(".nojekyll",out/".nojekyll")

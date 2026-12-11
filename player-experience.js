@@ -67,7 +67,8 @@
         if(P.cur!==s)return;
         if(!root.isConnected){P.stop();return;}
         const delta=Math.min(.25,Math.max(0,(now-s.last)/1000));s.last=now;
-        const from=root._pos;paint(from+delta*rate(),true);if(!document.hidden){addCoverage(from,root._pos);}
+        const from=root._pos,nativeTime=P.referenceClock?.(root,a);
+        paint(nativeTime==null?from+delta*rate():Math.max(from,nativeTime),true);if(!document.hidden){addCoverage(from,root._pos);}
         if(root._pos>=duration){P.stop();NS.save();if(complete())NS.flag("heard:"+a.id);else ui.toast(text("Review the skipped sections to finish this recording.","Lisez les passages sautés pour terminer cet enregistrement."));return;}
         s.frame=requestAnimationFrame(tick);
       }
