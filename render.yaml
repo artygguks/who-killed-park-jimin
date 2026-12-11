@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: wkpj-private-writer
+    runtime: docker
+    plan: free
+    dockerfilePath: ./hosting/Writer.Dockerfile
+    dockerContext: .
+    healthCheckPath: /health
+    autoDeployTrigger: off
+    envVars:
+      - key: WRITER_PASSWORD
+        sync: false
