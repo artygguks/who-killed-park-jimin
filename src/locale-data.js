@@ -7366,5 +7366,6 @@ Object.assign(window.NS_LOCALES.fr, {
   "ms ahn's doing one-year check-ins with our whole year. had mine today": "mme ahn fait des entretiens « un an après » avec toute notre promo. j'ai eu le mien aujourd'hui",
   "nothing. but i nearly did. i can't keep doing this": "rien. mais j'ai failli. je peux plus continuer comme ça",
   "then if it ever comes out, you went in there on your own": "alors si ça sort un jour, t'y es allé tout seul",
-  "What did he mean when he told you to say you went in there on your own?": "Qu’est-ce qu’il voulait dire quand il vous a dit de dire que vous y étiez allé tout seul ?"
+  "What did he mean when he told you to say you went in there on your own?": "Qu’est-ce qu’il voulait dire quand il vous a dit de dire que vous y étiez allé tout seul ?",
+  "Pick up revised rota from duty office. Swap approved. Chief still has the old copy.": "Récupérer le planning modifié au bureau de permanence. Échange validé. Le chef a encore l’ancien exemplaire."
 });
