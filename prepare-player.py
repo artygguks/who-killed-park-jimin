@@ -1,4 +1,5 @@
 from pathlib import Path
+from reference_pack import reference_script
 import re, json, base64, shutil, subprocess
 source=Path("index.html")
 s=source.read_text()
@@ -81,10 +82,10 @@ release.write_text(s)
 # Keep typing visible until the scheduled delivery, then process promptly.
 replace("setInterval(function () { try { tick(); } catch (e) { console.error(e); } }, 450);","setInterval(function () { try { tick(); } catch (e) { console.error(e); } }, 100);")
 release.write_text(s)
-# Include the opt-in local reference audition code, never the source audio.
+# Include the edited reference pack separately from fictional story recordings.
 # The same inline script is carried into portable Reader exports.
 reference_audio = Path("writer-reference-audio.js").read_text(encoding="utf-8")
-replace("</body>", '<script id="private-reference-audio">' + reference_audio + '</script>\n</body>')
+replace("</body>", reference_script() + '<script id="private-reference-audio">' + reference_audio + '</script>\n</body>')
 release.write_text(s)
 # Check all modified inline JS plus the new player script.
 for i, m in enumerate(re.finditer(r'<script(?:\s[^>]*)?>(.*?)</script>',s,re.S)):
@@ -92,7 +93,7 @@ for i, m in enumerate(re.finditer(r'<script(?:\s[^>]*)?>(.*?)</script>',s,re.S))
     p=Path("/tmp")/("wkpj-inline-%d.js"%i)
     p.write_text(m.group(1));subprocess.run(["node","--check",str(p)],check=True,capture_output=True)
 subprocess.run(["node","--check",str(out/"player-experience.js")],check=True)
-print(f"Prepared {count} silent timed recording records; all inline scripts passed syntax checks.")
+print(f"Prepared {count} timed recording records with separate reference audio; all inline scripts passed syntax checks.")
 
 subprocess.run(['node','validate-progression.cjs'],check=True)
 
