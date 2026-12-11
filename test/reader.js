@@ -143,3 +143,11 @@ console.log('Reader checks passed in English and French, including both endings 
   }
   assert.deepEqual(JSON.parse(project('photos',story.photos.p_real_taehyung)),story.photos.p_real_taehyung);
 }
+
+// Claude #102: pinned titles and translated previews must remain separately translatable.
+{
+  const apps = fs.readFileSync(path.join(root,'src/apps.js'),'utf8');
+  assert.ok(apps.includes("<span aria-hidden=\"true\">📌</span> "));
+  assert.ok(apps.includes("NS.tr(n.body || '')"));
+  assert.ok(NS.guideCopy.some(pair=>pair[1].includes('Copies des téléphones')));
+}
