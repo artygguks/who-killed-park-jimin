@@ -2,6 +2,10 @@
 # Build the game from source and run every check. Used by CI before any deploy.
 set -euo pipefail
 cd "$(dirname "$0")/.."
+if [[ "${GITHUB_ACTIONS:-}" == "true" ]] && ! command -v ffmpeg >/dev/null 2>&1; then
+  sudo apt-get update
+  sudo apt-get install -y --no-install-recommends ffmpeg
+fi
 node build.js --studio
 node test/references.js
 node test/solve.js
