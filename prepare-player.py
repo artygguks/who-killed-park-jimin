@@ -81,6 +81,11 @@ release.write_text(s)
 # Keep typing visible until the scheduled delivery, then process promptly.
 replace("setInterval(function () { try { tick(); } catch (e) { console.error(e); } }, 450);","setInterval(function () { try { tick(); } catch (e) { console.error(e); } }, 100);")
 release.write_text(s)
+# Include the opt-in local reference audition code, never the source audio.
+# The same inline script is carried into portable Reader exports.
+reference_audio = Path("writer-reference-audio.js").read_text(encoding="utf-8")
+replace("</body>", '<script id="private-reference-audio">' + reference_audio + '</script>\n</body>')
+release.write_text(s)
 # Check all modified inline JS plus the new player script.
 for i, m in enumerate(re.finditer(r'<script(?:\s[^>]*)?>(.*?)</script>',s,re.S)):
     if not m.group(1).strip():continue
