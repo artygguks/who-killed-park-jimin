@@ -7136,3 +7136,16 @@ Object.assign(window.NS_LOCALES.fr, {
   "STUDIO B  apparently Jung Hoseok has a whole ranking of who deserves to be in the front row. funny how it's always his friends.": "STUDIO B  il paraît que Jung Hoseok classe les danseurs selon qui mérite le premier rang. drôle comme c'est toujours ses potes.",
   "your parents paid for the education. the humiliation is free 💋\nanonymous tips in dms. if the shoe fits…": "vos parents paient les études. l'humiliation est gratuite 💋\npotins anonymes en dm. si tu te reconnais…"
 });
+
+/* Hoseok's public Instagram additions. */
+Object.assign(window.NS_LOCALES.fr, {
+  "bro took 200 pictures and somehow this is the only one i look decent in": "il a pris 200 photos et bizarrement c'est la seule où j'ai une tête potable",
+  "needed that": "j'en avais besoin",
+  "basically paying rent here atp": "à ce stade je vais finir par payer un loyer ici",
+  "feeding the academic weapon": "faut bien nourrir le génie de la classe",
+  "weekends w my favourites": "les week-ends avec mes préférés",
+  "Jimin and Hoseok on Hyeopjae beach at sunset, a casual holiday snapshot.": "Jimin et Hoseok sur la plage de Hyeopjae au coucher du soleil, une photo de vacances prise sur le vif.",
+  "The Han River in autumn at dusk, trees turning along the bank.": "Le fleuve Han au crépuscule en automne, avec les arbres qui changent de couleur le long de la rive.",
+  "A casual dance studio mirror shot with bags, sneakers and water bottles scattered around.": "Une photo prise dans le miroir du studio de danse, avec des sacs, des baskets et des bouteilles d’eau éparpillés.",
+  "Two triangle kimbap and a banana milk on a convenience store counter.": "Deux kimbap triangulaires et un lait à la banane sur le comptoir d’une supérette."
+});
