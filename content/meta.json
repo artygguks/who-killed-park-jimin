@@ -124,7 +124,10 @@
       "our president carrying the entire school as usual": "notre président porte encore toute l'école comme d'habitude",
       "you weren't even there": "t'étais même pas là",
       "and yet we know 🤍": "et pourtant on sait 🤍",
-      "here we go again": "c'est reparti"
+      "here we go again": "c'est reparti",
+      "A convenience-store lunch tray with rice, egg and side dishes.": "Un plateau-repas de supérette avec du riz, des œufs et des accompagnements.",
+      "Breadboard, jumper wires, circuit components and laptops on a crowded worktable.": "Une plaque d'essai, des câbles, des composants électroniques et des ordinateurs sur un établi encombré.",
+      "Opened homemade lunch containers spread across a table.": "Des boîtes de repas faits maison ouvertes sur une table."
     },
     "threads": [
       {
@@ -511,6 +514,30 @@
         "license": "CC BY-SA 4.0",
         "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "source": "https://commons.wikimedia.org/wiki/File:Coffee_while_working.jpg"
+      },
+      {
+        "asset": "p_jk_candidate_food",
+        "title": "Convenience store dosirak.jpg",
+        "artist": "JunHyun Cho",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Convenience_store_dosirak.jpg"
+      },
+      {
+        "asset": "p_s_candidate_circuit",
+        "title": "Prototype circuit.jpg",
+        "artist": "Watty62",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Prototype_circuit.jpg"
+      },
+      {
+        "asset": "p_sehyun_shared_dosirak",
+        "title": "Homemade Dosirak.jpg",
+        "artist": "Christophe95",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source": "https://commons.wikimedia.org/wiki/File:Homemade_Dosirak.jpg"
       }
     ]
   }
