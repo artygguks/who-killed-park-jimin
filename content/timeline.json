@@ -33,7 +33,7 @@
       "saved:calls:k_s_0212|seen:calls:k_s_0212|view:k_s_0212|saved:calls:k_sj_0212|seen:calls:k_sj_0212|view:k_sj_0212",
       "saved:m:c_s_hyung:3days|seen:m:c_s_hyung:3days"
     ],
-    "x": "Sehyun calls his older brother. Fourteen minutes. “3 more days.”",
+    "x": "Sehyun calls his older brother for fourteen minutes. Later, he asks: “3 days right?”",
     "id": "tl_call"
   },
   "tl_s1": {
@@ -51,7 +51,7 @@
     "req": [
       "view:d_cctv_2025"
     ],
-    "x": "Three students follow him in: probably Mingyu, Jaehyun and Jimin.",
+    "x": "Three figures enter five minutes later. Probable identification: Mingyu, Jaehyun and Jimin.",
     "id": "tl_s2"
   },
   "tl_s3": {
@@ -169,7 +169,7 @@
     "req": [
       "view:d_guard2"
     ],
-    "x": "Night guard sees a detective badge with a student heading upstairs.",
+    "x": "The night guard recalls a man showing a police badge, accompanied by a student.",
     "id": "tl_badge"
   },
   "tl_draft": {
@@ -187,7 +187,7 @@
     "req": [
       "saved:m:c_jh:here|seen:m:c_jh:here"
     ],
-    "x": "Hoseok at the library: “im here where r u”. Jimin is gone.",
+    "x": "Hoseok texts from the library: “im here where r u”. He says he couldn't find Jimin.",
     "id": "tl_hos"
   },
   "tl_car_out": {
@@ -269,6 +269,6 @@
     "req": [
       "ev:e_y_alibi"
     ],
-    "x": "Yoongi is seated at table three at the Min Corporation dinner in Gangnam until 00:38."
+    "x": "Dinner records place Yoongi at table three in Gangnam. His car is brought round at 00:38."
   }
 }
