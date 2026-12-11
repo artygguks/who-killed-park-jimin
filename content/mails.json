@@ -9,7 +9,7 @@
     "subj": "Urgent: classes suspended Wednesday 11 February",
     "t": "2026-02-11T07:30",
     "unread": true,
-    "body": "Dear students,\n\nFollowing an incident on campus early this morning, all classes are suspended today, Wednesday 11 February.\n\nPlease remain in your residence halls. Counsellors are available in Hall A from 9:00. Do not speak to members of the press.\n\nWe will share more information as soon as we are able.\n\nOffice of the Principal\nHanseong Academy",
+    "body": "Dear students,\n\nAll classes are suspended today, Wednesday 11 February, following an incident on campus this morning.\n\nPlease remain in your residence halls until further notice. Counsellors will be available in Hall A from 9:00. Students are asked not to speak to the press.\n\nWe will provide a further update when possible.\n\nOffice of the Principal\nHanseong Academy",
     "id": "ml_j_suspend"
   },
   "ml_j_cam": {
@@ -42,7 +42,7 @@
     "fromName": "Office of the Mayor · Communications",
     "subj": "Herald profile: talking points for Friday",
     "t": "2026-02-02T17:30",
-    "body": "Jimin,\n\nTalking points for Friday’s profile, approved by the Mayor:\n\n- Leadership through service\n- Hanseong’s tradition of excellence and inclusion\n- The scholarship programme (“the best of Hanseong is open to all”)\n- Family: say your father taught you that public life is a duty\n\nAvoid: universities, parties, anything about last year.\n\nComms team",
+    "body": "Jimin,\n\nApproved talking points for Friday's profile:\n\n- Service and student leadership\n- Academic excellence and inclusion at Hanseong\n- Scholarship programme: “the best of Hanseong is open to all”\n- Family: public service as a duty, something your father has always taught you\n\nPlease steer clear of university applications, parties and last year's events. The Mayor has signed off on the above.\n\nComms",
     "id": "ml_j_herald"
   },
   "ml_j_council": {
@@ -54,7 +54,7 @@
     "fromChar": "seoyoung",
     "subj": "Council agenda: Thursday 12th",
     "t": "2026-02-09T21:40",
-    "body": "Hi Jimin,\n\nAgenda for Thursday:\n1. Winter gala budget\n2. Peer support programme review (it’s been a year)\n3. Dining hall seating complaints, again\n\nOn 3: a few of the scholarship students wrote in. I think we should actually talk about it this time.\n\nSeoyoung",
+    "body": "Hi Jimin,\n\nFor Thursday:\n1. Winter gala budget\n2. Peer support programme review (one year)\n3. Dining hall seating complaints\n\nCan we leave enough time for point 3 please? We've had more emails from scholarship students and I don't want us to postpone it again.\n\nThanks,\nSeoyoung",
     "id": "ml_j_council"
   },
   "ml_j_wellness": {
@@ -66,7 +66,7 @@
     "fromChar": "kang",
     "subj": "Introducing our Peer Support Programme",
     "t": "2025-03-10T08:00",
-    "body": "Dear Hanseong community,\n\nFollowing the recent loss of a member of our community, I am proud to introduce our new Peer Support Programme and expanded counselling hours.\n\nAcademic pressure affects all students, regardless of background. We will continue to set the standard for student wellbeing.\n\nPrincipal Kang Minho",
+    "body": "Dear students, parents and staff,\n\nFollowing the recent loss of a student, the Academy is introducing a Peer Support Programme and extending counselling hours.\n\nAcademic pressure is a concern for students from all backgrounds. Hanseong remains committed to providing a supportive learning environment.\n\nPrincipal Kang Minho",
     "id": "ml_j_wellness"
   },
   "ml_j_lego": {
@@ -100,7 +100,7 @@
     "box": "sent",
     "subj": "Can I make an appointment?",
     "t": "2024-12-03T23:40",
-    "body": "Hello,\n\nCould I make an appointment this week? It’s about some things happening with other students. I don’t want anyone to get in trouble. I just don’t know what to do.\n\nThank you,\nChoi Sehyun",
+    "body": "Hello,\n\nWould it be possible to see someone this week? I've been having some problems with other students. I'd rather it didn't get reported to anyone if possible. I just wanted to speak to someone about it.\n\nThank you,\nChoi Sehyun",
     "id": "ml_s_counsel1"
   },
   "ml_s_counsel_auto": {
@@ -123,7 +123,7 @@
     "box": "sent",
     "subj": "Re: Can I make an appointment?",
     "t": "2025-01-13T22:10",
-    "body": "Hello again. Is there any time now that the break is over?\n\nChoi Sehyun",
+    "body": "Hello,\n\nI'm following up on my previous email. Are there any appointments available now that the winter break is over?\n\nThank you,\nChoi Sehyun",
     "id": "ml_s_counsel2"
   },
   "ml_s_transfer": {
@@ -184,7 +184,7 @@
     "fromChar": "chief",
     "subj": "Hanseong — mayor’s office",
     "t": "2026-02-11T08:38",
-    "body": "Seokjin,\n\nThe Mayor’s office wants a holding statement by noon. Confirm a death, confirm an investigation, nothing else.\n\nYou’re lead. Namjoon assists. Do this one by the book.\n\nOh",
+    "body": "Seokjin,\n\nThe Mayor's office is requesting a holding statement by noon. Confirm the death and that an investigation is underway. No further details at this stage.\n\nYou are lead investigator, with Namjoon assisting. Follow standard procedure.\n\nOh",
     "id": "ml_sjw_chief"
   },
   "ml_sjw_lab": {
@@ -199,7 +199,7 @@
     "att": [
       "d:d_autopsy"
     ],
-    "body": "Preliminary summary attached. Full report to follow in 10–14 days.",
+    "body": "Preliminary findings attached. The full report is expected within 10–14 days.\n\nPlease contact the laboratory if you require clarification.",
     "id": "ml_sjw_lab"
   },
   "ml_sjw_kang": {
@@ -211,7 +211,7 @@
     "fromChar": "kang",
     "subj": "Records for Park Jimin",
     "t": "2026-02-11T13:15",
-    "body": "Detective Kim,\n\nStudent Services will send the requested records under separate cover. The register shows no disciplinary entries for Park Jimin and no counselling appointments in his name.\n\nWe trust these will be handled with the discretion the family has asked for.\n\nKang Minho",
+    "body": "Detective Kim,\n\nThe requested records will be forwarded separately by Student Services. Our register contains no disciplinary entries for Park Jimin, nor any record of a counselling appointment in his name.\n\nWe appreciate your discretion in view of the family's request for privacy.\n\nKang Minho",
     "id": "ml_sjw_kang"
   },
   "ml_sjw_hr": {
@@ -237,7 +237,7 @@
     "att": [
       "d:d_file2025"
     ],
-    "body": "Attached. Read it and tell me I’m wrong.\n\nNo student interviews. No social media. Nobody looked at his phone. Closed in three days.\n\nN.",
+    "body": "Attached the 2025 file. Can you look through it when you get a chance?\n\nNo student interviews, no social media records, no examination of the phone. Case closed in three days.\n\nAm I missing something?\nN.",
     "id": "ml_sjw_nj"
   },
   "ml_sjw_press": {
@@ -306,7 +306,7 @@
       "d:d_nj_official",
       "d:d_nj_conf"
     ],
-    "body": "Both drafts.\n\nOne of them goes to the Chief at nine tomorrow.",
+    "body": "Both versions attached.\n\nI need one ready to send to the Chief tomorrow at nine.",
     "id": "ml_sjw_reports"
   },
   "ml_sjw_closed": {
@@ -319,7 +319,7 @@
     "subj": "Re: Final report — 2026-HS-0211",
     "t": "2026-03-14T09:02",
     "req": "ending:canon",
-    "body": "Received. Clean work, both of you.\n\nThe Mayor’s office has been informed. The case is closed as of today.\n\nTake a few days.\n\nOh",
+    "body": "Received. Good work.\n\nThe Mayor's office has been informed. The case is closed effective today.\n\nTake a few days off.\n\nOh",
     "id": "ml_sjw_closed"
   },
   "ml_nj_leave": {
@@ -342,7 +342,7 @@
     "fromChar": "chief",
     "subj": "2026-HS-0211 · deadline",
     "t": "2026-03-02T08:10",
-    "body": "Namjoon,\n\nThe Mayor’s office calls me twice a day. I need the final report on my desk by **Friday 13 March**.\n\nKeep it tight. The family has been through enough.\n\nOh",
+    "body": "Namjoon,\n\nThe Mayor's office has been calling twice a day. I need the final report by Friday 13 March.\n\nKeep the report to the relevant findings. The family has been through enough.\n\nOh",
     "id": "ml_nj_chief1"
   },
   "ml_nj_records": {
@@ -367,7 +367,7 @@
     "subj": "Re: Final report — 2026-HS-0211",
     "t": "2026-03-14T09:02",
     "req": "ending:canon",
-    "body": "Received. Clean work, both of you.\n\nThe Mayor’s office has been informed. The case is closed as of today.\n\nTake a few days.\n\nOh",
+    "body": "Received. Good work.\n\nThe Mayor's office has been informed. The case is closed effective today.\n\nTake a few days off.\n\nOh",
     "id": "ml_nj_chief2"
   },
   "ml_daily_j_library": {
