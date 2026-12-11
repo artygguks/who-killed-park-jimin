@@ -379,7 +379,7 @@
     "to": "jimin.park@hanseong.ac.kr",
     "toName": "Park Jimin",
     "subj": "Library reminder: renewal available",
-    "body": "Dear Park Jimin,\n\nYou have one item approaching its return date. If nobody has reserved it, you may renew it through the student portal.\n\nThank you,\nLibrary Services"
+    "body": "Hello Jimin,\n\nOne of your library loans is due soon. To renew it, sign in to the student portal and select My Loans. You can renew an item provided it has not been reserved by another reader.\n\nHanseong Library"
   },
   "ml_daily_j_portal": {
     "id": "ml_daily_j_portal",
@@ -390,7 +390,7 @@
     "to": "jimin.park@hanseong.ac.kr",
     "toName": "Park Jimin",
     "subj": "Student portal maintenance",
-    "body": "Dear students,\n\nWe have scheduled routine maintenance of the student portal. Please download any materials you need before the next maintenance window. Your existing account credentials will remain unchanged.\n\nIT Services"
+    "body": "Dear students,\n\nThe student portal will be unavailable during scheduled maintenance. Please download any files you need in advance. You will be able to sign in with your usual account once service resumes.\n\nIT Services"
   },
   "ml_daily_j_tailor": {
     "id": "ml_daily_j_tailor",
@@ -401,7 +401,7 @@
     "to": "jimin.park@hanseong.ac.kr",
     "toName": "Park Jimin",
     "subj": "Your alterations receipt",
-    "body": "Thank you for visiting our atelier. Your receipt is available in your customer account. Please keep this email for your records.\n\nWe hope to see you again."
+    "body": "Thank you for your visit. Your receipt is now available in your online customer account.\n\nWe look forward to welcoming you back."
   },
   "ml_daily_j_lunch": {
     "id": "ml_daily_j_lunch",
@@ -412,7 +412,7 @@
     "to": "jimin.park@hanseong.ac.kr",
     "toName": "Park Jimin",
     "subj": "February dining menu",
-    "body": "Dear students,\n\nThe February dining menu is now available on the student portal. Please contact Dining Services about any dietary requirements.\n\nDining Services"
+    "body": "Dear students,\n\nThe February menu is available on the student portal. If you have any dietary requirements, please get in touch with Dining Services.\n\nDining Services"
   },
   "ml_daily_s_library": {
     "id": "ml_daily_s_library",
@@ -456,7 +456,7 @@
     "to": "kim.seokjin@metro-police.example",
     "toName": "Kim Seokjin",
     "subj": "Annual information security refresher",
-    "body": "Colleagues,\n\nThe annual information security refresher is available on the internal learning portal. Staff who have already completed it do not need to register again.\n\nTraining Office"
+    "body": "All staff,\n\nThe annual information security refresher is now open on the learning portal. Staff who have completed this year's module are not required to enrol again.\n\nTraining Office"
   },
   "ml_daily_sjw_printer": {
     "id": "ml_daily_sjw_printer",
@@ -467,7 +467,7 @@
     "to": "kim.seokjin@metro-police.example",
     "toName": "Kim Seokjin",
     "subj": "Printer service completed",
-    "body": "The shared office printer has been serviced. If print jobs continue to stall, remove them from the queue and submit a support ticket.\n\nIT Helpdesk"
+    "body": "Hello,\n\nMaintenance on the shared office printer is complete. If a job gets stuck, please cancel it from the print queue before raising a ticket with IT.\n\nIT Helpdesk"
   },
   "ml_daily_sjw_canteen": {
     "id": "ml_daily_sjw_canteen",
@@ -478,7 +478,7 @@
     "to": "kim.seokjin@metro-police.example",
     "toName": "Kim Seokjin",
     "subj": "Staff cafeteria notice",
-    "body": "The staff cafeteria has updated its payment terminals. Existing staff cards remain valid. Contact Administration if your card does not scan.\n\nThank you."
+    "body": "Dear colleagues,\n\nNew payment terminals have been installed in the staff cafeteria. Your existing staff card will continue to work. Please contact Administration if you experience any problems scanning your card.\n\nThank you."
   },
   "ml_daily_sj_building": {
     "id": "ml_daily_sj_building",
@@ -489,7 +489,7 @@
     "to": "seokjin.kim.private@mailbox.example",
     "toName": "Kim Seokjin",
     "subj": "Reminder: common areas",
-    "body": "Dear residents,\n\nPlease keep the shared corridors clear of delivery boxes and umbrellas. Items should be stored inside your apartment.\n\nBuilding Management"
+    "body": "Dear residents,\n\nA reminder that delivery boxes and umbrellas must not be left in the common corridors. Please store these items inside your apartment.\n\nThank you for your cooperation.\nBuilding Management"
   },
   "ml_daily_sj_bill": {
     "id": "ml_daily_sj_bill",
@@ -500,7 +500,7 @@
     "to": "seokjin.kim.private@mailbox.example",
     "toName": "Kim Seokjin",
     "subj": "Your monthly statement is ready",
-    "body": "Your latest monthly statement is available in your account. No action is required if automatic payment is enabled.\n\nThis is an automated message."
+    "body": "Your monthly statement is ready. Sign in to your account to view it.\n\nIf you pay by automatic debit, you do not need to do anything.\n\nPlease do not reply to this automated email."
   },
   "ml_daily_nj_training": {
     "id": "ml_daily_nj_training",
@@ -511,7 +511,7 @@
     "to": "kim.namjoon@metro-police.example",
     "toName": "Kim Namjoon",
     "subj": "Training materials: report writing",
-    "body": "The updated report-writing reference materials have been added to the internal learning portal. Previous versions remain available in the archive.\n\nTraining Office"
+    "body": "Colleagues,\n\nThe revised report-writing guidance has been uploaded to the internal learning portal. Earlier editions can still be accessed under Archive.\n\nTraining Office"
   },
   "ml_daily_nj_newsletter": {
     "id": "ml_daily_nj_newsletter",
@@ -522,7 +522,7 @@
     "to": "kim.namjoon@metro-police.example",
     "toName": "Kim Namjoon",
     "subj": "July reading list",
-    "body": "Our July reading selection is available in store: architecture, essays, translated fiction and new paperbacks.\n\nHappy reading,\nSeoul Books"
+    "body": "New in store this July: books on architecture, essays, fiction in translation and our latest paperbacks.\n\nSee you in the bookshop!\nSeoul Books"
   },
   "ml_daily_nj_admin": {
     "id": "ml_daily_nj_admin",
@@ -533,6 +533,6 @@
     "to": "kim.namjoon@metro-police.example",
     "toName": "Kim Namjoon",
     "subj": "Annual health screening",
-    "body": "Annual health screenings for staff run from 1 to 30 September. Please book a slot through the personnel portal.\n\nPersonnel Office"
+    "body": "Dear colleagues,\n\nThe annual staff health screenings will take place from 1 to 30 September. Please select an appointment through the personnel portal.\n\nPersonnel Office"
   }
 }
