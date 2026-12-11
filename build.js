@@ -44,6 +44,9 @@ for (const name of media) assets[name] = fs.readFileSync(path.join(root,name)).t
 // Local builds without network access can still render the original URLs online.
 // CI refuses to publish a release with a failed image download.
 const approvedPhotoUrls = new Set([
+  "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Convenience_store_dosirak.jpg/960px-Convenience_store_dosirak.jpg",
+  "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Prototype_circuit.jpg/960px-Prototype_circuit.jpg",
+  "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Homemade_Dosirak.jpg/330px-Homemade_Dosirak.jpg",
   "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Hyeopjae.jpg/330px-Hyeopjae.jpg",
   "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Jeju_Island_sunset1.jpg/500px-Jeju_Island_sunset1.jpg",
   "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Seoul_city_skyline_at_night_from_Namsan_Mountain_(49174548523).jpg/330px-Seoul_city_skyline_at_night_from_Namsan_Mountain_(49174548523).jpg",
