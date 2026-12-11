@@ -2770,8 +2770,8 @@
     "id": "p_jk_candidate_food",
     "device": "world",
     "t": "2025-11-06T18:35",
-    "src": "https://i.pinimg.com/originals/b4/aa/e4/b4aae4854a40b46881f3364de03f13b6.jpg",
-    "alt": "Cup noodles, sliced gimbap and packaged snacks on a convenience-store table."
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Convenience_store_dosirak.jpg/960px-Convenience_store_dosirak.jpg",
+    "alt": "A convenience-store lunch tray with rice, egg and side dishes."
   },
   "p_mg_candidate_court": {
     "id": "p_mg_candidate_court",
@@ -2784,8 +2784,8 @@
     "id": "p_s_candidate_circuit",
     "device": "world",
     "t": "2023-11-25T14:00",
-    "src": "https://assets.biola.edu/4396738754672012438/article/fcd97d04a729d9a799dd3eed13598797/large_Robotics-fotor-20230713155826_%281%29.jpg",
-    "alt": "Hands connecting jumper wires to a breadboard; no faces visible."
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Prototype_circuit.jpg/960px-Prototype_circuit.jpg",
+    "alt": "Breadboard, jumper wires, circuit components and laptops on a crowded worktable."
   },
   "p_feed_jk_self": {
     "id": "p_feed_jk_self",
@@ -2929,5 +2929,12 @@
       "h": 300
     },
     "alt": "COUNCIL WATCH  another meeting where everyone took credit for the work except the people who actually stayed late"
+  },
+  "p_sehyun_shared_dosirak": {
+    "id": "p_sehyun_shared_dosirak",
+    "device": "world",
+    "t": "2024-10-12T12:01",
+    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Homemade_Dosirak.jpg/330px-Homemade_Dosirak.jpg",
+    "alt": "Opened homemade lunch containers spread across a table."
   }
 }
