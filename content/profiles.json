@@ -118,7 +118,7 @@
       "pf_unfiltered"
     ],
     "id": "pf_seoyoung",
-    "avatar": "none",
+    "avatar": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%20120%22%3E%3Crect%20width%3D%22120%22%20height%3D%22120%22%20fill%3D%22%238d697a%22%2F%3E%3Ctext%20x%3D%2260%22%20y%3D%2265%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-weight%3D%22700%22%20font-size%3D%2239%22%20fill%3D%22%23ffffff%22%3ESY%3C%2Ftext%3E%3C%2Fsvg%3E",
     "followingCount": 301
   },
   "pf_unfiltered": {
@@ -129,7 +129,7 @@
     "followers": 3901,
     "following": [],
     "id": "pf_unfiltered",
-    "avatar": "none"
+    "avatar": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%20120%22%3E%3Crect%20width%3D%22120%22%20height%3D%22120%22%20fill%3D%22%2318181b%22%2F%3E%3Ctext%20x%3D%2260%22%20y%3D%2265%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-weight%3D%22700%22%20font-size%3D%2239%22%20fill%3D%22%23f1b3c9%22%3EHU%3C%2Ftext%3E%3C%2Fsvg%3E"
   },
   "pf_courier_g": {
     "app": "glimpse",
@@ -166,8 +166,9 @@
     ],
     "followingCount": 14,
     "id": "pf_jimin_ch",
-    "avatar": "none",
-    "joined": "2024-09-01T00:00"
+    "avatar": "media/avatar-jimin.webp",
+    "joined": "2024-09-01T00:00",
+    "banner": "media/writer-96c4c8aa6b66559b.jpg"
   },
   "pf_yoongi_ch": {
     "app": "chirp",
@@ -178,7 +179,7 @@
     "followers": 840,
     "following": [],
     "id": "pf_yoongi_ch",
-    "avatar": "none",
+    "avatar": "media/avatar-yoongi.webp",
     "joined": "2023-11-01T00:00"
   },
   "pf_courier_ch": {
@@ -256,7 +257,7 @@
       "pf_i_minho"
     ],
     "id": "pf_sehyun",
-    "avatar": "none",
+    "avatar": "media/books.webp",
     "followingCount": 112
   },
   "pf_dahye": {
@@ -308,9 +309,10 @@
     "bio": "hanseong ’27 · 2nd violin · here for the memes",
     "followers": 235,
     "following": [],
-    "avatar": "none",
+    "avatar": "media/violin.webp",
     "char": "nari",
-    "id": "pf_x_nari"
+    "id": "pf_x_nari",
+    "banner": "media/violin.webp"
   },
   "pf_i_yuna": {
     "app": "glimpse",
@@ -340,7 +342,7 @@
     "bio": "dance club. 5, 6, 7, 8",
     "followers": 471,
     "following": [],
-    "avatar": "none",
+    "avatar": "media/milk.webp",
     "char": "yuna",
     "id": "pf_x_yuna"
   },
@@ -362,7 +364,7 @@
       "pf_i_council",
       "pf_unfiltered"
     ],
-    "avatar": "none",
+    "avatar": "media/film.webp",
     "char": "sol",
     "id": "pf_i_sol",
     "followingCount": 201
@@ -374,9 +376,10 @@
     "bio": "yearbook photos 📸 ask before you post someone’s face pls",
     "followers": 188,
     "following": [],
-    "avatar": "none",
+    "avatar": "media/film.webp",
     "char": "sol",
-    "id": "pf_x_sol"
+    "id": "pf_x_sol",
+    "banner": "media/film.webp"
   },
   "pf_i_eunji": {
     "app": "glimpse",
@@ -402,7 +405,7 @@
     "bio": "Mom of 3. Hanseong parent. Mostly here to complain about the school bus.",
     "followers": 135,
     "following": [],
-    "avatar": "none",
+    "avatar": "media/flowers.webp",
     "char": "eunji",
     "id": "pf_x_eunji"
   },
@@ -469,7 +472,7 @@
       "pf_seoyoung",
       "pf_i_eunji"
     ],
-    "avatar": "none",
+    "avatar": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%20120%22%3E%3Crect%20width%3D%22120%22%20height%3D%22120%22%20fill%3D%22%2313284b%22%2F%3E%3Ctext%20x%3D%2260%22%20y%3D%2265%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-weight%3D%22700%22%20font-size%3D%2239%22%20fill%3D%22%23e9d39a%22%3EHSC%3C%2Ftext%3E%3C%2Fsvg%3E",
     "id": "pf_i_council",
     "followingCount": 67
   },
@@ -480,7 +483,7 @@
     "bio": "Hanseong Academy Student Council 🗳️ Room B14 · open at lunch",
     "followers": 854,
     "following": [],
-    "avatar": "none",
+    "avatar": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%20120%22%3E%3Crect%20width%3D%22120%22%20height%3D%22120%22%20fill%3D%22%2313284b%22%2F%3E%3Ctext%20x%3D%2260%22%20y%3D%2265%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-weight%3D%22700%22%20font-size%3D%2239%22%20fill%3D%22%23e9d39a%22%3EHSC%3C%2Ftext%3E%3C%2Fsvg%3E",
     "id": "pf_x_council",
     "joined": "2022-03-01T00:00"
   },
@@ -498,7 +501,7 @@
       "pf_jaehyun",
       "pf_i_bora"
     ],
-    "avatar": "none",
+    "avatar": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%20120%22%3E%3Crect%20width%3D%22120%22%20height%3D%22120%22%20fill%3D%22%23542c22%22%2F%3E%3Ctext%20x%3D%2260%22%20y%3D%2265%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-weight%3D%22700%22%20font-size%3D%2239%22%20fill%3D%22%23ffe2bd%22%3EHA%3C%2Ftext%3E%3C%2Fsvg%3E",
     "id": "pf_i_hoops",
     "followingCount": 83
   },
@@ -509,9 +512,10 @@
     "bio": "Hanseong Academy basketball 🏀 Practice Mon/Wed/Fri after the last bell",
     "followers": 413,
     "following": [],
-    "avatar": "none",
+    "avatar": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%20120%22%3E%3Crect%20width%3D%22120%22%20height%3D%22120%22%20fill%3D%22%23542c22%22%2F%3E%3Ctext%20x%3D%2260%22%20y%3D%2265%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-weight%3D%22700%22%20font-size%3D%2239%22%20fill%3D%22%23ffe2bd%22%3EHA%3C%2Ftext%3E%3C%2Fsvg%3E",
     "id": "pf_x_hoops",
-    "joined": "2021-09-01T00:00"
+    "joined": "2021-09-01T00:00",
+    "banner": "media/basket.webp"
   },
   "pf_i_library": {
     "app": "glimpse",
@@ -534,9 +538,10 @@
     "bio": "Hanseong Academy Library 📚 Opening hours, study sessions and lost property",
     "followers": 589,
     "following": [],
-    "avatar": "none",
+    "avatar": "media/shelves.webp",
     "id": "pf_x_library",
-    "joined": "2020-05-01T00:00"
+    "joined": "2020-05-01T00:00",
+    "banner": "media/books.webp"
   },
   "pf_x_reporter": {
     "app": "chirp",
@@ -547,7 +552,7 @@
     "following": [],
     "char": "reporter",
     "id": "pf_x_reporter",
-    "avatar": "none",
+    "avatar": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%20120%22%3E%3Crect%20width%3D%22120%22%20height%3D%22120%22%20fill%3D%22%23594b62%22%2F%3E%3Ctext%20x%3D%2260%22%20y%3D%2265%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-weight%3D%22700%22%20font-size%3D%2239%22%20fill%3D%22%23ffffff%22%3EMI%3C%2Ftext%3E%3C%2Fsvg%3E",
     "verified": true,
     "joined": "2019-09-01T00:00",
     "loc": "Seoul"
@@ -560,7 +565,7 @@
     "followers": 2041,
     "following": [],
     "id": "pf_x_gossip",
-    "avatar": "none",
+    "avatar": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%20120%22%3E%3Crect%20width%3D%22120%22%20height%3D%22120%22%20fill%3D%22%23252029%22%2F%3E%3Ctext%20x%3D%2260%22%20y%3D%2265%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-weight%3D%22700%22%20font-size%3D%2239%22%20fill%3D%22%23f6d2cf%22%3EHR%3C%2Ftext%3E%3C%2Fsvg%3E",
     "joined": "2026-01-01T00:00"
   },
   "pf_x_dahye": {
@@ -572,7 +577,8 @@
     "following": [],
     "char": "dahye",
     "id": "pf_x_dahye",
-    "avatar": "none"
+    "avatar": "media/river.webp",
+    "banner": "media/river.webp"
   },
   "pf_x_minho": {
     "app": "chirp",
@@ -583,7 +589,7 @@
     "following": [],
     "char": "minho_r",
     "id": "pf_x_minho",
-    "avatar": "none"
+    "avatar": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%20120%22%3E%3Crect%20width%3D%22120%22%20height%3D%22120%22%20fill%3D%22%2343574f%22%2F%3E%3Ctext%20x%3D%2260%22%20y%3D%2265%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-weight%3D%22700%22%20font-size%3D%2239%22%20fill%3D%22%23ffffff%22%3Em.%3C%2Ftext%3E%3C%2Fsvg%3E"
   },
   "pf_tae_ch": {
     "app": "chirp",
@@ -614,7 +620,8 @@
     "private": true,
     "id": "pf_tae_ch",
     "avatar": "media/film.webp",
-    "joined": "2023-04-01T00:00"
+    "joined": "2023-04-01T00:00",
+    "banner": "media/stream.webp"
   },
   "pf_x_mingyu": {
     "app": "chirp",
@@ -629,7 +636,8 @@
     ],
     "char": "mingyu",
     "id": "pf_x_mingyu",
-    "avatar": "none"
+    "avatar": "media/basket.webp",
+    "banner": "media/basket.webp"
   },
   "pf_x_seoyoung": {
     "app": "chirp",
@@ -640,7 +648,7 @@
     "following": [],
     "char": "seoyoung",
     "id": "pf_x_seoyoung",
-    "avatar": "none"
+    "avatar": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%20120%22%3E%3Crect%20width%3D%22120%22%20height%3D%22120%22%20fill%3D%22%238d697a%22%2F%3E%3Ctext%20x%3D%2260%22%20y%3D%2265%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-weight%3D%22700%22%20font-size%3D%2239%22%20fill%3D%22%23ffffff%22%3ESY%3C%2Ftext%3E%3C%2Fsvg%3E"
   },
   "pf_x_jaehyun": {
     "app": "chirp",
@@ -655,7 +663,8 @@
     ],
     "char": "jaehyun",
     "id": "pf_x_jaehyun",
-    "avatar": "none"
+    "avatar": "media/writer-dda458f48ad19b70.jpg",
+    "banner": "media/writer-6e4267468fd7a5cb.jpg"
   },
   "pf_x_hoseok": {
     "app": "chirp",
@@ -666,7 +675,7 @@
     "following": [],
     "char": "hoseok",
     "id": "pf_x_hoseok",
-    "avatar": "none"
+    "avatar": "media/avatar-hoseok.webp"
   },
   "pf_i_minho": {
     "app": "glimpse",
@@ -683,7 +692,7 @@
     ],
     "char": "minho_r",
     "id": "pf_i_minho",
-    "avatar": "none",
+    "avatar": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%20120%22%3E%3Crect%20width%3D%22120%22%20height%3D%22120%22%20fill%3D%22%2343574f%22%2F%3E%3Ctext%20x%3D%2260%22%20y%3D%2265%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-weight%3D%22700%22%20font-size%3D%2239%22%20fill%3D%22%23ffffff%22%3Em.%3C%2Ftext%3E%3C%2Fsvg%3E",
     "followingCount": 101
   }
 }
