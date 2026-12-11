@@ -2,8 +2,12 @@
 const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict');
 const script=fs.readFileSync('writer-reference-audio.js','utf8');
 const silent=fs.readFileSync('player-experience.js','utf8');
-function setup(enabled,storage,bundled,search=''){
-  const events={},played=[],stopped=[],gains=[];
+function setup(enabled,storage,bundled,search='',continuous={}){
+  const events={},played=[],stopped=[],gains=[],native=[];
+  class NativeAudio {
+    constructor(src){this.src=src;this.currentTime=0;this.duration=9;this.readyState=1;this.paused=true;native.push(this);}
+    addEventListener(){} play(){this.paused=false;return Promise.resolve();} pause(){this.paused=true;} removeAttribute(){this.src='';}
+  }
   const files=[{name:'Taehyung 01 4.00s.mp3',size:1,arrayBuffer:async()=>new ArrayBuffer(4)},
                {name:'Namjoon 01 3.00s.mp3',size:2,arrayBuffer:async()=>new ArrayBuffer(3)}];
   const status={textContent:''},player={dataset:{},src:'',pause(){},removeAttribute(){},};
@@ -39,8 +43,8 @@ function setup(enabled,storage,bundled,search=''){
   const P={html:()=>'<div class="player"><div class="memo-body"></div></div>',dur:a=>a.dur};
   const rec={id:'a_demo',dur:9,lines:[{s:0,who:'taehyung',x:'Fictional line'},{s:4,who:'sfx',x:'[pause]'},{s:6,who:'namjoon',x:'Another fictional line'}]};
   const NS={player:P,esc:x=>x,rec:()=>rec,language:()=> 'en',S:{settings:{vol:.65}}};
-  vm.runInNewContext(script,{window:{NS,NS_LOCAL_STUDIO:enabled,NS_BUNDLED_REFERENCE_PACK:bundled,AudioContext:Ctx,indexedDB,addEventListener(){}},File:LocalFile,atob:x=>Buffer.from(x,'base64').toString('binary'),location:{search},URLSearchParams,URL:{createObjectURL:()=> 'blob:test',revokeObjectURL(){}},document:doc,MutationObserver:class{observe(){}},setTimeout,clearTimeout,performance});
-  return {P,rec,files,events,played,stopped,panel};
+  vm.runInNewContext(script,{window:{NS,NS_LOCAL_STUDIO:enabled,NS_BUNDLED_REFERENCE_PACK:bundled,NS_CONTINUOUS_REFERENCE_TRACKS:continuous,AudioContext:Ctx,indexedDB,addEventListener(){}},Audio:NativeAudio,File:LocalFile,atob:x=>Buffer.from(x,'base64').toString('binary'),location:{search},URLSearchParams,URL:{createObjectURL:()=> 'blob:test',revokeObjectURL(){}},document:doc,MutationObserver:class{observe(){}},setTimeout,clearTimeout,performance});
+  return {P,rec,files,events,played,stopped,panel,native,NS};
 }
 (async()=>{
   assert.equal(setup(false).P.referenceStart,undefined,'Ordinary Reader must not start reference audio');
@@ -86,5 +90,20 @@ function setup(enabled,storage,bundled,search=''){
   await new Promise(resolve=>setImmediate(resolve));
   automatic.P.referenceStart(root,automatic.rec);automatic.P.referenceSync(root,automatic.rec,0,1);
   assert.equal(automatic.played.length,2,'clearing local extras leaves included audio');
+  const mixed=setup(false,{rows:[]},bundledPack,'',{a_demo:'YWJjZA=='});
+  const mixedRoot={_pos:0,querySelector:()=>({textContent:''})};
+  mixed.P.referenceStart(mixedRoot,mixed.rec);
+  assert.equal(mixed.native.length,1,'One native MP3 per recording');
+  assert.equal(mixed.native[0].paused,false,'Normal Play starts native sound');
+  assert.equal(mixed.native[0].src,'data:audio/mpeg;base64,YWJjZA==');
+  mixed.P.referenceSync(mixedRoot,mixed.rec,2,.85);
+  assert.equal(mixed.native[0].currentTime,2);
+  assert.equal(mixed.native[0].playbackRate,.85);
+  mixed.P.referenceSeek();mixed.P.referenceSync(mixedRoot,mixed.rec,2.1,1);
+  assert.equal(mixed.native[0].currentTime,2.1,'Explicit seeks update the native recording');
+  mixed.NS.S.settings.mute=true;mixed.P.referenceSync(mixedRoot,mixed.rec,2.1,1);
+  assert.equal(mixed.native[0].muted,true);
+  mixed.P.referenceStop();assert.equal(mixed.native[0].paused,true);
+  assert.equal(mixed.played.length,0,'Native mix does not schedule separate Web Audio clips');
   console.log('PASS: automatic bundled playback, disclosure, speaker cues, pause/seek/speed, pack import, persistence and removal.');
 })().catch(err=>{console.error(err);process.exitCode=1;});
