@@ -692,7 +692,7 @@
     if (unseen.length) I('warn', 'Never visible in a full play-through (' + unseen.length + '): ' + unseen.join(', '));
     /* spoilers: what is visible before the personal phone */
     var early = NS.solve({ path: 'canon', stopAt: 'dev:seokjin' });
-    var words = (NS.M.spoilerWords || ['half-brother', 'half brother', 'Kim Mira', 'Choi Sehyun', 'It’s done', 'Sehyunie']);
+    var words = (NS.M.spoilerWords || ['half-brother', 'half brother', 'Kim Mira', 'planned surname change', 'It’s done', 'Sehyunie']);
     var spoil = [];
     ['convs', 'notes', 'mails', 'docs', 'web', 'audio', 'posts'].forEach(function (t) { for (var id in S[t]) { if (!early.seen[t + '/' + id]) continue; var txt = JSON.stringify(S[t][id]); words.forEach(function (w) { if (txt.indexOf(w) >= 0) spoil.push(t + '/' + id + ' mentions “' + w + '”'); }); } });
     spoil.forEach(function (x) { I('warn', 'Possible early spoiler (visible before Seokjin’s personal phone): ' + x); });
