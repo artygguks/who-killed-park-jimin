@@ -275,5 +275,35 @@
     "role": "Lunch counter opposite the west gate",
     "color": "#ae6e42",
     "id": "bora"
+  },
+  "jh_dad": {
+    "name": "Dad",
+    "full": "Jaehyun’s father",
+    "color": "#6f7a8a",
+    "id": "jh_dad"
+  },
+  "jh_mom": {
+    "name": "Mom",
+    "full": "Jaehyun’s mother",
+    "color": "#a48aa8",
+    "id": "jh_mom"
+  },
+  "mg_mom": {
+    "name": "Mom",
+    "full": "Mingyu’s mother",
+    "color": "#c08a5e",
+    "id": "mg_mom"
+  },
+  "mg_dad": {
+    "name": "Dad",
+    "full": "Mingyu’s father",
+    "color": "#5e7f9a",
+    "id": "mg_dad"
+  },
+  "coach_yoon": {
+    "name": "Coach Yoon",
+    "role": "Basketball coach, Hanseong",
+    "color": "#4f8a5b",
+    "id": "coach_yoon"
   }
 }
