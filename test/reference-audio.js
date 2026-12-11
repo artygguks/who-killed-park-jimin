@@ -2,7 +2,7 @@
 const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict');
 const script=fs.readFileSync('writer-reference-audio.js','utf8');
 const silent=fs.readFileSync('player-experience.js','utf8');
-function setup(enabled){
+function setup(enabled,storage){
   const events={},played=[],stopped=[],gains=[];
   const files=[{name:'Taehyung 01 4.00s.mp3',size:1,arrayBuffer:async()=>new ArrayBuffer(4)},
                {name:'Namjoon 01 3.00s.mp3',size:2,arrayBuffer:async()=>new ArrayBuffer(3)}];
@@ -10,6 +10,25 @@ function setup(enabled){
   const speaker={value:'taehyung'},field={value:''};
   const panel={querySelector(q){return q==='.ref-audio'?player:q==='.ref-speaker'?speaker:q==='.ref-status'?status:field;}};
   const doc={hidden:false,body:{},addEventListener(n,f){(events[n]??=[]).push(f);},querySelectorAll(){return [];}};
+  class LocalFile{
+    constructor(parts,name,options){this.name=name;this.type=options.type;this.size=parts.reduce((n,p)=>n+p.byteLength,0);this.bytes=parts[0];}
+    async arrayBuffer(){return this.bytes.buffer.slice(this.bytes.byteOffset,this.bytes.byteOffset+this.bytes.byteLength);}
+  }
+  const indexedDB=storage?{
+    open(){
+      const req={};
+      queueMicrotask(()=>{
+        req.result={objectStoreNames:{contains:()=>true},close(){},transaction(){
+          const tx={objectStore(){return {
+            get(){const r={};queueMicrotask(()=>{r.result=storage.rows||[];r.onsuccess();});return r;},
+            put(rows){storage.rows=rows;queueMicrotask(()=>tx.oncomplete());}
+          };}};
+          return tx;
+        }};
+        req.onsuccess();
+      });return req;
+    }
+  }:undefined;
   class Ctx{
     constructor(){this.currentTime=0;this.state='running';this.destination={};}
     decodeAudioData(b){return Promise.resolve({duration:b.byteLength});}
@@ -20,7 +39,7 @@ function setup(enabled){
   const P={html:()=>'<div class="player"><div class="memo-body"></div></div>',dur:a=>a.dur};
   const rec={id:'a_demo',dur:9,lines:[{s:0,who:'taehyung',x:'Fictional line'},{s:4,who:'sfx',x:'[pause]'},{s:6,who:'namjoon',x:'Another fictional line'}]};
   const NS={player:P,esc:x=>x,rec:()=>rec,language:()=> 'en',S:{settings:{vol:.65}}};
-  vm.runInNewContext(script,{window:{NS,NS_LOCAL_STUDIO:enabled,AudioContext:Ctx,addEventListener(){}},location:{search:''},URLSearchParams,URL:{createObjectURL:()=> 'blob:test',revokeObjectURL(){}},document:doc,MutationObserver:class{observe(){}},setTimeout,clearTimeout,performance});
+  vm.runInNewContext(script,{window:{NS,NS_LOCAL_STUDIO:enabled,AudioContext:Ctx,indexedDB,addEventListener(){}},File:LocalFile,atob:x=>Buffer.from(x,'base64').toString('binary'),location:{search:''},URLSearchParams,URL:{createObjectURL:()=> 'blob:test',revokeObjectURL(){}},document:doc,MutationObserver:class{observe(){}},setTimeout,clearTimeout,performance});
   return {P,rec,files,events,played,stopped,panel};
 }
 (async()=>{
@@ -42,5 +61,19 @@ function setup(enabled){
   assert.ok(silent.includes('P.referenceSync?.(root,a,sec,rate())'));
   assert.ok(silent.includes('P.referenceSeek?.()'));
   assert.ok(silent.includes('P.referenceStop?.()'));
-  console.log('PASS: opt-in boundary, disclosure, speaker cue selection, pause, seek and speed.');
+  const storage={rows:[]},first=setup(true,storage);
+  const bytes=Buffer.from([1,2,3,4]);
+  const pack={name:'private.json',size:500,text:async()=>JSON.stringify({format:'wkpj-reference-pack-v1',clips:[{speaker:'taehyung',name:'Taehyung 01 4.00s.mp3',data:bytes.toString('base64')}]})};
+  await first.events.change[0]({target:{files:[pack],closest:()=>first.panel,matches:q=>q==='.ref-import',value:''}});
+  assert.equal(storage.rows.length,1,'pack must be saved locally');
+  assert.equal(storage.rows[0].speaker,'taehyung');
+  const reload=setup(true,storage);
+  await new Promise(resolve=>setImmediate(resolve));
+  reload.P.referenceStart(root,reload.rec);reload.P.referenceSync(root,reload.rec,0,1);
+  assert.equal(reload.played.length,1,'normal Play works after reload without another import');
+  const ordinary=setup(false,storage);assert.equal(ordinary.P.referenceStart,undefined,'private cache never starts on ordinary Reader');
+  await reload.events.click[0]({target:{closest:q=>q==='.ref-clear'?{}:null}});
+  assert.equal(storage.rows.length,0,'explicit clear removes local audio bank');
+  const cleared=setup(true,storage);await new Promise(resolve=>setImmediate(resolve));cleared.P.referenceStart(root,cleared.rec);cleared.P.referenceSync(root,cleared.rec,0,1);assert.equal(cleared.played.length,0);
+  console.log('PASS: opt-in, disclosure, speaker cues, pause/seek/speed, pack import, persistence and explicit removal.');
 })().catch(err=>{console.error(err);process.exitCode=1;});
