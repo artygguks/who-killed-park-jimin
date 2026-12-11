@@ -231,7 +231,7 @@
       audio.playbackRate=[1,.85,.75].includes(Number(settings.playbackRate))?Number(settings.playbackRate):1;
       const status=root.querySelector('.memo-status');
       const r=reference={root,aid:a.id,native:audio,seek:true,last:null};
-      const fail=()=>{if(reference===r&&status)status.textContent=NS.language()==='fr'?'Son bloqué. Appuyez sur Activer le son.':'Audio blocked. Tap Turn sound on.';};
+      const fail=()=>{r.failed=true;if(reference===r&&status)status.textContent=NS.language()==='fr'?'Son bloqué. Appuyez sur Activer le son.':'Audio blocked. Tap Turn sound on.';};
       audio.addEventListener('loadedmetadata',()=>{if(reference===r){audio.currentTime=Math.min(root._pos||0,Math.max(0,audio.duration-.02));r.seek=false;}},{once:true});
       audio.addEventListener('error',fail);
       if(status)status.textContent=audio.muted||audio.volume===0?(NS.language()==='fr'?'Son coupé.':'Sound muted.'):'';
@@ -244,6 +244,13 @@
     const status=root.querySelector('.ref-disclosure');
     reference={root,aid:a.id,cue:-2,last:null,rate:null,node:null,gain:null};
     if(ctx.state!=='running')ctx.resume().catch(()=>{if(status)status.textContent='Reference audio could not start. Tap Pause and Play to retry. Captions are fictional dialogue, not translations.';});
+  };
+  P.referenceClock=function(root,a){
+    const r=reference;
+    if(!r||r.root!==root||r.aid!==a.id||!r.native||r.failed)return null;
+    if(r.native.ended)return P.dur(a);
+    if(r.seek||r.native.readyState<2)return root._pos||0;
+    return r.native.currentTime;
   };
   P.referenceSeek=function(){
     if(reference){if(reference.native)reference.seek=true;else{releaseReferenceNode();reference.cue=-2;}reference.last=null;}
