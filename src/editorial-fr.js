@@ -5,5 +5,7 @@
  const convs=window.NS_EDITORIAL_FR_CONVS || {}, social=window.NS_EDITORIAL_FR_SOCIAL || {};
  const combined=Object.assign(Object.create(null),convs,social);
  for(const key of Object.keys(convs))if(Object.hasOwn(social,key)&&convs[key]!==social[key])delete combined[key];
+ const docs=window.NS_EDITORIAL_FR_DOCUMENTS || {};
+ for(const [key,value] of Object.entries(docs))if(!Object.hasOwn(convs,key)&&!Object.hasOwn(social,key))combined[key]=value;
  Object.assign(window.NS_LOCALES.fr,combined);
 })();
