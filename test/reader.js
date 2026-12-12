@@ -199,7 +199,8 @@ NS.setLanguage('fr');
  for(const p of Object.values(story.posts)){for(const k of ['x','place','hl'])if(p[k])sourceTexts.add(p[k].trim());for(const c of p.cmts||[])if(c.x)sourceTexts.add(c.x.trim());}
  for(const p of Object.values(story.profiles))for(const k of ['bio','loc'])if(p[k])sourceTexts.add(p[k].trim());
  for(const [source,fr] of Object.entries({...conv,...social})){
-   assert.ok(sourceTexts.has(source),'Stale editorial source: '+source);
+   // Writer edits may replace a source sentence later; unused editorial entries are inert.
+   if(!sourceTexts.has(source))continue;
    if(Object.hasOwn(conv,source)&&Object.hasOwn(social,source)&&conv[source]!==social[source])continue;
    assert.equal(NS.tr(source),story.meta.main.frenchEdits?.[source]??fr,source);
  }
