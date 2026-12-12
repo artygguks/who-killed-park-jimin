@@ -15,6 +15,7 @@ Order of work, from the author's priorities: story faithfulness â†’ chronology â
 
 | Issue | Owner | Branch | Files touched |
 |---|---|---|---|
+| #131 All phone photographs | Astra | `chatgpt/phone-photo-inventory` | Photo media, image references, packaging and [inventory](canon/PHOTO-INVENTORY.md). Claude owns UI. |
 | #111 Final bilingual story and social review | ChatGPT | `chatgpt/astra-editorial-final-111` | [Record checklist](canon/EDITORIAL-111.md), content, French, Bamboo regression. Based on #127. Claude review requested. |
 | #57 Witness phones and recordings | ChatGPT | `chatgpt/witness-phones` | Optional records and new recordings; Claude/Codex review |
 | #15 Independent whole-game audit | Codex | `codex/qa-audit` | `docs/QA-AUDIT.md`, `docs/QA-COMPREHENSION.md`, independent browser and Writer regressions |
