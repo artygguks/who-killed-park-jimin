@@ -1,0 +1,1779 @@
+{
+  "characters": {
+    "jimin": {
+      "name": {
+        "source": "Park Jimin",
+        "es": "Park Jimin",
+        "fr": "Park Jimin"
+      },
+      "full": {
+        "source": "Park Jimin",
+        "es": "Park Jimin",
+        "fr": "Park Jimin"
+      },
+      "role": {
+        "source": "Senior · student council president",
+        "es": "Último curso · presidente del consejo estudiantil",
+        "fr": "Senior · président du conseil étudiant"
+      },
+      "bio": {
+        "source": "Son of Seoul’s mayor, Park Geunhee. Charismatic, admired, the centre of every room.",
+        "es": "Hijo del alcalde de Seúl, Park Geunhee. Carismático y admirado, siempre el centro de atención.",
+        "fr": "Fils du maire de Séoul, Park Geunhee. Charismatique, admiré, le centre de chaque pièce."
+      }
+    },
+    "hoseok": {
+      "name": {
+        "source": "Jung Hoseok",
+        "es": "Jung Hoseok",
+        "fr": "Jung Hoseok"
+      },
+      "full": {
+        "source": "Jung Hoseok",
+        "es": "Jung Hoseok",
+        "fr": "Jung Hoseok"
+      },
+      "role": {
+        "source": "Senior · Jimin’s best friend",
+        "es": "Último curso · mejor amigo de Jimin",
+        "fr": "Aîné · Jimin, meilleur ami"
+      }
+    },
+    "taehyung": {
+      "name": {
+        "source": "Kim Taehyung",
+        "es": "Kim Taehyung",
+        "fr": "Kim Taehyung"
+      },
+      "full": {
+        "source": "Kim Taehyung",
+        "es": "Kim Taehyung",
+        "fr": "Kim Taehyung"
+      },
+      "role": {
+        "source": "Senior · former friend of Jimin",
+        "es": "Último curso · antiguo amigo de Jimin",
+        "fr": "Senior · Ancien ami de Jimin"
+      }
+    },
+    "jungkook": {
+      "name": {
+        "source": "Jeon Jungkook",
+        "es": "Jeon Jungkook",
+        "fr": "Jeon Jungkook"
+      },
+      "full": {
+        "source": "Jeon Jungkook",
+        "es": "Jeon Jungkook",
+        "fr": "Jeon Jungkook"
+      },
+      "role": {
+        "source": "Junior · scholarship student",
+        "es": "Penúltimo curso · alumno becado",
+        "fr": "Junior · étudiant en bourse"
+      }
+    },
+    "yoongi": {
+      "name": {
+        "source": "Min Yoongi",
+        "es": "Min Yoongi",
+        "fr": "Min Yoongi"
+      },
+      "full": {
+        "source": "Min Yoongi",
+        "es": "Min Yoongi",
+        "fr": "Min Yoongi"
+      },
+      "role": {
+        "source": "Former student (class of 2025)",
+        "es": "Exalumno (promoción de 2025)",
+        "fr": "Ancien étudiant (classe de 2025)"
+      }
+    },
+    "sehyun": {
+      "name": {
+        "source": "Choi Sehyun",
+        "es": "Choi Sehyun",
+        "fr": "Choi Sehyun"
+      },
+      "full": {
+        "source": "Choi Sehyun",
+        "es": "Choi Sehyun",
+        "fr": "Choi Sehyun"
+      },
+      "role": {
+        "source": "Scholarship student · died 15 Feb 2025",
+        "es": "Alumno becado · fallecido el 15 de febrero de 2025",
+        "fr": "Étudiants · décédés le 15 février 2025"
+      }
+    },
+    "seokjin": {
+      "name": {
+        "source": "Kim Seokjin",
+        "es": "Kim Seokjin",
+        "fr": "Kim Seokjin"
+      },
+      "full": {
+        "source": "Det. Kim Seokjin",
+        "es": "Inspector Kim Seokjin",
+        "fr": "Inspecteur Kim Seokjin"
+      },
+      "role": {
+        "source": "Lead investigator · 12 years on the force",
+        "es": "Responsable de la investigación · 12 años de servicio",
+        "fr": "Enquêteur principal · 12 ans de service"
+      },
+      "bio": {
+        "source": "Lead detective on Case 2026-HS-0211. Calm, exacting, twelve years in.",
+        "es": "Inspector a cargo del caso 2026-HS-0211. Sereno y meticuloso. Lleva doce años en la policía.",
+        "fr": "Inspecteur en chef de l'affaire 2026-HS-0211. Calme, exigeant, douze ans de service."
+      }
+    },
+    "namjoon": {
+      "name": {
+        "source": "Kim Namjoon",
+        "es": "Kim Namjoon",
+        "fr": "Kim Namjoon"
+      },
+      "full": {
+        "source": "Det. Kim Namjoon",
+        "es": "Inspector Kim Namjoon",
+        "fr": "Inspecteur Kim Namjoon"
+      },
+      "role": {
+        "source": "Investigator · Seokjin’s partner of three years",
+        "es": "Investigador · compañero de Seokjin desde hace tres años",
+        "fr": "Inspecteur · coéquipier de Seokjin depuis trois ans"
+      },
+      "bio": {
+        "source": "Detective, Seokjin’s partner for three years. Methodical. Asks the questions nobody else wants asked.",
+        "es": "Inspector. Lleva tres años trabajando con Seokjin. Metódico. Hace las preguntas que nadie más se atreve a hacer.",
+        "fr": "Inspecteur, l'associé de Seokjin depuis trois ans. Méthode. Pose les questions que personne d'autre ne veut poser."
+      }
+    },
+    "kang": {
+      "name": {
+        "source": "Kang Minho",
+        "es": "Kang Minho",
+        "fr": "Kang Minho"
+      },
+      "full": {
+        "source": "Principal Kang Minho",
+        "es": "Director Kang Minho",
+        "fr": "Proviseur Kang Minho"
+      },
+      "role": {
+        "source": "Principal, Hanseong Academy",
+        "es": "Director de la Academia Hanseong",
+        "fr": "Proviseur de Hanseong"
+      }
+    },
+    "mayor": {
+      "name": {
+        "source": "Park Geunhee",
+        "es": "Park Geunhee",
+        "fr": "Park Geunhee"
+      },
+      "full": {
+        "source": "Mayor Park Geunhee",
+        "es": "Alcalde Park Geunhee",
+        "fr": "Maire Park Geunhee"
+      },
+      "role": {
+        "source": "Mayor of Seoul · Jimin’s father",
+        "es": "Alcalde de Seúl · padre de Jimin",
+        "fr": "Maire de Séoul · Le père de Jimin"
+      }
+    },
+    "jmom": {
+      "name": {
+        "source": "Lee Seoyeon",
+        "es": "Lee Seoyeon",
+        "fr": "Lee Seoyeon"
+      },
+      "full": {
+        "source": "Lee Seoyeon",
+        "es": "Lee Seoyeon",
+        "fr": "Lee Seoyeon"
+      },
+      "role": {
+        "source": "Jimin’s mother",
+        "es": "Madre de Jimin",
+        "fr": "La mère de Jimin"
+      }
+    },
+    "jihyun": {
+      "name": {
+        "source": "Park Jihyun",
+        "es": "Park Jihyun",
+        "fr": "Park Jihyun"
+      },
+      "full": {
+        "source": "Park Jihyun",
+        "es": "Park Jihyun",
+        "fr": "Park Jihyun"
+      },
+      "role": {
+        "source": "Jimin’s younger brother",
+        "es": "Hermano menor de Jimin",
+        "fr": "Jimin, frère cadet"
+      }
+    },
+    "mingyu": {
+      "name": {
+        "source": "Kim Mingyu",
+        "es": "Kim Mingyu",
+        "fr": "Kim Mingyu"
+      },
+      "full": {
+        "source": "Kim Mingyu",
+        "es": "Kim Mingyu",
+        "fr": "Kim Mingyu"
+      },
+      "role": {
+        "source": "Senior · basketball · Jimin’s circle",
+        "es": "Último curso · básquet · círculo de Jimin",
+        "fr": "Senior · basket-ball · Jimin"
+      }
+    },
+    "jaehyun": {
+      "name": {
+        "source": "Lee Jaehyun",
+        "es": "Lee Jaehyun",
+        "fr": "Lee Jaehyun"
+      },
+      "full": {
+        "source": "Lee Jaehyun",
+        "es": "Lee Jaehyun",
+        "fr": "Lee Jaehyun"
+      },
+      "role": {
+        "source": "Senior · Jimin’s circle",
+        "es": "Último curso · círculo de Jimin",
+        "fr": "Senior · Le cercle de Jimin"
+      }
+    },
+    "seoyoung": {
+      "name": {
+        "source": "Han Seoyoung",
+        "es": "Han Seoyoung",
+        "fr": "Han Seoyoung"
+      },
+      "full": {
+        "source": "Han Seoyoung",
+        "es": "Han Seoyoung",
+        "fr": "Han Seoyoung"
+      },
+      "role": {
+        "source": "Senior · council secretary",
+        "es": "Último curso · secretaria del consejo",
+        "fr": "Secrétaire principal du conseil"
+      }
+    },
+    "minho_r": {
+      "name": {
+        "source": "Lee Minho",
+        "es": "Lee Minho",
+        "fr": "Lee Minho"
+      },
+      "full": {
+        "source": "Lee Minho",
+        "es": "Lee Minho",
+        "fr": "Lee Minho"
+      },
+      "role": {
+        "source": "Senior · scholarship student · Sehyun’s roommate",
+        "es": "Último curso · alumno becado · compañero de habitación de Sehyun",
+        "fr": "Senior · étudiant de bourse · Colocataire de Sehyun"
+      }
+    },
+    "dahye": {
+      "name": {
+        "source": "Yoon Dahye",
+        "es": "Yoon Dahye",
+        "fr": "Yoon Dahye"
+      },
+      "full": {
+        "source": "Yoon Dahye",
+        "es": "Yoon Dahye",
+        "fr": "Yoon Dahye"
+      },
+      "role": {
+        "source": "Scholarship student · Sehyun’s friend",
+        "es": "Alumna becada · amiga de Sehyun",
+        "fr": "Boursière · amie de Sehyun"
+      }
+    },
+    "mira": {
+      "name": {
+        "source": "Kim Mira",
+        "es": "Kim Mira",
+        "fr": "Kim Mira"
+      },
+      "full": {
+        "source": "Kim Mira",
+        "es": "Kim Mira",
+        "fr": "Kim Mira"
+      },
+      "role": {
+        "source": "Mother",
+        "es": "Madre",
+        "fr": "Mère"
+      }
+    },
+    "chief": {
+      "name": {
+        "source": "Oh Taesik",
+        "es": "Oh Taesik",
+        "fr": "Oh Taesik"
+      },
+      "full": {
+        "source": "Chief Supt. Oh Taesik",
+        "es": "Comisario jefe Oh Taesik",
+        "fr": "Commissaire Oh Taesik"
+      },
+      "role": {
+        "source": "Seokjin and Namjoon’s supervisor",
+        "es": "Superior de Seokjin y Namjoon",
+        "fr": "Le superviseur de Seokjin et Namjoon"
+      }
+    },
+    "detpark": {
+      "name": {
+        "source": "Park Insoo",
+        "es": "Park Insoo",
+        "fr": "Park Insoo"
+      },
+      "full": {
+        "source": "Det. Park Insoo (ret.)",
+        "es": "Inspector Park Insoo (jubilado)",
+        "fr": "Dét. Park Insoo (ret.)"
+      },
+      "role": {
+        "source": "Closed the 2025 inquiry",
+        "es": "Cerró la investigación de 2025",
+        "fr": "Clôture de l'enquête 2025"
+      }
+    },
+    "guard": {
+      "name": {
+        "source": "Choi Byungho",
+        "es": "Choi Byungho",
+        "fr": "Choi Byungho"
+      },
+      "full": {
+        "source": "Choi Byungho",
+        "es": "Choi Byungho",
+        "fr": "Choi Byungho"
+      },
+      "role": {
+        "source": "Night security, Hanseong Academy",
+        "es": "Vigilante nocturno de la Academia Hanseong",
+        "fr": "Sécurité de nuit, Académie Hanseong"
+      }
+    },
+    "librarian": {
+      "name": {
+        "source": "Seo Yuri",
+        "es": "Seo Yuri",
+        "fr": "Seo Yuri"
+      },
+      "full": {
+        "source": "Seo Yuri",
+        "es": "Seo Yuri",
+        "fr": "Seo Yuri"
+      },
+      "role": {
+        "source": "Librarian, Hanseong Academy",
+        "es": "Bibliotecaria de la Academia Hanseong",
+        "fr": "Bibliothécaire, Académie Hanseong"
+      }
+    },
+    "counselor": {
+      "name": {
+        "source": "Ahn Jiwon",
+        "es": "Ahn Jiwon",
+        "fr": "Ahn Jiwon"
+      },
+      "full": {
+        "source": "Ahn Jiwon",
+        "es": "Ahn Jiwon",
+        "fr": "Ahn Jiwon"
+      },
+      "role": {
+        "source": "School counsellor",
+        "es": "Orientadora escolar",
+        "fr": "Conseiller scolaire"
+      }
+    },
+    "hmom": {
+      "name": {
+        "source": "Mom",
+        "es": "Mamá",
+        "fr": "Maman"
+      },
+      "full": {
+        "source": "Hoseok’s mother",
+        "es": "Madre de Hoseok",
+        "fr": "La mère de Hoseok"
+      }
+    },
+    "tmom": {
+      "name": {
+        "source": "Mom",
+        "es": "Mamá",
+        "fr": "Maman"
+      },
+      "full": {
+        "source": "Taehyung’s mother",
+        "es": "Madre de Taehyung",
+        "fr": "La mère de Taehyung"
+      }
+    },
+    "jiwoo": {
+      "name": {
+        "source": "Namjoon’s wife",
+        "es": "Esposa de Namjoon",
+        "fr": "Namjoon’s wife"
+      },
+      "full": {
+        "source": "Kang Jiwoo",
+        "es": "Kang Jiwoo",
+        "fr": "Kang Jiwoo"
+      },
+      "role": {
+        "source": "Namjoon’s wife",
+        "es": "Esposa de Namjoon",
+        "fr": "Namjoon’s wife"
+      }
+    },
+    "lab": {
+      "name": {
+        "source": "Evidence Lab",
+        "es": "Laboratorio de criminalística",
+        "fr": "Laboratoire de police scientifique"
+      },
+      "full": {
+        "source": "Evidence Lab",
+        "es": "Laboratorio de criminalística",
+        "fr": "Laboratoire de police scientifique"
+      }
+    },
+    "school": {
+      "name": {
+        "source": "Hanseong Academy",
+        "es": "Academia Hanseong",
+        "fr": "Académie Hanseong"
+      },
+      "full": {
+        "source": "Hanseong Academy",
+        "es": "Academia Hanseong",
+        "fr": "Académie Hanseong"
+      }
+    },
+    "unknown": {
+      "name": {
+        "source": "Unknown",
+        "es": "Desconocido",
+        "fr": "Inconnu"
+      }
+    },
+    "sfx": {
+      "name": {
+        "source": "Sound",
+        "es": "Sonido",
+        "fr": "Son"
+      }
+    },
+    "nari": {
+      "name": {
+        "source": "Oh Nari",
+        "es": "Oh Nari",
+        "fr": "Oh Nari"
+      },
+      "role": {
+        "source": "Orchestra · second violin",
+        "es": "Orquesta · segundo violín",
+        "fr": "Orchestre · deuxième violon"
+      }
+    },
+    "yuna": {
+      "name": {
+        "source": "Baek Yuna",
+        "es": "Baek Yuna",
+        "fr": "Baek Yuna"
+      },
+      "role": {
+        "source": "Dance club · rehearsal lead",
+        "es": "Club de danza · encargada de los ensayos",
+        "fr": "Club de danse · chef de répétition"
+      }
+    },
+    "eunji": {
+      "name": {
+        "source": "Im Eunji",
+        "es": "Im Eunji",
+        "fr": "Im Eunji"
+      },
+      "role": {
+        "source": "Parent association · transport rota",
+        "es": "Asociación de familias · turnos de transporte",
+        "fr": "Association des parents · transport rota"
+      }
+    },
+    "sol": {
+      "name": {
+        "source": "Han Sol",
+        "es": "Han Sol",
+        "fr": "Han Sol"
+      },
+      "role": {
+        "source": "Student photographer",
+        "es": "Fotógrafo escolar",
+        "fr": "Photographe étudiant"
+      }
+    },
+    "reporter": {
+      "name": {
+        "source": "Moon Iseul",
+        "es": "Moon Iseul",
+        "fr": "Moon Iseul"
+      },
+      "role": {
+        "source": "Education reporter · The Seoul Courier",
+        "es": "Periodista de educación · The Seoul Courier",
+        "fr": "Le Courrier de Séoul"
+      }
+    },
+    "bora": {
+      "name": {
+        "source": "Yun Bora",
+        "es": "Yun Bora",
+        "fr": "Yun Bora"
+      },
+      "role": {
+        "source": "Lunch counter opposite the west gate",
+        "es": "Puesto de comida frente a la puerta oeste",
+        "fr": "Comptoir du déjeuner en face de la porte ouest"
+      }
+    },
+    "jh_dad": {
+      "name": {
+        "source": "Dad",
+        "es": "Papá",
+        "fr": "Papa"
+      },
+      "full": {
+        "source": "Jaehyun’s father",
+        "es": "Padre de Jaehyun",
+        "fr": "Le père de Jaehyun"
+      }
+    },
+    "jh_mom": {
+      "name": {
+        "source": "Mom",
+        "es": "Mamá",
+        "fr": "Maman"
+      },
+      "full": {
+        "source": "Jaehyun’s mother",
+        "es": "Madre de Jaehyun",
+        "fr": "La mère de Jaehyun"
+      }
+    },
+    "mg_mom": {
+      "name": {
+        "source": "Mom",
+        "es": "Mamá",
+        "fr": "Maman"
+      },
+      "full": {
+        "source": "Mingyu’s mother",
+        "es": "Madre de Mingyu",
+        "fr": "La mère de Mingyu"
+      }
+    },
+    "mg_dad": {
+      "name": {
+        "source": "Dad",
+        "es": "Papá",
+        "fr": "Papa"
+      },
+      "full": {
+        "source": "Mingyu’s father",
+        "es": "Padre de Mingyu",
+        "fr": "Le père de Mingyu"
+      }
+    },
+    "coach_yoon": {
+      "name": {
+        "source": "Coach Yoon",
+        "es": "Entrenador Yoon",
+        "fr": "Coach Yoon"
+      },
+      "role": {
+        "source": "Basketball coach, Hanseong",
+        "es": "Entrenador de básquet de Hanseong",
+        "fr": "Entraîneur de basket, Hanseong"
+      }
+    },
+    "dowon": {
+      "name": {
+        "source": "Bae Dowon",
+        "es": "Bae Dowon",
+        "fr": "Bae Dowon"
+      },
+      "role": {
+        "source": "Junior · basketball · plays online with Mingyu",
+        "es": "Penúltimo curso · básquet · juega en línea con Mingyu",
+        "fr": "Première · basket · joue en ligne avec Mingyu"
+      }
+    }
+  },
+  "contacts": {
+    "k_j_hoseok": {
+      "name": {
+        "source": "Hoseok 🌞",
+        "es": "Hoseok 🌞",
+        "fr": "Hoseok 🌞"
+      }
+    },
+    "k_j_tae": {
+      "name": {
+        "source": "Tae",
+        "es": "Tae",
+        "fr": "Tae"
+      }
+    },
+    "k_j_jihyun": {
+      "name": {
+        "source": "Jihyunie 🐥",
+        "es": "Jihyunie 🐥",
+        "fr": "Jihyunie 🐥"
+      }
+    },
+    "k_j_appa": {
+      "name": {
+        "source": "Dad",
+        "es": "Papá",
+        "fr": "Papa"
+      }
+    },
+    "k_j_mom": {
+      "name": {
+        "source": "Mom",
+        "es": "Mamá",
+        "fr": "Maman"
+      }
+    },
+    "k_j_yoongi": {
+      "name": {
+        "source": "Y.",
+        "es": "Y.",
+        "fr": "Y."
+      },
+      "note": {
+        "source": "no texts. calls only.",
+        "es": "nada de mensajes. solo llamadas.",
+        "fr": "pas de SMS. appels seulement."
+      }
+    },
+    "k_j_mingyu": {
+      "name": {
+        "source": "Mingyu",
+        "es": "Mingyu",
+        "fr": "Mingyu"
+      }
+    },
+    "k_j_jaehyun": {
+      "name": {
+        "source": "Jaehyun",
+        "es": "Jaehyun",
+        "fr": "Jaehyun"
+      }
+    },
+    "k_j_seoyoung": {
+      "name": {
+        "source": "Seoyoung (council)",
+        "es": "Seoyoung (consejo)",
+        "fr": "Seoyoung (conseil)"
+      }
+    },
+    "k_j_kang": {
+      "name": {
+        "source": "Principal Kang",
+        "es": "Director Kang",
+        "fr": "Proviseur Kang"
+      },
+      "company": {
+        "source": "Hanseong Academy",
+        "es": "Academia Hanseong",
+        "fr": "Académie Hanseong"
+      }
+    },
+    "k_h_jimin": {
+      "name": {
+        "source": "jimin-ah 🐥",
+        "es": "jimin-ah 🐥",
+        "fr": "jimin-ah"
+      }
+    },
+    "k_h_yoongi": {
+      "name": {
+        "source": "Yoongi",
+        "es": "Yoongi",
+        "fr": "Yoongi"
+      }
+    },
+    "k_t_jk": {
+      "name": {
+        "source": "Jungkook",
+        "es": "Jungkook",
+        "fr": "Jungkook"
+      }
+    },
+    "k_t_jimin": {
+      "name": {
+        "source": "Jimin",
+        "es": "Jimin",
+        "fr": "Jimin"
+      },
+      "note": {
+        "source": "don’t",
+        "es": "no lo hagas",
+        "fr": "ne pas"
+      }
+    },
+    "k_t_nj": {
+      "name": {
+        "source": "Det. Kim Namjoon",
+        "es": "Inspector Kim Namjoon",
+        "fr": "Inspecteur Kim Namjoon"
+      }
+    },
+    "k_s_mom": {
+      "name": {
+        "source": "Mom",
+        "es": "Mamá",
+        "fr": "Maman"
+      }
+    },
+    "k_s_hyung": {
+      "name": {
+        "source": "Hyung",
+        "es": "Hyung",
+        "fr": "Hyung"
+      },
+      "note": {
+        "source": "Withheld by archive policy",
+        "es": "Oculto por la política del archivo",
+        "fr": "Retenu par la politique d'archivage"
+      }
+    },
+    "k_s_minho": {
+      "name": {
+        "source": "Minho (roommate)",
+        "es": "Minho (compañero de habitación)",
+        "fr": "Minho (cocataire)"
+      }
+    },
+    "k_s_dahye": {
+      "name": {
+        "source": "Dahye",
+        "es": "Dahye",
+        "fr": "Dahye"
+      }
+    },
+    "k_sj_s": {
+      "name": {
+        "source": "Sehyunie 🐣",
+        "es": "Sehyunie 🐣",
+        "fr": "Sehyunie 🐣"
+      }
+    },
+    "k_sj_mom": {
+      "name": {
+        "source": "Mom",
+        "es": "Mamá",
+        "fr": "Maman"
+      }
+    },
+    "k_sj_nj": {
+      "name": {
+        "source": "Namjoon",
+        "es": "Namjoon",
+        "fr": "Namjoon"
+      }
+    },
+    "k_sjw_nj": {
+      "name": {
+        "source": "Namjoon",
+        "es": "Namjoon",
+        "fr": "Namjoon"
+      }
+    },
+    "k_sjw_chief": {
+      "name": {
+        "source": "Chief Oh",
+        "es": "Jefe Oh",
+        "fr": "Chef Oh"
+      }
+    },
+    "k_sjw_guard": {
+      "name": {
+        "source": "Choi B. (Hanseong security)",
+        "es": "Choi B. (seguridad de Hanseong)",
+        "fr": "Choi B. (sécurité, Hanseong)"
+      }
+    },
+    "k_nj_sj": {
+      "name": {
+        "source": "Seokjin",
+        "es": "Seokjin",
+        "fr": "Seokjin"
+      }
+    },
+    "k_nj_tae": {
+      "name": {
+        "source": "Kim Taehyung",
+        "es": "Kim Taehyung",
+        "fr": "Kim Taehyung"
+      }
+    },
+    "k_nj_wife": {
+      "name": {
+        "source": "Jiwoo ❤️",
+        "es": "Jiwoo ❤️",
+        "fr": "Jiwoo"
+      }
+    },
+    "k_w_jaehyun_mingyu": {
+      "name": {
+        "source": "gyu",
+        "es": "gyu",
+        "fr": "gyu"
+      }
+    },
+    "k_w_mingyu_jaehyun": {
+      "name": {
+        "source": "Jae",
+        "es": "Jae",
+        "fr": "Jae"
+      }
+    },
+    "k_jae_sol": {
+      "name": {
+        "source": "Sol · yearbook",
+        "es": "Sol · anuario",
+        "fr": "Sol · album de promo"
+      }
+    },
+    "k_mg_hobi": {
+      "name": {
+        "source": "Hobi",
+        "es": "Hobi",
+        "fr": "Hobi"
+      }
+    },
+    "k_mg_seo": {
+      "name": {
+        "source": "Seoyoung",
+        "es": "Seoyoung",
+        "fr": "Seoyoung"
+      }
+    },
+    "k_h_yuna": {
+      "name": {
+        "source": "Yuna · studio B",
+        "es": "Yuna · estudio B",
+        "fr": "Yuna · studio B"
+      }
+    },
+    "k_hoseok_hmom": {
+      "name": {
+        "source": "Mom",
+        "es": "Mamá",
+        "fr": "Maman"
+      }
+    },
+    "k_hoseok_taehyung": {
+      "name": {
+        "source": "Taehyung",
+        "es": "Taehyung",
+        "fr": "Taehyung"
+      }
+    },
+    "k_hoseok_mingyu": {
+      "name": {
+        "source": "Mingyu",
+        "es": "Mingyu",
+        "fr": "Mingyu"
+      }
+    },
+    "k_hoseok_jaehyun": {
+      "name": {
+        "source": "Jaehyun",
+        "es": "Jaehyun",
+        "fr": "Jaehyun"
+      }
+    },
+    "k_hoseok_seoyoung": {
+      "name": {
+        "source": "Seoyoung",
+        "es": "Seoyoung",
+        "fr": "Seoyoung"
+      }
+    }
+  },
+  "devices": {
+    "jimin": {
+      "label": {
+        "source": "Park Jimin’s iPhone",
+        "es": "iPhone de Park Jimin",
+        "fr": "L'iPhone de Park Jimin"
+      },
+      "source": {
+        "source": "Forensic image · Evidence Lab",
+        "es": "Copia forense · Laboratorio forense",
+        "fr": "Image médico-légale · Laboratoire de preuves"
+      },
+      "sub": {
+        "source": "Found on the body · 11 Feb 2026",
+        "es": "Hallado en el cuerpo · 11 de febrero de 2026",
+        "fr": "Trouvé sur le corps · 11 févr. 2026"
+      },
+      "passHint": {
+        "source": "His mother: “his brother’s birthday — year, month, day.”",
+        "es": "Su madre dijo «la fecha de nacimiento de su hermano, año, mes y día».",
+        "fr": "Sa mère a dit : « L’anniversaire de son frère. Année, mois, jour. »"
+      },
+      "wallpaper/label": {
+        "source": "Jeju, August 2023",
+        "es": "Jeju, agosto de 2023",
+        "fr": "Jeju, août 2023"
+      },
+      "home/0/1/label": {
+        "source": "Memories · Jeju",
+        "es": "Recuerdos · Jeju",
+        "fr": "Souvenirs · Jeju"
+      },
+      "lock/0/title": {
+        "source": "Jihyunie 🐥",
+        "es": "Jihyunie 🐥",
+        "fr": "Jihyunie 🐥"
+      },
+      "lock/0/x": {
+        "source": "hyung r u coming home saturday?? its my birthday in case u forgot 🙄 im gonna be 14, thats basically ur age",
+        "es": "hyung vienes a casa el sábado?? es mi cumple por si se te olvidó 🙄 voy a cumplir 14 casi tengo tu edad",
+        "fr": "hyung tu rentres samedi ?? c'est mon anniv au cas où t'aurais oublié 🙄 je vais avoir 14 ans j'ai presque ton âge"
+      },
+      "lock/1/title": {
+        "source": "Jaehyun",
+        "es": "Jaehyun",
+        "fr": "Jaehyun"
+      },
+      "lock/1/x": {
+        "source": "2 missed calls",
+        "es": "2 llamadas perdidas",
+        "fr": "2 appels manqués"
+      },
+      "lock/2/title": {
+        "source": "Instagram",
+        "es": "Instagram",
+        "fr": "Instagram"
+      },
+      "lock/2/x": {
+        "source": "lee.jaehyun and 211 others liked your post.",
+        "es": "A lee.jaehyun y a 211 personas más les gustó tu publicación.",
+        "fr": "Lee.jaehyun et 211 autres ont aimé votre poste."
+      },
+      "lock/3/title": {
+        "source": "Hoseok 🌞",
+        "es": "Hoseok 🌞",
+        "fr": "Hoseok 🌞"
+      },
+      "lock/3/x": {
+        "source": "im here where r u",
+        "es": "ya llegué dónde estás",
+        "fr": "jsuis là t'es où"
+      },
+      "lock/4/title": {
+        "source": "Hoseok 🌞",
+        "es": "Hoseok 🌞",
+        "fr": "Hoseok 🌞"
+      },
+      "lock/4/x": {
+        "source": "ok im going to sleep. call me tomorrow pls",
+        "es": "ok me voy a dormir. llámame mañana porfa",
+        "fr": "ok je vais dormir. appelle-moi demain stp"
+      },
+      "lock/5/title": {
+        "source": "Y.",
+        "es": "Y.",
+        "fr": "Y."
+      },
+      "lock/5/x": {
+        "source": "answer me",
+        "es": "contesta",
+        "fr": "réponds-moi"
+      },
+      "lock/6/title": {
+        "source": "Dad",
+        "es": "Papá",
+        "fr": "Papa"
+      },
+      "lock/6/x": {
+        "source": "6 missed calls",
+        "es": "6 llamadas perdidas",
+        "fr": "6 appels manqués"
+      },
+      "lock/7/title": {
+        "source": "Voicemail",
+        "es": "Buzón de voz",
+        "fr": "Messagerie"
+      },
+      "lock/7/x": {
+        "source": "Dad · 35 sec",
+        "es": "Papá · 35 s",
+        "fr": "Papa · 35 sec"
+      },
+      "lock/8/title": {
+        "source": "Mom",
+        "es": "Mamá",
+        "fr": "Maman"
+      },
+      "lock/8/x": {
+        "source": "Jimin-ah, call your father. Please.",
+        "es": "Jimin-ah, llama a tu padre. Por favor.",
+        "fr": "Jimin-ah, appelle ton père. S'il te plaît."
+      },
+      "lock/9/title": {
+        "source": "Hanseong Academy",
+        "es": "Academia Hanseong",
+        "fr": "Académie Hanseong"
+      },
+      "lock/9/x": {
+        "source": "Urgent: classes suspended Wednesday 11 February",
+        "es": "Urgente: suspensión de clases el miércoles 11 de febrero",
+        "fr": "Urgent : suspension des cours mercredi 11 février"
+      },
+      "lock/10/title": {
+        "source": "Hoseok 🌞",
+        "es": "Hoseok 🌞",
+        "fr": "Hoseok 🌞"
+      },
+      "lock/10/x": {
+        "source": "why are there police cars in the courtyard",
+        "es": "por qué hay coches de policía en el patio",
+        "fr": "pq y a des voitures de police dans la cour"
+      },
+      "lock/11/title": {
+        "source": "Hoseok 🌞",
+        "es": "Hoseok 🌞",
+        "fr": "Hoseok 🌞"
+      },
+      "lock/11/x": {
+        "source": "jimin please answer",
+        "es": "jimin contesta por favor",
+        "fr": "jimin réponds stp"
+      },
+      "lock/12/title": {
+        "source": "The Seoul Courier",
+        "es": "The Seoul Courier",
+        "fr": "The Seoul Courier"
+      },
+      "lock/12/x": {
+        "source": "BREAKING: Mayor’s son found dead at Hanseong Academy",
+        "es": "ÚLTIMA HORA: Hallan muerto al hijo del alcalde en la Academia Hanseong",
+        "fr": "Le fils du maire a été retrouvé mort à l'Académie Hanseong"
+      },
+      "recentSearches/0/q": {
+        "source": "hanseong library senior study hours",
+        "es": "biblioteca hanseong horario de estudio último curso",
+        "fr": "horaires étude terminales bibliothèque hanseong"
+      },
+      "recentSearches/1/q": {
+        "source": "seoul national university interview day",
+        "es": "día de entrevistas universidad nacional de seúl",
+        "fr": "journée d’entretien université nationale de séoul"
+      },
+      "recentSearches/2/q": {
+        "source": "sorae private room",
+        "es": "sala privada sorae",
+        "fr": "sorae salon privé"
+      },
+      "recentSearches/3/q": {
+        "source": "Park Jimin council speech",
+        "es": "discurso consejo park jimin",
+        "fr": "Park Jimin discours conseil"
+      },
+      "recentSearches/4/q": {
+        "source": "tiny duck iron-on patch",
+        "es": "parche termoadhesivo patito pequeño",
+        "fr": "mini écusson canard thermocollant"
+      },
+      "recentSearches/5/q": {
+        "source": "reported photo how long until removed",
+        "es": "cuánto tardan en borrar una foto denunciada",
+        "fr": "photo signalée combien de temps avant suppression"
+      }
+    },
+    "hoseok": {
+      "label": {
+        "source": "Jung Hoseok · backup",
+        "es": "Jung Hoseok · copia de seguridad",
+        "fr": "Jung Hoseok · sauvegarde"
+      },
+      "source": {
+        "source": "Partial iCloud backup · given voluntarily",
+        "es": "Copia parcial de iCloud · entregada voluntariamente",
+        "fr": "Sauvegarde partielle iCloud · donnée volontairement"
+      },
+      "sub": {
+        "source": "Backup taken 13 Feb 2026, 22:41",
+        "es": "Copia del 13 de febrero de 2026, 22:41",
+        "fr": "Sauvegarde prise 13 février 2026, 22:41"
+      },
+      "wallpaper/label": {
+        "source": "Han river, autumn",
+        "es": "Río Han en otoño",
+        "fr": "Rivière Han, automne"
+      },
+      "backup": {
+        "source": "Partial backup · Messages, Photos, Notes, Calendar, Safari history, Instagram and Voice Memos",
+        "es": "Copia parcial · Mensajes, Fotos, Notas, Calendario, historial de Safari, Instagram y Notas de Voz",
+        "fr": "Sauvegarde partielle · Messages, Photos, Notes, Calendrier, Historique Safari, Instagram et Mémoires vocales"
+      },
+      "lock/0/title": {
+        "source": "Min Yoongi",
+        "es": "Min Yoongi",
+        "fr": "Min Yoongi"
+      },
+      "lock/0/x": {
+        "source": "I'm sure of it, someone killed him.",
+        "es": "Estoy seguro. Alguien lo mató.",
+        "fr": "J'en suis sûr, quelqu'un l'a tué."
+      },
+      "lock/1/title": {
+        "source": "Mom",
+        "es": "Mamá",
+        "fr": "Maman"
+      },
+      "lock/1/x": {
+        "source": "Come home this weekend. Please. Dad will drive.",
+        "es": "Ven a casa este fin de semana. Por favor. Papá irá en coche.",
+        "fr": "Rentre à la maison ce week-end. S'il te plaît. Papa viendra en voiture."
+      },
+      "recentSearches/0/q": {
+        "source": "Park Jimin",
+        "es": "Park Jimin",
+        "fr": "Park Jimin"
+      },
+      "recentSearches/1/q": {
+        "source": "hanseong counsellors hall a",
+        "es": "orientación hanseong residencia a",
+        "fr": "psychologues hanseong bâtiment a"
+      },
+      "recentSearches/2/q": {
+        "source": "library closing time hanseong",
+        "es": "a qué hora cierra la biblioteca de hanseong",
+        "fr": "heure de fermeture bibliothèque hanseong"
+      },
+      "recentSearches/3/q": {
+        "source": "spring showcase running order",
+        "es": "orden de actuaciones festival de primavera",
+        "fr": "ordre de passage spectacle de printemps"
+      },
+      "recentSearches/4/q": {
+        "source": "seoul arts university dance audition",
+        "es": "audición danza universidad de artes de seúl",
+        "fr": "audition danse université des arts de séoul"
+      },
+      "recentSearches/5/q": {
+        "source": "speaker buzz only on left side",
+        "es": "altavoz zumba solo del lado izquierdo",
+        "fr": "enceinte qui grésille seulement à gauche"
+      }
+    },
+    "taehyung": {
+      "label": {
+        "source": "Kim Taehyung’s iPhone",
+        "es": "iPhone de Kim Taehyung",
+        "fr": "iPhone de Kim Taehyung"
+      },
+      "source": {
+        "source": "Handed over voluntarily",
+        "es": "Entrega voluntaria",
+        "fr": "Remis volontairement"
+      },
+      "sub": {
+        "source": "Given to police 14 Feb 2026 · no passcode given",
+        "es": "Entregado a la policía el 14 de febrero de 2026 · sin código",
+        "fr": "Donné à la police 14 février 2026 · aucun code d'accès donné"
+      },
+      "passHint": {
+        "source": "“The day I stopped being his friend.”",
+        "es": "«El día en que dejé de ser su amigo».",
+        "fr": "« Le jour où j’ai cessé d’être son ami. »"
+      },
+      "wallpaper/label": {
+        "source": "Film, Hanseong library window",
+        "es": "Foto analógica, ventana de la biblioteca de Hanseong",
+        "fr": "Film, fenêtre bibliothèque Hanseong"
+      },
+      "home/0/0/label": {
+        "source": "Film · roll 12",
+        "es": "Película · rollo 12",
+        "fr": "Argentique · pellicule 12"
+      },
+      "lock/0/title": {
+        "source": "Jungkook",
+        "es": "Jungkook",
+        "fr": "Jungkook"
+      },
+      "lock/0/x": {
+        "source": "did you eat? didn't see you at dinner",
+        "es": "has comido? no te vi en la cena",
+        "fr": "t'as mangé ? je t'ai pas vu au dîner"
+      },
+      "lock/1/title": {
+        "source": "Mom",
+        "es": "Mamá",
+        "fr": "Maman"
+      },
+      "lock/1/x": {
+        "source": "The detective said you were very helpful. Call me tonight.",
+        "es": "El detective me dijo que le ayudaste mucho. Llámame esta noche.",
+        "fr": "L'inspecteur m'a dit que tu l'avais beaucoup aidé. Appelle-moi ce soir."
+      },
+      "recentSearches/0/q": {
+        "source": "giving a statement to police under 18",
+        "es": "declarar ante la policía siendo menor de edad",
+        "fr": "faire une déposition à la police mineur"
+      },
+      "recentSearches/1/q": {
+        "source": "hanseong statement",
+        "es": "comunicado hanseong",
+        "fr": "communiqué hanseong"
+      },
+      "recentSearches/2/q": {
+        "source": "film night windows hanseong",
+        "es": "fotografiar ventanas de noche hanseong película",
+        "fr": "soirée cinéma fenêtres hanseong"
+      },
+      "recentSearches/3/q": {
+        "source": "minimum size for end credits on projector",
+        "es": "tamaño mínimo créditos finales proyector",
+        "fr": "taille minimum du générique sur vidéoprojecteur"
+      },
+      "recentSearches/4/q": {
+        "source": "report an image of a student",
+        "es": "denunciar foto de un alumno",
+        "fr": "signaler une image d’un élève"
+      },
+      "recentSearches/5/q": {
+        "source": "how to report bullying anonymously",
+        "es": "cómo denunciar acoso escolar de forma anónima",
+        "fr": "comment signaler du harcèlement anonymement"
+      }
+    },
+    "sehyun": {
+      "label": {
+        "source": "Choi Sehyun · archived iPhone",
+        "es": "Choi Sehyun · iPhone archivado",
+        "fr": "Choi Sehyun · iPhone archivé"
+      },
+      "source": {
+        "source": "Archived image · 2025 inquiry CSH-2025-0215",
+        "es": "Copia archivada · investigación de 2025 CSH-2025-0215",
+        "fr": "Image archivée · Enquête 2025 CSH-2025-0215"
+      },
+      "sub": {
+        "source": "Imaged 16 Feb 2025 · released from the archive to this case",
+        "es": "Copia del 16 de febrero de 2025 · recuperada del archivo para este caso",
+        "fr": "Copie du 16 févr. 2025 · versée à ce dossier depuis les archives"
+      },
+      "wallpaper/label": {
+        "source": "Robotics club, first prototype",
+        "es": "Club de robótica, primer prototipo",
+        "fr": "Robotics club, premier prototype"
+      },
+      "backup": {
+        "source": "Partial image. Family-restricted contacts withheld by archive policy.",
+        "es": "Copia parcial. Los contactos familiares restringidos se han ocultado conforme a la política del archivo.",
+        "fr": "Image partielle. Contacts restreints par la famille retenus par la politique d'archivage."
+      },
+      "lock/0/title": {
+        "source": "Restricted contact",
+        "es": "Contacto restringido",
+        "fr": "Contact restreint"
+      },
+      "lock/0/x": {
+        "source": "3 missed calls",
+        "es": "3 llamadas perdidas",
+        "fr": "3 appels manqués"
+      },
+      "lock/1/title": {
+        "source": "Mom",
+        "es": "Mamá",
+        "fr": "Maman"
+      },
+      "lock/1/x": {
+        "source": "Sehyun-ah, did you eat dinner? Mom is on the late shift, call tomorrow ❤️",
+        "es": "Sehyun-ah, ¿has cenado? Mamá tiene turno de noche, llámame mañana ❤️",
+        "fr": "Sehyun-ah, tu as dîné ? Maman est de fermeture, appelle-moi demain ❤️"
+      },
+      "lock/2/title": {
+        "source": "Dahye",
+        "es": "Dahye",
+        "fr": "Dahye"
+      },
+      "lock/2/x": {
+        "source": "please just text me back. even one word",
+        "es": "por favor contéstame. aunque sea una palabra",
+        "fr": "réponds-moi stp. même juste un mot"
+      },
+      "lock/3/title": {
+        "source": "Calendar",
+        "es": "Calendario",
+        "fr": "Calendrier"
+      },
+      "lock/3/x": {
+        "source": "hyung visit? (if his case ends)",
+        "es": "viene hyung? (si termina el caso)",
+        "fr": "hyung vient ? (s'il finit son affaire)"
+      },
+      "recentSearches/0/q": {
+        "source": "transfer request mid year",
+        "es": "solicitar traslado a mitad de año",
+        "fr": "demande de transfert en cours d’année"
+      },
+      "recentSearches/1/q": {
+        "source": "hanseong counselling hours",
+        "es": "horario de orientación hanseong",
+        "fr": "horaires psychologue hanseong"
+      },
+      "recentSearches/2/q": {
+        "source": "regional olympiad results",
+        "es": "resultados olimpiada regional",
+        "fr": "résultats olympiades régionales"
+      },
+      "recentSearches/3/q": {
+        "source": "line follower confused by shadows",
+        "es": "robot seguidor de línea se confunde con las sombras",
+        "fr": "robot suiveur de ligne perturbé par les ombres"
+      },
+      "recentSearches/4/q": {
+        "source": "robotics regional engineering prize",
+        "es": "premio regional de ingeniería robótica",
+        "fr": "robotique prix régional d’ingénierie"
+      }
+    },
+    "seokjin_work": {
+      "label": {
+        "source": "Det. Kim Seokjin’s iPhone",
+        "es": "iPhone del inspector Kim Seokjin",
+        "fr": "iPhone de l’inspecteur Kim Seokjin"
+      },
+      "source": {
+        "source": "The phone in your hand",
+        "es": "El teléfono que tienes en la mano",
+        "fr": "Le téléphone dans ta main"
+      },
+      "sub": {
+        "source": "Work phone · issued to Det. Kim Seokjin",
+        "es": "Teléfono de trabajo · asignado al inspector Kim Seokjin",
+        "fr": "Téléphone de travail · délivré au Dét. Kim Seokjin"
+      },
+      "wallpaper/label": {
+        "source": "Default",
+        "es": "Predeterminado",
+        "fr": "Par défaut"
+      },
+      "lock/0/title": {
+        "source": "Chief Oh",
+        "es": "Jefe Oh",
+        "fr": "Chef Oh"
+      },
+      "lock/0/x": {
+        "source": "Mayor's office has rung twice. I need something for press by noon. Facts only. Keep the family out of it.",
+        "es": "El despacho del alcalde ha llamado dos veces. Necesito información para la prensa antes del mediodía. Solo hechos. Deja a la familia al margen.",
+        "fr": "Le cabinet du maire a appelé deux fois. Il me faut des éléments pour la presse avant midi. Uniquement les faits. Laisse la famille en dehors de ça."
+      },
+      "lock/1/title": {
+        "source": "Office of the Principal",
+        "es": "Dirección",
+        "fr": "Bureau du proviseur"
+      },
+      "lock/1/x": {
+        "source": "Records for Park Jimin",
+        "es": "Expediente de Park Jimin",
+        "fr": "Dossier de Park Jimin"
+      },
+      "recentSearches/0/q": {
+        "source": "Seoul Courier Hanseong",
+        "es": "seoul courier hanseong",
+        "fr": "Seoul Courier Hanseong"
+      },
+      "recentSearches/1/q": {
+        "source": "Hanseong Hall A visitor entrance",
+        "es": "entrada de visitas residencia a hanseong",
+        "fr": "Hanseong entrée visiteurs hall A"
+      },
+      "recentSearches/2/q": {
+        "source": "Moon Iseul",
+        "es": "Moon Iseul",
+        "fr": "Moon Iseul"
+      },
+      "recentSearches/3/q": {
+        "source": "Hanseong Academy office hours",
+        "es": "horario de secretaría academia hanseong",
+        "fr": "horaires secrétariat lycée Hanseong"
+      },
+      "recentSearches/4/q": {
+        "source": "Park Geunhee budget hearings",
+        "es": "audiencias presupuesto park geunhee",
+        "fr": "Park Geunhee auditions budget"
+      },
+      "recentSearches/5/q": {
+        "source": "coffee pot 30 cm cupboard",
+        "es": "cafetera armario 30 cm",
+        "fr": "cafetière placard 30 cm"
+      }
+    },
+    "seokjin": {
+      "label": {
+        "source": "Kim Seokjin · personal iPhone",
+        "es": "Kim Seokjin · iPhone personal",
+        "fr": "Kim Seokjin · iPhone personnel"
+      },
+      "source": {
+        "source": "Forensic image · added by Det. Kim Namjoon",
+        "es": "Copia forense · incorporada por el inspector Kim Namjoon",
+        "fr": "Image médico-légale · ajouté par Det. Kim Namjoon"
+      },
+      "sub": {
+        "source": "Imaged 3 Mar 2026 · scene-photo policy",
+        "es": "Copia del 3 de marzo de 2026 · protocolo de fotografías de la escena",
+        "fr": "Imaged 3 mars 2026 · scene-photo policy"
+      },
+      "wallpaper/label": {
+        "source": "Seoul at night, from the 7th floor",
+        "es": "Seúl de noche desde el séptimo piso",
+        "fr": "Séoul la nuit, du 7ème étage"
+      },
+      "lock/0/title": {
+        "source": "Mom",
+        "es": "Mamá",
+        "fr": "Maman"
+      },
+      "lock/0/x": {
+        "source": "There's rice in the freezer. You can heat it in the container. Call me when you get home.",
+        "es": "Hay arroz en el congelador. Puedes calentarlo en el recipiente. Llámame cuando llegues a casa.",
+        "fr": "Il y a du riz au congélateur. Tu peux le réchauffer dans la boîte. Appelle-moi quand tu rentreras."
+      },
+      "recentSearches/0/q": {
+        "source": "choi sehyun hanseong",
+        "es": "choi sehyun hanseong",
+        "fr": "choi sehyun hanseong"
+      },
+      "recentSearches/1/q": {
+        "source": "white chrysanthemums",
+        "es": "crisantemos blancos",
+        "fr": "chrysanthèmes blancs"
+      },
+      "recentSearches/2/q": {
+        "source": "Hanseong library visitor hours",
+        "es": "horario de visitas biblioteca hanseong",
+        "fr": "horaires visiteurs bibliothèque Hanseong"
+      },
+      "recentSearches/3/q": {
+        "source": "how long do schools keep cctv footage",
+        "es": "cuánto tiempo guardan los colegios los videos de seguridad",
+        "fr": "combien de temps les écoles gardent les images de vidéosurveillance"
+      },
+      "recentSearches/4/q": {
+        "source": "how to wash old wool mittens",
+        "es": "cómo lavar manoplas viejas de lana",
+        "fr": "comment laver de vieilles moufles en laine"
+      }
+    },
+    "namjoon": {
+      "label": {
+        "source": "Det. Kim Namjoon · confidential archive",
+        "es": "Inspector Kim Namjoon · archivo confidencial",
+        "fr": "Det. Kim Namjoon · archives confidentielles"
+      },
+      "source": {
+        "source": "Epilogue · the other detective",
+        "es": "Epílogo · el otro inspector",
+        "fr": "Epilogue · l'autre détective"
+      },
+      "sub": {
+        "source": "Det. Kim Namjoon’s phone, after",
+        "es": "Teléfono del inspector Kim Namjoon, después",
+        "fr": "Le téléphone de Kim Namjoon, après"
+      },
+      "wallpaper/label": {
+        "source": "Busan, home",
+        "es": "Busan, en casa",
+        "fr": "Busan, chez soi"
+      },
+      "lock/0/title": {
+        "source": "Jiwoo ❤️",
+        "es": "Jiwoo ❤️",
+        "fr": "Jiwoo"
+      },
+      "lock/0/x": {
+        "source": "please come home. if you change your mind again in the morning i'll drive you back myself",
+        "es": "ven a casa por favor. si mañana vuelves a cambiar de opinión te llevo yo",
+        "fr": "rentre stp. si tu changes encore d'avis demain matin je te ramène moi-même"
+      },
+      "recentSearches/0/q": {
+        "source": "send a tip to the seoul courier",
+        "es": "enviar una pista al seoul courier",
+        "fr": "envoyer une information au seoul courier"
+      },
+      "recentSearches/1/q": {
+        "source": "choi sehyun 2025",
+        "es": "choi sehyun 2025",
+        "fr": "choi sehyun 2025"
+      },
+      "recentSearches/2/q": {
+        "source": "hanseong main building roof cameras",
+        "es": "cámaras de la azotea edificio principal hanseong",
+        "fr": "caméras toit bâtiment principal hanseong"
+      },
+      "recentSearches/3/q": {
+        "source": "puzzle frame odd sizes",
+        "es": "marcos para rompecabezas medidas especiales",
+        "fr": "cadre de puzzle dimensions atypiques"
+      }
+    },
+    "jaehyun": {
+      "source": {
+        "source": "Limited extraction · guardian consent",
+        "es": "Extracción limitada · consentimiento del tutor",
+        "fr": "Extraction limitée · accord du représentant légal"
+      },
+      "backup": {
+        "source": "Selected messages, social accounts, contacts, calls, photographs, notes, calendar and Safari history",
+        "es": "Selección de mensajes, cuentas de redes sociales, contactos, llamadas, fotografías, notas, calendario e historial de Safari",
+        "fr": "Messages, comptes sociaux, contacts, appels, photos, notes, calendrier et historique Safari sélectionnés"
+      },
+      "label": {
+        "source": "Lee Jaehyun’s iPhone",
+        "es": "iPhone de Lee Jaehyun",
+        "fr": "iPhone de Lee Jaehyun"
+      },
+      "sub": {
+        "source": "Selected records · 20 Feb 2026, 18:30",
+        "es": "Selección de registros · 20 de febrero de 2026, 18:30",
+        "fr": "Données sélectionnées · 20 févr. 2026, 18 h 30"
+      },
+      "wallpaper/label": {
+        "source": "Dark gradient",
+        "es": "Degradado oscuro",
+        "fr": "Dégradé sombre"
+      },
+      "recentSearches/0/q": {
+        "source": "slideshow music no copyright",
+        "es": "música sin derechos para presentación de fotos",
+        "fr": "musique diaporama libre de droits"
+      },
+      "recentSearches/1/q": {
+        "source": "can police see deleted instagram posts",
+        "es": "puede la policía ver publicaciones borradas de instagram",
+        "fr": "la police peut voir les posts instagram supprimés"
+      },
+      "recentSearches/2/q": {
+        "source": "hanseong academy news",
+        "es": "noticias academia hanseong",
+        "fr": "académie hanseong actualités"
+      },
+      "recentSearches/3/q": {
+        "source": "can a school see who used a door code",
+        "es": "puede el colegio saber quién usó el código de una puerta",
+        "fr": "une école peut voir qui a utilisé un code de porte"
+      },
+      "recentSearches/4/q": {
+        "source": "does hanseong admin building have cameras",
+        "es": "hay cámaras en el edificio administrativo de hanseong",
+        "fr": "est ce que le bâtiment administratif de hanseong a des caméras"
+      },
+      "recentSearches/5/q": {
+        "source": "iphone storage system data",
+        "es": "almacenamiento iphone datos del sistema",
+        "fr": "iphone stockage données système"
+      },
+      "recentSearches/6/q": {
+        "source": "photo credit under yearbook group picture",
+        "es": "crédito de foto debajo de foto grupal anuario",
+        "fr": "crédit photo sous une photo de classe"
+      },
+      "recentSearches/7/q": {
+        "source": "black phone case clear edges",
+        "es": "funda negra con bordes transparentes",
+        "fr": "coque noire iphone bords transparents"
+      },
+      "recentSearches/8/q": {
+        "source": "media arts university portfolio requirements",
+        "es": "requisitos portafolio universidad de artes audiovisuales",
+        "fr": "portfolio arts médiatiques université exigences"
+      }
+    },
+    "mingyu": {
+      "source": {
+        "source": "Limited extraction · guardian consent",
+        "es": "Extracción limitada · consentimiento del tutor",
+        "fr": "Extraction limitée · accord du représentant légal"
+      },
+      "backup": {
+        "source": "Selected messages, social accounts, contacts, calls, photographs, notes, calendar and Safari history",
+        "es": "Selección de mensajes, cuentas de redes sociales, contactos, llamadas, fotografías, notas, calendario e historial de Safari",
+        "fr": "Messages, comptes sociaux, contacts, appels, photos, notes, calendrier et historique Safari sélectionnés"
+      },
+      "label": {
+        "source": "Kim Mingyu’s iPhone",
+        "es": "iPhone de Kim Mingyu",
+        "fr": "iPhone de Kim Mingyu"
+      },
+      "sub": {
+        "source": "Selected records · 20 Feb 2026, 19:05",
+        "es": "Selección de registros · 20 de febrero de 2026, 19:05",
+        "fr": "Données sélectionnées · 20 févr. 2026, 19 h 05"
+      },
+      "wallpaper/label": {
+        "source": "Blue gradient",
+        "es": "Degradado azul",
+        "fr": "Dégradé bleu"
+      },
+      "recentSearches/0/q": {
+        "source": "basketball shoes squeak on indoor court",
+        "es": "zapatillas de básquet chirrían en cancha cubierta",
+        "fr": "chaussures de basket qui grincent parquet"
+      },
+      "recentSearches/1/q": {
+        "source": "do i need a parent for a police interview korea",
+        "es": "necesito que venga mi padre para declarar ante la policía corea",
+        "fr": "faut il un parent pour une audition de police corée"
+      },
+      "recentSearches/2/q": {
+        "source": "cant sleep after friend died",
+        "es": "no puedo dormir desde que murió mi amigo",
+        "fr": "pas dormir après la mort d’un ami"
+      },
+      "recentSearches/3/q": {
+        "source": "hanseong academy student",
+        "es": "alumno academia hanseong",
+        "fr": "académie hanseong élève"
+      },
+      "recentSearches/4/q": {
+        "source": "how to wash knee sleeves",
+        "es": "cómo lavar rodilleras",
+        "fr": "comment laver genouillères sport"
+      },
+      "recentSearches/5/q": {
+        "source": "basketball size for primary school",
+        "es": "tamaño balón de básquet para primaria",
+        "fr": "taille ballon de basket école primaire"
+      },
+      "recentSearches/6/q": {
+        "source": "grey cashmere scarf women",
+        "es": "bufanda gris de cachemira mujer",
+        "fr": "écharpe cachemire grise femme"
+      }
+    }
+  },
+  "convs": {
+    "c_family": {
+      "name": {
+        "source": "Park family 🏠",
+        "es": "Familia Park 🏠",
+        "fr": "Famille Park 🏠"
+      }
+    },
+    "c_center": {
+      "name": {
+        "source": "center table 🍽",
+        "es": "mesa del centro 🍽",
+        "fr": "table du milieu 🍽"
+      }
+    },
+    "c_hdance": {
+      "name": {
+        "source": "dance club 🕺 (seniors)",
+        "es": "club de danza 🕺 (último curso)",
+        "fr": "club de danse 🕺 (terminales)"
+      }
+    },
+    "c_s_hyung": {
+      "note": {
+        "source": "On Choi Sehyun’s archived image this conversation was withheld under the family-restriction policy until the registry check of March 2026.",
+        "es": "En la copia archivada de Choi Sehyun, esta conversación permaneció oculta por la política de protección de datos familiares hasta la consulta del registro en marzo de 2026.",
+        "fr": "Sur l'image archivée de Choi Sehyun, cette conversation a été retenue en vertu de la politique de restriction familiale jusqu'à la vérification du registre de mars 2026."
+      }
+    },
+    "c_s_schol": {
+      "name": {
+        "source": "scholarship kids 🫡",
+        "es": "los becados 🫡",
+        "fr": "les boursiers 🫡"
+      }
+    },
+    "c_i_edits": {
+      "name": {
+        "source": "yearbook 📸",
+        "es": "anuario 📸",
+        "fr": "album de promo 📸"
+      }
+    },
+    "c_i_pencil": {
+      "name": {
+        "source": "robotics club 🤖",
+        "es": "club de robótica 🤖",
+        "fr": "club de robotique 🤖"
+      }
+    },
+    "c_lx_squad": {
+      "name": {
+        "source": "tues/thurs q 🎮",
+        "es": "partida martes y jueves 🎮",
+        "fr": "q mardi/jeudi 🎮"
+      }
+    }
+  },
+  "calls": {
+    "k_sj_0215": {
+      "note": {
+        "source": "Declined while in an interview room.",
+        "es": "Llamada rechazada durante una entrevista.",
+        "fr": "Refusé pendant une audition."
+      }
+    }
+  },
+  "reddit": {
+    "main": {
+      "description": {
+        "source": "A place to follow public reporting on what happened to Park Jimin at Hanseong Academy. Times are local to Seoul.",
+        "es": "Espacio para seguir las noticias sobre lo ocurrido con Park Jimin en la Academia Hanseong. Todas las horas corresponden a Seúl.",
+        "fr": "Ici, on suit les informations publiques sur ce qui est arrivé à Park Jimin à l’académie Hanseong. Les heures indiquées sont celles de Séoul."
+      },
+      "rules/0": {
+        "source": "Link the public source when you make a factual claim.",
+        "es": "Si afirmas algo como un hecho, enlaza la fuente pública.",
+        "fr": "Pour toute affirmation factuelle, donnez un lien vers une source publique."
+      },
+      "rules/1": {
+        "source": "Keep students’ names and identifying details out of speculation.",
+        "es": "Si estás especulando, no incluyas nombres ni datos que permitan identificar a los alumnos.",
+        "fr": "Ne donnez ni nom ni détail permettant d’identifier un élève dans vos hypothèses."
+      },
+      "rules/2": {
+        "source": "Label guesses and correct them if the reporting changes.",
+        "es": "Indica cuándo se trata de una hipótesis y corrígela si cambia la información.",
+        "fr": "Signalez clairement vos hypothèses et corrigez-les si de nouveaux éléments sont publiés."
+      }
+    }
+  }
+}
