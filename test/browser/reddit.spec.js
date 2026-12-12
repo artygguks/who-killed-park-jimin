@@ -131,9 +131,11 @@ const url = process.env.BASE_URL || 'http://127.0.0.1:8765/';
       NS.ui.openEvidence({ v: 'request', id: 'r_last' });
     });
     await page.locator('[data-a=attach][data-id=r_last]').tap();
+    // Since #96 only evidence that matches the open lead can be selected. A Reddit post is
+    // refused at selection with a toast; nothing is sent and no attempt is counted.
     await page.locator(`[data-a=toggleSel][data-k="${key}"]`).tap();
-    await page.locator('#sendReq').tap();
-    await page.getByText('Ça vient d’où, d’un forum ? Il nous faut du solide.', { exact: true }).waitFor();
+    await page.getByText('Cette preuve ne correspond pas à cette piste.', { exact: true }).waitFor();
+    assert.equal(await page.locator('#sendReq').isDisabled(), true);
     assert.equal(await page.evaluate(() => NS.S.reqTries.r_last || 0), 0);
     assert.equal(await page.evaluate(() => NS.has('req:r_last')), false);
 
@@ -148,13 +150,10 @@ const url = process.env.BASE_URL || 'http://127.0.0.1:8765/';
         return saved;
       }, { track, actualProof }), [true, true]);
       const choose = key => page.locator(`[data-a=toggleSel][data-k="${key}"]`).tap();
-      await choose(key);
       await choose(track);
-      await page.locator('#sendReq').tap();
-      await page.getByText('L’historique d’écoute ne nous dit pas ce qui s’est passé. Tu as trouvé autre chose ?', { exact: true }).waitFor();
+      await page.getByText('Cette preuve ne correspond pas à cette piste.', { exact: true }).first().waitFor();
+      assert.equal(await page.locator('#sendReq').isDisabled(), true);
       assert.equal(await page.evaluate(() => NS.S.reqTries.r_last || 0), 0);
-      assert.equal(await page.evaluate(() => NS.has('req:r_last')), false);
-      await choose(key);
       await choose(actualProof);
       await page.locator('#sendReq').tap();
       await page.waitForFunction(() => NS.has('req:r_last'));

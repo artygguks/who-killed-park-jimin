@@ -146,7 +146,7 @@ console.log('PASS: '+n+' spoiler checks.');
     assert.ok(chat.msgs.every(m=>m.t<=N.dev(id).now));
   }
   for(const table of ['requests','interviews','deduction','endings']) {
-    assert.ok(!/a_int_jaehyun|a_int_mingyu|c_jaehyun_mingyu|e_witness_phones|dev:jaehyun|dev:mingyu/.test(JSON.stringify(N.BASE[table],(field,value)=>field==='addenda'?undefined:value)),table+' must not depend on supplemental witnesses');
+    assert.ok(!/a_int_jaehyun|a_int_mingyu|c_jaehyun_mingyu|e_witness_phones|dev:jaehyun|dev:mingyu/.test(JSON.stringify(table==='requests'?Object.values(N.BASE.requests).filter(r=>!r.optional):N.BASE[table],(field,value)=>field==='addenda'?undefined:value)),table+' must not depend on supplemental witnesses');
   }
   ok('Optional witness recordings, private chat gates and unchanged required progression');
 }

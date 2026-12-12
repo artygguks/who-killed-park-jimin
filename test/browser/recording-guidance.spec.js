@@ -43,10 +43,11 @@ const engine = process.env.BROWSER === 'webkit' ? webkit : chromium;
       await page.evaluate(() => NS.ui.openEvidence({ v: 'root' }));
       await page.locator('.view [data-a=hint]').tap();
       const sheet = page.locator('.sheet.on');
-      await sheet.locator('[data-a=reviewCaseRecordings]').tap();
-      await page.waitForFunction(() => NS.D().app === 'voicememos');
+      // Since the stall fix (audit, 12 Dec) Stuck? names the exact recording that blocks the next lead.
+      await sheet.locator('[data-a=hintItem][data-k="audio:a_int_jk"]').tap();
+      await page.waitForFunction(() => NS.D().app === 'voicememos' && NS.ui.route()?.id === 'a_int_jk');
       await sheet.waitFor({ state: 'hidden' });
-      await page.locator('[data-a=memo][data-id=a_int_jk]').waitFor();
+      assert.equal(await page.evaluate(() => NS.has('heard:a_int_jk')), false, 'opening the recording does not grant review');
       await page.evaluate(() => {
         NS.S.flags['heard:a_int_jk'] = true;
         NS.ui.openEvidence({ v: 'files' });

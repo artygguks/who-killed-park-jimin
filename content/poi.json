@@ -261,6 +261,23 @@
           "saved:notes:n_jae_motive|seen:notes:n_jae_motive|view:n_jae_motive"
         ],
         "x": "Jimin threatened to identify Jaehyun as the account operator if questioned by the school. Jaehyun feared expulsion and requested a meeting that evening. The start of his gaming session is unverified."
+      },
+      {
+        "id": "lx_p1",
+        "k": "Tuesday night",
+        "x": "Says he was gaming in his room until two. Called Jimin at 21:03 and 21:19. Neither call was answered.",
+        "req": [
+          "saved:calls:lx_k_jae2|seen:calls:lx_k_jae2|view:lx_k_jae2|saved:calls:lx_k_jae1|seen:calls:lx_k_jae1|view:lx_k_jae1",
+          "!req:r_jae_night"
+        ]
+      },
+      {
+        "id": "lx_p2",
+        "k": "Tuesday night",
+        "x": "Left his game at 21:02 and asked Mingyu for an alibi at 00:41. Ms Ahn's code opened the counselling corridor from 21:11 to 21:34. He was in the admin wing, not the Main Building.",
+        "req": [
+          "req:r_jae_night"
+        ]
       }
     ],
     "id": "poi_jaehyun"

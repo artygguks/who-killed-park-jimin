@@ -41,7 +41,7 @@ const url = process.env.BASE_URL || 'http://127.0.0.1:8765/';
     const quietNote = page.locator('[data-a=note][data-id=n_s_quiet]');
     const seoulTitle = await seoulNote.locator('.rt').innerText();
     assert.notEqual(seoulTitle, 'things i like about seoul');
-    await assertMatches(notesSearch, seoulNote, [seoulTitle, 'things i like about seoul', 'le fleuve', 'the river']);
+    await assertMatches(notesSearch, seoulNote, [seoulTitle, 'things i like about seoul', 'le fleuve', 'river at 6am']);
     for (const query of ['le couloir principal', 'the main corridor']) {
       await notesSearch.fill(query);
       assert.equal(await quietNote.isVisible(), false, 'Locked note body should not be indexed');

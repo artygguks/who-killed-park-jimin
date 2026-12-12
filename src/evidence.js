@@ -507,27 +507,119 @@
     if (D.app === 'messages' && NS.S.active === NS.mainDev() && r && r.v === 'conv') { var c = NS.rec('convs', r.id); return (c && c.live) || null; }
     return null;
   };
-  function outstandingReview() {
-    if (!NS.has('req:r_social') || NS.has('req:r_contra')) return '';
-    var target = NS.requestsVisible().find(function (q) { return q.id === 'r_yoongi'; });
-    var route, label;
-    if (target) { route = 'request'; label = target.title; }
-    else {
-      target = NS.list('interviews').find(function (iv) { return !iv.optional && !NS.has('iv:' + iv.id) && NS.okReal(iv.req); });
-      if (target) { route = 'interview'; label = target.title; }
-    }
-    if (!target) {
-      var pending = [].concat(NS.rec('requests', 'r_contra').req || []).find(function (req) {
-        return req.startsWith('heard:') && !NS.has(req);
+  /* Stuck guidance (audit 12 Dec): a required lead, interview or the reconstruction can be
+     hidden until the player has reviewed specific material (release gates in reader-release.js).
+     The hints share those gates, so without this the player saw "Nothing is blocking you".
+     Point at the first thing the player can act on now, without naming anything not yet reachable. */
+  function deviceOpen(id) { return NS.devAuthorized(id) && (NS.has('in:' + id) || !NS.dev(id).passcode); }
+  function reachableKey(key) {
+    var p = String(key).split(':'), t = p[0], id = p[1], work = NS.mainDev();
+    if (t === 't') return !!NS.itemInfo(key);
+    if (t === 'm') {
+      var c = NS.rec('convs', id); if (!c) return null;
+      var dv = (c.devices || []).find(function (d) {
+        return deviceOpen(d) && NS.convsFor(d, c.app || 'messages').some(function (x) { return x.id === id; }) &&
+          (NS.msgsFor(c, d).some(function (x) { return x.id === p[2]; }) ||
+           (c.msgs || []).some(function (m) { return m.id === p[2] && m.draft && m.on === d && NS.okReal(m.req) && NS.timeOk(m.t, d); }));
       });
-      var audio = pending && NS.rec('audio', pending.slice(6));
-      if (audio && NS.visible(audio, NS.mainDev())) {
-        return '<p class="hintp">' + esc(NS.tr('One recording still needs review.')) + '</p><button class="bigbtn sec" data-a="hintRecording" data-id="' + esc(audio.id) + '">' + esc(NS.tr(audio.title)) + '</button>';
-      }
-      return '';
+      return dv || null;
     }
-    return '<p class="hintp">' + esc(NS.tr('There is still an open question in this file.')) + '</p><button class="bigbtn sec" data-a="hintFile" data-v="' + route + '" data-id="' + esc(target.id) + '">' + esc(NS.tr(label)) + '</button>';
+    var r = NS.rec(t, p.slice(1).join(':')); if (!r || !NS.okReal(r.req)) return null;
+    if (r.deleted && !NS.okReal(r.delReq || 'never')) return null;
+    if (t === 'posts') return NS.devList().some(function (d) { return (d.apps || []).indexOf(r.app || 'glimpse') >= 0 && deviceOpen(d.id) && NS.visible(r, d.id) && r.t <= NS.socialNow(d.id); }) || null;
+    var devs = !r.device || r.device === 'evidence' ? [work] : [].concat(r.device);
+    return devs.find(function (d) {
+      if (!deviceOpen(d) || !NS.visible(r, d)) return false;
+      return !(t === 'photos' && r.hidden && !NS.okReal(NS.dev(d).hiddenReq || 'never'));
+    }) || null;
   }
+  function termKey(term) {
+    var c = term.indexOf(':'), type = term.slice(0, c), id = term.slice(c + 1);
+    if (type === 'heard') return 'audio:' + id;
+    if (type === 'saved' || type === 'seen') return id;
+    if (type === 'view') { var table = NS.TABLES.find(function (x) { return x !== 'm' && NS.rec(x, id); }); return table ? table + ':' + id : null; }
+    return null;
+  }
+  function pointerFor(condition, depth) {
+    if (depth > 3 || NS.okReal(condition)) return null;
+    var parts = String(condition).split('|');
+    for (var i = 0; i < parts.length; i++) {
+      var term = parts[i].trim(); if (!term || term[0] === '!') continue;
+      var c = term.indexOf(':'), type = term.slice(0, c), id = term.slice(c + 1);
+      if (type === 'req') {
+        var lead = NS.rec('requests', id); if (!lead || NS.S.reqDone[id] || NS.has('req:' + id)) continue;
+        if (NS.okReal(lead.req)) return { kind: 'lead', id: id, label: lead.title };
+        var inner = pointerForRecord(lead, depth + 1); if (inner) return inner;
+      } else if (type === 'iv') {
+        var iv = NS.rec('interviews', id); if (!iv) continue;
+        if (NS.okReal(iv.req)) return { kind: 'interview', id: id, label: iv.title };
+        var deeper = pointerForRecord(iv, depth + 1); if (deeper) return deeper;
+      } else if (type === 'in') {
+        if (NS.devAuthorized(id)) return { kind: 'phone', id: id, label: NS.dev(id).label || id };
+      } else {
+        var key = termKey(term), dev = key && reachableKey(key);
+        if (!dev) continue;
+        var info = NS.itemInfo(key); if (!info) continue;
+        var label = key.indexOf('m:') === 0 ? NS.convTitle(NS.rec('convs', key.split(':')[1]), typeof dev === 'string' ? dev : NS.mainDev()) : info.title;
+        return { kind: type === 'heard' ? 'recording' : 'item', key: key, label: label || info.title };
+      }
+    }
+    return null;
+  }
+  function pointerForRecord(rec, depth) {
+    var reqs = [].concat(rec && rec.req || []);
+    for (var i = 0; i < reqs.length; i++) { var hit = pointerFor(reqs[i], depth || 0); if (hit) return hit; }
+    return null;
+  }
+  // Leads the story cannot finish without: those that advance the case (phase, flag, phone),
+  // plus every lead another required gate names. Side leads never block the ending.
+  function requiredLeadIds() {
+    var ids = {}, queue = [];
+    NS.list('requests').forEach(function (q) {
+      if (!q.optional && (q.success || []).some(function (a) { return a.phase || a.flag || a.device; })) { ids[q.id] = 1; queue.push(q); }
+    });
+    var d = NS.rec('deduction', 'main'); if (d) queue.push(d);
+    NS.list('interviews', function (iv) { return !iv.optional; }).forEach(function (iv) { queue.push(iv); });
+    while (queue.length) {
+      [].concat(queue.shift().req || []).join('|').split('|').forEach(function (term) {
+        var id = term.trim().indexOf('req:') === 0 ? term.trim().slice(4) : null, q = id && NS.rec('requests', id);
+        if (q && !ids[id]) { ids[id] = 1; queue.push(q); }
+      });
+    }
+    return ids;
+  }
+  NS.stuckPointer = function () {
+    var need = requiredLeadIds();
+    var leads = NS.list('requests', function (q) { return need[q.id] && !NS.S.reqDone[q.id] && !NS.has('req:' + q.id); }).sort(function (a, b) { return (a.order || 0) - (b.order || 0); });
+    for (var i = 0; i < leads.length; i++) {
+      var hit = NS.okReal(leads[i].req) ? { kind: 'lead', id: leads[i].id, label: leads[i].title } : pointerForRecord(leads[i], 0);
+      if (hit) return hit;
+    }
+    var ivs = NS.list('interviews', function (iv) { return !iv.optional && !NS.has('iv:' + iv.id); });
+    for (var j = 0; j < ivs.length; j++) { var p = NS.okReal(ivs[j].req) ? { kind: 'interview', id: ivs[j].id, label: ivs[j].title } : pointerForRecord(ivs[j], 0); if (p) return p; }
+    var d = NS.rec('deduction', 'main');
+    if (d && !NS.has('deduced')) return NS.okReal(d.req) ? { kind: 'deduce', label: 'Reconstruct the case' } : pointerForRecord(d, 0);
+    return null;
+  };
+  function outstandingReview() {
+    var p = NS.stuckPointer(); if (!p) return '';
+    var why = {
+      lead: 'There is still an open question in this file.',
+      interview: 'There is still an open question in this file.',
+      deduce: 'There is still an open question in this file.',
+      recording: 'One recording still needs review. Play it to the end, or open the transcript and read every line.',
+      item: 'Something already on file still needs a proper look. Open it and read it carefully.',
+      phone: 'A phone in the case still needs to be opened and looked through.'
+    }[p.kind];
+    var action = p.kind === 'lead' ? ' data-a="hintFile" data-v="request" data-id="' + esc(p.id) + '"'
+      : p.kind === 'interview' ? ' data-a="hintFile" data-v="interview" data-id="' + esc(p.id) + '"'
+      : p.kind === 'deduce' ? ' data-a="hintFile" data-v="deduce" data-id=""'
+      : p.kind === 'phone' ? ' data-a="hintPhone" data-id="' + esc(p.id) + '"'
+      : ' data-a="hintItem" data-k="' + esc(p.key) + '"';
+    return '<p class="hintp">' + esc(NS.tr(why)) + '</p><button class="bigbtn sec"' + action + '>' + esc(NS.tr(p.label)) + '</button>';
+  }
+  ui.actions.hintPhone = function (el) { ui.closeLayer(); ui.switchDevice(el.dataset.id); };
+  ui.actions.hintItem = function (el) { ui.closeLayer(); NS.openItem(el.dataset.k); };
   ui.actions.hintFile = function (el) { ui.closeLayer(); ui.openEvidence({v:el.dataset.v, id:el.dataset.id}); };
   ui.actions.hintRecording = function (el) { ui.closeLayer(); NS.openItem('audio:' + el.dataset.id); };
   function showHint(more) {
