@@ -6,8 +6,8 @@
       "ask_start|req:r_last"
     ],
     "title": "His last evening",
-    "ask": "Where Jimin spent the evening of the 10th, and who he was last in contact with.",
-    "brief": "Start with Tuesday evening, 10 February. Find evidence of **where Jimin spent the evening** and **who he was in contact with before his phone went quiet**.",
+    "ask": "Where did Jimin spend the evening of the 10th? Who was supposed to join him?",
+    "brief": "Start with Tuesday 10 February. Find out **where Jimin spent the evening** and **who was supposed to meet him there**.",
     "groups": [
       {
         "label": "Where he spent the evening",
@@ -21,7 +21,7 @@
         ]
       },
       {
-        "label": "The last person he was in contact with",
+        "label": "Who was due to meet him",
         "any": [
           "m:c_jh:lib",
           "m:c_jh:here",
@@ -44,7 +44,7 @@
         "d": 3,
         "me": "namjoon",
         "id": "t_alone",
-        "x": "He left a little after nine. Alone. Nothing on the phone after that."
+        "x": "He left a little after nine. Alone. No outgoing messages after that."
       },
       {
         "d": 4,
@@ -75,7 +75,7 @@
           "d_stmt_hoseok",
           "d_stmt_yoongi"
         ],
-        "x": "I've put the four interview summaries in Case Files. There are some pretty different accounts of Jimin."
+        "x": "The four interview summaries are in Case Files. Wait till you hear what they each thought of him."
       },
       {
         "d": 5,
@@ -499,7 +499,7 @@
       {
         "d": 4,
         "me": "namjoon",
-        "x": "It changes what Jimin was. It doesn’t change how he died."
+        "x": "I’d have asked him about those photos myself if I’d seen them last year."
       },
       {
         "d": 9,
@@ -759,7 +759,7 @@
     "brief": "Compare the approved change to the duty rota with the messages about which version the duty desk was using.",
     "groups": [
       {
-        "label": "The calendar amendment",
+        "label": "The approved change to the rota",
         "any": [
           "cal:ev_sjw_off",
           "cal:ev_desk_rota",
@@ -820,12 +820,12 @@
       {
         "d": 4,
         "me": "namjoon",
-        "x": "On the night, half nine, Yoongi texts him “i'm done.” By midnight it’s “answer me”."
+        "x": "At 21:33 he tells Jimin to send them to whoever he likes. By 23:58 he’s asking Jimin to answer him."
       },
       {
         "d": 4,
         "msg": "namjoon",
-        "x": "That gives us a motive, but those messages alone don't place him at the school. His whereabouts have to be established independently."
+        "x": "Keep the July messages with the motive. For his whereabouts we need to go by the hotel records."
       }
     ]
   },
@@ -871,7 +871,7 @@
       {
         "d": 5,
         "msg": "namjoon",
-        "x": "At 00:41. Nobody knew Jimin was dead until five. Whatever he needed covering, it wasn't that."
+        "x": "At 00:41. The guard didn’t find Jimin until 05:20. Why would Jaehyun need an alibi four hours before that?"
       },
       {
         "d": 4,
@@ -882,13 +882,13 @@
         "d": 6,
         "msg": "namjoon",
         "doc": "lx_d_doors",
-        "x": "Only the admin wing has readers. The counselling corridor opened at 21:11 on Ms Ahn's code and closed at 21:34. She was at home in Bundang."
+        "x": "Only the admin wing has readers. Someone used Ms Ahn’s code to get into the counselling corridor at 21:11 and out at 21:34. She was home in Bundang."
       },
       {
         "d": 5,
         "msg": "namjoon",
         "doc": "lx_d_ahn",
-        "x": "She reported her office to Kang the next morning. He told her to keep it quiet while we were on site."
+        "x": "She told Kang the next morning that someone had been in her office. He asked her to keep it to herself while we were there."
       },
       {
         "d": 6,
@@ -898,17 +898,17 @@
       {
         "d": 4,
         "msg": "namjoon",
-        "x": "He did. But that door is on the far side of the admin wing. He was inside it at twenty past nine."
+        "x": "If that was Jaehyun, he was across campus at 21:20. All we have so far is the code."
       },
       {
         "d": 6,
         "me": "namjoon",
-        "x": "Then he's not our problem."
+        "x": "Then we can leave him out of this."
       },
       {
         "d": 5,
         "msg": "namjoon",
-        "x": "He's somebody's problem. Ask him what he was reading."
+        "x": "Ask him about the appointment book first. Ahn says she found it on her desk."
       }
     ]
   }

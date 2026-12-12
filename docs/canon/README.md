@@ -4,6 +4,7 @@ Shared references both assistants keep up to date. The author's story and decisi
 
 | File | Contents | Status |
 |---|---|---|
+| [EDITORIAL-111.md](EDITORIAL-111.md) | EN and FR record checklist, proof groups, Writer protections and new background details | #111 |
 | `TIMELINE.md` | Master chronology, 2025 → epilogue: event time, message time, who knew what and when, player access | #4 |
 | `UNLOCK-MAP.md` | Every device and its unlock conditions | #5 |
 | `CLUE-MATRIX.md` | Every clue: locked / available / discovered / reviewed / saved, and its conditions | #5 |

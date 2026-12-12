@@ -44,9 +44,9 @@ const url = process.env.BASE_URL || 'http://127.0.0.1:8765/';
     await search();
     await result.tap();
     await page.locator('.bb-list').waitFor();
-    const expectedIds = ['#1184', '#1185', '#1179', '#0861', '#0862', '#0863', '#0602'];
-    const englishDates = ['2026.02.11', '2026.02.11', '2026.01.27', '2025.02.17', '2025.02.17', '2025.02.17', '2024.10.09'];
-    const frenchDates = ['11 février 2026', '11 février 2026', '27 janvier 2026', '17 février 2025', '17 février 2025', '17 février 2025', '9 octobre 2024'];
+    const expectedIds = ['#1184', '#1185', '#1183', '#1179', '#1120', '#0861', '#0862', '#0863', '#0602'];
+    const englishDates = ['2026.02.11', '2026.02.11', '2026.02.10', '2026.01.27', '2025.11.24', '2025.02.17', '2025.02.17', '2025.02.17', '2024.10.09'];
+    const frenchDates = ['11 février 2026', '11 février 2026', '10 février 2026', '27 janvier 2026', '24 novembre 2025', '17 février 2025', '17 février 2025', '17 février 2025', '9 octobre 2024'];
     for (const [language, expectedDates] of [['fr', frenchDates], ['en', englishDates]]) {
       await page.evaluate(language => NS.setLanguage(language), language);
       assert.deepEqual(await page.locator('.bb-post .bb-h b').allTextContents(), expectedIds);
@@ -57,6 +57,6 @@ const url = process.env.BASE_URL || 'http://127.0.0.1:8765/';
       assert.equal(await page.evaluate(() => NS.ui.route().id), 'w_bamboo');
     }
     assert.deepEqual(errors, []);
-    console.log('PASS ' + engine.name() + ' all seven Bamboo Forest records, quotes and dates display in English and French after the publication gate');
+    console.log('PASS ' + engine.name() + ' all nine Bamboo Forest records, quotes and dates display in English and French after the publication gate');
   } finally { await browser.close(); }
 })().catch(error => { console.error(error); process.exitCode = 1; });

@@ -1,5 +1,7 @@
 # Unlock map: devices, leads, events and interviews
 
+> December 12 update. See [the release audit](AUDIT-2026-12.md) §13 and [current proof groups](EDITORIAL-111.md#release-proof-groups) for all 14 leads. This older reference predates the two optional motive leads and the expanded witness phones.
+
 Status: analysis document for issue #5. No game content was changed to produce it.
 Source: branch `claude/progression-map-draft` at `e816bcf` (base `main`). Everything below describes the **release build**: `scripts/check.sh` was run, `_site/index.html` was decoded (rows `NS_STORY_ROWS`, XOR key `hanseong-roof-0211`), and the conditions are the ones left after `progression.py` rewrote them at deploy time. Where the source tables in `content/*.json` differ from the release build, the release build is what is documented, and the difference is noted.
 

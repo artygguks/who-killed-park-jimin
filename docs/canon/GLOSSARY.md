@@ -5,7 +5,7 @@ Started with the Jimin phone pass (issue #9). Extend it when you localize anothe
 ## Rules for French
 
 - French lives in `src/locale-data.js`, keyed by the exact English string. Several `Object.assign` blocks exist and the last one wins, so update every occurrence of a key.
-- Author's own French (`meta.json` `frenchEdits`) always wins. None exist yet.
+- Author's own French (`meta.json` `frenchEdits`) always wins. All 917 existing entries are retained in #111. The release reads `src/edition-fr.js` after the base dictionary and applies Writer overrides last. The Reddit app reads its inline French fields.
 - Texting: lowercase, no final full stop, teen forms (t'es, j'sais pas, y a, faut, grave, trop, ouais, mdr where it fits, stp, relax). A full stop inside a bubble still splits it into two bubbles (`NS.textBubbles`), as in English.
 - Times: teens write `21h`, `17h`; adults, school and formal mail write `21 h`. Keep the same ambiguity as the English (for example "7" stays "7").
 - Apostrophe is the typographic one (’). Quotes inside a bubble: « ... » with normal spaces. Space before `:`, `?`, `!`.
