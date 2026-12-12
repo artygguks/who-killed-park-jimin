@@ -281,3 +281,12 @@
 /* Narrow phones: the Evidence tab bar keeps every label readable. */
 @container (max-width:360px){.evtabs{left:8px;right:8px;padding:0 3px}.evtabs button{font-size:9.5px;letter-spacing:-.1px}.evtabs button svg{width:20px;height:20px}}
 .evtabs button.on{background:color-mix(in srgb,var(--blue) 13%,var(--mat-card))}
+
+/* Motion details (pass 3): photos expand, phones swap, saved items acknowledge. */
+.pview{animation:gExpand .34s var(--spring)}
+@keyframes gExpand{from{opacity:0;transform:scale(.94)}to{opacity:1;transform:none}}
+.devswap{transition:opacity .2s var(--ease-out)}
+.appwin.native .bub.saved{transition:box-shadow .3s var(--spring)}
+.toast.on{animation:gToast .42s var(--spring)}
+@keyframes gToast{from{transform:translate(-50%,-14px) scale(.92)}to{transform:translate(-50%,0) scale(1)}}
+.os.reduce .pview,.os.reduce .toast.on{animation:none}

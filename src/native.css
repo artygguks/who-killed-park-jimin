@@ -256,7 +256,6 @@ body.mobile .os .evtabs,body.mobile .os .appwin.native .tabbar{bottom:max(28px,e
 .os .appwin.native .inputbar .glass{background:var(--surface);box-shadow:var(--rim)}
 .os.dark .appwin.native .inputbar .glass{background:#24252c}
 .os .appwin.native .pview .glass-dark{border:1px solid #fff3;box-shadow:inset 0 1px 0 #fff1;background:#272934b3}
-.os .appwin.native .pview .pimg{animation:openStill .24s var(--spring)}
 .os .appwin.native .pview .pfoot{bottom:max(28px,env(safe-area-inset-bottom))}
 .os .appwin.native .pview .phead{background:linear-gradient(#0a0a11b8,transparent);text-shadow:0 1px 4px #000}
 .os .appwin.native .pview .pfoot button{flex:none}
