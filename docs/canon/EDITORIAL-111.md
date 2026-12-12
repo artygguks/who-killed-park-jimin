@@ -36,7 +36,7 @@ Revised includes copy, quote links and date corrections. Preserved covers delibe
 | reddit | 1 | 0 | 1 | 0 |
 | requests | 14 | 5 | 9 | 0 |
 | rposts | 18 | 18 | 0 | 0 |
-| timeline | 33 | 0 | 33 | 0 |
+| timeline | 33 | 1 | 32 | 0 |
 | web | 46 | 2 | 44 | 0 |
 
 ## Editorial coverage
@@ -45,7 +45,7 @@ Revised includes copy, quote links and date corrections. Preserved covers delibe
 - Reviewed 56 conversations, including seven Instagram threads and three X threads. The other 46 include family, classmates, work, group chats and service notifications. 53 new messages sit alongside the original 909. Existing IDs and their relative order remain intact.
 - Reviewed 18 Reddit threads and 146 replies. Changes include French alongside the English fields, a corrected reply parent, competing readings of the same public reports and mundane digressions. Two non-case submissions appear in the anonymous school board.
 - Reviewed the seven follow-ups and their supplements separately from the 23 silent timed recording records. The originals, media, proof groups, optional lead conditions, hidden-record conditions, chapter timing and endings are unchanged by this pass.
-- Checked French at Reader runtime against 422 added dictionary entries and 917 existing Writer entries. The Writer entries retain precedence. The Reddit app reads its own localized fields.
+- Checked French at Reader runtime against 424 added dictionary entries and 917 existing Writer entries. The Writer entries retain precedence. The Reddit app reads its own localized fields.
 - Kept 132 Writer-edited records intact. The four camera-roll date fixes affect only non-Writer metadata. No replacement images, game features or new mandatory evidence.
 
 ## Story and chronology notes
@@ -89,7 +89,7 @@ Use the conversation and social rows below for nested counts. Counts include inh
 | `c_family` | 18 | 2 | 0 | 16 |
 | `c_jihyun` | 32 | 2 | 5 | 25 |
 | `c_jmom` | 12 | 1 | 0 | 11 |
-| `c_appa` | 10 | 3 | 0 | 7 |
+| `c_appa` | 10 | 4 | 0 | 6 |
 | `c_center` | 53 | 0 | 0 | 53 |
 | `c_yoongi` | 40 | 10 | 0 | 30 |
 | `c_jt` | 36 | 8 | 5 | 23 |
@@ -530,9 +530,13 @@ Use the conversation and social rows below for nested counts. Counts include inh
 
 ### timeline
 
+**Revised**
+
+`lx_tl_father`
+
 **Preserved**
 
-`tl_od`, `tl_tr1`, `tl_tr2`, `tl_call`, `tl_s1`, `tl_s2`, `tl_s3`, `tl_s4`, `tl_s5`, `tl_tae`, `tl_chief`, `tl_note`, `tl_jk`, `tl_cam`, `tl_car_in`, `tl_lib`, `tl_post`, `tl_tod`, `tl_badge`, `tl_draft`, `tl_hos`, `tl_car_out`, `tl_done`, `tl_found`, `tl_arrive`, `tl_dahye`, `tl_y_july`, `tl_y_press`, `tl_y_text`, `tl_y_dinner`, `lx_tl_jae_calls`, `lx_tl_jae_admin`, `lx_tl_father`
+`tl_od`, `tl_tr1`, `tl_tr2`, `tl_call`, `tl_s1`, `tl_s2`, `tl_s3`, `tl_s4`, `tl_s5`, `tl_tae`, `tl_chief`, `tl_note`, `tl_jk`, `tl_cam`, `tl_car_in`, `tl_lib`, `tl_post`, `tl_tod`, `tl_badge`, `tl_draft`, `tl_hos`, `tl_car_out`, `tl_done`, `tl_found`, `tl_arrive`, `tl_dahye`, `tl_y_july`, `tl_y_press`, `tl_y_text`, `tl_y_dinner`, `lx_tl_jae_calls`, `lx_tl_jae_admin`
 
 
 ### web
