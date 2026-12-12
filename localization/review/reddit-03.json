@@ -1,0 +1,405 @@
+{
+  "rp_photo_correction": {
+    "title": {
+      "source": "Please link to the corrected Courier article",
+      "fr": "Merci de partager le lien vers l'article corrigé du Courier",
+      "es": "Por favor, enlacen el artículo corregido del Courier"
+    },
+    "body": {
+      "source": "The Courier replaced its first photo because two students unconnected to the story could be identified. If you have the old screenshot, don’t post it. The corrected link is fine. — mods",
+      "fr": "Le Courier a remplacé sa première photo parce qu'on pouvait reconnaître deux élèves qui n'avaient rien à voir avec l'affaire. Si vous avez l'ancienne capture, ne la postez pas. Vous pouvez partager le lien corrigé. — la modération",
+      "es": "El Courier sustituyó la primera foto porque permitía identificar a dos alumnos ajenos al caso. Si tienen la captura antigua, no la publiquen. Pueden compartir el enlace corregido. — mods"
+    },
+    "comments": {
+      "photo_guess": {
+        "source": "Ohhh. I assumed they'd photographed the wrong spot the first time. Thanks, didn't even know about the corrections page.",
+        "fr": "Aaaah. Je pensais qu'ils s'étaient trompés d'endroit sur la première photo. Merci, je savais même pas qu'ils avaient une page de rectificatifs.",
+        "es": "Aaaah. Pensaba que habían fotografiado el sitio equivocado la primera vez. Gracias, ni sabía que tenían una página de correcciones."
+      },
+      "photo_scope": {
+        "source": "The correction doesn’t say there was a mistake about the location. I’ve updated the link in my timeline.",
+        "fr": "Le rectificatif ne mentionne pas d'erreur sur le lieu. J'ai mis à jour le lien dans ma chronologie.",
+        "es": "La corrección no dice que se equivocaran de lugar. He actualizado el enlace de mi cronología."
+      },
+      "photo_privacy": {
+        "source": "Would've been nice to have a little note on the actual article too. People are still sharing the first screenshot.",
+        "fr": "Une petite note dans l'article lui-même aurait pas été de trop. Les gens partagent encore la première capture.",
+        "es": "No habría estado de más poner una nota en el propio artículo. La gente sigue compartiendo la primera captura."
+      },
+      "photo_privacy_r": {
+        "source": "Yep. I had to search their site for “corrections” to find it.",
+        "fr": "Oui. J'ai dû chercher « rectificatifs » sur leur site pour trouver ça.",
+        "es": "Sí. Tuve que buscar «correcciones» en su web para encontrarlo."
+      }
+    }
+  },
+  "rp_facilities_notice": {
+    "title": {
+      "source": "Found the maintenance notice quoted in the article",
+      "fr": "J'ai retrouvé l'avis de maintenance cité dans l'article",
+      "es": "Encontré el aviso de mantenimiento que cita el artículo"
+    },
+    "body": {
+      "source": "The Courier quotes a school notice. Here it is. It’s dated 3 February and says the fault was reported on the 1st. I had those dates mixed up in my post yesterday, so: primary source.",
+      "fr": "Le Courier cite un avis du lycée. Le voilà. Il date du 3 février et précise que la panne a été signalée le 1er. J'avais inversé les dates dans mon post d'hier, donc voici la source primaire.",
+      "es": "El Courier cita un aviso del colegio. Aquí está. Es del 3 de febrero y dice que se notificó la avería el día 1. Ayer confundí las fechas en mi post, así que aquí va la fuente original."
+    },
+    "comments": {
+      "facilities_door": {
+        "source": "Does 'closed to students at all times' mean locked? Or just that they're not allowed up there?",
+        "fr": "« Accès interdit aux élèves en permanence » ça veut dire fermé à clé ? Ou juste qu'ils ont pas le droit de monter ?",
+        "es": "¿«Acceso prohibido a los alumnos en todo momento» significa cerrado con llave? ¿O solo que no tienen permitido subir?"
+      },
+      "facilities_policy": {
+        "source": "It doesn't say. A restricted area isn't necessarily a locked one.",
+        "fr": "Ce n'est pas précisé. Une zone interdite d'accès n'est pas forcément verrouillée.",
+        "es": "No lo especifica. Una zona de acceso restringido no tiene por qué estar cerrada con llave."
+      },
+      "facilities_keys": {
+        "source": "I’ve followed a lot of these cases. Closed at all times = locked. Locked = someone with a key went up with him. Staff, security, cleaners, contractors. That narrows it a LOT, and it’s why the school is so quiet.",
+        "fr": "J'ai suivi pas mal d'affaires comme celle-ci. Interdit en permanence = verrouillé. Verrouillé = quelqu'un qui avait la clé est monté avec lui. Personnel, sécurité, agents d'entretien, prestataires. Ça réduit ÉNORMÉMENT la liste et c'est pour ça que le lycée se tait.",
+        "es": "He seguido muchos casos de este tipo. Cerrado en todo momento = cerrado con llave. Cerrado con llave = alguien que tenía una llave subió con él. Personal, seguridad, limpieza, empresas externas. Eso reduce MUCHÍSIMO la lista y por eso el colegio no dice nada."
+      },
+      "facilities_brick": {
+        "source": "My old school had a NO ENTRY sign on a door that didn't even close properly.",
+        "fr": "Dans mon ancien lycée, y avait un panneau ACCÈS INTERDIT sur une porte qui fermait même pas correctement.",
+        "es": "En mi antiguo colegio había un cartel de PROHIBIDO EL PASO en una puerta que ni cerraba bien."
+      },
+      "facilities_assume": {
+        "source": "You've turned a school notice into a list of suspects in three sentences. It doesn't even say the door was locked.",
+        "fr": "T'as transformé un avis de maintenance en liste de suspects en trois phrases. Ça dit même pas que la porte était verrouillée.",
+        "es": "Has convertido un aviso del colegio en una lista de sospechosos en tres frases. Ni siquiera dice que la puerta estuviera cerrada con llave."
+      },
+      "facilities_keys_back": {
+        "source": "Ok “locked” was me assuming. If kids can get up there whenever they want I've got a different problem with the school.",
+        "fr": "Ok j'ai supposé qu'elle était verrouillée. Si les élèves peuvent monter quand ils veulent, j'ai un autre problème avec ce lycée.",
+        "es": "Vale, lo de que estaba cerrada con llave lo supuse yo. Si los alumnos pueden subir cuando quieren, tengo otro problema con el colegio."
+      },
+      "facilities_keys_back2": {
+        "source": "Can you edit the first comment? People are already repeating the key thing further down.",
+        "fr": "Tu peux modifier ton premier commentaire ? Des gens reprennent déjà cette histoire de clé plus bas.",
+        "es": "¿Puedes editar el primer comentario? Ya hay gente repitiendo lo de la llave más abajo."
+      },
+      "facilities_keys_back3": {
+        "source": "Can't on mobile for some reason. Correction for anyone scrolling past, I don't know if it was locked. Nobody's reported that.",
+        "fr": "J'arrive pas à le faire sur mon tel pour une raison inconnue. Rectification pour ceux qui passent par là : je ne sais pas si la porte était verrouillée. Personne n'a dit ça.",
+        "es": "Por algún motivo no me deja desde el móvil. Corrección para quien esté leyendo: no sé si estaba cerrada con llave. Nadie ha informado de eso."
+      }
+    }
+  },
+  "rp_weekend_sources": {
+    "title": {
+      "source": "Weekend reading thread for anyone catching up",
+      "fr": "Fil du week-end : les sources pour ceux qui rattrapent leur retard",
+      "es": "Hilo del fin de semana para ponerse al día"
+    },
+    "body": {
+      "source": "Here are the first report (11 Feb), the school’s letter (11 Feb, evening) and the paper’s corrections (12 Feb). Old screenshots keep turning up without dates. If you add something, please say where it was originally published.",
+      "fr": "Voici le premier article (11 février), le courrier du lycée (soir du 11 février) et les rectificatifs du journal (12 février). De vieilles captures continuent de ressortir sans date. Si vous ajoutez quelque chose, précisez où ça a été publié à l'origine svp.",
+      "es": "Aquí están el primer artículo (11 de febrero), la carta del colegio (noche del 11) y las correcciones del periódico (12 de febrero). Siguen apareciendo capturas antiguas sin fecha. Si añaden algo, indiquen dónde se publicó originalmente, por favor."
+    },
+    "comments": {
+      "weekend_date_question": {
+        "source": "Sorry, bit confused about the dates. He was found on the 11th but died on the 10th?",
+        "fr": "Désolé, j'ai du mal avec les dates. Il a été retrouvé le 11 mais il est mort le 10 ?",
+        "es": "Perdón, me lío un poco con las fechas. ¿Lo encontraron el 11 pero murió el 10?"
+      },
+      "weekend_date_scope": {
+        "source": "The Courier dates when he was found. The school’s letter says he died the previous night. I’ve written both down with their sources.",
+        "fr": "Le Courier donne la date de sa découverte. Le courrier du lycée dit qu'il est mort la veille au soir. J'ai noté les deux avec leurs sources.",
+        "es": "El Courier da la fecha en que lo encontraron. La carta del colegio dice que murió la noche anterior. He anotado ambas con sus fuentes."
+      },
+      "weekend_lurk": {
+        "source": "bookmarking this. my gc is a disaster rn",
+        "fr": "j'enregistre ça. c'est le chaos dans mon groupe en ce moment",
+        "es": "me guardo esto. mi chat de grupo es un desastre ahora mismo"
+      },
+      "weekend_politics": {
+        "source": "Did anyone ever answer the budget thread? It went quiet but nobody actually answered it.",
+        "fr": "Quelqu'un a fini par répondre au fil sur le budget ? Plus personne n'en parle mais on n'a pas eu de réponse.",
+        "es": "¿Alguien llegó a responder al hilo del presupuesto? Se quedó muerto pero nadie respondió de verdad."
+      },
+      "weekend_politics_source": {
+        "source": "A budget hearing on the same day isn't a connection. Has anyone found anything beyond the date?",
+        "fr": "Une séance budgétaire le même jour, ça n'établit pas de lien. Quelqu'un a trouvé autre chose que la date ?",
+        "es": "Una sesión sobre el presupuesto el mismo día no demuestra que haya una relación. ¿Alguien ha encontrado algo aparte de la fecha?"
+      },
+      "weekend_speculation": {
+        "source": "I posted the article. Twice. What other link do you want?",
+        "fr": "J'ai posté l'article. Deux fois. Tu veux quoi comme autre lien ?",
+        "es": "Publiqué el artículo. Dos veces. ¿Qué otro enlace quieres?"
+      },
+      "weekend_speculation_r": {
+        "source": "I've read it. The part I'm asking about is where you got from a budget hearing to a dead kid.",
+        "fr": "Je l'ai lu. Ce que je te demande, c'est comment tu passes d'un débat budgétaire à la mort d'un gamin.",
+        "es": "Lo he leído. Lo que te pregunto es cómo pasas de un debate presupuestario a un chico muerto."
+      }
+    }
+  },
+  "rp_bamboo_board": {
+    "title": {
+      "source": "Hanseong’s anonymous student board, the morning he was found: “is anyone else just… relieved”",
+      "fr": "Sur le forum anonyme de Hanseong, le matin de sa découverte : « y a que moi qui suis… soulagé »",
+      "es": "En el tablón anónimo de Hanseong, la mañana en que lo encontraron: «alguien más siente como… alivio»"
+    },
+    "body": {
+      "source": "Hanseong has a Bamboo Forest (anonymous confession board). Post #1184 is from the 11th: “is anyone else just… relieved. i’m not proud of it.”\n\nThe very next post: “delete this before someone screenshots it.”\n\nStudents know something. You don’t write that about an accident.",
+      "fr": "Hanseong a un Bamboo Forest (un forum de confessions anonymes). Le post nº 1184 date du 11 : « y a que moi qui suis… soulagé. j'en suis pas fier. »\n\nLe post juste après : « supprime ça avant que quelqu'un fasse une capture. »\n\nLes élèves savent quelque chose. On n'écrit pas ça à propos d'un accident.",
+      "es": "Hanseong tiene un Bamboo Forest (un tablón de confesiones anónimas). La publicación n.º 1184 es del día 11: «alguien más siente como… alivio. no me enorgullece».\n\nLa publicación inmediatamente posterior: «borra esto antes de que alguien haga captura».\n\nLos alumnos saben algo. No escribes eso sobre un accidente."
+    },
+    "comments": {
+      "bamboo_pattern": {
+        "source": "The fact somebody asked them to delete it straight away is what stands out to me.",
+        "fr": "Ce qui me frappe, c'est que quelqu'un lui a immédiatement demandé de supprimer son post.",
+        "es": "Lo que me llama la atención es que alguien le pidiera borrarlo enseguida."
+      },
+      "bamboo_not_confession": {
+        "source": "#1184 doesn't even say who they're talking about. Am I missing a page?",
+        "fr": "Le nº 1184 dit même pas de qui il parle. Il me manque une page ou quoi ?",
+        "es": "El n.º 1184 ni dice de quién habla. ¿Me falta alguna página?"
+      },
+      "bamboo_kind": {
+        "source": "Has anybody actually scrolled down? There’s a kid on there looking for an umbrella. People post whatever comes into their heads.",
+        "fr": "Vous êtes vraiment descendus plus bas ? Y a un élève qui cherche son parapluie. Les gens y postent tout ce qui leur passe par la tête.",
+        "es": "¿Alguien ha seguido bajando? Hay un alumno buscando un paraguas. La gente publica lo primero que se le pasa por la cabeza."
+      },
+      "bamboo_0861": {
+        "source": "scroll down. #0861 is dated 17 Feb 2025: “he asked for help. he asked the school to let him leave. they said wait. ask them why.” that’s a year ago. who’s “he”?",
+        "fr": "descendez plus bas. nº 0861, 17 février 2025 : « il a demandé de l'aide. il a demandé au lycée de le laisser partir. ils lui ont dit d'attendre. demandez-leur pourquoi. » ça fait un an. c'est qui « il » ?",
+        "es": "sigan bajando. n.º 0861, del 17 de febrero de 2025: «pidió ayuda. le pidió al colegio que lo dejara irse. le dijeron que esperara. pregúntenles por qué». fue hace un año. ¿quién es él?"
+      },
+      "bamboo_0861_dismiss": {
+        "source": "probably unrelated, that’s last year",
+        "fr": "sûrement sans rapport, c'était l'année dernière",
+        "es": "seguramente no tenga nada que ver, es del año pasado"
+      },
+      "bamboo_0602": {
+        "source": "There’s also #0602 from October 2024: “the account posting photos of scholarship students needs to stop. we know who runs it.” Grim to read in one go.",
+        "fr": "Y a aussi le nº 0602 d'octobre 2024 : « le compte qui poste des photos des boursiers doit arrêter. on sait qui le tient. » C'est glauque de lire tout ça d'un coup.",
+        "es": "También está el n.º 0602 de octubre de 2024: «la cuenta que publica fotos de alumnos becados tiene que parar. sabemos quién la lleva». Da mal rollo leerlo todo seguido."
+      },
+      "bamboo_bamboo": {
+        "source": "For anyone unfamiliar with Bamboo Forest pages in Korea, they're anonymous campus confession boards. You get everything on there from stupid jokes to actual complaints. Take it with a huge grain of salt.",
+        "fr": "Pour ceux qui connaissent pas les Bamboo Forest en Corée, ce sont des forums anonymes de confessions d'élèves ou d'étudiants. On y trouve de tout, des blagues débiles aux vrais signalements. Prenez ça avec beaucoup de recul.",
+        "es": "Para quienes no conozcan las páginas Bamboo Forest de Corea, son tablones anónimos de confesiones estudiantiles. Hay de todo, desde bromas absurdas hasta quejas de verdad. Tómenselo con mucha cautela."
+      },
+      "bamboo_named": {
+        "source": "[removed]",
+        "fr": "[supprimé]",
+        "es": "[eliminado]"
+      },
+      "bamboo_named_mod": {
+        "source": "Removed a comment guessing which student wrote #1184. Rule 2. Doesn’t matter how obvious you think it is. — mods",
+        "fr": "Commentaire supprimé : il spéculait sur l'élève à l'origine du nº 1184. Règle 2. Peu importe à quel point ça vous paraît évident. — la modération",
+        "es": "Eliminamos un comentario que especulaba sobre qué alumno escribió el n.º 1184. Regla 2. Da igual lo evidente que les parezca. — mods"
+      },
+      "bamboo_reread": {
+        "source": "i was so sure #1184 meant a student did it. reading it again after the footage story it sounds like someone who knew about last year. not the same thing at all",
+        "fr": "j'étais persuadé que le nº 1184 voulait dire qu'un élève avait fait le coup. en le relisant après l'article sur les images, on dirait quelqu'un qui était au courant de l'année dernière. c'est pas du tout la même chose",
+        "es": "estaba segurísimo de que el n.º 1184 significaba que lo había hecho un alumno. al releerlo después de la noticia del vídeo parece alguien que sabía lo del año pasado. no es lo mismo para nada"
+      },
+      "bamboo_0861_again": {
+        "source": "I come back to #0861. I still don’t know if it is about him. But the date is two days after he died.",
+        "fr": "Je reviens au nº 0861. Je sais toujours pas si ça parle de lui. Mais la date, c'est deux jours après sa mort.",
+        "es": "Vuelvo al n.º 0861. Sigo sin saber si habla de él. Pero es de dos días después de su muerte."
+      },
+      "bamboo_relief_push": {
+        "source": "I didn't call it a confession. Two posts right after each other make me wonder if someone was scared of being recognised.",
+        "fr": "J'ai pas dit que c'était des aveux. Deux posts qui se suivent me font me demander si quelqu'un avait peur d'être reconnu.",
+        "es": "No he dicho que sea una confesión. Dos publicaciones seguidas me hacen pensar que alguien tenía miedo de que lo reconocieran."
+      },
+      "bamboo_relief_push2": {
+        "source": "Or scared of the screenshot ending up in a newspaper. The post never says what the writer is relieved about.",
+        "fr": "Ou peur que la capture finisse dans un journal. Le post ne dit jamais ce qui soulage la personne qui l'a écrit.",
+        "es": "O miedo de que la captura acabara en un periódico. El post no dice en ningún momento qué le produce alivio a quien lo escribió."
+      },
+      "bamboo_relief_push3": {
+        "source": "Yeah ok. I still want to know how fast the second one went up though.",
+        "fr": "Ouais ok. J'aimerais quand même savoir combien de temps s'est écoulé avant le deuxième post.",
+        "es": "Sí vale. Pero me gustaría saber cuánto tardaron en publicar el segundo."
+      },
+      "bamboo_relief_push4": {
+        "source": "I looked. It only shows the day, unless there's a way to see the time on desktop?",
+        "fr": "J'ai regardé. Seul le jour s'affiche, à moins qu'on puisse voir l'heure sur ordi ?",
+        "es": "Lo he mirado. Solo sale el día, ¿a no ser que desde el ordenador se pueda ver la hora?"
+      },
+      "bamboo_archive_push": {
+        "source": "Maybe unrelated. I'd still want to know whether the school actually addressed those complaints. Old posts don't become meaningless just because they're old.",
+        "fr": "Peut-être sans rapport. J'aimerais quand même savoir si le lycée a donné suite à ces signalements. Un vieux post perd pas tout son sens juste parce qu'il est vieux.",
+        "es": "Puede que no tenga relación. Aun así me gustaría saber si el colegio atendió esas quejas. Una publicación antigua no pierde todo su significado solo por ser antigua."
+      },
+      "bamboo_archive_push2": {
+        "source": "i meant unrelated to this death, not that i don't care. we don't even know who that post is talking about",
+        "fr": "je voulais dire sans rapport avec cette mort, pas que je m'en fiche. on sait même pas de qui parle ce post",
+        "es": "me refería a que no tiene relación con esta muerte, no a que me dé igual. ni siquiera sabemos de quién habla ese post"
+      }
+    }
+  },
+  "rp_politics": {
+    "title": {
+      "source": "Nobody is talking about the budget hearings. His father was in a public fight over money that same week.",
+      "fr": "Personne ne parle des débats budgétaires. Son père était en plein conflit public autour de l'argent cette semaine-là.",
+      "es": "Nadie habla de los debates presupuestarios. Su padre estaba en plena disputa pública por dinero esa misma semana."
+    },
+    "body": {
+      "source": "Courier, 9 Feb: Mayor Park’s 2026 budget is in its second week of hearings. The big item is 120 new scholarship places at private academies. The opposition is asking who picks the schools and who checks on the students.\n\n“Hearings continue on Tuesday.”\n\nTuesday is the 10th. His son died that night.\n\nI’m not saying who. I’m saying follow the money, like you would in any other case.",
+      "fr": "Courier, 9 février : deuxième semaine d'examen du budget 2026 du maire Park. Le gros projet, c'est 120 nouvelles places pour des boursiers dans des établissements privés. L'opposition demande qui choisit les établissements et qui assure le suivi des élèves.\n\n« Les débats se poursuivront mardi. »\n\nMardi, c'est le 10. Son fils est mort ce soir-là.\n\nJe ne désigne personne. Je dis qu'il faut suivre la piste de l'argent, comme dans n'importe quelle affaire.",
+      "es": "Courier, 9 de febrero: segunda semana de debate del presupuesto de 2026 del alcalde Park. La medida estrella son 120 nuevas plazas con beca en centros privados. La oposición pregunta quién elige los centros y quién supervisa a los alumnos.\n\n«Los debates continuarán el martes».\n\nEl martes fue día 10. Su hijo murió esa noche.\n\nNo estoy señalando a nadie. Digo que sigamos la pista del dinero, como en cualquier otro caso."
+    },
+    "comments": {
+      "politics_tuesday": {
+        "source": "hold on that was the SAME tuesday?? how did i miss that",
+        "fr": "attends c'était le MÊME mardi ?? comment j'ai raté ça",
+        "es": "espera fue el MISMO martes?? cómo se me pasó"
+      },
+      "politics_schedule": {
+        "source": "Added the hearing to the timeline under background. There's no documented connection with Jimin's death.",
+        "fr": "J'ai ajouté la séance budgétaire à la chronologie, dans le contexte. Aucun lien documenté avec la mort de Jimin.",
+        "es": "Añadí la sesión a la cronología, como contexto. No hay ninguna relación documentada con la muerte de Jimin."
+      },
+      "politics_council": {
+        "source": "Seoul resident here. The budget hearings were all over the political accounts anyway. That doesn't mean anything happened because of them.",
+        "fr": "J'habite à Séoul. Tous les comptes politiques parlaient de ces débats budgétaires de toute façon. Ça veut pas dire qu'ils ont provoqué quoi que ce soit.",
+        "es": "Vivo en Seúl. Los debates presupuestarios estaban por todas las cuentas de política. Eso no significa que ocurriera algo a causa de ellos."
+      },
+      "politics_removed": {
+        "source": "[removed]",
+        "fr": "[supprimé]",
+        "es": "[eliminado]"
+      },
+      "politics_removed_mod": {
+        "source": "Removed. Accusing a named councillor of a crime without a source isn’t allowed here either. — mods",
+        "fr": "Supprimé. Accuser nommément un conseiller municipal d'un crime sans source n'est pas permis non plus. — la modération",
+        "es": "Eliminado. Aquí tampoco se permite acusar a un concejal de un delito dando su nombre sin aportar fuentes. — mods"
+      },
+      "politics_scholarships": {
+        "source": "Wait, is this the same scholarship as the one the kids on that anonymous board are talking about? I thought those were funded by the school.",
+        "fr": "Attends, c'est les mêmes bourses que celles dont parlent les élèves sur le forum anonyme ? Je croyais que c'était le lycée qui les finançait.",
+        "es": "Un momento, ¿son las mismas becas de las que hablan los alumnos en el tablón anónimo? Pensaba que las financiaba el colegio."
+      },
+      "politics_motive": {
+        "source": "They're proposing 120 NEW places. I'd start by looking at which schools are in the running.",
+        "fr": "Ils proposent 120 places SUPPLÉMENTAIRES. Je commencerais par regarder quels établissements sont candidats.",
+        "es": "Proponen 120 plazas NUEVAS. Yo empezaría mirando qué centros aspiran a conseguirlas."
+      },
+      "politics_welcome": {
+        "source": "“A place is not the same as a welcome.” That line from the education committee chair is the thing I keep thinking about. Not as a motive. Just true.",
+        "fr": "« Une place n'est pas synonyme d'accueil. » C'est cette phrase de la présidence de la commission de l'éducation qui me reste en tête. Pas comme mobile. Juste parce que c'est vrai.",
+        "es": "«Tener una plaza no significa sentirse bienvenido». No paro de pensar en esa frase de la presidencia de la comisión de educación. No como móvil. Simplemente porque es verdad."
+      },
+      "politics_wrong_canon": {
+        "source": "EDIT after the resignation: I was way off with the budget theory. He named Choi Sehyun. Leaving this up.",
+        "fr": "EDIT après la démission : j'étais complètement à côté de la plaque avec ma théorie sur le budget. Il a cité Choi Sehyun. Je laisse le post en ligne.",
+        "es": "EDIT tras la dimisión: iba totalmente desencaminado con la teoría del presupuesto. Mencionó a Choi Sehyun. Dejo esto publicado."
+      },
+      "politics_wrong_alt": {
+        "source": "EDIT: a detective has been charged. Not anyone I was speculating about. I was wrong.",
+        "fr": "EDIT : un inspecteur est poursuivi. Aucune des personnes sur lesquelles je spéculais. Je me suis trompé.",
+        "es": "EDIT: han acusado a un detective. No a ninguna de las personas sobre las que estaba especulando. Me equivoqué."
+      },
+      "politics_money_push": {
+        "source": "Even if Hanseong gets all 120 places, how does hurting the mayor's son change the vote? I keep asking and nobody answers.",
+        "fr": "Même si Hanseong récupère les 120 places, en quoi s'en prendre au fils du maire change le vote ? J'arrête pas de poser la question, personne répond.",
+        "es": "Aunque Hanseong consiga las 120 plazas, ¿cómo cambia la votación hacerle daño al hijo del alcalde? Lo sigo preguntando y nadie responde."
+      },
+      "politics_money_push2": {
+        "source": "I don't know. Do you have a list of the schools or not?",
+        "fr": "J'en sais rien. T'as une liste des établissements ou pas ?",
+        "es": "No lo sé. ¿Tienes una lista de los centros o no?"
+      },
+      "politics_money_push3": {
+        "source": "There's no list in the article. The opposition are asking how the schools will be chosen. I've put it under background for now.",
+        "fr": "Y a pas de liste dans l'article. L'opposition demande comment les établissements seront choisis. J'ai classé ça dans le contexte pour l'instant.",
+        "es": "El artículo no incluye ninguna lista. La oposición pregunta cómo van a elegir los centros. De momento lo he puesto como contexto."
+      }
+    }
+  },
+  "rp_2025_student": {
+    "title": {
+      "source": "A scholarship student died at Hanseong in February 2025",
+      "fr": "Un élève boursier est mort à Hanseong en février 2025",
+      "es": "Un alumno becado murió en Hanseong en febrero de 2025"
+    },
+    "body": {
+      "source": "Searched Hanseong without Jimin’s name and this came up. 17 Feb 2025, the Courier. Choi Sehyun, 17, scholarship student. They say “a fall from a building” and “no suspicious circumstances”.\n\nHas anyone got a follow-up? Every result I get after this is about this week.",
+      "fr": "J'ai cherché Hanseong sans le nom de Jimin et je suis tombé là-dessus. 17 février 2025, le Courier. Choi Sehyun, 17 ans, élève boursier. Ils parlent d'une « chute depuis un bâtiment » et d'« aucune circonstance suspecte ».\n\nQuelqu'un a trouvé un article de suivi ? Tous les résultats suivants que j'obtiens concernent cette semaine.",
+      "es": "Busqué Hanseong sin el nombre de Jimin y me salió esto. 17 de febrero de 2025, el Courier. Choi Sehyun, 17 años, alumno becado. Hablan de «una caída desde un edificio» y de que «no existen circunstancias sospechosas».\n\n¿Alguien tiene alguna noticia de seguimiento? Todos los resultados posteriores que me salen son de esta semana."
+    },
+    "comments": {
+      "y2025_building": {
+        "source": "Important distinction: it says 'a fall from a building'. No building name. No mention of a roof. Please don't fill in the blanks yourself.",
+        "fr": "Distinction importante : l'article dit « chute depuis un bâtiment ». Il ne nomme aucun bâtiment. Pas de mention d'un toit. Ne comblez pas les blancs vous-mêmes svp.",
+        "es": "Distinción importante: dice «una caída desde un edificio». No identifica el edificio. Tampoco menciona una azotea. No rellenen los huecos por su cuenta, por favor."
+      },
+      "y2025_pattern": {
+        "source": "how many people at that school knew about the first kid and just went on with their lives",
+        "fr": "combien de personnes dans ce lycée étaient au courant pour le premier gamin et ont juste continué à vivre comme si de rien n'était",
+        "es": "cuánta gente de ese colegio sabía lo del primer chico y siguió con su vida sin más"
+      },
+      "y2025_bamboo": {
+        "source": "Do we think #0861 on Bamboo is about him? It's dated the same week.",
+        "fr": "Vous pensez que le nº 0861 sur Bamboo parle de lui ? Il date de la même semaine.",
+        "es": "¿Creen que el n.º 0861 de Bamboo habla de él? Es de la misma semana."
+      },
+      "y2025_bamboo_r": {
+        "source": "Maybe. I've linked it in the timeline but marked the connection unconfirmed.",
+        "fr": "Peut-être. J'ai mis le lien dans la chronologie mais j'ai indiqué que le lien entre les deux n'était pas confirmé.",
+        "es": "Puede ser. Lo he enlazado en la cronología, pero he indicado que la relación no está confirmada."
+      },
+      "y2025_statement": {
+        "source": "The principal’s 2025 statement is still in the web archive. It talks about “academic pressure,” more counselling, a review. Same principal as now. Schools here close these things fast, and “no suspicious circumstances” is the standard line.",
+        "fr": "Le communiqué du proviseur de 2025 est toujours dans les archives du Web. Il parle de « pression scolaire », de renforcer l'accompagnement psychologique, d'une réévaluation. Même proviseur qu'aujourd'hui. Les établissements classent vite ces affaires ici, et « aucune circonstance suspecte », c'est la formule habituelle.",
+        "es": "El comunicado del director de 2025 sigue en el archivo web. Habla de «presión académica», de más atención psicológica y de una revisión. El mismo director que ahora. Aquí los centros cierran estas cosas deprisa y «sin circunstancias sospechosas» es la fórmula de siempre."
+      },
+      "y2025_anniversary": {
+        "source": "A year ago today. Whatever happened this week, someone should remember him too.",
+        "fr": "Un an aujourd'hui. Quoi qu'il se soit passé cette semaine, il mérite lui aussi qu'on se souvienne de lui.",
+        "es": "Hoy hace un año. Sea lo que sea que pasó esta semana, alguien debería acordarse de él también."
+      },
+      "y2025_pattern_push": {
+        "source": "I sent both headlines to my wife an hour ago. Now she's asking where it says they fell from the same building and I can't find it anywhere.",
+        "fr": "J'ai envoyé les deux titres à ma femme il y a une heure. Maintenant elle me demande où c'est écrit qu'ils sont tombés du même bâtiment et je trouve ça nulle part.",
+        "es": "Le mandé los dos titulares a mi mujer hace una hora. Ahora me pregunta dónde dice que cayeron del mismo edificio y no lo encuentro por ninguna parte."
+      },
+      "y2025_pattern_push2": {
+        "source": "yeah but if you were a parent and saw that old article wouldn't you want to know what the school actually changed since then",
+        "fr": "ouais mais si t'étais parent et que tu tombais sur cet ancien article tu voudrais pas savoir ce que le lycée a vraiment changé depuis",
+        "es": "sí pero si tuvieras hijos y vieras ese artículo antiguo no querrías saber qué ha cambiado de verdad el colegio desde entonces"
+      },
+      "y2025_pattern_push3": {
+        "source": "I'm a parent. That's why I was looking. I'd like to know what they did with that counselling review they announced.",
+        "fr": "Je suis parent. C'est pour ça que je cherchais. J'aimerais savoir ce qu'ils ont fait de la réévaluation de l'accompagnement psychologique qu'ils avaient annoncée.",
+        "es": "Tengo hijos. Por eso estaba buscando. Me gustaría saber qué hicieron con aquella revisión de la atención psicológica que anunciaron."
+      }
+    }
+  },
+  "rp_noticeboard": {
+    "title": {
+      "source": "Has anyone actually been to Hall A today?",
+      "fr": "Quelqu'un est vraiment allé au hall A aujourd'hui ?",
+      "es": "¿Alguien ha ido de verdad al hall A hoy?"
+    },
+    "body": {
+      "source": "day students, did they let you in? the letter says 9 to 5 but i don't live on campus and we're off today. i'm an hour away by bus and i really don't want to go for nothing",
+      "fr": "les externes vous avez pu rentrer ? le courrier dit de 9 h à 17 h mais j'habite pas au lycée et on a pas cours aujourd'hui. j'ai une heure de bus et j'ai vraiment pas envie d'y aller pour rien",
+      "es": "los que no viven en el colegio, ¿les dejaron entrar? la carta dice de 9 a 5 pero no vivo en el campus y hoy no hay clase. estoy a una hora en bus y no quiero ir para nada"
+    },
+    "comments": {
+      "bus": {
+        "source": "The email address is in the letter. Could you update the post if they get back to you?",
+        "fr": "L'adresse mail est dans le courrier. Tu pourrais mettre ton post à jour s'ils te répondent ?",
+        "es": "La dirección de correo está en la carta. ¿Puedes actualizar el post si te responden?"
+      },
+      "wait": {
+        "source": "emailed. got the auto reply. my mum’s going to ring when she finishes work",
+        "fr": "j'ai envoyé un mail. réponse automatique. ma mère va appeler quand elle aura fini le travail",
+        "es": "mandé un correo. respuesta automática. mi madre va a llamar cuando salga del trabajo"
+      },
+      "privacy": {
+        "source": "Guys please stop sending me a photo of the queue, it's OP who needs to know if they can get in.",
+        "fr": "Les gens, arrêtez de m'envoyer une photo de la file d'attente svp, c'est OP qui a besoin de savoir s'ils vont le laisser entrer.",
+        "es": "Gente por favor dejen de mandarme una foto de la cola, quien necesita saber si le dejan entrar es OP."
+      }
+    }
+  }
+}
