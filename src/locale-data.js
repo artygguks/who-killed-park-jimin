@@ -7659,7 +7659,7 @@ Object.assign(window.NS_LOCALES.fr, {
   "Then there is nothing to discuss.": "Alors il n’y a rien à dire.",
   "Delete this.": "Efface ça.",
   "Can you call me? It's about last February.": "Tu peux m’appeler ? C’est à propos de février dernier.",
-  "Not on this phone.": "Pas sur ce téléphone.",
+  "Not in writing.": "Pas par écrit.",
   "Whatever this is, it stays out of this house. Deal with it quietly.": "Quoi que ce soit, ça ne rentre pas dans cette maison. Règle ça discrètement.",
   "Yes, Father.": "Oui, Père.",
   "tues/thurs q 🎮": "q mardi/jeudi 🎮",
