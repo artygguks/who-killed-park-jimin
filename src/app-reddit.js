@@ -120,7 +120,8 @@
   function page(title, html, route, detail) {
     const isRoot = route.v === 'root';
     const right = isRoot ? NS.h.icbtn(icon('search'), 'rdSearch', '', t(labels.search)) : '';
-    const nav = NS.h.nav({ title, always: true, ...(isRoot ? { right } : { back: '' }) });
+    let nav = NS.h.nav({ title, always: true, ...(isRoot ? { right } : { back: '' }) });
+    if (isRoot) nav = nav.replace('<div class="nt2">', () => '<div class="nt2 rd-brand"><span aria-hidden="true">' + NS.appIconSvg('reddit') + '</span>');
     const active = route.v === 'post' || route.v === 'profile' ? 'root' : route.v;
     const tabs = [['root', 'threads'], ['search', 'search'], ['about', 'about']];
     const footer = detail ? `<div class="rd-composer"><button data-a="rdOffline">${icon('comment')}<span>${esc(text('Join the discussion', 'Participer à la discussion'))}</span></button></div>`
