@@ -12,8 +12,8 @@
   };
   function refreshDictionary() {
     dictionary = lang==='en'?Object.create(null):Object.assign(Object.create(null),
-      lang==='fr'?nativeFrench:null,window.NS_LOCALES?.[lang],NS.catalog?.dictionary(lang),
-      lang==='fr'?NS.M?.frenchEdits:null);
+      lang==='fr'?nativeFrench:null,window.NS_LOCALES?.[lang],
+      lang==='fr'?NS.M?.frenchEdits:null,NS.catalog?.dictionary(lang));
   }
   NS.on('story',refreshDictionary);
   function literal(s){return own(dictionary,s)?dictionary[s]:s;}
