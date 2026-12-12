@@ -1414,6 +1414,7 @@
     function draw() {
       var slide = slides[i], s = slide.story; NS.viewed('posts', s.id);
       w.innerHTML = '<div class="sbars">' + slides.map(function (x, j) { return '<i class="' + (j < i ? 'done' : '') + '"><b' + (j === i ? ' class="cur"' : '') + '></b></i>'; }).join('') + '</div><div class="shd">' + profAv(pid, 32) + '<span data-verbatim>' + esc(profName(pid)) + '</span><span style="opacity:.6;font-weight:400;margin-left:6px">' + vb(agoShort(s.t, NS.socialNow(devId))) + '</span><span style="flex:1"></span><button data-sv="1" style="padding:6px">' + (NS.isSaved('posts:' + s.id) ? NS.ic.bookmarkFill : NS.ic.bookmark) + '</button><button data-x="1" style="padding:6px">' + NS.ic.close + '</button></div><div class="simg" data-story-id="' + esc(s.id) + '" data-story-index="' + slide.index + '" style="background-image:url(\'' + (slide.photo ? h.photoUrl(slide.photo) : '') + '\')"' + h.lp('posts:' + s.id) + '>' + (s.x ? '<div class="stext">' + esc(s.x) + '</div>' : '') + '</div>';
+      NS.detailBackground?.(w.querySelector('.simg'),slide.photo && h.photoUrl(slide.photo));
       t0 = Date.now();
     }
     function close() { clearInterval(timer); w.remove(); ui._darkTop = false; ui.renderStatus(); }
