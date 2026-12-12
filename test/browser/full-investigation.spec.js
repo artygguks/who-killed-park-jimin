@@ -76,7 +76,11 @@ async function investigate({ language, ending, explore, stop }) {
     if (!tx) return false;
     if (tx.hidden) root.querySelector('[data-a=pTx]').click();
     for (const line of tx.querySelectorAll('[data-i]')) {
-      line.scrollIntoView({block:'center',behavior:'instant'}); await wait(52);
+      line.scrollIntoView({block:'center',behavior:'instant'});
+      // Let WebKit paint each line before advancing. A wall clock delay alone
+      // can skip an entire frame on a busy runner and miss the visibility gate.
+      await new Promise(done=>requestAnimationFrame(()=>requestAnimationFrame(done)));
+      await wait(55);
     }
     await until(()=>N.has('heard:'+id),'incomplete transcript '+id,1600);
     watched.add(id);
@@ -292,6 +296,7 @@ async function route(browser,opt,after) {
     await page.locator('.ctx button').first().click();
     await page.locator('[data-guide=next]').click();await page.locator('[data-guide=done]').click();
     await page.locator('.brief .go.on').click();
+    await page.locator('.brief').waitFor({state:'detached'});
     const result=await page.evaluate(investigate,opt);assert.deepEqual(errors,[]);
     if(after)return await after(page,result);
     console.log('PASS fresh public investigation',result);
