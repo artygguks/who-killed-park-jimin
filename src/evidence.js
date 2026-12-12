@@ -344,7 +344,7 @@
     var t = threads().filter(function (x) { return x.id === r.id; })[0] || { id: r.id, label: NS.char(r.id).name };
     var arr = (NS.S.threads[r.id] || []).flatMap(function (m) {
       if (!m.x || m.from === 'sys') return [m];
-      var parts = NS.textBubbles(m.x);
+      var parts = NS.textBubbles(m.x,m);
       return parts.map(function (x, i) {
         var part = Object.assign({}, m, { x: x });
         if (i < parts.length - 1) { delete part.img; delete part.aud; delete part.doc; delete part.att; }
@@ -370,7 +370,7 @@
     if (NS.typingFor(r.id)) out.push('<div class="typing"><i></i><i></i><i></i></div>');
     var dl = NS.dialoguesFor(r.id).slice(-1);
     var reqs = NS.requestsVisible().filter(function (q) { return (q.by || 'namjoon') === r.id; });
-    var chips = dl.map(function (d) { return (d.opts || []).filter(function (o) { return !o.req || NS.okReal(o.req); }).map(function (o) { return '<button class="chip glass" data-a="choose" data-d="' + esc(d.id) + '" data-i="' + d.opts.indexOf(o) + '">' + esc(o.label) + '</button>'; }).join(''); }).join('');
+    var chips = dl.map(function (d) { return (d.opts || []).filter(function (o) { return !o.req || NS.okReal(o.req); }).map(function (o) { return '<button class="chip glass" data-a="choose" data-d="' + esc(d.id) + '" data-i="' + d.opts.indexOf(o) + '">' + esc(NS.catalog?NS.field(o,'label'):o.label) + '</button>'; }).join(''); }).join('');
     if (reqs.length) chips = '<button class="chip primary" data-a="openReqs">Send findings (' + reqs.length + ')</button>' + chips;
     if (t.hints) chips += '<button class="chip glass" data-a="hint">' + NS.ic.hint.replace(/20/g, '15') + ' Ask for a pointer</button>';
     var html = h.nav({ back: '', right: '' }) + '<div class="chatfade"></div><button class="chathead" data-a="go" data-v="person" data-id="' + esc(r.id) + '">' + h.av(r.id, 52) + '<span class="glass">' + esc(t.label || NS.char(r.id).name) + ' ›</span></button>' +

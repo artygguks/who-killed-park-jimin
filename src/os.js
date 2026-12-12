@@ -222,7 +222,7 @@
     return '<button class="nt ' + (extra || '') + (n.count > 1 ? ' stack' : '') + '" data-a="notifGo" data-n="' + esc(n.id || '') + '">' +
       '<span class="ni">' + icon + avatar + '</span><span class="nb"><span class="nh"><b>' + esc(n.title || ui.appName(app)) + '</b><span>' + esc(when) + '</span></span>' +
       (n.live ? '<span class="live">' + (n.kind === 'device' ? 'EVIDENCE · ADDED TO THE CASE' : 'EVIDENCE · CASE 2026-HS-0211') + '</span>' : '') +
-      '<span class="nx">' + esc(n.x || '') + '</span>' + (n.count > 1 ? '<span class="napp">' + (n.count - 1) + ' more notification' + (n.count > 2 ? 's' : '') + '</span>' : '') + '</span></button>';
+      '<span class="nx">' + esc(NS.catalog&&NS.chatText&&(n.localeKey||n.chatFull)?NS.chatText(n):n.x||'') + '</span>' + (n.count > 1 ? '<span class="napp">' + (n.count - 1) + ' more notification' + (n.count > 2 ? 's' : '') + '</span>' : '') + '</span></button>';
   }
   ui.ntHtml = ntHtml;
   function renderLock() {

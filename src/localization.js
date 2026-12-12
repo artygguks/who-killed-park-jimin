@@ -8,6 +8,7 @@
   let references=new WeakMap(), fields=new Map(), dictionaries={};
   function locate(key,story=NS.ST){
     const [table,id,...path]=key.split('/'),field=path.pop();
+    if([table,id,...path,field].some(p=>!p||['__proto__','constructor','prototype'].includes(p)))return {};
     const record=story?.[table]?.[id];
     let row=record,owner;
     for(const part of path){
@@ -52,6 +53,7 @@
     return entry&&!entry.stale.includes(lang)&&entry[lang]||entry?.en;
   }
   function field(row,key){
+    if(row?.localeKey && (key==='x'||key==='label'))return NS.catalog.read(row.localeKey,row[key]);
     if(Array.isArray(row?.[key]))return row[key].map((_,i)=>field(row[key],i));
     const entry=references.get(row)?.get(String(key));
     if(entry)return value(entry,NS.language());
@@ -60,7 +62,7 @@
   NS.catalog={
     labels,locate,field,refresh,
     entries:()=>fields,
-    key:(row,key)=>references.get(row)?.get(key)?.key,
+    key:(row,key)=>references.get(row)?.get(String(key))?.key,
     read:(key,source,lang=NS.language())=>{
       const entry=fields.get(key);
       return entry&&entry.en===source?value(entry,lang):NS.tr(source);

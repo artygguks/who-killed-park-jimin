@@ -393,8 +393,8 @@
         var lc = NS.liveConv(thread), main = NS.mainDev();
         var body = m.x || (m.img ? 'Photo' : m.aud ? 'Audio Message' : m.doc ? 'Attachment' : '');
         if (!m.silent) {
-          if (lc) NS.notify({ app: 'messages', dev: main, title: NS.contactName(main, m.from), x: body, go: { dev: main, app: 'messages', r: { v: 'conv', id: lc.id } }, sound: true, msg: true });
-          else NS.notify({ app: 'evidence', title: NS.char(m.from).name, x: body, go: { app: 'evidence', thread: thread }, live: true, sound: true });
+          if (lc) NS.notify({ app: 'messages', dev: main, title: NS.contactName(main, m.from), x: body, localeKey:m.localeKey, chatFull:m.chatFull, chatCount:m.chatCount, chatIndex:m.chatIndex, go: { dev: main, app: 'messages', r: { v: 'conv', id: lc.id } }, sound: true, msg: true });
+          else NS.notify({ app: 'evidence', title: NS.char(m.from).name, x: body, localeKey:m.localeKey, chatFull:m.chatFull, chatCount:m.chatCount, chatIndex:m.chatIndex, go: { app: 'evidence', thread: thread }, live: true, sound: true });
         }
       }
     } else if (m.from === 'me' && NS.ui && NS.ui.sound && !m.silent) { NS.ui.sound('sent'); }
@@ -416,6 +416,12 @@
   // Keep the rest of the exchange with its unsent line. Switching phones, closing
   // a sheet or restoring the save can never stand in for tapping that line.
   NS.prepareReplies = function (actions, source) {
+    // Preserve the record key on queued, split and restored messages. Leave
+    // canonical event objects untouched, including in the Writer.
+    if(NS.catalog)actions=actions.map(function(a){
+      const key=a.localeKey||NS.catalog.key(a,a.sys?'sys':'x');
+      return key ? Object.assign({},a,{localeKey:key}) : a;
+    });
     var index = actions.findIndex(function (a) { return a.me && !a.confirmed; });
     if (index < 0) return actions;
     var action = actions[index];
@@ -468,10 +474,10 @@
   function doAction(a) {
     if (a.offerReply) offerReply(a.offerReply);
     if (a.msg) {
-      NS.pushThread(a.msg, { id: a.id, from: a.msg, x: a.x, img: a.img, att: a.att, doc: a.doc, aud: a.aud, silent: a.silent });
+      NS.pushThread(a.msg, { id: a.id, from: a.msg, localeKey:a.localeKey, x: a.x, img: a.img, att: a.att, doc: a.doc, aud: a.aud, silent: a.silent });
     }
-    if (a.me) NS.pushThread(a.me, { id: a.id, from: 'me', x: a.x, img: a.img, doc: a.doc });
-    if (a.sys) NS.pushThread(a.thread || 'namjoon', { id: a.id, from: 'sys', x: a.sys, silent: true });
+    if (a.me) NS.pushThread(a.me, { id: a.id, localeKey:a.localeKey, from: 'me', x: a.x, img: a.img, doc: a.doc });
+    if (a.sys) NS.pushThread(a.thread || 'namjoon', { id: a.id, from: 'sys', localeKey:a.localeKey, x: a.sys, silent: true });
     if (a.flag) [].concat(a.flag).forEach(function (f) { NS.flag(f); });
     if (a.unflag) [].concat(a.unflag).forEach(function (f) { NS.unflag(f); });
     if (a.clock && a.clock > NS.caseNow()) NS.setClock(a.clock);
@@ -622,14 +628,14 @@
     var drafts = Object.entries(NS.S.replyDrafts || {}).filter(function (entry) { return entry[1].thread === thread; });
     if (!drafts.length) return choices;
     var first = drafts[0];
-    return [{ id: first[0], head: 'Send a reply', thread: thread, opts: [{ label: first[1].line.chatFull || first[1].line.x }] }];
+    return [{ id: first[0], head: 'Send a reply', thread: thread, opts: [{ label: first[1].line.chatFull || first[1].line.x, localeKey:first[1].line.localeKey }] }];
   };
   NS.choose = function (did, idx) {
     if (NS.S.replyDrafts[did]) { NS.sendReplyDraft(did, idx); return; }
     var d = NS.rec('dialogues', did); if (!d || !NS.okReal(d.req) || NS.S.chosen[did] !== undefined) return;
     var o = (d.opts || [])[idx]; if (!o || !NS.okReal(o.req)) return;
     NS.S.chosen[did] = idx;
-    if (!o.silent) NS.pushThread(d.thread || 'namjoon', { from: 'me', x: o.say || o.label });
+    if (!o.silent) NS.pushThread(d.thread || 'namjoon', { from: 'me', x: o.say || o.label, localeKey:NS.catalog?.key(o,o.say?'say':'label') });
     NS.flag('c:' + did); NS.flag('c:' + did + ':' + idx);
     if (o.flag) [].concat(o.flag).forEach(function (f) { NS.flag(f); });
     NS.runActions(o.then || [], 'dlg:' + did);

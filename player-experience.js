@@ -95,14 +95,16 @@
     .replace(/([?!])\s+(?=[\p{L}¿¡])/gu,"$1\v")
     .split(/[\v\n]+/).map(x=>x.trim()).filter(x=>x&&!/^[”"’']$/.test(x));
   NS.chatText=a=>{
-    if(!a.chatFull||!a.chatCount)return String(NS.tr(a.x||""));
-    const parts=splitCanonical(NS.tr(a.chatFull));
+    const raw=a.chatFull||a.x||"";
+    const full=String(a.localeKey&&NS.catalog ? NS.catalog.read(a.localeKey,raw) : NS.tr(raw));
+    if(!a.chatFull||!a.chatCount)return full;
+    const parts=splitCanonical(full);
     if(parts.length>=a.chatCount){
       const start=Math.floor(a.chatIndex*parts.length/a.chatCount),end=Math.floor((a.chatIndex+1)*parts.length/a.chatCount);
       return parts.slice(start,end).join(". ");
     }
     // A changed language may have fewer sentences: split into nonempty word groups.
-    const words=String(NS.tr(a.chatFull)).trim().split(/\s+/);
+    const words=full.trim().split(/\s+/);
     const start=Math.floor(a.chatIndex*words.length/a.chatCount),end=Math.floor((a.chatIndex+1)*words.length/a.chatCount);
     return words.slice(start,end).join(" ");
   };
@@ -116,7 +118,7 @@
       return Array.from({length:n},(_,i)=>{
         const last=i===n-1;
         const part=last?{...a}:{d:i===0?a.d:.15,...(a.me?{me:a.me,confirmed:a.confirmed}:{msg:a.msg}),silent:a.silent};
-        return {...part,d:i===0?a.d:.15,id:last?id:id+"__p"+(i+1),x:en.slice(Math.floor(i*en.length/n),Math.floor((i+1)*en.length/n)).join(". "),chatFull:a.x,chatIndex:i,chatCount:n,chatFinal:last,sourceKey:last?a.sourceKey:undefined};
+        return {...part,d:i===0?a.d:.15,id:last?id:id+"__p"+(i+1),x:en.slice(Math.floor(i*en.length/n),Math.floor((i+1)*en.length/n)).join(". "),localeKey:a.localeKey,chatFull:a.x,chatIndex:i,chatCount:n,chatFinal:last,sourceKey:last?a.sourceKey:undefined};
       });
     });
   }
@@ -396,7 +398,7 @@ NS.releaseLiveHistory=()=>{
      if(c.id==="c_sjw_nj"&&m.id==="n6"&&!NS.has("view:d_autopsy"))continue;
      if(c.id==="c_sjw_nj"&&["n7","n8"].includes(m.id)&&!NS.has("heard:a_int_hoseok"))continue;
      map[k]="queued";
-     actions.push({d:.6,...(m.f===owner?{me:c.live}:{msg:c.live}),id:"hist_"+c.id+"_"+m.id,x:m.x,img:m.img,doc:m.doc,aud:m.aud,sourceKey:k,chatFinal:true});
+     actions.push({d:.6,...(m.f===owner?{me:c.live}:{msg:c.live}),id:"hist_"+c.id+"_"+m.id,x:m.x,localeKey:NS.catalog?.key(m,"x"),img:m.img,doc:m.doc,aud:m.aud,sourceKey:k,chatFinal:true});
    }
    if(actions.length)NS.runActions(actions,"live-history:"+c.id);
  }

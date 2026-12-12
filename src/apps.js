@@ -459,13 +459,13 @@
       var bi = bubbleInner(m, devId);
       var key = m.tkey || ('m:' + conv.id + ':' + (m.sourceId || m.id));
       var rq = '';
-      if (m.re) { var orig = (conv.msgs || []).filter(function (x) { return x.id === m.re; })[0]; if (orig) rq = '<div class="rq">' + esc((orig.f === owner ? 'You' : NS.contactName(devId, orig.f).split(' ')[0]) + ': ' + NS.excerpt(orig.x || 'Attachment',70)) + '</div>'; }
+      if (m.re) { var orig = (conv.msgs || []).filter(function (x) { return x.id === m.re; })[0]; if (orig) rq = '<div class="rq">' + esc((orig.f === owner ? 'You' : NS.contactName(devId, orig.f).split(' ')[0]) + ': ' + NS.excerpt((NS.catalog?NS.field(orig,'x'):orig.x) || 'Attachment',70)) + '</div>'; }
       var recovered = m.del && m.del.indexOf(devId) >= 0;
       var tb = m.tb && m.tb.length ? '<span class="tapback">' + m.tb.map(function (t) { return esc(t[1]); }).join('') + '</span>' : '';
       out.push('<div class="mrow' + (me ? ' me' : '') + (sms ? ' sms' : '') + (last ? ' last' : '') + (prevF !== m.f && !gap ? ' gap' : '') + (tb ? ' hastb' : '') + '" id="m_' + esc(m.id) + '">' + (me ? '' : h.av(m.f, 30)) +
         '<div class="bub ' + bi.cls + (recovered ? ' deleted' : '') + h.savedMark(key) + '"' + h.lp(key) + '>' + rq + bi.html + tb + '</div></div>');
       if (recovered) out.push('<div class="recovered-tag">Recovered · deleted on this device' + (m.delAt ? ' ' + esc(NS.rel(m.delAt, c.now)) : '') + '</div>');
-      if (me && !next && !conv.group) { var rc = conv.receipt && conv.receipt[devId]; out.push('<div class="receipt">' + (rc ? '<b>' + esc(rc.split(' ')[0]) + '</b> ' + esc(rc.split(' ').slice(1).join(' ')) : '<b>Delivered</b>') + '</div>'); }
+      if (me && !next && !conv.group) { var rc = conv.receipt && (NS.catalog?NS.field(conv.receipt,devId):conv.receipt[devId]); out.push('<div class="receipt">' + (rc ? '<b>' + esc(rc.split(' ')[0]) + '</b> ' + esc(rc.split(' ').slice(1).join(' ')) : '<b>Delivered</b>') + '</div>'); }
       prevT = m.t; prevF = m.f;
     });
     if (conv.live && devId === NS.mainDev() && NS.typingFor(conv.live)) out.push('<div class="typing"><i></i><i></i><i></i></div>');
@@ -473,7 +473,7 @@
     /* only the newest open question gets reply buttons; an older one you never answered just passes */
     var dlOpen = conv.live && devId === NS.mainDev() ? NS.dialoguesFor(conv.live).slice(-1) : [];
     var dlHead = (dlOpen[0] || {}).head || '';
-    if (conv.live && devId === NS.mainDev()) chips = dlOpen.map(function (d) { return (d.opts || []).filter(function (o) { return !o.req || NS.okReal(o.req); }).map(function (o) { return '<button class="chip glass' + (o.silent ? ' quiet' : '') + '" data-a="choose" data-d="' + esc(d.id) + '" data-i="' + d.opts.indexOf(o) + '">' + esc(o.label) + '</button>'; }).join(''); }).join('');
+    if (conv.live && devId === NS.mainDev()) chips = dlOpen.map(function (d) { return (d.opts || []).filter(function (o) { return !o.req || NS.okReal(o.req); }).map(function (o) { return '<button class="chip glass' + (o.silent ? ' quiet' : '') + '" data-a="choose" data-d="' + esc(d.id) + '" data-i="' + d.opts.indexOf(o) + '">' + esc(NS.catalog?NS.field(o,'label'):o.label) + '</button>'; }).join(''); }).join('');
     var draft = (conv.msgs || []).filter(function (m) { return m.draft && (!m.req || NS.ok(m.req)) && (!m.on || m.on === devId); })[0];
     var hdr = '<div class="chatfade"></div><button class="chathead" data-a="info" data-id="' + esc(conv.id) + '">' + (conv.group ? h.avGroup(others, 52, conv) : h.av(others[0], 52)) + '<span class="glass">' + esc(title) + ' ›</span></button>';
     var html = h.nav({ back: '', left: undefined, right: conv.group ? '' : h.icbtn(NS.ic.video, 'ro', ' data-block="call"', 'FaceTime') }) + hdr +
@@ -716,7 +716,7 @@
         var list = ns.filter(function (n) { return r.id === 'All' ? !n.deleted : r.id === 'Recently Deleted' ? n.deleted : (n.folder || 'Notes') === r.id && !n.deleted; });
         list.sort(function (a, b) { if (!!a.pinned !== !!b.pinned) return a.pinned ? -1 : 1; return (b.t || '') > (a.t || '') ? 1 : -1; });
         return view(h.nav({ back: 'Folders', title: r.id }) + '<div class="scroll">' + big(r.id) + '<div class="searchf">' + NS.ic.search + '<input placeholder="Search" data-nfilter="1"></div><div class="grp">' +
-          (list.length ? list.map(function (n) { return '<button class="row" data-a="note" data-id="' + esc(n.id) + '" data-q="' + esc(searchIndex([n.title, n.lock ? '' : n.body])) + '"' + (n.lock && !noteOpen(n) ? '' : h.lp('notes:' + n.id)) + '><span class="rb"><span class="rt" style="font-weight:600">' + (n.pinned ? '<span aria-hidden="true">📌</span> ' : '') + esc(n.title) + '</span><span class="rs"><span>' + esc(NS.rel(n.t, c.now)) + '</span>  <span>' + esc(n.lock ? 'Locked' : NS.tr(n.body || '').replace(/[#*\[\]=]/g, '').split('\n').filter(Boolean)[0] || 'No additional text') + '</span></span></span>' + (n.lock ? '<span class="rv">' + NS.ic.lock + '</span>' : '') + '</button>'; }).join('') : h.empty('No Notes')) + '</div></div>', { grouped: true });
+          (list.length ? list.map(function (n) { return '<button class="row" data-a="note" data-id="' + esc(n.id) + '" data-q="' + esc(searchIndex([n.title, n.lock ? '' : n.body])) + '"' + (n.lock && !noteOpen(n) ? '' : h.lp('notes:' + n.id)) + '><span class="rb"><span class="rt" style="font-weight:600">' + (n.pinned ? '<span aria-hidden="true">📌</span> ' : '') + esc(NS.catalog?NS.field(n,'title'):n.title) + '</span><span class="rs"><span>' + esc(NS.rel(n.t, c.now)) + '</span>  <span>' + esc(n.lock ? 'Locked' : NS.tr(n.body || '').replace(/[#*\[\]=]/g, '').split('\n').filter(Boolean)[0] || 'No additional text') + '</span></span></span>' + (n.lock ? '<span class="rv">' + NS.ic.lock + '</span>' : '') + '</button>'; }).join('') : h.empty('No Notes')) + '</div></div>', { grouped: true });
       }
       var folders = {}; ns.forEach(function (n) { if (!n.deleted) folders[n.folder || 'Notes'] = (folders[n.folder || 'Notes'] || 0) + 1; });
       var del = ns.filter(function (n) { return n.deleted; }).length;
@@ -751,7 +751,7 @@
         '<button data-a="unlockNote" data-id="' + esc(n.id) + '">View Note</button>' +
         (helps.length ? '<div class="lkhelp">' + helps.slice(0, helpN).map(function (x) { return '<p>💡 ' + esc(x) + '</p>'; }).join('') + (helpN < helps.length ? '<button class="lkforgot" data-a="noteHelp" data-id="' + esc(n.id) + '">Forgot password?</button>' : '') + '</div>' : '') + '</div>');
     }
-    return view(h.nav({ back: 'Notes', title: '', right: h.icbtn(NS.isSaved('notes:' + n.id) ? NS.ic.bookmarkFill : NS.ic.bookmark, 'saveNote', ' data-id="' + esc(n.id) + '"', 'Save to Evidence') }) + '<div class="scroll notop"><div class="note-view"' + h.lp('notes:' + n.id) + '><div class="nd">' + esc(NS.fullDate(n.t) + ' at ' + NS.hm(n.t)) + (n.created ? ' · created ' + esc(NS.fullDate(n.created)) : '') + (n.deleted ? ' · <span style="color:var(--orange)">recovered</span>' : '') + '</div><h1>' + esc(n.title) + '</h1>' + NS.md(n.body) + '</div></div>');
+    return view(h.nav({ back: 'Notes', title: '', right: h.icbtn(NS.isSaved('notes:' + n.id) ? NS.ic.bookmarkFill : NS.ic.bookmark, 'saveNote', ' data-id="' + esc(n.id) + '"', 'Save to Evidence') }) + '<div class="scroll notop"><div class="note-view"' + h.lp('notes:' + n.id) + '><div class="nd">' + esc(NS.fullDate(n.t) + ' at ' + NS.hm(n.t)) + (n.created ? ' · created ' + esc(NS.fullDate(n.created)) : '') + (n.deleted ? ' · <span style="color:var(--orange)">recovered</span>' : '') + '</div><h1>' + esc(NS.catalog?NS.field(n,'title'):n.title) + '</h1>' + NS.md(NS.catalog?NS.field(n,'body'):n.body) + '</div></div>');
   }
   ui.actions.saveNote = function (el) { var k = 'notes:' + el.dataset.id; if (NS.isSaved(k)) NS.unsaveItem(k); else { NS.saveItem(k); ui.sound('save'); ui.toast('Saved to Evidence', NS.ic.bookmarkFill); } ui.rerender(); };
 
@@ -818,13 +818,13 @@
   NS.attHtml = attHtml;
   function mailView(r, c) {
     var m = NS.rec('mails', r.id); if (!m || (!NS.preview.all && (!devHas(c.devId, m) || !NS.visible(m, c.devId)))) return view(h.nav({ back: '' }) + h.empty('Message unavailable'));
-    var html = h.nav({ back: '', right: h.icbtn(NS.isSaved('mails:' + m.id) ? NS.ic.bookmarkFill : NS.ic.bookmark, 'saveMail', ' data-id="' + esc(m.id) + '"', 'Save to Evidence') }) + '<div class="scroll notop"><div class="mail-h"' + h.lp('mails:' + m.id) + '><div class="fr">' + h.av(m.fromChar || m.fromName || m.from, 40) + '<div><b>' + esc(m.fromName || m.from) + '</b><div class="mt">' + esc(NS.tr('To:')) + ' ' + esc(NS.tr(m.toName || m.to || '')) + (m.cc ? ' · Cc: ' + esc(m.cc) : '') + '</div></div></div><h2>' + esc(m.subj) + '</h2><div class="mt">' + esc(NS.fullDate(m.t) + ' at ' + NS.hm(m.t)) + (m.box === 'recovered' ? ' · recovered' : '') + '</div></div><div class="mail-b"' + h.lp('mails:' + m.id) + '>' + NS.md(m.body) + attHtml(m.att) + '</div></div>';
+    var html = h.nav({ back: '', right: h.icbtn(NS.isSaved('mails:' + m.id) ? NS.ic.bookmarkFill : NS.ic.bookmark, 'saveMail', ' data-id="' + esc(m.id) + '"', 'Save to Evidence') }) + '<div class="scroll notop"><div class="mail-h"' + h.lp('mails:' + m.id) + '><div class="fr">' + h.av(m.fromChar || m.fromName || m.from, 40) + '<div><b>' + esc(m.fromName || m.from) + '</b><div class="mt">' + esc(NS.tr('To:')) + ' ' + esc(NS.tr(m.toName || m.to || '')) + (m.cc ? ' · Cc: ' + esc(m.cc) : '') + '</div></div></div><h2>' + esc(m.subj) + '</h2><div class="mt">' + esc(NS.fullDate(m.t) + ' at ' + NS.hm(m.t)) + (m.box === 'recovered' ? ' · recovered' : '') + '</div></div><div class="mail-b"' + h.lp('mails:' + m.id) + '>' + NS.md(NS.catalog?NS.field(m,'body'):m.body) + attHtml(m.att) + '</div></div>';
     return view(html);
   }
 
   /* ======================== Files / documents ======================== */
   NS.docHtml = function (d) {
-    return '<div class="paper"' + h.lp('docs:' + d.id) + '>' + (d.conf ? '<div class="conf">' + esc(d.conf) + '</div>' : '') + '<div class="hd"><span>' + esc(d.org || '') + '</span><span>' + esc(d.ref || '') + '</span></div><h1>' + esc(d.title) + '</h1>' + NS.md(d.body) +
+    return '<div class="paper"' + h.lp('docs:' + d.id) + '>' + (d.conf ? '<div class="conf">' + esc(d.conf) + '</div>' : '') + '<div class="hd"><span>' + esc(d.org || '') + '</span><span>' + esc(d.ref || '') + '</span></div><h1>' + esc(d.title) + '</h1>' + NS.md(NS.catalog?NS.field(d,'body'):d.body) +
       (d.imgs ? d.imgs.map(function (p) { return '<img src="' + h.photoUrl(p) + '" style="margin:10px 0;border-radius:2px" data-a="openPhotoSheet" data-id="' + esc(p) + '" alt="' + esc((NS.rec('photos', p) || {}).cap || '') + '">'; }).join('') : '') +
       (d.audio ? '<div style="font-family:var(--font)">' + attHtml(d.audio.map(function (x) { return 'a:' + x; })) + '</div>' : '') + '</div>';
   };
@@ -1383,7 +1383,7 @@
       prevT = m.t; prevF = m.f;
     });
     var lastMine = ms.length && ms[ms.length - 1].f === owner;
-    if (lastMine && !conv.group) { var rc = conv.receipt && conv.receipt[devId]; out.push('<div class="receipt">' + esc(rc ? rc : (ig ? 'Sent' : 'Sent')) + '</div>'); }
+    if (lastMine && !conv.group) { var rc = conv.receipt && (NS.catalog?NS.field(conv.receipt,devId):conv.receipt[devId]); out.push('<div class="receipt">' + esc(rc ? rc : (ig ? 'Sent' : 'Sent')) + '</div>'); }
     var headAv = conv.group ? h.avGroup(others, ig ? 32 : 30, conv) : (op ? profAv(op.id, ig ? 32 : 30) : h.av(others[0], ig ? 32 : 30));
     var head = '<div class="nav always socnav dmnav"><button class="sn-back" data-a="back" aria-label="Back">' + SI.left + '</button>' +
       '<button class="dmhead"' + (op ? ' data-a="' + profAct(app) + '" data-id="' + esc(op.id) + '"' : ' data-a="noop"') + '>' + headAv + '<span><b>' + esc(title) + badge(op) + '</b>' + (op ? '<small data-verbatim>' + esc(ig ? op.handle : '@' + op.handle) + '</small>' : '<small>' + esc(others.length + 1 + ' members') + '</small>') + '</span></button>' +
