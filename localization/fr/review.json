@@ -1,0 +1,94 @@
+{
+  "schema": 1,
+  "base": "baed21fde24afa0de3a866e234a14460b88cbd46",
+  "status": "review-only",
+  "reviewedConversations": [
+    "c_jh",
+    "c_family",
+    "c_jihyun",
+    "c_jmom",
+    "c_appa"
+  ],
+  "entries": [
+    {
+      "conversation": "c_jh",
+      "message": "n2",
+      "source": "17 is crazy you're getting OLD",
+      "current": "17 ans c'est fou tu deviens VIEUX",
+      "override": true,
+      "proposed": "17 ans déjà ??? tu te fais VIEUX",
+      "reason": "Natural rhythm; preserve existing override until owner-approved.",
+      "status": "review-required"
+    },
+    {
+      "conversation": "c_jh",
+      "message": "n29",
+      "source": "GOT THE VANS!!! 3. station at 7 on the 20th. im never doing this again",
+      "current": "J'AI LES VANS !!! 3. gare à 19h le 20. je fais plus jamais ça",
+      "override": true,
+      "proposed": "J’AI LES VANS !!! 3. gare à 7 h le 20. je fais plus jamais ça",
+      "reason": "Potential time discrepancy (English says 7; current FR says 19h). This proposal is NOT approved: resolve morning/evening against chronology before applying.",
+      "status": "blocked-canon-verification"
+    },
+    {
+      "conversation": "c_family",
+      "message": "n12",
+      "source": "can we do the cake before he gets there then",
+      "current": "on peut faire le gâteau avant qu’il arrive du coup",
+      "override": false,
+      "proposed": "on peut souffler les bougies avant qu’il arrive du coup",
+      "reason": "Original refers to the birthday cake ritual, not making the cake.",
+      "status": "review-required"
+    },
+    {
+      "conversation": "c_jihyun",
+      "message": "crane1",
+      "source": "hyung quick are u good at claw machines",
+      "current": "hyung vite t'es fort aux pinces",
+      "override": true,
+      "proposed": "hyung vite t’es fort aux machines à pince",
+      "reason": "Clarify arcade claw machines; existing override retained.",
+      "status": "review-required"
+    },
+    {
+      "conversation": "c_jihyun",
+      "message": "extra_n4",
+      "source": "if he starts i'll ask how the budget hearings are going",
+      "current": "s’il commence je lui demande où ça en est le budget",
+      "override": false,
+      "proposed": "s’il commence je lui demande comment se passent les débats sur le budget",
+      "reason": "Keep the hearings reference.",
+      "status": "review-required"
+    },
+    {
+      "conversation": "c_jihyun",
+      "message": "extra_n6",
+      "source": "ur literally my only brother and im still picking u",
+      "current": "t’es mon seul frère mais même si j’en avais d’autres je te choisirais toi",
+      "override": false,
+      "proposed": "t’es littéralement mon seul frère et je te choisis quand même",
+      "reason": "Preserve the joke rather than inventing a hypothetical.",
+      "status": "review-required"
+    },
+    {
+      "conversation": "c_jmom",
+      "message": "n3",
+      "source": "Your father has the budget hearings coming up. Try not to argue with him this week.",
+      "current": "Ton père a les audiences budgétaires qui approchent. Essaie de ne pas te disputer avec lui cette semaine.",
+      "override": true,
+      "proposed": "Les débats sur le budget de ton père approchent. Essaie de ne pas te disputer avec lui cette semaine.",
+      "reason": "Proposed institutional terminology; existing override retained.",
+      "status": "review-required"
+    },
+    {
+      "conversation": "c_appa",
+      "message": "lx_ap1",
+      "source": "Dad are you awake? Someone fell at school. If you get a call I had nothing to do with it.",
+      "current": "Papa tu dors ? Il y a eu une chute au lycée. Si on t’appelle j’y suis pour rien.",
+      "override": false,
+      "proposed": "Papa, t’es réveillé ? Quelqu’un est tombé au lycée. Si on t’appelle, j’y suis pour rien.",
+      "reason": "Preserve that someone fell rather than obscuring it as an abstract incident.",
+      "status": "review-required"
+    }
+  ]
+}
