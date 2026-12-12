@@ -289,20 +289,28 @@
   }
   function pins() {
     st();
-    var auto=automaticPins(), all=auto.slice(), known=new Set(knownPeople().map(c=>c.id));
-    Object.keys(NS.S.board.people).forEach(c=>{
+    if(NS.ensureManualPins) NS.ensureManualPins();
+    var auto=automaticPins(), all=auto.filter(p=>p.char==='jimin'), known=new Set(knownPeople().map(c=>c.id));
+    var chosen=new Set(Object.keys(NS.S.board.people).concat(Object.keys(NS.S.poiAdded||{})));
+    // Old Writer saves did not have manual pin state. Preserve participants of established links.
+    if(!NS.S.board.manualV2){
+      Object.keys(NS.S.board.links).forEach(id=>{var l=NS.rec('board',id);if(l)[l.a,l.b].forEach(c=>{if(c&&known.has(c)&&c!=='jimin')NS.S.board.people[c]=true;});});
+      NS.S.board.manualV2=true; NS.save();
+      Object.keys(NS.S.board.people).forEach(c=>chosen.add(c));
+    }
+    chosen.forEach(c=>{
       if(known.has(c) && !all.some(p=>p.char===c)) all.push({char:c,manual:true});
     });
-    if(all.some(p=>p.manual)){
+    if(all.length>1){
       var rows=Math.ceil(all.length/3);
-      all=all.map((p,i)=>Object.assign({},p,{x:[18,50,82][i%3],y:(Math.floor(i/3)+.5)*100/rows}));
+      all=all.map((p,i)=>Object.assign({},p,{x:all.length===2?[32,68][i]:[18,50,82][i%3],y:(Math.floor(i/3)+.5)*100/rows}));
     }
     return all;
   }
   function pinOf(ch) { return pins().find(p=>p.char===ch); }
   function links() {
-    var auto=new Set(automaticPins().map(p=>p.char));
-    return NS.list('board', b=>b.type==='link' && NS.okReal(b.req) && auto.has(b.a) && auto.has(b.b));
+    var auto=new Set(automaticPins().map(p=>p.char)), placed=new Set(pins().map(p=>p.char));
+    return NS.list('board', b=>b.type==='link' && NS.okReal(b.req) && auto.has(b.a) && auto.has(b.b) && placed.has(b.a) && placed.has(b.b));
   }
   function pairKey(a,b){return [a,b].sort().join('|');}
   function pairLinks(a,b){return links().filter(l=>pairKey(l.a,l.b)===pairKey(a,b));}
@@ -407,7 +415,7 @@
     }).join('');
     var line = Ss.map(function (x) {
       var k = put[x.id], info = k && NS.itemInfo(k);
-      return '<button class="slot' + (k ? ' on' : '') + '" data-a="bdSlot" data-id="' + esc(x.id) + '" data-slot="' + esc(x.id) + '"><span class="st">' + esc(x.t) + '</span><span class="rb"><b>' + esc(x.label) + '</b>' + (info ? '<small>' + NS.ic.check + ' ' + esc(info.title) + '</small>' : '<small class="drop">' + esc('Drag a saved item onto a time, or tap a time to choose.') + '</small>') + '</span></button>';
+      return '<button class="slot' + (k ? ' on' : '') + '" data-a="bdSlot" data-id="' + esc(x.id) + '" data-slot="' + esc(x.id) + '"><span class="st">' + esc(x.t) + '</span><span class="rb"><b>' + esc(k?x.label:bt('What happened at','Que s’est-il passé à')+' '+x.t+(NS.language()==='fr'?' ?':'?')) + '</b>' + (info ? '<small>' + NS.ic.check + ' ' + esc(info.title) + '</small>' : '<small class="drop">' + esc('Drag a saved item onto a time, or tap a time to choose.') + '</small>') + '</span></button>';
     }).join('');
     var theories=hypotheses.map(([id,t])=>{
       var i=t.k&&NS.itemInfo(t.k);
@@ -425,7 +433,7 @@
   function charShort(c) { var n = NS.char(c).name || c; return n.split(' ').slice(1).join(' ') || n; }
   function tryLink(a, b, k) {
     var l = pairLinks(a,b).find(x=>(x.accept||[]).includes(k));
-    if (!pinOf(a)||!pinOf(b)||a===b||(k&&!NS.isSaved(k))) return false;
+    if (!pinOf(a)||!pinOf(b)||a===b||(k&&!savedKeys().includes(k))) return false;
     if (!l) {
       st().board.hypotheses[pairKey(a,b)]={a:a,b:b,k:k||null}; NS.save();
       ui.toast(bt('Hypothesis saved · unverified','Hypothèse enregistrée · non vérifiée')); return true;
@@ -436,7 +444,7 @@
     return true;
   }
   function trySlot(id, k) {
-    var x = slots().find(s=>s.id===id); if (!x || !NS.isSaved(k)) return false;
+    var x = slots().find(s=>s.id===id); if (!x || !savedKeys().includes(k)) return false;
     if ((x.accept || []).indexOf(k) < 0) { ui.sound && ui.sound('err'); ui.toast(bt('This exhibit does not establish that event. Check its time and context.','Cette pièce ne confirme pas cet événement. Vérifiez son heure et son contexte.')); return false; }
     st().board.slots[id] = k; NS.flag('board:' + id); NS.save();
     ui.sound && ui.sound('save'); ui.toast(NS.tr('Pinned') + ' · ' + x.t, NS.ic.check);
@@ -454,20 +462,20 @@
   ui.actions.bdLinkPick = function (el) { ui.closeLayer(); tryLink(el.dataset.a2, el.dataset.b2, el.dataset.k); ui.rerender(); };
   E.act.bdTab=function(el){boardMode=el.dataset.mode==='timeline'?'timeline':'people';boardSel=null;ui.rerender();var sc=document.querySelector('.bd-workspace');if(sc)sc.scrollTop=0;};
   E.act.bdAdd=function(){
-    var auto=new Set(automaticPins().map(p=>p.char)), present=new Set(pins().map(p=>p.char));
-    var html='<p class="bdtip">'+esc(bt('People already encountered are available here. Automatic case pins stay on the board.','Les personnes déjà rencontrées sont disponibles ici. Les fiches automatiques restent sur le tableau.'))+'</p><div class="grp">'+knownPeople().map(c=>'<button class="row" data-a="bdPersonToggle" data-id="'+esc(c.id)+'"'+(auto.has(c.id)?' disabled':'')+'>'+h.av(c.id,36)+'<span class="rb"><span class="rt">'+esc(c.full||c.name)+'</span></span><span class="rv">'+esc(auto.has(c.id)?bt('Case pin','Fiche du dossier'):present.has(c.id)?bt('Remove','Retirer'):bt('Add','Ajouter'))+'</span></button>').join('')+'</div>';
+    var auto=new Set(['jimin']), present=new Set(pins().map(p=>p.char));
+    var html='<p class="bdtip">'+esc(bt('People already encountered are available here. The victim stays on the board.','Les personnes déjà rencontrées sont disponibles ici. La victime reste sur le tableau.'))+'</p><div class="grp">'+knownPeople().map(c=>'<button class="row" data-a="bdPersonToggle" data-id="'+esc(c.id)+'"'+(auto.has(c.id)?' disabled':'')+'>'+h.av(c.id,36)+'<span class="rb"><span class="rt">'+esc(c.full||c.name)+'</span></span><span class="rv">'+esc(auto.has(c.id)?bt('Case pin','Fiche du dossier'):present.has(c.id)?bt('Remove','Retirer'):bt('Add','Ajouter'))+'</span></button>').join('')+'</div>';
     ui.sheet({title:bt('Manage people','Gérer les personnes'),html:html});
   };
   ui.actions.bdPersonToggle=function(el){
-    var id=el.dataset.id;if(!knownPeople().some(c=>c.id===id)||automaticPins().some(p=>p.char===id))return;
-    if(pinOf(id)){delete st().board.people[id]; if(boardSel===id)boardSel=null;}
-    else st().board.people[id]=true;
+    var id=el.dataset.id;if(!knownPeople().some(c=>c.id===id)||id==='jimin')return;
+    if(pinOf(id)){delete st().board.people[id];if(NS.S.poiAdded)delete NS.S.poiAdded[id];if(boardSel===id)boardSel=null;}
+    else {st().board.people[id]=true;}
     NS.save();ui.closeLayer();ui.rerender();
   };
   E.act.bdForget=function(el){delete st().board.hypotheses[el.dataset.id];NS.save();ui.rerender();};
   function showEvidence(k){
-    if(!NS.isSaved(k))return;var i=NS.itemInfo(k);if(!i)return;
-    var body=i.rec&&i.rec.body&&typeof i.rec.body==='string'?i.rec.body:evidenceExcerpt(i);
+    if(!savedKeys().includes(k))return;var i=NS.itemInfo(k);if(!i)return;
+    var body=evidenceExcerpt(i);
     var html='<div class="bd-preview">'+thumb(i)+'<small>'+esc(evidenceSource(i))+'</small><p>'+esc(body)+'</p></div><button class="bigbtn sec" data-a="bdOpenOriginal" data-k="'+esc(k)+'">'+esc(bt('Open original exhibit','Ouvrir la pièce originale'))+'</button><button class="bigbtn sec" data-a="bdChooseTime" data-k="'+esc(k)+'">'+esc(bt('Place on timeline','Placer sur la chronologie'))+'</button>';
     html+='<button class="bigbtn sec" data-a="bdChooseFirst" data-k="'+esc(k)+'">'+esc(bt('Use for a connection','Utiliser pour une connexion'))+'</button>';
     ui.sheet({title:i.title||bt('Saved evidence','Pièce enregistrée'),html:html});
@@ -487,7 +495,7 @@
   ui.actions.bdConnectExhibit=function(el){ui.closeLayer();if(tryLink(el.dataset.first,el.dataset.id,el.dataset.k)){boardMode='people';boardSel=null;}ui.rerender();};
   ui.actions.bdChooseTime=function(el){
     var k=el.dataset.k;if(!NS.isSaved(k))return;ui.closeLayer();
-    ui.sheet({title:bt('Choose a time','Choisir une heure'),html:!slots().length?'<p class="bdtip">'+esc(bt('No timeline events have been discovered yet.','Aucun événement de la chronologie n’a encore été découvert.'))+'</p>':'<div class="grp">'+slots().map(x=>'<button class="row" data-a="bdPlaceTime" data-id="'+esc(x.id)+'" data-k="'+esc(k)+'"><span class="rb"><span class="rt">'+esc(x.t)+'</span><span class="rs">'+esc(x.label)+'</span></span></button>').join('')+'</div>'});
+    ui.sheet({title:bt('Choose a time','Choisir une heure'),html:!slots().length?'<p class="bdtip">'+esc(bt('No timeline events have been discovered yet.','Aucun événement de la chronologie n’a encore été découvert.'))+'</p>':'<div class="grp">'+slots().map(x=>'<button class="row" data-a="bdPlaceTime" data-id="'+esc(x.id)+'" data-k="'+esc(k)+'"><span class="rb"><span class="rt">'+esc(x.t)+'</span><span class="rs">'+esc(NS.S.board.slots[x.id]?x.label:bt('Unverified event','Événement non vérifié'))+'</span></span></button>').join('')+'</div>'});
   };
   ui.actions.bdPlaceTime=function(el){ui.closeLayer();if(trySlot(el.dataset.id,el.dataset.k))boardMode='timeline';ui.rerender();};
   E.act.bdSlot = function (el) {
