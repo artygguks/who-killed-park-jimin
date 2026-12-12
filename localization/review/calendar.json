@@ -1,0 +1,650 @@
+{
+  "ev_j_lib1": {
+    "title": {
+      "source": "Library",
+      "fr": "Bibliothèque",
+      "es": "Biblioteca"
+    },
+    "place": {
+      "source": "Library 2F",
+      "fr": "Bibliothèque 2e étage",
+      "es": "Biblioteca segundo piso"
+    }
+  },
+  "ev_j_lib2": {
+    "title": {
+      "source": "Library",
+      "fr": "Bibliothèque",
+      "es": "Biblioteca"
+    },
+    "place": {
+      "source": "Library 2F",
+      "fr": "Bibliothèque 2e étage",
+      "es": "Biblioteca segundo piso"
+    }
+  },
+  "ev_j_lib3": {
+    "title": {
+      "source": "Library",
+      "fr": "Bibliothèque",
+      "es": "Biblioteca"
+    },
+    "place": {
+      "source": "Library 2F",
+      "fr": "Bibliothèque 2e étage",
+      "es": "Biblioteca segundo piso"
+    },
+    "notes": {
+      "source": "Tues & Thurs. Until 9.",
+      "fr": "Mardi et jeudi. Jusqu'à 21h.",
+      "es": "Martes y jueves. Hasta las 9."
+    }
+  },
+  "ev_j_prep": {
+    "title": {
+      "source": "SNU prep with Mr. Seo",
+      "fr": "Prépa SNU avec M. Seo",
+      "es": "Preparación SNU con el Sr. Seo"
+    }
+  },
+  "ev_j_council": {
+    "title": {
+      "source": "Council",
+      "fr": "Conseil des élèves",
+      "es": "Consejo estudiantil"
+    },
+    "place": {
+      "source": "Room 204",
+      "fr": "Salle 204",
+      "es": "Aula 204"
+    }
+  },
+  "ev_j_snu": {
+    "title": {
+      "source": "SNU interview",
+      "fr": "Entretien SNU",
+      "es": "Entrevista SNU"
+    }
+  },
+  "ev_j_herald": {
+    "title": {
+      "source": "Herald shoot (navy suit)",
+      "fr": "Shooting Herald (costume bleu marine)",
+      "es": "Sesión Herald (traje azul marino)"
+    },
+    "place": {
+      "source": "Mayor’s residence",
+      "fr": "Résidence du maire",
+      "es": "Residencia del alcalde"
+    }
+  },
+  "ev_j_jihyun": {
+    "title": {
+      "source": "Jihyun’s birthday 🎂",
+      "fr": "Anniv Jihyun 🎂",
+      "es": "Cumple de Jihyun 🎂"
+    }
+  },
+  "ev_j_hbday": {
+    "title": {
+      "source": "Hoseok’s birthday 🎂",
+      "fr": "Anniv Hoseok 🎂",
+      "es": "Cumple de Hoseok 🎂"
+    }
+  },
+  "ev_j_sorae": {
+    "title": {
+      "source": "Dinner · Sorae",
+      "fr": "Dîner · Sorae",
+      "es": "Cena · Sorae"
+    },
+    "place": {
+      "source": "Sorae, Cheongdam",
+      "fr": "Sorae, Cheongdam",
+      "es": "Sorae, Cheongdam"
+    }
+  },
+  "ev_j_party": {
+    "title": {
+      "source": "🌊 the 20th",
+      "fr": "🌊 le 20",
+      "es": "🌊 el 20"
+    },
+    "place": {
+      "source": "Gangneung",
+      "fr": "Gangneung",
+      "es": "Gangneung"
+    }
+  },
+  "ev_j_jan": {
+    "title": {
+      "source": "Mingyu’s game",
+      "fr": "Match de Mingyu",
+      "es": "Partido de Mingyu"
+    },
+    "place": {
+      "source": "Gym",
+      "fr": "Gymnase",
+      "es": "Gimnasio"
+    }
+  },
+  "ev_h_jbday": {
+    "title": {
+      "source": "J bday dinner 🎂",
+      "fr": "resto anniv J 🎂",
+      "es": "cena cumple J 🎂"
+    },
+    "place": {
+      "source": "Sorae",
+      "fr": "Sorae",
+      "es": "Sorae"
+    }
+  },
+  "ev_h_lib": {
+    "title": {
+      "source": "library w/ jimin (after 9)",
+      "fr": "biblio avec jimin (après 21h)",
+      "es": "biblioteca con jimin (después de las 9)"
+    },
+    "place": {
+      "source": "Library",
+      "fr": "Bibliothèque",
+      "es": "Biblioteca"
+    },
+    "notes": {
+      "source": "bring snacks. talk about the 20th",
+      "fr": "prendre des snacks. parler du 20",
+      "es": "llevar snacks. hablar del 20"
+    }
+  },
+  "ev_h_cars": {
+    "title": {
+      "source": "cars → sea house",
+      "fr": "voitures → maison au bord de la mer",
+      "es": "coches → casa junto al mar"
+    }
+  },
+  "ev_h_show": {
+    "title": {
+      "source": "dance showcase",
+      "fr": "spectacle de danse",
+      "es": "espectáculo de baile"
+    }
+  },
+  "ev_s_hyung": {
+    "title": {
+      "source": "hyung visit? (if his case ends)",
+      "fr": "hyung vient ? (s'il finit son affaire)",
+      "es": "viene hyung? (si termina el caso)"
+    }
+  },
+  "ev_s_counsel": {
+    "title": {
+      "source": "counselling (cancelled)",
+      "fr": "rdv psy (annulé)",
+      "es": "cita orientación (cancelada)"
+    }
+  },
+  "ev_s_olymp": {
+    "title": {
+      "source": "Olympiad national round",
+      "fr": "Olympiades — phase nationale",
+      "es": "Olimpiada — fase nacional"
+    }
+  },
+  "ev_s_robot": {
+    "title": {
+      "source": "robotics club",
+      "fr": "club robotique",
+      "es": "club de robótica"
+    },
+    "notes": {
+      "source": "Dahye bringing the new servo",
+      "fr": "Dahye apporte le nouveau servomoteur",
+      "es": "Dahye trae el nuevo servomotor"
+    }
+  },
+  "ev_sjw_off": {
+    "title": {
+      "source": "Off (personal)",
+      "fr": "Repos (motif personnel)",
+      "es": "Libre (asuntos personales)"
+    }
+  },
+  "ev_sjw_scene": {
+    "title": {
+      "source": "Hanseong — scene / Kang",
+      "fr": "Hanseong — constatations / Kang",
+      "es": "Hanseong — inspección ocular / Kang"
+    }
+  },
+  "ev_sjw_int1": {
+    "title": {
+      "source": "Interviews: Kim T. · Jeon J.",
+      "fr": "Auditions : Kim T. · Jeon J.",
+      "es": "Entrevistas: Kim T. · Jeon J."
+    }
+  },
+  "ev_sjw_int2": {
+    "title": {
+      "source": "Interviews: Min Y. · Lee J. · Kim M. · Jung H.",
+      "fr": "Auditions : Min Y. · Lee J. · Kim M. · Jung H.",
+      "es": "Entrevistas: Min Y. · Lee J. · Kim M. · Jung H."
+    }
+  },
+  "ev_sjw_sun": {
+    "title": {
+      "source": "Off",
+      "fr": "Repos",
+      "es": "Libre"
+    }
+  },
+  "ev_sj_visit": {
+    "title": {
+      "source": "Visit Sehyun (if the trial prep finishes)",
+      "fr": "Voir Sehyun (si préparation du procès terminée)",
+      "es": "Visitar a Sehyun (si termina la preparación del juicio)"
+    }
+  },
+  "ev_sj_trial": {
+    "title": {
+      "source": "Case 2025-GN-0108 · trial prep",
+      "fr": "Dossier 2025-GN-0108 · préparation du procès",
+      "es": "Caso 2025-GN-0108 · preparación del juicio"
+    }
+  },
+  "ev_sj_off": {
+    "title": {
+      "source": "Off",
+      "fr": "Repos",
+      "es": "Libre"
+    }
+  },
+  "ev_sj_year": {
+    "title": {
+      "source": "S. · one year",
+      "fr": "S. · un an",
+      "es": "S. · un año"
+    }
+  },
+  "ev_desk_rota": {
+    "title": {
+      "source": "Collect the amended duty sheet",
+      "fr": "Récupérer le planning rectifié",
+      "es": "Recoger el cuadrante actualizado"
+    },
+    "place": {
+      "source": "Duty desk",
+      "fr": "Bureau de permanence",
+      "es": "Puesto de guardia"
+    },
+    "notes": {
+      "source": "Pick up revised rota from duty office. Swap approved. Chief still has the old copy.",
+      "fr": "Récupérer le planning rectifié au bureau de permanence. Échange validé. Le commissaire a encore l'ancienne version.",
+      "es": "Recoger el cuadrante actualizado en el puesto de guardia. Cambio aprobado. El comisario sigue teniendo la copia antigua."
+    }
+  },
+  "ev_desk_return": {
+    "title": {
+      "source": "Return the interview-room keys",
+      "fr": "Rendre les clés de la salle d'audition",
+      "es": "Devolver las llaves de la sala de entrevistas"
+    },
+    "place": {
+      "source": "Hall A",
+      "fr": "Hall A",
+      "es": "Hall A"
+    },
+    "notes": {
+      "source": "Return both brass keys (Hall A). Interview ran over. Revised rota goes in the folder.",
+      "fr": "Rendre les deux clés en laiton (hall A). Audition plus longue que prévu. Classer le planning rectifié dans le dossier.",
+      "es": "Devolver las dos llaves de latón (hall A). La entrevista se alargó. Guardar el cuadrante actualizado en la carpeta."
+    }
+  },
+  "ev_slip": {
+    "title": {
+      "source": "Budget folder for Seoyoung",
+      "fr": "Dossier budget pour Seoyoung",
+      "es": "Carpeta presupuesto para Seoyoung"
+    },
+    "notes": {
+      "source": "2F senior study. leave folder at desk if she isn't here by 9. hobi coming after",
+      "fr": "salle d'étude des terminales 2e. laisser le dossier à l'accueil si elle est pas là à 21h. hobi vient après",
+      "es": "sala de estudio de último curso segundo piso. dejar carpeta en mostrador si no está a las 9. hobi viene después"
+    }
+  },
+  "ev_speaker": {
+    "title": {
+      "source": "studio B · run the ending",
+      "fr": "studio B · répéter la fin",
+      "es": "estudio B · ensayar el final"
+    },
+    "notes": {
+      "source": "yuna wants it clean by friday. leave by 8:45. jimin at the library after 9",
+      "fr": "yuna veut que ce soit propre d'ici vendredi. partir avant 20h45. jimin à la biblio après 21h",
+      "es": "yuna quiere que salga limpio para el viernes. salir antes de las 20:45. jimin en la biblioteca después de las 9"
+    }
+  },
+  "ev_film_collect": {
+    "title": {
+      "source": "Pick up roll 12",
+      "fr": "Récupérer la pellicule 12",
+      "es": "Recoger el carrete 12"
+    },
+    "notes": {
+      "source": "desk closes 5. envelope under my name, receipt under jungkook's. same roll",
+      "fr": "accueil ferme à 17h. enveloppe à mon nom, reçu au nom de jungkook. même pellicule",
+      "es": "mostrador cierra a las 5. sobre a mi nombre, recibo a nombre de jungkook. mismo carrete"
+    }
+  },
+  "ev_tae_study": {
+    "title": {
+      "source": "Problem set · text JK",
+      "fr": "Exercices · écrire à JK",
+      "es": "Ejercicios · escribir a JK"
+    },
+    "notes": {
+      "source": "in our own rooms. jk will send the page when he's back. two triangles. check my answer again",
+      "fr": "chacun dans sa chambre. jk enverra la page en rentrant. deux triangles. revérifier ma réponse",
+      "es": "cada uno en su habitación. jk mandará la página cuando vuelva. dos triángulos. revisar mi respuesta"
+    }
+  },
+  "ev_returncopy": {
+    "title": {
+      "source": "Library · Ms Seo stamps my copy",
+      "fr": "Bibliothèque · faire tamponner ma copie par Mme Seo",
+      "es": "Biblioteca · la Sra. Seo sella mi copia"
+    },
+    "notes": {
+      "source": "bring both copies of transfer form. ask ms seo to stamp and sign mine",
+      "fr": "apporter les deux exemplaires de la demande de transfert. demander à mme seo de tamponner et signer le mien",
+      "es": "llevar ambas copias de la solicitud de traslado. pedir a la sra. seo que selle y firme la mía"
+    }
+  },
+  "ev_envelopes": {
+    "title": {
+      "source": "Pick up the envelope",
+      "fr": "Récupérer l'enveloppe",
+      "es": "Recoger el sobre"
+    },
+    "notes": {
+      "source": "restaurant before lunch. spare receipts under the green lid",
+      "fr": "restaurant avant midi. autres reçus sous le couvercle vert",
+      "es": "restaurante antes de comer. recibos de repuesto debajo de la tapa verde"
+    }
+  },
+  "ev_stamps": {
+    "title": {
+      "source": "Compare the two lab receipts",
+      "fr": "Comparer les deux bordereaux du labo",
+      "es": "Comparar los dos justificantes del laboratorio"
+    },
+    "notes": {
+      "source": "Check both lab receipts: time requested ≠ time released.",
+      "fr": "Comparer les deux bordereaux : heure de la demande ≠ heure de remise.",
+      "es": "Comparar ambos justificantes: hora de solicitud ≠ hora de entrega."
+    }
+  },
+  "ev_dinner": {
+    "title": {
+      "source": "Dinner with Jiwoo",
+      "fr": "Dîner avec Jiwoo",
+      "es": "Cena con Jiwoo"
+    },
+    "notes": {
+      "source": "8 now. call Jiwoo if I'm still at work. Don't make her set the table twice again.",
+      "fr": "20 h finalement. Appeler Jiwoo si je suis encore au travail. Éviter qu'elle mette encore deux fois la table.",
+      "es": "A las 8 al final. Llamar a Jiwoo si sigo en el trabajo. Que no tenga que poner la mesa dos veces otra vez."
+    }
+  },
+  "ev_sjw_mom": {
+    "title": {
+      "source": "Dinner at Mom's",
+      "fr": "Dîner chez maman",
+      "es": "Cena en casa de mamá"
+    }
+  },
+  "ev_w_jh_return": {
+    "title": {
+      "source": "Check return deadline",
+      "fr": "Vérifier le délai de retour",
+      "es": "Mirar plazo de devolución"
+    }
+  },
+  "ev_w_mg_wash": {
+    "title": {
+      "source": "Wash practice kit",
+      "fr": "Laver tenue d'entraînement",
+      "es": "Lavar ropa de entreno"
+    }
+  },
+  "ev_life_jimin": {
+    "title": {
+      "source": "Take Jihyun for noodles",
+      "fr": "Aller manger des nouilles avec Jihyun",
+      "es": "Llevar a Jihyun a comer fideos"
+    }
+  },
+  "ev_life_hoseok": {
+    "title": {
+      "source": "Yuna leads warm-up",
+      "fr": "Yuna gère l'échauffement",
+      "es": "Yuna dirige el calentamiento"
+    },
+    "place": {
+      "source": "Studio B",
+      "fr": "Studio B",
+      "es": "Estudio B"
+    }
+  },
+  "ev_life_taehyung": {
+    "title": {
+      "source": "Check subtitles from back row",
+      "fr": "Vérifier les sous-titres du fond de la salle",
+      "es": "Comprobar subtítulos desde la última fila"
+    },
+    "place": {
+      "source": "Hall A",
+      "fr": "Hall A",
+      "es": "Hall A"
+    }
+  },
+  "ev_life_sehyun": {
+    "title": {
+      "source": "Run the line test",
+      "fr": "Tester le suivi de ligne",
+      "es": "Probar el seguimiento de línea"
+    },
+    "place": {
+      "source": "Robotics",
+      "fr": "Robotique",
+      "es": "Robótica"
+    }
+  },
+  "ev_life_seokjin": {
+    "title": {
+      "source": "Pick up Mom’s bag",
+      "fr": "Récupérer le sac de maman",
+      "es": "Recoger la bolsa de mamá"
+    }
+  },
+  "ev_life_namjoon": {
+    "title": {
+      "source": "Measure the frame with Jiwoo",
+      "fr": "Mesurer le cadre avec Jiwoo",
+      "es": "Medir el marco con Jiwoo"
+    }
+  },
+  "ev_life_mingyu": {
+    "title": {
+      "source": "Kids’ free throws",
+      "fr": "Lancers francs des petits",
+      "es": "Tiros libres de los peques"
+    },
+    "place": {
+      "source": "Court B",
+      "fr": "Terrain B",
+      "es": "Cancha B"
+    }
+  },
+  "ev_life_jaehyun": {
+    "title": {
+      "source": "Check photo credits",
+      "fr": "Vérifier les crédits photo",
+      "es": "Revisar créditos de fotos"
+    },
+    "place": {
+      "source": "Yearbook",
+      "fr": "Album de promo",
+      "es": "Anuario"
+    }
+  },
+  "ev_w_jh_fair": {
+    "title": {
+      "source": "Winter fundraiser — photos",
+      "fr": "Collecte d'hiver — photos",
+      "es": "Recaudación de invierno — fotos"
+    },
+    "place": {
+      "source": "West gym",
+      "fr": "Gymnase ouest",
+      "es": "Gimnasio oeste"
+    }
+  },
+  "ev_w_jh_yb": {
+    "title": {
+      "source": "Yearbook meeting",
+      "fr": "Réunion album de promo",
+      "es": "Reunión del anuario"
+    },
+    "place": {
+      "source": "Media room",
+      "fr": "Salle audiovisuelle",
+      "es": "Sala de audiovisuales"
+    }
+  },
+  "ev_w_jh_dinner": {
+    "title": {
+      "source": "Dinner — Dad’s colleagues",
+      "fr": "Dîner — collègues de papa",
+      "es": "Cena — compañeros de papá"
+    },
+    "place": {
+      "source": "Gangnam",
+      "fr": "Gangnam",
+      "es": "Gangnam"
+    }
+  },
+  "ev_w_jh_school": {
+    "title": {
+      "source": "School office",
+      "fr": "Secrétariat du lycée",
+      "es": "Secretaría del colegio"
+    },
+    "notes": {
+      "source": "call dad after",
+      "fr": "appeler papa après",
+      "es": "llamar a papá después"
+    }
+  },
+  "ev_w_jh_due": {
+    "title": {
+      "source": "Yearbook: winter pages due",
+      "fr": "Album : rendre les pages hiver",
+      "es": "Anuario: entregar páginas de invierno"
+    }
+  },
+  "ev_w_jh_sea": {
+    "title": {
+      "source": "sea house 🌊",
+      "fr": "maison au bord de la mer 🌊",
+      "es": "casa junto al mar 🌊"
+    }
+  },
+  "ev_w_mg_away": {
+    "title": {
+      "source": "Away game 🏀",
+      "fr": "Match à l'extérieur 🏀",
+      "es": "Partido fuera 🏀"
+    },
+    "notes": {
+      "source": "bus 16:30 main gate. jimin coming??",
+      "fr": "bus 16h30 portail principal. jimin vient ??",
+      "es": "bus 16:30 entrada principal. viene jimin??"
+    }
+  },
+  "ev_w_mg_prac1": {
+    "title": {
+      "source": "Practice",
+      "fr": "Entraînement",
+      "es": "Entreno"
+    },
+    "place": {
+      "source": "Gym",
+      "fr": "Gymnase",
+      "es": "Gimnasio"
+    }
+  },
+  "ev_w_mg_prac2": {
+    "title": {
+      "source": "Practice",
+      "fr": "Entraînement",
+      "es": "Entreno"
+    },
+    "place": {
+      "source": "Gym",
+      "fr": "Gymnase",
+      "es": "Gimnasio"
+    }
+  },
+  "ev_w_mg_kids2": {
+    "title": {
+      "source": "Kids’ free throws",
+      "fr": "Lancers francs des petits",
+      "es": "Tiros libres de los peques"
+    },
+    "notes": {
+      "source": "cancelled — texted the parents",
+      "fr": "annulé — parents prévenus par message",
+      "es": "cancelado — avisé a los padres por mensaje"
+    }
+  },
+  "ev_w_mg_calc": {
+    "title": {
+      "source": "calc quiz (mr lee)",
+      "fr": "interro maths (m lee)",
+      "es": "control de cálculo (profe lee)"
+    }
+  },
+  "ev_w_mg_sea": {
+    "title": {
+      "source": "sea house 🌊",
+      "fr": "maison au bord de la mer 🌊",
+      "es": "casa junto al mar 🌊"
+    }
+  },
+  "ev_w_mg_home": {
+    "title": {
+      "source": "Home game vs Daewon",
+      "fr": "Match à domicile contre Daewon",
+      "es": "Partido en casa contra Daewon"
+    },
+    "place": {
+      "source": "Gym",
+      "fr": "Gymnase",
+      "es": "Gimnasio"
+    },
+    "notes": {
+      "source": "POSTPONED — coach says practice instead, same time",
+      "fr": "REPORTÉ — entraînement à la place d'après le coach, même heure",
+      "es": "APLAZADO — el entrenador dice que hay entreno en su lugar, misma hora"
+    }
+  },
+  "ev_w_mg_mom": {
+    "title": {
+      "source": "Mom 🎂",
+      "fr": "Maman 🎂",
+      "es": "Mamá 🎂"
+    }
+  }
+}
