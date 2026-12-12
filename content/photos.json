@@ -11,7 +11,7 @@
       "Jeju 2023"
     ],
     "id": "p_wall_jeju",
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Hyeopjae.jpg/330px-Hyeopjae.jpg",
+    "src": "media/roll-jeju-shore-ee3fcb57.webp",
     "alt": "A view of the turquoise sea and dark rocks at Hyeopjae."
   },
   "p_jeju_sunset": {
@@ -29,7 +29,7 @@
       "Jeju 2023"
     ],
     "id": "p_jeju_sunset",
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Jeju_Island_sunset1.jpg/500px-Jeju_Island_sunset1.jpg",
+    "src": "media/roll-island-roofs-207d8e32.webp",
     "alt": "A red and orange sunset above low buildings on Jeju."
   },
   "p_jeju_group": {
@@ -49,7 +49,7 @@
     ],
     "alt": "Two boys on a beach. One stands at the centre of the frame; the other is half out of shot.",
     "id": "p_jeju_group",
-    "pending": true
+    "src": "media/roll-hyeopjae-friends-90924c41.webp"
   },
   "p_tae_2023": {
     "device": "jimin",
@@ -67,7 +67,7 @@
     ],
     "alt": "Two fourteen-year-olds laughing on a balcony at night.",
     "id": "p_tae_2023",
-    "pending": true
+    "src": "media/roll-may-balcony-6c4b4b29.webp"
   },
   "p_wifi": {
     "device": "jimin",
@@ -96,7 +96,7 @@
       "Summer 24"
     ],
     "id": "p_seahouse",
-    "pending": true
+    "src": "media/roll-gangneung-house-b26d5fca.webp"
   },
   "p_seahouse_party": {
     "device": "jimin",
@@ -112,7 +112,7 @@
     ],
     "alt": "A dark room full of coloured lights and silhouettes.",
     "id": "p_seahouse_party",
-    "pending": true
+    "src": "media/roll-downstairs-7ee98680.webp"
   },
   "p_seahouse_balcony": {
     "device": "jimin",
@@ -128,7 +128,7 @@
       "Summer 24"
     ],
     "id": "p_seahouse_balcony",
-    "pending": true
+    "src": "media/roll-balcony-sea-fe514ae5.webp"
   },
   "p_bday16": {
     "device": "jimin",
@@ -144,7 +144,7 @@
       "Favorites"
     ],
     "id": "p_bday16",
-    "pending": true
+    "src": "media/roll-cake-sixteen-556182f4.webp"
   },
   "p_bday16_grp": {
     "device": "jimin",
@@ -160,7 +160,7 @@
     "place": "Seoul, Sorae (private room)",
     "alt": "A birthday table. Jimin in the centre; Hoseok at the far edge, slightly out of focus.",
     "id": "p_bday16_grp",
-    "pending": true
+    "src": "media/roll-sorae-birthday-5d30a11b.webp"
   },
   "p_council": {
     "device": "jimin",
@@ -184,7 +184,7 @@
     "cap": "center table",
     "place": "Hanseong Academy · Dining hall",
     "id": "p_lunch_center",
-    "pending": true
+    "src": "media/roll-centre-table-2bc94432.webp"
   },
   "p_bday17": {
     "device": "jimin",
@@ -223,7 +223,7 @@
     "cap": "mingyu’s game",
     "place": "Hanseong Academy · Gym",
     "id": "p_gym",
-    "pending": true
+    "src": "media/roll-december-game-c8dce587.webp"
   },
   "p_city_night": {
     "device": "jimin",
@@ -235,7 +235,7 @@
     "cap": "nye",
     "place": "Seoul, Namsan",
     "id": "p_city_night",
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Seoul_city_skyline_at_night_from_Namsan_Mountain_(49174548523).jpg/330px-Seoul_city_skyline_at_night_from_Namsan_Mountain_(49174548523).jpg",
+    "src": "media/roll-namsan-night-808fe4e3.webp",
     "alt": "City lights seen through trees on Namsan at night."
   },
   "p_snow": {
@@ -247,7 +247,7 @@
     "cap": "first snow",
     "place": "Hanseong Academy",
     "id": "p_snow",
-    "src": "media/snow.webp"
+    "src": "media/roll-first-snow-e0ab8ade.webp"
   },
   "p_j_bridge": {
     "device": "jimin",
@@ -293,7 +293,8 @@
         "likes": "237",
         "cap": "Scholarship student aesthetic: eating alone because even charity has limits",
         "img": "media/jk-lunch.webp"
-      }
+      },
+      "time": "12:51"
     },
     "cap": "Screenshot",
     "alt": "Screenshot of a Instagram post by hanseong.unfiltered: a boy eating alone, 237 likes, caption “Scholarship student aesthetic: eating alone because even charity has limits”.",
@@ -304,12 +305,15 @@
     "t": "2026-02-02T22:10",
     "shot": true,
     "gen": {
-      "s": "desk",
-      "screen": "Order confirmed\nLEGO Technic 42143\nDeliver to: Hanseong Academy, Hall A\nGift wrap: yes"
+      "s": "text",
+      "screen": "Order confirmed\nLEGO Technic 42143\nDeliver to: Hanseong Academy, Hall A\nGift wrap: yes",
+      "text": "Order confirmed\nLEGO Technic 42143\nDeliver to: Hanseong Academy, Hall A\nGift wrap: yes",
+      "bg": "#f6f6f8",
+      "fg": "#15151b",
+      "size": 14
     },
     "cap": "Screenshot",
-    "id": "p_lego",
-    "pending": true
+    "id": "p_lego"
   },
   "p_suit": {
     "device": "jimin",
@@ -322,7 +326,7 @@
     "cap": "navy suit for the herald",
     "place": "Seoul, Cheongdam",
     "id": "p_suit",
-    "pending": true
+    "src": "media/roll-fitting-656e2226.webp"
   },
   "p_ramen": {
     "device": "jimin",
@@ -334,7 +338,7 @@
     "cap": "late ramen",
     "place": "Hanseong Academy · Hall A",
     "id": "p_ramen",
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Cup_Ramyeon_inside.jpg/500px-Cup_Ramyeon_inside.jpg",
+    "src": "media/roll-late-cup-dc6ae21c.webp",
     "alt": "A close-up of instant noodles in an open cup."
   },
   "p_coffee": {
@@ -348,8 +352,8 @@
     "cap": "",
     "place": "Hanseong Academy",
     "id": "p_coffee",
-    "pending": true,
-    "alt": "An iced coffee on a desk next to a laptop."
+    "alt": "An iced coffee on a desk next to a laptop.",
+    "src": "media/roll-iced-desk-39cedb25.webp"
   },
   "p_lib": {
     "device": "jimin",
@@ -392,7 +396,7 @@
       ]
     },
     "id": "p_hidden_sehyun",
-    "pending": true
+    "src": "media/plate-library-table-49eed5fe.webp"
   },
   "p_hidden_list": {
     "device": "jimin",
@@ -419,8 +423,8 @@
     "cap": "han river",
     "place": "Seoul, Ttukseom",
     "id": "p_h_wall",
-    "pending": true,
-    "alt": "The Han River in autumn, trees turning along the bank."
+    "alt": "The Han River in autumn, trees turning along the bank.",
+    "src": "media/roll-han-bike-7a2d80df.webp"
   },
   "p_h_kids": {
     "device": "hoseok",
@@ -438,7 +442,7 @@
     ],
     "alt": "Two twelve-year-olds sitting on a bench, shoulders touching.",
     "id": "p_h_kids",
-    "pending": true
+    "src": "media/roll-school-bench-a5afbb38.webp"
   },
   "p_h_jeju": {
     "device": "hoseok",
@@ -457,7 +461,7 @@
     ],
     "alt": "Jimin centred in the frame with arms spread; Hoseok small at the edge.",
     "id": "p_h_jeju",
-    "pending": true
+    "src": "media/roll-jeju-arms-c82d2060.webp"
   },
   "p_h_16": {
     "device": "hoseok",
@@ -478,7 +482,7 @@
     "delReq": "always",
     "alt": "A birthday table. Jimin in the middle; Hoseok blurred at the far edge, clapping.",
     "id": "p_h_16",
-    "pending": true
+    "src": "media/roll-sorae-applause-a8dbb31b.webp"
   },
   "p_h_gala": {
     "device": "hoseok",
@@ -498,7 +502,7 @@
     "deleted": true,
     "delReq": "always",
     "id": "p_h_gala",
-    "pending": true
+    "src": "media/roll-gala-37b83c3b.webp"
   },
   "p_h_dance": {
     "device": "hoseok",
@@ -509,7 +513,7 @@
     "cap": "practice",
     "place": "Hanseong · Studio B",
     "id": "p_h_dance",
-    "pending": true
+    "src": "media/roll-studio-floor-8499c323.webp"
   },
   "p_h_snacks": {
     "device": "hoseok",
@@ -523,7 +527,7 @@
     "place": "Hanseong · Hall C convenience store",
     "alt": "Two triangle kimbap and a banana milk on a convenience store counter.",
     "id": "p_h_snacks",
-    "pending": true
+    "src": "media/roll-two-triangles-b405bd9c.webp"
   },
   "p_t_wall": {
     "device": "taehyung",
@@ -538,7 +542,7 @@
       "film"
     ],
     "id": "p_t_wall",
-    "pending": true
+    "src": "media/roll-library-window-1ad2e141.webp"
   },
   "p_t_film1": {
     "device": "taehyung",
@@ -553,7 +557,7 @@
       "film"
     ],
     "id": "p_t_film1",
-    "pending": true
+    "src": "media/roll-september-yard-fe395733.webp"
   },
   "p_t_film2": {
     "device": "taehyung",
@@ -568,7 +572,7 @@
       "film"
     ],
     "id": "p_t_film2",
-    "pending": true
+    "src": "media/roll-winter-sky-ccc42a54.webp"
   },
   "p_t_film3": {
     "device": "taehyung",
@@ -591,7 +595,7 @@
       "Favorites"
     ],
     "id": "p_t_film3",
-    "pending": true
+    "src": "media/roll-his-books-c5d81597.webp"
   },
   "p_t_problem": {
     "device": "taehyung",
@@ -622,7 +626,7 @@
       "film"
     ],
     "id": "p_t_ocean",
-    "pending": true
+    "src": "media/roll-midnight-surf-be13f8cc.webp"
   },
   "p_t_2023": {
     "device": "taehyung",
@@ -637,7 +641,7 @@
     "place": "Seoul, Hannam-dong",
     "alt": "The same balcony photo that is on Jimin’s phone.",
     "id": "p_t_2023",
-    "pending": true
+    "src": "media/roll-may-balcony-6c4b4b29.webp"
   },
   "p_t_black": {
     "device": "taehyung",
@@ -664,7 +668,7 @@
       "robotics"
     ],
     "id": "p_s_wall",
-    "pending": true
+    "src": "media/roll-load-test-c88f1243.webp"
   },
   "p_s_campus": {
     "device": "sehyun",
@@ -679,7 +683,7 @@
       "Favorites"
     ],
     "id": "p_s_campus",
-    "pending": true
+    "src": "media/roll-first-day-3c61bd76.webp"
   },
   "p_s_cert": {
     "device": "sehyun",
@@ -707,7 +711,7 @@
     "cap": "mom’s kimbap > dining hall",
     "place": "Hanseong Academy",
     "id": "p_s_lunchbox",
-    "src": "media/gimbap.webp"
+    "src": "media/roll-home-rolls-369550ed.webp"
   },
   "p_s_kaist": {
     "device": "sehyun",
@@ -719,7 +723,7 @@
     "cap": "kaist camp day 1",
     "place": "Daejeon",
     "id": "p_s_kaist",
-    "pending": true
+    "src": "media/roll-summer-lab-cad72fbb.webp"
   },
   "p_s_street": {
     "device": "sehyun",
@@ -730,7 +734,7 @@
     "cap": "walking home from mom’s restaurant",
     "place": "Seoul, Mangwon",
     "id": "p_s_street",
-    "pending": true
+    "src": "media/roll-restaurant-road-366285a3.webp"
   },
   "p_s_sunset": {
     "device": "sehyun",
@@ -742,7 +746,7 @@
     "cap": "",
     "place": "Hanseong Academy · Main courtyard",
     "id": "p_s_sunset",
-    "pending": true
+    "src": "media/roll-october-yard-99a3653d.webp"
   },
   "p_s_unfilt_shot": {
     "device": "sehyun",
@@ -754,8 +758,10 @@
       "post": {
         "by": "hanseong.unfiltered",
         "likes": "412",
-        "cap": "spotted: scholarship boy studying alone AGAIN. does he ever go home 😭  — mingyu.dunk LMAOOO · lee.jaehyun 🤡 · parkjimin.13 😂😂"
-      }
+        "cap": "spotted: scholarship boy studying alone AGAIN. does he ever go home 😭  — mingyu.dunk LMAOOO · lee.jaehyun 🤡 · parkjimin.13 😂😂",
+        "img": "media/plate-library-table-49eed5fe.webp"
+      },
+      "time": "21:52"
     },
     "cap": "Screenshot",
     "alt": "Screenshot of a post by hanseong.unfiltered: a boy studying alone in the library. Comments: mingyu.dunk “LMAOOO”, lee.jaehyun “🤡”, parkjimin.13 “😂😂”.",
@@ -771,8 +777,10 @@
       "post": {
         "by": "hanseong.unfiltered",
         "likes": "388",
-        "cap": "the scholarship wing’s new fit 🧥 (it was new in 2019)  — parkjimin.13 liked this"
-      }
+        "cap": "the scholarship wing’s new fit 🧥 (it was new in 2019)  — parkjimin.13 liked this",
+        "img": "media/plate-patched-coat-507e365c.webp"
+      },
+      "time": "22:40"
     },
     "cap": "Screenshot",
     "alt": "Screenshot: a post mocking a scholarship student’s coat. parkjimin.13 liked it.",
@@ -801,8 +809,8 @@
     "cap": "",
     "place": "Hanseong Academy",
     "id": "p_s_snow",
-    "pending": true,
-    "alt": "A snowy path between residence buildings, early morning."
+    "alt": "A snowy path between residence buildings, early morning.",
+    "src": "media/roll-residence-path-fc6739ec.webp"
   },
   "p_s_empty": {
     "device": "sehyun",
@@ -814,7 +822,7 @@
     "cap": "",
     "place": "Hanseong · stairwell 3F",
     "id": "p_s_empty",
-    "pending": true
+    "src": "media/roll-third-floor-96a452a8.webp"
   },
   "p_s_unfilt_img": {
     "device": "world",
@@ -827,7 +835,7 @@
     "place": "Hanseong Academy · Library",
     "alt": "A boy studying alone at a library table late at night, photographed from behind a shelf.",
     "id": "p_s_unfilt_img",
-    "pending": true
+    "src": "media/plate-library-table-49eed5fe.webp"
   },
   "p_sjw_court": {
     "device": "seokjin_work",
@@ -906,7 +914,7 @@
     "cap": "",
     "place": "Seoul, Seongbuk-dong (7F)",
     "id": "p_sj_wall",
-    "pending": true
+    "src": "media/roll-seongbuk-lights-92e045b4.webp"
   },
   "p_sj_s1": {
     "device": "seokjin",
@@ -925,7 +933,7 @@
     ],
     "alt": "A teenage boy crouching beside a small child holding a paper crown.",
     "id": "p_sj_s1",
-    "pending": true
+    "src": "media/roll-paper-crown-ea479f0d.webp"
   },
   "p_sj_s2": {
     "device": "seokjin",
@@ -958,7 +966,7 @@
       "Sehyunie"
     ],
     "id": "p_sj_s3",
-    "pending": true
+    "src": "media/roll-jongno-rolls-90fb4adc.webp"
   },
   "p_sj_s4": {
     "device": "seokjin",
@@ -975,8 +983,8 @@
       "Sehyunie"
     ],
     "id": "p_sj_s4",
-    "pending": true,
-    "alt": "The Han River in the evening, seen from a bridge."
+    "alt": "The Han River in the evening, seen from a bridge.",
+    "src": "media/roll-bridge-rail-2c5dfe92.webp"
   },
   "p_sj_flowers": {
     "device": "seokjin",
@@ -990,7 +998,7 @@
       "Sehyunie"
     ],
     "id": "p_sj_flowers",
-    "pending": true
+    "src": "media/roll-funeral-flowers-507d1c79.webp"
   },
   "p_sj_roofdoor": {
     "device": "seokjin",
@@ -1003,7 +1011,7 @@
     "place": "Hanseong Academy · Main Building, 6F",
     "alt": "The roof access door and the camera above it, photographed in daylight.",
     "id": "p_sj_roofdoor",
-    "pending": true
+    "src": "media/roll-roof-stair-d8ba6300.webp"
   },
   "p_sj_lot": {
     "device": "seokjin",
@@ -1014,7 +1022,7 @@
     "cap": "",
     "place": "Hanseong Academy · east visitor lot",
     "id": "p_sj_lot",
-    "pending": true
+    "src": "media/roll-east-lot-aa6d7c93.webp"
   },
   "p_sj_scene1": {
     "device": "seokjin",
@@ -1038,7 +1046,7 @@
     },
     "alt": "Wide shot of the cordoned courtyard at first light. The area beyond the tape is out of focus.",
     "id": "p_sj_scene1",
-    "pending": true
+    "src": "media/roll-first-light-24764dc7.webp"
   },
   "p_sj_cctv": {
     "device": "seokjin",
@@ -1056,7 +1064,7 @@
     ],
     "alt": "Grainy CCTV still: three figures entering the Main Building, timestamp 2025-02-15 22:57:14.",
     "id": "p_sj_cctv",
-    "pending": true
+    "src": "media/plate-east-2257-129c29ea.webp"
   },
   "p_nj_wall": {
     "device": "namjoon",
@@ -1069,7 +1077,7 @@
     "cap": "Busan, with Mom",
     "place": "Busan, Haeundae",
     "id": "p_nj_wall",
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Korea-Busan-Haeundae-Beach-02.jpg/330px-Korea-Busan-Haeundae-Beach-02.jpg",
+    "src": "media/roll-busan-winter-115b80f4.webp",
     "alt": "A wide view of the sand and sea at Haeundae."
   },
   "p_nj_coffee": {
@@ -1083,7 +1091,7 @@
     "cap": "",
     "place": "Station, 4F",
     "id": "p_nj_coffee",
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Coffee_while_working.jpg/500px-Coffee_while_working.jpg",
+    "src": "media/roll-late-shift-76439295.webp",
     "alt": "A mug of coffee beside a lit desk lamp and computer."
   },
   "p_nj_bench": {
@@ -1096,7 +1104,7 @@
     "cap": "",
     "place": "Outside the station",
     "id": "p_nj_bench",
-    "pending": true
+    "src": "media/roll-station-bench-fd3f8be9.webp"
   },
   "p_nj_letter": {
     "device": "namjoon",
@@ -1130,16 +1138,19 @@
     "t": "2026-09-14T16:00",
     "req": "ending:canon",
     "gen": {
-      "s": "plaque",
+      "s": "paper",
       "name": "CHOI SEHYUN",
       "dates": "2007 – 2025",
       "text": "“Perseverance is the bridge between who we are and who we hope to be.”",
-      "flowers": true
+      "flowers": true,
+      "print": {
+        "en": "media/roll-bronze-wall-ca29a4aa.webp",
+        "fr": "media/roll-bronze-wall-fr-af1f5219.webp"
+      }
     },
     "cap": "six months on. there are always flowers",
     "place": "Hanseong Academy · Main hall",
-    "id": "p_nj_plaque",
-    "pending": true
+    "id": "p_nj_plaque"
   },
   "p_cctv1": {
     "device": "evidence",
@@ -1153,7 +1164,7 @@
     "cap": "cam 04 · 22:52",
     "alt": "CCTV still, 22:52: a single figure entering the Main Building.",
     "id": "p_cctv1",
-    "pending": true
+    "src": "media/plate-east-2252-6b58ba44.webp"
   },
   "p_cctv2": {
     "device": "evidence",
@@ -1172,7 +1183,7 @@
     "cap": "cam 04 · 22:57 (enhanced)",
     "alt": "CCTV still, 22:57: three figures entering, boxed and labelled with probable initials.",
     "id": "p_cctv2",
-    "pending": true
+    "src": "media/plate-east-analysis-b4047aa0.webp"
   },
   "p_cctv3": {
     "device": "evidence",
@@ -1186,7 +1197,7 @@
     "cap": "cam 04 · 23:15",
     "alt": "CCTV still, 23:15: three figures leaving.",
     "id": "p_cctv3",
-    "pending": true
+    "src": "media/plate-east-2315-0219884e.webp"
   },
   "p_news_courtyard": {
     "device": "world",
@@ -1200,7 +1211,7 @@
     "cap": "Hanseong Academy, Wednesday",
     "alt": "News photo: the school courtyard behind police tape.",
     "id": "p_news_courtyard",
-    "pending": true
+    "src": "media/roll-press-yard-2ab47174.webp"
   },
   "p_news_mayor": {
     "device": "world",
@@ -1214,7 +1225,7 @@
     "cap": "The mayor at City Hall",
     "alt": "A man at a podium, photographed from a distance.",
     "id": "p_news_mayor",
-    "pending": true
+    "src": "media/roll-city-hall-a833defe.webp"
   },
   "p_news_roof": {
     "device": "world",
@@ -1229,7 +1240,7 @@
     "cap": "A still from the roof camera footage, released Monday",
     "alt": "Grainy roof-camera still: four figures near a wall at night.",
     "id": "p_news_roof",
-    "pending": true
+    "src": "media/plate-roof-r2-5f2d6999.webp"
   },
   "p_real_jimin": {
     "device": "world",
@@ -1269,21 +1280,21 @@
   "p_real_gimbap": {
     "device": "world",
     "t": "2024-10-08T00:00",
-    "src": "media/gimbap.webp",
+    "src": "media/roll-home-rolls-369550ed.webp",
     "alt": "Sliced rolls of gimbap on a plate with soup on the side.",
     "id": "p_real_gimbap"
   },
   "p_real_hotteok": {
     "device": "world",
     "t": "2024-11-15T00:00",
-    "src": "media/hotteok.webp",
+    "src": "media/roll-hotteok-stack-bf8d8d85.webp",
     "alt": "A stack of golden hotteok, their browned sides facing the camera.",
     "id": "p_real_hotteok"
   },
   "p_real_ricecakes": {
     "device": "world",
     "t": "2026-01-07T00:00",
-    "src": "media/ricecakes.webp",
+    "src": "media/roll-red-pan-98bc4a3a.webp",
     "alt": "A close view of rice cakes in a pan of red sauce.",
     "id": "p_real_ricecakes"
   },
@@ -1293,63 +1304,63 @@
       "jimin"
     ],
     "t": "2026-02-04T00:00",
-    "src": "media/lunch.webp",
+    "src": "media/roll-lunch-survey-bfc65d7a.webp",
     "alt": "Rice, seaweed soup and small side dishes in a divided metal lunch tray.",
     "id": "p_real_lunch"
   },
   "p_real_milk": {
     "device": "world",
     "t": "2026-01-12T00:00",
-    "src": "media/milk.webp",
+    "src": "media/roll-third-milk-863d7eb8.webp",
     "alt": "A squat bottle of banana milk on a wooden tabletop.",
     "id": "p_real_milk"
   },
   "p_real_ice": {
     "device": "world",
     "t": "2026-06-24T00:00",
-    "src": "media/ice.webp",
+    "src": "media/roll-first-ice-1ae307f8.webp",
     "alt": "Red beans piled on a small mound of finely shaved ice.",
     "id": "p_real_ice"
   },
   "p_real_coffee": {
     "device": "world",
     "t": "2026-01-14T00:00",
-    "src": "media/coffee.webp",
+    "src": "media/roll-morning-glass-c5919842.webp",
     "alt": "Iced coffee in a clear glass.",
     "id": "p_real_coffee"
   },
   "p_real_violin": {
     "device": "world",
     "t": "2024-12-05T00:00",
-    "src": "media/violin.webp",
+    "src": "media/roll-bridge-strings-b3bdf1c4.webp",
     "alt": "The strings cross the bridge of a wooden violin.",
     "id": "p_real_violin"
   },
   "p_real_rosin": {
     "device": "world",
     "t": "2026-01-21T00:00",
-    "src": "media/rosin.webp",
+    "src": "media/roll-rosin-block-8bd689b9.webp",
     "alt": "An amber block of rosin on a wooden table.",
     "id": "p_real_rosin"
   },
   "p_real_books": {
     "device": "world",
     "t": "2025-01-11T00:00",
-    "src": "media/books.webp",
+    "src": "media/roll-study-shelves-a4ccd9bf.webp",
     "alt": "Two shelves packed tight with Korean schoolbooks.",
     "id": "p_real_books"
   },
   "p_real_shelves": {
     "device": "world",
     "t": "2024-10-11T00:00",
-    "src": "media/shelves.webp",
+    "src": "media/roll-dark-spines-589abdec.webp",
     "alt": "A row of dark book spines standing shoulder to shoulder.",
     "id": "p_real_shelves"
   },
   "p_real_basket": {
     "device": "world",
     "t": "2026-01-09T00:00",
-    "src": "media/basket.webp",
+    "src": "media/roll-night-net-8f48a5f3.webp",
     "alt": "A basketball hoop and net caught in a hard light against the dark.",
     "id": "p_real_basket"
   },
@@ -1359,21 +1370,21 @@
       "taehyung"
     ],
     "t": "2025-01-02T00:00",
-    "src": "media/film.webp",
+    "src": "media/roll-last-frame-feb5d054.webp",
     "alt": "A strip of brown film extending from a yellow 35 mm canister.",
     "id": "p_real_film"
   },
   "p_real_train": {
     "device": "world",
     "t": "2026-01-11T00:00",
-    "src": "media/train.webp",
+    "src": "media/roll-platform-01e89e69.webp",
     "alt": "A Line 2 train approaches along the tracks at Guro Digital Complex.",
     "id": "p_real_train"
   },
   "p_real_river": {
     "device": "world",
     "t": "2024-12-08T00:00",
-    "src": "media/river.webp",
+    "src": "media/roll-river-winter-a54492aa.webp",
     "alt": "Seoul buildings and clouds reflected in the Han River.",
     "id": "p_real_river"
   },
@@ -1383,28 +1394,28 @@
       "taehyung"
     ],
     "t": "2025-10-18T00:00",
-    "src": "media/stream.webp",
+    "src": "media/roll-stream-path-b019cf3e.webp",
     "alt": "A path beside Cheonggyecheon with trees between the water and the towers.",
     "id": "p_real_stream"
   },
   "p_real_beach": {
     "device": "world",
     "t": "2026-07-20T00:00",
-    "src": "media/beach.webp",
+    "src": "media/roll-summer-sand-93129d14.webp",
     "alt": "People scattered across pale sand at Hamdeok Beach.",
     "id": "p_real_beach"
   },
   "p_real_snow": {
     "device": "world",
     "t": "2026-01-20T00:00",
-    "src": "media/snow.webp",
+    "src": "media/roll-snow-platform-1d7ac55a.webp",
     "alt": "Snow on a winter day in Seoul.",
     "id": "p_real_snow"
   },
   "p_real_flowers": {
     "device": "world",
     "t": "2026-02-11T00:00",
-    "src": "media/flowers.webp",
+    "src": "media/roll-gate-flowers-ecc9f9c2.webp",
     "alt": "A small cluster of white chrysanthemums against dark earth.",
     "id": "p_real_flowers"
   },
@@ -1418,7 +1429,7 @@
     },
     "cap": "Families arrive for the winter fundraiser outside the west gym, Friday 12 December.",
     "alt": "Evening outside the west gym: string lights, a school bus with paper antlers tied to its mirror, a black car parked beside it, and a railing in the foreground with a grey knitted mitten on one post, bottom left. A banner over the doors reads 12.12.",
-    "pending": true
+    "src": "media/roll-gym-arrivals-b518cb44.webp"
   },
   "p_fund_crop": {
     "id": "p_fund_crop",
@@ -1429,7 +1440,7 @@
       "view": "crop"
     },
     "alt": "A dark, grainy crop of a night photo: a black car next to the front of a bus. Paper antlers stick out from the bus mirror at the top edge. In the bottom-left corner, a small grey shape sits on a railing post.",
-    "pending": true
+    "src": "media/roll-bus-crop-7d783bd3.webp"
   },
   "p_fund_mitten": {
     "id": "p_fund_mitten",
@@ -1441,63 +1452,63 @@
       "circle": true
     },
     "alt": "A close crop of the Courier’s fundraiser photo: a railing post with a grey knitted mitten on it, cat ears on the cuff, circled in red.",
-    "pending": true
+    "src": "media/plate-mitten-e252dfb4.webp"
   },
   "p_po_grit": {
     "id": "p_po_grit",
     "device": "world",
     "t": "2026-01-20T08:10",
-    "pending": true,
-    "alt": "The path beside Hall A, cleared, with snow banked on both sides."
+    "alt": "The path beside Hall A, cleared, with snow banked on both sides.",
+    "src": "media/roll-salted-path-0d3053e7.webp"
   },
   "p_po_wrapped": {
     "id": "p_po_wrapped",
     "device": "world",
     "t": "2024-10-08T07:01",
-    "pending": true,
-    "alt": "Gimbap rolls on a chopping board, the two end pieces set aside."
+    "alt": "Gimbap rolls on a chopping board, the two end pieces set aside.",
+    "src": "media/roll-ends-7dd00f75.webp"
   },
   "p_po_dinner": {
     "id": "p_po_dinner",
     "device": "world",
     "t": "2026-02-06T18:11",
-    "pending": true,
-    "alt": "A box of home-made food open on a desk in a residence room."
+    "alt": "A box of home-made food open on a desk in a residence room.",
+    "src": "media/roll-lunch-desk-bb7e7697.webp"
   },
   "p_po_violin": {
     "id": "p_po_violin",
     "device": "world",
     "t": "2024-12-05T17:20",
-    "pending": true,
-    "alt": "A boy in the corner of the orchestra room with a textbook open on his knees."
+    "alt": "A boy in the corner of the orchestra room with a textbook open on his knees.",
+    "src": "media/roll-orchestra-homework-4547bfca.webp"
   },
   "p_po_assembly": {
     "id": "p_po_assembly",
     "device": "world",
     "t": "2026-03-23T12:38",
-    "pending": true,
-    "alt": "The school hall from the back rows during an assembly."
+    "alt": "The school hall from the back rows during an assembly.",
+    "src": "media/roll-assembly-d5e05134.webp"
   },
   "p_po_halla": {
     "id": "p_po_halla",
     "device": "world",
     "t": "2026-02-11T13:08",
-    "pending": true,
-    "alt": "The doors of Hall A propped open, a member of staff waiting inside."
+    "alt": "The doors of Hall A propped open, a member of staff waiting inside.",
+    "src": "media/roll-hall-a-1d050d56.webp"
   },
   "p_po_plaque": {
     "id": "p_po_plaque",
     "device": "world",
     "t": "2026-09-14T10:16",
-    "pending": true,
-    "alt": "A memorial plaque on a corridor wall, a jar of loose flowers on the floor beneath it."
+    "alt": "A memorial plaque on a corridor wall, a jar of loose flowers on the floor beneath it.",
+    "src": "media/roll-school-wall-71846359.webp"
   },
   "p_fund_stall": {
     "id": "p_fund_stall",
     "device": "world",
     "t": "2025-12-12T19:10",
-    "pending": true,
-    "alt": "The hotteok stall at the fundraiser, a queue down the gym steps."
+    "alt": "The hotteok stall at the fundraiser, a queue down the gym steps.",
+    "src": "media/roll-hotteok-queue-14755aa6.webp"
   },
   "p6_u1": {
     "id": "p6_u1",
@@ -1700,77 +1711,77 @@
     "id": "p6_mg_win",
     "device": "world",
     "t": "2025-11-21T20:10",
-    "pending": true,
-    "alt": "A school basketball team celebrating on the court after a win, arms in the air."
+    "alt": "A school basketball team celebrating on the court after a win, arms in the air.",
+    "src": "media/roll-team-win-b9a8b23b.webp"
   },
   "p6_sy_fund": {
     "id": "p6_sy_fund",
     "device": "world",
     "t": "2025-12-12T20:30",
-    "pending": true,
-    "alt": "Students in Santa hats behind a raffle table in a school gym, tired but smiling."
+    "alt": "Students in Santa hats behind a raffle table in a school gym, tired but smiling.",
+    "src": "media/roll-raffle-table-1ee2a433.webp"
   },
   "p6_sol_roll": {
     "id": "p6_sol_roll",
     "device": "world",
     "t": "2025-09-20T16:00",
-    "pending": true,
-    "alt": "A film contact sheet on a light table: rows of small black-and-white frames."
+    "alt": "A film contact sheet on a light table: rows of small black-and-white frames.",
+    "src": "media/roll-contact-sheet-ded4b55b.webp"
   },
   "p6_yn_show": {
     "id": "p6_yn_show",
     "device": "world",
     "t": "2025-12-05T21:40",
-    "pending": true,
-    "alt": "Dancers taking a bow on a school stage, blurred by motion."
+    "alt": "Dancers taking a bow on a school stage, blurred by motion.",
+    "src": "media/roll-curtain-call-f9e52acc.webp"
   },
   "p6_nr_concert": {
     "id": "p6_nr_concert",
     "device": "world",
     "t": "2025-12-06T18:30",
-    "pending": true,
-    "alt": "A school orchestra on stage during a winter concert, violins raised."
+    "alt": "A school orchestra on stage during a winter concert, violins raised.",
+    "src": "media/roll-concert-30e22cc0.webp"
   },
   "p6_mh_bus": {
     "id": "p6_mh_bus",
     "device": "world",
     "t": "2024-12-20T18:00",
-    "pending": true,
-    "alt": "A pencil sketch in a notebook of a boy asleep against a bus window, wearing a knitted hat."
+    "alt": "A pencil sketch in a notebook of a boy asleep against a bus window, wearing a knitted hat.",
+    "src": "media/roll-bus-sketch-8d2d6c51.webp"
   },
   "p6_mh_frogs": {
     "id": "p6_mh_frogs",
     "device": "world",
     "t": "2026-01-14T20:00",
-    "pending": true,
-    "alt": "A pencil drawing of five cartoon frogs in matching club t-shirts, one frowning."
+    "alt": "A pencil drawing of five cartoon frogs in matching club t-shirts, one frowning.",
+    "src": "media/roll-five-frogs-e239ca01.webp"
   },
   "p6_dh_robot": {
     "id": "p6_dh_robot",
     "device": "world",
     "t": "2024-11-30T15:00",
-    "pending": true,
-    "alt": "A small school-built robot on a competition table, team badges beside it."
+    "alt": "A small school-built robot on a competition table, team badges beside it.",
+    "src": "media/roll-regional-table-ed96fcf3.webp"
   },
   "p6_bora_hotteok": {
     "id": "p6_bora_hotteok",
     "device": "world",
     "t": "2024-11-15T15:00",
-    "pending": true,
-    "alt": "Hotteok sizzling on a flat griddle at a small street-food counter."
+    "alt": "Hotteok sizzling on a flat griddle at a small street-food counter.",
+    "src": "media/roll-griddle-3a2a5501.webp"
   },
   "p6_ej_bake": {
     "id": "p6_ej_bake",
     "device": "world",
     "t": "2025-12-12T17:20",
-    "pending": true,
-    "alt": "A folding table covered with homemade cookies and cakes in a school gym, hand-written price cards."
+    "alt": "A folding table covered with homemade cookies and cakes in a school gym, hand-written price cards.",
+    "src": "media/roll-bake-sale-8fe8f4a7.webp"
   },
   "p_jae_filmcase": {
     "id": "p_jae_filmcase",
     "device": "jaehyun",
     "t": "2026-01-31T14:18",
-    "src": "media/film.webp",
+    "src": "media/roll-case-film-18c2d7ac.webp",
     "cap": "roll to finish",
     "alt": "A roll of photographic film.",
     "albums": [
@@ -1781,7 +1792,7 @@
     "id": "p_mg_court",
     "device": "mingyu",
     "t": "2026-02-07T10:08",
-    "src": "media/basket.webp",
+    "src": "media/roll-morning-hoop-c2690b6b.webp",
     "cap": "before the little ones arrive",
     "alt": "A basketball hoop seen from the court.",
     "albums": [
@@ -2714,133 +2725,133 @@
     "id": "p_ta_preview_glasses",
     "device": "world",
     "t": "2025-10-08T12:15",
-    "src": "https://img.hankyung.com/photo/202207/BF.30689386.1.jpg",
+    "src": "media/roll-beanie-c00c9bef.webp",
     "alt": "Casual mirror selfie in a beige beanie and round glasses."
   },
   "p_ta_preview_drink": {
     "id": "p_ta_preview_drink",
     "device": "world",
     "t": "2025-10-08T12:20",
-    "src": "https://i.pinimg.com/736x/8d/fa/ef/8dfaef9b62f6db7d32a825f180467a79.jpg",
+    "src": "media/roll-drink-phone-cfe9b2c9.webp",
     "alt": "A casual cropped snapshot of a drink and phone at a table."
   },
   "p_ta_preview_rain": {
     "id": "p_ta_preview_rain",
     "device": "world",
     "t": "2025-10-18T09:10",
-    "src": "https://images.unsplash.com/photo-1605926910080-0a73ca0f1659?fm=jpg&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&ixlib=rb-4.1.0&q=60&w=3000",
+    "src": "media/roll-wet-alley-7b2fdd7d.webp",
     "alt": "Pedestrians carrying umbrellas in a narrow Seoul alley."
   },
   "p_ta_preview_cafe": {
     "id": "p_ta_preview_cafe",
     "device": "world",
     "t": "2026-02-04T16:05",
-    "src": "https://ak-d.tripcdn.com/images/1i61422348x2j8cxs6E69_W_640_0_R5_Q80.jpg?proc=source%2Ftrip",
+    "src": "media/roll-cake-books-db67fa21.webp",
     "alt": "Iced coffee and a slice of cake beside bookshelves."
   },
   "p_ta_preview_winter": {
     "id": "p_ta_preview_winter",
     "device": "world",
     "t": "2026-02-07T17:10",
-    "src": "https://www.allkpop.com/upload/2026/02/content/071739/1770503948-image.png",
+    "src": "media/roll-train-scarf-1e43d7c5.webp",
     "alt": "Black-haired Taehyung wearing glasses and a scarf."
   },
   "p_ta_preview_hall": {
     "id": "p_ta_preview_hall",
     "device": "world",
     "t": "2026-02-07T17:20",
-    "src": "https://www.allkpop.com/upload/2026/02/content/071741/1770504076-image.png",
+    "src": "media/roll-resting-post-c8106300.webp",
     "alt": "Taehyung with glasses, eyes closed, leaning against a post."
   },
   "p_ta_preview_read": {
     "id": "p_ta_preview_read",
     "device": "world",
     "t": "2025-10-20T17:25",
-    "src": "https://storage.heypop.kr/assets/2023/12/07101426/MG_1723-scaled.jpeg",
+    "src": "media/roll-reading-window-118d849e.webp",
     "alt": "A book and a drink near a rain-streaked window."
   },
   "p_ta_preview_mirror": {
     "id": "p_ta_preview_mirror",
     "device": "world",
     "t": "2025-07-14T18:35",
-    "src": "https://www.allkpop.com/upload/2025/07/content/110942/1752241348-snapinsta.jpg",
+    "src": "media/roll-summer-mirror-07cc4d82.webp",
     "alt": "A messy-haired mirror selfie."
   },
   "p_jk_candidate_food": {
     "id": "p_jk_candidate_food",
     "device": "world",
     "t": "2025-11-06T18:35",
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Convenience_store_dosirak.jpg/960px-Convenience_store_dosirak.jpg",
+    "src": "media/roll-cheap-lunch-39fe1244.webp",
     "alt": "A convenience-store lunch tray with rice, egg and side dishes."
   },
   "p_mg_candidate_court": {
     "id": "p_mg_candidate_court",
     "device": "world",
     "t": "2025-11-21T19:30",
-    "src": "https://korona.vercel.app/categories/basketball.jpeg",
+    "src": "media/roll-shoes-circle-dbc63248.webp",
     "alt": "Four pairs of basketball shoes around a ball on an outdoor court; faces out of frame."
   },
   "p_s_candidate_circuit": {
     "id": "p_s_candidate_circuit",
     "device": "world",
     "t": "2023-11-25T14:00",
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Prototype_circuit.jpg/960px-Prototype_circuit.jpg",
+    "src": "media/roll-workbench-09662ba4.webp",
     "alt": "Breadboard, jumper wires, circuit components and laptops on a crowded worktable."
   },
   "p_feed_jk_self": {
     "id": "p_feed_jk_self",
     "device": "world",
     "t": "2025-09-05T17:20",
-    "src": "https://i.pinimg.com/originals/35/10/eb/3510eb1a345cf84ca71fa92db0338fec.jpg",
+    "src": "media/roll-jersey-close-88e4a188.webp",
     "alt": "A close-up casual selfie of Jungkook with dark hair."
   },
   "p_feed_mg_night": {
     "id": "p_feed_mg_night",
     "device": "world",
     "t": "2026-01-09T18:20",
-    "src": "https://i.pinimg.com/736x/fe/07/4a/fe074a9fbb4e18d5fb0b539cfc11edaf.jpg",
+    "src": "media/roll-night-game-40e761a4.webp",
     "alt": "Friends playing basketball at night, silhouetted against the court lights."
   },
   "p_feed_mg_shoes": {
     "id": "p_feed_mg_shoes",
     "device": "world",
     "t": "2025-11-21T19:15",
-    "src": "https://keedan.com/track/files/2023/01/shu-basketball-jsheng-under-armour-curry-4-curry-flow-10-more-magic-7-800x1000.jpg",
+    "src": "media/roll-tied-shoes-e5a769db.webp",
     "alt": "Cropped photograph of basketball shoes and legs on a court."
   },
   "p_feed_jk_notes": {
     "id": "p_feed_jk_notes",
     "device": "world",
     "t": "2025-11-06T16:30",
-    "src": "https://pbs.twimg.com/media/HK01FO0bAAEb_RO.jpg",
+    "src": "media/roll-study-pages-ebc5aec5.webp",
     "alt": "Open study notebook with handwritten Korean notes."
   },
   "p_feed_yuna_practice": {
     "id": "p_feed_yuna_practice",
     "device": "world",
     "t": "2026-01-12T17:10",
-    "src": "https://static.readdy.ai/image/3c32d527d4a43a83c3fd9a2ba3249b15/2b99da684783921cdbf9f738be090935.png",
+    "src": "media/roll-studio-side-cff42bee.webp",
     "alt": "Dance practice photographed from the side of a studio."
   },
   "p_feed_nari_music": {
     "id": "p_feed_nari_music",
     "device": "world",
     "t": "2025-12-06T18:20",
-    "src": "https://s1.tvp.pl/images/a/b/3/uid_ab3dbb1ed8bd4672596ed65ba38b8ca31666015254919_width_700_play_0_pos_525_gs_0.jpg",
+    "src": "media/roll-rehearsal-score-31230beb.webp",
     "alt": "Sheet music and a violin during rehearsal, face out of frame."
   },
   "p_feed_dahye_robot": {
     "id": "p_feed_dahye_robot",
     "device": "world",
     "t": "2024-11-30T15:15",
-    "src": "https://www.pakronics.com.au/cdn/shop/articles/Easy_Projects_to_Try_on_Arduino_Uno_Q_4GB_600x600_crop_center.jpg?v=1773062456",
+    "src": "media/roll-blue-chassis-f9efec59.webp",
     "alt": "A small electronics prototype with colored jumper wires on a workbench."
   },
   "p_feed_sy_friends": {
     "id": "p_feed_sy_friends",
     "device": "world",
     "t": "2025-12-13T16:10",
-    "src": "https://www.ciee.org/sites/default/files/blog/2023-12/IMG_5637.jpg",
+    "src": "media/roll-booth-strips-12972448.webp",
     "alt": "Friends holding photo booth strips after an outing."
   },
   "p_hoseok_jan24_tteokbokki": {
@@ -2934,7 +2945,7 @@
     "id": "p_sehyun_shared_dosirak",
     "device": "world",
     "t": "2024-10-12T12:01",
-    "src": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Homemade_Dosirak.jpg/330px-Homemade_Dosirak.jpg",
+    "src": "media/roll-shared-boxes-dbb549d4.webp",
     "alt": "Opened homemade lunch containers spread across a table."
   },
   "p_gallery_jimin_library_extra": {
@@ -3075,10 +3086,10 @@
     "id": "p_y_frame",
     "device": "evidence",
     "t": "2026-02-10T21:33",
-    "pending": true,
     "place": "Gangnam · Min Corporation dinner",
     "cap": "Event photographer, frame 0412 · 21:33",
-    "alt": "Event photographer’s frame, 21:33, Min Corporation dinner in a Gangnam hotel ballroom. Table three, white cloth, place cards. Min Yoongi (black hair, dark suit, no tie) sits beside his father with his phone held low under the table edge, looking down at it. Other guests mid-conversation; a waiter blurred in the foreground. Warm ballroom light, slight motion blur."
+    "alt": "Event photographer’s frame, 21:33, Min Corporation dinner in a Gangnam hotel ballroom. Table three, white cloth, place cards. Min Yoongi (black hair, dark suit, no tie) sits beside his father with his phone held low under the table edge, looking down at it. Other guests mid-conversation; a waiter blurred in the foreground. Warm ballroom light, slight motion blur.",
+    "src": "media/roll-ballroom-351ae525.webp"
   },
   "p_jae_fair": {
     "id": "p_jae_fair",
@@ -3095,8 +3106,8 @@
     "albums": [
       "Recents"
     ],
-    "pending": true,
-    "cap": "raffle"
+    "cap": "raffle",
+    "src": "media/roll-three-at-raffle-5a6bb602.webp"
   },
   "p_jae_window": {
     "id": "p_jae_window",
@@ -3111,8 +3122,8 @@
     "albums": [
       "Recents"
     ],
-    "pending": true,
-    "cap": "16:58"
+    "cap": "16:58",
+    "src": "media/roll-afternoon-desk-770338e2.webp"
   },
   "p_jae_hoodie": {
     "id": "p_jae_hoodie",
@@ -3157,7 +3168,7 @@
     "albums": [
       "Recents"
     ],
-    "pending": true
+    "src": "media/roll-high-window-254507ec.webp"
   },
   "p_mg_win": {
     "id": "p_mg_win",
@@ -3170,8 +3181,8 @@
     "albums": [
       "Recents"
     ],
-    "pending": true,
-    "cap": "61–58 🏀"
+    "cap": "61–58 🏀",
+    "src": "media/roll-lights-on-c2f3123b.webp"
   },
   "p_mg_score": {
     "id": "p_mg_score",
@@ -3181,7 +3192,11 @@
       "s": "text",
       "text": "HOME 54\nGUEST 56",
       "bg": "#111111",
-      "size": 34
+      "size": 34,
+      "print": {
+        "en": "media/plate-scoreboard-9208bf8c.webp",
+        "fr": "media/roll-scoreboard-fr-64b32223.webp"
+      }
     },
     "alt": "A scoreboard: home 54, guest 56.",
     "albums": [
@@ -3200,8 +3215,8 @@
     "albums": [
       "Recents"
     ],
-    "pending": true,
-    "cap": "bribe accepted"
+    "cap": "bribe accepted",
+    "src": "media/roll-red-plate-3a7ae3b6.webp"
   },
   "p_mg_card": {
     "id": "p_mg_card",
@@ -3211,7 +3226,11 @@
       "s": "paper",
       "title": "FOR COACH GYU",
       "text": "you are the best coach\n(after coach yoon)\n🏀🏀🏀",
-      "hand": "from Ara"
+      "hand": "from Ara",
+      "print": {
+        "en": "media/plate-coach-card-ffa11016.webp",
+        "fr": "media/roll-coach-card-fr-3c1dda3e.webp"
+      }
     },
     "alt": "A child’s drawing for “Coach Gyu”.",
     "albums": [
@@ -3227,7 +3246,11 @@
       "s": "paper",
       "title": "WINTER — p. 42",
       "text": "fair (2) — raffle + stage\ncouncil (retake!!)\nbasketball (??)\ndance — TBC w/ hobi",
-      "hand": "J."
+      "hand": "J.",
+      "print": {
+        "en": "media/roll-page-en-0a441d57.webp",
+        "fr": "media/roll-page-fr-079c1a27.webp"
+      }
     },
     "alt": "A hand-drawn plan for a yearbook page.",
     "albums": [
@@ -3242,11 +3265,134 @@
       "s": "paper",
       "title": "SAT DRILLS",
       "text": "1. form shooting — 5 min\n2. red tape relay\n3. free throws — losers pick up the balls",
-      "hand": "Coach Yoon"
+      "hand": "Coach Yoon",
+      "print": {
+        "en": "media/roll-drills-en-601efec7.webp",
+        "fr": "media/roll-drills-fr-febada6d.webp"
+      }
     },
     "alt": "A drill sheet for the Saturday children’s session.",
     "albums": [
       "Recents"
     ]
+  },
+  "p_roll_school_door": {
+    "id": "p_roll_school_door",
+    "device": "world",
+    "t": "2025-09-02T18:00",
+    "src": "media/roll-school-door-c2648914.webp",
+    "alt": "Hanseong Academy"
+  },
+  "p_roll_river_memory": {
+    "id": "p_roll_river_memory",
+    "device": "world",
+    "t": "2026-02-15T11:32",
+    "src": "media/roll-river-memory-37e634b6.webp",
+    "alt": "Han River"
+  },
+  "p_roll_sol_film": {
+    "id": "p_roll_sol_film",
+    "device": "world",
+    "t": "2025-01-02T16:30",
+    "src": "media/roll-sol-film-c9f21fda.webp",
+    "alt": "A roll of photographic film."
+  },
+  "p_roll_bus_crossing": {
+    "id": "p_roll_bus_crossing",
+    "device": "world",
+    "t": "2024-12-20T21:00",
+    "src": "media/roll-bus-crossing-e7bfa58f.webp",
+    "alt": "Han River"
+  },
+  "p_roll_last_cookies": {
+    "id": "p_roll_last_cookies",
+    "device": "world",
+    "t": "2025-12-12T18:30",
+    "src": "media/roll-last-cookies-849f8891.webp",
+    "alt": "Winter fundraiser"
+  },
+  "p_roll_kids_session": {
+    "id": "p_roll_kids_session",
+    "device": "world",
+    "t": "2026-02-07T10:18",
+    "src": "media/roll-kids-session-92b878df.webp",
+    "alt": "Basketball"
+  },
+  "p_roll_window_print": {
+    "id": "p_roll_window_print",
+    "device": "world",
+    "t": "2026-02-07T17:15",
+    "src": "media/roll-window-print-287a9ea0.webp",
+    "alt": "Seoul"
+  },
+  "p_roll_last_train": {
+    "id": "p_roll_last_train",
+    "device": "world",
+    "t": "2026-01-20T08:02",
+    "src": "media/roll-last-train-9f196154.webp",
+    "alt": "Seoul"
+  },
+  "p_roll_family_shop": {
+    "id": "p_roll_family_shop",
+    "device": "world",
+    "t": "2024-03-16T21:00",
+    "src": "media/roll-family-shop-e7dde68b.webp",
+    "alt": "Kimbap"
+  },
+  "p_roll_after_game": {
+    "id": "p_roll_after_game",
+    "device": "world",
+    "t": "2026-01-14T20:50",
+    "src": "media/roll-after-game-5f747780.webp",
+    "alt": "Basketball"
+  },
+  "p_roll_court_coffee": {
+    "id": "p_roll_court_coffee",
+    "device": "world",
+    "t": "2026-01-14T20:50",
+    "src": "media/roll-court-coffee-b467c1a4.webp",
+    "alt": "Iced coffee"
+  },
+  "p_roll_court_milk": {
+    "id": "p_roll_court_milk",
+    "device": "world",
+    "t": "2026-01-14T20:50",
+    "src": "media/roll-court-milk-b2b544e9.webp",
+    "alt": "Banana milk"
+  },
+  "p_roll_river_roll": {
+    "id": "p_roll_river_roll",
+    "device": "world",
+    "t": "2024-12-08T17:40",
+    "src": "media/roll-river-roll-d14cc65f.webp",
+    "alt": "Kimbap"
+  },
+  "p_roll_after_practice": {
+    "id": "p_roll_after_practice",
+    "device": "world",
+    "t": "2026-01-12T21:00",
+    "src": "media/roll-after-practice-847bbd28.webp",
+    "alt": "Studio B"
+  },
+  "p_roll_second_milk": {
+    "id": "p_roll_second_milk",
+    "device": "world",
+    "t": "2026-01-12T21:00",
+    "src": "media/roll-second-milk-b7ff3ce0.webp",
+    "alt": "Banana milk"
+  },
+  "p_roll_cleared_shelf": {
+    "id": "p_roll_cleared_shelf",
+    "device": "world",
+    "t": "2025-01-12T21:30",
+    "src": "media/roll-cleared-shelf-08b1de5f.webp",
+    "alt": "Books"
+  },
+  "p_roll_dorm_tin": {
+    "id": "p_roll_dorm_tin",
+    "device": "world",
+    "t": "2025-01-12T21:30",
+    "src": "media/roll-dorm-tin-c3257d37.webp",
+    "alt": "Kimbap"
   }
 }
