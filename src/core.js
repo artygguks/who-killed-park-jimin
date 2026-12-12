@@ -681,7 +681,14 @@
     var kws = {};
     NS.list('web').forEach(function (w) { (w.kw || []).forEach(function (k) { kws[NS.norm(k)] = 1; }); });
     (NS.M.searchKeywords || []).forEach(function (k) { kws[NS.norm(k)] = 1; });
-    for (var k in kws) if (k && (n === k || n.indexOf(k) >= 0 || (k.indexOf(n) >= 0 && n.length >= 4))) NS.flag('search:' + k);
+    // General results can be fuzzy. A hidden page needs its full search
+    // phrase, so searching for a scholarship alone never implies a death.
+    const gates=new Set();
+    NS.list('web').filter(w=>w.hidden).forEach(w=>String(w.req||'').split('|').forEach(clause=>{
+      if(clause.startsWith('search:'))gates.add(NS.norm(clause.slice(7)));
+    }));
+    for (var k in kws) if (k && (gates.has(k) ? (' '+n+' ').includes(' '+k+' ') :
+        n === k || n.indexOf(k) >= 0 || (k.indexOf(n) >= 0 && n.length >= 4))) NS.flag('search:' + k);
   };
 
   /* ---------- solver: simulate a perfect player to check progression ---------- */

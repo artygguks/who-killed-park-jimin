@@ -27,7 +27,6 @@ replace(old,"(id!=='jimin' && NS.char(id).known && NS.okReal(NS.char(id).known) 
 replace("case 'audio': info.app = r.kind === 'voicemail' ? 'phone' : 'voicememos'; info.title = r.title; info.text = (r.lines || []).slice(0, 2).map(function (l) { return NS.catalog?NS.field(l,'x'):NS.tr(l.x); }).join(' '); break;","case 'audio': info.app = r.kind === 'voicemail' ? 'phone' : 'voicememos'; info.title = r.title; info.text = NS.has('heard:'+id)?(r.lines || []).slice(0, 2).map(function (l) { return NS.catalog?NS.field(l,'x'):NS.tr(l.x); }).join(' '):''; break;")
 # A full transcript is a reading alternative; opening it alone does not count as playback.
 replace("if(open){markHeard(root);NS.viewed('audio',a.id);}","if(open){NS.viewed('audio',a.id);NS.watchTranscript(root,a);}")
-replace("hit(x.title + ' ' + (x.lines || []).map(function (l) { return l.x; }).join(' '))","hit(x.title + ' ' + (NS.has('heard:'+x.id)?(x.lines || []).map(function (l) { return l.x; }).join(' '):''))")
 # Solver must model interviews before attempting gated requests.
 replace("        /* requests */","        /* follow-ups: a perfect investigator presents discovered evidence to every contradiction */\n        NS.list('interviews').forEach(function(iv){if(S.flags['iv:'+iv.id]||!okR(iv.req))return; if((iv.steps||[]).filter(s=>s.type==='press').every(s=>(s.accept||[]).some(k=>keysAvail[k]))){if(f('iv:'+iv.id))changed=true;log.push('Interview '+iv.id);}});\n        /* requests */")
 # Both Pages and the standalone Reader compile the edited story with the same rules.

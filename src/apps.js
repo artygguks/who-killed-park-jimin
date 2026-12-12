@@ -409,7 +409,7 @@
       (list.length ? list.map(function (x) {
         var m = lastMsg(x, devId), un = isUnread(x, devId), title2 = NS.convTitle(x, devId);
         var other = (x.members || []).filter(function (m2) { return m2 !== c.dev.owner; });
-        return '<button class="row" data-a="conv" data-id="' + esc(x.id) + '" data-q="' + esc(NS.norm(title2 + ' ' + msgsFor(x, devId).map(function(y){return (y.x || '')+' '+NS.tr(y.x || '');}).join(' ')).slice(0, 4000)) + '">' + (un ? '<span class="udot"></span>' : '<span style="width:6px"></span>') + (x.group ? h.avGroup(other, 52, x) : h.av(other[0], 52)) +
+        return '<button class="row" data-a="conv" data-id="' + esc(x.id) + '" data-q="' + esc(NS.norm(title2 + ' ' + NS.tr(title2) + ' ' + msgsFor(x, devId).map(function(y){return (y.x || '')+' '+NS.field(y,'x');}).join(' '))) + '">' + (un ? '<span class="udot"></span>' : '<span style="width:6px"></span>') + (x.group ? h.avGroup(other, 52, x) : h.av(other[0], 52)) +
           '<span class="rb"><span class="rh"><span class="rt">' + esc(title2) + '</span><span>' + esc(m ? NS.rel(m.t, c.now) : '') + NS.ic.chev + '</span></span><span class="rs">' + esc(m && m.f === c.dev.owner ? (x.group ? NS.tr('You') + ': ' : '') : (x.group && m ? NS.contactName(devId, m.f).split(' ')[0] + ': ' : '')) + esc(msgPreview(m)) + '</span></span></button>';
       }).join('') : h.empty(folder ? 'Nothing here' : 'No Messages')) + (!folder ? withheldFor(devId).map(function (x) { return '<button class="row" data-a="withheld"><span style="width:6px"></span><span class="av" style="width:52px;height:52px;background:var(--fill)">' + NS.ic.lock + '</span><span class="rb"><span class="rh"><span class="rt" style="color:var(--label2)">Restricted contact</span><span>' + NS.ic.lock + '</span></span><span class="rs">Encrypted conversation · waiting for lab release.</span></span></button>'; }).join('') : '') + '</div>' +
       (!folder && (arch || del) ? '<div class="grp" style="margin-top:12px">' + (arch ? rowBtn({ a: 'folder', data: ' data-id="archived"', lead: iconSq(NS.ic.inbox, '#8e8e93'), title: 'Archived', val: String(arch) }) : '') + (del ? rowBtn({ a: 'folder', data: ' data-id="deleted"', lead: iconSq(NS.ic.trash, '#ff9500'), title: 'Recently Deleted', val: String(del) }) : '') + '</div>' : '') +
@@ -1651,19 +1651,21 @@
     }
     var groups = [];
     function add(title, rows) { if (rows.length) groups.push('<div class="sgh">' + esc(title) + '</div><div class="sgrp">' + rows.slice(0, 6).join('') + '</div>'); }
-    function hit(s) { return NS.norm(s+' '+NS.tr(s)).indexOf(n) >= 0; }
+    function hit(row, ...fields) {
+      return fields.some(field=>field && row[field] && (NS.norm(row[field]).includes(n) || NS.norm(NS.field(row,field)).includes(n)));
+    }
     function r2(key, app, title, sub) { return '<button class="row" data-a="spotOpen" data-k="' + esc(key) + '"><span class="ai">' + NS.appIconSvg(app) + '</span><span class="rb"><span class="rt">' + esc(title) + '</span><span class="rs">' + esc(sub || '') + '</span></span></button>'; }
-    add('Contacts', items('contacts', devId, function (k) { return hit(k.name + ' ' + (k.phone || '') + ' ' + (k.email || '')); }).map(function (k) { return r2('contacts:' + k.id, 'contacts', k.name, k.phone || k.email); }));
+    add('Contacts', items('contacts', devId, function (k) { return hit(k,'name','phone','email'); }).map(function (k) { return r2('contacts:' + k.id, 'contacts', k.name, k.phone || k.email); }));
     var mrows = [];
-    convsFor(devId).forEach(function (c) { msgsFor(c, devId).forEach(function (m) { if (m.x && hit(m.x)) mrows.push(r2('m:' + c.id + ':' + m.id, 'messages', NS.convTitle(c, devId), m.x)); }); });
+    convsFor(devId).forEach(function (c) { msgsFor(c, devId).forEach(function (m) { if (m.x && hit(m,'x')) mrows.push(r2('m:' + c.id + ':' + m.id, 'messages', NS.convTitle(c, devId), NS.field(m,'x'))); }); });
     add('Messages', mrows);
-    add('Notes', items('notes', devId, function (x) { return !x.deleted && hit(x.title + ' ' + (x.lock && !NS.has('solved:' + x.id) ? '' : x.body)); }).map(function (x) { return r2('notes:' + x.id, 'notes', x.title, x.lock ? 'Locked note' : NS.excerpt(x.body,80)); }));
-    add('Mail', items('mails', devId, function (x) { return hit([x.subj, x.fromName, x.from, x.body].join(' ')); }).map(function (x) { return r2('mails:' + x.id, 'mail', x.subj, x.fromName || x.from); }));
-    add('Files', items('docs', devId, function (x) { return hit(x.title + ' ' + x.body); }).map(function (x) { return r2('docs:' + x.id, 'files', x.title, x.folder || 'Documents'); }));
-    add('Photos', NS.photosFor(devId, function (x) { return !x.hidden && hit((x.cap || '') + ' ' + (x.place || '') + ' ' + (x.alt || '')); }).map(function (x) { return r2('photos:' + x.id, 'photos', x.cap || 'Photo', NS.fullDate(x.t)); }));
-    add('Calendar', items('cal', devId, function (x) { return hit(x.title + ' ' + (x.notes || '') + ' ' + (x.place || '')); }).map(function (x) { return r2('cal:' + x.id, 'calendar', x.title, NS.fullDate(x.start)); }));
-    add('Voice Memos', items('audio', devId, function (x) { return hit(x.title + ' ' + (x.lines || []).map(function (l) { return l.x; }).join(' ')); }).map(function (x) { return r2('audio:' + x.id, x.kind === 'voicemail' ? 'phone' : 'voicememos', x.title, NS.fullDate(x.t)); }));
-    add('Safari History', NS.list('web', function (w) { return w.hist && w.hist[devId] && NS.browserAllows(w,devId) && w.hist[devId] <= NS.devNow(devId) && hit(w.title + ' ' + (w.body || '')); }).map(function (w) { return r2('web:' + w.id, 'safari', w.title, w.url || w.site); }));
+    add('Notes', items('notes', devId, function (x) { return !x.deleted && hit(x,'title',(!x.lock||NS.has('solved:'+x.id))&&'body'); }).map(function (x) { return r2('notes:' + x.id, 'notes', x.title, x.lock ? 'Locked note' : NS.excerpt(x.body,80)); }));
+    add('Mail', items('mails', devId, function (x) { return hit(x,'subj','fromName','from','body'); }).map(function (x) { return r2('mails:' + x.id, 'mail', x.subj, x.fromName || x.from); }));
+    add('Files', items('docs', devId, function (x) { return hit(x,'title','body'); }).map(function (x) { return r2('docs:' + x.id, 'files', x.title, x.folder || 'Documents'); }));
+    add('Photos', NS.photosFor(devId, function (x) { return !x.hidden && hit(x,'cap','place','alt'); }).map(function (x) { return r2('photos:' + x.id, 'photos', x.cap || 'Photo', NS.fullDate(x.t)); }));
+    add('Calendar', items('cal', devId, function (x) { return hit(x,'title','notes','place'); }).map(function (x) { return r2('cal:' + x.id, 'calendar', x.title, NS.fullDate(x.start)); }));
+    add('Voice Memos', items('audio', devId, function (x) { return hit(x,'title') || (NS.has('heard:'+x.id) && (x.lines || []).some(l=>hit(l,'x'))); }).map(function (x) { return r2('audio:' + x.id, x.kind === 'voicemail' ? 'phone' : 'voicememos', x.title, NS.fullDate(x.t)); }));
+    add('Safari History', NS.list('web', function (w) { return w.hist && w.hist[devId] && NS.browserAllows(w,devId) && w.hist[devId] <= NS.devNow(devId) && hit(w,'title','body'); }).map(function (w) { return r2('web:' + w.id, 'safari', w.title, w.url || w.site); }));
     var web = '<div class="sgh">Search the web</div><div class="sgrp"><button class="row" data-a="spotWeb" data-q="' + esc(q) + '"><span class="ai">' + NS.appIconSvg('safari') + '</span><span class="rb"><span class="rt">' + esc(q) + '</span><span class="rs">Search in Safari</span></span></button></div>';
     return (groups.length ? groups.join('') : '<div class="empty" style="padding:30px 10px">No results on this device.</div>') + ((dv.apps || []).indexOf('safari') >= 0 ? web : '');
   };

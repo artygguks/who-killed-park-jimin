@@ -1,5 +1,5 @@
 'use strict';
-// Serve _site/ built with WKPJ_TRILINGUAL=1. Each route starts with fresh storage.
+// Serve the release in _site/. Each route starts with fresh storage.
 // Run sequential language pairs to bound browser memory on small runners.
 const {route,engine}=require('./full-investigation.spec');
 (async()=>{

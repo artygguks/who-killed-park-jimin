@@ -59,12 +59,11 @@ for (const {src,gen} of Object.values(story.photos)) {
   if (gen.s === 'fundraiser' && gen.circle) plates[src] = {circle:true};
 }
 const inlineJSON = object => JSON.stringify(object).replace(/</g,'\\u003c');
-// The review build is deliberately opt-in until editorial and release gates pass.
-const review = process.env.WKPJ_TRILINGUAL === '1';
-const pack = review ? {
+// All distribution paths embed the same catalog, including portable Reader exports.
+const pack = {
   entries: require('./localization/catalog.cjs').compile(story).entries,
   ui: require('./localization/ui.json'), aliases: require('./localization/aliases.json')
-} : null;
+};
 const template = read('src/index.template.html');
 const render = storyRows => template.replace(/@@FILE:([a-z0-9.-]+)@@/g, (token, file) => {
   let source = read('src/'+file);

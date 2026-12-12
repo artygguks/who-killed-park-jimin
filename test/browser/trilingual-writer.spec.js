@@ -1,4 +1,4 @@
-/* Run from the repository root after WKPJ_TRILINGUAL=1 bash scripts/check.sh.
+/* Run from the repository root after bash scripts/check.sh.
    Changes are isolated to fresh local browser contexts. No GitHub writes. */
 'use strict';
 const fs=require('node:fs'),path=require('node:path'),os=require('node:os');

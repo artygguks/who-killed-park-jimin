@@ -258,7 +258,7 @@ function openTranslations(){
     q('[data-path]').textContent=entry?.key||'No matching fields';
     for(const field of fields){field.value=entry?.[field.lang]??'';field.disabled=!entry;}
     q('[data-save]').disabled=!entry;
-    status.textContent=entry?.stale.length?'English changed. Review '+entry.stale.join(', ')+' before publishing.':'';
+    status.textContent=entry?.stale.length?'New or changed text. Review '+entry.stale.join(', ')+' before publishing.':'';
   }
   function list(){
     const term=NS.norm(search.value), options=[];

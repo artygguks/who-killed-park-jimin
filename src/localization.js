@@ -17,11 +17,46 @@
     }
     return {table,id,field,row,record,path,source:row?.[field],inline:row?.fr?.[field]??owner?.fr?.[path.at(-1)]?.[field]};
   }
+  // The Writer can add records after the catalog has been built. Derive a
+  // text-only schema from the bundled keys, with ID-based message and Reddit
+  // children. Never index arbitrary strings such as passcodes or unlock rules.
+  function writerKeys(keys){
+    const paths=new Map();
+    for(const key of Object.keys(pack.entries)){
+      const [table,id,...path]=key.split('/');
+      if(['contacts/phone','contacts/birthday','calls/number'].includes(table+'/'+path[0]))continue;
+      if(!paths.has(table))paths.set(table,new Set());
+      paths.get(table).add(path.map(p=>p.startsWith('@')?'@':/^\d+$/.test(p)?'*':p).join('/'));
+    }
+    function visit(row,parts,i,key){
+      if(row==null)return;
+      if(i===parts.length){
+        if(typeof row==='string'&&row.trim())keys.add(key);
+        return;
+      }
+      const part=parts[i];
+      if(part==='*'||part==='@'){
+        if(!Array.isArray(row))return;
+        row.forEach((value,j)=>{
+          if(part==='@'&&!value?.id)return;
+          visit(value,parts,i+1,key+'/'+(part==='@'?'@'+value.id:j));
+        });
+      }else if(Object.hasOwn(row,part))visit(row[part],parts,i+1,key+'/'+part);
+    }
+    for(const [table,list] of paths){
+      for(const path of list){
+        const parts=path.split('/');
+        for(const [id,rec] of Object.entries(NS.ST[table]||{}))visit(rec,parts,0,table+'/'+id);
+      }
+    }
+  }
   function refresh(){
     references=new WeakMap();fields=new Map();
     dictionaries={fr:Object.create(null),es:Object.create(null)};
     const seen={fr:new Map(),es:new Map()};
-    for(const key of new Set([...Object.keys(pack.entries),...Object.keys(NS.M?.localizedEdits||{})])){
+    const keys=new Set([...Object.keys(pack.entries),...Object.keys(NS.M?.localizedEdits||{})]);
+    if(NS.canEdit)writerKeys(keys);
+    for(const key of keys){
       const {field,row,source,inline}=locate(key);
       if(typeof source!=='string'||!source.trim())continue;
       const bundled=pack.entries[key], edits=NS.M?.localizedEdits?.[key];
