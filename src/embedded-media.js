@@ -1,14 +1,16 @@
 /* Pictures are packed into the page as data: URIs. They work in every browser and in sandboxed previews,
    including iPhone Safari and the claude.ai page, where blob: links made inside the page can fail to load. */
 window.NS_EMBEDDED_MEDIA={};
-for(const [path,b64] of Object.entries(@@EMBEDDED_MEDIA@@)){
- const ext=path.split(".").pop().toLowerCase(), type={mp3:"audio/mpeg",jpg:"image/jpeg",jpeg:"image/jpeg",png:"image/png",mp4:"video/mp4"}[ext]||"image/webp";
- window.NS_EMBEDDED_MEDIA[path]="data:"+type+";base64,"+b64;
-}
 (function () {
   const rollMedia = @@ROLL_MEDIA@@; /* local rolls */
   const embedded = window.NS_EMBEDDED_MEDIA;
-  for (const [path,bytes] of Object.entries(rollMedia)) embedded[path] = 'data:image/webp;base64,' + bytes;
+  const types = {mp3:'audio/mpeg',jpg:'image/jpeg',jpeg:'image/jpeg',png:'image/png',mp4:'video/mp4',webp:'image/webp'};
+  for (const collection of [@@EMBEDDED_MEDIA@@, rollMedia]) {
+    for (const [path,bytes] of Object.entries(collection)) {
+      const ext = path.split('.').pop().toLowerCase();
+      embedded[path] = 'data:' + (types[ext] || 'image/webp') + ';base64,' + bytes;
+    }
+  }
 
   // Overlay the case's exact camera IDs, times and qualified initials, including in offline exports.
   // Never apply analysis boxes to the investigator's unannotated copy of the same frame.

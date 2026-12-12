@@ -9,6 +9,12 @@ async function audit(page) {
   return page.evaluate(async () => {
     const N = window.NS;
     const pending = [], failed = [], references = new Map(), stats = {};
+    // Writer and standalone exports must declare the original upload format.
+    for (const [path, url] of Object.entries(window.NS_EMBEDDED_MEDIA)) {
+      if (!path.startsWith('media/writer-')) continue;
+      const mime = { jpg:'jpeg', jpeg:'jpeg', png:'png', webp:'webp' }[path.split('.').pop().toLowerCase()];
+      if (mime && !url.startsWith('data:image/' + mime + ';base64,')) failed.push('MIME: ' + path);
+    }
     function add(key, url) {
       if (!url || /^https?:/.test(url)) failed.push(key);
       else references.set(url, key);
