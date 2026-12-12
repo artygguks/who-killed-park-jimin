@@ -1,5 +1,7 @@
 # Clue matrix: evidence the leads and interviews accept
 
+> December 12 update. See [the release audit](AUDIT-2026-12.md) §13 and [current proof groups](EDITORIAL-111.md#release-proof-groups) for all 14 leads. This older reference predates the two optional motive leads and the expanded witness phones.
+
 The [Ultimate Edition record](ULTIMATE-EDITION.md) updates the nine-device inventory, independent proof pairings, witness knowledge, and seven follow-up sessions for release #87.
 
 Status: analysis document for issue #5. Updated on `claude/spoiler-fixes` for the SP-01, SP-02, SP-04 and SP-05 fixes (see `spoiler-audit.md`): the two 2025 web pages now also need a discovery flag, `tl_note` waits for `r_contra`, and the `r_contra` card wording is neutral. Section 3b (solver-required versus ending-required keys) and section 4b (original recordings versus follow-up interviews) were added.
