@@ -146,23 +146,31 @@
     NS.list('requests',r=>JSON.stringify(r.groups||[]).includes('photos:'+pid)).forEach(r=>where.push('Evidence for: '+r.title));
     return where;
   }
-  const missingState={dev:'',q:'',done:false};
+  // Former Instagram slides are still editable. If a post uses one again,
+  // it immediately rejoins the missing photos checklist.
+  const retired = new Set(['p6_hs_showcase','p6_hs_tteok','p6_jh_lens','p6_jh_window',
+    'p_ig_h_jeju','p_ig_h_river','p_ig_h_studio','p_ig_h_library_snacks',
+    'p_ig_jh_night','p_ig_jh_mingyu','p_ig_jh_cafe','p_ig_jh_fit','p_ig_jh_selfie']);
+  const unused = p=>p.device==='world' && retired.has(p.id) && !usage(p.id).length;
+  const missingState={dev:'',q:'',done:false,unused:false};
   function missingList(){
     return NS.list('photos',p=>NS.photoPending(p)||p.studioReplaced).filter(p=>!missingState.dev||(Array.isArray(p.device)?p.device.includes(missingState.dev):p.device===missingState.dev))
       .filter(p=>!missingState.q||NS.norm([p.id,p.cap,p.alt,p.place].join(' ')).includes(NS.norm(missingState.q)))
       .sort((a,b)=>String(a.device).localeCompare(String(b.device))||String(a.t).localeCompare(String(b.t)));
   }
   function missingView(){
-    const all=NS.list('photos',p=>NS.photoPending(p)||p.studioReplaced), left=all.filter(p=>NS.photoPending(p)).length;
+    const all=NS.list('photos',p=>NS.photoPending(p)||p.studioReplaced), left=all.filter(p=>NS.photoPending(p)&&!unused(p)).length;
+    const inactive=all.filter(unused).length;
     const devs=['',...new Set(all.flatMap(p=>Array.isArray(p.device)?p.device:[p.device]))];
     const label=d=>!d?'All phones and websites':d==='world'?'Websites and other people’s posts':d==='evidence'?'Case file (CCTV stills)':(NS.dev(d)?.label||d);
-    const rows=missingList().filter(p=>missingState.done||NS.photoPending(p)).map(p=>{
+    const rows=missingList().filter(p=>(missingState.unused||!unused(p))&&(missingState.done||NS.photoPending(p))).map(p=>{
       const cctv=NS.isCctv(p),done=!NS.photoPending(p);
       return '<div class="st-miss'+(done?' done':'')+'" data-pid="'+esc(p.id)+'"><img alt="" src="'+esc(NS.h.photoUrl(p.id))+'"><div class="mi"><b>'+esc(p.cap||(cctv?'CCTV still':'Photo'))+'</b><span class="mm">'+esc(label(Array.isArray(p.device)?p.device[0]:p.device))+(p.t?' · '+esc(NS.fullDate(p.t)+' '+NS.hm(p.t,true)):'')+' · '+esc(p.id)+'</span>'+
-        (p.alt?'<p>'+esc(p.alt)+'</p>':'')+(usage(p.id).length?'<span class="mu">Used in: '+esc(usage(p.id).join(' · '))+'</span>':'')+
+        (p.alt?'<p>'+esc(p.alt)+'</p>':'')+(unused(p)?'<span class="mu">Unused former Instagram slide</span>':'')+(usage(p.id).length?'<span class="mu">Used in: '+esc(usage(p.id).join(' · '))+'</span>':'')+
         '<div class="st-row">'+(done?'<span class="st-tag pub">Replaced</span><button class="st-btn sm" data-miss="undo">Remove</button>':'<button class="st-btn sm pri" data-miss="photo">Upload photo</button><button class="st-btn sm" data-miss="video">'+(cctv?'Upload CCTV video':'Upload video')+'</button>')+'</div></div></div>';
     }).join('');
-    return card('Missing photos','<p><b>'+left+'</b> of '+all.length+' photos still show as “not recovered”. Upload a real photo or video and it replaces the card everywhere that photo is used. The description says what the picture must show; keep the details that clues depend on.</p>'+
+    return card('Missing photos','<p><b>'+left+'</b> missing in the game. Upload a photo or video to replace it wherever it appears. Keep any details the clues depend on.</p>'+
+      (inactive?'<label class="chk"><input type="checkbox" data-miss-unused'+(missingState.unused?' checked':'')+'> Show '+inactive+' unused former Instagram slides</label>':'')+
       '<div class="st-row"><select data-miss-dev>'+devs.map(d=>'<option value="'+esc(d)+'"'+(d===missingState.dev?' selected':'')+'>'+esc(label(d))+'</option>').join('')+'</select><input data-miss-q type="search" placeholder="Search descriptions" value="'+esc(missingState.q)+'"><label class="chk"><input type="checkbox" data-miss-done'+(missingState.done?' checked':'')+'> Show replaced</label></div>'+
       '<div class="st-misslist">'+(rows||'<p>Nothing left to replace here.</p>')+'</div>'+(local?'<p><button class="st-btn" data-reader-export>Export the game for players</button></p>':''));
   }
@@ -183,6 +191,8 @@
   }
   function bindMissing(root,api){
     const q=root.querySelector('[data-miss-q]');
+    const retiredToggle=root.querySelector('[data-miss-unused]');
+    if(retiredToggle)retiredToggle.onchange=e=>{missingState.unused=e.target.checked;api.rerender();};
     root.querySelector('[data-miss-dev]').onchange=e=>{missingState.dev=e.target.value;api.rerender();};
     q.onchange=e=>{missingState.q=e.target.value;api.rerender();};
     root.querySelector('[data-miss-done]').onchange=e=>{missingState.done=e.target.checked;api.rerender();};
