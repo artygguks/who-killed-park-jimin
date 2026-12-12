@@ -9,7 +9,7 @@ const ctx = {console,document,Date,Intl,JSON,Math,setTimeout:()=>0,clearTimeout:
   MutationObserver:class {observe() {}},atob:s=>Buffer.from(s,'base64').toString('binary')};
 ctx.window = ctx;
 vm.createContext(ctx);
-for (const file of ['util','core','locale-data','edition-fr','editorial-fr-convs','editorial-fr-social','editorial-fr','reader']) {
+for (const file of ['util','core','locale-data','edition-fr','editorial-fr-convs','editorial-fr-social','editorial-fr-documents','editorial-fr','reader']) {
   vm.runInContext(fs.readFileSync(path.join(root,'src',file+'.js'),'utf8'),ctx,{filename:file+'.js'});
 }
 const NS = ctx.NS, story = JSON.parse(fs.readFileSync(path.join(root,'test/story.plain.json')));
@@ -209,5 +209,23 @@ NS.setLanguage('fr');
  assert.ok(html.includes('window.NS_EDITORIAL_FR_SOCIAL ='));
  NS.setLanguage('en');
  for(const source of Object.keys(conv))assert.equal(NS.tr(source),source);
+ NS.setLanguage('fr');
+}
+
+// Notes, calendar, mail and police documents use the same presentation dictionary.
+{
+ const docs=ctx.NS_EDITORIAL_FR_DOCUMENTS;
+ assert.ok(Object.keys(docs).length>=200);
+ const sourceTexts=new Set();
+ for(const table of ['notes','cal','mails','docs'])for(const record of Object.values(story[table]))for(const field of ['title','body','folder','place','notes','subj','fromName','toName','org','kind'])if(typeof record[field]==='string')sourceTexts.add(record[field].trim());
+ NS.setLanguage('fr');
+ for(const [source,fr] of Object.entries(docs)){
+   if(!sourceTexts.has(source))continue;
+   if(Object.hasOwn(ctx.NS_EDITORIAL_FR_CONVS,source)||Object.hasOwn(ctx.NS_EDITORIAL_FR_SOCIAL,source))continue;
+   assert.equal(NS.tr(source),story.meta.main.frenchEdits?.[source]??fr,source);
+ }
+ assert.ok(fs.readFileSync(path.join(root,'index.html'),'utf8').includes('window.NS_EDITORIAL_FR_DOCUMENTS ='));
+ NS.setLanguage('en');
+ for(const source of Object.keys(docs))assert.equal(NS.tr(source),source);
  NS.setLanguage('fr');
 }
