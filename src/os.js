@@ -161,6 +161,7 @@
   function renderWall() {
     var dv = NS.dev(), w = dv.wallpaper || {};
     var url = NS.wallUrl(w);
+    els.wall.classList.toggle('default-work', !url && dv.id === NS.mainDev() && w.label === 'Default');
     els.wall.style.backgroundImage = url ? 'url("' + url + '")' : '';
     els.wall.style.background = url ? '' : (w.css || 'linear-gradient(160deg,#2b3550,#121624)');
     if (url) { els.wall.style.backgroundImage = 'url("' + url + '")'; els.wall.style.backgroundSize = 'cover'; els.wall.style.backgroundPosition = 'center'; }
@@ -427,6 +428,7 @@
     }
     var old = els.stack.querySelector('.view');
     NS.player?.stopWithin(els.stack);
+    if (old && old._cleanup) old._cleanup();
     els.stack.innerHTML = html;
     var v = els.stack.querySelector('.view');
     if (v && !v.querySelector('.nav [data-a="back"]')) {
@@ -643,6 +645,10 @@
     var b = document.createElement('div'); b.className = 'banner';
     b.innerHTML = ntHtml(n, 'glass');
     els.banners.appendChild(b);
+    if(!islandState){
+      els.island.classList.add('receiving');
+      setTimeout(()=>els.island.classList.remove('receiving'),510);
+    }
     var gone = false, timer;
     var kill = function (immediate) {
       if (gone) return;
@@ -947,6 +953,22 @@
     var sc = Math.min(1, availH / 876, availW / 417);
     fr.style.transform = 'scale(' + Math.max(.45, sc).toFixed(3) + ')';
   };
-  window.addEventListener('resize', function () { ui.fit(); });
+  // iOS may shrink only the visual viewport while a keyboard is shown.
+  let resizeFrame;
+  function fitViewport() {
+    cancelAnimationFrame(resizeFrame);
+    resizeFrame=requestAnimationFrame(function(){
+      ui.fit();
+      const bounds=window.visualViewport;
+      if(!bounds || bounds.scale!==1)return;
+      const style=document.documentElement.style;
+      style.setProperty('--phone-height', Math.round(bounds.height)+'px');
+      style.setProperty('--phone-top', Math.round(bounds.offsetTop)+'px');
+    });
+  }
+  window.addEventListener('resize',fitViewport);
+  window.visualViewport?.addEventListener('resize',fitViewport);
+  window.visualViewport?.addEventListener('scroll',fitViewport);
+  fitViewport();
 })();
 

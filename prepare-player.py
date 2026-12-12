@@ -2,6 +2,10 @@ from pathlib import Path
 import re, json, base64, shutil, subprocess
 source=Path("index.html")
 s=source.read_text()
+# Pages copies media/ below. Only the standalone Reader and Writer need these inline.
+# Keep the tiny embedded subset used inside SVG evidence and screenshots.
+s, roll_count = re.subn(r'const rollMedia = \{[^\n]*?\}; /\* local rolls \*/', 'const rollMedia = {};', s)
+assert roll_count == 1, "Missing local photo collection"
 # Patch the player output only; never rewrite the source story or save storage.
 def replace(old,new):
     global s

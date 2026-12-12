@@ -587,7 +587,9 @@
       var body;
       if (tab === 'library') {
         var all = photosFor(devId, function (p) { return !p.hidden && !p.deleted; });
-        body = '<div class="ltitle">Library</div><div class="lsub">' + all.length + ' photos' + (all.length ? ' · ' + esc(NS.fullDate(all[0].t).split(',')[1] || '') + '–' + esc((NS.fullDate(all[all.length - 1].t).split(',')[1] || '').trim()) : '') + '</div>' + grid(all, '');
+        const years=[...new Set(all.map(p=>String(p.t||'').slice(0,4)).filter(Boolean))].sort();
+        const range=years.length>1 ? years[0]+'–'+years[years.length-1] : years[0];
+        body = '<div class="ltitle">Library</div><div class="lsub">' + all.length + (all.length===1?' photo':' photos') + (range?' · '+esc(range):'') + '</div>' + grid(all, '');
       } else {
         var albums = albumNames(devId);
         body = big('Albums') + '<div class="albums">' + albums.map(function (a) {
@@ -936,7 +938,7 @@
       if (r.v === 'memo') { var a = NS.rec('audio', r.id); return view(h.nav({ back: 'All Recordings', title: a ? a.title : '' }) + '<div class="scroll">' + big(a ? a.title : 'Recording', a ? NS.fullDate(a.t) + ' · ' + NS.hm(a.t) + (a.place ? ' · ' + a.place : '') : '') + P.html(r.id, { noTitle: true }) + (a && a.desc ? '<div class="gf" style="margin-top:-6px">' + esc(a.desc) + '</div>' : '') + '</div>', { grouped: true }); }
       var list = items('audio', devId, function (a) { return !a.id.startsWith('a_clip_') && a.kind !== 'voicemail' && a.kind !== 'call' && !(a.deleted && !(a.delReq && NS.ok(a.delReq))); }).sort(byTd);
       var normal = list.filter(function (a) { return !a.deleted; }), del = list.filter(function (a) { return a.deleted; });
-      function rowsOf(l) { return l.map(function (a) { return '<button class="row" data-a="memo" data-id="' + esc(a.id) + '"' + h.lp('audio:' + a.id) + '><span class="rb"><span class="rt" style="font-weight:600">' + esc(a.title) + '</span><span class="rs">' + esc(NS.shortDate(a.t)) + ' · ' + esc(a.place || '') + '</span></span><span class="rv">' + NS.dur(P.dur(a)) + NS.ic.chev + '</span></button>'; }).join(''); }
+      function rowsOf(l) { return l.map(function (a) { return '<button class="row" data-a="memo" data-id="' + esc(a.id) + '"' + h.lp('audio:' + a.id) + '><span class="vm-symbol" aria-hidden="true">' + NS.ic.wave + '</span><span class="rb"><span class="rt" style="font-weight:600">' + esc(a.title) + '</span><span class="rs">' + esc(NS.shortDate(a.t)) + ' · ' + esc(a.place || '') + '</span></span><span class="rv">' + NS.dur(P.dur(a)) + NS.ic.chev + '</span></button>'; }).join(''); }
       return view(h.nav({ title: 'All Recordings' }) + '<div class="scroll vm">' + big('All Recordings') + '<div class="grp">' + (normal.length ? rowsOf(normal) : h.empty('No Recordings')) + '</div>' + (del.length ? '<div class="gh">Recently Deleted · recovered</div><div class="grp">' + rowsOf(del) + '</div>' : '') + '</div>', { grouped: true });
     },
     after: function (v, r) { if (r.v === 'memo') { P.bind(v.querySelector('.player')); NS.viewed('audio', r.id); } },
@@ -1266,7 +1268,7 @@
           '<div class="ig-explore">' + explore.map(function (x, i) { return '<button class="' + (i % 10 === 2 || i % 10 === 5 ? 'tall' : '') + '" data-a="glOpen" data-id="' + esc(x.id) + '" style="background-image:url(\'' + h.photoUrl(x.imgs[0]) + '\')"' + h.lp('posts:' + x.id) + ' aria-label="' + esc(NS.excerpt(x.x || 'Post', 60)) + '"></button>'; }).join('') + '</div></div>' + igBar('search', devId), { cls: 'igv' });
       }
       var f = feed('glimpse', devId);
-      return view(socNav({ left: '<span class="sn-lead">' + icb(SI.plus, 'ro', 'New post', ' data-block="post"') + '</span>', titleHtml: '<span class="sn-app">Instagram</span>', right: icb(sz(SI.heart, 26), 'activity', 'Notifications') }) + '<div class="scroll ig">' +
+      return view(socNav({ left: '<span class="sn-lead">' + icb(SI.plus, 'ro', 'New post', ' data-block="post"') + '</span>', titleHtml: '<span class="sn-app" data-verbatim><svg viewBox="0 0 126 41" width="119" height="39" role="img" aria-label="Instagram"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" transform="translate(6 0) skewX(-9)"><path stroke-width="3.1" d="M1 17C-1 12 4 5 10 5V21Q10 30 4 28M16 14V27Q21 9 23 15V24Q24 31 30 20L33 13Q31 18 36 21C42 28 31 31 29 26M44 7V24Q45 32 51 21M40 14H49M60 16C53 7 47 28 54 27Q58 27 60 17M60 14V24Q61 31 66 21M75 16C67 7 61 28 69 27Q73 27 75 17M75 14V31C75 42 62 37 71 31L81 23L84 14Q80 13 81 17L89 16C85 25 88 32 94 21M103 16C95 7 89 28 97 27Q101 27 103 17M103 14V24Q104 31 109 21M109 14V27Q115 5 115 18V27Q121 5 121 18V24Q121 30 125 24"/></g></svg></span>', right: icb(sz(SI.heart, 26), 'activity', 'Notifications') }) + '<div class="scroll ig">' +
         igStoriesRow(devId, me) +
         '<div class="feed-asof">' + esc('Last loaded · ' + NS.fullDate(sNow(devId)) + ' · ' + NS.hm(sNow(devId), true)) + '</div>' +
         (f.length ? f.map(function (x) { return glPost(x, devId); }).join('') + '<div class="ig-caught"><span>✓</span><b>You’re all caught up</b>Nothing newer was saved on this phone.</div>' : h.empty('Nothing new', 'Follow accounts to see their posts.')) + '</div>' + igBar('home', devId), { cls: 'igv' });
@@ -1567,7 +1569,7 @@
       }
       var feedTab = r.feed === 'foryou' ? 'foryou' : 'following';
       var f = feedTab === 'following' ? feed('chirp', devId) : NS.list('posts', function (x) { return x.app === 'chirp' && !x.story && !x.replyTo && !x.archived && postVisible(x, devId, me && x.by === me.id); }).sort(byTd);
-      return view(socNav({ left: xHomeLead(me), titleHtml: '', right: '<span></span>' }) +
+      return view(socNav({ left: xHomeLead(me), titleHtml: '<svg width="26" height="26" viewBox="0 0 24 24" role="img" aria-label="X"><path fill="currentColor" fill-rule="evenodd" d="M1.5 2h6.4l5.35 7.16L19.6 2h2.3l-7.6 8.56L22.8 22h-6.4l-5.8-7.76L3.7 22H1.4l8.16-9.16ZM4.83 3.65l12.43 16.7h2.21L7.06 3.65Z"/></svg>', right: '<span></span>' }) +
         '<div class="x-ftabs2 top">' + [['foryou', 'For you', 'Pour vous'], ['following', 'Following', 'Abonnements']].map(function (t) { return '<button class="' + (feedTab === t[0] ? 'on' : '') + '" data-a="xFeed" data-t="' + t[0] + '"><span>' + L2(t[1], t[2]) + '</span></button>'; }).join('') + '</div>' +
         '<div class="scroll chirp xtabbed"><div class="feed-asof">' + esc('Last loaded · ' + NS.fullDate(sNow(devId)) + ' · ' + NS.hm(sNow(devId), true)) + '</div>' + (f.length ? f.map(function (x) { return chTweet(x, devId); }).join('') : '<div class="x-empty"><b>Welcome to X!</b>This is the best place to see what’s happening in your world.</div>') + '</div>' + xFab() + chTabs('home', devId), { cls: 'xv' });
     },

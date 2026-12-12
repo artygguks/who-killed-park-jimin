@@ -179,7 +179,7 @@
 /* ---------- 6. Reduced motion and fallbacks ---------- */
 .os.reduce .appwin.native .view.push-in,.os.reduce .appwin.native .view.pop-in{animation:none}
 @media (prefers-reduced-motion:reduce){
-  .os *{animation-duration:.01ms!important;transition-duration:.01ms!important}
+  .os *{animation-duration:.01ms!important;transition:none!important}
 }
 /* Without backdrop blur, materials become near-opaque so text stays readable. */
 @supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){

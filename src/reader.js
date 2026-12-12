@@ -5,8 +5,13 @@
   const labels={en:'English',fr:'Français'};
   let lang='en', dictionary={}, originals=new WeakMap(), attributes=new WeakMap(), guide=null;
   const keep=s=>s==null?'':String(s), own=(o,k)=>Object.prototype.hasOwnProperty.call(o,k);
+  const nativeFrench = {
+    'Mailboxes':'Boîtes', 'All iCloud':'Tout iCloud', 'Memories':'Souvenirs',
+    'METROPOLITAN POLICE · DIGITAL EVIDENCE':'POLICE MÉTROPOLITAINE · PREUVES NUMÉRIQUES',
+    'LEAD: DET. KIM SEOKJIN':'ENQUÊTEUR RESPONSABLE : KIM SEOKJIN'
+  };
   function refreshDictionary() {
-    dictionary = lang==='fr' ? Object.assign(Object.create(null),window.NS_LOCALES?.fr || {},NS.M?.frenchEdits || {}) : {};
+    dictionary = lang==='fr' ? Object.assign(Object.create(null),nativeFrench,window.NS_LOCALES?.fr || {},NS.M?.frenchEdits || {}) : {};
   }
   NS.on('story',refreshDictionary);
   function literal(s){return own(dictionary,s)?dictionary[s]:s;}
