@@ -1,0 +1,9 @@
+'use strict';
+// Preserve ambiguous cross-context wording from the existing dictionary.
+// Reader Writer overrides retain priority when the dictionary is refreshed.
+(function(){
+ const convs=window.NS_EDITORIAL_FR_CONVS || {}, social=window.NS_EDITORIAL_FR_SOCIAL || {};
+ const combined=Object.assign(Object.create(null),convs,social);
+ for(const key of Object.keys(convs))if(Object.hasOwn(social,key)&&convs[key]!==social[key])delete combined[key];
+ Object.assign(window.NS_LOCALES.fr,combined);
+})();
