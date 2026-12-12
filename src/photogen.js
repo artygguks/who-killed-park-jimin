@@ -396,9 +396,14 @@
   };
   NS.genPhoto = function (gen, id) {
     if (!gen) return '';
+    // Uploaded src takes priority in h.photoUrl. These optional photographs localize the
+    // lettering on physical objects and keep the original typeset document as a fallback.
+    var print = gen.print && NS.safeUrl(gen.print[NS.language()]);
+    if (print) return print;
     if (NS.tr && NS.language() !== 'en') {
       gen = Object.assign({},gen);
       ['text','title','board','screen'].forEach(function(k){if(typeof gen[k]==='string')gen[k]=NS.tr(gen[k]);});
+      if(gen.lines)gen.lines=gen.lines.map(function(line){return Object.assign({},line,{x:NS.tr(line.x)});});
       if(gen.post)gen.post=Object.assign({},gen.post,{cap:NS.tr(gen.post.cap)});
     }
     var key = JSON.stringify(gen) + '|' + (id || '');
@@ -406,7 +411,9 @@
     var fn = S[gen.s] || S.sky;
     var out;
     try { out = fn(gen, NS.rng(id || key)); } catch (e) { out = S.sky({}, NS.rng('x')); }
-    var url = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(out);
+    // Gallery backgrounds use single-quoted CSS URLs. URI encoding alone leaves
+    // apostrophes from handwriting font names and contractions in those URLs.
+    var url = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(out).replace(/'/g,'%27');
     cache[key] = url;
     return url;
   };
