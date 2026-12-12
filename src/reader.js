@@ -22,6 +22,10 @@
     if(s.includes('\n'))return s.split('\n').map(translate).join('\n');
     if(s.includes(' · '))return s.split(' · ').map(translate).join(' · ');
     if(s.includes(' — '))return s.split(' — ').map(translate).join(' — ');
+    if(NS.catalog){
+      const count=k.match(/^(\d+) (items?|devices?|members?|comments?|messages?|notifications?|more notifications?|leads?|photos?|recordings?|contacts?|unread messages?|results?|open|pinned)$/);
+      if(count&&lang==='es')return count[1]+' '+(count[2]==='open'&&count[1]==='1'?'abierta':literal(count[2]));
+    }
     if(k.startsWith('Replying to @'))return literal('Replying to')+' '+k.slice(12);
     const comments=k.match(/^View all (\d+) comments$/);
     if(comments)return literal('View all {n} comments').replace('{n}',comments[1]);

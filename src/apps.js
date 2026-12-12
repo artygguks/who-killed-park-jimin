@@ -24,7 +24,7 @@
       unavailable: ['This feature isn’t available in the recovered copy.', 'Cette fonctionnalité est indisponible dans la copie récupérée.']
     };
     var pair = messages[kind] || messages.unavailable;
-    ui.toast(pair[fr ? 1 : 0]);
+    ui.toast(NS.copy ? NS.copy(...pair) : pair[fr ? 1 : 0]);
   }
 
   function devHas(devId, rec) { if (!rec.device) return true; return Array.isArray(rec.device) ? rec.device.indexOf(devId) >= 0 : rec.device === devId; }
@@ -106,7 +106,7 @@
       '<label class="memo-speed">'+esc(NS.tr('Playback speed'))+
       '<select aria-label="'+esc(NS.tr('Playback speed'))+'">'+
       [1,.85,.75].map(rate=>'<option value="'+rate+'"'+(savedPlaybackRate()===rate?' selected':'')+'>'+
-        (NS.language()==='fr'?String(rate).replace('.',','):rate)+'×</option>').join('')+'</select></label>'+
+        (NS.language()==='en'?rate:String(rate).replace('.',','))+'×</option>').join('')+'</select></label>'+
       '<button class="memo-unmute" data-a="pUnmute" hidden>'+esc(NS.tr('Turn sound on'))+'</button>'+
       '<div class="memo-status" role="status"></div><div class="memo-recovery" hidden>'+
       (url?'<a href="'+esc(url)+'" target="_blank" rel="noopener">'+esc(NS.tr('Open the audio file'))+'</a>':'')+'</div>'+
@@ -589,7 +589,7 @@
         var all = photosFor(devId, function (p) { return !p.hidden && !p.deleted; });
         const years=[...new Set(all.map(p=>String(p.t||'').slice(0,4)).filter(Boolean))].sort();
         const range=years.length>1 ? years[0]+'–'+years[years.length-1] : years[0];
-        body = '<div class="ltitle">Library</div><div class="lsub">' + all.length + (all.length===1?' photo':' photos') + (range?' · '+esc(range):'') + '</div>' + grid(all, '');
+        body = '<div class="ltitle">' + NS.copy('Library','Photothèque','Fototeca') + '</div><div class="lsub">' + all.length + (all.length===1?' photo':' photos') + (range?' · '+esc(range):'') + '</div>' + grid(all, '');
       } else {
         var albums = albumNames(devId);
         body = big('Albums') + '<div class="albums">' + albums.map(function (a) {
@@ -598,8 +598,8 @@
           return '<button class="album" data-a="album" data-id="' + esc(a.name) + '"><span class="ac" style="' + (cover && !locked ? 'background-image:url(\'' + h.photoUrl(cover.id) + '\')' : '') + '">' + (locked ? NS.ic.lock : (!cover ? NS.ic.grid : '')) + '</span><b>' + esc(a.name) + '</b><span>' + (locked ? 'Locked' : ps.length) + '</span></button>';
         }).join('') + '</div>';
       }
-      var tb = '<div class="tabbar glass">' + [['library', 'Library', NS.ic.grid], ['albums', 'Albums', NS.ic.folder]].map(function (t) { return '<button class="' + (tab === t[0] ? 'on' : '') + '" data-a="tab" data-t="' + t[0] + '">' + t[2] + t[1] + '</button>'; }).join('') + '</div>';
-      return view(h.nav({ title: tab === 'library' ? 'Library' : 'Albums' }) + '<div class="scroll">' + body + '</div>' + tb, { bottom: tab === 'library' });
+      var tb = '<div class="tabbar glass">' + [['library', NS.copy('Library','Photothèque','Fototeca'), NS.ic.grid], ['albums', 'Albums', NS.ic.folder]].map(function (t) { return '<button class="' + (tab === t[0] ? 'on' : '') + '" data-a="tab" data-t="' + t[0] + '">' + t[2] + t[1] + '</button>'; }).join('') + '</div>';
+      return view(h.nav({ title: tab === 'library' ? NS.copy('Library','Photothèque','Fototeca') : 'Albums' }) + '<div class="scroll">' + body + '</div>' + tb, { bottom: tab === 'library' });
     },
     act: {
       tab: function (el) { if ((ui.route().tab || 'home') !== el.dataset.t) ui.push({v:'root',tab:el.dataset.t}); },

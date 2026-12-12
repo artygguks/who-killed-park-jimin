@@ -9,24 +9,25 @@
   function locate(key,story=NS.ST){
     const [table,id,...path]=key.split('/'),field=path.pop();
     const record=story?.[table]?.[id];
-    let row=record;
+    let row=record,owner;
     for(const part of path){
+      owner=row;
       row=part.startsWith('@')?row?.find?.(r=>r?.id===part.slice(1)):row?.[part];
     }
-    return {table,id,field,row,record,path,source:row?.[field]};
+    return {table,id,field,row,record,path,source:row?.[field],inline:row?.fr?.[field]??owner?.fr?.[path.at(-1)]?.[field]};
   }
   function refresh(){
     references=new WeakMap();fields=new Map();
     dictionaries={fr:Object.create(null),es:Object.create(null)};
     const seen={fr:new Map(),es:new Map()};
     for(const key of new Set([...Object.keys(pack.entries),...Object.keys(NS.M?.localizedEdits||{})])){
-      const {field,row,source}=locate(key);
+      const {field,row,source,inline}=locate(key);
       if(typeof source!=='string'||!source.trim())continue;
       const bundled=pack.entries[key], edits=NS.M?.localizedEdits?.[key];
       const result={key,en:source,stale:[]};
       for(const lang of ['fr','es']){
         const edit=edits?.[lang];
-        const legacy=lang==='fr'?(row.fr?.[field]??NS.M.frenchEdits?.[source]):undefined;
+        const legacy=lang==='fr'?(inline??NS.M.frenchEdits?.[source]):undefined;
         const stale=edit?edit.source!==source:legacy==null&&bundled?.[0]!==source;
         if(stale)result.stale.push(lang);
         const text=edit?.value??legacy??bundled?.[index[lang]];
@@ -49,6 +50,7 @@
     return entry&&!entry.stale.includes(lang)&&entry[lang]||entry?.en;
   }
   function field(row,key){
+    if(Array.isArray(row?.[key]))return row[key].map((_,i)=>field(row[key],i));
     const entry=references.get(row)?.get(String(key));
     if(entry)return value(entry,NS.language());
     return NS.language()==='fr'&&row?.fr?.[key]!=null?row.fr[key]:NS.tr(row?.[key]);

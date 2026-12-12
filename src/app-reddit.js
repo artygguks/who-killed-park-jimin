@@ -3,7 +3,7 @@
 (() => {
   const NS = window.NS, ui = NS.ui, esc = NS.esc;
   const PHONE = 'seokjin_work';
-  const text = (en, fr) => NS.copy ? NS.copy(en,fr) : NS.language() === 'fr' ? fr : en;
+  const text = (en, fr, es) => NS.copy ? NS.copy(en,fr,es) : NS.language() === 'fr' ? fr : en;
   const field = (row, key) => NS.catalog?NS.field(row,key):text(row[key], row.fr?.[key] ?? row[key]);
   const isReddit = key => String(key).startsWith('rposts:');
   const publicWeb = new Set([
@@ -76,9 +76,9 @@
     const label = minutes < 1 ? text('now', 'à l’instant')
       : minutes < 60 ? text(minutes + 'm', minutes + ' min')
       : hours < 24 ? text(hours + 'h', hours + ' h')
-      : days < 30 ? text(days + 'd', days + ' j')
-      : days < 365 ? text(Math.floor(days / 30) + 'mo', Math.floor(days / 30) + ' mois')
-      : text(Math.floor(days / 365) + 'y', Math.floor(days / 365) + ' an');
+      : days < 30 ? text(days + 'd', days + ' j', days + ' d')
+      : days < 365 ? text(Math.floor(days / 30) + 'mo', Math.floor(days / 30) + ' mois', Math.floor(days / 30) + ' mes' + (days < 60 ? '' : 'es'))
+      : text(Math.floor(days / 365) + 'y', Math.floor(days / 365) + (days < 730 ? ' an' : ' ans'), Math.floor(days / 365) + (days < 730 ? ' año' : ' años'));
     return `<time datetime="${esc(row.t)}" title="${esc(NS.fullDate(row.t) + ' · ' + NS.hm(row.t, true))}" data-verbatim>${esc(label)}</time>`;
   }
   function flair(row) {
@@ -96,16 +96,16 @@
     const steps = (community().members || []).filter(([t]) => t <= NS.caseNow());
     return steps.length ? steps[steps.length - 1][1] : 0;
   }
-  function compact(n) { return new Intl.NumberFormat(NS.language() === 'fr' ? 'fr-FR' : 'en-US', { notation: 'compact', maximumFractionDigits: 1 }).format(n); }
+  function compact(n) { return new Intl.NumberFormat(NS.language(), { notation: 'compact', maximumFractionDigits: 1 }).format(n); }
   function membership() {
     const n = memberCount();
     if (!n) return '';
     const online = Math.max(3, Math.round(n * 0.027));
-    return text(`${compact(n)} members · ${compact(online)} online`, `${compact(n)} membres · ${compact(online)} en ligne`);
+    return text(`${compact(n)} members · ${compact(online)} online`, `${compact(n)} membres · ${compact(online)} en ligne`, `${compact(n)} miembros · ${compact(online)} en línea`);
   }
   function joined() { return NS.D(PHONE).redditJoined !== false; }
   function joinButton() {
-    return `<button class="rd-join" data-a="rdJoin" aria-pressed="${joined()}">${esc(joined() ? text('Joined', 'Membre') : text('Join', 'Rejoindre'))}</button>`;
+    return `<button class="rd-join" data-a="rdJoin" aria-pressed="${joined()}">${esc(joined() ? text('Joined', 'Membre', 'Miembro') : text('Join', 'Rejoindre'))}</button>`;
   }
   function avatar(name) {
     const image = NS.safeUrl(author(name)?.avatar);
@@ -299,7 +299,7 @@
       if (!NS.S.redditNotice) return page('Reddit', '', route);
       if (route.v === 'about') return page('Reddit', `<section class="rd-about"><h1 data-verbatim>${esc(communityName())}</h1>
         <p data-verbatim${editRecord('reddit:main')}>${esc(field(community(), 'description'))}</p>
-        <p class="rd-about-meta" data-verbatim>${esc([community().created ? text('Created ', 'Créée le ') + NS.fullDate(community().created) : '', membership()].filter(Boolean).join(' · '))}</p>
+        <p class="rd-about-meta" data-verbatim>${esc([community().created ? text('Created ', 'Créée le ', 'Creada el ') + NS.fullDate(community().created) : '', membership()].filter(Boolean).join(' · '))}</p>
         <h2>${esc(text('Community rules', 'Règles de la communauté'))}</h2><ol data-verbatim${editRecord('reddit:main')}>${field(community(), 'rules').map(rule => `<li>${esc(rule)}</li>`).join('')}</ol></section>`, route);
       if (route.v === 'search') return searchPage(route);
       if (route.v === 'profile') return profilePage(route);

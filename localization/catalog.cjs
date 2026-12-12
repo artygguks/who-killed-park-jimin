@@ -35,7 +35,8 @@ function compile(story,strict=false){
     if(!obj||obj[field]!==r.source||('by' in r&&obj.by!==r.by)||('t' in r&&obj.t!==r.t)){
       stale.push(k);continue;
     }
-    const author=obj.fr?.[field]??story.meta.main.frenchEdits?.[r.source];
+    const parent=parts.slice(0,-1).reduce(resolve,story[table][id]);
+    const author=obj.fr?.[field]??parent?.fr?.[parts.at(-1)]?.[field]??story.meta.main.frenchEdits?.[r.source];
     if(author&&author!==r.fr)overrides.push(k);
     counts[table]=(counts[table]||0)+1;
     entries[k]=[r.source,r.fr,r.es];

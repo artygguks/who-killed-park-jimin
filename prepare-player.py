@@ -14,7 +14,7 @@ def replace(old,new):
 replace("    if(!NS.audioUrl(a.src))return transcriptBody(a);\n","")
 replace("    return '<audio class=\"memo-media\" preload=\"none\" playsinline></audio>'+\n      '<div class=\"wave\"","    return '<div class=\"wave\"")
 replace("      '<button class=\"memo-unmute\" data-a=\"pUnmute\" hidden>'+esc(NS.tr('Turn sound on'))+'</button>'+\n","")
-replace("    var credit=NS.tr(a.credit||'Recorded audio · subtitles from the case file');","    var credit=NS.language()==='fr'?'Sous-titres en direct':'Live subtitles';")
+replace("    var credit=NS.tr(a.credit||'Recorded audio · subtitles from the case file');","    var credit=NS.copy('Live subtitles','Sous-titres en direct','Subtítulos en directo');")
 replace("(url?'<a href=\"'+esc(url)+'\" target=\"_blank\" rel=\"noopener\">'+esc(NS.tr('Open the audio file'))+'</a>':'')+","''+")
 replace("if (conv.live && devId === NS.mainDev() && NS.typingFor(conv.live)) out.push('<div class=\"typing\"><i></i><i></i><i></i></div>');","if (conv.live && devId === NS.mainDev()) out.push(NS.typingMarkup(conv.live));")
 replace("if (NS.typingFor(r.id)) out.push('<div class=\"typing\"><i></i><i></i><i></i></div>');","out.push(NS.typingMarkup(r.id));")

@@ -428,7 +428,7 @@
       return '<button class="pin' + (boardSel === p.char ? ' sel' : '') + '" style="left:' + p.x + '%;top:' + p.y + '%;--tilt:' + ((i % 3) - 1) * 3 + 'deg" data-a="bdPin" data-c="' + esc(p.char) + '"><i class="tack"></i>' + h.av(p.char, 44) + '<span>' + esc(charShort(p.char)) + '</span></button>';
     }).join('') + '</div></div><div class="bd-tools">'+
       (boardSel ? '<button class="bd-person" data-a="go" data-v="person" data-id="'+esc(boardSel)+'">'+esc(charShort(boardSel))+NS.ic.chev+'</button>':'')+
-      '<div class="cork-zoom glass" data-verbatim><button data-zoom="in" aria-label="Zoom in">+</button><button data-zoom="out" aria-label="Zoom out">−</button><button data-zoom="fit" aria-label="Fit">' + (NS.language() === 'fr' ? 'Ajuster' : 'Fit') + '</button></div></div></div>';
+      '<div class="cork-zoom glass"><button data-zoom="in" aria-label="Zoom in">+</button><button data-zoom="out" aria-label="Zoom out">−</button><button data-zoom="fit" aria-label="Fit">' + bt('Fit','Ajuster') + '</button></div></div></div>';
     var made2 = Ls.filter(function (l) { return made[l.id]; }).map(function (l) {
       var info = NS.itemInfo(made[l.id]);
       return '<div class="bdlink"><span class="bdpair">' + h.av(l.a, 24) + h.av(l.b, 24) + '</span><span class="rb"><b>' + esc(NS.char(l.a).name.split(' ').slice(1).join(' ') || NS.char(l.a).name) + ' — ' + esc(NS.char(l.b).name.split(' ').slice(1).join(' ') || NS.char(l.b).name) + '</b><span>' + esc(l.label) + '</span>' + (info ? '<small>' + esc(info.title) + '</small>' : '') + '</span></div>';
