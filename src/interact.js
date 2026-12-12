@@ -56,7 +56,13 @@
       '"' + (value == null ? '' : ' data-i="' + esc(String(value)) + '"') + '>' + esc(text) + '</button>';
   }
   function presses(iv) { return (iv.steps || []).filter(function (x) { return x.type === 'press'; }); }
+  // Carry the stable reference, not the displayed translation, through the queue and saves.
+  function localizedLine(row,key) {
+    var ref=NS.catalog?.key(row,key);
+    return ref?{x:row[key],localeKey:ref}:{x:row[key]};
+  }
   function push(s, lines) {
+    if(NS.catalog&&lines)lines=lines.map(l=>NS.catalog.key(l,'x')?Object.assign({},l,localizedLine(l,'x')):l);
     if (NS.ivQueue) NS.ivQueue(s, lines);
     else (lines || []).forEach(function (l) { s.log.push(Object.assign({}, l)); });
   }
@@ -97,12 +103,13 @@
     return w === 'me' ? 'KIM SEOKJIN' : (NS.char(w).name || w).toUpperCase();
   }
   function transcriptLine(l) {
-    if (l.w === 'sys') return '<div class="iv-note"><small>' + esc(NS.tr('Case note')) + '</small><p>' + esc(l.x) + '</p></div>';
+    if(l.pointerSource)l={...l,x:'💡 '+NS.tr('Pointer')+': '+NS.tr(l.pointerSource)};
+    if (l.w === 'sys') return '<div class="iv-note"><small>' + esc(NS.tr('Case note')) + '</small><p>' + esc(l.localeKey&&NS.catalog?NS.catalog.read(l.localeKey,l.x):NS.tr(l.x)) + '</p></div>';
     if (l.w === 'ev') {
       var info = NS.itemInfo(l.k) || { title: l.x || 'Evidence' };
       return '<button class="iv-exhibit" data-a="evOpen" data-k="' + esc(l.k) + '">' + NS.ic.doc + '<span><small>Evidence presented</small><b>' + esc(info.title || '') + '</b></span></button>';
     }
-    return '<div class="iv-line ' + (l.w === 'me' ? 'iv-officer' : 'iv-witness') + '"><span class="iv-speaker" data-verbatim>' + esc(transcriptSpeaker(l.w)) + '</span><p class="iv-text">' + esc(l.x) + '</p></div>';
+    return '<div class="iv-line ' + (l.w === 'me' ? 'iv-officer' : 'iv-witness') + '"><span class="iv-speaker" data-verbatim>' + esc(transcriptSpeaker(l.w)) + '</span><p class="iv-text">' + esc(l.localeKey&&NS.catalog?NS.catalog.read(l.localeKey,l.x):NS.tr(l.x)) + '</p></div>';
   }
   NS.ivTranscriptSpeaker = transcriptSpeaker;
   function interviewView(r) {
@@ -117,13 +124,13 @@
       iv.steps.forEach(function (topic, i) {
         if (topic.type === 'press' && !s.broke[topic.id]) chips += control('ivRevisit', iv, topic.revisit || topic.claim[0].x, i, true);
       });
-      availableAddenda(iv, s).forEach(function (a) { chips += control('ivAddendum', iv, a.q, a.id); });
+      availableAddenda(iv, s).forEach(function (a) { chips += control('ivAddendum', iv, NS.catalog?NS.field(a,'q'):a.q, a.id); });
       chips += control('ivReset', iv, 'Start over');
     } else if (step && step.type === 'ask') {
       var asked = 0;
       (step.qs || []).forEach(function (q, i) {
         if (s.asked[s.s + ':' + i]) asked++;
-        else chips += control('ivAsk', iv, q.q, i);
+        else chips += control('ivAsk', iv, NS.catalog?NS.field(q,'q'):q.q, i);
       });
       if (asked >= (step.min || 1)) chips += control('ivNext', iv, 'Move on ›', null, true);
     } else if (step && step.type === 'press') {
@@ -131,7 +138,7 @@
       if (phase && phase.id === step.id && challenge) {
         chips = '<div class="chiphead">' + esc(NS.tr('Choose your response')) + '</div>';
         (challenge.rounds[phase.round] || []).forEach(function (opt, i) {
-          if (phase.used.indexOf(i) < 0) chips += control('ivApproach', iv, opt.label, i);
+          if (phase.used.indexOf(i) < 0) chips += control('ivApproach', iv, NS.catalog?NS.field(opt,'label'):opt.label, i);
         });
       } else {
         chips = control('ivPresent', iv, 'Present evidence', null, true);
@@ -160,7 +167,7 @@
   E.act.ivAsk = ivAct(function (iv, s, el) {
     var step = iv.steps[s.s], q = step && (step.qs || [])[+el.dataset.i]; if (s.done || !q || step.type!=='ask' || s.asked[s.s + ':' + el.dataset.i]) return;
     s.asked[s.s + ':' + el.dataset.i] = 1;
-    push(s, [{ w: 'me', x: q.q }]); push(s, q.a);
+    push(s, [{ w: 'me', ...localizedLine(q,'q') }]); push(s, q.a);
   });
   E.act.ivNext = ivAct(function (iv, s) { var step=iv.steps[s.s]; if(s.done || !step || step.type!=='ask' || (step.qs||[]).filter(function(q,i){return s.asked[s.s+':'+i];}).length<(step.min||1))return; s.s++; enter(iv, s); });
   E.act.ivPress = ivAct(function (iv, s) { var step = iv.steps[s.s]; if (!step || step.type !== 'press' || s.done || s.confrontation || s.pressed[step.id]) return; s.pressed[step.id] = 1; push(s, step.press); });
@@ -177,7 +184,7 @@
     if (!opt || phase.used.indexOf(i) >= 0) return;
     var refusal = (opt.minTrust != null && s.stance.trust < opt.minTrust) ||
       (opt.maxStrain != null && s.stance.strain > opt.maxStrain);
-    var spoken = opt.silent ? { w: 'sys', x: opt.label, beat: 'silence' } : { w: 'me', x: opt.label };
+    var spoken = opt.silent ? { w: 'sys', ...localizedLine(opt,'label'), beat: 'silence' } : { w: 'me', ...localizedLine(opt,'label') };
     push(s, [spoken]);
     if (refusal) {
       phase.used.push(i);
@@ -225,7 +232,7 @@
     s.addenda[a.id] = true;
     push(s, [{ w: 'sys', x: 'Supplementary session opened.' }]);
     a.sources.forEach(function (group) { var k = group.find(function (key) { return NS.S.savedOrder.indexOf(key) >= 0; }); NS.markEvidenceUsed(k, 'iv:' + iv.id + ':' + a.id); push(s, [{ w: 'ev', k: k }]); });
-    push(s, [{ w: 'me', x: a.q }]); push(s, a.lines);
+    push(s, [{ w: 'me', ...localizedLine(a,'q') }]); push(s, a.lines);
     push(s, [{ w: 'sys', x: 'End of supplement.' }]);
   });
   E.act.ivSkip = ivAct(function (iv, s) {
@@ -265,14 +272,14 @@
       if (step.challenge && step.challenge.wrong) push(s, step.challenge.wrong);
       else push(s, [{ w: 'sys', x: step.bad || 'That doesn\'t prove anything.' }]);
       var helps = step.help || [];
-      if (s.tries >= 2 && s.help < helps.length && s.help < s.tries - 1) { push(s, [{ w: 'sys', x: '💡 ' + NS.tr('Pointer') + ': ' + NS.tr(helps[s.help]) }]); s.help++; }
+      if (s.tries >= 2 && s.help < helps.length && s.help < s.tries - 1) { push(s, [{ w: 'sys', x: '💡 ' + NS.tr('Pointer') + ': ' + NS.tr(helps[s.help]), ...(NS.catalog?{pointerSource:helps[s.help]}:{}) }]); s.help++; }
       ui.sound && ui.sound('err');
     }
     rerenderBottom();
   };
 
   /* =================== evidence board =================== */
-  function bt(en, fr) { return NS.language() === 'fr' ? fr : en; }
+  function bt(en, fr) { return NS.copy?NS.copy(en,fr):NS.language() === 'fr' ? fr : en; }
   function automaticPins() { return NS.list('board', function (b) { return b.type === 'pin' && NS.okReal(b.req); }); }
   function knownPeople() {
     var seen = new Set(automaticPins().map(p=>p.char));

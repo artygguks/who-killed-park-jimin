@@ -3,7 +3,7 @@
 (() => {
   const NS = window.NS, ui = NS.ui, esc = NS.esc;
   const PHONE = 'seokjin_work';
-  const text = (en, fr) => NS.language() === 'fr' ? fr : en;
+  const text = (en, fr) => NS.copy ? NS.copy(en,fr) : NS.language() === 'fr' ? fr : en;
   const field = (row, key) => NS.catalog?NS.field(row,key):text(row[key], row.fr?.[key] ?? row[key]);
   const isReddit = key => String(key).startsWith('rposts:');
   const publicWeb = new Set([

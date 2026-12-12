@@ -1,0 +1,361 @@
+{
+  "interviews": {
+    "iv_yoongi": {
+      "title": {
+        "source": "Follow-up · Min Yoongi",
+        "es": "Segunda entrevista · Min Yoongi",
+        "fr": "Nouvelle audition · Min Yoongi"
+      },
+      "sub": {
+        "source": "Interview room 1",
+        "es": "Sala de entrevistas 1",
+        "fr": "Salle d’audition 1"
+      },
+      "intro/0/x": {
+        "source": "Min Yoongi. I want to go back to the party at the house by the sea.",
+        "es": "Min Yoongi. Quiero volver a la fiesta de la casa de la playa.",
+        "fr": "Min Yoongi. J’aimerais revenir sur la soirée dans la maison en bord de mer."
+      },
+      "intro/1/x": {
+        "source": "Min Yoongi came back on his own. No lawyer. He says he doesn't need one.",
+        "es": "Min Yoongi ha vuelto por su cuenta. Viene sin abogado. Dice que no le hace falta.",
+        "fr": "Min Yoongi est revenu de lui-même. Sans avocat. Il dit qu’il n’en a pas besoin."
+      },
+      "intro/2/x": {
+        "source": "Again? I already told you where I was on Tuesday.",
+        "es": "¿Otra vez? Ya le dije dónde estaba el martes.",
+        "fr": "Encore ? Je vous ai déjà dit où j'étais mardi."
+      },
+      "steps/0/qs/0/q": {
+        "source": "Why did he keep your number after you graduated?",
+        "es": "¿Por qué conservó tu número cuando terminaste el colegio?",
+        "fr": "Pourquoi a-t-il gardé votre numéro après votre départ du lycée ?"
+      },
+      "steps/0/qs/0/a/0/x": {
+        "source": "He wanted something from me. We weren't friends.",
+        "es": "Quería algo de mí. No éramos amigos.",
+        "fr": "Il avait besoin d'un truc que je pouvais lui fournir. On était pas amis."
+      },
+      "steps/0/qs/1/q": {
+        "source": "What did he do when you turned him down on the seventh?",
+        "es": "¿Qué hizo cuando le dijiste que no el día siete?",
+        "fr": "Comment a-t-il réagi quand vous lui avez dit non le 7 ?"
+      },
+      "steps/0/qs/1/a/0/x": {
+        "source": "He asked when I'd have more. I told him not to wait. I thought that was pretty clear.",
+        "es": "Me preguntó cuándo iba a tener más. Le dije que no me esperara. Creí que había quedado bastante claro.",
+        "fr": "Il m’a demandé quand j’en aurais à nouveau. Je lui ai dit de pas attendre. Ça me paraissait assez clair."
+      },
+      "steps/0/qs/2/q": {
+        "source": "Why tell Hoseok someone killed him?",
+        "es": "¿Por qué le dijiste a Hoseok que alguien lo había matado?",
+        "fr": "Pourquoi avoir dit à Hoseok que quelqu’un l’avait tué ?"
+      },
+      "steps/0/qs/2/a/0/x": {
+        "source": "He kept going on about being late. I knew he’d spend the rest of his life thinking he could’ve stopped him.",
+        "es": "No paraba de repetir que había llegado tarde. Sabía que se iba a pasar la vida pensando que podía haberlo evitado.",
+        "fr": "Il arrêtait pas de dire qu’il était en retard. Je savais qu’il allait passer sa vie à se dire qu’il aurait pu l’en empêcher."
+      },
+      "steps/0/qs/2/a/1/x": {
+        "source": "I don't think Jimin jumped. That's what I told him.",
+        "es": "No creo que Jimin haya saltado. Eso le dije.",
+        "fr": "Je pense pas que Jimin ait sauté. C’est ce que je lui ai dit."
+      },
+      "steps/1/claim/0/x": {
+        "source": "Did anyone ever get hurt at those parties?",
+        "es": "¿Alguna vez le pasó algo a alguien en esas fiestas?",
+        "fr": "Quelqu’un a-t-il déjà été blessé à ces soirées ?"
+      },
+      "steps/1/claim/1/x": {
+        "source": "No. Nobody got hurt. It was just a party.",
+        "es": "No. A nadie. Era una fiesta y ya.",
+        "fr": "Non. Personne s'est fait mal. C'était juste une soirée."
+      },
+      "steps/1/ok/0/x": {
+        "source": "July. At the house. One of the sophomores. She was on the floor and she couldn't really talk.",
+        "es": "En julio. En la casa. Una chica del curso inferior. Estaba en el suelo y apenas podía hablar.",
+        "fr": "En juillet. À la maison. Une des élèves de seconde. Elle était par terre et elle arrivait pas vraiment à parler."
+      },
+      "steps/1/ok/1/x": {
+        "source": "Tae said we needed to take her to hospital. Jimin wouldn't. He sent her home in a car. I didn't even have her number to see if she was alright afterwards.",
+        "es": "Tae dijo que había que llevarla al hospital. Jimin no quiso. La mandó a casa en un auto. Yo ni siquiera tenía su número para preguntarle después si estaba bien.",
+        "fr": "Tae a dit qu'il fallait l'emmener à l'hôpital. Jimin a refusé. Il l'a renvoyée chez elle en voiture. J'avais même pas son numéro pour savoir si elle allait bien après."
+      },
+      "steps/1/ok/2/x": {
+        "source": "I was the oldest there. I should've called someone. I know that.",
+        "es": "Yo era el mayor. Tendría que haber llamado a alguien. Ya lo sé.",
+        "fr": "J'étais le plus vieux là-bas. J'aurais dû appeler quelqu'un. Je le sais."
+      },
+      "steps/1/press/0/x": {
+        "source": "Nobody?",
+        "es": "¿A nadie?",
+        "fr": "Personne ?"
+      },
+      "steps/1/press/1/x": {
+        "source": "That's what I said.",
+        "es": "Eso dije.",
+        "fr": "C'est ce que j'ai dit."
+      },
+      "steps/1/bad": {
+        "source": "Yoongi glances at it. “That's not what you think it is.”",
+        "es": "Yoongi le echa un vistazo. «No es lo que usted cree».",
+        "fr": "Yoongi y jette un œil. « C’est pas ce que vous croyez. »"
+      },
+      "steps/1/skip/0/x": {
+        "source": "Are we finished?",
+        "es": "¿Terminamos?",
+        "fr": "On a terminé ?"
+      },
+      "steps/1/help/0": {
+        "source": "Something happened at the sea house party in July 2024. Three different people texted about it the next morning.",
+        "es": "Pasó algo en la fiesta de la casa de la playa en julio de 2024. A la mañana siguiente, tres personas distintas escribieron sobre el tema.",
+        "fr": "Il s’est passé quelque chose à la soirée de la maison au bord de la mer en juillet 2024. Trois personnes en ont parlé par message le lendemain matin."
+      },
+      "steps/1/help/1": {
+        "source": "Jimin's phone, Messages, Min Yoongi, 20 July 2024: “the sophomore girl from last night. she ok?” Save it.",
+        "es": "En el teléfono de Jimin, abre la conversación con Min Yoongi del 20 de julio de 2024. Guarda «la chica del curso inferior de anoche. está bien?».",
+        "fr": "Dans les messages de Jimin, ouvre la conversation avec Min Yoongi au 20 juillet 2024. Enregistre « la fille de seconde d'hier soir. elle va bien ? »."
+      },
+      "steps/1/challenge/denial/0/x": {
+        "source": "You weren't there. People exaggerate when they're drunk.",
+        "es": "Usted no estaba ahí. Cuando la gente bebe, exagera.",
+        "fr": "Vous étiez pas là. Les gens exagèrent quand ils ont bu."
+      },
+      "steps/1/challenge/denial/1/x": {
+        "source": "She went home. That's all I'm saying.",
+        "es": "Se fue a casa. Es todo lo que voy a decir.",
+        "fr": "Elle est rentrée chez elle. J’en dirai pas plus."
+      },
+      "steps/1/challenge/rounds/0/0/label": {
+        "source": "Was she able to leave on her own?",
+        "es": "¿Podía irse por su cuenta?",
+        "fr": "Elle était capable de partir toute seule ?"
+      },
+      "steps/1/challenge/rounds/0/0/lines/0/x": {
+        "source": "...I don't remember exactly.",
+        "es": "...No me acuerdo bien.",
+        "fr": "...Je me rappelle pas exactement."
+      },
+      "steps/1/challenge/rounds/0/1/label": {
+        "source": "If everything was fine, why were people asking for medical help?",
+        "es": "Si todo iba bien, ¿por qué pedían atención médica?",
+        "fr": "Si tout allait bien, pourquoi des gens demandaient des secours ?"
+      },
+      "steps/1/challenge/rounds/0/1/lines/0/x": {
+        "source": "Taehyung panics. He always did.",
+        "es": "Taehyung se asusta enseguida. Siempre fue así.",
+        "fr": "Taehyung panique. Il a toujours été comme ça."
+      },
+      "steps/1/challenge/rounds/0/2/label": {
+        "source": "You knew something was wrong. Don't insult my intelligence.",
+        "es": "Sabías que algo iba mal. No me tomes por idiota.",
+        "fr": "Vous saviez que quelque chose n’allait pas. Ne me prenez pas pour un idiot."
+      },
+      "steps/1/challenge/rounds/0/2/lines/0/x": {
+        "source": "Then write whatever the fuck you want. Why am I here?",
+        "es": "Entonces escriba lo que le dé la gana. ¿Qué hago aquí?",
+        "fr": "Alors écrivez ce que vous voulez, putain. Je suis là pourquoi ?"
+      },
+      "steps/1/challenge/rounds/0/3/label": {
+        "source": "Wait for the witness to speak.",
+        "es": "Esperar a que hable.",
+        "fr": "Laisser le témoin reprendre la parole."
+      },
+      "steps/1/challenge/rounds/0/3/lines/0/x": {
+        "source": "Who's actually going to see this recording?",
+        "es": "A ver, ¿quién va a ver esta grabación?",
+        "fr": "Qui va écouter cet enregistrement exactement ?"
+      },
+      "steps/1/challenge/rounds/1/0/label": {
+        "source": "No assumptions. What was she doing when you saw her?",
+        "es": "Sin suposiciones. ¿Qué hacía cuando la viste?",
+        "fr": "Sans suppositions. Qu’est-ce qu’elle faisait quand vous l’avez vue ?"
+      },
+      "steps/1/challenge/rounds/1/0/lines/0/x": {
+        "source": "She couldn't keep her eyes open. Okay?",
+        "es": "No podía mantener los ojos abiertos. ¿Contento?",
+        "fr": "Elle arrivait pas à garder les yeux ouverts. D’accord ?"
+      },
+      "steps/1/challenge/rounds/1/0/refusal/0/x": {
+        "source": "Saw her where? I was in the kitchen for half of it. Ask me about a minute I was actually in the room.",
+        "es": "¿Cuando la vi dónde? Me pasé media fiesta en la cocina. Pregúnteme por un momento en que sí estuviera ahí.",
+        "fr": "Vue à quel moment ? J’ai passé la moitié de la soirée dans la cuisine. Demandez-moi quelque chose qui s’est passé devant moi."
+      },
+      "steps/1/challenge/rounds/1/1/label": {
+        "source": "Someone made that decision. I need to know who.",
+        "es": "Alguien tomó esa decisión. Necesito saber quién.",
+        "fr": "Quelqu’un a pris cette décision. J’ai besoin de savoir qui."
+      },
+      "steps/1/challenge/rounds/1/1/lines/0/x": {
+        "source": "...Jimin. But I was there too.",
+        "es": "...Jimin. Pero yo también estaba ahí.",
+        "fr": "...Jimin. Mais j’étais là aussi."
+      },
+      "steps/1/challenge/rounds/1/2/label": {
+        "source": "You were the oldest one there. Was it your call?",
+        "es": "Tú eras el mayor. ¿Lo decidiste tú?",
+        "fr": "Vous étiez le plus âgé. C’est vous qui avez décidé ?"
+      },
+      "steps/1/challenge/rounds/1/2/lines/0/x": {
+        "source": "How many different ways are you going to ask me that?",
+        "es": "¿De cuántas maneras me va a preguntar lo mismo?",
+        "fr": "Vous allez me la poser de combien de façons différentes, cette question ?"
+      },
+      "steps/1/challenge/repair/0/x": {
+        "source": "I'm trying to answer you. If you're gonna shout over me, what's the point?",
+        "es": "Estoy intentando contestarle. Si va a gritar cada vez que hablo, ¿para qué?",
+        "fr": "J’essaie de vous répondre. Si c’est pour me crier dessus, à quoi bon ?"
+      },
+      "steps/1/challenge/wrong/0/x": {
+        "source": "Different night. Different thing. Come on, detective.",
+        "es": "Otra noche. Otro tema. Por favor, inspector.",
+        "fr": "Autre soir. Autre histoire. Allez, inspecteur."
+      },
+      "steps/1/revisit": {
+        "source": "I have another question about the girl in July.",
+        "es": "Tengo otra pregunta sobre la chica de julio.",
+        "fr": "J’ai une autre question sur la fille de la soirée de juillet."
+      },
+      "outro/0/x": {
+        "source": "Write down that I came in on my own. Not that it'll matter.",
+        "es": "Que conste que vine por mi cuenta. Aunque para lo que va a servir.",
+        "fr": "Notez que je suis venu de moi-même. Pas que ça change grand-chose."
+      },
+      "resumeLabel": {
+        "source": "Do you want to put anything else on the record?",
+        "es": "¿Quieres que conste algo más en tu declaración?",
+        "fr": "Vous voulez ajouter quelque chose au procès-verbal ?"
+      },
+      "pauseNote": {
+        "source": "Yoongi takes his jacket to the corridor. The recorder is off.",
+        "es": "Yoongi toma su chaqueta y sale al pasillo. La grabadora está apagada.",
+        "fr": "Yoongi sort dans le couloir avec sa veste. L’enregistreur est coupé."
+      },
+      "resume/0/x": {
+        "source": "Only if you write down who actually saw what.",
+        "es": "Solo si deja claro quién vio qué.",
+        "fr": "Seulement si vous précisez qui a vu quoi."
+      },
+      "addenda/0/q": {
+        "source": "Do you still see Hoseok and Taehyung outside those parties?",
+        "es": "¿Sigues viendo a Hoseok y a Taehyung fuera de esas fiestas?",
+        "fr": "Vous voyez encore Hoseok et Taehyung en dehors de ces soirées ?"
+      },
+      "addenda/0/lines/0/x": {
+        "source": "Yeah. Hoseok still owes me a cable. Tae texted about a hum on the left channel. It was his phone. Why?",
+        "es": "Sí. Hoseok me debe un cable. Tae me escribió por un zumbido en el canal izquierdo. Era su teléfono. ¿Por qué?",
+        "fr": "Ouais. Hoseok me doit toujours un câble. Tae m’a écrit pour un grésillement à gauche. C’était son téléphone. Pourquoi ?"
+      },
+      "addenda/1/q": {
+        "source": "You told us you sent nothing after Saturday. Whose four messages are these, then?",
+        "es": "Dijiste que después del sábado no le mandaste nada. Entonces, ¿de quién son estos cuatro mensajes?",
+        "fr": "Vous nous avez dit que vous n’aviez plus rien envoyé après samedi. Alors ils sont de qui, ces quatre messages ?"
+      },
+      "addenda/1/lines/0/x": {
+        "source": "...Yeah. I lied about that.",
+        "es": "...Sí. En eso mentí.",
+        "fr": "… Ouais. J’ai menti là-dessus."
+      },
+      "addenda/1/lines/1/x": {
+        "source": "I was at my father’s dinner. I sent those from the table. Ask anyone at table three.",
+        "es": "Estaba en la cena de mi padre. Los mandé desde la mesa. Pregúntele a cualquiera de la mesa tres.",
+        "fr": "J’étais au dîner de mon père. Je les ai envoyés depuis la table. Demandez à n’importe qui à la table trois."
+      },
+      "addenda/1/lines/2/x": {
+        "source": "Why lie?",
+        "es": "¿Para qué mentir?",
+        "fr": "Pourquoi mentir ?"
+      },
+      "addenda/1/lines/3/x": {
+        "source": "Read the first one back to me. How does that sound to you the night somebody dies?",
+        "es": "Léame el primero en voz alta. ¿Cómo le suena eso la noche en que muere alguien?",
+        "fr": "Relisez-moi le premier. Ça vous fait quel effet, un message comme ça le soir où quelqu’un meurt ?"
+      },
+      "addenda/1/lines/4/x": {
+        "source": "And at 23:58, “answer me”. What did you want him to say?",
+        "es": "Y a las 23:58, «contesta». ¿Qué querías que te dijera?",
+        "fr": "Et à 23 h 58, « réponds-moi ». Qu’est-ce que vous vouliez qu’il vous dise ?"
+      },
+      "addenda/1/lines/5/x": {
+        "source": "Anything. Even that stupid thumbs up he did. He'd usually answer in about ten seconds.",
+        "es": "Lo que fuera. Hasta ese pulgar arriba tan estúpido que mandaba. Normalmente tardaba unos diez segundos en contestar.",
+        "fr": "N’importe quoi. Même son pouce à la con, là. D’habitude il mettait dix secondes à répondre."
+      },
+      "addenda/1/lines/6/x": {
+        "source": "I thought he'd sent them. I kept checking my dad’s face next to me.",
+        "es": "Creí que las había mandado. Tenía a mi padre al lado y no dejaba de mirarle la cara.",
+        "fr": "J’ai cru qu’il les avait envoyées. J’arrêtais pas de regarder la tête de mon père à table."
+      },
+      "addenda/2/q": {
+        "source": "He kept your messages from the sea house. He sent you one on Sunday night.",
+        "es": "Guardó tus mensajes de la casa de la playa. El domingo por la noche te mandó uno.",
+        "fr": "Il a gardé vos messages de la maison au bord de la mer. Il vous en a envoyé un dimanche soir."
+      },
+      "addenda/2/lines/0/x": {
+        "source": "He said he'd deleted them. The next morning. For a year and a half I thought they were gone.",
+        "es": "Me dijo que los había borrado. A la mañana siguiente. Durante un año y medio pensé que ya no existían.",
+        "fr": "Il m'a dit qu'il les avait effacés. Le lendemain matin. Pendant un an et demi je pensais qu'il les avait plus."
+      },
+      "addenda/2/lines/1/x": {
+        "source": "Then every time I tried to stop, he'd bring up July. On Sunday the picture came through. I could see my own name at the top.",
+        "es": "Y cada vez que intentaba dejarlo, me sacaba lo de julio. El domingo me llegó la captura. Ahí arriba estaba mi nombre.",
+        "fr": "Après, dès que j’essayais d’arrêter, il me ressortait juillet. Dimanche j’ai reçu la capture. Y avait mon nom tout en haut."
+      },
+      "addenda/2/lines/2/x": {
+        "source": "What did you think he’d do with them?",
+        "es": "¿Qué creías que iba a hacer con las capturas?",
+        "fr": "Qu’est-ce que vous pensiez qu’il allait en faire ?"
+      },
+      "addenda/2/lines/3/x": {
+        "source": "Send them to my dad. Post them somewhere. I didn't know what the fuck he was going to do.",
+        "es": "Mandárselas a mi padre. Subirlas a alguna parte. Yo qué sé qué mierda pensaba hacer.",
+        "fr": "Les envoyer à mon père. Les poster quelque part. J'avais aucune putain d'idée de ce qu'il allait faire."
+      },
+      "addenda/2/lines/4/x": {
+        "source": "He told me his dad would sort it out if it got out. Then he asked me if mine would do the same. No. He wouldn't.",
+        "es": "Me dijo que si salía a la luz, su padre lo arreglaría. Después me preguntó si el mío haría lo mismo. No. El mío no.",
+        "fr": "Il m'a dit que son père réglerait ça si ça sortait. Puis il m'a demandé si le mien ferait pareil. Non. Il le ferait pas."
+      },
+      "addenda/3/q": {
+        "source": "You asked Hoseok whether Jimin kept screenshots. You told Taehyung not to mention them to us.",
+        "es": "Le preguntaste a Hoseok si Jimin guardaba capturas. Le dijiste a Taehyung que no nos hablara de ellas.",
+        "fr": "Vous avez demandé à Hoseok si Jimin gardait des captures. Vous avez dit à Taehyung de ne pas nous en parler."
+      },
+      "addenda/3/lines/0/x": {
+        "source": "Because I'm nineteen. I sold drugs to kids. One of them ended up on the floor and wouldn't wake up properly. That's what he had on me.",
+        "es": "Porque tengo diecinueve años. Les vendí droga a menores. Una chica acabó en el suelo y apenas reaccionaba. Eso es lo que tenía contra mí.",
+        "fr": "Parce que j'ai dix-neuf ans. J'ai vendu de la drogue à des gamins. Y en a une qui s'est retrouvée par terre et qui arrivait pas à se réveiller correctement. C'est ça qu'il avait sur moi."
+      },
+      "addenda/3/lines/1/x": {
+        "source": "I've got a place at university. You know who my dad is. If people see that shit, I'm fucked. My dad will be dragged into it too.",
+        "es": "Ya tengo plaza en la universidad. Sabe quién es mi padre. Si la gente ve esa mierda, estoy jodido. Y a mi padre también lo van a meter en esto.",
+        "fr": "J'ai une place à la fac. Vous savez qui est mon père. Si les gens voient cette merde, je suis foutu. Mon père sera mêlé à ça aussi."
+      },
+      "addenda/3/lines/2/x": {
+        "source": "If he sent them to your father, what would you lose?",
+        "es": "Si le mandaba las capturas a tu padre, ¿qué podías perder?",
+        "fr": "Qu’est-ce que vous risquiez de perdre s’il envoyait les captures à votre père ?"
+      },
+      "addenda/3/lines/3/x": {
+        "source": "I wanted him to leave me alone. I didn't want him dead. Are you even going to put that bit in?",
+        "es": "Quería que me dejara en paz. No quería que se muriera. ¿Esa parte sí la va a anotar?",
+        "fr": "Je voulais qu'il me foute la paix. Je voulais pas qu'il meure. Vous allez écrire ça au moins ?"
+      },
+      "addenda/4/q": {
+        "source": "Min Corporation sent the photographer’s set and the valet log.",
+        "es": "Min Corporation nos envió las fotos del fotógrafo del evento y el registro del servicio de estacionamiento.",
+        "fr": "Min Corporation nous a transmis les clichés du photographe et le registre des voituriers."
+      },
+      "addenda/4/lines/0/x": {
+        "source": "So now you know where I was.",
+        "es": "Entonces ya sabe dónde estaba yo.",
+        "fr": "Donc maintenant vous savez où j’étais."
+      },
+      "addenda/4/lines/1/x": {
+        "source": "Do you know where he was?",
+        "es": "¿Sabe dónde estaba él?",
+        "fr": "Et lui, vous savez où il était ?"
+      }
+    }
+  }
+}

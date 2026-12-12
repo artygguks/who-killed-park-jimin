@@ -2,7 +2,7 @@
 (() => {
   "use strict";
   const NS=window.NS, P=NS.player, ui=NS.ui;
-  const text=(en,fr)=>NS.language()==="fr"?fr:en;
+  const text=(en,fr)=>NS.copy?NS.copy(en,fr):NS.language()==="fr"?fr:en;
   const esc=NS.esc;
   const label=(root,on)=>{const b=root.querySelector(".pp");b.innerHTML=on?NS.ic.pause:NS.ic.play;b.setAttribute("aria-label",NS.tr(on?"Pause":"Play"));};
   P.syncVolume=()=>{};
@@ -24,7 +24,7 @@
     const ranges=()=>review()[a.id]||(review()[a.id]=[]);
     function addCoverage(from,to){const next=[...ranges(),[from,to]].sort((a,b)=>a[0]-b[0]),merged=[];for(const r of next){const prev=merged[merged.length-1];if(prev&&r[0]<=prev[1]+.03)prev[1]=Math.max(prev[1],r[1]);else merged.push(r.slice());}review()[a.id]=merged;}
     function complete(){return ranges().length===1&&ranges()[0][0]<=.05&&ranges()[0][1]>=duration-.05;}
-    const spoken=l=>l.x==="The true one."?text(l.x,"La vraie."):NS.tr(l.x);
+    const spoken=l=>l.x==="The true one."?(NS.copy?NS.copy(l.x,"La vraie.","La de verdad."):text(l.x,"La vraie.")):(NS.catalog?NS.field(l,'x'):NS.tr(l.x));
     const pages=lines.map((l,i)=>window.NSCaptions.schedule(l.s,lines[i+1]?.s??duration,spoken(l)));
     const who=root.querySelector(".who"),sub=root.querySelector(".sx"),tx=root.querySelectorAll(".tx [data-i]");
     let lastCue=-2,lastPage=-2;
@@ -222,7 +222,7 @@
 (() => {
   "use strict";
   const NS=window.NS,ui=NS.ui,esc=NS.esc;
-  const tr=(en,fr)=>NS.language()==="fr"?fr:en;
+  const tr=(en,fr)=>NS.copy?NS.copy(en,fr):NS.language()==="fr"?fr:en;
   let previous="";
   function queue(s){return s.pace||(s.pace=[]);}
   NS.ivBusy=s=>!!s?.pace?.length;
@@ -231,11 +231,11 @@
     let at=Math.max(Date.now(),q[q.length-1]?.due||0);
     for(const l of lines||[]){
       const speaking=l.w!=="sys"&&l.w!=="ev"&&!l.flag;
-      const len=[...String(NS.tr(l.x||""))].length;
+      const len=[...String(l.localeKey&&NS.catalog?NS.catalog.read(l.localeKey,l.x):NS.tr(l.x||""))].length;
       const reaction=l.beat==="silence"?1.5:l.beat==="hesitate"?.95:l.beat==="interrupt"?.05:speaking?(l.w==="me"?.18:.45):.18;
       const duration=speaking?Math.max(l.w==="me"?1.2:1.6,Math.min(l.w==="me"?7:10,.6+len/(l.w==="me"?17:14))):.2;
       const start=at+reaction*1000,due=start+duration*1000;
-      q.push({line:{w:l.w,x:l.x,k:l.k,flag:l.flag},start,due});
+      q.push({line:{w:l.w,x:l.x,k:l.k,flag:l.flag,localeKey:l.localeKey,pointerSource:l.pointerSource},start,due});
       at=due;
     }
   };
@@ -250,7 +250,7 @@
   function info(s){
     const p=s?.pace?.[0],now=Date.now();
     if(!p||now<p.start||p.line.flag||["sys","ev"].includes(p.line.w))return null;
-    return {side:p.line.w==="me"?"me":"them",draft:String(NS.tr(p.line.x||"")),key:String(p.start)+":"+String(p.due),progress:Math.max(0,Math.min(1,(now-p.start)/(p.due-p.start)))};
+    return {side:p.line.w==="me"?"me":"them",draft:String(p.line.localeKey&&NS.catalog?NS.catalog.read(p.line.localeKey,p.line.x):NS.tr(p.line.x||"")),key:String(p.start)+":"+String(p.due),progress:Math.max(0,Math.min(1,(now-p.start)/(p.due-p.start)))};
   }
   NS.ivPacingMarkup=(s,iv)=>{
     const i=info(s),p=s?.pace?.[0];
@@ -481,7 +481,7 @@ document.head.append(style);
 (()=>{
   "use strict";
   const NS=window.NS,ui=NS&&NS.ui;if(!NS||!ui)return;
-  const text=(en,fr)=>NS.language()==="fr"?fr:en;
+  const text=(en,fr)=>NS.copy?NS.copy(en,fr):NS.language()==="fr"?fr:en;
   const conditions=req=>[].concat(req||[]).flatMap(r=>String(r).split("|"));
   const locked=id=>{const d=NS.rec("docs",id);return !!(d&&d.req&&!NS.okReal(d.req));};
   const recordingFor=id=>{

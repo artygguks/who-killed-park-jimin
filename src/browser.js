@@ -39,7 +39,7 @@
   function archiveTop() {return '<header class="arc-header">'+btn('arcHome','','Archive of Our Own','arc-wordmark')+'<span>beta</span></header><nav class="arc-nav">'+btn('page','w_ao3_author','Author profile')+btn('arcHome','','Works')+btn('arcTags','','Tags')+btn('arcMarks','','Bookmarks')+'</nav>';}
   function tags(w){return [w.fandom,...w.tags].map(t=>btn('arcTag',t,t,'arc-tag')).join(' ');}
   function words(w){return w.chapters.reduce((n,c)=>n+c[1].trim().split(/\s+/).length,0);}
-  const local=(en,fr)=>NS.language()==='fr'?fr:en;
+  const local=(en,fr)=>NS.copy?NS.copy(en,fr):NS.language()==='fr'?fr:en;
   function excerptCard(w){return '<article class="arc-card"><div class="arc-heading">'+btn('page',w.id,w.title,'arc-title')+'<div>artygguk</div></div><small>'+esc(w.rating)+' · '+local('English excerpt','Extrait en anglais')+'</small><div class="arc-tags">'+tags(w)+'</div><p>'+esc(w.summary)+'</p></article>';}
   function workCard(w){if(w.excerpt)return excerptCard(w);return '<article class="arc-card"><div class="arc-rating" aria-label="General audiences">G</div><div class="arc-heading">'+btn('page',w.id,NS.tr(w.title),'arc-title')+'<div>'+'<span class="arc-author">'+esc(NS.tr(w.author))+'</span>'+'</div></div><small>'+esc(NS.fullDate(w.t))+'</small><div class="arc-tags">'+tags(w)+'</div><p>'+esc(NS.tr(w.summary))+'</p><footer><span>'+words(w)+' <span>words</span></span><span>'+w.chapters.length+'/'+w.chapters.length+' <span>chapters</span></span><span>'+w.kudos+' <span>kudos</span></span></footer></article>';}
   function popularTags(all) {
