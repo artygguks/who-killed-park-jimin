@@ -10,22 +10,22 @@
    All three variables are optional and default to the values above. */
 'use strict';
 const assert=require('node:assert/strict');
-const {chromium}=require(process.env.PLAYWRIGHT||'/opt/node22/lib/node_modules/playwright');
+const {chromium}=require(process.env.PLAYWRIGHT||'playwright');
 const URL_=process.env.BASE_URL||'http://localhost:8765/';
 (async()=>{
-  const browser=await chromium.launch({executablePath:process.env.CHROME||'/usr/bin/google-chrome',args:['--no-sandbox']});
+  const browser=await chromium.launch(process.env.CHROME?{executablePath:process.env.CHROME,args:['--no-sandbox']}:{});
   try{
     const p=await browser.newPage({viewport:{width:430,height:900}});
     const errors=[];p.on('pageerror',e=>errors.push(e.message));
     await p.goto(URL_);await p.waitForTimeout(2500);
-    await p.locator('button',{hasText:/^English/}).first().click();await p.waitForTimeout(800);
+    await p.locator('[data-lang=en]').click();await p.waitForTimeout(800);
     await p.getByText('I understand · begin').click();await p.waitForTimeout(1500);
     // Practice step: save the practice message (right-click opens the same menu as a long press).
     await p.getByText('I left your ticket').click({button:'right'});await p.waitForTimeout(500);
     await p.getByText('Save to Evidence').first().click();await p.waitForTimeout(800);
-    await p.getByText('Continue',{exact:true}).click();await p.waitForTimeout(600);
+    for(let i=0;i<6&&!await p.getByText('Start investigation',{exact:true}).isVisible();i++){await p.getByText('Continue',{exact:true}).click();await p.waitForTimeout(600);}
     await p.getByText('Start investigation').click();await p.waitForTimeout(9000);
-    await p.getByText('Pick up the phone').click();await p.waitForTimeout(2500);
+    await p.locator('.brief .go.on').click();await p.waitForTimeout(2500);
     // Swipe up to unlock.
     await p.mouse.move(215,880);await p.mouse.down();await p.mouse.move(215,600,{steps:8});await p.mouse.move(215,200,{steps:8});await p.mouse.up();await p.waitForTimeout(1500);
     await p.locator('button[data-a=openApp]',{hasText:'Safari'}).click();await p.waitForTimeout(1200);

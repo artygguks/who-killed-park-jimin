@@ -7623,3 +7623,19 @@ Object.assign(window.NS_LOCALES.fr, {
   "hanseong academy student": "académie hanseong élève",
   "grey cashmere scarf women": "écharpe cachemire grise femme"
 });
+
+/* Release audit (Claude, 12 Dec): stuck guidance and hint-sheet French. */
+Object.assign(window.NS_LOCALES.fr, {
+  "Sehyun's Notes, “things i like about seoul”: “7016 when i get a seat”.": "Notes de Sehyun, « ce que j’aime à séoul » : « le 7016 quand j’ai une place assise ».",
+  "things i like about seoul": "ce que j’aime à séoul",
+  "This is a fictional adaptation of No Signs of Foul Play (Or, Why Park Jimin Had to Die). The case, characters, accounts and posts belong to this story. The photographs are credited in Settings.": "Cette fiction adapte No Signs of Foul Play (Or, Why Park Jimin Had to Die). L’enquête, les personnages, les comptes et les publications font partie du récit. Les crédits des photos figurent dans Réglages.",
+  "Stuck?": "Bloqué ?",
+  "Stuck? Get a nudge": "Bloqué ? Demande un coup de pouce",
+  "Ask for a pointer": "Demander un indice",
+  "Show a bigger nudge": "Un indice plus précis",
+  "That’s the whole answer.": "Tu as l’indice complet.",
+  "Nothing is blocking you right now. Read what’s new on his phone, then go back over the older phones with what you know now.": "Rien ne te bloque pour l’instant. Lis ce qui est nouveau sur son téléphone, puis repasse sur les anciens téléphones avec ce que tu sais maintenant.",
+  "One recording still needs review. Play it to the end, or open the transcript and read every line.": "Il reste un enregistrement à examiner. Lance-le jusqu’au bout, ou ouvre la transcription et lis chaque ligne.",
+  "Something already on file still needs a proper look. Open it and read it carefully.": "Un élément déjà au dossier mérite encore un vrai examen. Ouvre-le et lis-le attentivement.",
+  "A phone in the case still needs to be opened and looked through.": "Un téléphone du dossier doit encore être ouvert et parcouru."
+});

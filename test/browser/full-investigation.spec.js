@@ -5,7 +5,7 @@ const assert = require('node:assert/strict');
 const { chromium, webkit } = require(process.env.PLAYWRIGHT || 'playwright');
 const engine = process.env.BROWSER === 'webkit' ? webkit : chromium;
 
-async function investigate({ language, ending, explore }) {
+async function investigate({ language, ending, explore, stop }) {
   const N = window.NS, ui = N.ui;
   const wait = ms => new Promise(resolve => setTimeout(resolve, ms));
   const until = async (test, desc, limit = 5000) => {
@@ -204,6 +204,9 @@ async function investigate({ language, ending, explore }) {
   // A full-screen photo must cover the gallery chrome in both languages and viewports.
   ui.openApp('photos',{reset:true,v:'root',tab:'library'});
   await wait(450);
+  // A live notification may slide over the viewer chrome, as on iOS. A player waits for it to go.
+  const quiet=async()=>{let calm=0,busy=0;while(calm<8){await wait(100);const b=document.querySelector('.banner.on');calm=document.querySelector('.banner')?0:calm+1;
+    if(b&&++busy%20===0){b.dispatchEvent(new PointerEvent('pointerdown',{clientY:90,bubbles:true}));b.dispatchEvent(new PointerEvent('pointerup',{clientY:30,bubbles:true}));}}};
   const library=button('#os .appwin.on .stack > .view');
   const gridPhoto=library?.querySelector('[data-a="photo"]');
   if(!gridPhoto)throw Error('Gallery regression: missing photo');
@@ -215,6 +218,7 @@ async function investigate({ language, ending, explore }) {
   await until(()=>button('#os .appwin.on .stack > .pview'),'Gallery regression: viewer missing');
   const viewer=button('#os .appwin.on .stack > .pview');
   if(getComputedStyle(library).visibility!=='hidden')throw Error('Gallery header still visible');
+  await quiet();
   for(const name of ['close','info','save']){
     const b=viewer.querySelector('[data-pv="'+name+'"]'),r=b.getBoundingClientRect();
     if(!b.contains(document.elementFromPoint(r.x+r.width/2,r.y+r.height/2)))throw Error('Gallery chrome blocks viewer '+name);
@@ -229,6 +233,9 @@ async function investigate({ language, ending, explore }) {
   await witness('iv_mingyu');
   if(explore){await witness('iv_jungkook');await witness('iv_kang');await lead('r_photo_date');}
   await lead('r_contra');if(explore)await lead('r_duty_copy');
+  // Stall regression (audit, 12 Dec): stop at 70% with Taehyung's statement reviewed but Sehyun's voicemail unplayed.
+  if(stop==='after_contra'){await phone('seokjin');await recording('a_tae_conf');await collect('docs:d_tae_conf',false);await phone(work);await settle();
+    return {stopped:true,pointer:N.stuckPointer(),open:N.requestsVisible().map(r=>r.id)};}
   await lead('r_family');await lead('r_night');await reconstruct();
   for(const id of ['d_nj_official','d_nj_conf']){
     await phone(work);ui.openApp('mail',{reset:true,v:'root'});
@@ -243,7 +250,7 @@ async function investigate({ language, ending, explore }) {
   return {ending,language,leads:Object.keys(N.S.reqDone).length,statements:Object.keys(N.S.ivFiledAt).length,
     saved:N.S.savedOrder.length,transcripts:watched.size};
 }
-async function route(browser,opt) {
+async function route(browser,opt,after) {
   const page=await browser.newPage({viewport:opt.explore?{width:1280,height:900}:{width:375,height:667}});
   const errors=[];page.on('pageerror',e=>errors.push(String(e)));
   page.on('console',m=>{if(m.text().startsWith('QA '))console.log(opt.language,m.text());});
@@ -256,10 +263,13 @@ async function route(browser,opt) {
     await page.locator('.ctx button').first().click();
     await page.locator('[data-guide=next]').click();await page.locator('[data-guide=done]').click();
     await page.locator('.brief .go.on').click();
-    const result=await page.evaluate(investigate,opt);assert.deepEqual(errors,[]);console.log('PASS fresh public investigation',result);
+    const result=await page.evaluate(investigate,opt);assert.deepEqual(errors,[]);
+    if(after)return await after(page,result);
+    console.log('PASS fresh public investigation',result);
   } finally {await page.close();}
 }
-(async()=>{
+module.exports={route,engine};
+if(require.main===module)(async()=>{
   const browser=await engine.launch(engine===chromium&&process.env.CHROME?{executablePath:process.env.CHROME}:{});
   try{const outcomes=await Promise.allSettled([route(browser,{language:'en',ending:'canon',explore:false}),route(browser,{language:'fr',ending:'alt',explore:true})]);
     for(const r of outcomes)if(r.status==='rejected')throw r.reason;
