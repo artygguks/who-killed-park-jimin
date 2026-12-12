@@ -9,7 +9,7 @@ const ctx = {console,document,Date,Intl,JSON,Math,setTimeout:()=>0,clearTimeout:
   MutationObserver:class {observe() {}},atob:s=>Buffer.from(s,'base64').toString('binary')};
 ctx.window = ctx;
 vm.createContext(ctx);
-for (const file of ['util','core','locale-data','edition-fr','reader']) {
+for (const file of ['util','core','locale-data','edition-fr','editorial-fr-convs','editorial-fr-social','editorial-fr','reader']) {
   vm.runInContext(fs.readFileSync(path.join(root,'src',file+'.js'),'utf8'),ctx,{filename:file+'.js'});
 }
 const NS = ctx.NS, story = JSON.parse(fs.readFileSync(path.join(root,'test/story.plain.json')));
@@ -186,4 +186,28 @@ console.log('Reader checks passed in English and French, including both endings 
   remembered=null;begin(true,undefined);assert.equal(calls,0);choose('en');
   NS.S=previous;NS.lsGet=oldGet;NS.lsSet=oldSet;
   console.log('Language onboarding: first launch, remembered preference, restart and existing saves passed.');
+}
+
+// The conservative editorial pass must load in the shared runtime without overriding author edits.
+NS.setLanguage('fr');
+{
+ const conv=ctx.NS_EDITORIAL_FR_CONVS,social=ctx.NS_EDITORIAL_FR_SOCIAL;
+ assert.ok(Object.keys(conv).length>=400);
+ assert.ok(Object.keys(social).length>=200);
+ const sourceTexts=new Set();
+ for(const c of Object.values(story.convs))for(const m of c.msgs||[])if(m.x)sourceTexts.add(m.x.trim());
+ for(const p of Object.values(story.posts)){for(const k of ['x','place','hl'])if(p[k])sourceTexts.add(p[k].trim());for(const c of p.cmts||[])if(c.x)sourceTexts.add(c.x.trim());}
+ for(const p of Object.values(story.profiles))for(const k of ['bio','loc'])if(p[k])sourceTexts.add(p[k].trim());
+ for(const [source,fr] of Object.entries({...conv,...social})){
+   // Writer edits may replace a source sentence later; unused editorial entries are inert.
+   if(!sourceTexts.has(source))continue;
+   if(Object.hasOwn(conv,source)&&Object.hasOwn(social,source)&&conv[source]!==social[source])continue;
+   assert.equal(NS.tr(source),story.meta.main.frenchEdits?.[source]??fr,source);
+ }
+ const html=fs.readFileSync(path.join(root,'index.html'),'utf8');
+ assert.ok(html.includes('window.NS_EDITORIAL_FR_CONVS ='));
+ assert.ok(html.includes('window.NS_EDITORIAL_FR_SOCIAL ='));
+ NS.setLanguage('en');
+ for(const source of Object.keys(conv))assert.equal(NS.tr(source),source);
+ NS.setLanguage('fr');
 }
