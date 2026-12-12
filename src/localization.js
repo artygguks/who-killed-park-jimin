@@ -1,0 +1,68 @@
+/* Presentation only. Never translate a record, evidence key, password or saved log in place. */
+'use strict';
+(function(NS){
+  const pack=window.NS_LANGUAGE_PACK;
+  if(!pack)return;
+  const labels={en:'English',fr:'Français',es:'Español'};
+  const index={fr:1,es:2};
+  let references=new WeakMap(), fields=new Map(), dictionaries={};
+  function locate(key,story=NS.ST){
+    const [table,id,...path]=key.split('/'),field=path.pop();
+    const record=story?.[table]?.[id];
+    let row=record;
+    for(const part of path){
+      row=part.startsWith('@')?row?.find?.(r=>r?.id===part.slice(1)):row?.[part];
+    }
+    return {table,id,field,row,record,path,source:row?.[field]};
+  }
+  function refresh(){
+    references=new WeakMap();fields=new Map();
+    dictionaries={fr:Object.create(null),es:Object.create(null)};
+    const seen={fr:new Map(),es:new Map()};
+    for(const key of new Set([...Object.keys(pack.entries),...Object.keys(NS.M?.localizedEdits||{})])){
+      const {field,row,source}=locate(key);
+      if(typeof source!=='string'||!source.trim())continue;
+      const bundled=pack.entries[key], edits=NS.M?.localizedEdits?.[key];
+      const result={key,en:source,stale:[]};
+      for(const lang of ['fr','es']){
+        const edit=edits?.[lang];
+        const legacy=lang==='fr'?(row.fr?.[field]??NS.M.frenchEdits?.[source]):undefined;
+        const stale=edit?edit.source!==source:legacy==null&&bundled?.[0]!==source;
+        if(stale)result.stale.push(lang);
+        const text=edit?.value??legacy??bundled?.[index[lang]];
+        result[lang]=text??'';
+        // A changed source stays visible until its translation is reviewed.
+        // Old wording remains in the editor and cannot leak to a different record.
+        if(!text||stale)continue;
+        const map=seen[lang],k=source.trim();
+        map.set(k,map.has(k)&&map.get(k)!==text?null:text);
+      }
+      fields.set(key,result);
+      if(!references.has(row))references.set(row,new Map());
+      references.get(row).set(String(field),result);
+    }
+    for(const lang of ['fr','es']){
+      for(const [k,v] of seen[lang])if(v!==null)dictionaries[lang][k]=v;
+    }
+  }
+  function value(entry,lang){
+    return entry&&!entry.stale.includes(lang)&&entry[lang]||entry?.en;
+  }
+  function field(row,key){
+    const entry=references.get(row)?.get(String(key));
+    if(entry)return value(entry,NS.language());
+    return NS.language()==='fr'&&row?.fr?.[key]!=null?row.fr[key]:NS.tr(row?.[key]);
+  }
+  NS.catalog={
+    labels,locate,field,refresh,
+    entries:()=>fields,
+    key:(row,key)=>references.get(row)?.get(key)?.key,
+    read:(key,source,lang=NS.language())=>{
+      const entry=fields.get(key);
+      return entry&&entry.en===source?value(entry,lang):NS.tr(source);
+    },
+    dictionary:lang=>Object.assign(Object.create(null),pack.ui[lang],dictionaries[lang]),
+    canonical:(q,lang,normalize)=>pack.aliases[lang]?.[normalize(q)]
+  };
+  NS.on('story',refresh);
+})(window.NS);

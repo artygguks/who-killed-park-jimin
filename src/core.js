@@ -662,7 +662,7 @@
   /* ---------- open/view hooks from apps ---------- */
   NS.viewed = function (table, id) { NS.flag('view:' + id); };
   NS.searched = function (q) {
-    var n = NS.norm(q); if (!n) return;
+    var n = NS.norm(NS.catalog?NS.canonicalQuery(q):q); if (!n) return;
     var kws = {};
     NS.list('web').forEach(function (w) { (w.kw || []).forEach(function (k) { kws[NS.norm(k)] = 1; }); });
     (NS.M.searchKeywords || []).forEach(function (k) { kws[NS.norm(k)] = 1; });

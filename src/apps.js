@@ -53,7 +53,7 @@
   var P = NS.player = { cur: null };
   function spokenLine(line) {
     // The interview asks for a version; the final text asks for a report.
-    if (line === 'The true one.') return {fr:'La vraie.'}[NS.language()] || line;
+    if (line === 'The true one.') return {fr:'La vraie.',es:'La de verdad.'}[NS.language()] || line;
     return NS.tr(line);
   }
   function waveBars(id, count) {
@@ -354,7 +354,7 @@
   }
   NS.msgsFor = msgsFor;
   function lastMsg(c, devId) { var ms = msgsFor(c, devId); return ms[ms.length - 1]; }
-  function msgPreview(m) { if (!m) return ''; if (m.x) return m.f === 'sys' ? m.x : NS.textBubbles(m.x).slice(-1)[0]; if (m.img) return 'Photo'; if (m.post) return 'Shared a post'; if (m.aud) return 'Audio Message'; if (m.doc) return 'Attachment'; if (m.link) return 'Link'; return ''; }
+  function msgPreview(m) { if (!m) return ''; if (m.x) return m.f === 'sys' ? m.x : NS.textBubbles(m.x,m).slice(-1)[0]; if (m.img) return 'Photo'; if (m.post) return 'Shared a post'; if (m.aud) return 'Audio Message'; if (m.doc) return 'Attachment'; if (m.link) return 'Link'; return ''; }
   function liveUnread(c, devId) { return c.live && devId === NS.mainDev() && NS.S ? (NS.S.unread[c.live] || 0) : 0; }
   function isUnread(c, devId) { return (!!(c.unread && c.unread[devId]) && !NS.D(devId).seen[c.id]) || liveUnread(c, devId) > 0; }
   A.messages = {
@@ -431,7 +431,7 @@
     if (!m.x || m.f === 'sys') return [m];
     var out = [];
     if (m.img || m.post) { var media = Object.assign({}, m); delete media.x; out.push(media); }
-    NS.textBubbles(m.x).forEach(function (x, i) {
+    NS.textBubbles(m.x,m).forEach(function (x, i) {
       var n = out.length;
       var part = Object.assign({}, m, { x: x, id: n ? m.id + '__' + n : m.id, sourceId: m.id });
       delete part.img; delete part.post;
@@ -1209,12 +1209,12 @@
       '<div class="ph2"><button class="ph2-av" data-a="prof" data-id="' + by + '" aria-label="' + esc(profName(p.by)) + '">' + profAv(p.by, 32) + '</button><div><button class="ph2-name" data-a="prof" data-id="' + by + '">' + esc(profName(p.by)) + badge(pr) + '</button>' + (p.place ? '<span>' + esc(p.place) + '</span>' : '') + '</div><button class="igp-more" data-a="ro" aria-label="More">' + SI.dots + '</button></div>' +
       igMedia(p) +
       '<div class="pact"><span class="ia">' + SI.heart + cnt(p.likes) + '</span><button class="ia" data-a="glOpen" data-id="' + esc(p.id) + '" aria-label="Comments">' + SI.comment + cnt(cmts.length) + '</button><span class="ia">' + SI.repost + '</span><span class="ia">' + SI.send + '</span><span class="sp"></span><span class="ia' + (saved ? ' saved' : '') + '">' + (saved ? SI.bookmarkOn : SI.bookmark) + '</span></div>' +
-      (p.x ? '<div class="cap"><button class="cap-name" data-a="prof" data-id="' + by + '">' + esc(profName(p.by)) + '</button> ' + richText(p.x, 'glimpse') + '</div>' : '') +
+      (p.x ? '<div class="cap"><button class="cap-name" data-a="prof" data-id="' + by + '">' + esc(profName(p.by)) + '</button> ' + richText(NS.catalog?NS.field(p,'x'):p.x, 'glimpse') + '</div>' : '') +
       (cmts.length && !full ? '<button class="when" data-a="glOpen" data-id="' + esc(p.id) + '">' + (cmts.length === 1 ? 'View 1 comment' : 'View all ' + cmts.length + ' comments') + '</button>' : '') +
       '<div class="ptime"><time datetime="' + esc(p.t) + '">' + vb(igWhen(p.t, now) + (full ? ' · ' + clock(p.t) : '')) + '</time></div>' +
       (p.deleted ? '<div class="rec">RECOVERED · DELETED BY ACCOUNT</div>' : p.archived ? '<div class="rec" style="color:var(--label2)">ARCHIVED · ONLY VISIBLE TO OWNER</div>' : '') +
       (full ? '<section class="igc"><div class="igc-grab"></div><h3>Comments</h3>' + (cmts.length ? cmts.map(function (cm) {
-        return '<div class="igcm"><button aria-label="' + esc(profName(cm.by)) + '" data-a="prof" data-id="' + esc(cm.by) + '">' + profAv(cm.by, 32) + '</button><div class="cmt-b"><div class="cmt-h"><button class="cmt-name" data-a="prof" data-id="' + esc(cm.by) + '">' + esc(profName(cm.by)) + '</button><span class="cmt-t">' + (cm.t ? vb(agoShort(cm.t, now)) : '') + '</span></div><div class="cmt-x">' + richText(cm.x, 'glimpse') + '</div><div class="cmt-f"><span>Reply</span>' + (cm.likes ? '<span>' + cm.likes + ' likes</span>' : '') + '</div></div><span class="cmt-l">' + sz(SI.heart, 14) + '</span></div>';
+        return '<div class="igcm"><button aria-label="' + esc(profName(cm.by)) + '" data-a="prof" data-id="' + esc(cm.by) + '">' + profAv(cm.by, 32) + '</button><div class="cmt-b"><div class="cmt-h"><button class="cmt-name" data-a="prof" data-id="' + esc(cm.by) + '">' + esc(profName(cm.by)) + '</button><span class="cmt-t">' + (cm.t ? vb(agoShort(cm.t, now)) : '') + '</span></div><div class="cmt-x">' + richText(NS.catalog?NS.field(cm,'x'):cm.x, 'glimpse') + '</div><div class="cmt-f"><span>Reply</span>' + (cm.likes ? '<span>' + cm.likes + ' likes</span>' : '') + '</div></div><span class="cmt-l">' + sz(SI.heart, 14) + '</span></div>';
       }).join('') : '<div class="igc-none"><b>No comments yet</b><span>Start the conversation.</span></div>') + '</section>' : '') +
       '</article>';
   }
@@ -1320,7 +1320,7 @@
     var mutual = me && !own ? NS.list('profiles', function (x) { return x.app === 'glimpse' && x.id !== me.id && x.id !== pid && (me.following || []).indexOf(x.id) >= 0 && (x.following || []).indexOf(pid) >= 0; }) : [];
     function tiles(list) { return list.length ? '<div class="pgrid ig-grid">' + list.map(function (x) { return '<button data-a="glOpen" data-id="' + esc(x.id) + '" style="background-image:url(\'' + h.photoUrl(x.imgs[0]) + '\')"' + h.lp('posts:' + x.id) + ' aria-label="' + esc(NS.excerpt(x.x || 'Post', 60)) + '">' + ((x.imgs || []).length > 1 ? '<span class="multi-ic">❐</span>' : '') + (NS.isSaved('posts:' + x.id) ? '<span class="sv">' + sz(SI.bookmarkOn, 14) + '</span>' : '') + '</button>'; }).join('') + '</div>' : ''; }
     var body = '<div class="gl-head"><button class="gl-av' + (hasStory ? ' ring' : '') + '" data-a="' + (hasStory ? 'story' : 'noop') + '" data-id="' + esc(pid) + '">' + profAv(pid, 86) + '</button><div class="gl-right"><b class="gl-name">' + esc(p.name || p.handle) + '</b><div class="gl-stats"><div><b>' + posts.length + '</b><span>' + L2('posts', 'publications') + '</span></div><div><b>' + nfmt(p.followers) + '</b><span>' + L2('followers', 'followers') + '</span></div><div><b>' + nfmt(p.followingCount || (p.following || []).length) + '</b><span>' + L2('following', 'suivi(e)s') + '</span></div></div></div></div>' +
-      (p.bio ? '<div class="gl-bio">' + richText(p.bio, 'glimpse') + '</div>' : '') +
+      (p.bio ? '<div class="gl-bio">' + richText(NS.catalog?NS.field(p,'bio'):p.bio, 'glimpse') + '</div>' : '') +
       (mutual.length ? '<div class="gl-mutual"><span class="mav2">' + mutual.slice(0, 2).map(function (x) { return profAv(x.id, 20); }).join('') + '</span><span data-verbatim>' + (fr() ? 'Suivi par ' : 'Followed by ') + '<b>' + esc(mutual.slice(0, 2).map(function (x) { return x.handle; }).join(', ')) + '</b>' + (mutual.length > 2 ? (fr() ? ' et ' + (mutual.length - 2) + ' autres personnes' : ' and ' + (mutual.length - 2) + ' others') : '') + '</span></div>' : '') +
       (own ? '<div class="gl-btns"><button class="gl-b" data-a="ro" data-block="profile">Edit profile</button><button class="gl-b" data-a="ro" data-block="share">Share profile</button><button class="gl-b sq" data-a="ro" aria-label="Suggested people">' + SI.personAdd + '</button></div>'
         : me ? '<div class="gl-btns"><span class="gl-b' + (follows ? '' : ' blue') + '">' + (follows ? L2('Following', 'Suivi(e)') : L2('Follow', 'Suivre')) + (follows ? ' ' + SI.down : '') + '</span><button class="gl-b" data-a="dmWith" data-id="' + esc(pid) + '">Message</button><button class="gl-b sq" data-a="ro" aria-label="Suggested people">' + SI.personAdd + '</button></div>' : '') +
@@ -1446,7 +1446,7 @@
     var name = '<button class="tw-name" data-a="chProf" data-id="' + esc(p.by) + '"><b>' + esc(pr.name || '') + '</b>' + badge(pr) + lockMark(pr) + '</button>';
     var handle = '<span class="tw-h" data-verbatim>@' + esc(profName(p.by)) + '</span>';
     var reply = parent ? '<span class="tw-re">Replying to <span class="mention" data-a="chProf" data-id="' + esc(parent.by) + '">@' + esc(profName(parent.by)) + '</span></span>' : '';
-    var text = p.x ? '<span class="tx2" style="display:block">' + richText(p.x, 'chirp') + '</span>' : '';
+    var text = p.x ? '<span class="tx2" style="display:block">' + richText(NS.catalog?NS.field(p,'x'):p.x, 'chirp') + '</span>' : '';
     var media = (p.imgs || []).length ? '<img loading="lazy" src="' + h.photoUrl(p.imgs[0]) + '" alt="' + esc((NS.rec('photos', p.imgs[0]) || {}).alt || '') + '" data-a="openPhoto" data-id="' + esc(p.imgs[0]) + '">' : '';
     var quote = q ? (q.gone ? '<span class="quote gone">This post is unavailable.</span>' : '<span class="quote" data-a="chOpen" data-id="' + esc(q.id) + '"><span class="qh">' + profAv(q.by, 20) + '<b>' + esc((NS.rec('profiles', q.by) || {}).name || '') + '</b>' + badge(NS.rec('profiles', q.by)) + ' <span data-verbatim>@' + esc(profName(q.by)) + ' · ' + esc(xWhen(q.t, now)) + '</span></span><span class="qx">' + esc(NS.excerpt(q.x, 180)) + '</span>' + ((q.imgs || []).length ? '<img loading="lazy" src="' + h.photoUrl(q.imgs[0]) + '" alt="">' : '') + '</span>') : '';
     var acts = '<span class="ta"><span>' + sz(SI.comment, 18) + cnt(nReplies) + '</span><span>' + sz(SI.repost, 18) + cnt(p.reposts) + '</span><span>' + sz(SI.heart, 18) + cnt(p.likes) + '</span>' + (opts.isComment ? '' : '<span>' + SI.views + cnt(xViews(p)) + '</span>') + '<span class="ta-r"><span' + (saved ? ' class="saved"' : '') + '>' + sz(saved ? SI.bookmarkOn : SI.bookmark, 18) + '</span><span>' + SI.share + '</span></span></span>';
@@ -1518,7 +1518,7 @@
     var nav = '<div class="nav always socnav xpnav">' + (isTab ? '<span></span>' : '<button class="xp-btn" data-a="back" aria-label="Back">' + SI.left + '</button>') + '<div class="nt2"></div><div class="nbs"><span class="xp-btn">' + sz(SI.search, 20) + '</span><span class="xp-btn">' + SI.dots + '</span></div></div>';
     return view(nav + '<div class="scroll notop chirp"><div class="x-banner"' + (banner ? ' style="background-image:url(\'' + esc(banner) + '\')"' : '') + '></div>' +
       '<div class="x-pf"><div class="x-pf-top">' + profAv(pid, 80) + btn + '</div><h2>' + esc(pr.name) + badge(pr) + lockMark(pr) + '</h2><div class="hn"><span data-verbatim>@' + esc(pr.handle) + '</span>' + (followsYou ? ' <span class="fy">Follows you</span>' : '') + '</div>' +
-      (pr.bio ? '<p>' + richText(pr.bio, 'chirp') + '</p>' : '') + '<div class="x-meta">' + meta + '</div>' +
+      (pr.bio ? '<p>' + richText(NS.catalog?NS.field(pr,'bio'):pr.bio, 'chirp') + '</p>' : '') + '<div class="x-meta">' + meta + '</div>' +
       '<div class="fl"><span><b>' + nfmt(pr.followingCount || (pr.following || []).length) + '</b> ' + L2('Following', 'abonnements') + '</span><span><b>' + nfmt(pr.followers) + '</b> ' + L2('Followers', 'abonnés') + '</span></div>' + mutualLine + '</div>' +
       '<div class="x-ptabs">' + [['posts', 'Posts'], ['replies', 'Replies'], ['media', 'Media']].map(function (t) { return '<button class="' + (ptab === t[0] ? 'on' : '') + '" data-a="ptab" data-t="' + t[0] + '"><span>' + t[1] + '</span></button>'; }).join('') + '</div>' +
       content + '</div>' + (isTab || own ? xFab() : '') + chTabs(isTab ? 'me' : tab, devId), { cls: 'xv' });

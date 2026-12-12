@@ -52,7 +52,7 @@
     var scr = $('#os');
     var old = scr.querySelector('.endcard'); if (old) old.remove();
     var el = document.createElement('div'); el.className = 'endcard';
-    el.innerHTML = '<h1>' + esc(E.title || 'CASE CLOSED.') + '</h1><h2>' + esc(E.sub || '') + '</h2>' + (E.body || '').split('\n').filter(Boolean).map(function (p) { return '<p>' + esc(p) + '</p>'; }).join('') + '<button data-e="stay">Return to the devices</button>';
+    el.innerHTML = '<h1>' + esc(E.title || 'CASE CLOSED.') + '</h1><h2>' + esc(E.sub || '') + '</h2>' + (NS.field(E,'body') || '').split('\n').filter(Boolean).map(function (p) { return '<p>' + esc(p) + '</p>'; }).join('') + '<button data-e="stay">Return to the devices</button>';
     scr.appendChild(el);
     requestAnimationFrame(function () { requestAnimationFrame(function () { el.classList.add('on'); }); });
     el.querySelector('[data-e=stay]').addEventListener('click', function () { el.classList.remove('on'); setTimeout(function () { el.remove(); }, 1200); NS.flag('endSeen'); });
