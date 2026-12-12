@@ -190,5 +190,19 @@
       "Jimin’s chat with “Y.” keeps going after Saturday. His Hidden album has something from July 2024. Hoseok and Taehyung each heard from Yoongi that week.",
       "Save the July screenshot (Hidden album) or Jimin’s note “Y / 20th”, and one of Yoongi’s messages on the 10th (“i'm done…”). Attach them to the lead."
     ]
+  },
+  "h_jae_night": {
+    "id": "h_jae_night",
+    "order": 31,
+    "req": [
+      "in:jaehyun",
+      "saved:m:c_lx_squad:lx_sq_wait|seen:m:c_lx_squad:lx_sq_wait|saved:m:c_lx_squad:lx_sq_afk|seen:m:c_lx_squad:lx_sq_afk|saved:m:c_lx_squad:lx_sq_where|seen:m:c_lx_squad:lx_sq_where|saved:m:c_lx_squad:lx_sq_back|seen:m:c_lx_squad:lx_sq_back|saved:m:c_lx_squad:lx_sq_door|seen:m:c_lx_squad:lx_sq_door|saved:m:c_jaehyun_mingyu:lx_al1|seen:m:c_jaehyun_mingyu:lx_al1|saved:m:c_jaehyun_mingyu:lx_al2|seen:m:c_jaehyun_mingyu:lx_al2|saved:m:c_jaehyun_mingyu:lx_al4|seen:m:c_jaehyun_mingyu:lx_al4|saved:m:c_jaehyun_mingyu:lx_al6|seen:m:c_jaehyun_mingyu:lx_al6|saved:m:c_jaehyun_mingyu:lx_al7|seen:m:c_jaehyun_mingyu:lx_al7"
+    ],
+    "until": "req:r_jae_night",
+    "steps": [
+      "Optional. Jaehyun said he was gaming in his room until two. Ask the people he was gaming with.",
+      "Jaehyun's and Mingyu's phones share a gaming group chat. Read Tuesday from nine o'clock. Then read what Jaehyun asked Mingyu after midnight.",
+      "Save one message showing he left the game (“wait 2 min”, “he's afk”, “back. was getting food”) and his message to Mingyu at 00:41. Attach both to the lead."
+    ]
   }
 }

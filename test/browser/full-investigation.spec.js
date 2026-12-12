@@ -189,6 +189,17 @@ async function investigate({ language, ending, explore, stop }) {
     await action('ivDoc');await until(()=>!!button('.paper[data-lp="docs:'+iv.doc+'"]'),'filed statement unavailable '+id);
     console.log('QA witness '+id);if(stop==='after:'+id)halted=true;
   }
+  async function addendum(id,aid) {
+    if(halted||N.S.iv[id]?.addenda?.[aid])return;
+    const iv=N.rec('interviews',id),a=iv.addenda.find(x=>x.id===aid);
+    await eligible(a);for(const g of a.sources)await first(g);
+    await phone(work);ui.openEvidence({v:'interview',id});
+    const sel='.iv-actions [data-a="ivAddendum"][data-i="'+aid+'"]';
+    await until(()=>button(sel),'supplement unavailable '+id+':'+aid);input(sel);await wait(60);
+    if(N.ivBusy(N.S.iv[id]))input('.iv-actions [data-a="ivReadNow"]');
+    if(!N.S.iv[id].addenda[aid])throw Error('Supplement not recorded '+aid);
+    console.log('QA supplement '+id+':'+aid);
+  }
   async function reconstruct() {
     if(halted||N.has('deduced'))return;
     const d=N.rec('deduction','main');await eligible(d);const exhibits={};
@@ -239,7 +250,9 @@ async function investigate({ language, ending, explore, stop }) {
   for(const id of ['iv_hoseok','iv_jaehyun','iv_yoongi','iv_taehyung'])await witness(id);
   await lead('r_alibi');await lead('r_sehyun');await lead('r_inst');await lead('r_social');
   await witness('iv_mingyu');
-  if(explore){await witness('iv_jungkook');await witness('iv_kang');await lead('r_photo_date');}
+  if(explore){await witness('iv_jungkook');await witness('iv_kang');await lead('r_photo_date');
+    // Lore pass 1: the false lead on Jaehyun, from his lie to the counselling office.
+    await addendum('iv_jaehyun','lx_calls');await lead('r_jae_night');await addendum('iv_jaehyun','lx_counsel');}
   await lead('r_contra');if(explore)await lead('r_duty_copy');
   // Stall regression (audit, 12 Dec): stop at 70% with Taehyung's statement reviewed but Sehyun's voicemail unplayed.
   if(stop==='after_contra'){await phone('seokjin');await recording('a_tae_conf');await collect('docs:d_tae_conf',false);await phone(work);await settle();

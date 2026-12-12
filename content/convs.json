@@ -780,6 +780,36 @@
     },
     "msgs": [
       {
+        "id": "lx_ap1",
+        "t": "2025-02-16T02:31",
+        "f": "jimin",
+        "x": "Father, something happened at school tonight. A student fell. I wasn't involved.",
+        "del": [
+          "jimin"
+        ],
+        "delReq": "fullext"
+      },
+      {
+        "id": "lx_ap2",
+        "t": "2025-02-16T02:40",
+        "f": "mayor",
+        "x": "Then there is nothing to discuss.",
+        "del": [
+          "jimin"
+        ],
+        "delReq": "fullext"
+      },
+      {
+        "id": "lx_ap3",
+        "t": "2025-02-16T02:41",
+        "f": "mayor",
+        "x": "Delete this.",
+        "del": [
+          "jimin"
+        ],
+        "delReq": "fullext"
+      },
+      {
         "id": "n1",
         "f": "mayor",
         "t": "2025-12-19T22:41",
@@ -790,6 +820,30 @@
         "f": "jimin",
         "t": "2025-12-19T22:50",
         "x": "Thank you, Father. I'll have them sent over."
+      },
+      {
+        "id": "lx_ap4",
+        "t": "2026-02-10T18:16",
+        "f": "jimin",
+        "x": "Can you call me? It's about last February."
+      },
+      {
+        "id": "lx_ap5",
+        "t": "2026-02-10T18:17",
+        "f": "mayor",
+        "x": "Not on this phone."
+      },
+      {
+        "id": "lx_ap6",
+        "t": "2026-02-10T18:22",
+        "f": "mayor",
+        "x": "Whatever this is, it stays out of this house. Deal with it quietly."
+      },
+      {
+        "id": "lx_ap7",
+        "t": "2026-02-10T18:23",
+        "f": "jimin",
+        "x": "Yes, Father."
       },
       {
         "id": "n3",
@@ -4972,6 +5026,48 @@
         "x": "he's fine he sent me the spreadsheet already"
       },
       {
+        "id": "lx_al1",
+        "t": "2026-02-11T00:41",
+        "f": "jaehyun",
+        "x": "if anyone asks about tonight i was in the game the whole time"
+      },
+      {
+        "id": "lx_al2",
+        "t": "2026-02-11T00:42",
+        "f": "mingyu",
+        "x": "u weren't tho"
+      },
+      {
+        "id": "lx_al3",
+        "t": "2026-02-11T00:42",
+        "f": "jaehyun",
+        "x": "gyu"
+      },
+      {
+        "id": "lx_al4",
+        "t": "2026-02-11T00:43",
+        "f": "jaehyun",
+        "x": "it's nothing. just say it"
+      },
+      {
+        "id": "lx_al5",
+        "t": "2026-02-11T00:45",
+        "f": "mingyu",
+        "x": "then why do i have to lie about it"
+      },
+      {
+        "id": "lx_al6",
+        "t": "2026-02-11T00:46",
+        "f": "mingyu",
+        "x": "where did u go"
+      },
+      {
+        "id": "lx_al7",
+        "t": "2026-02-11T00:52",
+        "f": "jaehyun",
+        "x": "forget it. go to sleep"
+      },
+      {
         "id": "wm19",
         "t": "2026-02-11T09:10",
         "f": "mingyu",
@@ -5036,6 +5132,36 @@
         "t": "2026-02-13T17:25",
         "f": "jaehyun",
         "x": "okay. what now then"
+      },
+      {
+        "id": "lx_al8",
+        "t": "2026-02-13T17:26",
+        "f": "mingyu",
+        "x": "they asked me about tuesday too"
+      },
+      {
+        "id": "lx_al9",
+        "t": "2026-02-13T17:27",
+        "f": "mingyu",
+        "x": "i said room, game. which is true"
+      },
+      {
+        "id": "lx_al10",
+        "t": "2026-02-13T17:27",
+        "f": "mingyu",
+        "x": "they didn't ask about u so i didn't say"
+      },
+      {
+        "id": "lx_al11",
+        "t": "2026-02-13T17:30",
+        "f": "jaehyun",
+        "x": "thank you"
+      },
+      {
+        "id": "lx_al12",
+        "t": "2026-02-13T17:31",
+        "f": "mingyu",
+        "x": "don't. just tell me where u went"
       },
       {
         "id": "wm30",
@@ -5280,49 +5406,81 @@
         "id": "mot_j1",
         "t": "2026-02-10T18:46",
         "f": "jaehyun",
-        "x": "someone just threatened to report the acc to the school"
+        "x": "someone just threatened to report the acc to the school",
+        "del": [
+          "jimin"
+        ],
+        "delReq": "fullext"
       },
       {
         "id": "mot_j2",
         "t": "2026-02-10T18:47",
         "f": "jimin",
-        "x": "reporting you*"
+        "x": "reporting you*",
+        "del": [
+          "jimin"
+        ],
+        "delReq": "fullext"
       },
       {
         "id": "mot_j3",
         "t": "2026-02-10T18:48",
         "f": "jaehyun",
-        "x": "??? you write half the captions"
+        "x": "??? you write half the captions",
+        "del": [
+          "jimin"
+        ],
+        "delReq": "fullext"
       },
       {
         "id": "mot_j4",
         "t": "2026-02-10T18:49",
         "f": "jimin",
-        "x": "is it my login tho"
+        "x": "is it my login tho",
+        "del": [
+          "jimin"
+        ],
+        "delReq": "fullext"
       },
       {
         "id": "mot_j5",
         "t": "2026-02-10T18:50",
         "f": "jaehyun",
-        "x": "jimin dont you fucking dare"
+        "x": "jimin dont you fucking dare",
+        "del": [
+          "jimin"
+        ],
+        "delReq": "fullext"
       },
       {
         "id": "mot_j6",
         "t": "2026-02-10T18:52",
         "f": "jimin",
-        "x": "if they ask i'll tell them who ran it"
+        "x": "if they ask i'll tell them who ran it",
+        "del": [
+          "jimin"
+        ],
+        "delReq": "fullext"
       },
       {
         "id": "mot_j7",
         "t": "2026-02-10T18:54",
         "f": "jaehyun",
-        "x": "i need to see you tonight. not over text"
+        "x": "i need to see you tonight. not over text",
+        "del": [
+          "jimin"
+        ],
+        "delReq": "fullext"
       },
       {
         "id": "mot_j8",
         "t": "2026-02-10T18:55",
         "f": "jimin",
-        "x": "busy"
+        "x": "busy",
+        "del": [
+          "jimin"
+        ],
+        "delReq": "fullext"
       },
       {
         "id": "n27",
@@ -5546,49 +5704,81 @@
         "id": "mot_m1",
         "t": "2026-02-10T17:03",
         "f": "mingyu",
-        "x": "ms ahn's doing one-year check-ins with our whole year. had mine today"
+        "x": "ms ahn's doing one-year check-ins with our whole year. had mine today",
+        "del": [
+          "jimin"
+        ],
+        "delReq": "fullext"
       },
       {
         "id": "mot_m2",
         "t": "2026-02-10T17:04",
         "f": "jimin",
-        "x": "and what did you say"
+        "x": "and what did you say",
+        "del": [
+          "jimin"
+        ],
+        "delReq": "fullext"
       },
       {
         "id": "mot_m3",
         "t": "2026-02-10T17:05",
         "f": "mingyu",
-        "x": "nothing. but i nearly did. i can't keep doing this"
+        "x": "nothing. but i nearly did. i can't keep doing this",
+        "del": [
+          "jimin"
+        ],
+        "delReq": "fullext"
       },
       {
         "id": "mot_m4",
         "t": "2026-02-10T17:06",
         "f": "jimin",
-        "x": "then if it ever comes out, you went in there on your own"
+        "x": "then if it ever comes out, you went in there on your own",
+        "del": [
+          "jimin"
+        ],
+        "delReq": "fullext"
       },
       {
         "id": "mot_m5",
         "t": "2026-02-10T17:07",
         "f": "mingyu",
-        "x": "what the fuck jimin. you were there too"
+        "x": "what the fuck jimin. you were there too",
+        "del": [
+          "jimin"
+        ],
+        "delReq": "fullext"
       },
       {
         "id": "mot_m6",
         "t": "2026-02-10T17:08",
         "f": "jimin",
-        "x": "do you want your coach finding out?"
+        "x": "do you want your coach finding out?",
+        "del": [
+          "jimin"
+        ],
+        "delReq": "fullext"
       },
       {
         "id": "mot_m7",
         "t": "2026-02-10T17:10",
         "f": "mingyu",
-        "x": "im not saying it was just me"
+        "x": "im not saying it was just me",
+        "del": [
+          "jimin"
+        ],
+        "delReq": "fullext"
       },
       {
         "id": "mot_m8",
         "t": "2026-02-10T17:11",
         "f": "jimin",
-        "x": "calm down. nobody's asking yet"
+        "x": "calm down. nobody's asking yet",
+        "del": [
+          "jimin"
+        ],
+        "delReq": "fullext"
       },
       {
         "id": "n27",
@@ -6336,6 +6526,156 @@
         "f": "mg_mom",
         "t": "2026-02-18T19:21",
         "x": "Good boy 🥹"
+      }
+    ]
+  },
+  "c_lx_squad": {
+    "id": "c_lx_squad",
+    "devices": [
+      "jaehyun",
+      "mingyu"
+    ],
+    "members": [
+      "jaehyun",
+      "mingyu",
+      "dowon"
+    ],
+    "group": true,
+    "name": "tues/thurs q 🎮",
+    "req": [
+      "ev:e_witness_phones",
+      "req:r_social",
+      "view:d_cctv_2025",
+      "iv:iv_jaehyun",
+      "iv:iv_mingyu",
+      "dev:jaehyun|dev:mingyu"
+    ],
+    "msgs": [
+      {
+        "id": "lx_sq01",
+        "t": "2026-02-08T22:40",
+        "f": "dowon",
+        "x": "tues 9? we're 1 win off plat"
+      },
+      {
+        "id": "lx_sq02",
+        "t": "2026-02-08T22:41",
+        "f": "mingyu",
+        "x": "tues 9 👍"
+      },
+      {
+        "id": "lx_sq03",
+        "t": "2026-02-08T22:52",
+        "f": "jaehyun",
+        "x": "if i finish the yearbook spread"
+      },
+      {
+        "id": "lx_sq04",
+        "t": "2026-02-08T22:52",
+        "f": "dowon",
+        "x": "u won't"
+      },
+      {
+        "id": "lx_sq_on",
+        "t": "2026-02-10T20:58",
+        "f": "dowon",
+        "x": "online"
+      },
+      {
+        "id": "lx_sq06",
+        "t": "2026-02-10T21:00",
+        "f": "mingyu",
+        "x": "on. jae?"
+      },
+      {
+        "id": "lx_sq_jae",
+        "t": "2026-02-10T21:01",
+        "f": "jaehyun",
+        "x": "queue me"
+      },
+      {
+        "id": "lx_sq_wait",
+        "t": "2026-02-10T21:02",
+        "f": "jaehyun",
+        "x": "wait 2 min"
+      },
+      {
+        "id": "lx_sq_afk",
+        "t": "2026-02-10T21:09",
+        "f": "dowon",
+        "x": "jae ur just standing in spawn"
+      },
+      {
+        "id": "lx_sq10",
+        "t": "2026-02-10T21:10",
+        "f": "mingyu",
+        "x": "he's afk lol"
+      },
+      {
+        "id": "lx_sq11",
+        "t": "2026-02-10T21:16",
+        "f": "dowon",
+        "x": "we lost that 4v5 btw"
+      },
+      {
+        "id": "lx_sq_where",
+        "t": "2026-02-10T21:22",
+        "f": "mingyu",
+        "x": "jae where tf are u"
+      },
+      {
+        "id": "lx_sq13",
+        "t": "2026-02-10T21:23",
+        "f": "dowon",
+        "x": "another one without him then"
+      },
+      {
+        "id": "lx_sq_back",
+        "t": "2026-02-10T21:46",
+        "f": "jaehyun",
+        "x": "back. was getting food"
+      },
+      {
+        "id": "lx_sq_door",
+        "t": "2026-02-10T21:46",
+        "f": "mingyu",
+        "x": "ur mic was still on. we heard ur door go like 9 something"
+      },
+      {
+        "id": "lx_sq16",
+        "t": "2026-02-10T21:47",
+        "f": "jaehyun",
+        "x": "ok"
+      },
+      {
+        "id": "lx_sq17",
+        "t": "2026-02-10T21:47",
+        "f": "dowon",
+        "x": "one more then bed"
+      },
+      {
+        "id": "lx_sq18",
+        "t": "2026-02-11T09:22",
+        "f": "dowon",
+        "x": "is it true about jimin sunbae"
+      },
+      {
+        "id": "lx_sq19",
+        "t": "2026-02-11T09:30",
+        "f": "mingyu",
+        "x": "yeah"
+      },
+      {
+        "id": "lx_sq20",
+        "t": "2026-02-13T21:05",
+        "f": "dowon",
+        "x": "are we still playing this week or"
+      },
+      {
+        "id": "lx_sq21",
+        "t": "2026-02-13T21:20",
+        "f": "mingyu",
+        "x": "not this week"
       }
     ]
   }

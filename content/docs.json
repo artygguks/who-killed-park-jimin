@@ -380,5 +380,29 @@
       "p_y_frame"
     ],
     "body": "**Min Corporation — annual dinner, 10 Feb 2026, Gangnam.** Supplied through the company’s lawyers on request.\n\n| Source | What it shows |\n|---|---|\n| Seating plan, table 3 | Min Yoongi beside his father, Min Sangwook |\n| Event photographer, 214 frames | Yoongi at table 3 in frames from 19:12 to 00:21; phone in hand at 21:33 |\n| Hotel valet log | Car requested 00:31, brought round 00:38 |\n| Lobby camera (hotel) | No exit by Yoongi between 19:10 and 00:36 |\n\n**Note (Det. Kim N.).** The 21:33 frame matches the first of his four messages to Park Jimin that night. He sent them from the table. Gangnam to Hanseong is at least forty minutes each way. He was not at the school."
+  },
+  "lx_d_doors": {
+    "id": "lx_d_doors",
+    "device": "evidence",
+    "org": "Hanseong Academy · Facilities",
+    "folder": "Records",
+    "kind": "Record",
+    "title": "Access control export — admin wing, 10 Feb 2026",
+    "ref": "Forwarded to Det. Kim N. on request",
+    "t": "2026-02-11T08:55",
+    "req": "req:r_jae_night",
+    "body": "**Admin wing · card and code readers · Tuesday 10 February 2026, 18:00–24:00.** Exported on 11 February at 08:55 at Ms Ahn’s request. Forwarded by the principal’s office on 21 February.\n\n| Time | Door | Credential | Event |\n|---|---|---|---|\n| 18:42 | Main entrance (courtyard side) | Staff 2210 · Kang M. | Exit |\n| 19:05 | Main entrance (courtyard side) | Cleaning contractor | Entry |\n| 19:51 | Main entrance (courtyard side) | Cleaning contractor | Exit · night mode set |\n| 21:11 | Rear door, counselling corridor | Code 4471 · Ahn J. | Entry |\n| 21:34 | Rear door, counselling corridor | Code 4471 · Ahn J. | Exit |\n\n*Facilities note.* Readers are fitted to the admin wing only. Teaching buildings, including the Main Building, are not logged. The rear door opens onto the staff car park path to the residence halls and cannot be seen from the main courtyard. Ms Ahn states she was at home in Bundang on the evening of 10 February."
+  },
+  "lx_d_ahn": {
+    "id": "lx_d_ahn",
+    "device": "evidence",
+    "org": "Hanseong Academy",
+    "folder": "Records",
+    "kind": "Correspondence",
+    "title": "Counselling office — report and reply, 11 Feb 2026",
+    "ref": "Forwarded to Det. Kim N. on request",
+    "t": "2026-02-11T08:31",
+    "req": "req:r_jae_night",
+    "body": "**From:** Ahn Jiwon, School counsellor · **To:** Principal Kang Minho · 11 Feb 2026, 08:10\n\nMy office was opened last night. My appointment book had been taken out of the drawer and left on the desk, and the cabinet with student files was unlocked. As far as I can tell nothing is missing. I have not given my code to anyone. Could facilities check the door log?\n\n**From:** Kang Minho · **To:** Ahn Jiwon · 11 Feb 2026, 08:31\n\nThank you, Ms Ahn. Given this morning’s news, please keep this between us for now. The police will be with us all day and I don’t want it confused with what has happened. I have asked facilities to export the log.\n\n*Forwarded by the principal’s office on 21 February at the request of Det. Kim N.*"
   }
 }

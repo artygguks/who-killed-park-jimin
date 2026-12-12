@@ -828,5 +828,88 @@
         "x": "That gives us a motive, but those messages alone don't place him at the school. His whereabouts have to be established independently."
       }
     ]
+  },
+  "r_jae_night": {
+    "order": 14,
+    "id": "r_jae_night",
+    "optional": true,
+    "req": [
+      "in:jaehyun",
+      "saved:m:c_lx_squad:lx_sq_wait|seen:m:c_lx_squad:lx_sq_wait|saved:m:c_lx_squad:lx_sq_afk|seen:m:c_lx_squad:lx_sq_afk|saved:m:c_lx_squad:lx_sq_where|seen:m:c_lx_squad:lx_sq_where|saved:m:c_lx_squad:lx_sq_back|seen:m:c_lx_squad:lx_sq_back|saved:m:c_lx_squad:lx_sq_door|seen:m:c_lx_squad:lx_sq_door|saved:m:c_jaehyun_mingyu:lx_al1|seen:m:c_jaehyun_mingyu:lx_al1|saved:m:c_jaehyun_mingyu:lx_al2|seen:m:c_jaehyun_mingyu:lx_al2|saved:m:c_jaehyun_mingyu:lx_al4|seen:m:c_jaehyun_mingyu:lx_al4|saved:m:c_jaehyun_mingyu:lx_al6|seen:m:c_jaehyun_mingyu:lx_al6|saved:m:c_jaehyun_mingyu:lx_al7|seen:m:c_jaehyun_mingyu:lx_al7"
+    ],
+    "title": "Lee Jaehyun’s Tuesday night",
+    "ask": "Whether Lee Jaehyun was really in his game on Tuesday night, and how he tried to cover it.",
+    "brief": "Jaehyun told us he was gaming in his room until two. Find evidence that **he left the game** and that **he tried to cover where he went**.",
+    "groups": [
+      {
+        "label": "He left the game",
+        "any": [
+          "m:c_lx_squad:lx_sq_wait",
+          "m:c_lx_squad:lx_sq_afk",
+          "m:c_lx_squad:lx_sq_where",
+          "m:c_lx_squad:lx_sq_back",
+          "m:c_lx_squad:lx_sq_door"
+        ]
+      },
+      {
+        "label": "He tried to cover it",
+        "any": [
+          "m:c_jaehyun_mingyu:lx_al1",
+          "m:c_jaehyun_mingyu:lx_al2",
+          "m:c_jaehyun_mingyu:lx_al4",
+          "m:c_jaehyun_mingyu:lx_al6",
+          "m:c_jaehyun_mingyu:lx_al7"
+        ]
+      }
+    ],
+    "success": [
+      {
+        "d": 2,
+        "me": "namjoon",
+        "x": "Jaehyun left the game just after nine and asked Mingyu to cover for him."
+      },
+      {
+        "d": 5,
+        "msg": "namjoon",
+        "x": "At 00:41. Nobody knew Jimin was dead until five. Whatever he needed covering, it wasn't that."
+      },
+      {
+        "d": 4,
+        "msg": "namjoon",
+        "x": "His searches that night are about the admin building and door codes. I asked the school for every door that opened after nine."
+      },
+      {
+        "d": 6,
+        "msg": "namjoon",
+        "doc": "lx_d_doors",
+        "x": "Only the admin wing has readers. The counselling corridor opened at 21:11 on Ms Ahn's code and closed at 21:34. She was at home in Bundang."
+      },
+      {
+        "d": 5,
+        "msg": "namjoon",
+        "doc": "lx_d_ahn",
+        "x": "She reported her office to Kang the next morning. He told her to keep it quiet while we were on site."
+      },
+      {
+        "d": 6,
+        "me": "namjoon",
+        "x": "He lied to us twice."
+      },
+      {
+        "d": 4,
+        "msg": "namjoon",
+        "x": "He did. But that door is on the far side of the admin wing. He was inside it at twenty past nine."
+      },
+      {
+        "d": 6,
+        "me": "namjoon",
+        "x": "Then he's not our problem."
+      },
+      {
+        "d": 5,
+        "msg": "namjoon",
+        "x": "He's somebody's problem. Ask him what he was reading."
+      }
+    ]
   }
 }

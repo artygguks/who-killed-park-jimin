@@ -265,5 +265,33 @@
     "who": "seoyoung",
     "t": "2026-02-07T09:52",
     "dir": "missed"
+  },
+  "lx_k_jae1": {
+    "id": "lx_k_jae1",
+    "device": "jimin",
+    "who": "jaehyun",
+    "t": "2026-02-10T21:03",
+    "dir": "missed"
+  },
+  "lx_k_jae2": {
+    "id": "lx_k_jae2",
+    "device": "jimin",
+    "who": "jaehyun",
+    "t": "2026-02-10T21:19",
+    "dir": "missed"
+  },
+  "lx_k_jae1o": {
+    "id": "lx_k_jae1o",
+    "device": "jaehyun",
+    "who": "jimin",
+    "t": "2026-02-10T21:03",
+    "dir": "out"
+  },
+  "lx_k_jae2o": {
+    "id": "lx_k_jae2o",
+    "device": "jaehyun",
+    "who": "jimin",
+    "t": "2026-02-10T21:19",
+    "dir": "out"
   }
 }

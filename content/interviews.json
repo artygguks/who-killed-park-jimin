@@ -815,6 +815,99 @@
             "x": "I said I played till two. I don't remember when I got on. Ask the guys who were in the game."
           }
         ]
+      },
+      {
+        "id": "lx_calls",
+        "req": "heard:a_int_jaehyun",
+        "sources": [
+          [
+            "calls:lx_k_jae1",
+            "calls:lx_k_jae2"
+          ],
+          [
+            "m:c_jimin_jaehyun:n27",
+            "m:c_jimin_jaehyun:n28"
+          ]
+        ],
+        "q": "Jimin's phone shows two missed calls from you on Tuesday, at 21:03 and 21:19. What were they about?",
+        "lines": [
+          {
+            "w": "jaehyun",
+            "x": "The account. He said he was busy and I didn't believe him."
+          },
+          {
+            "w": "me",
+            "x": "He didn't pick up."
+          },
+          {
+            "w": "jaehyun",
+            "x": "No. So I went back to the game. Ask the guys, I told you."
+          }
+        ]
+      },
+      {
+        "id": "lx_counsel",
+        "req": "req:r_jae_night",
+        "sources": [
+          [
+            "docs:lx_d_doors"
+          ],
+          [
+            "docs:lx_d_ahn",
+            "notes:lx_n_jh_ahn"
+          ]
+        ],
+        "q": "Ms Ahn's code opened the counselling corridor at 21:11 on Tuesday. She was at home in Bundang. Where were you?",
+        "lines": [
+          {
+            "w": "jaehyun",
+            "x": "Can my dad wait outside?"
+          },
+          {
+            "w": "sys",
+            "x": "His father doesn't move. Jaehyun looks at the table for a long time."
+          },
+          {
+            "w": "jaehyun",
+            "x": "I was in her office. Not the roof. I was never near the roof."
+          },
+          {
+            "w": "me",
+            "x": "Why?"
+          },
+          {
+            "w": "jaehyun",
+            "x": "Gyu had his check-in that afternoon. He told Jimin he nearly said something. I wanted to see what she wrote down. Whether he named me."
+          },
+          {
+            "w": "me",
+            "x": "And the call at 21:19?"
+          },
+          {
+            "w": "jaehyun",
+            "x": "Jimin's in her book too. Every Thursday, the autumn before last. I was going to tell him I knew. So he'd stop."
+          },
+          {
+            "w": "me",
+            "x": "How do you know her code?"
+          },
+          {
+            "w": "jaehyun",
+            "x": "Since second year. She types it with her back to the corridor. That's how the account always knew who'd been in there."
+          },
+          {
+            "w": "me",
+            "x": "Choi Sehyun is in that book."
+          },
+          {
+            "w": "jaehyun",
+            "x": "He emailed her twice. She never had a slot. We knew that before anyone did anything about him."
+          },
+          {
+            "w": "jaehyun",
+            "x": "I didn't kill Jimin. I just wanted something on him for once."
+          }
+        ]
       }
     ]
   },
