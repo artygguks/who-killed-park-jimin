@@ -15,8 +15,6 @@ Order of work, from the author's priorities: story faithfulness â†’ chronology â
 
 | Issue | Owner | Branch | Files touched |
 |---|---|---|---|
-| #133 iPhone experience | Astra | `chatgpt/ios-native-and-social` | Owner handoff from Claude, including #130. OS, native apps, social apps and browser checks. |
-| #131 All phone photographs | Astra | `chatgpt/phone-photo-inventory` | Photo media, image references, packaging and [inventory](canon/PHOTO-INVENTORY.md). Claude owns UI. |
 | #111 Final bilingual story and social review | ChatGPT | `chatgpt/astra-editorial-final-111` | [Record checklist](canon/EDITORIAL-111.md), content, French, Bamboo regression. Based on #127. Claude review requested. |
 | #57 Witness phones and recordings | ChatGPT | `chatgpt/witness-phones` | Optional records and new recordings; Claude/Codex review |
 | #15 Independent whole-game audit | Codex | `codex/qa-audit` | `docs/QA-AUDIT.md`, `docs/QA-COMPREHENSION.md`, independent browser and Writer regressions |
@@ -53,6 +51,9 @@ Order of work, from the author's priorities: story faithfulness â†’ chronology â
 - #15 Final playthroughs, both endings in English and French, on phone and desktop.
 
 ## Done
+
+- #137 Photo detail and missing courtyard. The phone viewer enlarges small local images on demand, Writer separates retired slots, and #138 board previews include the image and time. See the [inventory](canon/PHOTO-INVENTORY.md).
+- #131 and #133 Phone photographs and native interface shipped in #132 and #135.
 
 - #86 Ultimate Edition in [#87](https://github.com/artygguks/who-killed-park-jimin/pull/87). The [release record](ULTIMATE-RELEASE.md) covers the phone and interview changes, Writer export, both endings and independent browser testing.
 

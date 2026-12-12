@@ -63,6 +63,11 @@ const template = read('src/index.template.html');
 const render = storyRows => template.replace(/@@FILE:([a-z0-9.-]+)@@/g, (token, file) => {
   let source = read('src/'+file);
   if (file==='story-payload.js') source = source.replace('@@STORY_ROWS@@', () => inlineJSON(storyRows));
+  if (file==='photo-detail.js') source = source
+    .replace('@@DETAIL_LICENSE@@', () => read('scripts/photo-detail/LICENSE.txt'))
+    .replace('@@DETAIL_PATHS@@', () => inlineJSON([...media].filter(p=>/^media\/(roll-|plate-)/.test(p))))
+    .replace('@@DETAIL_CODE@@', () => fs.readFileSync(path.join(root,'src/photo-detail.wasm')).toString('base64'))
+    .replace('@@DETAIL_WEIGHTS@@', () => fs.readFileSync(path.join(root,'src/photo-detail.bin')).toString('base64'));
   if (file==='embedded-media.js') source = source
     .replace('@@EMBEDDED_MEDIA@@', () => inlineJSON(assets))
     .replace('@@ROLL_MEDIA@@', () => inlineJSON(roll))

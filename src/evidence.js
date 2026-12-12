@@ -25,6 +25,8 @@
     if(info.table==='notes' && d.lock && !NS.has('solved:'+info.id))return null;
     return info;
   }
+  NS.evidenceInfo = inspectable;
+  NS.evidenceThumb = itemThumb;
   function itemRow(key, opts) {
     opts = opts || {};
     var info = inspectable(key); if (!info) return '';

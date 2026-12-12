@@ -45,7 +45,11 @@
      if no real photograph has been supplied, the phone shows it as a file the extraction could not recover. */
   var DOC_SCENES = { note: 1, paper: 1, letter: 1, screenshot: 1, cert: 1, text: 1 };
   NS.isDocPhoto = function (p) { return !!(p && !p.src && p.gen && DOC_SCENES[p.gen.s]); };
-  NS.photoPending = function (p) { return !!(p && !(p.src && NS.safeUrl(p.src)) && !NS.isDocPhoto(p)); };
+  // Keep the author's shared archive and gallery record intact. Writer uploads win.
+  function photoSource(p) {
+    return NS.safeUrl(p.src) || (p.id === 'p_courtyard_sunset' ? NS.safeUrl('media/roll-courtyard-505f7c26.webp') : '');
+  }
+  NS.photoPending = function (p) { return !!(p && !photoSource(p) && !NS.isDocPhoto(p)); };
   NS.isCctv = function (p) { return !!(p && p.gen && p.gen.s === 'cctv'); };
   var tileCache = {};
   NS.missingTile = function (p) {
@@ -66,7 +70,7 @@
   };
   h.photoUrl = function (id) {
     var p = NS.rec('photos', id); if (!p) return '';
-    if (p.src && NS.safeUrl(p.src)) return NS.safeUrl(p.src);
+    var src = photoSource(p); if (src) return src;
     if (NS.photoPending(p)) return NS.missingTile(p);
     return NS.genPhoto(p.gen || { s: 'sky' }, id);
   };
@@ -165,6 +169,7 @@
     els.wall.style.backgroundImage = url ? 'url("' + url + '")' : '';
     els.wall.style.background = url ? '' : (w.css || 'linear-gradient(160deg,#2b3550,#121624)');
     if (url) { els.wall.style.backgroundImage = 'url("' + url + '")'; els.wall.style.backgroundSize = 'cover'; els.wall.style.backgroundPosition = 'center'; }
+    NS.detailBackground?.(els.wall,url);
   }
   function renderStatus() {
     if (!els.sbar) return;

@@ -13,11 +13,15 @@ Author reference, including late evidence. Based on `31b8900`. Keep this in the 
 - Both IG highlights retain all 26 original frames. X has two image placements. Existing relevant text messages and DMs, two case files and seven web records reference the images through their original IDs. Reddit, Mail and Notes have no additional direct photo slots. Mail attachments still lead to their original documents. Voice Recorder remains silent.
 - Evidence forms, exact quotations, text posts, screenshots and letters retain typeset text where precision or localization matters. The chat capture uses the existing French lines. A new apostrophe escape lets CSS thumbnails display handwriting and contractions. The scoreboard, coach card, annual layout, practice plan and plaque have English and French photographs. No translation or dialogue table changed.
 
-## What stays empty
+## Display and missing items · #137
 
-The author's hands-off instruction includes missing media in protected Instagram records. **One visible gap** remains. Jimin's `p_courtyard_sunset` is both a gallery item and the archived `po_j_archived` image. It was missing on the baseline and both records are unchanged. Replacing it would also update his protected archive.
+Jimin’s gallery and the archived post `po_j_archived` share `p_courtyard_sunset`. The new 1086 × 1448 courtyard photograph fills the blank on both screens. Neither record has changed. Writer uploads override the packaged image. The post remains archived.
 
-**Thirteen disconnected older Instagram slots** remain in the Writer inventory. No active post, story, conversation, gallery or evidence uses them. They belong to the replaced Hoseok and Jaehyun sets and were left alone. All are identified as reserved in the register.
+The online build now serves 141 roll files. The Reader, Writer and offline export render large views of small packaged photographs at three times the width and height in a local worker. This improves the display of a small source, with no change to the original file or the scene. The result is a reconstruction. Never treat inferred details as new clues. Original uploads, full-resolution sources, documents and annotated camera frames bypass the renderer. Thumbnails keep their source. Devices lacking worker or WebAssembly support show the source image immediately.
+
+The display engine uses the [FSRCNN x3 luminance weights](https://github.com/Saafke/FSRCNN_Tensorflow/tree/master/models) from Saafke’s TensorFlow implementation. The model license is bundled in the page and in [LICENSE.txt](../../scripts/photo-detail/LICENSE.txt). The checked-in WebAssembly and packed weights can be rebuilt with [pack.js](../../scripts/photo-detail/pack.js). No runtime download is necessary. Test with `node test/browser/photo-detail.spec.js` against the release build.
+
+**Thirteen disconnected older Instagram slots** remain in the Writer inventory. No active post, story, conversation, gallery or evidence uses them. They belong to the replaced Hoseok and Jaehyun sets and were left alone. All are identified as reserved in the register. Writer lists them under the unused slides checkbox. If an old slide returns to a post, it rejoins the active checklist.
 
 - Hoseok · `p6_hs_showcase`, `p6_hs_tteok`, `p_ig_h_jeju`, `p_ig_h_river`, `p_ig_h_studio`, `p_ig_h_library_snacks`.
 - Jaehyun · `p6_jh_lens`, `p6_jh_window`, `p_ig_jh_night`, `p_ig_jh_mingyu`, `p_ig_jh_cafe`, `p_ig_jh_fit`, `p_ig_jh_selfie`.

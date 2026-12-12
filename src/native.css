@@ -307,3 +307,19 @@ body.mobile .os .evtabs,body.mobile .os .appwin.native .tabbar{bottom:max(28px,e
 .bd-preview .it[style]{aspect-ratio:4/3}
 .bd-preview .it svg{width:32px;height:32px}
 .bd-preview p{white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.45;font-size:15px;color:var(--label)}
+
+/* Match the source icon and time to the saved exhibit, with room for its excerpt. */
+.bdv .bdhead{flex-wrap:wrap}
+.bdv .bd-workspace .tcard{flex-basis:174px;min-width:0}
+.bdv .tcard .bd-source{display:flex;align-items:center;width:100%;gap:6px}
+.bdv .bd-source .ai-svg,.bdv .bd-source .it{width:26px;height:26px;flex:none;border-radius:7px;pointer-events:none}
+.bdv .bd-source span:not(.it){white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.bdv .bd-source time{margin-left:auto;font-size:12px;color:var(--label);font-variant-numeric:tabular-nums}
+.bdv .tcard>small:last-child{margin-top:auto}
+.bdv .tcard>span:not(.it){font-size:13px;color:var(--label)}
+.tcard.ghost{width:174px;background:#f6f7ff;color:#181827;opacity:.94;transform:translate(-50%,-108%) rotate(-3deg)}
+.tcard.ghost .bd-source,.tcard.ghost>small:last-child{display:none}
+.bd-preview img{max-height:28vh;width:100%;object-fit:contain;border-radius:10px}
+.bd-times .row .rs{white-space:normal;overflow-wrap:anywhere}
+.os .sheet>.sh{background:transparent;color:var(--label)}
+.os:has(.bdv) .sheet,.os:has(.bdv) .toast{background:color-mix(in srgb,var(--bg2) 96%,transparent)}

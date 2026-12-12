@@ -10,11 +10,8 @@
     NS.S.board = NS.S.board || {}; NS.S.board.links = NS.S.board.links || {}; NS.S.board.slots = NS.S.board.slots || {}; NS.S.board.people = NS.S.board.people || {}; NS.S.board.hypotheses = NS.S.board.hypotheses || {};
     return NS.S;
   }
-  function thumb(info) {
-    if (info && info.img) return '<span class="it" style="background-image:url(\'' + h.photoUrl(info.img) + '\')"></span>';
-    return '<span class="it">' + NS.ic.doc + '</span>';
-  }
-  function savedKeys() { return NS.S.savedOrder.slice().reverse().filter(function (k) { return NS.itemInfo(k); }); }
+  function thumb(info) { return NS.evidenceThumb(info); }
+  function savedKeys() { return NS.S.savedOrder.slice().reverse().filter(function (k) { return NS.evidenceInfo(k); }); }
   function pickRows(act, extra, interviewId) {
     var keys = savedKeys();
     if(interviewId)keys=keys.filter(k=>NS.evidenceStatus(k,undefined,interviewId)!=='used').sort((a,b)=>['green','orange','red','used'].indexOf(NS.evidenceStatus(a,undefined,interviewId))-['green','orange','red','used'].indexOf(NS.evidenceStatus(b,undefined,interviewId)));
@@ -287,16 +284,29 @@
     });
     return NS.list('characters',c=>seen.has(c.id));
   }
+  // #138 briefly kept a second set of pins. Share discoverable people with
+  // the People directory, leaving board-only witnesses on the board.
+  NS.syncBoardPeople=function(){
+    const S=NS.S;
+    if(!S?.board?.people)return;
+    for(const id of Object.keys(S.board.people)){
+      const person=NS.rec('characters',id);
+      if(id==='jimin'||!person?.known||!NS.okReal(person.known))continue;
+      S.poiAdded[id]=S.poiAdded[id]||Date.now();
+      delete S.board.people[id];
+    }
+  };
   function pins() {
     st();
     if(NS.ensureManualPins) NS.ensureManualPins();
+    else NS.syncBoardPeople();
     var auto=automaticPins(), all=auto.filter(p=>p.char==='jimin'), known=new Set(knownPeople().map(c=>c.id));
     var chosen=new Set(Object.keys(NS.S.board.people).concat(Object.keys(NS.S.poiAdded||{})));
     // Old Writer saves did not have manual pin state. Preserve participants of established links.
     if(!NS.S.board.manualV2){
       Object.keys(NS.S.board.links).forEach(id=>{var l=NS.rec('board',id);if(l)[l.a,l.b].forEach(c=>{if(c&&known.has(c)&&c!=='jimin')NS.S.board.people[c]=true;});});
-      NS.S.board.manualV2=true; NS.save();
       Object.keys(NS.S.board.people).forEach(c=>chosen.add(c));
+      NS.S.board.manualV2=true; NS.syncBoardPeople(); NS.save();
     }
     chosen.forEach(c=>{
       if(known.has(c) && !all.some(p=>p.char===c)) all.push({char:c,manual:true});
@@ -314,8 +324,11 @@
   }
   function pairKey(a,b){return [a,b].sort().join('|');}
   function pairLinks(a,b){return links().filter(l=>pairKey(l.a,l.b)===pairKey(a,b));}
-  function evidenceSource(i){var dv=i.dev && NS.dev(i.dev);return [ui.appName(i.app),dv&&dv.label,i.t?NS.fullDate(i.t):''].filter(Boolean).join(' · ');}
-  function evidenceExcerpt(i){return i.text || i.sub || bt('Open exhibit to inspect','Ouvrir la pièce pour la consulter');}
+  function evidenceSource(i) {
+    const dv=i.dev && NS.dev(i.dev);
+    return NS.tr([ui.appName(i.app),dv&&dv.label,i.t && NS.fullDate(i.t),i.t && NS.hm(i.t,true)].filter(Boolean).join(' · '));
+  }
+  function evidenceExcerpt(i){return NS.tr(i.text || i.sub || bt('Open exhibit to inspect','Ouvrir la pièce pour la consulter'));}
   var boardMode='people';
   var boardJustDragged=false;
   function slots() { return NS.list('board', function (b) { return b.type === 'slot' && NS.okReal(b.req); }).sort(function (a, b) { return String(a.t).replace(/[^\d:]/g, '').localeCompare(String(b.t).replace(/[^\d:]/g, '')) || a.id.localeCompare(b.id); }); }
@@ -418,11 +431,19 @@
       return '<button class="slot' + (k ? ' on' : '') + '" data-a="bdSlot" data-id="' + esc(x.id) + '" data-slot="' + esc(x.id) + '"><span class="st">' + esc(x.t) + '</span><span class="rb"><b>' + esc(k?x.label:bt('What happened at','Que s’est-il passé à')+' '+x.t+(NS.language()==='fr'?' ?':'?')) + '</b>' + (info ? '<small>' + NS.ic.check + ' ' + esc(info.title) + '</small>' : '<small class="drop">' + esc('Drag a saved item onto a time, or tap a time to choose.') + '</small>') + '</span></button>';
     }).join('');
     var theories=hypotheses.map(([id,t])=>{
-      var i=t.k&&NS.itemInfo(t.k);
+      var i=t.k&&NS.evidenceInfo(t.k);
       return '<div class="bdlink bd-hyp"><span class="bdpair">'+h.av(t.a,24)+h.av(t.b,24)+'</span><span class="rb"><b>'+esc(charShort(t.a)+' — '+charShort(t.b))+'</b><span>'+esc(bt('Unverified hypothesis','Hypothèse non vérifiée'))+'</span>'+(i?'<small>'+esc(evidenceExcerpt(i))+'</small>':'')+'</span><button class="bd-remove" data-a="bdForget" data-id="'+esc(id)+'" aria-label="'+esc(bt('Remove hypothesis','Retirer l’hypothèse'))+'">×</button></div>';
     }).join('');
     var keys=savedKeys();
-    var tray = keys.slice(0,24).map(function(k){var i=NS.itemInfo(k);return '<button class="tcard" data-a="bdPreview" data-k="'+esc(k)+'">'+thumb(i)+'<small>'+esc(evidenceSource(i))+'</small><b>'+esc(i.title||'')+'</b><span>'+esc(NS.excerpt(evidenceExcerpt(i),82))+'</span></button>';}).join('');
+    var tray = keys.slice(0,24).map(function(k){
+      const i=NS.evidenceInfo(k), time=i.t ? NS.hm(i.t,true) : '';
+      const dv=i.dev && NS.dev(i.dev);
+      return '<button class="tcard" data-a="bdPreview" data-k="'+esc(k)+'">'+
+        '<small class="bd-source">'+(i.img ? thumb(i) : NS.appIconSvg(i.app))+
+        '<span>'+esc(NS.tr(ui.appName(i.app)))+'</span><time>'+esc(time)+'</time></small>'+
+        '<b>'+esc(NS.tr(i.title || ''))+'</b><span>'+esc(NS.excerpt(evidenceExcerpt(i),82))+'</span>'+
+        '<small>'+esc(NS.tr([dv&&dv.label,i.t && NS.fullDate(i.t)].filter(Boolean).join(' · ')))+'</small></button>';
+    }).join('');
     var library='<div class="bdhead"><b>'+esc(bt('Saved evidence','Pièces enregistrées'))+'</b><button class="bd-action" data-a="bdLibrary">'+esc(bt('Browse all','Tout afficher'))+' · '+keys.length+'</button></div><p class="bdtip">'+esc(bt('Tap a card to inspect it. Browse all to search every exhibit.','Touchez une carte pour la consulter. Recherchez toutes les pièces via Tout afficher.'))+'</p>'+(tray?'<div class="tray">'+tray+'</div>':'<p class="bdtip">'+esc(bt('Save evidence from the phones to add it here.','Enregistrez des pièces depuis les téléphones.'))+'</p>');
     var tabs='<div class="bd-tabs" role="group" aria-label="'+esc(bt('Board sections','Sections du tableau'))+'">'+['people','timeline'].map(m=>'<button data-a="bdTab" data-mode="'+m+'" aria-pressed="'+(boardMode===m)+'" class="'+(boardMode===m?'active':'')+'">'+esc(m==='people'?bt('Connections','Connexions'):bt('Timeline','Chronologie'))+'</button>').join('')+'</div>';
     var people='<div class="bdhead"><b>'+esc(bt('People','Personnes'))+'</b><span>'+nL+' '+esc(bt('verified','vérifiées'))+'</span></div><p class="bdtip">'+esc(boardSel?NS.char(boardSel).name+' · '+bt('Select a second person.','Choisissez une deuxième personne.'):bt('Tap two portraits to connect them. Add anyone you have encountered.','Touchez deux portraits pour les relier. Ajoutez les personnes rencontrées.'))+'</p>'+cork+'<button class="bd-add" data-a="bdAdd">'+esc(bt('+ Add / manage people','+ Ajouter / gérer les personnes'))+'</button>'+(made2?'<div class="bdlinks">'+made2+'</div>':'')+(theories?'<div class="bdlinks">'+theories+'</div>':'')+library;
@@ -444,11 +465,16 @@
     return true;
   }
   function trySlot(id, k) {
-    var x = slots().find(s=>s.id===id); if (!x || !savedKeys().includes(k)) return false;
+    const options=slots(), selected=options.find(s=>s.id===id);
+    if (!selected || !savedKeys().includes(k)) return false;
+    // Two unlocked events can share a minute. Check the same evidence rules
+    // for both, without disclosing either label or guessing between rows.
+    const x=options.find(s=>s.t===selected.t && (s.accept || []).includes(k)) || selected;
+    id=x.id;
     if ((x.accept || []).indexOf(k) < 0) { ui.sound && ui.sound('err'); ui.toast(bt('This exhibit does not establish that event. Check its time and context.','Cette pièce ne confirme pas cet événement. Vérifiez son heure et son contexte.')); return false; }
     st().board.slots[id] = k; NS.flag('board:' + id); NS.save();
     ui.sound && ui.sound('save'); ui.toast(NS.tr('Pinned') + ' · ' + x.t, NS.ic.check);
-    return true;
+    return id;
   }
   E.act.bdPin = function (el) {
     var c = el.dataset.c;
@@ -469,14 +495,15 @@
   ui.actions.bdPersonToggle=function(el){
     var id=el.dataset.id;if(!knownPeople().some(c=>c.id===id)||id==='jimin')return;
     if(pinOf(id)){delete st().board.people[id];if(NS.S.poiAdded)delete NS.S.poiAdded[id];if(boardSel===id)boardSel=null;}
-    else {st().board.people[id]=true;}
+    else {st().board.people[id]=true;NS.syncBoardPeople();}
     NS.save();ui.closeLayer();ui.rerender();
   };
   E.act.bdForget=function(el){delete st().board.hypotheses[el.dataset.id];NS.save();ui.rerender();};
   function showEvidence(k){
     if(!savedKeys().includes(k))return;var i=NS.itemInfo(k);if(!i)return;
     var body=evidenceExcerpt(i);
-    var html='<div class="bd-preview">'+thumb(i)+'<small>'+esc(evidenceSource(i))+'</small><p>'+esc(body)+'</p></div><button class="bigbtn sec" data-a="bdOpenOriginal" data-k="'+esc(k)+'">'+esc(bt('Open original exhibit','Ouvrir la pièce originale'))+'</button><button class="bigbtn sec" data-a="bdChooseTime" data-k="'+esc(k)+'">'+esc(bt('Place on timeline','Placer sur la chronologie'))+'</button>';
+    const media=i.img ? '<img alt="" src="'+esc(h.photoUrl(i.img))+'">' : thumb(i);
+    var html='<div class="bd-preview">'+media+'<small>'+esc(evidenceSource(i))+'</small><p>'+esc(body)+'</p></div><button class="bigbtn sec" data-a="bdOpenOriginal" data-k="'+esc(k)+'">'+esc(bt('Open original exhibit','Ouvrir la pièce originale'))+'</button><button class="bigbtn sec" data-a="bdChooseTime" data-k="'+esc(k)+'">'+esc(bt('Place on timeline','Placer sur la chronologie'))+'</button>';
     html+='<button class="bigbtn sec" data-a="bdChooseFirst" data-k="'+esc(k)+'">'+esc(bt('Use for a connection','Utiliser pour une connexion'))+'</button>';
     ui.sheet({title:i.title||bt('Saved evidence','Pièce enregistrée'),html:html});
   }
@@ -495,15 +522,35 @@
   ui.actions.bdConnectExhibit=function(el){ui.closeLayer();if(tryLink(el.dataset.first,el.dataset.id,el.dataset.k)){boardMode='people';boardSel=null;}ui.rerender();};
   ui.actions.bdChooseTime=function(el){
     var k=el.dataset.k;if(!NS.isSaved(k))return;ui.closeLayer();
-    ui.sheet({title:bt('Choose a time','Choisir une heure'),html:!slots().length?'<p class="bdtip">'+esc(bt('No timeline events have been discovered yet.','Aucun événement de la chronologie n’a encore été découvert.'))+'</p>':'<div class="grp">'+slots().map(x=>'<button class="row" data-a="bdPlaceTime" data-id="'+esc(x.id)+'" data-k="'+esc(k)+'"><span class="rb"><span class="rt">'+esc(x.t)+'</span><span class="rs">'+esc(NS.S.board.slots[x.id]?x.label:bt('Unverified event','Événement non vérifié'))+'</span></span></button>').join('')+'</div>'});
+    const options=slots(), times=[...new Set(options.map(s=>s.t))];
+    const rows=times.map(t=>{
+      const group=options.filter(s=>s.t===t);
+      const event=group.map(x=>NS.S.board.slots[x.id] ? NS.tr(x.label) : bt('Unverified event','Événement non vérifié'));
+      return '<button class="row" data-a="bdPlaceTime" data-id="'+esc(group[0].id)+'" data-k="'+esc(k)+'">'+
+        '<span class="rb"><span class="rt">'+esc(t)+'</span><span class="rs">'+esc([...new Set(event)].join(' · '))+'</span></span></button>';
+    });
+    ui.sheet({title:bt('Choose a time','Choisir une heure'),html:rows.length ? '<div class="grp bd-times">'+rows.join('')+'</div>' :
+      '<p class="bdtip">'+esc(bt('No timeline events have been discovered yet.','Aucun événement de la chronologie n’a encore été découvert.'))+'</p>'});
   };
-  ui.actions.bdPlaceTime=function(el){ui.closeLayer();if(trySlot(el.dataset.id,el.dataset.k))boardMode='timeline';ui.rerender();};
+  function placeTime(id,k) {
+    const pinned=trySlot(id,k);
+    if (pinned) boardMode='timeline';
+    ui.rerender();
+    if (pinned) requestAnimationFrame(()=>{
+      const slot=$$('.appwin.on .bdv [data-slot]').find(s=>s.dataset.slot===pinned);
+      if (!slot) return;
+      // Only scroll the timeline. Moving the outer frame would hide the phone header.
+      const board=slot.closest('.board'), b=board.getBoundingClientRect(), r=slot.getBoundingClientRect();
+      if (r.bottom>b.bottom || r.top<b.top+106) board.scrollTop+=r.top-b.top-120;
+    });
+  }
+  ui.actions.bdPlaceTime=function(el){ui.closeLayer();placeTime(el.dataset.id,el.dataset.k);};
   E.act.bdSlot = function (el) {
     var x = NS.rec('board', el.dataset.id); if (!x) return;
     var sh = ui.sheet({ title: NS.tr('What happened at') + ' ' + x.t + '?', html: pickRows('bdSlotPick', ' data-sid="' + esc(x.id) + '"') });
     bindFilter(sh);
   };
-  ui.actions.bdSlotPick = function (el) { ui.closeLayer(); trySlot(el.dataset.sid, el.dataset.k); ui.rerender(); };
+  ui.actions.bdSlotPick = function (el) { ui.closeLayer(); placeTime(el.dataset.sid, el.dataset.k); };
   /* drag a saved item from the tray onto a time */
   function bindDrag(v) {
     var tray = v.querySelector('.tray'); if (!tray) return;
@@ -539,7 +586,7 @@
       if (!d.el) return;
       d.el.remove(); boardJustDragged=true; setTimeout(()=>{boardJustDragged=false;},350);
       var t = document.elementFromPoint(e.clientX, e.clientY), s2 = t && t.closest('[data-slot]');
-      if (s2) { trySlot(s2.dataset.slot, d.k); ui.rerender(); }
+      if (s2) { placeTime(s2.dataset.slot, d.k); }
       else $$('.slot.hover', v).forEach(function (s) { s.classList.remove('hover'); });
     }
     v._cleanup = function () { cancel(); window.removeEventListener('pointercancel',cancel); window.removeEventListener('pointermove', move); window.removeEventListener('pointerup', up); };

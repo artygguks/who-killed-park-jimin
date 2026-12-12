@@ -295,6 +295,7 @@
 "use strict";
 const NS=window.NS,ui=NS.ui;
 NS.ensureManualPins=()=>{
+ NS.syncBoardPeople?.();
  const S=NS.S;if(!S||S.manualPinsV1)return;
  S.poiAdded=S.poiAdded||{};
  for(const id of Object.keys(S.board?.links||{})){
