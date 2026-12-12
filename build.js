@@ -40,11 +40,13 @@ const media = new Set(fs.readdirSync(path.join(root,'media')).filter(f=>/\.(webp
 for (const audio of Object.values(story.audio)) if (audio.trackType==='archive' && audio.src) media.add(audio.src);
 const assets = {};
 for (const name of media) assets[name] = fs.readFileSync(path.join(root,name)).toString('base64');
-// The public site can load fingerprinted roll images individually. The standalone
+// The public site can load local photos and unmodified Writer uploads individually. The standalone
 // HTML, private Writer and its portable export also work offline.
 const roll = {};
 for (const name of Object.keys(assets)) {
-  if (!/^media\/roll-[a-z0-9-]+-[a-f0-9]{8}\.webp$/.test(name)) continue;
+  const local = /^media\/roll-[a-z0-9-]+-[a-f0-9]{8}\.webp$/.test(name);
+  const upload = /^media\/writer-[a-z0-9_-]+\.(?:webp|jpe?g|png)$/i.test(name);
+  if (!local && !upload) continue;
   roll[name] = assets[name];
   delete assets[name];
 }

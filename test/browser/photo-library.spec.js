@@ -108,7 +108,10 @@ async function galleries(page) {
   await page.locator('.appwin.on .gl-hl [data-a=story]').first().click();
   const slide = page.locator('.story .simg');
   const story = await slide.getAttribute('data-story-id');
-  assert.ok(await slide.evaluate(el=>el.style.backgroundImage.includes('data:image/')));
+  assert.ok(await slide.evaluate(el=>{
+    const url = NS.h.photoUrl(NS.rec('posts',el.dataset.storyId).imgs[0]);
+    return url && el.style.backgroundImage.includes(url);
+  }));
   await slide.evaluate(el=>el.dispatchEvent(new MouseEvent('click',{bubbles:true,clientX:el.getBoundingClientRect().right-24})));
   assert.equal(await slide.getAttribute('data-story-index'),'1');
   assert.equal(await slide.getAttribute('data-story-id'),story);
