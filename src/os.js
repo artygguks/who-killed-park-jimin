@@ -161,6 +161,7 @@
   function renderWall() {
     var dv = NS.dev(), w = dv.wallpaper || {};
     var url = NS.wallUrl(w);
+    els.wall.classList.toggle('default-work', !url && dv.id === NS.mainDev() && w.label === 'Default');
     els.wall.style.backgroundImage = url ? 'url("' + url + '")' : '';
     els.wall.style.background = url ? '' : (w.css || 'linear-gradient(160deg,#2b3550,#121624)');
     if (url) { els.wall.style.backgroundImage = 'url("' + url + '")'; els.wall.style.backgroundSize = 'cover'; els.wall.style.backgroundPosition = 'center'; }
@@ -415,6 +416,8 @@
   function renderView(anim) {
     var D = NS.D(); var app = D.app; if (!app) return;
     var A = NS.apps[app]; var r = ui.route(); var c = ctx();
+    // Native apps take the system glass; third-party apps keep their own look (design pass, 12 Dec).
+    els.appwin.dataset.app = app; els.appwin.classList.toggle('native', ['glimpse', 'chirp', 'reddit', 'spotify'].indexOf(app) < 0);
     var dv = NS.dev();
     var html;
     ui._darkTop = false;
@@ -425,6 +428,7 @@
     }
     var old = els.stack.querySelector('.view');
     NS.player?.stopWithin(els.stack);
+    if (old && old._cleanup) old._cleanup();
     els.stack.innerHTML = html;
     var v = els.stack.querySelector('.view');
     if (v && !v.querySelector('.nav [data-a="back"]')) {
@@ -436,6 +440,7 @@
       if (navBar) { var leading = navBar.firstElementChild; leading.before(back); if (leading && !leading.textContent.trim() && !leading.querySelector('button,svg')) leading.remove(); else if (leading) leading.classList.add('nav-leading'); }
       else { v.classList.add('with-back'); v.prepend(back); }
     }
+    if (v && app === 'evidence' && NS.evTabsHtml) { var evTabs = NS.evTabsHtml(r); if (evTabs) { v.insertAdjacentHTML('beforeend', evTabs); v.classList.add('has-evtabs'); } }
     if (v && anim === 'push') v.classList.add('push-in');
     if (v && anim === 'pop') v.classList.add('pop-in');
     var sc = v && v.querySelector('.scroll');
@@ -640,6 +645,10 @@
     var b = document.createElement('div'); b.className = 'banner';
     b.innerHTML = ntHtml(n, 'glass');
     els.banners.appendChild(b);
+    if(!islandState){
+      els.island.classList.add('receiving');
+      setTimeout(()=>els.island.classList.remove('receiving'),510);
+    }
     var gone = false, timer;
     var kill = function (immediate) {
       if (gone) return;
@@ -685,7 +694,7 @@
     var l = els.layer;
     NS.player?.stopWithin(l);
     l.innerHTML = '<div class="dlg' + (o.systemAlert ? ' ios-alert' : '') + '" role="' + (o.systemAlert ? 'alertdialog' : 'dialog') + '" aria-modal="true" aria-labelledby="dlgTitle"><div class="db glass"><h4 id="dlgTitle">' + esc(o.title || '') + '</h4>' + (o.text ? '<p>' + esc(o.text) + '</p>' : '') + (o.input ? '<input id="dlgIn" type="' + (o.input.type || 'text') + '" placeholder="' + esc(o.input.ph || '') + '" autocomplete="off">' : '') +
-      '<div class="bts">' + (o.buttons || [{ label: 'OK', pri: true }]).map(function (b, i) { return '<button class="' + (b.pri ? 'pri' : '') + (b.destructive ? ' destructive' : '') + '" data-i="' + i + '">' + esc(b.label) + '</button>'; }).join('') + '</div></div></div>';
+      '<div class="bts' + ((o.buttons || []).length > 2 ? ' stack' : '') + '">' + (o.buttons || [{ label: 'OK', pri: true }]).map(function (b, i) { return '<button class="' + (b.pri ? 'pri' : '') + (b.destructive ? ' destructive' : '') + '" data-i="' + i + '">' + esc(b.label) + '</button>'; }).join('') + '</div></div></div>';
     var d = l.querySelector('.dlg');
     requestAnimationFrame(function () { d.classList.add('on'); var inp = $('#dlgIn', l); if (inp) inp.focus(); });
     $$('.bts button', d).forEach(function (btn) {
@@ -944,6 +953,22 @@
     var sc = Math.min(1, availH / 876, availW / 417);
     fr.style.transform = 'scale(' + Math.max(.45, sc).toFixed(3) + ')';
   };
-  window.addEventListener('resize', function () { ui.fit(); });
+  // iOS may shrink only the visual viewport while a keyboard is shown.
+  let resizeFrame;
+  function fitViewport() {
+    cancelAnimationFrame(resizeFrame);
+    resizeFrame=requestAnimationFrame(function(){
+      ui.fit();
+      const bounds=window.visualViewport;
+      if(!bounds || bounds.scale!==1)return;
+      const style=document.documentElement.style;
+      style.setProperty('--phone-height', Math.round(bounds.height)+'px');
+      style.setProperty('--phone-top', Math.round(bounds.offsetTop)+'px');
+    });
+  }
+  window.addEventListener('resize',fitViewport);
+  window.visualViewport?.addEventListener('resize',fitViewport);
+  window.visualViewport?.addEventListener('scroll',fitViewport);
+  fitViewport();
 })();
 

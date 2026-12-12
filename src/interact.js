@@ -280,14 +280,92 @@
   function links() { return NS.list('board', function (b) { return b.type === 'link' && NS.okReal(b.req) && pinOf(b.a) && pinOf(b.b); }); }
   function slots() { return NS.list('board', function (b) { return b.type === 'slot' && NS.okReal(b.req); }).sort(function (a, b) { return String(a.t).replace(/[^\d:]/g, '').localeCompare(String(b.t).replace(/[^\d:]/g, '')) || a.id.localeCompare(b.id); }); }
   var boardSel = null;
+  /* Pinch, ctrl+wheel or the floating buttons zoom the people canvas; one finger pans once zoomed.
+     A short tap still selects a person. The zoom survives re-renders within the session. */
+  var boardZoom = { s: 1, x: 0, y: 0 };
+  function bindBoardZoom(v) {
+    var cork = v.querySelector('.cork'), pan = cork && cork.querySelector('.cork-pan'); if (!pan) return;
+    const z=boardZoom, pts=new Map(), scroller=cork.closest('.scroll');
+    let start, moved=false;
+    const limit=scale=>Math.max(1,Math.min(3,scale));
+    function local(x,y) {
+      const r=cork.getBoundingClientRect();
+      return {x:(x-r.left)*cork.clientWidth/r.width,y:(y-r.top)*cork.clientHeight/r.height};
+    }
+    function apply(anim) {
+      z.x=Math.min(0, Math.max(pan.clientWidth*(1-z.s),z.x));
+      z.y=Math.min(0, Math.max(pan.clientHeight*(1-z.s),z.y));
+      pan.style.transition=anim?'transform .26s var(--spring)':'none';
+      pan.style.transform='translate('+z.x+'px,'+z.y+'px) scale('+z.s+')';
+      cork.classList.toggle('zoomed',z.s>1.01);
+      cork.parentElement.querySelector('[data-zoom=out]').disabled=z.s<=1;
+      cork.parentElement.querySelector('[data-zoom=in]').disabled=z.s>=3;
+    }
+    function zoomAt(scale,cx,cy,anim) {
+      const p=local(cx,cy), k=limit(scale)/z.s;
+      z.x=p.x-(p.x-z.x)*k; z.y=p.y-(p.y-z.y)*k; z.s=limit(scale); apply(anim);
+    }
+    function resetPointers(){
+      start={...z,points:[...pts.values()]};
+    }
+    cork.addEventListener('pointerdown',function(e){
+      if(e.button!==0)return;
+      if(!pts.size)moved=false;
+      if(e.target.setPointerCapture)e.target.setPointerCapture(e.pointerId);
+      pts.set(e.pointerId,local(e.clientX,e.clientY));resetPointers();
+    });
+    function distance(a){return Math.hypot(a[0].x-a[1].x,a[0].y-a[1].y);}
+    function mid(a,axis){return (a[0][axis]+a[1][axis])/2;}
+    cork.addEventListener('pointermove',function(e){
+      if(!pts.has(e.pointerId))return;
+      const p=local(e.clientX,e.clientY);
+      pts.set(e.pointerId,p);
+      const a=[...pts.values()],b=start.points;
+      if(a.length>=2){
+        z.s=limit(start.s*distance(a)/(distance(b)||1));
+        z.x=mid(a,'x')-(mid(b,'x')-start.x)*z.s/start.s;
+        z.y=mid(a,'y')-(mid(b,'y')-start.y)*z.s/start.s;
+        apply();
+      }else{
+        const dx=p.x-b[0].x,dy=p.y-b[0].y;
+        if(!moved && Math.abs(dx)+Math.abs(dy)<6)return;
+        if(z.s>1.01){z.x=start.x+dx;z.y=start.y+dy;apply();}
+        else scroller.scrollTop-=dy; // cork moves with the page
+      }
+      moved=true;e.preventDefault();
+    },{passive:false});
+    function end(e){if(pts.delete(e.pointerId))resetPointers();}
+    cork.addEventListener('pointerup',end);cork.addEventListener('pointercancel',end);
+    cork.addEventListener('lostpointercapture',end);
+    cork.addEventListener('click',function(e){
+      if(moved && e.detail && e.target.closest('.pin')){e.stopPropagation();e.preventDefault();moved=false;}
+    },true);
+    cork.addEventListener('wheel', function (e) { if (!e.ctrlKey) return; e.preventDefault(); zoomAt(z.s * Math.exp(-e.deltaY / 200), e.clientX, e.clientY); }, { passive: false });
+    cork.parentElement.querySelector('.cork-zoom').addEventListener('click', function (e) {
+      var b = e.target.closest('[data-zoom]'); if (!b) return; e.stopPropagation();
+      var r = cork.getBoundingClientRect(), cx = r.left + r.width / 2, cy = r.top + r.height / 2;
+      if (b.dataset.zoom === 'fit') { z.s = 1; z.x = 0; z.y = 0; apply(true); } else zoomAt(z.s * (b.dataset.zoom === 'in' ? 1.4 : 1 / 1.4), cx, cy, true);
+    });
+    cork.addEventListener('dblclick', function (e) { if (e.target.closest('.pin,.cork-zoom')) return; if (z.s > 1.01) { z.s = 1; z.x = 0; z.y = 0; apply(true); } else zoomAt(2, e.clientX, e.clientY, true); });
+    apply();
+    if(window.ResizeObserver){
+      const size=new ResizeObserver(()=>apply());
+      size.observe(cork);
+      const cleanup=v._cleanup;
+      v._cleanup=()=>{size.disconnect();if(cleanup)cleanup();};
+    }
+  }
   function boardView() {
     st();
     var P = pins(), Ls = links(), Ss = slots(), made = NS.S.board.links, put = NS.S.board.slots;
     var nL = Ls.filter(function (l) { return made[l.id]; }).length, nS = Ss.filter(function (x) { return put[x.id]; }).length;
+    if(boardSel && !pinOf(boardSel))boardSel=null;
     var strings = Ls.filter(function (l) { return made[l.id]; }).map(function (l) { var a = pinOf(l.a), b = pinOf(l.b); return '<line x1="' + a.x + '" y1="' + a.y + '" x2="' + b.x + '" y2="' + b.y + '"/>'; }).join('');
-    var cork = '<div class="cork"><svg class="strings" viewBox="0 0 100 100" preserveAspectRatio="none">' + strings + '</svg>' + P.map(function (p, i) {
+    var cork = '<div class="bd-canvas"><div class="cork"><div class="cork-pan"><svg class="strings" viewBox="0 0 100 100" preserveAspectRatio="none">' + strings + '</svg>' + P.map(function (p, i) {
       return '<button class="pin' + (boardSel === p.char ? ' sel' : '') + '" style="left:' + p.x + '%;top:' + p.y + '%;--tilt:' + ((i % 3) - 1) * 3 + 'deg" data-a="bdPin" data-c="' + esc(p.char) + '"><i class="tack"></i>' + h.av(p.char, 44) + '<span>' + esc(charShort(p.char)) + '</span></button>';
-    }).join('') + '</div>';
+    }).join('') + '</div></div><div class="bd-tools">'+
+      (boardSel ? '<button class="bd-person" data-a="go" data-v="person" data-id="'+esc(boardSel)+'">'+esc(charShort(boardSel))+NS.ic.chev+'</button>':'')+
+      '<div class="cork-zoom glass" data-verbatim><button data-zoom="in" aria-label="Zoom in">+</button><button data-zoom="out" aria-label="Zoom out">−</button><button data-zoom="fit" aria-label="Fit">' + (NS.language() === 'fr' ? 'Ajuster' : 'Fit') + '</button></div></div></div>';
     var made2 = Ls.filter(function (l) { return made[l.id]; }).map(function (l) {
       var info = NS.itemInfo(made[l.id]);
       return '<div class="bdlink"><span class="bdpair">' + h.av(l.a, 24) + h.av(l.b, 24) + '</span><span class="rb"><b>' + esc(NS.char(l.a).name.split(' ').slice(1).join(' ') || NS.char(l.a).name) + ' — ' + esc(NS.char(l.b).name.split(' ').slice(1).join(' ') || NS.char(l.b).name) + '</b><span>' + esc(l.label) + '</span>' + (info ? '<small>' + esc(info.title) + '</small>' : '') + '</span></div>';
@@ -346,6 +424,12 @@
     });
     window.addEventListener('pointermove', move, { passive: false });
     window.addEventListener('pointerup', up);
+    function cancel(){
+      if(drag?.el)drag.el.remove();
+      drag=null;
+      $$('.slot.hover', v).forEach(s=>s.classList.remove('hover'));
+    }
+    window.addEventListener('pointercancel',cancel);
     function move(e) {
       if (!drag) return;
       if (!drag.el) {
@@ -367,22 +451,20 @@
       if (s2) { trySlot(s2.dataset.slot, d.k); ui.rerender(); }
       else $$('.slot.hover', v).forEach(function (s) { s.classList.remove('hover'); });
     }
-    v._cleanup = function () { window.removeEventListener('pointermove', move); window.removeEventListener('pointerup', up); };
+    v._cleanup = function () { cancel(); window.removeEventListener('pointercancel',cancel); window.removeEventListener('pointermove', move); window.removeEventListener('pointerup', up); };
   }
 
   /* =================== wire into the Evidence app =================== */
   var baseRender = E.render, baseAfter = E.after;
-  var lastView = null;
   E.render = function (r, c) {
-    if (lastView && lastView._cleanup) { lastView._cleanup(); lastView = null; }
     if (r.v === 'interviews') return interviewsView();
     if (r.v === 'interview') return interviewView(r);
-    if (r.v === 'board') return boardView();
+    if (r.v === 'board') return NS.okReal('phase:1') || (NS.canEdit && NS.preview.all) ? boardView() : baseRender({v:'root'},c);
     return baseRender(r, c);
   };
   E.after = function (v, r, c) {
     if (r.v === 'interview') { var sc = v.querySelector('.scroll'); if (sc) sc.scrollTop = sc.scrollHeight; return; }
-    if (r.v === 'board') { bindDrag(v); lastView = v; return; }
+    if (r.v === 'board') { bindDrag(v); bindBoardZoom(v); return; }
     if (r.v === 'interviews') return;
     return baseAfter(v, r, c);
   };

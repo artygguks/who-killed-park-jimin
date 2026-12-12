@@ -15,13 +15,23 @@
     var icon = { messages: NS.ic.comment, mail: NS.ic.mail, notes: NS.ic.doc, files: NS.ic.doc, safari: NS.ic.globe, photos: NS.ic.grid, voicememos: NS.ic.wave, phone: NS.ic.phone, calendar: NS.ic.clock, evidence: NS.ic.shield, glimpse: NS.ic.grid, chirp: NS.ic.comment }[info.app] || NS.ic.doc;
     return '<span class="it">' + icon + '</span>';
   }
+  // The detail screen is also a restorable route. Keep the same locks as the original.
+  function inspectable(key) {
+    const info=NS.itemInfo(key);
+    if(!info || NS.preview.all)return info;
+    const d=info.rec;
+    if(info.table==='docs' && (!NS.visible(d,d.device==='evidence'?'evidence':info.dev) ||
+      NS.docLocked?.(info.id) || (d.filedBy && !NS.has('iv:'+d.filedBy))))return null;
+    if(info.table==='notes' && d.lock && !NS.has('solved:'+info.id))return null;
+    return info;
+  }
   function itemRow(key, opts) {
     opts = opts || {};
-    var info = NS.itemInfo(key); if (!info) return '';
+    var info = inspectable(key); if (!info) return '';
     var s = NS.S.saved[key] || {};
     var dv = info.dev && NS.dev(info.dev);
     var src = [dv && dv.label, NS.ui.appName(info.app), info.t ? NS.fullDate(info.t) : ''].filter(Boolean).join(' · ');
-    return '<button class="item' + (opts.sel ? ' sel' : '') + '" data-a="' + (opts.act || 'evOpen') + '" data-k="' + esc(key) + '"' + (opts.noLp ? '' : h.lp(key)) + '>' + itemThumb(info) + '<span class="ib"><b>' + esc(info.title || '') + '</b><p>' + esc(info.text || '') + '</p><small>' + esc(src) + '</small>' + (s.note ? '<small style="display:block;color:var(--blue)">✎ ' + esc(s.note) + '</small>' : '') + (opts.status ? NS.evidenceBadge(key,opts.requestId) : '') + '</span>' + (opts.check ? '<span class="ck">' + (opts.sel ? NS.ic.check : '') + '</span>' : '') + '</button>';
+    return '<button class="item' + (opts.sel ? ' sel' : '') + '" data-a="' + (opts.act || 'evOpen') + '" data-k="' + esc(key) + '"' + (opts.noLp ? '' : h.lp(key)) + '>' + itemThumb(info) + '<span class="ib"><b>' + esc(info.title || '') + '</b>' + (info.text && info.text!==info.title ? '<p>' + esc(info.text) + '</p>' : '') + '<small>' + esc(src) + '</small>' + (s.note ? '<small style="display:block;color:var(--blue)">✎ ' + esc(s.note) + '</small>' : '') + (opts.status ? NS.evidenceBadge(key,opts.requestId) : '') + '</span>' + (opts.check ? '<span class="ck">' + (opts.sel ? NS.ic.check : '') + '</span>' : '') + '</button>';
   }
 
   var A = NS.apps.evidence = {
@@ -29,6 +39,7 @@
       switch (r.v) {
         case 'thread': return threadView(r);
         case 'devices': return devicesView();
+        case 'exhibit': return exhibitView(r);
         case 'saved': return savedView(r);
         case 'requests': return requestsView();
         case 'request': return requestView(r);
@@ -60,9 +71,19 @@
       if (r.v === 'notes') {
         $$('textarea[data-pn]', v).forEach(function (ta) { ta.addEventListener('input', function () { var n = NS.S.pnotes.filter(function (x) { return x.id === ta.dataset.pn; })[0]; if (n) { n.x = ta.value; n.t2 = Date.now(); NS.save(); } }); });
       }
+      const note = v.querySelector('#ex-note');
+      if (note) note.addEventListener('input', () => {
+        if (NS.isSaved(r.id)) { NS.S.saved[r.id].note=note.value; NS.save(); }
+      });
       if (r.v === 'deduce') bindDeduce(v);
       if (r.v === 'theories') bindTheory(v);
-      var f = v.querySelector('[data-efilter]'); if (f) f.addEventListener('input', function () { var q = NS.norm(f.value); $$('.item', v).forEach(function (row) { row.style.display = !q || NS.norm(row.textContent).indexOf(q) >= 0 ? '' : 'none'; }); });
+      const f=v.querySelector('[data-efilter]');
+      if(f) f.addEventListener('input', function () {
+        const q=NS.norm(f.value), rows=$$('.ex-row,.item:not(.ex-row .item)',v);
+        rows.forEach(row=>{ row.hidden=!!q && !NS.norm(row.textContent).includes(q); });
+        const empty=v.querySelector('.ex-nomatch');
+        if(empty)empty.hidden=!rows.length || rows.some(row=>!row.hidden);
+      });
     },
     act: {
       go: function (el) { ui.push({ v: el.dataset.v, id: el.dataset.id }); },
@@ -88,7 +109,10 @@
         } else { st.pop(); NS.save(); ui.rerender(); ui.sound('err'); ui.toast('Not everything holds up yet'); }
       },
       attItem: function (el) { NS.openItem(el.dataset.k); },
-      tmImg: function (el) { ui.openPhoto(el.dataset.id); },
+      tmImg: function (el) {
+        const film=el.closest('.ex-visual')?.querySelectorAll('.ex-film button');
+        ui.openPhoto(el.dataset.id,film?.length?{list:Array.from(film,b=>b.dataset.id)}:undefined);
+      },
       tmAud: function (el) { ui.openAudioSheet(el.dataset.id); },
       tmDoc: function (el) { ui.push({ v: 'doc', id: el.dataset.id }); },
       poiLevel: function (el) { NS.S.poiMark[el.dataset.id] = el.dataset.l; NS.save(); ui.rerender(); },
@@ -138,26 +162,100 @@
     ];
     var noteTiles = [
       ['requests', 'Leads', reqs.length ? reqs.length + ' open' : 'None open', NS.ic.flag, '#30d158', reqs.length],
-      ['saved', NS.language()==='fr'?'Preuves collectées':'Collected evidence', saved + ' item' + (saved === 1 ? '' : 's'), NS.ic.bookmarkFill, '#ff9f0a', 0],
+      ['saved', NS.language()==='fr'?'Preuves collectées':'Collected evidence', saved + (NS.language()==='fr'?' élément':' item') + (saved === 1 ? '' : 's'), NS.ic.bookmarkFill, '#ff9f0a', 0],
       ['poi', 'People', 'Who’s who, your suspicions', NS.ic.people, '#bf5af2', 0],
       ['timeline', 'Timeline', 'What happened when', NS.ic.timeline, '#ff375f', 0],
       ['compare', 'Compare', 'Side by side', NS.ic.compare, '#5e5ce6', 0],
       ['notes', 'My Notes', NS.S.pnotes.length + ' note' + (NS.S.pnotes.length === 1 ? '' : 's'), NS.ic.edit, '#8e8e93', 0]
     ];
     if (NS.interactTiles) noteTiles = noteTiles.slice(0, 1).concat(NS.interactTiles(), noteTiles.slice(1));
-    var tile = function (t) { return '<button class="evtile" data-a="go" data-v="' + t[0] + '"><span class="ti" style="background:' + t[4] + '">' + t[3] + '</span><b>' + esc(t[1]) + '</b><span>' + esc(t[2]) + '</span>' + (t[5] ? '<span class="badge">' + t[5] + '</span>' : '') + '</button>'; };
-    var html = h.nav({ left: '<span></span>', title: 'Evidence' }) + '<div class="scroll evi">' +
-      '<div class="ltitle"><small>METROPOLITAN POLICE · DIGITAL EVIDENCE</small>Evidence</div>' +
-      '<div class="evcase"><div class="cno">' + esc(M.caseNo || '') + ' · LEAD: DET. KIM SEOKJIN</div><h3>' + esc(M.caseTitle || '') + '</h3><p>' + esc(M.caseLine || '') + '</p><div class="ph"><span>' + esc(phaseLabel() || 'Open') + '</span><span>' + (devs.length - 1) + ' image' + (devs.length === 2 ? '' : 's') + '</span></div></div>' +
-      '<div class="evtiles">' + caseTiles.map(tile).join('') + '</div>' +
-      '<div class="nbhead"><b>Your notebook</b><span>Only you can see this part. It isn’t on his phone.</span></div>' + progressCard() +
+    const fr = NS.language() === 'fr';
+    const tools = caseTiles.concat(noteTiles);
+    const tile = t => '<button class="case-row" data-a="go" data-v="' + t[0] + '">' +
+      '<span class="case-symbol" style="--symbol:' + t[4] + '">' + t[3] + '</span>' +
+      '<span class="case-label"><b>' + esc(t[1]) + '</b><small>' + esc(t[2]) + '</small></span>' +
+      (t[5] ? '<span class="case-count">' + t[5] + '</span>' : '') + NS.ic.chev + '</button>';
+    const r = ui.route?.() || {}, tab = r.sub || 'overview';
+    const segments = [['overview',fr?'Dossier':'Overview'],['collected',fr?'Collectées':'Collected'],['used',fr?'Utilisées':'Used']];
+    const latest = tab==='overview' ? [] : NS.S.savedOrder.slice().reverse().filter(k => inspectable(k) && (NS.evidenceStatus(k)==='used') === (tab==='used'));
+    const controls = h.icbtn(NS.ic.search,'caseSearch','',fr?'Rechercher des preuves':'Search evidence') +
+      h.icbtn(NS.ic.dots,'caseOptions','',fr?'Détails du dossier':'Case details');
+    const card = progressCard(M);
+    const overview = '<div class="case-list">' + ['saved','devices','files','requests','interviews'].map(id=>tools.find(t=>t[0]===id)).filter(Boolean).map(tile).join('') + '</div>' +
+      '<div class="nbhead"><b>Your notebook</b><span>Only you can see this part. It isn’t on his phone.</span></div>' +
+      '<div class="case-list">' + tools.filter(t=>!['saved','files','devices','requests','interviews'].includes(t[0])).map(tile).join('') + '</div>' +
+      '<button class="bigbtn sec" data-a="hint">' + NS.ic.hint + ' Stuck? Get a nudge</button>' +
+      '<div class="gf">Long-press anything on any phone (a message, photo, note, email, document or page) to save it to your notebook. A lead closes when what you saved proves every point.</div>';
+    const html = h.nav({title:'Evidence', right:controls}) +
+      '<div class="scroll evi case-scroll"><div class="case-title"><h1>Evidence</h1><span>' +
+      esc(fr?'Enquête WKPJ':'WKPJ Investigation') + '</span></div>' + card +
       (dedOn ? '<button class="bigbtn" data-a="go" data-v="deduce">' + NS.ic.flag + ' ' + esc(ded.cta || 'Reconstruct the case') + '</button>' : '') +
       (NS.S.ending ? '<button class="bigbtn sec" data-a="replayEnd">Case closed · view final summary</button>' : '') +
-      '<div class="evtiles nb">' + noteTiles.map(tile).join('') + '</div>' +
-      '<button class="bigbtn sec" data-a="hint">' + NS.ic.hint.replace(/20/g, '17') + ' Stuck? Get a nudge</button>' +
-      '<div class="gf" style="margin:0 24px 20px">Long-press anything on any phone (a message, photo, note, email, document or page) to save it to your notebook. A lead closes when what you saved proves every point.</div></div>';
-    return view(html, { grouped: true, cls: 'evi' });
+      '<div class="seg case-switch">' + segments.map(([id,text])=>'<button data-a="caseSegment" data-s="'+id+'" class="'+(id===tab?'on':'')+'" aria-pressed="'+(id===tab)+'">'+text+'</button>').join('') + '</div>' +
+      (tab==='overview' ? overview : collectedRows(latest, tab === 'used')) + '</div>';
+    return view(html, { grouped:true, cls:'evi case-home' });
   }
+
+  A.act.caseSegment = function (el) {
+    const next = Object.assign({},ui.route(),{sub:el.dataset.s});
+    ui.saveScroll(); ui.replace(next);
+  };
+  A.act.caseSearch = function () {
+    ui.push({v:'saved',sub:'search'});
+    const input = document.querySelector('.appwin.on [data-efilter]');
+    if (input) input.focus({preventScroll:true});
+  };
+  A.act.caseOptions = function () {
+    const fr = NS.language()==='fr', m = NS.M;
+    const sheet = ui.sheet({title:fr?'Détails du dossier':'Case details',html:
+      '<div class="case-brief"><small>METROPOLITAN POLICE · DIGITAL EVIDENCE</small><h3>'+esc(m.caseTitle)+'</h3><p>'+
+      esc(m.caseLine)+'</p><p>'+esc(phaseLabel() || 'Open')+'</p><small>'+esc(m.caseNo)+' · LEAD: DET. KIM SEOKJIN</small></div>' +
+      '<button class="bigbtn sec" data-case-help>'+NS.ic.hint+' Stuck? Get a nudge</button>'});
+    sheet.querySelector('[data-case-help]').onclick = () => {ui.closeLayer();showHint(false);};
+  };
+  function collectedRows(keys,used) {
+    const fr = NS.language()==='fr';
+    keys=keys.filter(inspectable);
+    if (!keys.length) return h.empty(used ? (fr?'Aucune preuve utilisée':'No used evidence') : 'Nothing saved yet',
+      used ? (fr?'Les preuves utilisées apparaîtront ici.':'Used evidence will appear here.') : 'Long-press a message, photo or document on any device and choose “Save to Evidence”.');
+    return '<div class="ex-list">' + keys.map(k=>'<div class="ex-row">' +
+      itemRow(k,{act:'inspectSaved',status:true}) + '<button class="ex-source" data-a="evOpen" data-k="'+esc(k)+'" aria-label="'+(fr?'Voir la source':'Open at source')+'">'+NS.ic.link+'</button></div>').join('') + '</div>';
+  }
+  A.act.inspectSaved = function (el) {
+    if (NS.isSaved(el.dataset.k)) ui.push({v:'exhibit',id:el.dataset.k});
+  };
+  A.act.exOptions = function (el) {
+    const b=el.getBoundingClientRect(); ui.itemMenu(el.dataset.k,b.left+b.width/2,b.bottom);
+  };
+  A.act.exFrame = function (el) {
+    const frame=el.closest('.ex-visual');
+    frame.querySelectorAll('.ex-film button').forEach(button=>button.setAttribute('aria-pressed',String(button===el)));
+    const main=frame.querySelector('.ex-full');
+    main.dataset.id=el.dataset.id;
+    main.querySelector('img').src=el.querySelector('img').src;
+    main.querySelector('img').alt=el.querySelector('img').alt;
+  };
+  function exhibitView(r) {
+    const k=r.id, info=NS.isSaved(k) && inspectable(k);
+    if (!info) return view(h.nav({back:'Evidence'}) + h.empty('Nothing saved yet'));
+    const entry=NS.S.saved[k], fr=NS.language()==='fr', key=esc(k);
+    const nav=h.nav({back:'',title:'Evidence',right:h.icbtn(NS.ic.dots,'exOptions',' data-k="'+key+'"',fr?'Options de la preuve':'Evidence options')});
+    const device=entry.dev || info.dev, dev=device && NS.dev(device);
+    const images = (info.rec?.imgs || (info.img?[info.img]:[])).filter(id=>NS.rec('photos',id));
+    const photo = id=>'<img alt="'+esc(NS.rec('photos',id).alt || info.title)+'" src="'+esc(h.photoUrl(id))+'">';
+    const preview = images.length ? '<div class="ex-visual"><button class="ex-full" data-a="tmImg" data-id="'+esc(images[0])+'">'+photo(images[0])+'</button>' +
+      (images.length>1 ? '<div class="ex-film">'+images.map((id,i)=>'<button data-a="exFrame" data-id="'+esc(id)+'" aria-pressed="'+(i===0)+'">'+photo(id)+'</button>').join('')+'</div>':'')+'</div>' :
+      '<button class="ex-quote" data-a="evOpen" data-k="'+key+'">'+itemThumb(info)+'<span>'+esc(info.text || info.title)+'</span></button>';
+    const meta=[['Source',ui.appName(info.app)],[fr?'Appareil':'Device',dev?.label],[fr?'Date et heure':'Date & time',info.t && NS.fullDate(info.t)+' · '+NS.hm(info.t)],[fr?'Lieu':'Location',info.rec?.place],['Conversation',info.table==='convs' && info.sub]];
+    return view(nav+'<div class="scroll evi exhibit">'+preview+'<h2>'+esc(info.title)+'</h2>'+NS.evidenceBadge(k)+
+      (images.length && info.text && info.text!==info.title ? '<p>'+esc(info.text)+'</p>':'')+
+      '<div class="ex-meta"><b>'+(fr?'Détails':'Details')+'</b>'+meta.filter(pair=>pair[1]).map(([a,b])=>'<div><span>'+a+'</span><span>'+esc(b)+'</span></div>').join('')+'</div>'+
+      '<button class="bigbtn" data-a="evOpen" data-k="'+key+'">'+NS.ic.link+' '+(fr?'Voir la source':'Open at source')+'</button>'+
+      '<div class="ex-meta"><label for="ex-note">'+(fr?'Note sur cette preuve':'Note on this item')+'</label><textarea data-verbatim id="ex-note" rows="3" placeholder="'+(fr?'Ajouter une note…':'Add a note…')+'">'+esc(entry.note||'')+'</textarea></div>'+
+      '<button class="bigbtn sec" data-a="compareEx" data-k="'+key+'">'+NS.ic.compare+' '+(fr?'Comparer avec…':'Compare with…')+'</button>'+
+      (NS.requestsVisible().length ? '<button class="bigbtn sec" data-a="openReqs">'+NS.ic.flag+' Leads</button>':'')+'</div>',{grouped:true});
+  }
+  A.act.compareEx = function(el){ui.push({v:'compare',id:el.dataset.k});};
   function threadsView() { return rootView(); }
 
   /* The notebook reads the case milestones. Its entries are personal notes. */
@@ -178,13 +276,20 @@
   function reachedCheckpoints(percent) {
     return checkpoints.filter(function (checkpoint) { return checkpoint.at <= percent; });
   }
-  function progressCard() {
+  function progressCard(M) {
     var percent = storyProgress(), reached = reachedCheckpoints(percent), latest = reached[reached.length - 1];
     var entry = NS.S.theories[latest.id];
     var number = new Intl.NumberFormat(NS.language ? NS.language() : 'en', { style: 'percent' }).format(percent / 100);
-    return '<section class="case-progress"><div class="progress-heading"><b id="story-progress-label">Story progress</b><span>' + esc(number) + '</span></div>' +
+    // Reuse the public report only once it is available on the work phone.
+    const news=NS.rec('web','w_courier_jimin'), picture=news && NS.rec('photos',news.img);
+    const cover=picture && NS.visible(news,NS.mainDev()) && NS.visible(picture,NS.mainDev()) && picture.src
+      ? '<img class="case-photo" alt="" src="'+esc(h.photoUrl(picture.id))+'">' : '';
+    return '<section class="case-progress" style="--p:' + percent + '">' +
+      '<div class="case-cover">'+cover+'<div class="case-text"><small>'+esc(M.caseNo)+'</small><h3>'+esc(M.caseTitle || '')+'</h3>' +
+      '<span>'+esc(phaseLabel() || 'Open')+'</span></div><div class="progress-heading"><i class="ring" aria-hidden="true"></i>' +
+      '<span>'+esc(number)+'</span><b id="story-progress-label">Story progress</b></div></div>' +
       '<progress aria-labelledby="story-progress-label" max="100" value="' + percent + '"></progress>' +
-      '<button data-a="go" data-v="theories" data-id="' + latest.id + '"><span><strong>' +
+      '<button data-a="go" data-v="theories" data-id="' + latest.id + '">'+NS.ic.edit+'<span><strong>' +
       (entry && (entry.suspect || entry.reason) ? 'Revisit my theory' : 'Record a theory') +
       '</strong><small>' + esc(latest.label) + '</small></span>' + NS.ic.chev + '</button></section>';
   }
@@ -280,6 +385,7 @@
     var used=keys.filter(k=>NS.evidenceStatus(k)==='used');
     var collected=keys.filter(k=>NS.evidenceStatus(k)!=='used');
     var filt = keys.filter(function (k) {
+      if(seg==='search')return true;
       if(seg==='used')return used.includes(k);
       if(!collected.includes(k))return false;
       var info = NS.itemInfo(k); if (!info) return false;
@@ -289,9 +395,9 @@
       return ['mail', 'files', 'notes', 'safari', 'calendar', 'phone'].indexOf(info.app) >= 0;
     });
     var html = h.nav({ back: 'Evidence', title: 'Saved' }) + '<div class="scroll evi">' + big(NS.language()==='fr'?'Preuves':'Evidence', NS.language()==='fr'?'Vert : prête · Orange : plus tard · Rouge : non pertinente':'Green: ready · Orange: later · Red: not relevant') +
-      '<div class="seg">' + [['all', NS.language()==='fr'?'Collectées':'Collected'], ['used', (NS.language()==='fr'?'Utilisées':'Used')+' ('+used.length+')']].map(function (s) { return '<button class="' + (seg === s[0] ? 'on' : '') + '" data-a="seg" data-s="' + s[0] + '">' + s[1] + '</button>'; }).join('') + '</div>' +
-      '<div class="searchf">' + NS.ic.search + '<input placeholder="Search saved evidence" data-efilter="1"></div>' +
-      '<div class="grp">' + (filt.length ? filt.map(function (k) { return itemRow(k,{status:true}); }).join('') : NS.h.empty('Nothing saved yet', 'Long-press a message, photo or document on any device and choose “Save to Evidence”.')) + '</div></div>';
+      '<div class="seg">' + [['search', NS.language()==='fr'?'Tout':'All'], ['all', NS.language()==='fr'?'Collectées':'Collected'], ['used', (NS.language()==='fr'?'Utilisées':'Used')+' ('+used.length+')']].map(function (s) { return '<button class="' + (seg === s[0] ? 'on' : '') + '" data-a="seg" data-s="' + s[0] + '">' + s[1] + '</button>'; }).join('') + '</div>' +
+      '<div class="searchf">' + NS.ic.search + '<input placeholder="' + (NS.language()==='fr'?'Rechercher une preuve':'Search saved evidence') + '" data-efilter="1"></div>' +
+      collectedRows(filt, seg==='used') + '<div class="ex-nomatch" hidden>' + esc(NS.language()==='fr'?'Aucun résultat':'No results') + '</div></div>';
     return view(html, { grouped: true });
   }
 
@@ -322,7 +428,7 @@
     keys=keys.filter(k=>NS.evidenceStatus(k)!=='used'||NS.requestAccepts(q,k));
     keys.sort((a,b)=>({green:0,orange:1,red:2,used:3}[NS.evidenceStatus(a,q.id)]-({green:0,orange:1,red:2,used:3}[NS.evidenceStatus(b,q.id)])));
     var html = h.nav({ back: 'Request', title: 'Attach' }) + '<div class="scroll evi">' + big('Attach evidence', 'Choose the saved items that make the case. Only what you send is considered.') +
-      '<div class="searchf">' + NS.ic.search + '<input placeholder="Search saved evidence" data-efilter="1"></div>' +
+      '<div class="searchf">' + NS.ic.search + '<input placeholder="' + (NS.language()==='fr'?'Rechercher une preuve':'Search saved evidence') + '" data-efilter="1"></div>' +
       '<div class="grp">' + (keys.length ? keys.map(function (k) { return itemRow(k, { act: 'toggleSel', check: true, sel: sel.items.indexOf(k) >= 0, noLp: true, status:true, requestId:q.id }); }).join('') : NS.h.empty('No saved evidence', 'Save items from the devices first.')) + '</div></div>' +
       '<div style="position:absolute;left:0;right:0;bottom:24px;z-index:30"><button class="bigbtn" id="sendReq" data-a="sendReq" data-id="' + esc(q.id) + '"' + (sel.items.length ? '' : ' disabled') + '>' + (sel.items.length ? 'Check ' + sel.items.length + ' item' + (sel.items.length > 1 ? 's' : '') : 'Select evidence') + '</button></div>';
     return view(html, { grouped: true });
@@ -366,19 +472,25 @@
   function timelineView(r) {
     var seg = r.sub || 'all';
     var ents = NS.list('timeline', function (t) { return NS.okReal(t.req); }).map(function (t) { return { t: t.t, x: t.x, kind: t.kind || 'fact', src: t.src }; });
-    if (seg !== 'facts') NS.S.savedOrder.forEach(function (k) { var i = NS.itemInfo(k); if (i && i.t) ents.push({ t: i.t, x: (i.title ? NS.tr(i.title) + ' · ' : '') + NS.excerpt(i.text,120), kind: 'saved', key: k }); });
+    if (seg !== 'facts') NS.S.savedOrder.forEach(function (k) { var i = inspectable(k); if (i && i.t) ents.push({ t: i.t, x: [NS.tr(i.title||''), i.text && i.text!==i.title ? NS.excerpt(i.text,120) : ''].filter(Boolean).join(' · '), kind: 'saved', key: k }); });
     if (seg === 'facts') ents = ents.filter(function (e) { return e.kind !== 'saved'; });
     ents.sort(function (a, b) { return a.t < b.t ? -1 : 1; });
-    var lastY = null;
+    var lastY = null, fr=NS.language()==='fr';
     var html = h.nav({ back: 'Evidence', title: 'Timeline' }) + '<div class="scroll evi">' + big('Timeline', 'Verified facts, statements and your saved items, in order.') +
       '<div class="seg">' + [['all', 'Everything'], ['facts', 'Case record only']].map(function (s) { return '<button class="' + (seg === s[0] ? 'on' : '') + '" data-a="seg" data-s="' + s[0] + '">' + s[1] + '</button>'; }).join('') + '</div>' +
       '<div class="tl">' + ents.map(function (e) {
         var y = (e.t || '').slice(0, 4), yh = '';
-        if (y !== lastY) { yh = '<div style="font-size:20px;font-weight:800;margin:10px 0 10px -8px">' + esc(y) + '</div>'; lastY = y; }
+        if (y !== lastY) { yh = (lastY===null?'':'</details>')+'<details class="tl-year" open><summary>'+esc(y)+'</summary>'; lastY = y; }
         var col = e.kind === 'fact' ? 'var(--green)' : e.kind === 'claim' ? 'var(--orange)' : e.kind === 'speculation' ? 'var(--purple)' : 'var(--blue)';
-        var lab = { fact: 'VERIFIED', claim: 'STATEMENT', saved: 'SAVED', speculation: 'UNVERIFIED' }[e.kind] || e.kind.toUpperCase();
-        return yh + '<div class="tle" style="--c:' + col + '"' + (e.key ? ' data-a="evOpen" data-k="' + esc(e.key) + '" role="button"' : '') + '><small>' + esc(NS.fullDate(e.t).replace(/, \d{4}$/, '')) + ' · ' + esc(NS.hm(e.t)) + '<span class="tg ' + e.kind + '">' + lab + '</span></small><p>' + esc(e.x) + '</p></div>';
-      }).join('') + (ents.length ? '' : NS.h.empty('Nothing yet')) + '</div></div>';
+        const lab = (fr ? {fact:'VÉRIFIÉ',claim:'DÉCLARATION',saved:'ENREGISTRÉ',speculation:'NON VÉRIFIÉ'} :
+          {fact:'VERIFIED',claim:'STATEMENT',saved:'SAVED',speculation:'UNVERIFIED'})[e.kind] || e.kind.toUpperCase();
+        const date=esc(NS.fullDate(e.t).replace(/, \d{4}$/, '')) + ' · ' + esc(NS.hm(e.t));
+        const summary='<small>'+date+'<span class="tg '+e.kind+'">'+lab+'</span></small><p>'+esc(e.x)+'</p>';
+        // A case fact can stand alone. Only link material the player has actually saved.
+        if(!e.key)return yh+'<div class="tle" style="--c:'+col+'">'+summary+'</div>';
+        return yh+'<details class="tle" style="--c:'+col+'"><summary>'+summary+'</summary><div class="ex-row">'+
+          itemRow(e.key,{act:'inspectSaved',status:true})+'</div></details>';
+      }).join('') + (ents.length ? '</details>' : NS.h.empty('Nothing yet')) + '</div></div>';
     return view(html, { grouped: true });
   }
 
@@ -524,7 +636,11 @@
       });
       return dv || null;
     }
-    var r = NS.rec(t, p.slice(1).join(':')); if (!r || !NS.okReal(r.req)) return null;
+    var r = NS.rec(t, p.slice(1).join(':')); if (!r) return null;
+    // A web page behind a search is reachable: the player only has to type one of its keywords.
+    if (t === 'web' && (r.kw || []).length && deviceOpen(work) && (!r.t || NS.timeOk(r.t, work)) &&
+        [].concat(r.req || []).every(function (term) { return String(term).split('|').some(function (a) { return a.trim().indexOf('search:') === 0; }) || NS.okReal(term); })) return work;
+    if (!NS.okReal(r.req)) return null;
     if (r.deleted && !NS.okReal(r.delReq || 'never')) return null;
     if (t === 'posts') return NS.devList().some(function (d) { return (d.apps || []).indexOf(r.app || 'glimpse') >= 0 && deviceOpen(d.id) && NS.visible(r, d.id) && r.t <= NS.socialNow(d.id); }) || null;
     var devs = !r.device || r.device === 'evidence' ? [work] : [].concat(r.device);
@@ -622,18 +738,212 @@
   ui.actions.hintItem = function (el) { ui.closeLayer(); NS.openItem(el.dataset.k); };
   ui.actions.hintFile = function (el) { ui.closeLayer(); ui.openEvidence({v:el.dataset.v, id:el.dataset.id}); };
   ui.actions.hintRecording = function (el) { ui.closeLayer(); NS.openItem('audio:' + el.dataset.id); };
+  /* ---------- the full guide (12 Dec): "Have you checked…?" then "Show me exactly" ----------
+     Built from the game data for whatever the player needs right now, so it covers every lead,
+     interview and blocker, including ones added later. Level 1 names the phone and the app;
+     level 2 names the item, opens it and says how to save and attach it. */
+  var FR = function () { return NS.language() === 'fr'; };
+  var APPS = { messages: ['Messages', 'Messages'], notes: ['Notes', 'Notes'], mail: ['Mail', 'Mail'], safari: ['Safari', 'Safari'],
+    calendar: ['Calendar', 'Calendrier'], voicememos: ['Voice Memos', 'Dictaphone'], phone: ['Phone', 'Téléphone'], photos: ['Photos', 'Photos'],
+    glimpse: ['Instagram', 'Instagram'], chirp: ['X', 'X'], reddit: ['Reddit', 'Reddit'], spotify: ['Spotify', 'Spotify'],
+    files: ['Evidence → Case Files', 'Preuves → Dossiers d’enquête'], evidence: ['Evidence', 'Preuves'] };
+  function appName(a) { var n = APPS[a] || [a, a]; return FR() ? n[1] : n[0]; }
+  function devName(id) { return id === NS.mainDev() ? (FR() ? 'le téléphone de travail de Seokjin' : 'Seokjin’s work phone') : NS.tr(NS.dev(id).label || id).replace(/^L(['’])/, 'l$1'); }
+  function q(s) { return FR() ? '« ' + s + ' »' : '“' + s + '”'; }
+  function haveKey(k) { return NS.S.savedOrder.indexOf(k) >= 0 && (k.indexOf('audio:') !== 0 || NS.has('heard:' + k.slice(6))); }
+  // Where an item lives: phone, app, the place inside the app, and its name as the player sees it.
+  function placeOf(key) {
+    var dev = reachableKey(key); if (!dev) return null;
+    var p = String(key).split(':'), t = p[0], id = p.slice(1).join(':'), info = NS.itemInfo(key) || {}, r = info.rec || {};
+    var d = typeof dev === 'string' ? dev : NS.mainDev(), app = info.app || 'evidence', where = [], name = info.title || '';
+    if (t === 't') { d = NS.mainDev(); app = 'messages'; name = FR() ? 'ta conversation avec Namjoon' : 'your chat with Namjoon'; }
+    else if (t === 'm') {
+      var c = NS.rec('convs', p[1]); app = c.app || 'messages'; name = NS.convTitle(c, d);
+      if (c.folder && c.folder[d] === 'archived') where.push(FR() ? 'Archivé' : 'Archived');
+      if ((info.msg || {}).del) where.push(FR() ? 'messages récupérés' : 'recovered messages');
+      if (app !== 'messages') where.push(FR() ? 'messages privés' : 'direct messages');
+    } else if (t === 'docs' && (!r.device || r.device === 'evidence')) { app = 'files'; d = NS.mainDev(); }
+    else if (t === 'docs') { app = 'mail'; where.push(FR() ? 'pièce jointe' : 'attachment'); }
+    else if (t === 'audio') { app = r.kind === 'voicemail' ? 'phone' : 'voicememos'; if (r.kind === 'voicemail') where.push(FR() ? 'Messagerie' : 'Voicemail'); if (!r.device || r.device === 'evidence') { app = 'voicememos'; d = NS.mainDev(); } }
+    else if (t === 'calls') { where.push(FR() ? 'Appels récents' : 'Recents'); }
+    else if (t === 'contacts') { where.push('Contacts'); }
+    else if (t === 'photos') { if (r.hidden) where.push(FR() ? 'Albums → Caché' : 'Albums → Hidden'); else if (r.deleted) where.push(FR() ? 'Albums → Supprimé récemment' : 'Albums → Recently Deleted'); else if (r.shot) where.push(FR() ? 'Captures d’écran' : 'Screenshots'); }
+    else if (t === 'web') { var kw = (r.kw || [])[0]; if (kw) where.push((FR() ? 'cherche ' : 'search ') + q(NS.tr(kw))); }
+    else if (t === 'cal') { name = name + ' · ' + NS.fullDate(r.start || r.t); }
+    else if (t === 'posts') { d = NS.devList().map(function (x) { return x.id; }).find(function (x) { return (NS.dev(x).apps || []).indexOf(r.app || 'glimpse') >= 0 && deviceOpen(x) && NS.visible(r, x); }) || d; app = r.app || 'glimpse'; }
+    if (t === 'notes' && r.lock && !NS.has('solved:' + id)) where.push(FR() ? 'verrouillée' : 'locked');
+    return { key: key, dev: d, app: app, where: where, name: NS.tr(name), recording: t === 'audio', lock: t === 'notes' && r.lock && !NS.has('solved:' + id) ? r.lock : null };
+  }
+  function leadOfHint(h) { var m = String(h && h.until || '').match(/req:(r_\w+)/); return m && NS.rec('requests', m[1]); }
+  function leadChecks(r) {
+    var keys = [];
+    if (r.proofPairs) {
+      if (!r.proofPairs.some(function (pair) { return pair.every(haveKey); })) {
+        var pair = r.proofPairs.find(function (pr) { return pr.every(function (k) { return haveKey(k) || reachableKey(k); }); }) || r.proofPairs[0];
+        pair.forEach(function (k) { if (!haveKey(k)) keys.push({ key: k, label: '' }); });
+      }
+    } else (r.groups || []).forEach(function (g) {
+      if (g.any.some(haveKey)) return;
+      var k = g.any.find(function (x) { return reachableKey(x); });
+      keys.push({ key: k || null, label: g.label });
+    });
+    return keys;
+  }
+  function interviewChecks(iv) {
+    var st = NS.S.iv && NS.S.iv[iv.id] || {}, out = [];
+    (iv.steps || []).forEach(function (s, i) {
+      if (s.type !== 'press' || i < (st.s || 0) || (st.broke || {})[s.id]) return;
+      if ((s.accept || []).some(haveKey)) return;
+      out.push({ key: (s.accept || []).find(function (k) { return reachableKey(k); }) || null, label: '' });
+    });
+    return out;
+  }
+  // What the player needs now: the open lead the current hint is about, otherwise the required blocker.
+  function objective() {
+    var h = NS.currentHint(), lead = leadOfHint(h), need = requiredLeadIds(), p = NS.stuckPointer();
+    if (h && !lead) return null;                       // passcodes, reconstruction, reports: the written hints already end with the answer
+    if (lead && (need[lead.id] || !p)) return NS.okReal(lead.req) ? { kind: 'lead', rec: lead } : (pointerForRecord(lead, 0) ? { kind: 'item', ptr: pointerForRecord(lead, 0) } : null);
+    if (!p) return null;
+    if (p.kind === 'lead') return { kind: 'lead', rec: NS.rec('requests', p.id) };
+    if (p.kind === 'interview') return { kind: 'interview', rec: NS.rec('interviews', p.id) };
+    if (p.kind === 'deduce') return null;
+    return { kind: 'item', ptr: p };
+  }
+  function guideChecks(o) {
+    if (o.kind === 'lead') return leadChecks(o.rec);
+    if (o.kind === 'interview') return interviewChecks(o.rec);
+    if (o.ptr.kind === 'phone') return [{ phone: o.ptr.id, label: '' }];
+    return [{ key: o.ptr.key, label: '', read: true }];
+  }
+  function guideTitle(o) { return o.kind === 'item' ? '' : q(NS.tr(o.rec.title)); }
+  function openLeadButton(o) {
+    if (o.kind === 'lead') return '<button class="bigbtn sec" data-a="hintFile" data-v="request" data-id="' + esc(o.rec.id) + '" data-verbatim>' + esc(FR() ? 'Ouvrir la piste ' + guideTitle(o) : 'Open the lead ' + guideTitle(o)) + '</button>';
+    if (o.kind === 'interview') return '<button class="bigbtn sec" data-a="hintFile" data-v="interview" data-id="' + esc(o.rec.id) + '" data-verbatim>' + esc(FR() ? 'Ouvrir l’audition ' + guideTitle(o) : 'Open the interview ' + guideTitle(o)) + '</button>';
+    return '';
+  }
+  /* Floating Evidence tab bar on every section root (design pass, 12 Dec). */
+  var EV_TABS = [
+    ['root', 'Case', '<svg viewBox="0 0 24 24"><path d="M3 7.2c0-1 .8-1.7 1.7-1.7h4.5l2 2h8.1c1 0 1.7.8 1.7 1.7v8.6c0 1-.8 1.7-1.7 1.7H4.7c-1 0-1.7-.8-1.7-1.7z" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>'],
+    ['requests', 'Leads', '<svg viewBox="0 0 24 24"><path d="M5 21V4m0 0h11l-2 4 2 4H5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/></svg>'],
+    ['interviews', 'Interviews', '<svg viewBox="0 0 24 24"><path d="M20 11.5a8 8 0 0 1-11.6 7.1L4 20l1.4-4.1A8 8 0 1 1 20 11.5z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>'],
+    ['board', 'Board', '<svg viewBox="0 0 24 24"><circle cx="6" cy="7" r="2.4" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="18" cy="6" r="2.4" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="12" cy="17.5" r="2.4" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="m8.2 7.6 7.6-1.2M7.2 9.1l3.6 6.3m6-7.3-3.4 7.3" fill="none" stroke="currentColor" stroke-width="1.4"/></svg>'],
+    ['timeline', 'Timeline', '<svg viewBox="0 0 24 24"><path d="M6 4v16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="6" cy="7" r="2" fill="currentColor"/><circle cx="6" cy="17" r="2" fill="currentColor"/><path d="M11 7h8M11 12h6M11 17h8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>']
+  ];
+  NS.evTabsHtml = function (r) {
+    var st = ui.navOf('evidence'), here = r && r.v || 'root';
+    // The board is a full canvas with its own tray, so it keeps its back button instead of the tab bar.
+    if (st.length > 2 || here === 'board' || !EV_TABS.some(function (t) { return t[0] === here; })) return '';
+    return '<nav class="evtabs glass" aria-label="Evidence">' + EV_TABS.filter(t=>t[0]!=='board'||NS.okReal('phase:1')).map(function (t) {
+      return '<button data-a="evTab" data-v="' + t[0] + '"' + (t[0] === here ? ' class="on" aria-current="page"' : '') + '>' + t[2] + '<span>' + t[1] + '</span></button>';
+    }).join('') + '</nav>';
+  };
+  ui.actions.evTab = function (el) {
+    var st = ui.navOf('evidence'), v = el.dataset.v; if ((ui.route() || {}).v === v) return;
+    if(v==='board' && !NS.okReal('phase:1'))return;
+    ui.saveScroll(); st.length = 1; if (v !== 'root') st.push({ v: v }); NS.save(); ui.renderView();
+  };
+  NS.stuckGuide = function () { var o = objective(); return o && { kind: o.kind, id: o.rec && o.rec.id, checks: guideChecks(o).map(function (c) { return c.phone ? { phone: c.phone } : { key: c.key, label: c.label, place: c.key && placeOf(c.key) }; }) }; };
+  function guideButton() { return objective() ? '<button class="bigbtn sec" data-a="guideWhere" style="margin:14px 0 4px" data-verbatim>' + esc(FR() ? 'Toujours bloqué ? Où regarder' : 'Still stuck? Show me where to look') + '</button>' : ''; }
+  function showGuide(exact) {
+    var o = objective(); if (!o) { showHint(false); return; }
+    var checks = guideChecks(o), fr = FR(), html = '';
+    if (!checks.length) {
+      html = '<p class="hintp" data-verbatim>' + esc(fr ? (o.kind === 'interview' ? 'Tu as déjà ce qu’il faut pour cette audition. Ouvre-la et présente tes preuves quand il nie.' : 'Tu as déjà enregistré tout ce qu’il faut pour ' + guideTitle(o) + '. Ouvre la piste, touche « Joindre des preuves », choisis les éléments en vert et envoie.')
+        : (o.kind === 'interview' ? 'You already have what this interview needs. Open it and present your evidence when he denies something.' : 'You’ve already saved everything ' + guideTitle(o) + ' needs. Open the lead, tap Attach evidence, pick the green items and send.')) + '</p>' + openLeadButton(o);
+      ui.sheet({ title: fr ? 'Où regarder' : 'Where to look', html: html }); return;
+    }
+    if (o.kind !== 'item') html += '<p class="hintp" data-verbatim>' + esc(fr ? (o.kind === 'lead' ? 'Pour la piste ' : 'Pour l’audition ') + guideTitle(o) + ' :' : 'For ' + (o.kind === 'lead' ? 'the lead ' : 'the interview ') + guideTitle(o) + ':') + '</p>';
+    checks.forEach(function (c, i) {
+      var pl = c.key && placeOf(c.key), line, extra = '', btn = '';
+      if (c.phone) {
+        line = exact ? (fr ? 'Ouvre ' + devName(c.phone) + ' : Preuves → Copies des téléphones, puis parcours ses applis.' : 'Open ' + devName(c.phone) + ': Evidence → Forensic images, then look through its apps.')
+          : (fr ? 'As-tu ouvert ' + devName(c.phone) + ' ? (Preuves → Copies des téléphones)' : 'Have you opened ' + devName(c.phone) + '? (Evidence → Forensic images)');
+        btn = exact ? '<button class="bigbtn sec" data-a="hintPhone" data-id="' + esc(c.phone) + '" data-verbatim>' + esc(fr ? 'Ouvrir ce téléphone' : 'Open this phone') + '</button>' : '';
+      } else if (!pl) {
+        line = fr ? 'Ce qu’il te manque n’est pas encore accessible. Avance sur les autres pistes ou relis les nouveaux messages de Namjoon.' : 'What you need isn’t reachable yet. Work on the other leads or reread Namjoon’s latest messages.';
+      } else if (!exact) {
+        line = pl.recording
+          ? (fr ? 'As-tu écouté jusqu’au bout un enregistrement dans ' + appName(pl.app) + ' sur ' + devName(pl.dev) + ' ?' : 'Have you played a recording all the way through in ' + appName(pl.app) + ' on ' + devName(pl.dev) + '?')
+          : (fr ? 'As-tu regardé dans ' + appName(pl.app) + ' sur ' + devName(pl.dev) + ' ?' : 'Have you checked ' + appName(pl.app) + ' on ' + devName(pl.dev) + '?');
+        if (pl.where.length && pl.where.some(function (w) { return /Archiv|Hidden|Caché|Deleted|Supprimé|Voicemail|Messagerie|Recents|récents|récupérés|recovered|search|cherche/.test(w); }))
+          extra = (fr ? 'Pense à regarder : ' : 'Don’t forget: ') + pl.where.map(function (w) { return /^(search|cherche) /.test(w) ? (fr ? 'une recherche' : 'a search') : w; }).join(' · ');
+      } else {
+        line = (fr ? 'Ouvre ' : 'Open ') + q(pl.name) + (fr ? ' dans ' : ' in ') + appName(pl.app) + (pl.where.length ? ' → ' + pl.where.join(' → ') : '') + (fr ? ' sur ' : ' on ') + devName(pl.dev) + '.';
+        extra = pl.recording ? (fr ? 'Lance-le jusqu’au bout, ou ouvre la transcription et lis chaque ligne.' : 'Play it to the end, or open the transcript and read every line.')
+          : pl.lock ? (fr ? 'La note est verrouillée. Indice : ' : 'The note is locked. Clue: ') + q(NS.tr(pl.lock.hint || '')) + ((pl.lock.help || []).length ? ' · ' + NS.tr(pl.lock.help[pl.lock.help.length - 1]) : '')
+          : c.read ? (fr ? 'Ouvre-le et lis-le jusqu’au bout.' : 'Open it and read it all the way through.')
+          : (fr ? 'Appuie longuement dessus (clic droit sur ordinateur), puis « Ajouter aux preuves ».' : 'Press and hold it (right-click on a computer), then Save to Evidence.');
+        btn = '<button class="bigbtn sec" data-a="hintItem" data-k="' + esc(pl.key) + '" data-verbatim>' + esc(fr ? 'L’ouvrir' : 'Open it') + '</button>';
+      }
+      html += '<div class="hintstep"><span>' + (i + 1) + '</span><p data-verbatim>' + (c.label ? '<b>' + esc(NS.tr(c.label)) + '</b><br>' : '') + esc(line) + (extra ? '<br><small>' + esc(extra) + '</small>' : '') + '</p></div>' + btn;
+    });
+    if (exact && o.kind !== 'item') html += '<p class="hintp" data-verbatim>' + esc(fr ? (o.kind === 'lead' ? 'Ensuite, ouvre la piste, touche « Joindre des preuves » et choisis ces éléments.' : 'Ensuite, ouvre l’audition et présente ces éléments quand il nie.') : (o.kind === 'lead' ? 'Then open the lead, tap Attach evidence and pick these items.' : 'Then open the interview and present these items when he denies something.')) + '</p>' + openLeadButton(o);
+    if (!exact) html += '<button class="bigbtn sec" data-a="guideExact" style="margin:14px 0 4px" data-verbatim>' + esc(fr ? 'Voir la solution' : 'Show the solution') + '</button>';
+    NS.flag('guide:' + (exact ? 'exact' : 'where'));
+    ui.sheet({ title: exact ? 'Solution' : (fr ? 'Où regarder' : 'Where to look'), html: html });
+  }
+  NS.showGuide = showGuide;
+  ui.actions.guideWhere = function () { ui.closeLayer(); setTimeout(function () { showGuide(false); }, 280); };
+  ui.actions.guideExact = function () { ui.closeLayer(); setTimeout(function () { showGuide(true); }, 280); };
   function showHint(more) {
+    // A required blocker comes before an optional lead's hint (an open side lead must not hide the stall).
+    var h = NS.currentHint(), hl = leadOfHint(h);
+    if (h && hl && !requiredLeadIds()[hl.id] && NS.stuckPointer()) {
+      ui.sheet({ title: 'Stuck?', html: outstandingReview() + guideButton() }); return;
+    }
     var res = NS.askHint(more);
     if (res.none) {
-      ui.sheet({ title: 'Stuck?', html: outstandingReview() || (awaitingInterviewReview() ? interviewReviewPrompt()
-        : '<p class="hintp">Nothing is blocking you right now. Read what’s new on his phone, then go back over the older phones with what you know now.</p>') });
+      ui.sheet({ title: 'Stuck?', html: (outstandingReview() || (awaitingInterviewReview() ? interviewReviewPrompt()
+        : '<p class="hintp">Nothing is blocking you right now. Read what’s new on his phone, then go back over the older phones with what you know now.</p>')) + guideButton() });
       return;
     }
     var html = res.shown.map(function (x, i) { return '<div class="hintstep"><span>' + (i + 1) + '</span><p>' + esc(x) + '</p></div>'; }).join('') +
-      (res.shown.length < res.total ? '<button class="bigbtn sec" data-a="hintMore" style="margin:14px 0 4px">Show a bigger nudge</button>' : '<p class="hintp" style="opacity:.7">That’s the whole answer.</p>');
+      (res.shown.length < res.total ? '<button class="bigbtn sec" data-a="hintMore" style="margin:14px 0 4px">Show a bigger nudge</button>' : '<p class="hintp" style="opacity:.7">That’s the whole answer.</p>' + guideButton());
     ui.sheet({ title: 'Stuck?', html: html });
   }
   NS.showHint = showHint;
+
+  /* ---------- offer help after a long stall (12 Dec) ----------
+     Counts only active play (page visible, input in the last 90 s). Progress is measured on what
+     the player needs, not on browsing: leads, interviews, phase, and how many items the guide
+     still lists. After "Not now" the next offer waits twice as long. Off in Settings → Investigation. */
+  var STALL = function () { return Number(window.NS_STUCK_OFFER_SECS) || 600; };
+  var TICK = function () { return Number(window.NS_STUCK_TICK_SECS) || 15; };
+  var lastInput = Date.now();
+  ['pointerdown', 'keydown', 'touchstart', 'wheel'].forEach(function (e) { window.addEventListener(e, function () { lastInput = Date.now(); }, { passive: true, capture: true }); });
+  function offerTarget() {
+    if (NS.S.pending && NS.S.pending.length) return null;          // something is already on its way
+    var o = objective(); if (o) return { guide: true, sig: o.kind + ':' + (o.rec ? o.rec.id : o.ptr.key || o.ptr.id) + ':' + guideChecks(o).length };
+    var h = NS.currentHint(); return h ? { hint: h, sig: 'hint:' + h.id } : null;
+  }
+  function stallSignature(t) {
+    return [Object.keys(NS.S.reqDone || {}).length, Object.keys(NS.S.ivFiledAt || {}).length, NS.S.savedOrder.length > 0 ? 1 : 0,
+      Object.keys(NS.S.flags).filter(function (f) { return f.indexOf('phase:') === 0; }).length, t ? t.sig : 'none'].join('|');
+  }
+  function offerHelp(t) {
+    var fr = FR(), st = NS.S.stall;
+    ui.dialog({ title: fr ? 'Un coup de main ?' : 'Need a hand?',
+      text: fr ? 'L’enquête n’avance plus depuis un moment. Tu veux un indice, ou directement la solution ? (Tu peux désactiver ces propositions dans Réglages → Enquête.)'
+               : 'The case hasn’t moved for a while. Want a clue, or the solution? (You can turn these offers off in Settings → Investigation.)',
+      buttons: [
+        { label: fr ? 'Où regarder ?' : 'Where should I look?', pri: true, fn: function () { setTimeout(function () { if (t.guide) showGuide(false); else showHint(false); }, 280); } },
+        { label: fr ? 'Voir la solution' : 'Show the solution', fn: function () { if (t.hint) NS.S.hintStep[t.hint.id] = (t.hint.steps || []).length; NS.flag('guide:answer'); setTimeout(function () { if (t.guide) showGuide(true); else showHint(false); }, 280); } },
+        { label: fr ? 'Pas maintenant' : 'Not now', fn: function () { st.snoozes = (st.snoozes || 0) + 1; NS.save(); } }
+      ] });
+  }
+  function stallTick() {
+    var S = NS.S; if (!S || !S.introDone || S.ending || NS.preview.all || NS.preview.studio || !NS.D) return;
+    if (S.settings.noStuckOffer || document.hidden || Date.now() - lastInput > 90000) return;
+    var t = offerTarget(), sig = stallSignature(t), st = S.stall || (S.stall = { sig: sig, secs: 0, snoozes: 0 });
+    if (st.sig !== sig) { st.sig = sig; st.secs = 0; st.snoozes = 0; NS.save(); return; }
+    st.secs += TICK();
+    if (!t || st.secs < STALL() * (1 + (st.snoozes || 0))) return;
+    var layer = document.getElementById('layer');
+    if (layer && layer.querySelector('.on')) return;                // never on top of another sheet or dialog
+    st.secs = 0; NS.save(); offerHelp(t);
+  }
+  NS.stallTick = stallTick;
+  setTimeout(function loop() { try { stallTick(); } catch (e) { } setTimeout(loop, TICK() * 1000); }, TICK() * 1000);
   ui.actions.hintMore = function () { ui.closeLayer(); setTimeout(function () { showHint(true); }, 280); };
 })();
 
