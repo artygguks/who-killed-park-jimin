@@ -1,0 +1,425 @@
+{
+  "a_int_kang": {
+    "lines/0/x": {
+      "source": "Before the students come in, is there a room we can use where the corridor can’t hear us?",
+      "fr": "Avant de recevoir les élèves, est-ce qu'on peut utiliser une salle où personne ne nous entendra depuis le couloir ?",
+      "es": "Antes de recibir a los alumnos, ¿hay alguna sala que podamos usar sin que nos oigan desde el pasillo?"
+    },
+    "lines/1/x": {
+      "source": "There’s a conference room upstairs. The door closes properly. Do you need someone to sit in?",
+      "fr": "Il y a une salle de réunion à l'étage. La porte ferme correctement. Vous avez besoin que quelqu'un soit présent ?",
+      "es": "Hay una sala de reuniones arriba. La puerta cierra bien. ¿Necesitan que esté presente alguien?"
+    },
+    "lines/2/x": {
+      "source": "Who keeps Jimin’s school records? We’ll need his attendance and disciplinary file. Is counselling kept separately?",
+      "fr": "Qui tient le dossier scolaire de Jimin ? Il nous faudra le relevé des présences et le dossier disciplinaire. Les consultations psychologiques sont enregistrées séparément ?",
+      "es": "¿Quién lleva el expediente escolar de Jimin? Necesitaremos su registro de asistencia y su expediente disciplinario. ¿Las citas de orientación se registran aparte?"
+    },
+    "lines/3/x": {
+      "source": "The school office has the first two. I’ll ask the counsellor whom you should contact for the rest. His father called me this morning.",
+      "fr": "Le secrétariat dispose des deux premiers. Je demanderai à la psychologue à qui vous adresser pour le reste. Son père m'a appelé ce matin.",
+      "es": "Secretaría tiene los dos primeros. Le preguntaré a la orientadora a quién deben dirigirse para lo demás. Su padre me llamó esta mañana."
+    },
+    "lines/4/x": {
+      "source": "Mayor Park called you? What did he ask for?",
+      "fr": "Le maire Park vous a appelé ? Qu'est-ce qu'il vous a demandé ?",
+      "es": "¿Lo llamó el alcalde Park? ¿Qué le pidió?"
+    },
+    "lines/5/x": {
+      "source": "Discretion. A scandal like this, with families waiting in the hall—",
+      "fr": "De la discrétion. Un scandale pareil, avec les familles qui attendent dans le hall...",
+      "es": "Discreción. Un escándalo así, con las familias esperando en el vestíbulo..."
+    },
+    "lines/6/x": {
+      "source": "A scandal?",
+      "fr": "Un scandale ?",
+      "es": "¿Un escándalo?"
+    },
+    "lines/7/x": {
+      "source": "A tragedy. Excuse me. There are parents out there who still don’t know what to tell their children.",
+      "fr": "Un drame. Excusez-moi. Certains parents ne savent toujours pas quoi dire à leurs enfants.",
+      "es": "Una tragedia. Disculpe. Hay padres ahí fuera que aún no saben qué decirles a sus hijos."
+    },
+    "lines/8/x": {
+      "source": "Last year Choi Sehyun died at the same building. What changed here afterward?",
+      "fr": "L'année dernière, Choi Sehyun est mort au même bâtiment. Qu'est-ce qui a changé ici depuis ?",
+      "es": "El año pasado Choi Sehyun murió en ese mismo edificio. ¿Qué ha cambiado aquí desde entonces?"
+    },
+    "lines/9/x": {
+      "source": "We extended counselling hours. There’s a peer support programme now. We also added cameras at the roof access.",
+      "fr": "Nous avons élargi les horaires des consultations psychologiques. Nous avons désormais un programme d'entraide entre élèves. Nous avons aussi ajouté des caméras à l'accès au toit.",
+      "es": "Ampliamos el horario de atención psicológica. Ahora tenemos un programa de apoyo entre alumnos. También instalamos cámaras en el acceso a la azotea."
+    },
+    "lines/10/x": {
+      "source": "Then who can show us last night’s footage?",
+      "fr": "Alors qui peut nous montrer les images d'hier soir ?",
+      "es": "Entonces, ¿quién puede enseñarnos las grabaciones de anoche?"
+    },
+    "lines/11/x": {
+      "source": "From the roof access? Those cameras have been down for about a week.",
+      "fr": "De l'accès au toit ? Ces caméras sont en panne depuis une semaine environ.",
+      "es": "¿Del acceso a la azotea? Esas cámaras llevan alrededor de una semana averiadas."
+    },
+    "lines/12/x": {
+      "source": "When you say those cameras, do you mean the whole building or the roof access specifically?",
+      "fr": "Quand vous dites ces caméras, vous parlez de l'ensemble du bâtiment ou précisément de l'accès au toit ?",
+      "es": "Cuando dice esas cámaras, ¿se refiere a todo el edificio o solo al acceso a la azotea?"
+    },
+    "lines/13/x": {
+      "source": "The roof access. Maintenance booked a technician for Monday.",
+      "fr": "De l'accès au toit. Le service technique a prévu l'intervention d'un technicien lundi.",
+      "es": "Al acceso a la azotea. Mantenimiento ha concertado una visita del técnico para el lunes."
+    },
+    "lines/14/x": {
+      "source": "Who has the original repair request? I’d like the date it went in.",
+      "fr": "Qui a la demande d'intervention originale ? J'aimerais connaître sa date de dépôt.",
+      "es": "¿Quién tiene la solicitud de reparación original? Quisiera saber cuándo se presentó."
+    },
+    "lines/15/x": {
+      "source": "The facilities office. I’ll have them send you the request as it was filed.",
+      "fr": "Le service technique. Je leur demanderai de vous transmettre la demande telle qu'elle a été enregistrée.",
+      "es": "Mantenimiento. Les pediré que les envíen la solicitud tal como se registró."
+    }
+  },
+  "a_int_tae": {
+    "lines/0/x": {
+      "source": "How would you describe your friendship with Jimin now?",
+      "fr": "Comment tu décrirais ton amitié avec Jimin aujourd'hui ?",
+      "es": "¿Cómo describirías tu amistad con Jimin ahora?"
+    },
+    "lines/1/x": {
+      "source": "Now? There isn't one. We stopped speaking last year. I don't know why everybody keeps calling me his friend.",
+      "fr": "Aujourd'hui ? Y en a plus. On a arrêté de se parler l'année dernière. Je sais pas pourquoi tout le monde continue à dire que je suis son pote.",
+      "es": "¿Ahora? No hay ninguna. Dejamos de hablar el año pasado. No sé por qué todos siguen diciendo que soy su amigo."
+    },
+    "lines/2/x": {
+      "source": "Fair enough. What was he like when you did spend time together?",
+      "fr": "D'accord. Et quand vous passiez du temps ensemble, il était comment ?",
+      "es": "De acuerdo. ¿Y cómo era cuando pasaban tiempo juntos?"
+    },
+    "lines/3/x": {
+      "source": "You mean when there weren't teachers around?",
+      "fr": "Vous voulez dire quand y avait pas de profs ?",
+      "es": "¿Se refiere a cuando no había profesores?"
+    },
+    "lines/4/x": {
+      "source": "When you were with him.",
+      "fr": "Quand tu étais avec lui.",
+      "es": "Cuando estabas con él."
+    },
+    "lines/5/x": {
+      "source": "He got what he deserved.",
+      "fr": "Il a eu ce qu'il méritait.",
+      "es": "Tuvo lo que se merecía."
+    },
+    "lines/6/x": {
+      "source": "What makes you say that?",
+      "fr": "Pourquoi tu dis ça ?",
+      "es": "¿Por qué dices eso?"
+    },
+    "lines/7/x": {
+      "source": "He could humiliate somebody in front of a teacher and the teacher would thank him for being so nice. That was him at fourteen.",
+      "fr": "Il pouvait humilier quelqu'un devant un prof et le prof le remerciait d'être aussi gentil. Il était déjà comme ça à quatorze ans.",
+      "es": "Podía humillar a alguien delante de un profesor y el profesor le daba las gracias por ser tan amable. Ya era así con catorce años."
+    },
+    "lines/8/x": {
+      "source": "What did that look like? What would he actually do?",
+      "fr": "Comment ça se manifestait ? Qu'est-ce qu'il faisait concrètement ?",
+      "es": "¿Cómo era eso? ¿Qué hacía exactamente?"
+    },
+    "lines/9/x": {
+      "source": "At lunch he'd ask somebody if they had enough money to eat. In front of everyone. Try saying no with the mayor's son and his friends staring at you.",
+      "fr": "À midi il demandait à quelqu'un s'il avait assez d'argent pour manger. Devant tout le monde. Essayez de dire non avec le fils du maire et ses potes qui vous fixent.",
+      "es": "En el comedor le preguntaba a alguien si tenía suficiente dinero para comer. Delante de todos. Intente decir que no con el hijo del alcalde y sus amigos mirándolo fijamente."
+    },
+    "lines/10/x": {
+      "source": "Where were you when he did that?",
+      "fr": "Et toi, tu étais où quand il faisait ça ?",
+      "es": "¿Y tú dónde estabas cuando hacía eso?"
+    },
+    "lines/11/x": {
+      "source": "At the table. Laughing, most of the time. I'm not giving you some heroic version of myself here.",
+      "fr": "À table. Je rigolais la plupart du temps. Je vais pas vous sortir une version héroïque de moi-même.",
+      "es": "En la mesa. Riéndome casi siempre. No voy a contarle una versión heroica de mí mismo."
+    },
+    "lines/12/x": {
+      "source": "When you say he deserved it, are you telling me you know what happened on Tuesday?",
+      "fr": "Quand tu dis qu'il l'a mérité, tu veux dire que tu sais ce qui s'est passé mardi ?",
+      "es": "Cuando dices que se lo merecía, ¿quieres decir que sabes lo que pasó el martes?"
+    },
+    "lines/13/x": {
+      "source": "You asked what I thought of him. I answered. I wasn't there on Tuesday.",
+      "fr": "Vous m'avez demandé ce que je pensais de lui. J'ai répondu. J'étais pas là mardi.",
+      "es": "Me ha preguntado qué pensaba de él. Le he contestado. Yo no estaba allí el martes."
+    }
+  },
+  "a_int_jk": {
+    "lines/0/x": {
+      "source": "You’ve been at Hanseong how long, Jungkook?",
+      "fr": "Tu es à Hanseong depuis combien de temps, Jungkook ?",
+      "es": "¿Cuánto tiempo llevas en Hanseong, Jungkook?"
+    },
+    "lines/1/x": {
+      "source": "Six months. Am I here because of the lunch thing?",
+      "fr": "Six mois. Je suis là à cause du truc à la cantine ?",
+      "es": "Seis meses. ¿Estoy aquí por lo del comedor?"
+    },
+    "lines/2/x": {
+      "source": "We can talk about the picture. First, how well did you know Jimin?",
+      "fr": "On pourra parler de la photo. D'abord, tu connaissais bien Jimin ?",
+      "es": "Podemos hablar de la foto. Primero, ¿conocías bien a Jimin?"
+    },
+    "lines/3/x": {
+      "source": "Everyone knew who he was. I was in some of his classes. I don't think he knew my name.",
+      "fr": "Tout le monde savait qui c'était. J'avais quelques cours avec lui. Je crois même pas qu'il connaissait mon prénom.",
+      "es": "Todo el mundo sabía quién era. Coincidía con él en algunas clases. No creo que supiera mi nombre."
+    },
+    "lines/4/x": {
+      "source": "Different how? Where did you usually sit?",
+      "fr": "Différent en quoi ? Tu t'asseyais où d'habitude ?",
+      "es": "¿Distinto en qué sentido? ¿Dónde te sentabas normalmente?"
+    },
+    "lines/5/x": {
+      "source": "Building C kids sit together. You find that out really fast. I tried another table once. It was like I'd sat down in someone's house.",
+      "fr": "Les gens du bâtiment C mangent ensemble. On le comprend très vite. J'ai essayé une autre table une fois. On aurait dit que je m'étais installé chez quelqu'un.",
+      "es": "Los del edificio C comen juntos. Te enteras muy rápido. Una vez probé otra mesa. Parecía que me había sentado en casa de alguien."
+    },
+    "lines/6/x": {
+      "source": "Who made that clear to you?",
+      "fr": "Qui t'a fait comprendre ça ?",
+      "es": "¿Quién te dejó eso claro?"
+    },
+    "lines/7/x": {
+      "source": "Jimin and his friends. The picture was January twenty-seventh. I was eating. Literally just eating.",
+      "fr": "Jimin et ses potes. La photo, c'était le vingt-sept janvier. Je mangeais. Je faisais littéralement que manger.",
+      "es": "Jimin y sus amigos. La foto fue el veintisiete de enero. Estaba comiendo. Literalmente solo estaba comiendo."
+    },
+    "lines/8/x": {
+      "source": "What could you see from your table?",
+      "fr": "Qu'est-ce que tu voyais depuis ta table ?",
+      "es": "¿Qué podías ver desde tu mesa?"
+    },
+    "lines/9/x": {
+      "source": "He looked over and said something. His friends started laughing. I saw a phone come up so I looked at my food.",
+      "fr": "Il a regardé dans ma direction et il a dit un truc. Ses potes ont commencé à rire. J'ai vu un téléphone se lever alors j'ai regardé mon assiette.",
+      "es": "Miró hacia mí y dijo algo. Sus amigos empezaron a reírse. Vi que levantaban un móvil y miré mi comida."
+    },
+    "lines/10/x": {
+      "source": "Did you hear what he said?",
+      "fr": "Tu as entendu ce qu'il disait ?",
+      "es": "¿Oíste lo que dijo?"
+    },
+    "lines/11/x": {
+      "source": "I saw it on my phone later. My tray, empty chair. 'Even charity has limits.' Two hundred likes. I kept refreshing it like an idiot.",
+      "fr": "J'ai vu ça sur mon téléphone après. Mon plateau, la chaise vide. « Même la charité a ses limites. » Deux cents likes. J'arrêtais pas d'actualiser comme un con.",
+      "es": "Lo vi en el móvil después. Mi bandeja, la silla vacía. «Hasta la caridad tiene sus límites». Doscientos likes. No paraba de actualizar como un idiota."
+    },
+    "lines/12/x": {
+      "source": "Do you know who wrote the caption?",
+      "fr": "Tu sais qui a écrit la légende ?",
+      "es": "¿Sabes quién escribió el texto?"
+    },
+    "lines/13/x": {
+      "source": "It was on the unfiltered account. I can tell you who was at the table. I can’t tell you whose fingers were on the screen.",
+      "fr": "C'était sur le compte unfiltered. Je peux vous dire qui était à table. Je peux pas vous dire qui tapait sur l'écran.",
+      "es": "Estaba en la cuenta unfiltered. Puedo decirle quién estaba en la mesa. No quién tenía los dedos en la pantalla."
+    },
+    "lines/14/x": {
+      "source": "Is it still up?",
+      "fr": "La publication est toujours en ligne ?",
+      "es": "¿Sigue publicada?"
+    },
+    "lines/15/x": {
+      "source": "Taehyung texted me. By the time I went back on the account it was gone.",
+      "fr": "Taehyung m'a écrit. Quand je suis retourné sur le compte, elle avait disparu.",
+      "es": "Taehyung me escribió. Cuando volví a entrar en la cuenta, ya no estaba."
+    },
+    "lines/16/x": {
+      "source": "Had you talked to him about Jimin before that?",
+      "fr": "Tu lui avais déjà parlé de Jimin avant ça ?",
+      "es": "¿Habías hablado con él de Jimin antes de eso?"
+    },
+    "lines/17/x": {
+      "source": "When I first got here. He told me to walk away if those guys started anything. He said someone should've told the scholarship kid before me.",
+      "fr": "Quand je suis arrivé. Il m'a dit de m'éloigner si ces gars cherchaient des histoires. Il a dit que quelqu'un aurait dû prévenir le boursier avant moi aussi.",
+      "es": "Cuando llegué. Me dijo que me fuera si esos tipos buscaban problemas. Dijo que alguien tendría que haber avisado al becado que estuvo antes que yo."
+    },
+    "lines/18/x": {
+      "source": "Did he give you a name?",
+      "fr": "Il t'a donné un nom ?",
+      "es": "¿Te dijo un nombre?"
+    },
+    "lines/19/x": {
+      "source": "Choi Sehyun. He died here last year. I didn’t know him. What I know about him is what people in my dorm told me.",
+      "fr": "Choi Sehyun. Il est mort ici l'année dernière. Je le connaissais pas. Ce que je sais, c'est les gens de ma résidence qui me l'ont raconté.",
+      "es": "Choi Sehyun. Murió aquí el año pasado. No lo conocía. Lo que sé de él me lo contaron los de mi residencia."
+    },
+    "lines/20/x": {
+      "source": "Anything else you want us to put on the record while we’re here?",
+      "fr": "Il y a autre chose que tu aimerais qu'on fasse figurer dans le dossier ?",
+      "es": "¿Hay algo más que quieras que conste en el expediente?"
+    },
+    "lines/21/x": {
+      "source": "I ate lunch today and I didn't look around first. Then I felt horrible for noticing. Is that... is that something you put in the file?",
+      "fr": "J'ai mangé à midi aujourd'hui et j'ai pas regardé autour de moi avant. Après je me suis senti horrible de l'avoir remarqué. C'est... c'est un truc que vous notez dans le dossier ?",
+      "es": "Hoy comí y no miré alrededor antes. Luego me sentí fatal por haberme dado cuenta. ¿Eso... eso es algo que pone en el expediente?"
+    },
+    "lines/22/x": {
+      "source": "You can tell me how it felt, Jungkook. I’ll write down what you actually said.",
+      "fr": "Tu peux me dire ce que tu as ressenti, Jungkook. Je noterai ce que tu m'as dit, exactement.",
+      "es": "Puedes contarme cómo te sentiste, Jungkook. Voy a anotar exactamente lo que has dicho."
+    }
+  },
+  "a_int_yoongi": {
+    "lines/0/x": {
+      "source": "When did you graduate, Yoongi?",
+      "fr": "Quand est-ce que tu as terminé le lycée, Yoongi ?",
+      "es": "¿Cuándo terminaste el colegio, Yoongi?"
+    },
+    "lines/1/x": {
+      "source": "Last year. It's right there on the form. What are you actually asking me?",
+      "fr": "L'année dernière. C'est écrit sur le formulaire. Vous voulez savoir quoi en fait ?",
+      "es": "El año pasado. Lo pone ahí en el formulario. ¿Qué quiere saber realmente?"
+    },
+    "lines/2/x": {
+      "source": "Why Jimin was still calling you after you left.",
+      "fr": "Pourquoi Jimin continuait à t'appeler après ton départ.",
+      "es": "Por qué Jimin seguía llamándote después de que te fueras."
+    },
+    "lines/3/x": {
+      "source": "He wasn't, really. We weren't in touch much after I graduated.",
+      "fr": "Pas vraiment. On se parlait plus beaucoup après que j'ai quitté le lycée.",
+      "es": "Tampoco tanto. Apenas hablábamos después de graduarme."
+    },
+    "lines/4/x": {
+      "source": "Your number is in his phone under a single letter.",
+      "fr": "Ton numéro est enregistré sous une seule lettre dans son téléphone.",
+      "es": "Tu número está guardado con una sola letra en su móvil."
+    },
+    "lines/5/x": {
+      "source": "Then that's how he saved it. People save numbers all kinds of ways.",
+      "fr": "Bah il l'a enregistré comme ça. Chacun enregistre ses numéros comme il veut.",
+      "es": "Pues así lo guardó. Cada uno guarda los números como quiere."
+    },
+    "lines/6/x": {
+      "source": "How did you know him?",
+      "fr": "Comment tu le connaissais ?",
+      "es": "¿De qué lo conocías?"
+    },
+    "lines/7/x": {
+      "source": "Parties. Everyone knew him from parties. He liked having older people around. It made him look interesting.",
+      "fr": "Des soirées. Tout le monde le connaissait des soirées. Il aimait bien s'entourer de gens plus âgés. Ça lui donnait l'air intéressant.",
+      "es": "De fiestas. Todo el mundo lo conocía de fiestas. Le gustaba rodearse de gente mayor. Parecía más interesante así."
+    },
+    "lines/8/x": {
+      "source": "At the sea house parties, were you there as his friend or because he’d asked you to bring things?",
+      "fr": "Aux soirées de la maison au bord de la mer, tu étais là en tant qu'ami ou parce qu'il te demandait d'apporter des choses ?",
+      "es": "En las fiestas de la casa junto al mar, ¿ibas como amigo suyo o porque te pedía que llevaras cosas?"
+    },
+    "lines/9/x": {
+      "source": "I was there because I was invited. What people brought isn't my business.",
+      "fr": "J'étais là parce qu'on m'avait invité. Ce que les gens apportaient, ça me regarde pas.",
+      "es": "Iba porque me habían invitado. Lo que llevara la gente no es asunto mío."
+    },
+    "lines/10/x": {
+      "source": "Is that what this is about?",
+      "fr": "C'est pour ça que je suis là ?",
+      "es": "¿Es por eso que estoy aquí?"
+    },
+    "lines/11/x": {
+      "source": "When did you last see him?",
+      "fr": "Quand l'as-tu vu pour la dernière fois ?",
+      "es": "¿Cuándo lo viste por última vez?"
+    },
+    "lines/12/x": {
+      "source": "Saturday. The seventh. He wanted me at another party on the twentieth. I said no.",
+      "fr": "Samedi. Le sept. Il voulait que je vienne à une autre soirée le vingt. J'ai dit non.",
+      "es": "El sábado. El siete. Quería que fuera a otra fiesta el veinte. Le dije que no."
+    },
+    "lines/13/x": {
+      "source": "And after Saturday?",
+      "fr": "Et après samedi ?",
+      "es": "¿Y después del sábado?"
+    },
+    "lines/14/x": {
+      "source": "Nothing. I didn't hear from him and I didn't message him.",
+      "fr": "Rien. J'ai pas eu de nouvelles de lui et je lui ai pas écrit.",
+      "es": "Nada. No supe nada de él y no le escribí."
+    },
+    "lines/15/x": {
+      "source": "How did he take the no?",
+      "fr": "Comment il a pris ton refus ?",
+      "es": "¿Cómo se tomó que le dijeras que no?"
+    },
+    "lines/16/x": {
+      "source": "Annoyed. He's used to hearing yes. You've probably noticed.",
+      "fr": "Mal. Il a l'habitude qu'on lui dise oui. Vous avez dû remarquer.",
+      "es": "Mal. Está acostumbrado a que le digan que sí. Ya se habrá dado cuenta."
+    },
+    "lines/17/x": {
+      "source": "Was there anything between you two that we should hear from you first?",
+      "fr": "Y avait-il quelque chose entre vous dont il vaudrait mieux que tu nous parles avant qu'on l'apprenne ailleurs ?",
+      "es": "¿Hubo algo entre ustedes que sería mejor que nos contaras antes de que lo averigüemos por otro lado?"
+    },
+    "lines/18/x": {
+      "source": "...No.",
+      "fr": "...Non.",
+      "es": "...No."
+    },
+    "lines/19/x": {
+      "source": "Did he say anything that made you worry about him?",
+      "fr": "Il t'a dit quelque chose qui t'a inquiété à son sujet ?",
+      "es": "¿Dijo algo que te preocupara de él?"
+    },
+    "lines/20/x": {
+      "source": "You're asking me to guess what's going on in a dead kid's head. From what I knew of him, I wouldn't have expected it.",
+      "fr": "Vous me demandez de deviner ce qui se passe dans la tête d'un gosse mort. De ce que je connaissais de lui, je m'y serais pas attendu.",
+      "es": "Me está pidiendo que adivine qué pasaba por la cabeza de un chico muerto. Por lo que sabía de él, no me lo habría esperado."
+    },
+    "lines/21/x": {
+      "source": "Where were you on Tuesday night, the tenth?",
+      "fr": "Où étais-tu mardi soir, le dix ?",
+      "es": "¿Dónde estabas el martes por la noche, el diez?"
+    },
+    "lines/22/x": {
+      "source": "Gangnam. My father’s company dinner. I sat there from seven till after midnight. Ask the people at my table.",
+      "fr": "À Gangnam. Dîner d'entreprise de mon père. J'étais à table de sept heures à après minuit. Demandez aux gens qui étaient avec moi.",
+      "es": "En Gangnam. Cena de empresa de mi padre. Estuve sentado ahí desde las siete hasta pasada la medianoche. Pregunte a los de mi mesa."
+    },
+    "lines/23/x": {
+      "source": "Did you leave at any point?",
+      "fr": "Tu es sorti à un moment donné ?",
+      "es": "¿Saliste en algún momento?"
+    },
+    "lines/24/x": {
+      "source": "To use the bathroom. I didn't drive anywhere, if that's what you mean.",
+      "fr": "Pour aller aux toilettes. J'ai conduit nulle part si c'est ça que vous voulez savoir.",
+      "es": "Para ir al baño. No conduje a ningún sitio, si se refiere a eso."
+    },
+    "lines/25/x": {
+      "source": "Can we get the guest list from his office?",
+      "fr": "On peut obtenir la liste des invités auprès de son cabinet ?",
+      "es": "¿Podemos solicitar la lista de invitados a su oficina?"
+    },
+    "lines/26/x": {
+      "source": "His secretary has the seating plan.",
+      "fr": "Sa secrétaire a le plan de table.",
+      "es": "Su secretaria tiene el plano de mesas."
+    },
+    "lines/27/x": {
+      "source": "Do you have to call my father about this?",
+      "fr": "Vous êtes obligés d'appeler mon père pour ça ?",
+      "es": "¿Tienen que llamar a mi padre por esto?"
+    },
+    "lines/28/x": {
+      "source": "We'll need to confirm it.",
+      "fr": "Il faudra vérifier.",
+      "es": "Tenemos que confirmarlo."
+    },
+    "lines/29/x": {
+      "source": "Then go through the secretary. Please.",
+      "fr": "Alors passez par la secrétaire. S'il vous plaît.",
+      "es": "Entonces háblenlo con la secretaria. Por favor."
+    }
+  }
+}
