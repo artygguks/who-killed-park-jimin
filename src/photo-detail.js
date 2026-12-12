@@ -87,14 +87,6 @@
     if (!hd || !current(el,src)) return;
     if (el instanceof HTMLImageElement) {
       // Preserve intrinsic CSS size, original src, object-fit, gestures and crop.
-      // The evidence filmstrip reuses one image for several different files.
-      const watch = new MutationObserver(() => {
-        if (el.getAttribute('src')===src) return;
-        watch.disconnect();
-        el.removeAttribute('sizes');
-        el.removeAttribute('srcset');
-      });
-      watch.observe(el,{attributes:true,attributeFilter:['src']});
       el.sizes=hd.w+'px';
       el.srcset=hd.url+' '+(hd.w*3)+'w';
     } else {
@@ -138,15 +130,17 @@
     pump();
   }
   const visible = new IntersectionObserver(entries => {
-    for (const {target, isIntersecting} of entries) {
-      if (!isIntersecting) {
+    for (const {target, isIntersecting, intersectionRatio} of entries) {
+      // The next carousel slide touches the clipping edge with zero visible
+      // pixels. Wait until it enters the viewport before marking it visible.
+      if (!isIntersecting || intersectionRatio < .01) {
         pending.delete(target);
         if (!target.isConnected) visible.unobserve(target);
         continue;
       }
       if (target.clientWidth>=160 || target.clientHeight>=200) queue(target,target.getAttribute('src'));
     }
-  });
+  },{threshold:.01});
   document.addEventListener('load',e => {
     const img=e.target;
     if (!(img instanceof HTMLImageElement) || !bundled(img.getAttribute('src'))) return;
