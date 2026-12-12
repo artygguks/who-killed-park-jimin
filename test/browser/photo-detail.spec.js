@@ -96,6 +96,39 @@ async function check(browser,lang,width,height) {
       await page.locator('[data-pv=close]').click();
       await hero.waitFor({state:'detached'});
     }
+    // A preloaded slide may just touch the viewport before it scrolls into view.
+    // The full-size Evidence image must also follow every selection, including a return to the first.
+    const expected=await page.evaluate(()=>{
+      NS.ui.openApp('glimpse',{reset:true,v:'post',id:'po6_mg1'});
+      return NS.rec('posts','po6_mg1').imgs.map(id=>NS.h.photoUrl(id));
+    });
+    const details=async (locator,index)=>{
+      await page.waitForFunction(([selector,i])=>{
+        const el=document.querySelectorAll(selector)[i];
+        return el?.complete && el.srcset && el.currentSrc.startsWith('data:image/');
+      },locator);
+      const result=await page.evaluate(async ([selector,i])=>{
+        const img=document.querySelectorAll(selector)[i], full=new Image();
+        full.src=img.currentSrc;
+        await full.decode();
+        return [img.getAttribute('src'),full.naturalWidth/img.naturalWidth,full.naturalHeight/img.naturalHeight];
+      },locator);
+      assert.deepEqual(result,[expected[index],3,3]);
+    };
+    const sel='.appwin.on .pimgs[data-id="po6_mg1"] img';
+    for (let n=0;n<3;n++) {
+      await page.locator(sel).nth(n).evaluate(el=>el.scrollIntoView({inline:'start',block:'nearest'}));
+      await details([sel,n],n);
+    }
+    await page.evaluate(()=>{
+      NS.S.active=NS.mainDev();NS.ui.renderAll();
+      const k='posts:po6_mg1';
+      NS.S.saved[k]={note:''};NS.S.savedOrder.push(k);NS.ui.openEvidence({v:'exhibit',id:k});
+    });
+    for(const n of [0,1,2,0]){
+      await page.locator('.ex-film button').nth(n).tap();
+      await details(['.ex-full img',0],n);
+    }
     assert.deepEqual(errors,[]);
     console.log(lang,width,'board, duplicate minute, protected upload, photo detail and courtyard OK');
   } finally {await page.close();}

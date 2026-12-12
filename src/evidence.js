@@ -234,8 +234,12 @@
     frame.querySelectorAll('.ex-film button').forEach(button=>button.setAttribute('aria-pressed',String(button===el)));
     const main=frame.querySelector('.ex-full');
     main.dataset.id=el.dataset.id;
-    main.querySelector('img').src=el.querySelector('img').src;
-    main.querySelector('img').alt=el.querySelector('img').alt;
+    // Start each selection with the exact packaged path and no previous
+    // responsive source. A late worker result belongs to the old node only.
+    const picture=el.querySelector('img').cloneNode(false);
+    picture.removeAttribute('sizes');
+    picture.removeAttribute('srcset');
+    main.replaceChildren(picture);
   };
   function exhibitView(r) {
     const k=r.id, info=NS.isSaved(k) && inspectable(k);
