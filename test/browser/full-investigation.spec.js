@@ -145,7 +145,9 @@ async function investigate({ language, ending, explore, stop }) {
     for (const key of keys) if(await collect(key))return key;
     throw Error('No available exhibit among '+keys.join(', ')+' at '+N.caseNow());
   }
+  let halted=false;
   async function lead(id) {
+    if(halted||N.S.reqDone[id])return;
     const r=N.rec('requests',id);
     await eligible(r);
     let picks=[];
@@ -156,9 +158,10 @@ async function investigate({ language, ending, explore, stop }) {
     input('[data-a=attach][data-id="'+id+'"]');
     for (const k of new Set(picks))input('[data-a=toggleSel][data-k="'+k+'"]');
     input('#sendReq'); await until(()=>N.has('req:'+id),'lead rejected '+id);
-    await settle();console.log('QA lead '+id);
+    await settle();console.log('QA lead '+id);if(stop==='after:'+id)halted=true;
   }
   async function witness(id) {
+    if(halted||N.has('iv:'+id))return;
     const iv=N.rec('interviews',id);
     await eligible(iv);
     const picks={};
@@ -171,18 +174,23 @@ async function investigate({ language, ending, explore, stop }) {
     };
     const read=async()=>{if(N.ivBusy(N.S.iv[id]))await action('ivReadNow');};
     await read();
-    for(let i=0;i<(iv.steps[0].min||1);i++){await action('ivAsk',i);await read();}
-    await action('ivNext');await read();
-    for(const step of iv.steps.filter(s=>s.type==='press')){
+    const st=()=>N.S.iv[id]||{};
+    if(!(st().s>0)){
+      for(let i=0;i<(iv.steps[0].min||1);i++){if(!(st().asked||{})['0:'+i]){await action('ivAsk',i);await read();}}
+      if(stop==='mid:'+id){halted=true;return;}
+      await action('ivNext');await read();
+    }
+    for(const step of iv.steps.filter((s,i)=>s.type==='press'&&i>=(st().s||0))){
       await action('ivPresent');
       input('[data-a=ivShow][data-k="'+picks[step.id]+'"]');await wait(55);await read();
       await action('ivApproach',1);await read();await action('ivApproach',1);await read();
     }
     if(!N.has('iv:'+id))throw Error('Missing statement '+id);
     await action('ivDoc');await until(()=>!!button('.paper[data-lp="docs:'+iv.doc+'"]'),'filed statement unavailable '+id);
-    console.log('QA witness '+id);
+    console.log('QA witness '+id);if(stop==='after:'+id)halted=true;
   }
   async function reconstruct() {
+    if(halted||N.has('deduced'))return;
     const d=N.rec('deduction','main');await eligible(d);const exhibits={};
     for (const step of d.steps.filter(s=>s.type==='evidence'))exhibits[step.id]=await first(step.any);
     await phone(work);ui.openEvidence({v:'deduce'});
@@ -237,6 +245,7 @@ async function investigate({ language, ending, explore, stop }) {
   if(stop==='after_contra'){await phone('seokjin');await recording('a_tae_conf');await collect('docs:d_tae_conf',false);await phone(work);await settle();
     return {stopped:true,pointer:N.stuckPointer(),open:N.requestsVisible().map(r=>r.id)};}
   await lead('r_family');await lead('r_night');await reconstruct();
+  if(halted)return {stopped:stop,leads:Object.keys(N.S.reqDone),interviews:Object.keys(N.S.ivFiledAt||{}),pct:document.querySelector('.prog b,.pct')?.textContent};
   for(const id of ['d_nj_official','d_nj_conf']){
     await phone(work);ui.openApp('mail',{reset:true,v:'root'});
     const mail=N.list('mails').find(m=>[].concat(m.att||[]).includes('d:'+id)&&[].concat(m.device).includes(work)&&N.visible(m,work));
@@ -268,7 +277,7 @@ async function route(browser,opt,after) {
     console.log('PASS fresh public investigation',result);
   } finally {await page.close();}
 }
-module.exports={route,engine};
+module.exports={route,engine,investigate};
 if(require.main===module)(async()=>{
   const browser=await engine.launch(engine===chromium&&process.env.CHROME?{executablePath:process.env.CHROME}:{});
   try{const outcomes=await Promise.allSettled([route(browser,{language:'en',ending:'canon',explore:false}),route(browser,{language:'fr',ending:'alt',explore:true})]);
