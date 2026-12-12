@@ -547,7 +547,7 @@
       var term = parts[i].trim(); if (!term || term[0] === '!') continue;
       var c = term.indexOf(':'), type = term.slice(0, c), id = term.slice(c + 1);
       if (type === 'req') {
-        var lead = NS.rec('requests', id); if (!lead || NS.S.reqDone[id]) continue;
+        var lead = NS.rec('requests', id); if (!lead || NS.S.reqDone[id] || NS.has('req:' + id)) continue;
         if (NS.okReal(lead.req)) return { kind: 'lead', id: id, label: lead.title };
         var inner = pointerForRecord(lead, depth + 1); if (inner) return inner;
       } else if (type === 'iv') {
@@ -590,7 +590,7 @@
   }
   NS.stuckPointer = function () {
     var need = requiredLeadIds();
-    var leads = NS.list('requests', function (q) { return need[q.id] && !NS.S.reqDone[q.id]; }).sort(function (a, b) { return (a.order || 0) - (b.order || 0); });
+    var leads = NS.list('requests', function (q) { return need[q.id] && !NS.S.reqDone[q.id] && !NS.has('req:' + q.id); }).sort(function (a, b) { return (a.order || 0) - (b.order || 0); });
     for (var i = 0; i < leads.length; i++) {
       var hit = NS.okReal(leads[i].req) ? { kind: 'lead', id: leads[i].id, label: leads[i].title } : pointerForRecord(leads[i], 0);
       if (hit) return hit;
