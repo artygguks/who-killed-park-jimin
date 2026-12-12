@@ -290,7 +290,7 @@
   function pins() {
     st();
     var auto=automaticPins(), all=auto.slice(), known=new Set(knownPeople().map(c=>c.id));
-    Object.keys(NS.S.board.people).concat(Object.keys(NS.S.poiAdded||{})).forEach(c=>{
+    Object.keys(NS.S.board.people).forEach(c=>{
       if(known.has(c) && !all.some(p=>p.char===c)) all.push({char:c,manual:true});
     });
     if(all.some(p=>p.manual)){
@@ -414,8 +414,8 @@
       return '<div class="bdlink bd-hyp"><span class="bdpair">'+h.av(t.a,24)+h.av(t.b,24)+'</span><span class="rb"><b>'+esc(charShort(t.a)+' — '+charShort(t.b))+'</b><span>'+esc(bt('Unverified hypothesis','Hypothèse non vérifiée'))+'</span>'+(i?'<small>'+esc(evidenceExcerpt(i))+'</small>':'')+'</span><button class="bd-remove" data-a="bdForget" data-id="'+esc(id)+'" aria-label="'+esc(bt('Remove hypothesis','Retirer l’hypothèse'))+'">×</button></div>';
     }).join('');
     var keys=savedKeys();
-    var tray = keys.map(function(k){var i=NS.itemInfo(k);return '<button class="tcard" data-a="bdPreview" data-k="'+esc(k)+'">'+thumb(i)+'<small>'+esc(evidenceSource(i))+'</small><b>'+esc(i.title||'')+'</b><span>'+esc(NS.excerpt(evidenceExcerpt(i),82))+'</span></button>';}).join('');
-    var library='<div class="bdhead"><b>'+esc(bt('Saved evidence','Pièces enregistrées'))+'</b><button class="bd-action" data-a="bdLibrary">'+esc(bt('Browse all','Tout afficher'))+' · '+keys.length+'</button></div><p class="bdtip">'+esc(bt('Tap a card to inspect it.','Touchez une carte pour la consulter.'))+'</p>'+(tray?'<div class="tray">'+tray+'</div>':'<p class="bdtip">'+esc(bt('Save evidence from the phones to add it here.','Enregistrez des pièces depuis les téléphones.'))+'</p>');
+    var tray = keys.slice(0,24).map(function(k){var i=NS.itemInfo(k);return '<button class="tcard" data-a="bdPreview" data-k="'+esc(k)+'">'+thumb(i)+'<small>'+esc(evidenceSource(i))+'</small><b>'+esc(i.title||'')+'</b><span>'+esc(NS.excerpt(evidenceExcerpt(i),82))+'</span></button>';}).join('');
+    var library='<div class="bdhead"><b>'+esc(bt('Saved evidence','Pièces enregistrées'))+'</b><button class="bd-action" data-a="bdLibrary">'+esc(bt('Browse all','Tout afficher'))+' · '+keys.length+'</button></div><p class="bdtip">'+esc(bt('Tap a card to inspect it. Browse all to search every exhibit.','Touchez une carte pour la consulter. Recherchez toutes les pièces via Tout afficher.'))+'</p>'+(tray?'<div class="tray">'+tray+'</div>':'<p class="bdtip">'+esc(bt('Save evidence from the phones to add it here.','Enregistrez des pièces depuis les téléphones.'))+'</p>');
     var tabs='<div class="bd-tabs" role="group" aria-label="'+esc(bt('Board sections','Sections du tableau'))+'">'+['people','timeline'].map(m=>'<button data-a="bdTab" data-mode="'+m+'" aria-pressed="'+(boardMode===m)+'" class="'+(boardMode===m?'active':'')+'">'+esc(m==='people'?bt('Connections','Connexions'):bt('Timeline','Chronologie'))+'</button>').join('')+'</div>';
     var people='<div class="bdhead"><b>'+esc(bt('People','Personnes'))+'</b><span>'+nL+' '+esc(bt('verified','vérifiées'))+'</span></div><p class="bdtip">'+esc(boardSel?NS.char(boardSel).name+' · '+bt('Select a second person.','Choisissez une deuxième personne.'):bt('Tap two portraits to connect them. Add anyone you have encountered.','Touchez deux portraits pour les relier. Ajoutez les personnes rencontrées.'))+'</p>'+cork+'<button class="bd-add" data-a="bdAdd">'+esc(bt('+ Add / manage people','+ Ajouter / gérer les personnes'))+'</button>'+(made2?'<div class="bdlinks">'+made2+'</div>':'')+(theories?'<div class="bdlinks">'+theories+'</div>':'')+library;
     var timeline=library+'<div class="bdhead"><b>'+esc(bt('The night of 10 February','La nuit du 10 février'))+'</b><span>'+nS+' / '+Ss.length+' '+esc(NS.tr('pinned'))+'</span></div><p class="bdtip">'+esc(bt('Tap a time to choose evidence, or tap a saved card and choose a time.','Touchez une heure pour choisir une pièce, ou une carte puis une heure.'))+'</p><div class="tline">'+line+'</div>';
@@ -460,7 +460,7 @@
   };
   ui.actions.bdPersonToggle=function(el){
     var id=el.dataset.id;if(!knownPeople().some(c=>c.id===id)||automaticPins().some(p=>p.char===id))return;
-    if(pinOf(id)){delete st().board.people[id]; if(NS.S.poiAdded)delete NS.S.poiAdded[id]; if(boardSel===id)boardSel=null;}
+    if(pinOf(id)){delete st().board.people[id]; if(boardSel===id)boardSel=null;}
     else st().board.people[id]=true;
     NS.save();ui.closeLayer();ui.rerender();
   };
@@ -469,15 +469,25 @@
     if(!NS.isSaved(k))return;var i=NS.itemInfo(k);if(!i)return;
     var body=i.rec&&i.rec.body&&typeof i.rec.body==='string'?i.rec.body:evidenceExcerpt(i);
     var html='<div class="bd-preview">'+thumb(i)+'<small>'+esc(evidenceSource(i))+'</small><p>'+esc(body)+'</p></div><button class="bigbtn sec" data-a="bdOpenOriginal" data-k="'+esc(k)+'">'+esc(bt('Open original exhibit','Ouvrir la pièce originale'))+'</button><button class="bigbtn sec" data-a="bdChooseTime" data-k="'+esc(k)+'">'+esc(bt('Place on timeline','Placer sur la chronologie'))+'</button>';
+    html+='<button class="bigbtn sec" data-a="bdChooseFirst" data-k="'+esc(k)+'">'+esc(bt('Use for a connection','Utiliser pour une connexion'))+'</button>';
     ui.sheet({title:i.title||bt('Saved evidence','Pièce enregistrée'),html:html});
   }
   E.act.bdPreview=function(el){if(boardJustDragged)return;showEvidence(el.dataset.k);};
   E.act.bdLibrary=function(){var sh=ui.sheet({title:bt('Saved evidence','Pièces enregistrées'),html:pickRows('bdPreviewPick','')});bindFilter(sh);};
   ui.actions.bdPreviewPick=function(el){ui.closeLayer();showEvidence(el.dataset.k);};
   ui.actions.bdOpenOriginal=function(el){ui.closeLayer();NS.openItem(el.dataset.k);};
+  function choosePerson(k,first){
+    var available=pins().filter(p=>p.char!==first);
+    var html='<div class="grp">'+available.map(p=>'<button class="row" data-a="'+(first?'bdConnectExhibit':'bdChooseSecond')+'" data-k="'+esc(k)+'" data-id="'+esc(p.char)+'" data-first="'+esc(first||'')+'">'+h.av(p.char,36)+'<span class="rb"><span class="rt">'+esc(NS.char(p.char).name)+'</span></span></button>').join('')+'</div>';
+    if(!available.length || (!first&&available.length<2))html='<p class="bdtip">'+esc(bt('Add at least two people to the board first.','Ajoutez au moins deux personnes au tableau.'))+'</p>';
+    ui.sheet({title:first?bt('Choose the second person','Choisir la deuxième personne'):bt('Choose the first person','Choisir la première personne'),html:html});
+  }
+  ui.actions.bdChooseFirst=function(el){if(!NS.isSaved(el.dataset.k))return;ui.closeLayer();choosePerson(el.dataset.k,null);};
+  ui.actions.bdChooseSecond=function(el){if(!NS.isSaved(el.dataset.k)||!pinOf(el.dataset.id))return;ui.closeLayer();choosePerson(el.dataset.k,el.dataset.id);};
+  ui.actions.bdConnectExhibit=function(el){ui.closeLayer();if(tryLink(el.dataset.first,el.dataset.id,el.dataset.k)){boardMode='people';boardSel=null;}ui.rerender();};
   ui.actions.bdChooseTime=function(el){
     var k=el.dataset.k;if(!NS.isSaved(k))return;ui.closeLayer();
-    ui.sheet({title:bt('Choose a time','Choisir une heure'),html:'<div class="grp">'+slots().map(x=>'<button class="row" data-a="bdPlaceTime" data-id="'+esc(x.id)+'" data-k="'+esc(k)+'"><span class="rb"><span class="rt">'+esc(x.t)+'</span><span class="rs">'+esc(x.label)+'</span></span></button>').join('')+'</div>'});
+    ui.sheet({title:bt('Choose a time','Choisir une heure'),html:!slots().length?'<p class="bdtip">'+esc(bt('No timeline events have been discovered yet.','Aucun événement de la chronologie n’a encore été découvert.'))+'</p>':'<div class="grp">'+slots().map(x=>'<button class="row" data-a="bdPlaceTime" data-id="'+esc(x.id)+'" data-k="'+esc(k)+'"><span class="rb"><span class="rt">'+esc(x.t)+'</span><span class="rs">'+esc(x.label)+'</span></span></button>').join('')+'</div>'});
   };
   ui.actions.bdPlaceTime=function(el){ui.closeLayer();if(trySlot(el.dataset.id,el.dataset.k))boardMode='timeline';ui.rerender();};
   E.act.bdSlot = function (el) {
