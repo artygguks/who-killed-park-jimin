@@ -21,6 +21,7 @@ touch .nojekyll
 python3 prepare-player.py   # reader release in _site/, runs validate-progression.cjs and validate-pacing.cjs
 node test/reddit.js         # public sources, gates and Writer field stripping
 node test/spoilers.js       # spoiler regressions on the release build (needs _site/index.html)
+node test/lore.js           # supporting lore: chronology, gates and endings (audit, 12 Dec)
 python3 prepare-writer.py   # private Writer in writer-preview/ (never deployed)
 node test/silent-recordings.js
 echo "All checks passed."

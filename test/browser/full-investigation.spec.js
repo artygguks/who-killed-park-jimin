@@ -5,7 +5,7 @@ const assert = require('node:assert/strict');
 const { chromium, webkit } = require(process.env.PLAYWRIGHT || 'playwright');
 const engine = process.env.BROWSER === 'webkit' ? webkit : chromium;
 
-async function investigate({ language, ending, explore }) {
+async function investigate({ language, ending, explore, stop }) {
   const N = window.NS, ui = N.ui;
   const wait = ms => new Promise(resolve => setTimeout(resolve, ms));
   const until = async (test, desc, limit = 5000) => {
@@ -145,7 +145,9 @@ async function investigate({ language, ending, explore }) {
     for (const key of keys) if(await collect(key))return key;
     throw Error('No available exhibit among '+keys.join(', ')+' at '+N.caseNow());
   }
+  let halted=false;
   async function lead(id) {
+    if(halted||N.S.reqDone[id])return;
     const r=N.rec('requests',id);
     await eligible(r);
     let picks=[];
@@ -156,9 +158,10 @@ async function investigate({ language, ending, explore }) {
     input('[data-a=attach][data-id="'+id+'"]');
     for (const k of new Set(picks))input('[data-a=toggleSel][data-k="'+k+'"]');
     input('#sendReq'); await until(()=>N.has('req:'+id),'lead rejected '+id);
-    await settle();console.log('QA lead '+id);
+    await settle();console.log('QA lead '+id);if(stop==='after:'+id)halted=true;
   }
   async function witness(id) {
+    if(halted||N.has('iv:'+id))return;
     const iv=N.rec('interviews',id);
     await eligible(iv);
     const picks={};
@@ -171,18 +174,34 @@ async function investigate({ language, ending, explore }) {
     };
     const read=async()=>{if(N.ivBusy(N.S.iv[id]))await action('ivReadNow');};
     await read();
-    for(let i=0;i<(iv.steps[0].min||1);i++){await action('ivAsk',i);await read();}
-    await action('ivNext');await read();
-    for(const step of iv.steps.filter(s=>s.type==='press')){
+    const st=()=>N.S.iv[id]||{};
+    if(!(st().s>0)){
+      for(let i=0;i<(iv.steps[0].min||1);i++){if(!(st().asked||{})['0:'+i]){await action('ivAsk',i);await read();}}
+      if(stop==='mid:'+id){halted=true;return;}
+      await action('ivNext');await read();
+    }
+    for(const step of iv.steps.filter((s,i)=>s.type==='press'&&i>=(st().s||0))){
       await action('ivPresent');
       input('[data-a=ivShow][data-k="'+picks[step.id]+'"]');await wait(55);await read();
       await action('ivApproach',1);await read();await action('ivApproach',1);await read();
     }
     if(!N.has('iv:'+id))throw Error('Missing statement '+id);
     await action('ivDoc');await until(()=>!!button('.paper[data-lp="docs:'+iv.doc+'"]'),'filed statement unavailable '+id);
-    console.log('QA witness '+id);
+    console.log('QA witness '+id);if(stop==='after:'+id)halted=true;
+  }
+  async function addendum(id,aid) {
+    if(halted||N.S.iv[id]?.addenda?.[aid])return;
+    const iv=N.rec('interviews',id),a=iv.addenda.find(x=>x.id===aid);
+    await eligible(a);for(const g of a.sources)await first(g);
+    await phone(work);ui.openEvidence({v:'interview',id});
+    const sel='.iv-actions [data-a="ivAddendum"][data-i="'+aid+'"]';
+    await until(()=>button(sel),'supplement unavailable '+id+':'+aid);input(sel);await wait(60);
+    if(N.ivBusy(N.S.iv[id]))input('.iv-actions [data-a="ivReadNow"]');
+    if(!N.S.iv[id].addenda[aid])throw Error('Supplement not recorded '+aid);
+    console.log('QA supplement '+id+':'+aid);
   }
   async function reconstruct() {
+    if(halted||N.has('deduced'))return;
     const d=N.rec('deduction','main');await eligible(d);const exhibits={};
     for (const step of d.steps.filter(s=>s.type==='evidence'))exhibits[step.id]=await first(step.any);
     await phone(work);ui.openEvidence({v:'deduce'});
@@ -204,6 +223,9 @@ async function investigate({ language, ending, explore }) {
   // A full-screen photo must cover the gallery chrome in both languages and viewports.
   ui.openApp('photos',{reset:true,v:'root',tab:'library'});
   await wait(450);
+  // A live notification may slide over the viewer chrome, as on iOS. A player waits for it to go.
+  const quiet=async()=>{let calm=0,busy=0;while(calm<8){await wait(100);const b=document.querySelector('.banner.on');calm=document.querySelector('.banner')?0:calm+1;
+    if(b&&++busy%20===0){b.dispatchEvent(new PointerEvent('pointerdown',{clientY:90,bubbles:true}));b.dispatchEvent(new PointerEvent('pointerup',{clientY:30,bubbles:true}));}}};
   const library=button('#os .appwin.on .stack > .view');
   const gridPhoto=library?.querySelector('[data-a="photo"]');
   if(!gridPhoto)throw Error('Gallery regression: missing photo');
@@ -215,6 +237,7 @@ async function investigate({ language, ending, explore }) {
   await until(()=>button('#os .appwin.on .stack > .pview'),'Gallery regression: viewer missing');
   const viewer=button('#os .appwin.on .stack > .pview');
   if(getComputedStyle(library).visibility!=='hidden')throw Error('Gallery header still visible');
+  await quiet();
   for(const name of ['close','info','save']){
     const b=viewer.querySelector('[data-pv="'+name+'"]'),r=b.getBoundingClientRect();
     if(!b.contains(document.elementFromPoint(r.x+r.width/2,r.y+r.height/2)))throw Error('Gallery chrome blocks viewer '+name);
@@ -227,9 +250,15 @@ async function investigate({ language, ending, explore }) {
   for(const id of ['iv_hoseok','iv_jaehyun','iv_yoongi','iv_taehyung'])await witness(id);
   await lead('r_alibi');await lead('r_sehyun');await lead('r_inst');await lead('r_social');
   await witness('iv_mingyu');
-  if(explore){await witness('iv_jungkook');await witness('iv_kang');await lead('r_photo_date');}
+  if(explore){await witness('iv_jungkook');await witness('iv_kang');await lead('r_photo_date');
+    // Lore pass 1: the false lead on Jaehyun, from his lie to the counselling office.
+    await addendum('iv_jaehyun','lx_calls');await lead('r_jae_night');await addendum('iv_jaehyun','lx_counsel');}
   await lead('r_contra');if(explore)await lead('r_duty_copy');
+  // Stall regression (audit, 12 Dec): stop at 70% with Taehyung's statement reviewed but Sehyun's voicemail unplayed.
+  if(stop==='after_contra'){await phone('seokjin');await recording('a_tae_conf');await collect('docs:d_tae_conf',false);await phone(work);await settle();
+    return {stopped:true,pointer:N.stuckPointer(),open:N.requestsVisible().map(r=>r.id)};}
   await lead('r_family');await lead('r_night');await reconstruct();
+  if(halted)return {stopped:stop,leads:Object.keys(N.S.reqDone),interviews:Object.keys(N.S.ivFiledAt||{}),pct:document.querySelector('.prog b,.pct')?.textContent};
   for(const id of ['d_nj_official','d_nj_conf']){
     await phone(work);ui.openApp('mail',{reset:true,v:'root'});
     const mail=N.list('mails').find(m=>[].concat(m.att||[]).includes('d:'+id)&&[].concat(m.device).includes(work)&&N.visible(m,work));
@@ -243,7 +272,7 @@ async function investigate({ language, ending, explore }) {
   return {ending,language,leads:Object.keys(N.S.reqDone).length,statements:Object.keys(N.S.ivFiledAt).length,
     saved:N.S.savedOrder.length,transcripts:watched.size};
 }
-async function route(browser,opt) {
+async function route(browser,opt,after) {
   const page=await browser.newPage({viewport:opt.explore?{width:1280,height:900}:{width:375,height:667}});
   const errors=[];page.on('pageerror',e=>errors.push(String(e)));
   page.on('console',m=>{if(m.text().startsWith('QA '))console.log(opt.language,m.text());});
@@ -256,10 +285,13 @@ async function route(browser,opt) {
     await page.locator('.ctx button').first().click();
     await page.locator('[data-guide=next]').click();await page.locator('[data-guide=done]').click();
     await page.locator('.brief .go.on').click();
-    const result=await page.evaluate(investigate,opt);assert.deepEqual(errors,[]);console.log('PASS fresh public investigation',result);
+    const result=await page.evaluate(investigate,opt);assert.deepEqual(errors,[]);
+    if(after)return await after(page,result);
+    console.log('PASS fresh public investigation',result);
   } finally {await page.close();}
 }
-(async()=>{
+module.exports={route,engine,investigate};
+if(require.main===module)(async()=>{
   const browser=await engine.launch(engine===chromium&&process.env.CHROME?{executablePath:process.env.CHROME}:{});
   try{const outcomes=await Promise.allSettled([route(browser,{language:'en',ending:'canon',explore:false}),route(browser,{language:'fr',ending:'alt',explore:true})]);
     for(const r of outcomes)if(r.status==='rejected')throw r.reason;

@@ -79,7 +79,7 @@
         "req": [
           "req:r_alibi"
         ],
-        "x": "Hall B from 18:41 to 07:12 (keycard). Messaging Jungkook 21:06–21:52."
+        "x": "Hall B entry at 18:41, next exit at 07:12. Helps Jungkook with maths by message. Last reply at 22:00."
       }
     ],
     "id": "poi_taehyung"
@@ -103,7 +103,7 @@
         "req": [
           "req:r_alibi"
         ],
-        "x": "Signed in at Building C at 20:58. Doing calculus with Taehyung by message until 21:52."
+        "x": "Signed in at Building C at 20:58. Asked Taehyung for help with question 7 at 21:06. Their exchange runs to 22:00."
       }
     ],
     "id": "poi_jungkook"
@@ -153,7 +153,7 @@
       },
       {
         "k": "Whereabouts, 10 Feb",
-        "x": "Confirmed by Min Corporation: table three from 19:10, phone in hand at 21:33, car brought round at 00:38.",
+        "x": "The company’s photos show him at table three between 19:12 and 00:21, phone in hand at 21:33. The valet brought the car round at 00:38.",
         "req": [
           "ev:e_y_alibi"
         ]
@@ -260,7 +260,24 @@
           "saved:m:c_jimin_jaehyun:mot_j6|seen:m:c_jimin_jaehyun:mot_j6",
           "saved:notes:n_jae_motive|seen:notes:n_jae_motive|view:n_jae_motive"
         ],
-        "x": "Jimin threatened to identify Jaehyun as the account operator if questioned by the school. Jaehyun feared expulsion and requested a meeting that evening. The start of his gaming session is unverified."
+        "x": "Jimin threatened to name Jaehyun as the account operator if questioned. Fearing expulsion, Jaehyun asked to meet that evening. His login alone can’t account for the rest of the night."
+      },
+      {
+        "id": "lx_p1",
+        "k": "Tuesday night",
+        "x": "Says he was gaming in his room until two. Called Jimin at 21:03 and 21:19. Neither call was answered.",
+        "req": [
+          "saved:calls:lx_k_jae2|seen:calls:lx_k_jae2|view:lx_k_jae2|saved:calls:lx_k_jae1|seen:calls:lx_k_jae1|view:lx_k_jae1",
+          "!req:r_jae_night"
+        ]
+      },
+      {
+        "id": "lx_p2",
+        "k": "Tuesday night",
+        "x": "Away from the game after 21:02. Asked Mingyu to cover for him at 00:41. Ms Ahn’s code was used at 21:11 and 21:34. The log doesn’t identify the user.",
+        "req": [
+          "req:r_jae_night"
+        ]
       }
     ],
     "id": "poi_jaehyun"
@@ -273,7 +290,7 @@
     "lines": [
       {
         "k": "Assignment",
-        "x": "Lead on 2026-HS-0211. Fifteen years on the force. On scene at 05:47 on 11 February.",
+        "x": "Lead investigator, 2026-HS-0211. Twelve years on the force. Arrived on scene at 05:47 on 11 February.",
         "req": [
           "view:d_inc_report"
         ]

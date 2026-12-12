@@ -270,5 +270,32 @@
       "ev:e_y_alibi"
     ],
     "x": "Dinner records place Yoongi at table three in Gangnam. His car is brought round at 00:38."
+  },
+  "lx_tl_jae_calls": {
+    "id": "lx_tl_jae_calls",
+    "t": "2026-02-10T21:19",
+    "kind": "fact",
+    "req": [
+      "saved:calls:lx_k_jae2|seen:calls:lx_k_jae2|view:lx_k_jae2"
+    ],
+    "x": "Jaehyun calls Jimin for the second time. No answer."
+  },
+  "lx_tl_jae_admin": {
+    "id": "lx_tl_jae_admin",
+    "t": "2026-02-10T21:11",
+    "kind": "fact",
+    "req": [
+      "req:r_jae_night"
+    ],
+    "x": "The counselling corridor opens on Ms Ahn's code. It closes again at 21:34."
+  },
+  "lx_tl_father": {
+    "id": "lx_tl_father",
+    "t": "2026-02-10T18:22",
+    "kind": "fact",
+    "req": [
+      "saved:m:c_appa:lx_ap6|seen:m:c_appa:lx_ap6"
+    ],
+    "x": "Jimin asks his father to call about “last February”. The mayor calls at 18:20. Two minutes later he writes, “Deal with it quietly.”"
   }
 }
