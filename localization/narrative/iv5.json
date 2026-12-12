@@ -1,0 +1,181 @@
+{
+  "interviews": {
+    "iv_jungkook": {
+      "title": {
+        "source": "Follow-up · Jeon Jungkook",
+        "es": "Segunda entrevista · Jeon Jungkook",
+        "fr": "Audition complémentaire · Jeon Jungkook"
+      },
+      "sub": {
+        "source": "Student welfare room · adult of his choice present",
+        "es": "Sala de bienestar estudiantil · acompañado por un adulto de su elección",
+        "fr": "Salle de vie scolaire · adulte de son choix présent"
+      },
+      "intro/0/x": {
+        "source": "Jungkook, you asked for a change to your statement. Which part?",
+        "es": "Jungkook, pediste que se corrigiera tu declaración. ¿Qué parte?",
+        "fr": "Jungkook, tu voulais rectifier ta déposition. Quel passage ?"
+      },
+      "intro/1/x": {
+        "source": "The bit about who got it taken down. Can I read what you wrote first?",
+        "es": "Lo de quién hizo que borraran la foto. ¿Puedo leer primero lo que escribió?",
+        "fr": "Le passage sur la personne qui a fait retirer la photo. Je peux d’abord lire ce que vous avez écrit ?"
+      },
+      "outro/0/x": {
+        "source": "Can I have the copy with that bit fixed? I’d like my mum to see it.",
+        "es": "¿Me da una copia con esa parte corregida? Me gustaría que la viera mi mamá.",
+        "fr": "Je peux avoir la copie avec ce passage corrigé ? J’aimerais la montrer à ma mère."
+      },
+      "steps/0/qs/0/q": {
+        "source": "Where were you sitting when you sent the maths problem?",
+        "es": "¿Dónde estabas sentado cuando mandaste el ejercicio de matemáticas?",
+        "fr": "Tu étais où quand tu as envoyé le problème de maths ?"
+      },
+      "steps/0/qs/0/a/0/x": {
+        "source": "My desk. See that dent in the corner? I have to put a book under the page or my pen goes straight through it.",
+        "es": "En mi escritorio. ¿Ve esa hendidura en la esquina? Tengo que poner un libro debajo de la hoja porque si no la atravieso con el bolígrafo.",
+        "fr": "À mon bureau. Vous voyez le creux dans le coin ? Je dois mettre un livre sous la feuille sinon mon stylo passe à travers."
+      },
+      "steps/1/claim/0/x": {
+        "source": "What did you actually see Taehyung do about the post?",
+        "es": "En cuanto a la publicación, ¿qué viste hacer a Taehyung tú mismo?",
+        "fr": "Pour cette publication, qu’est-ce que tu as vu Taehyung faire, toi ?"
+      },
+      "steps/1/claim/1/x": {
+        "source": "He got it taken down. I told you that.",
+        "es": "Consiguió que la borraran. Ya se lo dije.",
+        "fr": "Il l’a fait enlever. Je vous l’ai déjà dit."
+      },
+      "steps/1/press/0/x": {
+        "source": "Did you hear the call yourself?",
+        "es": "¿Oíste la llamada tú mismo?",
+        "fr": "Tu as entendu l’appel toi-même ?"
+      },
+      "steps/1/press/1/x": {
+        "source": "No, I was in Building C. I wasn't with him.",
+        "es": "No, yo estaba en el edificio C. No estaba con él.",
+        "fr": "Non, j'étais au bâtiment C. J'étais pas avec lui."
+      },
+      "steps/1/skip/0/x": {
+        "source": "Leave the link in there. It was my picture.",
+        "es": "Deje el enlace ahí. Era una foto mía.",
+        "fr": "Laissez le lien dans le dossier. C’était ma photo."
+      },
+      "steps/1/ok/0/x": {
+        "source": "I didn't hear him make the call. I kept opening the link. At some point I just got that thing saying the page wasn't available.",
+        "es": "No lo oí llamar. Yo abría el enlace una y otra vez. En algún momento me salió eso de que la página no estaba disponible.",
+        "fr": "Je l’ai pas entendu passer le coup de fil. Je rouvrais le lien en boucle. À un moment je suis tombé sur le truc qui dit que la page est indisponible."
+      },
+      "steps/1/challenge/wrong/0/x": {
+        "source": "I can talk about my account. I can’t tell you who had somebody else’s phone.",
+        "es": "Puedo hablarle de mi cuenta. No le puedo decir quién tenía el teléfono de otra persona.",
+        "fr": "Je peux parler de mon compte. Je peux pas vous dire qui tenait le téléphone d’un autre."
+      },
+      "steps/1/challenge/denial/0/x": {
+        "source": "That’s Tae telling me it would go. Where do you want me to look?",
+        "es": "Ahí Tae me está diciendo que la van a borrar. ¿En qué parte quiere que me fije?",
+        "fr": "Là, c’est Tae qui dit qu’elle va disparaître. Vous voulez que je regarde quoi ?"
+      },
+      "steps/1/challenge/repair/0/x": {
+        "source": "I’ll wait for you to cross out “witnessed the call.” Then I’ll answer.",
+        "es": "Voy a esperar a que tache «presenció la llamada». Después le contesto.",
+        "fr": "Je vais attendre que vous rayiez « a entendu l’appel ». Après, je réponds."
+      },
+      "steps/1/challenge/rounds/0/0/label": {
+        "source": "What did your own screen show?",
+        "es": "¿Qué viste en tu pantalla?",
+        "fr": "Qu’est-ce que tu voyais sur ton écran à toi ?"
+      },
+      "steps/1/challenge/rounds/0/0/lines/0/x": {
+        "source": "The post was there. I refreshed and it was gone.",
+        "es": "Estaba la publicación. Actualicé y ya no estaba.",
+        "fr": "La photo était là. J’ai actualisé et elle avait disparu."
+      },
+      "steps/1/challenge/rounds/0/1/label": {
+        "source": "Did you hear the call yourself?",
+        "es": "¿Oíste la llamada tú mismo?",
+        "fr": "Tu as entendu l’appel toi-même ?"
+      },
+      "steps/1/challenge/rounds/0/1/lines/0/x": {
+        "source": "No, I was in Building C. I wasn't with him.",
+        "es": "No, yo estaba en el edificio C. No estaba con él.",
+        "fr": "Non, j'étais au bâtiment C. J'étais pas avec lui."
+      },
+      "steps/1/challenge/rounds/0/2/label": {
+        "source": "Were you just repeating his story, then?",
+        "es": "Entonces, ¿solo estabas repitiendo su versión?",
+        "fr": "Donc tu répétais simplement sa version ?"
+      },
+      "steps/1/challenge/rounds/0/2/lines/0/x": {
+        "source": "Is that how you’re going to write it? Like I made it up?",
+        "es": "¿Así lo va a escribir? ¿Como si me lo hubiera inventado?",
+        "fr": "C’est ça que vous allez écrire ? Que j’ai inventé ?"
+      },
+      "steps/1/challenge/rounds/0/3/label": {
+        "source": "Wait for the witness to speak.",
+        "es": "Esperar a que hable.",
+        "fr": "Laisser le témoin reprendre la parole."
+      },
+      "steps/1/challenge/rounds/0/3/lines/0/x": {
+        "source": "Can I just explain what I saw?",
+        "es": "¿Puedo explicar lo que vi y ya?",
+        "fr": "Je peux juste expliquer ce que j'ai vu ?"
+      },
+      "steps/1/challenge/rounds/1/0/label": {
+        "source": "Tell me exactly what you saw yourself.",
+        "es": "Dime exactamente qué viste tú.",
+        "fr": "Dis-moi exactement ce que tu as vu toi-même."
+      },
+      "steps/1/challenge/rounds/1/0/lines/0/x": {
+        "source": "I opened the same link twice. Second time I got an error.",
+        "es": "Abrí el mismo enlace dos veces. La segunda me salió un error.",
+        "fr": "J’ai ouvert deux fois le même lien. La deuxième fois, j’ai eu un message d’erreur."
+      },
+      "steps/1/challenge/rounds/1/1/label": {
+        "source": "Which part did you learn from him afterwards?",
+        "es": "¿Qué parte te contó él después?",
+        "fr": "Qu’est-ce qu’il t’a raconté après coup ?"
+      },
+      "steps/1/challenge/rounds/1/1/lines/0/x": {
+        "source": "That he rang somebody. He told me.",
+        "es": "Que llamó a alguien. Eso me lo dijo él.",
+        "fr": "Qu’il avait appelé quelqu’un. C’est lui qui me l’a dit."
+      },
+      "steps/1/challenge/rounds/1/2/label": {
+        "source": "Are you sure he even helped?",
+        "es": "¿Estás seguro de que te ayudó?",
+        "fr": "Tu es sûr qu’il t’a aidé, au moins ?"
+      },
+      "steps/1/challenge/rounds/1/2/lines/0/x": {
+        "source": "I wanted him to help. I asked him to. How does that make me a liar?",
+        "es": "Yo quería que me ayudara. Se lo pedí yo. ¿Por qué eso me convierte en un mentiroso?",
+        "fr": "Je voulais qu’il m’aide. Je lui ai demandé. En quoi ça fait de moi un menteur ?"
+      },
+      "resumeLabel": {
+        "source": "Is this wording clearer?",
+        "es": "¿Queda más claro escrito así?",
+        "fr": "Cette formulation te convient mieux ?"
+      },
+      "pauseNote": {
+        "source": "Jungkook takes a break with the adult he chose.",
+        "es": "Jungkook se toma un descanso con el adulto que eligió.",
+        "fr": "Jungkook fait une pause avec l’adulte qu’il a choisi."
+      },
+      "resume/0/x": {
+        "source": "Yes. I want my answer in my own words.",
+        "es": "Sí. Quiero que ponga mi respuesta tal como la dije.",
+        "fr": "Oui. Je tiens à ce que vous gardiez mes mots."
+      },
+      "addenda/0/q": {
+        "source": "The school programme only names the director. What did you want your mother to see?",
+        "es": "En el programa del colegio solo figura el director. ¿Qué querías que viera tu madre?",
+        "fr": "Le programme du lycée cite seulement le réalisateur. Qu’est-ce que tu voulais montrer à ta mère ?"
+      },
+      "addenda/0/lines/0/x": {
+        "source": "My name in the credits. I just carried a tripod, but he put me in there with everybody else. I wanted her to see it.",
+        "es": "Mi nombre en los créditos. Yo solo cargué un trípode, pero me puso ahí con todos los demás. Quería que ella lo viera.",
+        "fr": "Mon nom au générique. J'ai juste porté un trépied, mais il m'a mis avec tout le monde. Je voulais qu'elle le voie."
+      }
+    }
+  }
+}

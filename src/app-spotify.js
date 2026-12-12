@@ -2,8 +2,8 @@
 'use strict';
 (function (NS) {
   const ui = NS.ui, h = NS.h, esc = NS.esc;
-  const text = (en, fr) => NS.language() === 'fr' ? fr : en;
-  const field = (record, key) => NS.language() === 'fr'
+  const text = (en, fr, es) => NS.copy ? NS.copy(en,fr,es) : NS.language() === 'fr' ? fr : en;
+  const field = (record, key) => NS.catalog ? NS.field(record,key) : NS.language() === 'fr'
     ? (record.fr?.[key] ?? NS.tr(record[key] || ''))
     : (record[key] || '');
   const playlistKey = (playlist, track) => 'playlists:' + playlist.id + (track ? ':' + track.id : '');
@@ -144,7 +144,7 @@
   }
 
   function tabs(active) {
-    const options = [['home', text('Home', 'Accueil')], ['search', text('Search', 'Rechercher')], ['library', text('Library', 'Bibliothèque')]];
+    const options = [['home', text('Home', 'Accueil')], ['search', text('Search', 'Rechercher')], ['library', text('Library', 'Bibliothèque', 'Biblioteca')]];
     return '<nav class="sp-tabs" aria-label="' + esc(text('Spotify navigation', 'Navigation Spotify')) + '">' +
       options.map(([key, title]) => '<button data-a="spTab" data-tab="' + key + '"' +
         (active === key ? ' aria-current="page"' : '') + '>' + icon(key, 18) + label(title) + '</button>').join('') + '</nav>';

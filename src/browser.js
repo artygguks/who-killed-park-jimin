@@ -39,8 +39,8 @@
   function archiveTop() {return '<header class="arc-header">'+btn('arcHome','','Archive of Our Own','arc-wordmark')+'<span>beta</span></header><nav class="arc-nav">'+btn('page','w_ao3_author','Author profile')+btn('arcHome','','Works')+btn('arcTags','','Tags')+btn('arcMarks','','Bookmarks')+'</nav>';}
   function tags(w){return [w.fandom,...w.tags].map(t=>btn('arcTag',t,t,'arc-tag')).join(' ');}
   function words(w){return w.chapters.reduce((n,c)=>n+c[1].trim().split(/\s+/).length,0);}
-  const local=(en,fr)=>NS.language()==='fr'?fr:en;
-  function excerptCard(w){return '<article class="arc-card"><div class="arc-heading">'+btn('page',w.id,w.title,'arc-title')+'<div>artygguk</div></div><small>'+esc(w.rating)+' · '+local('English excerpt','Extrait en anglais')+'</small><div class="arc-tags">'+tags(w)+'</div><p>'+esc(w.summary)+'</p></article>';}
+  const local=(en,fr)=>NS.copy?NS.copy(en,fr):NS.language()==='fr'?fr:en;
+  function excerptCard(w){return '<article class="arc-card"><div class="arc-heading">'+btn('page',w.id,w.title,'arc-title')+'<div>artygguk</div></div><small>'+esc(w.rating)+' · '+(NS.catalog?NS.copy('English excerpt','Extrait en français','Fragmento en español'):local('English excerpt','Extrait en anglais'))+'</small><div class="arc-tags">'+tags(w)+'</div><p>'+esc(w.summary)+'</p></article>';}
   function workCard(w){if(w.excerpt)return excerptCard(w);return '<article class="arc-card"><div class="arc-rating" aria-label="General audiences">G</div><div class="arc-heading">'+btn('page',w.id,NS.tr(w.title),'arc-title')+'<div>'+'<span class="arc-author">'+esc(NS.tr(w.author))+'</span>'+'</div></div><small>'+esc(NS.fullDate(w.t))+'</small><div class="arc-tags">'+tags(w)+'</div><p>'+esc(NS.tr(w.summary))+'</p><footer><span>'+words(w)+' <span>words</span></span><span>'+w.chapters.length+'/'+w.chapters.length+' <span>chapters</span></span><span>'+w.kudos+' <span>kudos</span></span></footer></article>';}
   function popularTags(all) {
     const counts=new Map();
@@ -58,7 +58,7 @@
       content=authorCard()+'<h2>'+local('Works by artygguk','Œuvres d’artygguk')+'</h2>'+all.filter(x=>x.excerpt).map(excerptCard).join('')+btn('arcHome','','Browse works','arc-tool');
     }else if(w&&w.excerpt){
       url=w.url;
-      content='<article class="arc-work"><h1>'+esc(w.title)+'</h1><div class="arc-by">artygguk</div><small>'+esc(w.rating)+' · '+esc(w.warning)+'</small><p>'+local('Opening excerpt · English','Début de l’œuvre · anglais')+'</p>'+w.chapters[0][1].split('\n\n').map(p=>'<p lang="en">'+esc(p)+'</p>').join('')+'<div class="arc-tools">'+btn('arcMark',w.id,state(id).bookmarks.includes(w.id)?'Remove bookmark':'Bookmark','arc-tool')+'<a href="https://'+esc(url)+'" target="_blank" rel="noopener noreferrer">'+local('Continue on AO3','Lire la suite sur AO3')+'</a></div></article>';
+      content='<article class="arc-work"><h1>'+esc(w.title)+'</h1><div class="arc-by">artygguk</div><small>'+esc(w.rating)+' · '+esc(w.warning)+'</small><p>'+(NS.catalog?NS.copy('Opening excerpt · English','Début de l’œuvre · français','Inicio de la obra · Español'):local('Opening excerpt · English','Début de l’œuvre · anglais'))+'</p>'+(NS.catalog?NS.field(w.chapters[0],1):w.chapters[0][1]).split('\n\n').map(p=>'<p data-verbatim lang="'+(NS.catalog?NS.language():'en')+'">'+esc(p)+'</p>').join('')+'<div class="arc-tools">'+btn('arcMark',w.id,state(id).bookmarks.includes(w.id)?'Remove bookmark':'Bookmark','arc-tool')+'<a href="https://'+esc(url)+'" target="_blank" rel="noopener noreferrer">'+local('Continue on AO3','Lire la suite sur AO3')+'</a></div></article>';
     }else if(w&&w.archive==='work'){
       const ch=Math.max(1,Math.min(w.chapters.length,Number(r.chapter)||1)),part=w.chapters[ch-1];url=w.url+(w.chapters.length>1?'/chapters/'+ch:'');
       const marked=state(id).bookmarks.includes(w.id);

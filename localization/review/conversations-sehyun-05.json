@@ -1,0 +1,613 @@
+{
+  "c_s_mom": {
+    "n1": {
+      "source": "First day of school!! Eat before you leave. You worked so hard for this ❤️",
+      "fr": "Premier jour de lycée !! Mange avant de partir. Tu as tellement travaillé pour en arriver là ❤️",
+      "es": "Primer día de clases!! Come algo antes de salir. Te has esforzado muchísimo para llegar hasta aquí ❤️"
+    },
+    "n2": {
+      "source": "mom i got lost finding my classroom TWICE",
+      "fr": "maman je me suis perdu DEUX FOIS en cherchant ma salle",
+      "es": "mamá me perdí DOS VECES buscando mi aula"
+    },
+    "n3": {
+      "source": "Ask a teacher if you're lost. Take a picture for Mom when you get there ❤️",
+      "fr": "Demande à un professeur si tu es perdu. Prends une photo pour maman quand tu arrives ❤️",
+      "es": "Pregúntale a un profesor si te pierdes. Sácate una foto para mamá cuando llegues ❤️"
+    },
+    "n4": {
+      "source": "I'm taking Saturdays at the restaurant too. If you need me, text me and I'll ring you on my break.",
+      "fr": "Je vais aussi travailler le samedi au restaurant. Si tu as besoin de moi, envoie-moi un message et je t'appellerai pendant ma pause.",
+      "es": "También voy a trabajar los sábados en el restaurante. Si me necesitas, escríbeme y te llamo en mi descanso."
+    },
+    "n5": {
+      "source": "mom you already work two jobs",
+      "fr": "maman t'as déjà deux boulots",
+      "es": "mamá ya tienes dos trabajos"
+    },
+    "n6": {
+      "source": "They let me sit down between services. Did you eat?",
+      "fr": "Ils me laissent m'asseoir entre les services. Tu as mangé ?",
+      "es": "Me dejan sentarme entre servicios. ¿Has comido?"
+    },
+    "n7": {
+      "source": "You didn't come home last weekend. Are you busy at school?",
+      "fr": "Tu n'es pas rentré le week-end dernier. Tu as beaucoup de travail au lycée ?",
+      "es": "No viniste a casa el fin de semana pasado. ¿Tienes mucho que hacer en el colegio?"
+    },
+    "n8": {
+      "source": "exams. sorry",
+      "fr": "les exams. désolé",
+      "es": "exámenes. perdón"
+    },
+    "n9": {
+      "source": "It's okay. Are they giving you hot meals there?",
+      "fr": "Ce n'est pas grave. Vous avez des repas chauds là-bas ?",
+      "es": "No pasa nada. ¿Les dan comida caliente allí?"
+    },
+    "n10": {
+      "source": "Sehyun-ah, is something wrong? You sounded upset earlier.",
+      "fr": "Sehyun-ah, quelque chose ne va pas ? Tu avais l'air contrarié tout à l'heure.",
+      "es": "Sehyun-ah, ¿pasa algo? Antes parecías triste."
+    },
+    "n11": {
+      "source": "just tired mom",
+      "fr": "juste fatigué maman",
+      "es": "solo estoy cansado mamá"
+    },
+    "n12": {
+      "source": "I put some money on your card. For FOOD, okay? You have enough books.",
+      "fr": "J'ai mis un peu d'argent sur ta carte. Pour MANGER, d'accord ? Tu as assez de livres.",
+      "es": "Te puse dinero en la tarjeta. Para COMER, ¿sí? Ya tienes suficientes libros."
+    },
+    "n13": {
+      "source": "thank you ❤️",
+      "fr": "merci ❤️",
+      "es": "gracias ❤️"
+    },
+    "lastmom": {
+      "source": "Sehyun-ah, did you eat dinner? Mom is on the late shift, call tomorrow ❤️",
+      "fr": "Sehyun-ah, tu as dîné ? Maman est de fermeture, appelle-moi demain ❤️",
+      "es": "Sehyun-ah, ¿has cenado? Mamá tiene turno de noche, llámame mañana ❤️"
+    }
+  },
+  "c_s_hyung": {
+    "got1": {
+      "source": "hyung. HYUNG",
+      "fr": "hyung. HYUNG",
+      "es": "hyung. HYUNG"
+    },
+    "gotin": {
+      "source": "I GOT IN. full scholarship",
+      "fr": "J'AI ÉTÉ PRIS. bourse complète",
+      "es": "ME ACEPTARON. beca completa"
+    },
+    "n3": {
+      "source": "I knew it!! I'm proud of you, Sehyun-ah.",
+      "fr": "Je le savais !! Je suis fier de toi, Sehyun-ah.",
+      "es": "¡¡Lo sabía!! Estoy orgulloso de ti, Sehyun-ah."
+    },
+    "n4": {
+      "source": "mom cried on the bus lol",
+      "fr": "maman a pleuré dans le bus mdr",
+      "es": "mamá lloró en el bus jajaja"
+    },
+    "n5": {
+      "source": "I'm taking you both out on Saturday. Pick wherever you want.",
+      "fr": "Je vous invite tous les deux samedi. Choisis où tu veux aller.",
+      "es": "El sábado los invito a los dos. Elige el sitio que quieras."
+    },
+    "n6": {
+      "source": "sushi",
+      "fr": "sushis",
+      "es": "sushi"
+    },
+    "n7": {
+      "source": "the expensive kind",
+      "fr": "les chers",
+      "es": "del caro"
+    },
+    "n8": {
+      "source": "The expensive kind.",
+      "fr": "Les chers.",
+      "es": "Del caro."
+    },
+    "n9": {
+      "source": "first day done. why does everyone here look like they're in a drama",
+      "fr": "premier jour fini. pq on dirait que tout le monde ici sort d'un drama",
+      "es": "primer día hecho. por qué parece que todos aquí salieron de un drama"
+    },
+    "n10": {
+      "source": "Send me the photo Mom made you take. She's trying to set it as her wallpaper.",
+      "fr": "Envoie-moi la photo que maman t'a fait prendre. Elle essaie de la mettre en fond d'écran.",
+      "es": "Mándame la foto que mamá te hizo sacar. Está intentando ponerla de fondo de pantalla."
+    },
+    "n12": {
+      "source": "olympiad regional 1st!!!",
+      "fr": "1er aux olympiades régionales !!!",
+      "es": "primer puesto en la olimpiada regional!!!"
+    },
+    "mybrother": {
+      "source": "That's my brother. 🏆",
+      "fr": "C'est bien mon frère. 🏆",
+      "es": "Ese es mi hermano. 🏆"
+    },
+    "n14": {
+      "source": "hyung random question do people at work know you're my brother",
+      "fr": "hyung question comme ça au boulot ils savent que t'es mon frère",
+      "es": "hyung una pregunta así de la nada en el trabajo saben que eres mi hermano"
+    },
+    "n15": {
+      "source": "Not really. I don't talk about family at work. Why?",
+      "fr": "Pas vraiment. Je ne parle pas de ma famille au travail. Pourquoi ?",
+      "es": "No mucho. No hablo de la familia en el trabajo. ¿Por qué?"
+    },
+    "n16": {
+      "source": "oh okay just wondering",
+      "fr": "ah ok comme ça",
+      "es": "ah ok por curiosidad"
+    },
+    "n17": {
+      "source": "if someone posts a photo of you without asking is that illegal",
+      "fr": "si quelqu'un poste une photo de toi sans demander c'est illégal",
+      "es": "si alguien publica una foto tuya sin permiso es ilegal"
+    },
+    "n18": {
+      "source": "Depends. Who posted what?",
+      "fr": "Ça dépend. Qui a publié quoi ?",
+      "es": "Depende. ¿Quién publicó qué?"
+    },
+    "n19": {
+      "source": "no one. just something we were arguing about in class",
+      "fr": "personne. un truc dont on parlait en cours",
+      "es": "nadie. algo que estábamos discutiendo en clase"
+    },
+    "n20": {
+      "source": "Sehyun.",
+      "fr": "Sehyun.",
+      "es": "Sehyun."
+    },
+    "n21": {
+      "source": "hyung it's fine i swear",
+      "fr": "hyung ça va je te jure",
+      "es": "hyung no pasa nada te lo juro"
+    },
+    "n22": {
+      "source": "Mom says you haven't been home. Everything alright?",
+      "fr": "Maman dit que tu n'es pas rentré à la maison. Tout va bien ?",
+      "es": "Mamá dice que no has ido a casa. ¿Todo bien?"
+    },
+    "n23": {
+      "source": "exams",
+      "fr": "les exams",
+      "es": "exámenes"
+    },
+    "transfer": {
+      "source": "i asked to transfer",
+      "fr": "j'ai demandé à changer de lycée",
+      "es": "pedí que me cambiaran de colegio"
+    },
+    "n25": {
+      "source": "What happened?",
+      "fr": "Qu'est-ce qui s'est passé ?",
+      "es": "¿Qué pasó?"
+    },
+    "n26": {
+      "source": "can we talk on the phone",
+      "fr": "on peut s'appeler",
+      "es": "podemos hablar por teléfono"
+    },
+    "denied": {
+      "source": "they said no. mid-semester. i have to wait until the end of the year",
+      "fr": "ils ont refusé. on est en plein semestre. faut attendre la fin de l'année",
+      "es": "me dijeron que no. estamos a mitad de semestre. tengo que esperar hasta fin de año"
+    },
+    "n28": {
+      "source": "I'm going to ring the school.",
+      "fr": "Je vais appeler le lycée.",
+      "es": "Voy a llamar al colegio."
+    },
+    "dont": {
+      "source": "please don't. it'll make it worse",
+      "fr": "stp fais pas ça. ça va empirer",
+      "es": "por favor no lo hagas. va a ser peor"
+    },
+    "n30": {
+      "source": "hyung are u still up",
+      "fr": "hyung tu dors pas encore",
+      "es": "hyung sigues despierto"
+    },
+    "n31": {
+      "source": "Calling.",
+      "fr": "Je t'appelle.",
+      "es": "Te llamo."
+    },
+    "3days": {
+      "source": "sorry about tonight. i'm ok. 3 days right?",
+      "fr": "désolé pour ce soir. ça va. 3 jours hein ?",
+      "es": "perdón por lo de esta noche. estoy bien. 3 días verdad?"
+    },
+    "promise": {
+      "source": "3 days. This case wraps Friday and I'm coming Saturday. We'll go to the principal together. I promise.",
+      "fr": "3 jours. Je boucle cette affaire vendredi et je viens samedi. On ira voir le proviseur ensemble. Je te le promets.",
+      "es": "3 días. Este caso se cierra el viernes y voy el sábado. Iremos juntos a hablar con el director. Te lo prometo."
+    },
+    "n34": {
+      "source": "ok 🙂",
+      "fr": "ok 🙂",
+      "es": "ok 🙂"
+    },
+    "n35": {
+      "source": "good luck with the case ❤️",
+      "fr": "bon courage pour ton affaire ❤️",
+      "es": "suerte con el caso ❤️"
+    },
+    "sunday": {
+      "source": "The case ran over. Sunday instead? I'm sorry.",
+      "fr": "L'affaire prend plus de temps que prévu. Dimanche plutôt ? Je suis désolé.",
+      "es": "El caso se está alargando. ¿El domingo mejor? Lo siento."
+    },
+    "lasthyung": {
+      "source": "hyung",
+      "fr": "hyung",
+      "es": "hyung"
+    },
+    "n38": {
+      "source": "Sehyun-ah call me",
+      "fr": "Sehyun-ah appelle-moi",
+      "es": "Sehyun-ah llámame"
+    },
+    "n39": {
+      "source": "Please",
+      "fr": "S'il te plaît",
+      "es": "Por favor"
+    },
+    "n40": {
+      "source": "Answer the phone",
+      "fr": "Décroche",
+      "es": "Contesta el teléfono"
+    },
+    "n41": {
+      "source": "Happy birthday.",
+      "fr": "Joyeux anniversaire.",
+      "es": "Feliz cumpleaños."
+    },
+    "done": {
+      "source": "It's done.",
+      "fr": "C'est fait.",
+      "es": "Ya está."
+    },
+    "n43": {
+      "source": "A year.",
+      "fr": "Un an.",
+      "es": "Un año."
+    }
+  },
+  "c_s_minho": {
+    "n1": {
+      "source": "sehyun. 1am. turn the lamp off please",
+      "fr": "sehyun. 1h du mat. éteins la lampe stp",
+      "es": "sehyun. la 1 de la mañana. apaga la lámpara porfa"
+    },
+    "n2": {
+      "source": "SORRY SORRY nearly done",
+      "fr": "PARDON PARDON j'ai presque fini",
+      "es": "PERDÓN PERDÓN ya casi termino"
+    },
+    "toast1": {
+      "source": "which setting did you use on the toaster",
+      "fr": "t'as mis le grille-pain sur combien",
+      "es": "en qué nivel pusiste la tostadora"
+    },
+    "toast2": {
+      "source": "why",
+      "fr": "pq",
+      "es": "por"
+    },
+    "toast3": {
+      "source": "ITS BLACK. like completely black",
+      "fr": "C'EST NOIR. genre complètement noir",
+      "es": "ESTÁ NEGRO. o sea completamente negro"
+    },
+    "toast4": {
+      "source": "seven. the numbers are minutes apparently",
+      "fr": "sept. apparemment les chiffres c'est les minutes",
+      "es": "siete. por lo visto los números son minutos"
+    },
+    "toast5": {
+      "source": "and they gave YOU the maths prize",
+      "fr": "et dire que c'est TOI qui as eu le prix de maths",
+      "es": "y a TI te dieron el premio de matemáticas"
+    },
+    "n3": {
+      "source": "hey your bed was empty when i got up. where were u",
+      "fr": "ton lit était vide quand je me suis levé. t'étais où",
+      "es": "oye tu cama estaba vacía cuando me levanté. dónde estabas"
+    },
+    "n4": {
+      "source": "library. fell asleep there",
+      "fr": "biblio. je me suis endormi là-bas",
+      "es": "biblioteca. me quedé dormido ahí"
+    },
+    "n5": {
+      "source": "your charger is here btw",
+      "fr": "au fait ton chargeur est ici",
+      "es": "por cierto tu cargador está aquí"
+    },
+    "n6": {
+      "source": "hey you're still awake? want me to put the lamp on",
+      "fr": "t'es encore réveillé ? tu veux que j'allume la lampe",
+      "es": "oye sigues despierto? quieres que encienda la lámpara"
+    },
+    "n7": {
+      "source": "sorry i'll go downstairs",
+      "fr": "désolé je vais descendre",
+      "es": "perdón me voy abajo"
+    },
+    "n8": {
+      "source": "no dude stay here. i can keep you company",
+      "fr": "mais non mec reste ici. je peux te tenir compagnie",
+      "es": "no hombre quédate aquí. te hago compañía"
+    }
+  },
+  "c_s_dahye": {
+    "n1": {
+      "source": "sehyun can u come to robotics like now",
+      "fr": "sehyun tu peux venir au club robotique genre là tout de suite",
+      "es": "sehyun puedes venir al club de robótica tipo ya"
+    },
+    "n2": {
+      "source": "what happened",
+      "fr": "il s'est passé quoi",
+      "es": "qué pasó"
+    },
+    "n3": {
+      "source": "the arm fell off the robot and i cant get it back on",
+      "fr": "le bras du robot s'est détaché et j'arrive pas à le remettre",
+      "es": "se le cayó el brazo al robot y no consigo volver a ponérselo"
+    },
+    "n4": {
+      "source": "on my way 😭",
+      "fr": "j'arrive 😭",
+      "es": "ya voy 😭"
+    },
+    "n5": {
+      "source": "KAIST summer camp accepted me 😭😭",
+      "fr": "j'ai été accepté au stage d'été de KAIST 😭😭",
+      "es": "me aceptaron en el campamento de verano de KAIST 😭😭"
+    },
+    "n6": {
+      "source": "SEHYUNNNNN CONGRATS OMG",
+      "fr": "SEHYUNNNNN BRAVO OMG",
+      "es": "SEHYUNNNNN FELICIDADES DIOS"
+    },
+    "n7": {
+      "source": "im actually going 😭",
+      "fr": "je vais vraiment y aller 😭",
+      "es": "de verdad voy a ir 😭"
+    },
+    "n8": {
+      "source": "SEND ME PICS WHEN YOU GET THERE",
+      "fr": "ENVOIE-MOI DES PHOTOS QUAND T'ARRIVES",
+      "es": "MÁNDAME FOTOS CUANDO LLEGUES"
+    },
+    "ed_room": {
+      "source": "i meant pics of YOU at camp",
+      "fr": "je voulais des photos de TOI au stage",
+      "es": "me refería a fotos TUYAS en el campamento"
+    },
+    "ed_room2": {
+      "source": "my hand counts right",
+      "fr": "ma main ça compte non",
+      "es": "mi mano cuenta no"
+    },
+    "ed_room3": {
+      "source": "ur mother asked me to send her one to put up at work. am i supposed to print your hand",
+      "fr": "ta mère m'a demandé de lui en envoyer une pour l'afficher au boulot. je suis censée imprimer ta main ?",
+      "es": "tu mamá me pidió una foto para ponerla en el trabajo. se supone que voy a imprimir tu mano?"
+    },
+    "ed_room4": {
+      "source": "wait i'll ask someone",
+      "fr": "att je vais demander à quelqu'un",
+      "es": "espera le pregunto a alguien"
+    },
+    "n9": {
+      "source": "hey don't go on unfiltered rn",
+      "fr": "va pas sur unfiltered là",
+      "es": "oye no entres a unfiltered ahora"
+    },
+    "n10": {
+      "source": "too late",
+      "fr": "trop tard",
+      "es": "demasiado tarde"
+    },
+    "n11": {
+      "source": "i'm reporting it",
+      "fr": "je vais signaler le post",
+      "es": "voy a denunciar la publicación"
+    },
+    "n12": {
+      "source": "don't. please. it'll get worse",
+      "fr": "non stp. ça va empirer",
+      "es": "no. por favor. va a ser peor"
+    },
+    "robot1": {
+      "source": "your robot is following my shoe",
+      "fr": "ton robot suit ma chaussure",
+      "es": "tu robot está siguiendo mi zapato"
+    },
+    "robot2": {
+      "source": "it's the black stripe on your shoe 😭 it thinks it's the track",
+      "fr": "c'est la bande noire sur ta chaussure 😭 il croit que c'est le parcours",
+      "es": "es la raya negra de tu zapato 😭 cree que es la pista"
+    },
+    "robot3": {
+      "source": "he followed me into the girls bathroom",
+      "fr": "il m'a suivie jusque dans les toilettes des filles",
+      "es": "me siguió hasta el baño de chicas"
+    },
+    "robot4": {
+      "source": "PLEASE BRING IT BACK",
+      "fr": "RAMÈNE-LE STP",
+      "es": "TRÁEMELO PORFA"
+    },
+    "robot5": {
+      "source": "i need it for the funding demo",
+      "fr": "j'en ai besoin pour la démo devant les financeurs",
+      "es": "lo necesito para la demostración para los que nos financian"
+    },
+    "robot6": {
+      "source": "come get him yourself",
+      "fr": "viens le chercher toi-même",
+      "es": "ven a buscarlo tú"
+    },
+    "n13": {
+      "source": "saved you a seat. where'd you go",
+      "fr": "je t'ai gardé une place. t'es passé où",
+      "es": "te guardé un sitio. dónde te metiste"
+    },
+    "n14": {
+      "source": "ate already",
+      "fr": "j'ai déjà mangé",
+      "es": "ya comí"
+    },
+    "n15": {
+      "source": "i know you didn't. i was there the whole break",
+      "fr": "je sais que non j'étais là toute la pause",
+      "es": "sé que no. estuve ahí todo el descanso"
+    },
+    "n16": {
+      "source": "where are u? i'll come",
+      "fr": "t'es où ? je viens",
+      "es": "dónde estás? voy para allá"
+    },
+    "n17": {
+      "source": "are you coming to the club tomorrow?",
+      "fr": "tu viens au club demain ?",
+      "es": "vienes al club mañana?"
+    },
+    "n18": {
+      "source": "sehyun?",
+      "fr": "sehyun?",
+      "es": "sehyun?"
+    },
+    "oneword": {
+      "source": "please just text me back. even one word",
+      "fr": "réponds-moi stp. même juste un mot",
+      "es": "por favor contéstame. aunque sea una palabra"
+    }
+  },
+  "c_s_schol": {
+    "n1": {
+      "source": "GUYS free refills of kimchi jjigae on tuesdays ur welcome",
+      "fr": "LES GARS on peut se resservir du kimchi jjigae gratos le mardi de rien",
+      "es": "CHICOS los martes puedes repetir kimchi jjigae gratis de nada"
+    },
+    "n2": {
+      "source": "also do not sit near the middle table",
+      "fr": "et asseyez-vous pas près de la table du milieu",
+      "es": "y no se sienten cerca de la mesa del centro"
+    },
+    "n3": {
+      "source": "library 3F after 9 btw. nobody comes",
+      "fr": "au fait biblio 3e étage après 21h. y a personne",
+      "es": "por cierto biblioteca tercer piso después de las 9 de la noche. no va nadie"
+    },
+    "n4": {
+      "source": "noted 🫡",
+      "fr": "c'est noté 🫡",
+      "es": "anotado 🫡"
+    },
+    "n5": {
+      "source": "did everyone see unfiltered",
+      "fr": "vous avez tous vu unfiltered",
+      "es": "todos vieron unfiltered"
+    },
+    "n6": {
+      "source": "ignore it. they want a reaction",
+      "fr": "ignorez ça. ils cherchent à nous faire réagir",
+      "es": "ignórenlo. quieren que reaccionemos"
+    },
+    "n7": {
+      "source": "it's fine. it's just a photo",
+      "fr": "ça va. c'est juste une photo",
+      "es": "no pasa nada. es solo una foto"
+    }
+  },
+  "c_s_anon": {
+    "n1": {
+      "source": "saw ur little unfiltered debut 🙂",
+      "fr": "j'ai vu tes petits débuts sur unfiltered 🙂",
+      "es": "vi tu debut en unfiltered 🙂"
+    },
+    "n2": {
+      "source": "imagine someone actually deserving that scholarship and they picked you",
+      "fr": "imagine quelqu'un méritait vraiment cette bourse et ils t'ont choisi toi",
+      "es": "imagínate que alguien de verdad merecía esa beca y te eligieron a ti"
+    },
+    "n3": {
+      "source": "take a hint",
+      "fr": "comprends le message",
+      "es": "capta la indirecta"
+    },
+    "n4": {
+      "source": "nice one in calc today lol",
+      "fr": "bien joué en maths aujourd'hui mdr",
+      "es": "buena esa en cálculo hoy jajaja"
+    }
+  },
+  "c_i_pencil": {
+    "n1": {
+      "source": "SEHYUN THE LIBRARY POSTED THE FROG 😭",
+      "fr": "SEHYUN LA BIBLIO A POSTÉ LA GRENOUILLE 😭",
+      "es": "SEHYUN LA BIBLIOTECA PUBLICÓ LA RANA 😭"
+    },
+    "n2": {
+      "source": "THAT WAS MY LOAD DIAGRAM",
+      "fr": "C'ÉTAIT MON SCHÉMA DE CHARGES",
+      "es": "ERA MI DIAGRAMA DE CARGAS"
+    },
+    "n3": {
+      "source": "why does it have a face then",
+      "fr": "pq il a une tête alors",
+      "es": "por qué tiene cara entonces"
+    },
+    "n4": {
+      "source": "i drew the eyes lol",
+      "fr": "j'ai dessiné les yeux mdr",
+      "es": "yo le dibujé los ojos jajaja"
+    },
+    "n5": {
+      "source": "both of you are banned from touching my notebook",
+      "fr": "vous avez plus le droit de toucher à mon cahier ni l'un ni l'autre",
+      "es": "les prohíbo a los dos volver a tocar mi cuaderno"
+    }
+  },
+  "c_sms_bluepaper": {
+    "n1": {
+      "source": "Hello Ms Seo, sorry to bother you. The office took my transfer form but they won't give me a stamped copy.",
+      "fr": "Bonjour Mme Seo, désolé de vous déranger. L'administration a pris ma demande de changement de lycée mais refuse de me donner une copie tamponnée.",
+      "es": "Hola, señora Seo, disculpe las molestias. En secretaría se quedaron con mi solicitud de traslado pero no quieren darme una copia sellada."
+    },
+    "copies": {
+      "source": "Bring both copies to the desk at lunch tomorrow. I’ll date-stamp yours and sign it",
+      "fr": "Apporte les deux exemplaires à l'accueil demain midi. Je daterai et signerai le tien",
+      "es": "Trae las dos copias al mostrador mañana a la hora de comer. Pondré el sello con la fecha y firmaré la tuya"
+    },
+    "n3": {
+      "source": "Thank you so much",
+      "fr": "Merci beaucoup",
+      "es": "Muchas gracias"
+    },
+    "n4": {
+      "source": "Thank you again. I'll keep it in the envelope.",
+      "fr": "Merci encore. Je la garderai dans l'enveloppe.",
+      "es": "Gracias de nuevo. La guardaré en el sobre."
+    },
+    "n5": {
+      "source": "Keep it somewhere safe. You're welcome to eat lunch here any day, Sehyun.",
+      "fr": "Garde-la en lieu sûr. Tu peux venir déjeuner ici quand tu veux, Sehyun.",
+      "es": "Guárdala en un sitio seguro. Puedes venir a comer aquí cualquier día, Sehyun."
+    }
+  }
+}

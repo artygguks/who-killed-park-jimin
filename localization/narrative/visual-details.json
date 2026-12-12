@@ -1,0 +1,107 @@
+{
+  "devices": {
+    "jimin": {
+      "contacts/seoyoung": {
+        "source": "Seoyoung (council)",
+        "fr": "Seoyoung (conseil)",
+        "es": "Seoyoung (consejo)"
+      }
+    },
+    "mingyu": {
+      "contacts/seoyoung": {
+        "source": "Seoyoung",
+        "fr": "Seoyoung",
+        "es": "Seoyoung"
+      }
+    }
+  },
+  "photos": {
+    "p_bday17": {
+      "gen/text": {
+        "source": "17",
+        "fr": "17",
+        "es": "17"
+      }
+    },
+    "p_t_black": {
+      "gen/text": {
+        "source": ".",
+        "fr": ".",
+        "es": "."
+      }
+    },
+    "p_jk_shot": {
+      "gen/title": {
+        "source": "hanseong.unfiltered",
+        "fr": "hanseong.unfiltered",
+        "es": "hanseong.unfiltered"
+      },
+      "gen/post/cap": {
+        "source": "Scholarship student aesthetic: eating alone because even charity has limits",
+        "fr": "aesthetic du boursier : manger seul parce que même la charité a ses limites",
+        "es": "aesthetic de becado: comer solo porque hasta la caridad tiene sus límites"
+      }
+    },
+    "p_s_unfilt_shot": {
+      "gen/title": {
+        "source": "hanseong.unfiltered",
+        "fr": "hanseong.unfiltered",
+        "es": "hanseong.unfiltered"
+      }
+    },
+    "p_s_unfilt_shot2": {
+      "gen/title": {
+        "source": "hanseong.unfiltered",
+        "fr": "hanseong.unfiltered",
+        "es": "hanseong.unfiltered"
+      }
+    },
+    "p_s_transfer": {
+      "gen/title": {
+        "source": "Request for transfer",
+        "fr": "Demande de changement d'établissement",
+        "es": "Solicitud de traslado"
+      },
+      "gen/hand": {
+        "source": "Choi Sehyun",
+        "fr": "Choi Sehyun",
+        "es": "Choi Sehyun"
+      }
+    },
+    "p_j_y_shot1": {
+      "gen/title": {
+        "source": "Y.",
+        "fr": "Y.",
+        "es": "Y."
+      }
+    },
+    "p_t_problem": {
+      "gen/hand": {
+        "source": "jk",
+        "fr": "jk",
+        "es": "jk"
+      }
+    },
+    "p_jae_plan": {
+      "gen/hand": {
+        "source": "J.",
+        "fr": "J.",
+        "es": "J."
+      }
+    },
+    "p_mg_drills": {
+      "gen/hand": {
+        "source": "Coach Yoon",
+        "fr": "Coach Yoon",
+        "es": "Entrenador Yoon"
+      }
+    },
+    "p_lib": {
+      "meta/extra/0/1": {
+        "source": "Instagram, 20:58",
+        "fr": "Instagram, 20:58",
+        "es": "Instagram, 20:58"
+      }
+    }
+  }
+}

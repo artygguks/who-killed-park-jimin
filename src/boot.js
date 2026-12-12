@@ -38,7 +38,7 @@
     (function next() { if (i < bms.length) { bms[i].classList.add('on'); if (!bms[i].classList.contains('nar')) ui.sound('live'); i++; setTimeout(next, 1600); } else el.querySelector('.go').classList.add('on'); })();
     el.querySelector('.go').addEventListener('click', function () {
       NS.S.introDone = true; NS.save(true);
-      (lines || []).forEach(function (l, j) { if (l.from && l.from !== 'narrator') NS.pushThread(l.from, { id: 'brief' + j, from: l.from, x: l.x, silent: true, t: NS.caseNow() }); });
+      (lines || []).forEach(function (l, j) { if (l.from && l.from !== 'narrator') NS.pushThread(l.from, { id: 'brief' + j, from: l.from, x: l.x, localeKey:NS.catalog?.key(l,'x'), silent: true, t: NS.caseNow() }); });
       NS.S.unread = {};
       NS.flag('introDone');
       el.style.transition = 'opacity .6s'; el.style.opacity = '0'; setTimeout(function () { el.remove(); }, 650);
@@ -52,7 +52,7 @@
     var scr = $('#os');
     var old = scr.querySelector('.endcard'); if (old) old.remove();
     var el = document.createElement('div'); el.className = 'endcard';
-    el.innerHTML = '<h1>' + esc(E.title || 'CASE CLOSED.') + '</h1><h2>' + esc(E.sub || '') + '</h2>' + (E.body || '').split('\n').filter(Boolean).map(function (p) { return '<p>' + esc(p) + '</p>'; }).join('') + '<button data-e="stay">Return to the devices</button>';
+    el.innerHTML = '<h1>' + esc(E.title || 'CASE CLOSED.') + '</h1><h2>' + esc(E.sub || '') + '</h2>' + (NS.field(E,'body') || '').split('\n').filter(Boolean).map(function (p) { return '<p>' + esc(p) + '</p>'; }).join('') + '<button data-e="stay">Return to the devices</button>';
     scr.appendChild(el);
     requestAnimationFrame(function () { requestAnimationFrame(function () { el.classList.add('on'); }); });
     el.querySelector('[data-e=stay]').addEventListener('click', function () { el.classList.remove('on'); setTimeout(function () { el.remove(); }, 1200); NS.flag('endSeen'); });

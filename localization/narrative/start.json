@@ -1,0 +1,261 @@
+{
+  "meta": {
+    "main": {
+      "title": {
+        "source": "No Signs of Foul Play",
+        "es": "Sin indicios de delito",
+        "fr": "Aucun signe d’intervention extérieure"
+      },
+      "caseNo": {
+        "source": "CASE 2026-HS-0211",
+        "es": "CASO 2026-HS-0211",
+        "fr": "AFFAIRE 2026-HS-0211"
+      },
+      "caseTitle": {
+        "source": "Park Jimin, 17 · Hanseong Academy",
+        "es": "Park Jimin, 17 años · Academia Hanseong",
+        "fr": "Park Jimin, 17 ans · Académie Hanseong"
+      },
+      "caseLine": {
+        "source": "Found in the main courtyard at 05:20, Wednesday 11 February. Fall from height. Digital material under examination.",
+        "es": "Hallado en el patio principal el miércoles 11 de febrero a las 05:20. Caída desde una altura. Análisis de las pruebas digitales en curso.",
+        "fr": "Retrouvé dans la cour principale le mercredi 11 février à 5 h 20. Chute de hauteur. Analyse des données numériques en cours."
+      },
+      "briefTitle": {
+        "source": "Det. Kim Seokjin’s iPhone",
+        "es": "iPhone del inspector Kim Seokjin",
+        "fr": "iPhone de l’inspecteur Kim Seokjin"
+      },
+      "briefCta": {
+        "source": "Pick up the phone",
+        "es": "Tomar el teléfono",
+        "fr": "Prendre le téléphone"
+      },
+      "warnIntro": {
+        "source": "This is an interactive mystery about the death of a teenager at an elite school. It deals seriously with:",
+        "es": "En esta investigación interactiva tendrás que esclarecer la muerte de un adolescente en un colegio de élite. La historia aborda temas delicados.",
+        "fr": "Dans cette enquête interactive, tu devras élucider la mort d’un adolescent dans un lycée d’élite. L’histoire aborde plusieurs sujets sensibles."
+      },
+      "fictionNote": {
+        "source": "This is a fictional adaptation of No Signs of Foul Play (Or, Why Park Jimin Had to Die). The case, characters, accounts and posts belong to this story. The photographs are credited in Settings.",
+        "es": "Adaptación de No Signs of Foul Play (Or, Why Park Jimin Had to Die). El caso, los personajes, las cuentas y las publicaciones son ficticios. En Ajustes encontrarás los créditos de las fotografías.",
+        "fr": "Adaptation de No Signs of Foul Play (Or, Why Park Jimin Had to Die). L’affaire, les personnages, les comptes et les publications sont fictifs. Les crédits photo figurent dans Réglages."
+      },
+      "supportNote": {
+        "source": "If any of this touches something in your own life, please reach out to someone you trust or to a local helpline. Your progress saves automatically in this browser.",
+        "es": "Si algo de esto te toca de cerca, habla con alguien de confianza o llama a una línea de ayuda de tu zona. La partida se guarda automáticamente en este navegador.",
+        "fr": "Si ces sujets te touchent de près, parles-en à une personne de confiance ou contacte une ligne d’écoute près de chez toi. Ta progression est enregistrée automatiquement dans ce navigateur."
+      },
+      "credits": {
+        "source": "Adapted from No Signs of Foul Play (Or, Why Park Jimin Had to Die). The case takes place in a fictional Seoul. All social accounts and messages belong to the fictional case. The AO3 bookshelf includes original BTS fanfiction and a link to the author’s profile.",
+        "es": "Adaptación de No Signs of Foul Play (Or, Why Park Jimin Had to Die). La acción transcurre en una versión ficticia de Seúl. Las cuentas y los mensajes forman parte de la ficción. En la biblioteca de AO3 encontrarás fanfics originales de BTS y un enlace al perfil de la autora.",
+        "fr": "Adapté de No Signs of Foul Play (Or, Why Park Jimin Had to Die). L’histoire se déroule dans un Séoul fictif. Les comptes et les messages ont été créés pour l’enquête. La bibliothèque AO3 contient des fanfictions originales sur BTS et un lien vers le profil de l’autrice."
+      },
+      "phases/0": {
+        "source": "Status · unexplained death",
+        "es": "Estado · muerte sin esclarecer",
+        "fr": "Statut · décès inexpliqué"
+      },
+      "phases/1": {
+        "source": "Status · active investigation",
+        "es": "Estado · investigación en curso",
+        "fr": "Statut · enquête en cours"
+      },
+      "phases/2": {
+        "source": "Status · active investigation",
+        "es": "Estado · investigación en curso",
+        "fr": "Statut · enquête en cours"
+      },
+      "phases/3": {
+        "source": "Status · active investigation",
+        "es": "Estado · investigación en curso",
+        "fr": "Statut · enquête en cours"
+      },
+      "phases/4": {
+        "source": "Status · linked inquiry opened (2025)",
+        "es": "Estado · apertura de una investigación conexa (2025)",
+        "fr": "Statut · enquête liée ouverte (2025)"
+      },
+      "phases/5": {
+        "source": "Status · linked inquiry opened (2025)",
+        "es": "Estado · apertura de una investigación conexa (2025)",
+        "fr": "Statut · enquête liée ouverte (2025)"
+      },
+      "phases/6": {
+        "source": "Status · under review",
+        "es": "Estado · en revisión",
+        "fr": "État d'avancement · à l'étude"
+      },
+      "phases/7": {
+        "source": "Status · under review",
+        "es": "Estado · en revisión",
+        "fr": "État d'avancement · à l'étude"
+      },
+      "phases/8": {
+        "source": "Status · under review",
+        "es": "Estado · en revisión",
+        "fr": "État d'avancement · à l'étude"
+      },
+      "phases/9": {
+        "source": "Status · decision pending",
+        "es": "Estado · pendiente de decisión",
+        "fr": "État de la décision en attente"
+      },
+      "phases/10": {
+        "source": "Status · closed",
+        "es": "Estado · caso cerrado",
+        "fr": "Statut · fermé"
+      },
+      "warnings/0": {
+        "source": "Murder, and a death presented as suicide",
+        "es": "Asesinato y una muerte presentada como suicidio",
+        "fr": "Meurtre et décès présenté comme un suicide"
+      },
+      "warnings/1": {
+        "source": "References to suicide (nothing is shown or described in detail)",
+        "es": "Referencias al suicidio, sin imágenes ni descripciones detalladas",
+        "fr": "Évocations du suicide, sans scène ni description détaillée"
+      },
+      "warnings/2": {
+        "source": "Bullying, psychological abuse and manipulation",
+        "es": "Acoso escolar, maltrato psicológico y manipulación",
+        "fr": "Harcèlement scolaire, violences psychologiques et manipulation"
+      },
+      "warnings/3": {
+        "source": "Grief, guilt, trauma and complicity",
+        "es": "Duelo, culpa, trauma y complicidad",
+        "fr": "Deuil, culpabilité, traumatismes et complicité"
+      },
+      "warnings/4": {
+        "source": "Drug use at parties, including an overdose",
+        "es": "Consumo de drogas en fiestas y un caso de sobredosis",
+        "fr": "Consommation de drogues en soirée et surdose"
+      },
+      "warnings/5": {
+        "source": "Institutional corruption",
+        "es": "Corrupción institucional",
+        "fr": "Corruption institutionnelle"
+      },
+      "threads/0/label": {
+        "source": "Det. Kim Seokjin",
+        "es": "Inspector Kim Seokjin",
+        "fr": "Inspecteur Kim Seokjin"
+      },
+      "threads/0/role": {
+        "source": "Lead investigator",
+        "es": "Responsable de la investigación",
+        "fr": "Inspecteur chargé de l’enquête"
+      },
+      "threads/0/intro": {
+        "source": "Secure investigation channel · Det. Kim Seokjin (lead). Messages here are part of the case record.",
+        "es": "Canal seguro · Inspector Kim Seokjin, responsable de la investigación. Los mensajes de este canal se incorporan al expediente.",
+        "fr": "Canal sécurisé · Inspecteur Kim Seokjin, chargé de l’enquête. Ces messages sont versés au dossier."
+      },
+      "threads/1/label": {
+        "source": "Det. Kim Namjoon",
+        "es": "Inspector Kim Namjoon",
+        "fr": "Inspecteur Kim Namjoon"
+      },
+      "threads/1/role": {
+        "source": "Investigator",
+        "es": "Investigador",
+        "fr": "Enquêteur"
+      },
+      "threads/1/intro": {
+        "source": "Secure investigation channel · Det. Kim Namjoon. Ask here when you’re stuck.",
+        "es": "Canal seguro · Inspector Kim Namjoon. Si te atascas, pídele ayuda aquí.",
+        "fr": "Canal sécurisé · Inspecteur Kim Namjoon. Si tu bloques, demande-lui de l’aide ici."
+      },
+      "brief/0/x": {
+        "source": "Wednesday 11 February 2026, 2:14 p.m.",
+        "es": "Miércoles 11 de febrero de 2026, 14:14",
+        "fr": "Mercredi 11 février 2026, 14 h 14."
+      },
+      "brief/1/x": {
+        "source": "This is Detective Kim Seokjin’s phone. He is the lead investigator on the death of Park Jimin, seventeen, found this morning in the courtyard of Hanseong Academy.",
+        "es": "Este es el teléfono del inspector Kim Seokjin. Está a cargo de la investigación por la muerte de Park Jimin, de diecisiete años, hallado esta mañana en el patio de la Academia Hanseong.",
+        "fr": "Tu as entre les mains le téléphone de l’inspecteur Kim Seokjin. Il dirige l’enquête sur la mort de Park Jimin, dix-sept ans, retrouvé ce matin dans la cour de l’académie Hanseong."
+      },
+      "brief/2/x": {
+        "source": "For the next month, everything that reaches this phone reaches you. So does every phone he is given access to.",
+        "es": "Durante el próximo mes recibirás todo lo que llegue a este teléfono. También tendrás acceso a los demás teléfonos que le entreguen.",
+        "fr": "Pendant un mois, tu recevras tout ce qui arrive sur ce téléphone. Tu auras aussi accès à tous les appareils qui lui seront confiés."
+      },
+      "brief/3/x": {
+        "source": "You can read anything. Now and then, you’ll choose what he says. Save what matters, and work out what happened to Park Jimin.",
+        "es": "Puedes leerlo todo. A veces tendrás que elegir qué dice. Guarda lo que te parezca importante y averigua qué le pasó a Park Jimin.",
+        "fr": "Tu peux tout lire. Parfois, ce sera à toi de choisir ses réponses. Garde ce qui te paraît important et découvre ce qui est arrivé à Park Jimin."
+      }
+    }
+  },
+  "notes": {
+    "n_j_eco": {
+      "lock/hint": {
+        "source": "same as the sea house wifi",
+        "es": "la misma del wifi de la casa de la playa",
+        "fr": "le même que pour le wifi de la maison de vacances"
+      },
+      "lock/help/0": {
+        "source": "Jimin kept a photo of the Wi-Fi details he gave his party guests.",
+        "es": "Jimin guardó una foto de los datos del wifi que les dio a los invitados a su fiesta.",
+        "fr": "Jimin a gardé une photo des infos Wi-Fi qu’il donnait à ses invités."
+      },
+      "lock/help/1": {
+        "source": "Jimin's Photos, July 2024: a blue sticky note, “house wifi for the guests”. The password is on it.",
+        "es": "Busca en las fotos de Jimin de julio de 2024. La contraseña está en una nota adhesiva azul que dice «wifi de la casa para los invitados».",
+        "fr": "Photos de Jimin, juillet 2024 : un post-it bleu, « wifi de la maison pour les invités ». Le mot de passe est dessus."
+      }
+    },
+    "n_tae_letter": {
+      "lock/hint": {
+        "source": "the night it happened",
+        "es": "la noche que pasó",
+        "fr": "la nuit où c’est arrivé"
+      },
+      "lock/help/0": {
+        "source": "It's a date. Six digits, like a phone passcode: day, month, year.",
+        "es": "Es una fecha de seis cifras, como el código de un teléfono. Día, mes y año.",
+        "fr": "C’est une date. Six chiffres, comme un code de téléphone : jour, mois, année."
+      },
+      "lock/help/1": {
+        "source": "The night Choi Sehyun died: 15 February 2025. Try 150225.",
+        "es": "La noche en que murió Choi Sehyun, el 15 de febrero de 2025. Prueba con 150225.",
+        "fr": "La nuit où Choi Sehyun est mort : le 15 février 2025. Essaie 150225."
+      }
+    },
+    "n_s_quiet": {
+      "lock/hint": {
+        "source": "my bus",
+        "es": "mi autobús",
+        "fr": "mon bus"
+      },
+      "lock/help/0": {
+        "source": "Sehyun wrote about his favourite things in Seoul. One of them was a bus.",
+        "es": "En una nota, Sehyun hizo una lista de lo que más le gustaba de Seúl. Una de esas cosas era un autobús.",
+        "fr": "Sehyun a écrit une liste de ses choses préférées à Séoul. L’une d’elles était un bus."
+      },
+      "lock/help/1": {
+        "source": "Sehyun's Notes, “things i like about seoul”: “7016 when i get a seat”.",
+        "es": "En «cosas que me gustan de seúl», Sehyun escribió «el 7016 cuando consigo asiento».",
+        "fr": "Notes de Sehyun, « ce que j’aime à séoul » : « le 7016 quand je peux m'asseoir »."
+      }
+    },
+    "lx_n_jh_ahn": {
+      "lock/hint": {
+        "source": "her code",
+        "es": "el código de ella",
+        "fr": "son code"
+      },
+      "lock/help/0": {
+        "source": "Jaehyun locked this note with a number that isn't his.",
+        "es": "Jaehyun protegió esta nota con un número que no es el suyo.",
+        "fr": "Jaehyun a verrouillé cette note avec un numéro qui n’est pas le sien."
+      },
+      "lock/help/1": {
+        "source": "Case Files, admin wing door log: the counselling corridor opened with code 4471.",
+        "es": "En los archivos del caso, consulta el registro de accesos del ala administrativa. Para abrir el pasillo de orientación se usó el código 4471.",
+        "fr": "Dossiers, journal des portes de l’aile administrative : le couloir de la psychologue s’est ouvert avec le code 4471."
+      }
+    }
+  }
+}

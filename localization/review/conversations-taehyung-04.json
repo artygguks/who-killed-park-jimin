@@ -1,0 +1,654 @@
+{
+  "c_tk": {
+    "n0": {
+      "source": "hey it's tae from calc. you have a minute?",
+      "fr": "salut c'est tae du cours de maths. t'as une minute ?",
+      "es": "hola soy tae de cálculo. tienes un minuto?"
+    },
+    "tookdown": {
+      "source": "there’s a picture of you from lunch going round. it’ll be down in a minute. don’t open unfiltered",
+      "fr": "y a une photo de toi prise à midi qui tourne. elle va être supprimée d'ici une minute. ouvre pas unfiltered",
+      "es": "está circulando una foto tuya de la comida. la van a quitar en un minuto. no abras unfiltered"
+    },
+    "n0b": {
+      "source": "shit sorry. tell me you haven't seen it yet",
+      "fr": "merde désolé. dis-moi que tu l'as pas encore vue",
+      "es": "mierda perdón. dime que todavía no la has visto"
+    },
+    "n2": {
+      "source": "i did. it's gone now though!! wait how'd u get my number",
+      "fr": "si mais elle a disparu là !! att t'as eu mon num comment",
+      "es": "sí pero ya no está!! espera cómo conseguiste mi número"
+    },
+    "n3": {
+      "source": "class list. sorry if that's weird",
+      "fr": "la liste de la classe. désolé si c'est bizarre",
+      "es": "la lista de clase. perdón si te parece raro"
+    },
+    "n4": {
+      "source": "nono it's fine 😭",
+      "fr": "nonnn tkt 😭",
+      "es": "nono tranqui 😭"
+    },
+    "n5": {
+      "source": "can i ask u smth stupid. is there a rule about where we sit if we're here on scholarship",
+      "fr": "je peux te poser une question bête. y a une règle sur où on doit s'asseoir quand on est boursier",
+      "es": "te puedo preguntar una tontería. hay alguna norma sobre dónde nos sentamos los becados"
+    },
+    "n6": {
+      "source": "no. they're just assholes",
+      "fr": "non. c'est juste des cons",
+      "es": "no. son unos imbéciles"
+    },
+    "n7": {
+      "source": "come sit with me tomorrow. back of the library by the window",
+      "fr": "viens t'asseoir avec moi demain. au fond de la biblio près de la fenêtre",
+      "es": "siéntate conmigo mañana. al fondo de la biblioteca junto a la ventana"
+    },
+    "n8": {
+      "source": "won't they bother you too then??",
+      "fr": "mais ils vont pas t'embêter toi aussi du coup ??",
+      "es": "pero entonces no te van a molestar a ti también??"
+    },
+    "n9": {
+      "source": "let them try",
+      "fr": "qu'ils essaient",
+      "es": "que lo intenten"
+    },
+    "freethrow1": {
+      "source": "made 9 in a row today!!!!",
+      "fr": "j'ai mis 9 paniers d'affilée aujourd'hui !!!!",
+      "es": "hoy metí 9 canastas seguidas!!!!"
+    },
+    "freethrow2": {
+      "source": "what happened to number 10",
+      "fr": "et le dixième",
+      "es": "y la décima"
+    },
+    "freethrow3": {
+      "source": "hyung.",
+      "fr": "hyung.",
+      "es": "hyung."
+    },
+    "freethrow4": {
+      "source": "it bounced back and hit me in the nose 😐",
+      "fr": "le ballon a rebondi et je me le suis pris dans le nez 😐",
+      "es": "rebotó el balón y me dio en la nariz 😐"
+    },
+    "freethrow5": {
+      "source": "lol. well done though",
+      "fr": "mdr. bien joué quand même",
+      "es": "jajaja. bien hecho igualmente"
+    },
+    "n10": {
+      "source": "mr lee had a WHOLE HOUR why did it take u 4 minutes",
+      "fr": "m lee nous a laissé UNE HEURE pq t'as mis 4 minutes",
+      "es": "el profe lee dio UNA HORA por qué tardaste 4 minutos"
+    },
+    "n11": {
+      "source": "idk i read the question",
+      "fr": "jsp j'ai lu l'énoncé",
+      "es": "no sé leí el enunciado"
+    },
+    "n12": {
+      "source": "LMFAOOO",
+      "fr": "PTDRRR",
+      "es": "JAJAJAJA"
+    },
+    "ed_laugh": {
+      "source": "i did what you said and just kept walking",
+      "fr": "j'ai fait comme tu m'as dit j'ai continué à marcher",
+      "es": "hice lo que me dijiste y seguí caminando"
+    },
+    "ed_laugh2": {
+      "source": "jimin again?",
+      "fr": "encore jimin ?",
+      "es": "jimin otra vez?"
+    },
+    "ed_laugh3": {
+      "source": "he asked if i needed someone to pay for lunch",
+      "fr": "il m'a demandé si j'avais besoin que quelqu'un me paie à manger",
+      "es": "me preguntó si necesitaba que alguien me pagara la comida"
+    },
+    "ed_laugh4": {
+      "source": "how did u sit there every day and listen to him",
+      "fr": "comment tu faisais pour t'asseoir là tous les jours et l'écouter",
+      "es": "cómo hacías para sentarte ahí todos los días y escucharlo"
+    },
+    "ed_laugh5": {
+      "source": "i used to laugh",
+      "fr": "je rigolais",
+      "es": "me reía"
+    },
+    "ed_laugh6": {
+      "source": "yeah i know",
+      "fr": "ouais je sais",
+      "es": "sí ya sé"
+    },
+    "ed_laugh7": {
+      "source": "did u mean it when you said you'd make him stop",
+      "fr": "tu le pensais quand t'as dit que tu le ferais arrêter",
+      "es": "lo decías en serio cuando dijiste que ibas a hacer que parara"
+    },
+    "ed_laugh8": {
+      "source": "yeah i meant it",
+      "fr": "oui je le pensais",
+      "es": "sí iba en serio"
+    },
+    "ed_lunch": {
+      "source": "i could see the sandwich sticking out of your pocket the entire time btw",
+      "fr": "au fait je voyais le sandwich dépasser de ta poche depuis le début",
+      "es": "por cierto se te veía el sándwich asomando del bolsillo todo el rato"
+    },
+    "ed_lunch2": {
+      "source": "then why'd you let me spend ten minutes pretending i bought two by accident",
+      "fr": "alors pq tu m'as laissé passer dix minutes à faire croire que j'en avais acheté deux par erreur",
+      "es": "entonces por qué me dejaste diez minutos fingiendo que había comprado dos sin querer"
+    },
+    "ed_lunch3": {
+      "source": "wanted to see how long you'd keep going 😭",
+      "fr": "je voulais voir combien de temps t'allais continuer 😭",
+      "es": "quería ver cuánto tiempo ibas a seguir 😭"
+    },
+    "extra_n1": {
+      "source": "hyung are u in your room yet",
+      "fr": "hyung t'es déjà dans ta chambre",
+      "es": "hyung ya estás en tu habitación"
+    },
+    "curfew": {
+      "source": "just signed in at building C. curfew guy still gave me a look and i was 2 min early??",
+      "fr": "je viens de signer au bâtiment C. le surveillant du couvre-feu m'a quand même regardé de travers alors que j'avais 2 min d'avance ??",
+      "es": "acabo de registrar mi entrada en el edificio C. el de vigilancia me miró mal y eso que llegué 2 min antes del toque de queda??"
+    },
+    "extra_call_desk": {
+      "source": "yeah. at my desk. what's up",
+      "fr": "ouais. à mon bureau. quoi",
+      "es": "sí. en mi escritorio. qué pasa"
+    },
+    "n14": {
+      "source": "hyung number 7 😭 help",
+      "fr": "hyung le 7 😭 à l'aide",
+      "es": "hyung el ejercicio 7 😭 ayuda"
+    },
+    "calc1": {
+      "source": "yeah. send it",
+      "fr": "ouais. envoie",
+      "es": "sí. mándalo"
+    },
+    "n17": {
+      "source": "you dropped a negative in the second line",
+      "fr": "t'as oublié un signe moins à la deuxième ligne",
+      "es": "te comiste un signo menos en la segunda línea"
+    },
+    "n18": {
+      "source": "OH MY GOD",
+      "fr": "OH PUTAIN",
+      "es": "DIOS MÍO"
+    },
+    "n19": {
+      "source": "WAIT -3/2??",
+      "fr": "ATT -3/2 ??",
+      "es": "ESPERA -3/2??"
+    },
+    "calc2": {
+      "source": "yes. now do 8 alone",
+      "fr": "oui. maintenant fais le 8 tout seul",
+      "es": "sí. ahora haz el 8 tú solo"
+    },
+    "n21": {
+      "source": "i hate maths again btw",
+      "fr": "au fait je redéteste les maths",
+      "es": "por cierto vuelvo a odiar las mates"
+    },
+    "n22": {
+      "source": "8 is fine. chain rule",
+      "fr": "le 8 est facile. dérivée d'une composée",
+      "es": "el 8 está fácil. regla de la cadena"
+    },
+    "n23": {
+      "source": "IM DONEEEEE",
+      "fr": "J'AI FINIIIIII",
+      "es": "YA TERMINÉEEEE"
+    },
+    "n24": {
+      "source": "proud of you",
+      "fr": "fier de toi",
+      "es": "orgulloso de ti"
+    },
+    "n25": {
+      "source": "the guy next door is playing that song again. i know all the words now",
+      "fr": "le mec d'à côté passe encore cette chanson. je connais toutes les paroles maintenant",
+      "es": "el de al lado está poniendo esa canción otra vez. ya me sé toda la letra"
+    },
+    "minho": {
+      "source": "minho? he's been like that since his roommate died last year",
+      "fr": "minho ? il fait ça depuis que son coloc est mort l'année dernière",
+      "es": "minho? lleva así desde que murió su compañero de habitación el año pasado"
+    },
+    "n27": {
+      "source": "goodnight hyung!!!",
+      "fr": "bonne nuit hyung !!!",
+      "es": "buenas noches hyung!!!"
+    },
+    "calc3": {
+      "source": "night. lock your door",
+      "fr": "bonne nuit. ferme ta porte à clé",
+      "es": "buenas noches. cierra con llave"
+    },
+    "extra_end_call": {
+      "source": "WAIT leave the pic up i'm gonna try 8 again tmr without looking",
+      "fr": "ATT supprime pas la photo je vais refaire le 8 demain sans regarder",
+      "es": "ESPERA no quites la foto voy a intentar el 8 otra vez mañana sin mirar"
+    },
+    "extra_n4": {
+      "source": "don't look",
+      "fr": "regarde pas",
+      "es": "no mires"
+    },
+    "extra_n5": {
+      "source": "🙂",
+      "fr": "🙂",
+      "es": "🙂"
+    },
+    "n29": {
+      "source": "is it true about Jimin?",
+      "fr": "c'est vrai pour Jimin ?",
+      "es": "es verdad lo de Jimin?"
+    },
+    "n30": {
+      "source": "yes.",
+      "fr": "oui.",
+      "es": "sí."
+    },
+    "n31": {
+      "source": "They told me I have to see the detectives after lunch",
+      "fr": "Ils m'ont dit que je devais voir les inspecteurs après le déjeuner",
+      "es": "Me dijeron que tengo que hablar con los detectives después de comer"
+    },
+    "n32": {
+      "source": "tell them the truth. i'll be outside",
+      "fr": "dis-leur la vérité. je serai dehors",
+      "es": "diles la verdad. estaré fuera"
+    },
+    "car1": {
+      "source": "someone in my hall sent me this",
+      "fr": "quelqu'un de ma résidence m'a envoyé ça",
+      "es": "alguien de mi residencia me mandó esto"
+    },
+    "car2": {
+      "source": "they’re saying it was by the west gym that night",
+      "fr": "ils disent que c'était près du gymnase ouest ce soir-là",
+      "es": "dicen que fue al lado del gimnasio oeste aquella noche"
+    },
+    "car3": {
+      "source": "where’s it from?",
+      "fr": "ça vient d'où ?",
+      "es": "de dónde salió?"
+    },
+    "car4": {
+      "source": "an account called hallwayreceipt. on x",
+      "fr": "un compte qui s'appelle hallwayreceipt. sur x",
+      "es": "una cuenta que se llama hallwayreceipt. en x"
+    },
+    "car5": {
+      "source": "don’t send it on. people are already arguing about it under the post",
+      "fr": "le partage pas. les gens s'embrouillent déjà sous le post",
+      "es": "no lo reenvíes. ya se están peleando en los comentarios"
+    },
+    "n33": {
+      "source": "why the hell did i tell them that",
+      "fr": "mais pq je leur ai dit ça putain",
+      "es": "por qué mierda les dije eso"
+    },
+    "n34": {
+      "source": "the part about wishing he'd disappear?",
+      "fr": "le truc où tu disais que t'aimerais qu'il disparaisse ?",
+      "es": "lo de que ojalá desapareciera?"
+    },
+    "n35": {
+      "source": "you said it to me too. i knew what you meant",
+      "fr": "tu me l'avais dit aussi. je savais ce que tu voulais dire",
+      "es": "a mí también me lo dijiste. sabía a qué te referías"
+    },
+    "n36": {
+      "source": "did you eat? didn't see you at dinner",
+      "fr": "t'as mangé ? je t'ai pas vu au dîner",
+      "es": "has comido? no te vi en la cena"
+    },
+    "ed_crop": {
+      "source": "the part where i asked you to make him stop",
+      "fr": "le truc où je t'ai demandé de le faire arrêter",
+      "es": "lo de cuando te pedí que hicieras que parara"
+    },
+    "ed_crop2": {
+      "source": "they'll ask me what i wanted you to do",
+      "fr": "ils vont me demander ce que je voulais que tu fasses",
+      "es": "me van a preguntar qué quería que hicieras"
+    },
+    "ed_crop3": {
+      "source": "what did you want me to do",
+      "fr": "tu voulais que je fasse quoi",
+      "es": "qué querías que hiciera"
+    },
+    "ed_crop4": {
+      "source": "idk. i wanted him to be scared to come down for lunch for once",
+      "fr": "jsp. je voulais que pour une fois ce soit lui qui ait peur de descendre manger",
+      "es": "no sé. quería que por una vez fuera él el que tuviera miedo de bajar a comer"
+    }
+  },
+  "c_tmom": {
+    "n1": {
+      "source": "Taehyung-ah. Is the news about Jimin true?",
+      "fr": "Taehyung-ah. C'est vrai ce qu'on dit sur Jimin ?",
+      "es": "Taehyung-ah. ¿Es verdad lo que dicen de Jimin?"
+    },
+    "n2": {
+      "source": "yes",
+      "fr": "oui",
+      "es": "sí"
+    },
+    "n3": {
+      "source": "You haven't talked about him for a long time. Did you two fall out?",
+      "fr": "Ça fait longtemps que tu ne m'as pas parlé de lui. Vous vous êtes disputés ?",
+      "es": "Hace mucho que no me hablas de él. ¿Se pelearon?"
+    },
+    "n4": {
+      "source": "we stopped talking a year ago mom",
+      "fr": "on se parle plus depuis un an maman",
+      "es": "hace un año que no hablamos mamá"
+    },
+    "n5": {
+      "source": "Oh. Shall I come get you?",
+      "fr": "Oh. Tu veux que je vienne te chercher ?",
+      "es": "Ah. ¿Quieres que vaya a buscarte?"
+    },
+    "n5b": {
+      "source": "The school’s email to parents calls it “a tragic accident”",
+      "fr": "Dans le mail aux parents, le lycée parle d'un « accident tragique »",
+      "es": "En el correo a las familias el colegio habla de un «trágico accidente»"
+    },
+    "n5c": {
+      "source": "Did the police say accident to you?",
+      "fr": "La police t'a dit que c'était un accident ?",
+      "es": "¿La policía te dijo que fue un accidente?"
+    },
+    "n5d": {
+      "source": "they didn’t say anything",
+      "fr": "ils ont rien dit",
+      "es": "no dijeron nada"
+    },
+    "n5e": {
+      "source": "Then the school shouldn’t either",
+      "fr": "Alors le lycée ne devrait pas le dire non plus",
+      "es": "Entonces el colegio tampoco debería decirlo"
+    },
+    "n5f": {
+      "source": "Someone sent me a link from the parents’ group. It's in English. Is it true someone turned the cameras off on purpose?",
+      "fr": "On m'a envoyé un lien sur le groupe des parents. C'est en anglais. C'est vrai que quelqu'un a éteint les caméras exprès ?",
+      "es": "Me mandaron un enlace del grupo de padres. Está en inglés. ¿Es verdad que alguien apagó las cámaras a propósito?"
+    },
+    "n5g": {
+      "source": "Taehyung? Can you just tell me if that's true?",
+      "fr": "Taehyung ? Tu peux juste me dire si c'est vrai ?",
+      "es": "¿Taehyung? ¿Me puedes decir si es verdad?"
+    },
+    "n5h": {
+      "source": "please stop reading that stuff",
+      "fr": "arrête de lire ces trucs stp",
+      "es": "por favor deja de leer esas cosas"
+    },
+    "n5i": {
+      "source": "you're the third person who's sent me that link",
+      "fr": "t'es la troisième personne qui m'envoie ce lien",
+      "es": "eres la tercera persona que me manda ese enlace"
+    },
+    "n5j": {
+      "source": "Alright. Please pick up if I call you",
+      "fr": "D'accord. Décroche si je t'appelle, s'il te plaît",
+      "es": "Está bien. Por favor, contesta si te llamo"
+    },
+    "n6": {
+      "source": "The detective said you were very helpful. Call me tonight.",
+      "fr": "L'inspecteur m'a dit que tu l'avais beaucoup aidé. Appelle-moi ce soir.",
+      "es": "El detective me dijo que le ayudaste mucho. Llámame esta noche."
+    }
+  },
+  "c_ty": {
+    "n1": {
+      "source": "you were right to say hospital",
+      "fr": "t'avais raison de dire qu'il fallait l'emmener à l'hôpital",
+      "es": "tenías razón con lo del hospital"
+    },
+    "n2": {
+      "source": "and nobody listened",
+      "fr": "et personne a écouté",
+      "es": "y nadie hizo caso"
+    },
+    "n3": {
+      "source": "i remember looking round and nobody even putting their drink down",
+      "fr": "je me souviens avoir regardé autour de moi et personne posait même son verre",
+      "es": "me acuerdo de mirar alrededor y ver que nadie ni siquiera soltaba el vaso"
+    },
+    "amp1": {
+      "source": "the left speaker on your amp hums",
+      "fr": "l'enceinte gauche de ton ampli grésille",
+      "es": "el altavoz izquierdo de tu ampli hace un zumbido"
+    },
+    "amp2": {
+      "source": "move your phone",
+      "fr": "éloigne ton tel",
+      "es": "aleja el teléfono"
+    },
+    "amp3": {
+      "source": "oh. worked",
+      "fr": "ah. ça marche",
+      "es": "ah. funcionó"
+    },
+    "amp4": {
+      "source": "took the whole thing apart before i figured that out",
+      "fr": "j'ai démonté le truc entier avant de comprendre",
+      "es": "desmonté todo el cacharro antes de darme cuenta"
+    },
+    "amp5": {
+      "source": "ok less embarrassing then",
+      "fr": "ok j'ai moins honte alors",
+      "es": "ok entonces me da menos vergüenza"
+    },
+    "n4": {
+      "source": "cops asked me how he'd been acting before he died",
+      "fr": "les flics m'ont demandé comment il se comportait avant de mourir",
+      "es": "los polis me preguntaron cómo se comportaba antes de morir"
+    },
+    "n5": {
+      "source": "and?",
+      "fr": "et ?",
+      "es": "y?"
+    },
+    "n6": {
+      "source": "said he had plans for next week. that's what i knew",
+      "fr": "j'ai dit qu'il avait des trucs prévus la semaine prochaine. c'est ce que je savais",
+      "es": "dije que tenía planes para la semana que viene. era lo que sabía"
+    },
+    "y_t1": {
+      "source": "he kept the screenshots from that night didn't he",
+      "fr": "il avait gardé les captures de ce soir-là hein",
+      "es": "se había quedado con las capturas de esa noche verdad"
+    },
+    "y_t2": {
+      "source": "how do you even know about that",
+      "fr": "comment tu sais ça",
+      "es": "cómo sabes eso"
+    },
+    "y_t3": {
+      "source": "i watched him take them. she was still on the floor",
+      "fr": "je l'ai vu les prendre. elle était encore par terre",
+      "es": "lo vi hacerlas. ella seguía en el suelo"
+    },
+    "y_t4": {
+      "source": "don't say that to the police",
+      "fr": "dis pas ça aux flics",
+      "es": "no le digas eso a la policía"
+    },
+    "y_t5": {
+      "source": "bit late to ask me that",
+      "fr": "un peu tard pour me demander ça",
+      "es": "un poco tarde para pedirme eso"
+    }
+  },
+  "c_i_borrow": {
+    "credits1": {
+      "source": "my mum watched ur story and thinks i made the film 😭 the credits went too fast",
+      "fr": "ma mère a vu ta story elle croit que c'est moi qui ai fait le film 😭 le générique passait trop vite",
+      "es": "mi mamá vio tu story y cree que hice yo la peli 😭 los créditos iban demasiado rápido"
+    },
+    "credits2": {
+      "source": "let her believe it",
+      "fr": "laisse-la y croire",
+      "es": "deja que se lo crea"
+    },
+    "credits3": {
+      "source": "i literally just held the tripod",
+      "fr": "j'ai littéralement juste tenu le trépied",
+      "es": "literal solo sujeté el trípode"
+    },
+    "credits4": {
+      "source": "yeah i remember",
+      "fr": "ouais je m'en souviens",
+      "es": "sí me acuerdo"
+    },
+    "credits5": {
+      "source": "can u send me the still tho she wants to keep it",
+      "fr": "tu peux m'envoyer le photogramme quand même elle veut le garder",
+      "es": "pero me mandas la imagen fija? la quiere guardar"
+    },
+    "n1": {
+      "source": "ur scarf was on my chair btw",
+      "fr": "au fait ton écharpe était sur ma chaise",
+      "es": "por cierto tu bufanda estaba en mi silla"
+    },
+    "n2": {
+      "source": "oh so you have it",
+      "fr": "ah c'est toi qui l'as",
+      "es": "ah la tienes tú"
+    },
+    "n3": {
+      "source": "you spent all morning looking for it 😭",
+      "fr": "t'as passé toute la matinée à la chercher 😭",
+      "es": "llevas toda la mañana buscándola 😭"
+    },
+    "n4": {
+      "source": "problem solved",
+      "fr": "problème réglé",
+      "es": "problema resuelto"
+    },
+    "n5": {
+      "source": "put it in my bag. cleaners move the chairs on fridays",
+      "fr": "je l'ai mise dans mon sac. ils déplacent les chaises pour le ménage le vendredi",
+      "es": "la metí en mi mochila. los viernes mueven las sillas para limpiar"
+    },
+    "n6": {
+      "source": "keep it. it's freezing at your bus stop",
+      "fr": "garde-la. ça caille à ton arrêt de bus",
+      "es": "quédate con ella. hace un frío horrible en tu parada"
+    },
+    "n7": {
+      "source": "if they ask why we were talking on here too can we just show them the scarf bit",
+      "fr": "s'ils demandent pq on se parlait ici aussi on peut leur montrer juste le truc de l'écharpe",
+      "es": "si preguntan por qué hablábamos por aquí también podemos enseñarles solo lo de la bufanda"
+    },
+    "n8": {
+      "source": "which bit do you want me to leave out",
+      "fr": "quelle partie tu veux que je laisse de côté",
+      "es": "qué parte quieres que deje fuera"
+    },
+    "n9": {
+      "source": "nothing. can u check ur texts please are you home",
+      "fr": "rien. tu peux regarder tes messages stp t'es rentré",
+      "es": "nada. puedes mirar tus mensajes porfa ya llegaste a casa"
+    },
+    "n10": {
+      "source": "in my room. made tea",
+      "fr": "dans ma chambre. j'ai fait du thé",
+      "es": "en mi habitación. hice té"
+    },
+    "n11": {
+      "source": "okay 🫶",
+      "fr": "ok 🫶",
+      "es": "ok 🫶"
+    }
+  },
+  "c_sms_contactsheet": {
+    "n1": {
+      "source": "hey did you take that lunch pic? someone asked me",
+      "fr": "salut c'est toi qui as pris cette photo à midi ? on m'a demandé",
+      "es": "oye hiciste tú esa foto de la comida? me preguntaron"
+    },
+    "n1b": {
+      "source": "i said no but they keep saying it looks like yours",
+      "fr": "j'ai dit non mais ils arrêtent pas de dire qu'on dirait une de tes photos",
+      "es": "dije que no pero insisten en que parece una foto tuya"
+    },
+    "take_down": {
+      "source": "it's not mine. i got them to take it down",
+      "fr": "c'est pas moi. je leur ai fait supprimer la photo",
+      "es": "no es mía. hice que la quitaran"
+    },
+    "n3": {
+      "source": "oh ok. any idea who did?",
+      "fr": "ah ok. tu sais qui l'a prise ?",
+      "es": "ah ok. sabes quién la hizo?"
+    },
+    "n4": {
+      "source": "sol i know who did it. leave it alone",
+      "fr": "sol je sais qui l'a prise. laisse tomber",
+      "es": "sol sé quién la hizo. déjalo"
+    },
+    "n5": {
+      "source": "do you want to walk back together?",
+      "fr": "tu veux qu'on rentre ensemble à pied ?",
+      "es": "quieres que volvamos juntos caminando?"
+    },
+    "n6": {
+      "source": "i’m ok. thanks sol",
+      "fr": "ça va. merci sol",
+      "es": "estoy bien. gracias sol"
+    }
+  },
+  "c_x_negatives": {
+    "n1": {
+      "source": "found an envelope of negatives in the darkroom that just says KIM",
+      "fr": "j'ai trouvé une enveloppe de négatifs au labo photo y a juste écrit KIM dessus",
+      "es": "encontré un sobre de negativos en el cuarto oscuro que solo dice KIM"
+    },
+    "n2": {
+      "source": "as if that narrows it down 😭",
+      "fr": "comme si ça aidait à savoir à qui c'est 😭",
+      "es": "como si eso ayudara a saber de quién es 😭"
+    },
+    "n3": {
+      "source": "bus windows in there?",
+      "fr": "y a des fenêtres de bus dessus ?",
+      "es": "hay ventanas de bus en las fotos?"
+    },
+    "n4": {
+      "source": "8 windows. also someone asleep against one",
+      "fr": "8 fenêtres. aussi quelqu'un qui dort contre une vitre",
+      "es": "8 ventanas. también alguien durmiendo apoyado en una"
+    },
+    "n5": {
+      "source": "really like that one actually. did you show him",
+      "fr": "je l'aime bien celle-là d'ailleurs. tu lui as montrée",
+      "es": "esa me gusta mucho la verdad. se la enseñaste"
+    },
+    "n6": {
+      "source": "i’ll pick them up after lunch",
+      "fr": "je passerai les prendre après manger",
+      "es": "paso a recogerlos después de comer"
+    },
+    "n7": {
+      "source": "ill leave them at the library desk with ms seo",
+      "fr": "je les laisse à l'accueil de la biblio chez mme seo",
+      "es": "se los dejo a la señora seo en el mostrador de la biblioteca"
+    }
+  }
+}

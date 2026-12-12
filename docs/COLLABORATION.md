@@ -69,4 +69,4 @@ Don't change any of these without the author's explicit decision:
 - The Writer stays separate from the public player.
 - No social apps on Seokjin's two phones or Namjoon's phone (Reddit on Seokjin's police phone is a planned, author-approved exception).
 - No KakaoTalk.
-- No Spanish.
+- English, French and Spanish were approved by the author on 12 December 2026 (#145). Preserve all three editions.

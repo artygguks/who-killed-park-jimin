@@ -1,0 +1,291 @@
+{
+  "interviews": {
+    "iv_hoseok": {
+      "title": {
+        "source": "Follow-up · Jung Hoseok",
+        "es": "Segunda entrevista · Jung Hoseok",
+        "fr": "Nouvelle audition · Jung Hoseok"
+      },
+      "sub": {
+        "source": "Interview room 2",
+        "es": "Sala de entrevistas 2",
+        "fr": "Salle d’audition 2"
+      },
+      "intro/0/x": {
+        "source": "Hoseok, can we go back to Tuesday night? You said you went upstairs.",
+        "es": "Hoseok, volvamos al martes por la noche. Dijiste que subiste.",
+        "fr": "Hoseok, on peut revenir à mardi soir ? Tu as dit que tu étais monté."
+      },
+      "intro/1/x": {
+        "source": "Jung Hoseok has agreed to talk again. Det. Kim Seokjin leads. You choose his questions.",
+        "es": "Jung Hoseok ha aceptado volver a declarar. El inspector Kim Seokjin dirige la entrevista. Tú eliges las preguntas.",
+        "fr": "Jung Hoseok a accepté de revenir. L’inspecteur Kim Seokjin mène l’audition. C’est toi qui choisis ses questions."
+      },
+      "intro/2/x": {
+        "source": "To the library? I told the other detective all this.",
+        "es": "¿A la biblioteca? Ya le conté todo esto al otro inspector.",
+        "fr": "À la bibliothèque ? Je l’ai déjà raconté à l’autre enquêteur."
+      },
+      "steps/0/qs/0/q": {
+        "source": "What did you do when you got to the library?",
+        "es": "¿Qué hiciste al llegar a la biblioteca?",
+        "fr": "Qu’est-ce que tu as fait en arrivant à la bibliothèque ?"
+      },
+      "steps/0/qs/0/a/0/x": {
+        "source": "His chair was empty. I checked the time on my phone because I thought, shit, I’m late. Nine twelve.",
+        "es": "Su silla estaba vacía. Miré la hora en el teléfono porque pensé «mierda, llego tarde». Las nueve y doce.",
+        "fr": "Sa chaise était vide. J’ai regardé l’heure sur mon portable, je me suis dit merde, je suis en retard. Il était 21 h 12."
+      },
+      "steps/0/qs/0/a/1/x": {
+        "source": "I thought he was making me wait. I let him. Then I went over to his room around quarter to eleven and knocked.",
+        "es": "Pensé que me estaba haciendo esperar a propósito. Y esperé. Luego, como a las once menos cuarto, fui a su habitación y toqué la puerta.",
+        "fr": "Je me suis dit qu’il me faisait poireauter exprès. Alors j’ai attendu. Vers onze heures moins le quart je suis allé frapper à sa porte."
+      },
+      "steps/0/qs/1/q": {
+        "source": "Who else knew where he'd be?",
+        "es": "¿Quién más sabía dónde iba a estar?",
+        "fr": "Qui d’autre savait où il serait ?"
+      },
+      "steps/0/qs/1/a/0/x": {
+        "source": "Pretty much everyone. He posted from there just before nine. Seoyoung was meant to get a folder off him too.",
+        "es": "Casi todo el mundo. Publicó algo desde ahí justo antes de las nueve. Seoyoung también tenía que pasar a recoger una carpeta.",
+        "fr": "À peu près tout le monde. Il a posté de là-bas juste avant 21h. Seoyoung devait aussi lui récupérer un dossier."
+      },
+      "steps/0/qs/2/q": {
+        "source": "What did you owe him?",
+        "es": "¿Qué le debías?",
+        "fr": "Tu lui devais quoi, à Jimin ?"
+      },
+      "steps/0/qs/2/a/0/x": {
+        "source": "I don't know. We were twelve when those boys were picking on me and he told them to fuck off. After that I just sat with him. It was easier.",
+        "es": "No sé. Teníamos doce años. Unos chicos se metían conmigo y él los mandó a la mierda. Después de eso me sentaba con él y ya. Era más fácil.",
+        "fr": "Je sais pas. On avait douze ans quand ces gars s'en prenaient à moi et il les a envoyés chier. Après je m'asseyais avec lui. C'était plus simple."
+      },
+      "steps/1/claim/0/x": {
+        "source": "Could you disagree with him in front of his friends?",
+        "es": "¿Podías llevarle la contraria delante de sus amigos?",
+        "fr": "Tu pouvais le contredire devant ses amis ?"
+      },
+      "steps/1/claim/1/x": {
+        "source": "Yeah? He was my best friend. I could talk to him about anything.",
+        "es": "¿Sí? Era mi mejor amigo. Le podía contar cualquier cosa.",
+        "fr": "Bah oui ? C'était mon meilleur ami. Je pouvais lui parler de tout."
+      },
+      "steps/1/ok/0/x": {
+        "source": "Sometimes he'd stop looking at me altogether. He'd talk to everyone at the table except me.",
+        "es": "A veces ni me miraba. Les hablaba a todos los de la mesa menos a mí.",
+        "fr": "Parfois il arrêtait carrément de me regarder. Il parlait à tous les gens à table sauf moi."
+      },
+      "steps/1/ok/1/x": {
+        "source": "I'd be checking my phone all day. Then he'd send me a picture of his food or something and act like nothing had happened.",
+        "es": "Me pasaba el día mirando el teléfono. Y de pronto me mandaba una foto de lo que estaba comiendo o algo así, como si nada.",
+        "fr": "Je passais la journée à regarder mon téléphone. Puis il m'envoyait une photo de son repas ou un truc comme ça et faisait comme si de rien n'était."
+      },
+      "steps/1/ok/2/x": {
+        "source": "If it got to bedtime and he still hadn’t answered, I’d send another one. Even if I’d already said sorry.",
+        "es": "Si ya me iba a dormir y seguía sin contestar, le mandaba otro mensaje. Aunque ya le hubiera pedido perdón.",
+        "fr": "Si à l’heure de me coucher il avait toujours pas répondu, je renvoyais un message. Même si j’avais déjà demandé pardon."
+      },
+      "steps/1/press/0/x": {
+        "source": "Even at lunch that day?",
+        "es": "¿Incluso ese día en el comedor?",
+        "fr": "Même ce jour-là à la cantine ?"
+      },
+      "steps/1/press/1/x": {
+        "source": "Why do you keep asking me like I'm supposed to say something bad about him?",
+        "es": "¿Por qué me sigue preguntando eso? Parece que quiere que diga algo malo de él.",
+        "fr": "Pourquoi vous insistez comme si j’étais censé dire du mal de lui ?"
+      },
+      "steps/1/bad": {
+        "source": "Hoseok looks at it and shakes his head. “That's not about me.”",
+        "es": "Hoseok mira la prueba y niega con la cabeza. «Eso no tiene nada que ver conmigo».",
+        "fr": "Hoseok regarde et secoue la tête. « Ça ne parle pas de moi. »"
+      },
+      "steps/1/skip/0/x": {
+        "source": "Can I go now?",
+        "es": "¿Ya me puedo ir?",
+        "fr": "Je peux y aller maintenant ?"
+      },
+      "steps/1/help/0": {
+        "source": "Look for a moment where Jimin shut Hoseok down in front of the others.",
+        "es": "Busca algún momento en que Jimin haya hecho callar a Hoseok delante de los demás.",
+        "fr": "Cherche un moment où Jimin a remis Hoseok à sa place devant les autres."
+      },
+      "steps/1/help/1": {
+        "source": "Jimin's phone, Messages, “center table”, 27 January: Hoseok says the photo was “a bit much”. Save Jimin's answer.",
+        "es": "En Mensajes del teléfono de Jimin, abre «mesa del centro» y ve al 27 de enero. Hoseok pregunta «igual nos pasamos un poco?». Guarda la respuesta de Jimin.",
+        "fr": "Dans les messages de Jimin, ouvre « table du milieu » au 27 janvier. Hoseok demande « on est peut-être allés un peu loin ? ». Enregistre la réponse de Jimin."
+      },
+      "steps/1/challenge/denial/0/x": {
+        "source": "Wait. Where did you get that?",
+        "es": "Un momento. ¿De dónde sacó eso?",
+        "fr": "Attendez. Vous avez trouvé ça où ?"
+      },
+      "steps/1/challenge/denial/1/x": {
+        "source": "You're reading it wrong. That's just how we talked. He was kidding.",
+        "es": "Lo está entendiendo mal. Así hablábamos nosotros. Era una broma.",
+        "fr": "Vous comprenez mal. On se parlait comme ça. Il plaisantait."
+      },
+      "steps/1/challenge/denial/2/x": {
+        "source": "Hoseok rubs his thumb across the edge of his sleeve.",
+        "es": "Hoseok se frota el borde de la manga con el pulgar.",
+        "fr": "Hoseok frotte le bord de sa manche du pouce."
+      },
+      "steps/1/challenge/rounds/0/0/label": {
+        "source": "What happened the last time you disagreed with him at lunch?",
+        "es": "¿Qué pasó la última vez que le llevaste la contraria en el comedor?",
+        "fr": "La dernière fois que tu l’as contredit à table, ça s’est passé comment ?"
+      },
+      "steps/1/challenge/rounds/0/0/lines/0/x": {
+        "source": "...You make it sound like I was scared of him. I wasn't.",
+        "es": "...Lo dice como si yo le tuviera miedo. No le tenía miedo.",
+        "fr": "...On dirait que vous dites que j’avais peur de lui. C’était pas le cas."
+      },
+      "steps/1/challenge/rounds/0/1/label": {
+        "source": "What were you apologising for?",
+        "es": "¿Por qué le pedías perdón?",
+        "fr": "De quoi tu t’excusais ?"
+      },
+      "steps/1/challenge/rounds/0/1/lines/0/x": {
+        "source": "Because I didn't want to fight! Jesus. Friends fight all the time.",
+        "es": "¡Porque no quería pelearme con él! Por Dios. Los amigos se pelean todo el tiempo.",
+        "fr": "Parce que je voulais pas qu’on se dispute ! Putain. Ça arrive tout le temps entre potes."
+      },
+      "steps/1/challenge/rounds/0/2/label": {
+        "source": "Who are you worried will read this, Hoseok? Jimin?",
+        "es": "¿Quién te preocupa que lea esto, Hoseok? ¿Jimin?",
+        "fr": "Qui pourrait lire ça, Hoseok ? C’est Jimin qui t’inquiète ?"
+      },
+      "steps/1/challenge/rounds/0/2/lines/0/x": {
+        "source": "Don't fucking say it like that.",
+        "es": "No lo diga así, mierda.",
+        "fr": "Dites pas ça comme ça, putain."
+      },
+      "steps/1/challenge/rounds/0/2/lines/1/x": {
+        "source": "He pulls his chair back from the table.",
+        "es": "Aparta la silla de la mesa.",
+        "fr": "Il recule sa chaise."
+      },
+      "steps/1/challenge/rounds/0/3/label": {
+        "source": "Wait for the witness to speak.",
+        "es": "Esperar a que hable.",
+        "fr": "Laisser le témoin reprendre la parole."
+      },
+      "steps/1/challenge/rounds/0/3/lines/0/x": {
+        "source": "I kept the good texts. Is that weird?",
+        "es": "Guardé los mensajes bonitos. ¿Es raro eso?",
+        "fr": "J’ai gardé les messages gentils. C’est bizarre ?"
+      },
+      "steps/1/challenge/rounds/1/0/label": {
+        "source": "I know this is difficult. Start with what happened after lunch. We can take our time.",
+        "es": "Sé que te cuesta. Empieza por lo que pasó después de comer. Tenemos tiempo.",
+        "fr": "Je sais que c’est difficile. Commence par ce qui s’est passé après le déjeuner. On a le temps."
+      },
+      "steps/1/challenge/rounds/1/0/lines/0/x": {
+        "source": "...He'd always wait until we were alone.",
+        "es": "...Siempre esperaba a que estuviéramos solos.",
+        "fr": "...Il attendait toujours qu’on soit seuls."
+      },
+      "steps/1/challenge/rounds/1/1/label": {
+        "source": "Forget what the others thought. What happened between you two afterward?",
+        "es": "Olvídate de lo que pensaban los demás. ¿Qué pasó entre ustedes después?",
+        "fr": "Oublie ce que les autres en pensaient. Après, comment ça se passait entre vous deux ?"
+      },
+      "steps/1/challenge/rounds/1/1/lines/0/x": {
+        "source": "He'd get over it quicker if I said sorry first.",
+        "es": "Se le pasaba antes si yo le pedía perdón primero.",
+        "fr": "Ça passait plus vite si je m’excusais en premier."
+      },
+      "steps/1/challenge/rounds/1/2/label": {
+        "source": "I'm getting tired of hearing the same excuse.",
+        "es": "Ya me estoy cansando de oír la misma excusa.",
+        "fr": "J’en ai assez d’entendre la même excuse."
+      },
+      "steps/1/challenge/rounds/1/2/lines/0/x": {
+        "source": "Then stop asking me! I don't know what you want from me!",
+        "es": "¡Pues deje de preguntar! ¡No sé qué quiere que le diga!",
+        "fr": "Alors arrêtez de me poser la question ! Je sais pas ce que vous me voulez !"
+      },
+      "steps/1/challenge/rounds/1/2/lines/1/x": {
+        "source": "He falls silent. A different approach may help.",
+        "es": "Se queda callado. Quizá convenga cambiar de enfoque.",
+        "fr": "Il se tait. Une autre approche pourrait aider."
+      },
+      "steps/1/challenge/repair/0/x": {
+        "source": "Can you please just give me a second? I can't think when you talk to me like that.",
+        "es": "¿Me da un segundo, por favor? Cuando me habla así no puedo pensar.",
+        "fr": "Vous pouvez juste me laisser une seconde ? J’arrive pas à réfléchir quand vous me parlez comme ça."
+      },
+      "steps/1/challenge/wrong/0/x": {
+        "source": "What does that have to do with me? You're asking about us, aren't you?",
+        "es": "¿Y eso qué tiene que ver conmigo? Me está preguntando por nosotros dos, ¿no?",
+        "fr": "Ça a quoi à voir avec moi ? Vous me posez des questions sur nous, non ?"
+      },
+      "steps/1/revisit": {
+        "source": "Can we go back to that lunch?",
+        "es": "¿Volvemos a lo que pasó en el comedor?",
+        "fr": "On peut revenir sur ce déjeuner ?"
+      },
+      "outro/0/x": {
+        "source": "If you find out what happened, will you tell me? Before it's on the news?",
+        "es": "Si averiguan qué pasó, ¿me lo va a contar? ¿Antes de que salga en las noticias?",
+        "fr": "Si vous découvrez ce qui s’est passé, vous me le direz ? Avant que ce soit aux infos ?"
+      },
+      "resumeLabel": {
+        "source": "Could we start with what you remember about him?",
+        "es": "¿Empezamos por lo que recuerdas de él?",
+        "fr": "On peut reprendre par ce que tu te rappelles de lui ?"
+      },
+      "pauseNote": {
+        "source": "Hoseok steps outside with the adult who accompanied him.",
+        "es": "Hoseok sale un momento con el adulto que lo acompaña.",
+        "fr": "Hoseok sort avec l’adulte qui l’accompagne."
+      },
+      "resume/0/x": {
+        "source": "Yeah. I want to finish what I was saying.",
+        "es": "Sí. Quiero terminar lo que estaba diciendo.",
+        "fr": "Oui. J’aimerais finir ce que j’étais en train de dire."
+      },
+      "addenda/0/q": {
+        "source": "Who finished the rehearsal after you left?",
+        "es": "¿Quién se quedó a cargo del ensayo cuando te fuiste?",
+        "fr": "Qui a pris la suite quand tu es parti de la répétition ?"
+      },
+      "addenda/0/lines/0/x": {
+        "source": "Yuna. She sent me a video. You can hear all twelve of them doing my voice. Usually I'd find that funny.",
+        "es": "Yuna. Me mandó un video. Se oye a los doce imitando mi voz. Otro día me habría dado risa.",
+        "fr": "Yuna. Elle m’a envoyé une vidéo. On les entend tous les douze imiter ma voix. D’habitude ça me fait rire."
+      },
+      "addenda/1/q": {
+        "source": "What were you going to say to him when you got to the library?",
+        "es": "¿Qué le ibas a decir cuando llegaras a la biblioteca?",
+        "fr": "Tu comptais lui dire quoi, à la bibliothèque ?"
+      },
+      "addenda/1/lines/0/x": {
+        "source": "I had the email open. Nine in the morning, my name, the date. I was going to make him read it out loud. He kept telling me to move it.",
+        "es": "Tenía abierto el correo. Las nueve de la mañana, mi nombre, la fecha. Iba a hacer que lo leyera en voz alta. No paraba de decirme que lo cambiara.",
+        "fr": "J’avais le mail sous les yeux. Neuf heures du matin, mon nom, la date. J’allais le lui faire lire à voix haute. Il arrêtait pas de me dire de décaler."
+      },
+      "addenda/1/lines/1/x": {
+        "source": "What did you do between leaving the library and knocking on his door?",
+        "es": "¿Qué hiciste desde que saliste de la biblioteca hasta que tocaste a su puerta?",
+        "fr": "Entre le moment où tu as quitté la bibliothèque et celui où tu as frappé à sa porte, tu as fait quoi ?"
+      },
+      "addenda/1/lines/2/x": {
+        "source": "Walked around campus. I kept practising how I was going to tell him to arrange his own fucking cars. I was still doing it outside his door.",
+        "es": "Di vueltas por el campus. Iba ensayando cómo decirle que se encargara él de sus malditos autos. Cuando llegué a su puerta seguía ensayando.",
+        "fr": "J’ai tourné dans le lycée. Je répétais comment j’allais lui dire de se démerder avec ses putains de voitures. Même devant sa porte, je répétais encore."
+      },
+      "addenda/1/lines/3/x": {
+        "source": "Did anyone stay with you during that time?",
+        "es": "¿Estuvo alguien contigo en ese rato?",
+        "fr": "Quelqu'un est resté avec toi pendant ce temps ?"
+      },
+      "addenda/1/lines/4/x": {
+        "source": "No. It was just me. Can you put down that I went looking for him, though?",
+        "es": "No. Estaba solo. Pero ¿puede dejar escrito que fui a buscarlo?",
+        "fr": "Non. J’étais tout seul. Vous pouvez quand même écrire que je suis allé le chercher ?"
+      }
+    }
+  }
+}

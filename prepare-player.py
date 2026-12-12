@@ -14,7 +14,7 @@ def replace(old,new):
 replace("    if(!NS.audioUrl(a.src))return transcriptBody(a);\n","")
 replace("    return '<audio class=\"memo-media\" preload=\"none\" playsinline></audio>'+\n      '<div class=\"wave\"","    return '<div class=\"wave\"")
 replace("      '<button class=\"memo-unmute\" data-a=\"pUnmute\" hidden>'+esc(NS.tr('Turn sound on'))+'</button>'+\n","")
-replace("    var credit=NS.tr(a.credit||'Recorded audio · subtitles from the case file');","    var credit=NS.language()==='fr'?'Sous-titres en direct':'Live subtitles';")
+replace("    var credit=NS.tr(a.credit||'Recorded audio · subtitles from the case file');","    var credit=NS.copy('Live subtitles','Sous-titres en direct','Subtítulos en directo');")
 replace("(url?'<a href=\"'+esc(url)+'\" target=\"_blank\" rel=\"noopener\">'+esc(NS.tr('Open the audio file'))+'</a>':'')+","''+")
 replace("if (conv.live && devId === NS.mainDev() && NS.typingFor(conv.live)) out.push('<div class=\"typing\"><i></i><i></i><i></i></div>');","if (conv.live && devId === NS.mainDev()) out.push(NS.typingMarkup(conv.live));")
 replace("if (NS.typingFor(r.id)) out.push('<div class=\"typing\"><i></i><i></i><i></i></div>');","out.push(NS.typingMarkup(r.id));")
@@ -68,8 +68,6 @@ replace("var f = tm.from === 'me' ? owner : tm.from, tk = 't:' + tm.id, docs", "
 replace("lv.push({ id: tm.id, f: f, t: tm.t, x: tm.x, aud: tm.aud, tkey: tk, live: true });", "lv.push({ id: tm.sourceKey?tm.sourceKey.split(':').pop():tm.id, f: f, t: tm.t, x: tm.paced&&NS.chatText?NS.chatText(tm):tm.x, aud: tm.aud, tkey: tk, live: true, paced:tm.paced });")
 replace("if (!m.x || m.f === 'sys') return [m];","if (!m.x || m.f === 'sys' || m.paced) return [m];")
 replace("if (!m.x || m.from === 'sys') return [m];","if (!m.x || m.from === 'sys') return [m];\n      if(m.paced)return [Object.assign({},m,{x:NS.chatText?NS.chatText(m):m.x})];")
-replace("text: tm.x || (tm.img ? '[Photo]' : tm.doc ? '[Attachment]' : '')","text: (tm.chatFinal&&tm.chatFull?tm.chatFull:tm.x) || (tm.img ? '[Photo]' : tm.doc ? '[Attachment]' : '')")
-replace("sub: 'Investigation channel', text: tm.x, app: 'evidence'","sub: 'Investigation channel', text: tm.chatFinal&&tm.chatFull?tm.chatFull:tm.x, app: 'evidence'")
 replace("if (th) { var t = th+':'+NS.typingFor(th);", "if (th) { var info=NS.typingInfo(th);var t = th+':'+(info?info.side+':'+info.key:'idle');")
 # Keep the timeline of delivered bubbles stable if the story changes the clock.
 replace("m.t = m.t || NS.caseNow();\n    arr.push(m);","m.t = m.t || NS.caseNow();\n    if(m.paced&&arr.length&&arr[arr.length-1].t>m.t)m.t=arr[arr.length-1].t;\n    arr.push(m);")

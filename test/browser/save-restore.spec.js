@@ -69,6 +69,8 @@ async function restore(page, kind, heard){
         await open();
         await p.locator('.dlg button.destructive').tap();
         await p.waitForFunction(()=>window.NS?.S && !NS.S.introDone);
+        // A confirmed new investigation must ask for a language before the intro.
+        await p.locator('[data-lang=en]').tap();
         await p.locator('#intro [data-i=start]').waitFor();
         assert.equal(await p.evaluate(()=>NS.has('phase:2')),false);
         assert.equal(await p.evaluate(()=>NS.S.savedOrder.length),0);

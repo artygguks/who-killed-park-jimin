@@ -1,0 +1,695 @@
+{
+  "po_flowers": {
+    "x": {
+      "source": "We went to leave flowers at the gate this morning. My daughter insisted on carrying them herself. 🤍",
+      "by": "pf_i_eunji",
+      "t": "2026-02-11T12:52",
+      "fr": "Nous sommes allés déposer des fleurs devant le portail ce matin. Ma fille tenait à les porter elle-même. 🤍",
+      "es": "Esta mañana fuimos a dejar flores en la entrada. Mi hija insistió en llevarlas ella misma. 🤍"
+    },
+    "cmts/0/x": {
+      "source": "Saw you both this morning. Come by for soup on your way back, it’s on me.",
+      "by": "pf_i_bora",
+      "t": "2026-02-11T13:04",
+      "fr": "Je vous ai vues toutes les deux ce matin. Passez prendre une soupe en rentrant, c'est offert.",
+      "es": "Las vi a las dos esta mañana. Pasen a tomar una sopa de vuelta a casa, invita la casa."
+    }
+  },
+  "po_libraryroom": {
+    "x": {
+      "source": "Hall A is open today for students and families. Staff are here if you’d rather not go in alone.",
+      "by": "pf_i_school",
+      "t": "2026-02-11T13:08",
+      "fr": "Le hall A accueille aujourd'hui les élèves et leurs familles. Des membres du personnel sont là pour vous accompagner si vous ne souhaitez pas entrer seuls.",
+      "es": "El hall A está abierto hoy para los alumnos y sus familias. Hay personal disponible para acompañarlos si prefieren no entrar solos."
+    },
+    "cmts/0/x": {
+      "source": "We’ve left pencils and paper by the door too, if anyone wants to write something.",
+      "by": "pf_i_council",
+      "t": "2026-02-11T13:10",
+      "fr": "On a aussi laissé du papier et des crayons près de la porte pour ceux qui voudraient écrire quelque chose.",
+      "es": "También dejamos lápices y papel junto a la puerta por si alguien quiere escribir algo."
+    }
+  },
+  "po_counter": {
+    "x": {
+      "source": "Open early today. If you're waiting for school to open, please come inside and keep warm. You don't need to order anything.",
+      "by": "pf_i_bora",
+      "t": "2026-02-12T07:12",
+      "fr": "On ouvre plus tôt aujourd'hui. Si vous attendez l'ouverture du lycée, venez vous mettre au chaud. Pas besoin de commander quoi que ce soit.",
+      "es": "Hoy abrimos más temprano. Si están esperando a que abra el colegio, pasen a resguardarse del frío. No hace falta pedir nada."
+    },
+    "cmts/0/x": {
+      "source": "thank you for yesterday",
+      "by": "pf_jk",
+      "t": "2026-02-12T07:41",
+      "fr": "merci pour hier",
+      "es": "gracias por lo de ayer"
+    }
+  },
+  "po_sunday": {
+    "x": {
+      "source": "a year. miss you so much sehyun",
+      "by": "pf_dahye",
+      "t": "2026-02-15T11:32",
+      "fr": "un an. tu me manques tellement sehyun",
+      "es": "un año. te extraño tanto sehyun"
+    },
+    "cmts/0/x": {
+      "source": "i still know how many steps it is to the other side",
+      "by": "pf_i_minho",
+      "t": "2026-02-15T12:15",
+      "fr": "je sais encore combien de pas il faut pour aller de l'autre côté",
+      "es": "todavía sé cuántos pasos hay hasta el otro lado"
+    }
+  },
+  "po_assembly": {
+    "x": {
+      "source": "wish you could've heard them say your name today sehyun",
+      "by": "pf_dahye",
+      "t": "2026-03-23T12:38",
+      "fr": "j'aurais aimé que tu les entendes prononcer ton nom aujourd'hui sehyun",
+      "es": "ojalá hubieras podido oírlos decir tu nombre hoy sehyun"
+    },
+    "cmts/0/x": {
+      "source": "I was at the back with my mother. We heard it there, too.",
+      "by": "pf_i_eunji",
+      "t": "2026-03-23T12:41",
+      "fr": "J'étais au fond avec ma mère. On l'a entendu de là aussi.",
+      "es": "Estaba al fondo con mi madre. También lo oímos desde allí."
+    }
+  },
+  "po_summer": {
+    "x": {
+      "source": "First bingsu of the summer! 🍧 A certain regular has been asking for it since December.",
+      "by": "pf_i_bora",
+      "t": "2026-06-24T15:55",
+      "fr": "Premier bingsu de l'été ! 🍧 Il y a un habitué qui nous en réclame depuis décembre.",
+      "es": "¡Primer bingsu del verano! 🍧 Hay un cliente habitual que nos lo lleva pidiendo desde diciembre."
+    },
+    "cmts/0/x": {
+      "source": "second one was mine and i was also very patient",
+      "by": "pf_i_hoops",
+      "t": "2026-06-24T16:12",
+      "fr": "le deuxième était pour moi et j'ai été très patient aussi",
+      "es": "el segundo era mío y yo también tuve mucha paciencia"
+    }
+  },
+  "po_holiday": {
+    "x": {
+      "source": "🌊🎞️",
+      "by": "pf_i_sol",
+      "t": "2026-07-20T17:13",
+      "fr": "🌊🎞️",
+      "es": "🌊🎞️"
+    }
+  },
+  "po_wall": {
+    "x": {
+      "source": "Choi Sehyun’s plaque is now in the main hall and visitors are welcome. If you’re bringing flowers, please leave them in the vase by the office.",
+      "by": "pf_i_school",
+      "t": "2026-09-14T10:16",
+      "fr": "La plaque en hommage à Choi Sehyun a été installée dans le hall principal, accessible aux visiteurs. Si vous souhaitez déposer des fleurs, un vase est à votre disposition près de l'administration.",
+      "es": "La placa en memoria de Choi Sehyun ya está en el vestíbulo principal, abierto a las visitas. Si traen flores, pueden dejarlas en el jarrón junto a secretaría."
+    },
+    "cmts/0/x": {
+      "source": "thank you for putting it where everyone walks past",
+      "by": "pf_dahye",
+      "t": "2026-09-14T10:51",
+      "fr": "merci de l'avoir mise là où tout le monde passe",
+      "es": "gracias por ponerla donde pasa todo el mundo"
+    }
+  },
+  "po_jersey_own": {
+    "x": {
+      "source": "honorary team member apparently 🏀",
+      "by": "pf_jimin",
+      "t": "2026-02-02T18:06",
+      "fr": "membre honoraire de l'équipe apparemment 🏀",
+      "es": "miembro honorario del equipo al parecer 🏀"
+    },
+    "cmts/0/x": {
+      "source": "our 0 point king 😍",
+      "by": "pf_mingyu",
+      "t": "2026-02-02T18:11",
+      "fr": "notre roi des 0 points 😍",
+      "es": "nuestro rey de los 0 puntos 😍"
+    },
+    "cmts/1/x": {
+      "source": "my presence was worth 10 minimum",
+      "by": "pf_jimin",
+      "t": "2026-02-02T18:12",
+      "fr": "ma présence valait au moins 10 points",
+      "es": "mi presencia valía mínimo 10 puntos"
+    }
+  },
+  "po_dinner_own": {
+    "x": {
+      "source": "home cooked food > everything",
+      "by": "pf_jimin",
+      "t": "2026-02-06T18:11",
+      "fr": "la cuisine maison > tout le reste",
+      "es": "comida casera > todo"
+    },
+    "cmts/0/x": {
+      "source": "i saved you two pieces and i want the box back",
+      "by": "pf_seoyoung",
+      "t": "2026-02-06T18:20",
+      "fr": "je t'ai gardé deux morceaux et je veux récupérer ma boîte",
+      "es": "te guardé dos trozos y quiero que me devuelvas el recipiente"
+    }
+  },
+  "po_mitten": {
+    "x": {
+      "source": "has anyone seen my grey cat mitten :( left it on the railing by west gym during the fundraiser. ITS IN THE COURIER PICS AND EVERYTHING pls lmk if you have it",
+      "by": "pf_i_nari",
+      "t": "2025-12-13T10:20",
+      "fr": "qqn a vu ma moufle grise avec une tête de chat :( je l'ai laissée sur la rambarde près du gymnase ouest pendant la collecte. ELLE EST MÊME SUR LES PHOTOS DU COURIER svp dites-moi si vous l'avez",
+      "es": "alguien ha visto mi manopla gris del gato :( la dejé en la barandilla junto al gimnasio oeste durante la recaudación. SALE HASTA EN LAS FOTOS DEL COURIER avisen porfa si la tienen"
+    },
+    "cmts/0/x": {
+      "source": "i'll check the dance cupboard!",
+      "by": "pf_i_yuna",
+      "t": "2025-12-13T10:31",
+      "fr": "je regarderai dans le placard de danse !",
+      "es": "miro en el armario de baile!"
+    },
+    "cmts/1/x": {
+      "source": "Lost property from Friday’s fundraiser is in the school office until the end of term.",
+      "by": "pf_i_school",
+      "t": "2025-12-15T08:12",
+      "fr": "Les objets trouvés lors de la collecte de vendredi sont disponibles au secrétariat jusqu'à la fin du trimestre.",
+      "es": "Los objetos perdidos durante la recaudación del viernes estarán en secretaría hasta final del trimestre."
+    }
+  },
+  "po6_u1": {
+    "x": {
+      "source": "the handles are fighting for their lives",
+      "by": "pf_unfiltered",
+      "t": "2024-09-03T20:10",
+      "fr": "les anses sont en train de lutter pour leur survie",
+      "es": "esas asas están luchando por su vida"
+    },
+    "cmts/0/x": {
+      "source": "😭😭😭",
+      "by": "pf_mingyu",
+      "t": "2024-09-03T20:14",
+      "fr": "😭😭😭",
+      "es": "😭😭😭"
+    },
+    "cmts/1/x": {
+      "source": "wait is this the one he's been taping up",
+      "by": "pf_jaehyun",
+      "t": "2024-09-03T20:15",
+      "fr": "att c'est celui qu'il répare avec du scotch depuis tout ce temps",
+      "es": "espera es el que lleva arreglando con cinta"
+    },
+    "cmts/2/x": {
+      "source": "its literally just a bag",
+      "by": "pf_i_minho",
+      "t": "2024-09-03T20:18",
+      "fr": "c'est littéralement juste un sac",
+      "es": "literal es solo una mochila"
+    }
+  },
+  "po6_u2": {
+    "x": {
+      "source": "first chair of the parents' group chat maybe",
+      "by": "pf_unfiltered",
+      "t": "2024-11-21T22:05",
+      "fr": "premier violon du groupe des parents peut-être",
+      "es": "primer violín del grupo de padres quizás"
+    },
+    "cmts/0/x": {
+      "source": "i asked for a music stand. what is wrong with you",
+      "by": "pf_i_nari",
+      "t": "2024-11-21T22:10",
+      "fr": "j'ai demandé un pupitre. vous avez quoi comme problème",
+      "es": "pedí un atril. qué problema tienen"
+    },
+    "cmts/1/x": {
+      "source": "i was there she didn't say that",
+      "by": "pf_dahye",
+      "t": "2024-11-21T22:31",
+      "fr": "j'étais là elle a pas dit ça",
+      "es": "yo estaba ahí y ella no dijo eso"
+    },
+    "cmts/2/x": {
+      "source": "then why are 3 people in our dms saying it",
+      "by": "pf_unfiltered",
+      "t": "2024-11-21T22:34",
+      "fr": "alors pq on a 3 personnes en dm qui disent ça",
+      "es": "entonces por qué hay 3 personas en dm diciendo eso"
+    }
+  },
+  "po6_u3": {
+    "x": {
+      "source": "congrats on getting your name on slide 1. only 16 left to read",
+      "by": "pf_unfiltered",
+      "t": "2025-01-20T21:00",
+      "fr": "félicitations ton nom est sur la première slide. plus que 16 à lire",
+      "es": "felicidades por salir en la primera diapositiva. solo quedan 16 por leer"
+    },
+    "cmts/0/x": {
+      "source": "who told u that",
+      "by": "pf_mingyu",
+      "t": "2025-01-20T21:03",
+      "fr": "qui t'a dit ça",
+      "es": "quién te dijo eso"
+    },
+    "cmts/1/x": {
+      "source": "check his google drive 😭",
+      "by": "pf_jaehyun",
+      "t": "2025-01-20T21:06",
+      "fr": "va voir son google drive 😭",
+      "es": "mira su google drive 😭"
+    },
+    "cmts/2/x": {
+      "source": "turn your comments on king",
+      "by": "pf_unfiltered",
+      "t": "2025-01-20T21:06",
+      "fr": "ouvre tes coms king",
+      "es": "activa los comentarios rey"
+    }
+  },
+  "po6_u4": {
+    "x": {
+      "source": "you're on student council not the fucking admissions board",
+      "by": "pf_unfiltered",
+      "t": "2025-09-04T20:30",
+      "fr": "t'es au conseil des élèves pas au putain de jury d'admission",
+      "es": "estás en el consejo estudiantil no en el puto comité de admisión"
+    },
+    "cmts/0/x": {
+      "source": "I was showing them where their classrooms were. Delete this please.",
+      "by": "pf_seoyoung",
+      "t": "2025-09-04T20:40",
+      "fr": "Je leur montrais où étaient leurs salles. Supprimez ça s'il vous plaît.",
+      "es": "Les estaba enseñando dónde estaban sus aulas. Borren esto por favor."
+    },
+    "cmts/1/x": {
+      "source": "LMAO",
+      "by": "pf_jaehyun",
+      "t": "2025-09-04T20:41",
+      "fr": "PTDR",
+      "es": "JAJAJA"
+    },
+    "cmts/2/x": {
+      "source": "did you show them which table to avoid too",
+      "by": "pf_unfiltered",
+      "t": "2025-09-04T20:44",
+      "fr": "tu leur as montré quelle table éviter aussi",
+      "es": "también les enseñaste qué mesa evitar"
+    }
+  },
+  "po6_u5": {
+    "x": {
+      "source": "everyone else take notes 💋",
+      "by": "pf_unfiltered",
+      "t": "2025-10-13T19:00",
+      "fr": "les autres prenez exemple 💋",
+      "es": "los demás tomen nota 💋"
+    },
+    "cmts/0/x": {
+      "source": "love you guys 🤍",
+      "by": "pf_jimin",
+      "t": "2025-10-13T19:05",
+      "fr": "je vous aime 🤍",
+      "es": "los quiero 🤍"
+    },
+    "cmts/1/x": {
+      "source": "and what about ME",
+      "by": "pf_mingyu",
+      "t": "2025-10-13T19:06",
+      "fr": "et MOI alors",
+      "es": "y YO QUÉ"
+    },
+    "cmts/2/x": {
+      "source": "happy birthdayyy 🎂",
+      "by": "pf_hoseok",
+      "t": "2025-10-13T19:08",
+      "fr": "joyeux annivvvvv 🎂",
+      "es": "feliz cumpleeeee 🎂"
+    }
+  },
+  "po6_u6": {
+    "x": {
+      "source": "yuna the bake sale poster is missing your name. want us to recall the bread",
+      "by": "pf_unfiltered",
+      "t": "2025-12-12T22:15",
+      "fr": "yuna ton nom est pas sur l'affiche de la vente de gâteaux. on rappelle tous les pains ou ça va",
+      "es": "yuna tu nombre no sale en el cartel de la venta de pasteles. retiramos todo el pan o qué"
+    },
+    "cmts/0/x": {
+      "source": "she was there every day??",
+      "by": "pf_i_nari",
+      "t": "2025-12-12T22:20",
+      "fr": "elle était là tous les jours ??",
+      "es": "estuvo ahí todos los días??"
+    },
+    "cmts/1/x": {
+      "source": "say this to me tomorrow at school",
+      "by": "pf_i_yuna",
+      "t": "2025-12-12T22:30",
+      "fr": "viens me le dire demain au lycée",
+      "es": "ven a decírmelo mañana en el colegio"
+    },
+    "cmts/2/x": {
+      "source": "why are you checking the page at 10pm then",
+      "by": "pf_unfiltered",
+      "t": "2025-12-12T22:33",
+      "fr": "pq tu regardes la page à 22h alors",
+      "es": "y por qué estás mirando la cuenta a las 10 de la noche entonces"
+    }
+  },
+  "po6_u7": {
+    "x": {
+      "source": "jaehyun has to put his name on everything twice now bc some of you can't read",
+      "by": "pf_unfiltered",
+      "t": "2026-01-09T21:45",
+      "fr": "jaehyun obligé de mettre son nom deux fois partout maintenant parce que certains savent pas lire",
+      "es": "jaehyun ahora tiene que poner su nombre dos veces en todo porque algunos no saben leer"
+    },
+    "cmts/0/x": {
+      "source": "thanks lol",
+      "by": "pf_jaehyun",
+      "t": "2026-01-09T21:47",
+      "fr": "merci mdr",
+      "es": "gracias jajaja"
+    },
+    "cmts/1/x": {
+      "source": "there are credits on every post",
+      "by": "pf_i_sol",
+      "t": "2026-01-09T22:05",
+      "fr": "y a les crédits sur chaque post",
+      "es": "todos los posts llevan créditos"
+    },
+    "cmts/2/x": {
+      "source": "exactly. next",
+      "by": "pf_unfiltered",
+      "t": "2026-01-09T22:08",
+      "fr": "exactement. au suivant",
+      "es": "exacto. siguiente"
+    }
+  },
+  "po6_u8": {
+    "x": {
+      "source": "drop the audition link next time at least 💋",
+      "by": "pf_unfiltered",
+      "t": "2026-02-06T21:00",
+      "fr": "la prochaine fois balance au moins le lien de l'audition 💋",
+      "es": "la próxima vez pasa al menos el link de la audición 💋"
+    },
+    "cmts/0/x": {
+      "source": "we literally rotate every time",
+      "by": "pf_i_yuna",
+      "t": "2026-02-06T21:05",
+      "fr": "on change littéralement à chaque fois",
+      "es": "literal vamos rotando cada vez"
+    },
+    "cmts/1/x": {
+      "source": "come to practice and say it to my face then",
+      "by": "pf_hoseok",
+      "t": "2026-02-06T21:06",
+      "fr": "viens à la répète et dis-le-moi en face alors",
+      "es": "ven al ensayo y dímelo a la cara entonces"
+    },
+    "cmts/2/x": {
+      "source": "save us a spot in the front row then xx",
+      "by": "pf_unfiltered",
+      "t": "2026-02-06T21:09",
+      "fr": "garde-nous une place au premier rang alors bisous xx",
+      "es": "pues guárdanos sitio en primera fila besitos xx"
+    }
+  },
+  "po6_hs1": {
+    "x": {
+      "source": "my people 💛 so proud of us",
+      "by": "pf_hoseok",
+      "t": "2025-12-05T23:00",
+      "fr": "ma team 💛 trop fier de nous",
+      "es": "mi gente 💛 demasiado orgulloso de nosotros"
+    },
+    "cmts/0/x": {
+      "source": "THE TURN???",
+      "by": "pf_i_yuna",
+      "t": "2025-12-05T23:04",
+      "fr": "CE TOUR ???",
+      "es": "ESE GIRO???"
+    },
+    "cmts/1/x": {
+      "source": "you killed it hobi",
+      "by": "pf_jimin",
+      "t": "2025-12-05T23:10",
+      "fr": "t'as tout donné hobi",
+      "es": "te luciste hobi"
+    }
+  },
+  "po6_hs2": {
+    "x": {
+      "source": "weekends w my favourites",
+      "by": "pf_hoseok",
+      "t": "2026-01-24T15:00",
+      "fr": "les week-ends avec mes prefs",
+      "es": "findes con mis favs"
+    },
+    "cmts/0/x": {
+      "source": "Come back soon!",
+      "by": "pf_i_bora",
+      "t": "2026-01-24T15:20",
+      "fr": "Revenez vite !",
+      "es": "¡Vuelvan pronto!"
+    }
+  },
+  "po6_jh1": {
+    "x": {
+      "source": "home eventually",
+      "by": "pf_jaehyun",
+      "t": "2025-11-16T22:04",
+      "fr": "enfin chez moi",
+      "es": "por fin en casa"
+    }
+  },
+  "po6_jh2": {
+    "x": {
+      "source": "16:58",
+      "by": "pf_jaehyun",
+      "t": "2026-01-16T23:15",
+      "fr": "16:58",
+      "es": "16:58"
+    },
+    "cmts/0/x": {
+      "source": "finally a window that isn't tae's",
+      "by": "pf_i_sol",
+      "t": "2026-01-16T23:30",
+      "fr": "enfin une fenêtre qui appartient pas à tae",
+      "es": "por fin una ventana que no es de tae"
+    }
+  },
+  "po6_mg1": {
+    "x": {
+      "source": "MY GUYSSSS 🏀",
+      "by": "pf_mingyu",
+      "t": "2025-11-21T21:00",
+      "fr": "MES GAAAAARS 🏀",
+      "es": "MIS CHICOOOOS 🏀"
+    },
+    "cmts/0/x": {
+      "source": "MVP 🫡",
+      "by": "pf_i_hoops",
+      "t": "2025-11-21T21:05",
+      "fr": "MVP 🫡",
+      "es": "MVP 🫡"
+    },
+    "cmts/1/x": {
+      "source": "played all 4 quarters from the bench btw",
+      "by": "pf_jimin",
+      "t": "2025-11-21T21:07",
+      "fr": "j'ai joué les 4 quarts-temps depuis le banc au fait",
+      "es": "por cierto jugué los 4 cuartos desde el banquillo"
+    }
+  },
+  "po6_sy1": {
+    "x": {
+      "source": "winter fundraiser 25 🎄",
+      "by": "pf_seoyoung",
+      "t": "2025-12-12T23:10",
+      "fr": "collecte d'hiver 25 🎄",
+      "es": "recaudación de invierno 25 🎄"
+    },
+    "cmts/0/x": {
+      "source": "did anyone ever find the tape or can i go home",
+      "by": "pf_jimin",
+      "t": "2025-12-12T23:15",
+      "fr": "qqn a fini par retrouver le scotch ou je peux rentrer",
+      "es": "alguien encontró la cinta o ya me puedo ir"
+    }
+  },
+  "po6_sol1": {
+    "x": {
+      "source": "jan / contact sheets",
+      "by": "pf_i_sol",
+      "t": "2025-09-20T18:00",
+      "fr": "janvier / planches-contact",
+      "es": "enero / hojas de contacto"
+    },
+    "cmts/0/x": {
+      "source": "the bus one 👌",
+      "by": "pf_tae",
+      "t": "2025-09-20T18:20",
+      "fr": "celle du bus 👌",
+      "es": "la del bus 👌"
+    }
+  },
+  "po6_yn1": {
+    "x": {
+      "source": "still can't feel my feet",
+      "by": "pf_i_yuna",
+      "t": "2025-12-05T23:20",
+      "fr": "je sens toujours pas mes pieds",
+      "es": "sigo sin sentir los pies"
+    },
+    "cmts/0/x": {
+      "source": "WHY DID WE BOW TWICE 😭",
+      "by": "pf_hoseok",
+      "t": "2025-12-05T23:25",
+      "fr": "PQ ON A SALUÉ DEUX FOIS 😭",
+      "es": "POR QUÉ HICIMOS LA REVERENCIA DOS VECES 😭"
+    }
+  },
+  "po6_nr1": {
+    "x": {
+      "source": "december concert ♫",
+      "by": "pf_i_nari",
+      "t": "2025-12-06T20:00",
+      "fr": "concert de décembre ♫",
+      "es": "concierto de diciembre ♫"
+    },
+    "cmts/0/x": {
+      "source": "can i put this one in the yearbook?",
+      "by": "pf_i_sol",
+      "t": "2025-12-06T20:20",
+      "fr": "je peux mettre celle-là dans l'album de promo ?",
+      "es": "puedo poner esta en el anuario?"
+    }
+  },
+  "po6_mh1": {
+    "x": {
+      "source": "sehyun asleep on the bus. he said i could post it",
+      "by": "pf_i_minho",
+      "t": "2024-12-20T21:00",
+      "fr": "sehyun endormi dans le bus. il m'a autorisé à poster",
+      "es": "sehyun dormido en el bus. me dio permiso para subirlo"
+    },
+    "cmts/0/x": {
+      "source": "i said you could draw it",
+      "by": "pf_sehyun",
+      "t": "2024-12-20T21:05",
+      "fr": "j'ai dit que tu pouvais le dessiner",
+      "es": "dije que podías dibujarlo"
+    },
+    "cmts/1/x": {
+      "source": "the hat is perfect",
+      "by": "pf_dahye",
+      "t": "2024-12-20T21:10",
+      "fr": "le bonnet est parfait",
+      "es": "el gorro es perfecto"
+    }
+  },
+  "po6_mh2": {
+    "x": {
+      "source": "the frog delegation",
+      "by": "pf_i_minho",
+      "t": "2026-01-14T22:10",
+      "fr": "la délégation des grenouilles",
+      "es": "la delegación de las ranas"
+    },
+    "cmts/0/x": {
+      "source": "can you draw me happy ONCE",
+      "by": "pf_dahye",
+      "t": "2026-01-14T22:12",
+      "fr": "tu peux me dessiner avec le sourire UNE FOIS",
+      "es": "puedes dibujarme feliz UNA VEZ"
+    }
+  },
+  "po6_dh1": {
+    "x": {
+      "source": "4TH AT REGIONALS!!! WE'RE ALIVE 🤖",
+      "by": "pf_dahye",
+      "t": "2024-11-30T19:00",
+      "fr": "4ES AUX RÉGIONALES !!! ON EST EN VIE 🤖",
+      "es": "CUARTOS EN LA FASE REGIONAL!!! SEGUIMOS VIVOS 🤖"
+    },
+    "cmts/0/x": {
+      "source": "4/31 BTW",
+      "by": "pf_sehyun",
+      "t": "2024-11-30T19:05",
+      "fr": "4/31 QUAND MÊME",
+      "es": "4 DE 31 EH"
+    },
+    "cmts/1/x": {
+      "source": "the robot did its best",
+      "by": "pf_i_minho",
+      "t": "2024-11-30T19:20",
+      "fr": "le robot a fait de son mieux",
+      "es": "el robot hizo lo que pudo"
+    }
+  },
+  "po6_bora1": {
+    "x": {
+      "source": "Hotteok season is back! Brown sugar or cheese, ₩1,500 each 🥞",
+      "by": "pf_i_bora",
+      "t": "2024-11-15T16:00",
+      "fr": "C'est le retour de la saison des hotteok ! Sucre roux ou fromage, 1 500 ₩ pièce 🥞",
+      "es": "¡Vuelve la temporada de hotteok! De azúcar moreno o queso, ₩1.500 cada uno 🥞"
+    },
+    "cmts/0/x": {
+      "source": "brown sugar every time",
+      "by": "pf_sehyun",
+      "t": "2024-11-15T16:30",
+      "fr": "sucre roux à chaque fois",
+      "es": "azúcar moreno siempre"
+    }
+  },
+  "po6_ej1": {
+    "x": {
+      "source": "Thank you to everyone who stopped by our bake sale! Everything was gone by 7 😊",
+      "by": "pf_i_eunji",
+      "t": "2025-12-12T18:30",
+      "fr": "Merci à tous ceux qui sont passés à notre vente de gâteaux ! Il ne restait plus rien à 19 h 😊",
+      "es": "¡Gracias a todos los que pasaron por nuestra venta de pasteles! A las 19:00 ya no quedaba nada 😊"
+    },
+    "cmts/0/x": {
+      "source": "Thank you for helping!",
+      "by": "pf_i_council",
+      "t": "2025-12-12T19:00",
+      "fr": "Merci pour votre aide !",
+      "es": "¡Gracias por la ayuda!"
+    }
+  },
+  "po6_cl1": {
+    "x": {
+      "source": "Club fair this Friday! 🎪",
+      "by": "pf_i_council",
+      "t": "2025-09-08T12:00",
+      "fr": "Forum des clubs ce vendredi ! 🎪",
+      "es": "¡Feria de clubes este viernes! 🎪"
+    },
+    "cmts/0/x": {
+      "source": "see you at B14",
+      "by": "pf_seoyoung",
+      "t": "2025-09-08T12:10",
+      "fr": "on se voit au B14",
+      "es": "nos vemos en B14"
+    }
+  },
+  "po6_cl2": {
+    "x": {
+      "source": "Raffle’s over! If you left your prize in the gym, come by B14 on Monday with your ticket 🎟️",
+      "by": "pf_i_council",
+      "t": "2025-12-12T21:40",
+      "fr": "La tombola est terminée ! Si vous avez laissé votre lot au gymnase, passez en B14 lundi avec votre ticket 🎟️",
+      "es": "¡Terminó el sorteo! Si dejaron su premio en el gimnasio, pasen por B14 el lunes con su boleto 🎟️"
+    }
+  }
+}

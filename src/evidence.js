@@ -4,6 +4,12 @@
 (function () {
   var NS = window.NS, esc = NS.esc, h = NS.h, ui = NS.ui, $$ = NS.$$;
   var view = NS.view, big = NS.big;
+  function copy(en, fr, es) { return NS.copy ? NS.copy(en, fr, es) : NS.language() === 'fr' ? fr : en; }
+  function checkLabel(n) {
+    if (!n) return copy('Select evidence', 'Choisir des preuves', 'Elegir pruebas');
+    const plural = n > 1 ? 's' : '';
+    return copy('Check ' + n + ' item' + plural, 'Vérifier ' + n + ' élément' + plural, 'Comprobar ' + n + ' prueba' + plural);
+  }
   var sel = { pick: null, items: [] };
 
   function threads() { return ((NS.M && NS.M.threads) || []).filter(function (t) { return NS.okReal(t.req); }); }
@@ -32,7 +38,7 @@
     var info = inspectable(key); if (!info) return '';
     var s = NS.S.saved[key] || {};
     var dv = info.dev && NS.dev(info.dev);
-    var src = [dv && dv.label, NS.ui.appName(info.app), info.t ? NS.fullDate(info.t) : ''].filter(Boolean).join(' · ');
+    var src = [dv && NS.field(dv,'label'), NS.ui.appName(info.app), info.t ? NS.fullDate(info.t) : ''].filter(Boolean).join(' · ');
     return '<button class="item' + (opts.sel ? ' sel' : '') + '" data-a="' + (opts.act || 'evOpen') + '" data-k="' + esc(key) + '"' + (opts.noLp ? '' : h.lp(key)) + '>' + itemThumb(info) + '<span class="ib"><b>' + esc(info.title || '') + '</b>' + (info.text && info.text!==info.title ? '<p>' + esc(info.text) + '</p>' : '') + '<small>' + esc(src) + '</small>' + (s.note ? '<small style="display:block;color:var(--blue)">✎ ' + esc(s.note) + '</small>' : '') + (opts.status ? NS.evidenceBadge(key,opts.requestId) : '') + '</span>' + (opts.check ? '<span class="ck">' + (opts.sel ? NS.ic.check : '') + '</span>' : '') + '</button>';
   }
 
@@ -97,7 +103,7 @@
       openReqs: function (el) { ui.push({ v: 'requests' }); },
       req: function (el) { ui.push({ v: 'request', id: el.dataset.id }); },
       attach: function (el) { sel.items = []; ui.push({ v: 'attach', id: el.dataset.id }); },
-      toggleSel: function (el) { var k = el.dataset.k, i = sel.items.indexOf(k); if(i<0&&NS.evidenceStatus(k,ui.route().id)!=='green'){ui.toast(NS.language()==='fr'?'Cette preuve ne correspond pas à cette piste.':'This evidence does not match this lead.');return;} if (i >= 0) sel.items.splice(i, 1); else sel.items.push(k); el.classList.toggle('sel', i < 0); el.querySelector('.ck').innerHTML = i < 0 ? NS.ic.check : ''; var b = document.querySelector('#sendReq'); if (b) { b.disabled = !sel.items.length; b.textContent = sel.items.length ? 'Check ' + sel.items.length + ' item' + (sel.items.length > 1 ? 's' : '') : 'Select evidence'; } },
+      toggleSel: function (el) { var k = el.dataset.k, i = sel.items.indexOf(k); if(i<0&&NS.evidenceStatus(k,ui.route().id)!=='green'){ui.toast(NS.language()==='fr'?'Cette preuve ne correspond pas à cette piste.':'This evidence does not match this lead.');return;} if (i >= 0) sel.items.splice(i, 1); else sel.items.push(k); el.classList.toggle('sel', i < 0); el.querySelector('.ck').innerHTML = i < 0 ? NS.ic.check : ''; var b = document.querySelector('#sendReq'); if (b) { b.disabled = !sel.items.length; b.textContent = checkLabel(sel.items.length); } },
       sendReq: function (el) {
         var rid = el.dataset.id, rq = NS.rec('requests', rid);
         var proof = sel.items.filter(function (key) { return !NS.itemInfo(key)?.optional; });
@@ -107,7 +113,7 @@
         if (res.ok) {
           st.length = 1; st.push({ v: 'requests' }); NS.save(); ui.rerender();
           ui.sound('unlock');
-          ui.dialog({ title: 'Lead closed', text: '“' + rq.title + '” holds up. Keep an eye on his phone: something is about to come in.', buttons: [{ label: 'OK', pri: true }] });
+          ui.dialog({ title: 'Lead closed', text: copy('“' + rq.title + '” holds up. Keep an eye on his phone: something is about to come in.', 'La piste « ' + NS.tr(rq.title) + ' » est confirmée. Surveille son téléphone, un message va arriver.', 'Se confirma la pista «' + NS.tr(rq.title) + '». Vigila su teléfono, está por llegar algo.'), buttons: [{ label: 'OK', pri: true }] });
         } else { st.pop(); NS.save(); ui.rerender(); ui.sound('err'); ui.toast('Not everything holds up yet'); }
       },
       attItem: function (el) { NS.openItem(el.dataset.k); },
@@ -338,7 +344,7 @@
     var t = threads().filter(function (x) { return x.id === r.id; })[0] || { id: r.id, label: NS.char(r.id).name };
     var arr = (NS.S.threads[r.id] || []).flatMap(function (m) {
       if (!m.x || m.from === 'sys') return [m];
-      var parts = NS.textBubbles(m.x);
+      var parts = NS.textBubbles(m.x,m);
       return parts.map(function (x, i) {
         var part = Object.assign({}, m, { x: x });
         if (i < parts.length - 1) { delete part.img; delete part.aud; delete part.doc; delete part.att; }
@@ -364,7 +370,7 @@
     if (NS.typingFor(r.id)) out.push('<div class="typing"><i></i><i></i><i></i></div>');
     var dl = NS.dialoguesFor(r.id).slice(-1);
     var reqs = NS.requestsVisible().filter(function (q) { return (q.by || 'namjoon') === r.id; });
-    var chips = dl.map(function (d) { return (d.opts || []).filter(function (o) { return !o.req || NS.okReal(o.req); }).map(function (o) { return '<button class="chip glass" data-a="choose" data-d="' + esc(d.id) + '" data-i="' + d.opts.indexOf(o) + '">' + esc(o.label) + '</button>'; }).join(''); }).join('');
+    var chips = dl.map(function (d) { return (d.opts || []).filter(function (o) { return !o.req || NS.okReal(o.req); }).map(function (o) { return '<button class="chip glass" data-a="choose" data-d="' + esc(d.id) + '" data-i="' + d.opts.indexOf(o) + '">' + esc(NS.catalog?NS.field(o,'label'):o.label) + '</button>'; }).join(''); }).join('');
     if (reqs.length) chips = '<button class="chip primary" data-a="openReqs">Send findings (' + reqs.length + ')</button>' + chips;
     if (t.hints) chips += '<button class="chip glass" data-a="hint">' + NS.ic.hint.replace(/20/g, '15') + ' Ask for a pointer</button>';
     var html = h.nav({ back: '', right: '' }) + '<div class="chatfade"></div><button class="chathead" data-a="go" data-v="person" data-id="' + esc(r.id) + '">' + h.av(r.id, 52) + '<span class="glass">' + esc(t.label || NS.char(r.id).name) + ' ›</span></button>' +
@@ -379,7 +385,7 @@
     var html = h.nav({ back: 'Evidence', title: 'Devices' }) + '<div class="scroll">' + big('Forensic images', 'Phones added to case 2026-HS-0211. Each one opens on its own. Tap ◀ Evidence at the top left to come back.') + '<div class="grp">' + list.map(function (d) {
       var w = d.wallpaper || {}, url = NS.wallUrl(w);
       var D = NS.D(d.id), cur = d.id === NS.S.active;
-      return '<button class="devcard" data-a="swDev" data-d="' + esc(d.id) + '"><span class="mini" style="' + (url ? 'background-image:url(\'' + url + '\')' : 'background:' + (w.css || '#333')) + '"></span><span><b>' + esc(d.label) + '</b><span>' + esc(d.source || '') + '</span><span>' + esc(d.sub || '') + '</span><span class="st' + (cur ? ' cur' : '') + '">' + (d.id === NS.mainDev() ? 'His phone · the one in your hand' : cur ? 'Open now' : (D.unlocked || !d.passcode) ? 'Accessible' : 'Locked · passcode required') + '</span></span></button>';
+      return '<button class="devcard" data-a="swDev" data-d="' + esc(d.id) + '"><span class="mini" style="' + (url ? 'background-image:url(\'' + url + '\')' : 'background:' + (w.css || '#333')) + '"></span><span><b>' + esc(NS.field(d,'label')) + '</b><span>' + esc(NS.field(d,'source')) + '</span><span>' + esc(NS.field(d,'sub')) + '</span><span class="st' + (cur ? ' cur' : '') + '">' + (d.id === NS.mainDev() ? 'His phone · the one in your hand' : cur ? 'Open now' : (D.unlocked || !d.passcode) ? 'Accessible' : 'Locked · passcode required') + '</span></span></button>';
     }).join('') + '</div><div class="gf">You can also swipe up and hold from the bottom edge (or double-click the bar) to switch phones.</div></div>';
     return view(html, { grouped: true });
   }
@@ -436,7 +442,7 @@
     var html = h.nav({ back: 'Request', title: 'Attach' }) + '<div class="scroll evi">' + big('Attach evidence', 'Choose the saved items that make the case. Only what you send is considered.') +
       '<div class="searchf">' + NS.ic.search + '<input placeholder="' + (NS.language()==='fr'?'Rechercher une preuve':'Search saved evidence') + '" data-efilter="1"></div>' +
       '<div class="grp">' + (keys.length ? keys.map(function (k) { return itemRow(k, { act: 'toggleSel', check: true, sel: sel.items.indexOf(k) >= 0, noLp: true, status:true, requestId:q.id }); }).join('') : NS.h.empty('No saved evidence', 'Save items from the devices first.')) + '</div></div>' +
-      '<div style="position:absolute;left:0;right:0;bottom:24px;z-index:30"><button class="bigbtn" id="sendReq" data-a="sendReq" data-id="' + esc(q.id) + '"' + (sel.items.length ? '' : ' disabled') + '>' + (sel.items.length ? 'Check ' + sel.items.length + ' item' + (sel.items.length > 1 ? 's' : '') : 'Select evidence') + '</button></div>';
+      '<div style="position:absolute;left:0;right:0;bottom:24px;z-index:30"><button class="bigbtn" id="sendReq" data-a="sendReq" data-id="' + esc(q.id) + '"' + (sel.items.length ? '' : ' disabled') + '>' + (checkLabel(sel.items.length)) + '</button></div>';
     return view(html, { grouped: true });
   }
 
@@ -512,12 +518,9 @@
     });
   }
   function interviewReviewPrompt() {
-    var french = NS.language() === 'fr';
-    return '<p class="hintp" data-verbatim>' + (french
-      ? 'Les résumés se débloquent après la consultation des enregistrements correspondants.'
-      : 'Review each interview recording to open its summary.') + '</p>' +
+    return '<p class="hintp" data-verbatim>' + (copy('Review each interview recording to open its summary.', 'Les résumés se débloquent après la consultation des enregistrements correspondants.')) + '</p>' +
       '<button class="bigbtn sec" data-a="reviewCaseRecordings" data-verbatim>' +
-      (french ? 'Ouvrir Dictaphone' : 'Open Voice Memos') + '</button>';
+      (copy('Open Voice Memos', 'Ouvrir Dictaphone')) + '</button>';
   }
   ui.actions.reviewCaseRecordings = function (button) {
     if (button.closest('.sheet')) ui.closeLayer();
@@ -552,7 +555,7 @@
     if (i.table === 'docs' || i.table === 'notes' || i.table === 'mails' || i.table === 'web') body = (i.rec.body || '').replace(/[#*=|]/g, '');
     if (i.table === 'audio') body = (i.rec.lines || []).map(function (l) { return (NS.char(l.who).name || '') + ': ' + l.x; }).join('\n');
     if (i.table === 'calls') body = i.text;
-    return '<div class="cc"><small>' + esc([dv && dv.label, ui.appName(i.app), i.t ? NS.fullDate(i.t) + ' ' + NS.hm(i.t) : ''].filter(Boolean).join(' · ')) + '</small>' + (i.img ? '<img src="' + h.photoUrl(i.img) + '" alt="">' : '') + '<b style="display:block;margin-bottom:4px">' + esc(i.title || '') + '</b><div class="ctext">' + esc(body) + '</div><button class="att" style="margin-top:8px;background:var(--fill2)" data-a="evOpen" data-k="' + esc(k) + '">' + NS.ic.link + ' Open at source</button></div>';
+    return '<div class="cc"><small>' + esc([dv && NS.field(dv,'label'), ui.appName(i.app), i.t ? NS.fullDate(i.t) + ' ' + NS.hm(i.t) : ''].filter(Boolean).join(' · ')) + '</small>' + (i.img ? '<img src="' + h.photoUrl(i.img) + '" alt="">' : '') + '<b style="display:block;margin-bottom:4px">' + esc(i.title || '') + '</b><div class="ctext">' + esc(body) + '</div><button class="att" style="margin-top:8px;background:var(--fill2)" data-a="evOpen" data-k="' + esc(k) + '">' + NS.ic.link + ' Open at source</button></div>';
   }
   function compareView(r) {
     var keys = NS.S.savedOrder.slice().reverse();
@@ -602,7 +605,7 @@
       if (s.type === 'long') { ok = !s.need || (a[s.id] || '').trim().length >= (s.need || 0); if (!ok) msg = 'Write a little more.'; }
       if (s.type === 'choice') { ok = a[s.id] === s.correct; if (!ok) msg = a[s.id] === undefined ? 'Choose an answer.' : (s.why && s.why[a[s.id]]) || 'That explanation doesn’t hold up against what you have.'; }
       if (s.type === 'evidence') { var ks = a[s.id] || []; ok = ks.some(function (k) { return (s.any || []).indexOf(k) >= 0; }); if (!ok) msg = ks.length ? (s.weak || 'None of these actually establishes this point.') : 'Attach at least one saved item.'; }
-      if (s.type === 'classify') { var cv = a[s.id] || {}; var wrong = (s.items || []).filter(function (it, i) { return cv[i] !== it.a; }).length; ok = wrong === 0; if (!ok) msg = wrong + ' of ' + (s.items || []).length + ' statements are not classified the way the evidence supports.'; }
+      if (s.type === 'classify') { var cv = a[s.id] || {}; var wrong = (s.items || []).filter(function (it, i) { return cv[i] !== it.a; }).length; ok = wrong === 0; if (!ok) msg = copy(wrong + ' of ' + s.items.length + ' statements are not classified the way the evidence supports.', 'Classements à revoir au vu des preuves • ' + wrong + ' / ' + s.items.length, 'Declaraciones que debes reclasificar según las pruebas · ' + wrong + ' / ' + s.items.length); }
       fb[s.id] = { ok: ok, x: ok ? (s.right || '✓') : msg };
       if (!ok) allOk = false;
     });
@@ -748,36 +751,35 @@
      Built from the game data for whatever the player needs right now, so it covers every lead,
      interview and blocker, including ones added later. Level 1 names the phone and the app;
      level 2 names the item, opens it and says how to save and attach it. */
-  var FR = function () { return NS.language() === 'fr'; };
   var APPS = { messages: ['Messages', 'Messages'], notes: ['Notes', 'Notes'], mail: ['Mail', 'Mail'], safari: ['Safari', 'Safari'],
     calendar: ['Calendar', 'Calendrier'], voicememos: ['Voice Memos', 'Dictaphone'], phone: ['Phone', 'Téléphone'], photos: ['Photos', 'Photos'],
     glimpse: ['Instagram', 'Instagram'], chirp: ['X', 'X'], reddit: ['Reddit', 'Reddit'], spotify: ['Spotify', 'Spotify'],
     files: ['Evidence → Case Files', 'Preuves → Dossiers d’enquête'], evidence: ['Evidence', 'Preuves'] };
-  function appName(a) { var n = APPS[a] || [a, a]; return FR() ? n[1] : n[0]; }
-  function devName(id) { return id === NS.mainDev() ? (FR() ? 'le téléphone de travail de Seokjin' : 'Seokjin’s work phone') : NS.tr(NS.dev(id).label || id).replace(/^L(['’])/, 'l$1'); }
-  function q(s) { return FR() ? '« ' + s + ' »' : '“' + s + '”'; }
+  function appName(a) { var n = APPS[a] || [a, a]; return copy(n[0], n[1], NS.tr(n[0])); }
+  function devName(id) { return id === NS.mainDev() ? (copy('Seokjin’s work phone', 'le téléphone de travail de Seokjin')) : NS.tr(NS.dev(id).label || id).replace(/^L(['’])/, 'l$1'); }
+  function q(s) { return copy('“' + s + '”', '« ' + s + ' »', '«' + s + '»'); }
   function haveKey(k) { return NS.S.savedOrder.indexOf(k) >= 0 && (k.indexOf('audio:') !== 0 || NS.has('heard:' + k.slice(6))); }
   // Where an item lives: phone, app, the place inside the app, and its name as the player sees it.
   function placeOf(key) {
     var dev = reachableKey(key); if (!dev) return null;
     var p = String(key).split(':'), t = p[0], id = p.slice(1).join(':'), info = NS.itemInfo(key) || {}, r = info.rec || {};
     var d = typeof dev === 'string' ? dev : NS.mainDev(), app = info.app || 'evidence', where = [], name = info.title || '';
-    if (t === 't') { d = NS.mainDev(); app = 'messages'; name = FR() ? 'ta conversation avec Namjoon' : 'your chat with Namjoon'; }
+    if (t === 't') { d = NS.mainDev(); app = 'messages'; name = copy('your chat with Namjoon', 'ta conversation avec Namjoon'); }
     else if (t === 'm') {
       var c = NS.rec('convs', p[1]); app = c.app || 'messages'; name = NS.convTitle(c, d);
-      if (c.folder && c.folder[d] === 'archived') where.push(FR() ? 'Archivé' : 'Archived');
-      if ((info.msg || {}).del) where.push(FR() ? 'messages récupérés' : 'recovered messages');
-      if (app !== 'messages') where.push(FR() ? 'messages privés' : 'direct messages');
+      if (c.folder && c.folder[d] === 'archived') where.push(copy('Archived', 'Archivé'));
+      if ((info.msg || {}).del) where.push(copy('recovered messages', 'messages récupérés'));
+      if (app !== 'messages') where.push(copy('direct messages', 'messages privés'));
     } else if (t === 'docs' && (!r.device || r.device === 'evidence')) { app = 'files'; d = NS.mainDev(); }
-    else if (t === 'docs') { app = 'mail'; where.push(FR() ? 'pièce jointe' : 'attachment'); }
-    else if (t === 'audio') { app = r.kind === 'voicemail' ? 'phone' : 'voicememos'; if (r.kind === 'voicemail') where.push(FR() ? 'Messagerie' : 'Voicemail'); if (!r.device || r.device === 'evidence') { app = 'voicememos'; d = NS.mainDev(); } }
-    else if (t === 'calls') { where.push(FR() ? 'Appels récents' : 'Recents'); }
-    else if (t === 'contacts') { where.push('Contacts'); }
-    else if (t === 'photos') { if (r.hidden) where.push(FR() ? 'Albums → Caché' : 'Albums → Hidden'); else if (r.deleted) where.push(FR() ? 'Albums → Supprimé récemment' : 'Albums → Recently Deleted'); else if (r.shot) where.push(FR() ? 'Captures d’écran' : 'Screenshots'); }
-    else if (t === 'web') { var kw = (r.kw || [])[0]; if (kw) where.push((FR() ? 'cherche ' : 'search ') + q(NS.tr(kw))); }
+    else if (t === 'docs') { app = 'mail'; where.push(copy('attachment', 'pièce jointe')); }
+    else if (t === 'audio') { app = r.kind === 'voicemail' ? 'phone' : 'voicememos'; if (r.kind === 'voicemail') where.push(copy('Voicemail', 'Messagerie')); if (!r.device || r.device === 'evidence') { app = 'voicememos'; d = NS.mainDev(); } }
+    else if (t === 'calls') { where.push(copy('Recents', 'Appels récents')); }
+    else if (t === 'contacts') { where.push(NS.tr('Contacts')); }
+    else if (t === 'photos') { if (r.hidden) where.push(copy('Albums → Hidden', 'Albums → Caché')); else if (r.deleted) where.push(copy('Albums → Recently Deleted', 'Albums → Supprimé récemment')); else if (r.shot) where.push(copy('Screenshots', 'Captures d’écran')); }
+    else if (t === 'web') { var kw = (r.kw || [])[0]; if (kw) where.push((copy('search ', 'cherche ', 'busca ')) + q(NS.tr(kw))); }
     else if (t === 'cal') { name = name + ' · ' + NS.fullDate(r.start || r.t); }
     else if (t === 'posts') { d = NS.devList().map(function (x) { return x.id; }).find(function (x) { return (NS.dev(x).apps || []).indexOf(r.app || 'glimpse') >= 0 && deviceOpen(x) && NS.visible(r, x); }) || d; app = r.app || 'glimpse'; }
-    if (t === 'notes' && r.lock && !NS.has('solved:' + id)) where.push(FR() ? 'verrouillée' : 'locked');
+    if (t === 'notes' && r.lock && !NS.has('solved:' + id)) where.push(copy('locked', 'verrouillée'));
     return { key: key, dev: d, app: app, where: where, name: NS.tr(name), recording: t === 'audio', lock: t === 'notes' && r.lock && !NS.has('solved:' + id) ? r.lock : null };
   }
   function leadOfHint(h) { var m = String(h && h.until || '').match(/req:(r_\w+)/); return m && NS.rec('requests', m[1]); }
@@ -823,8 +825,8 @@
   }
   function guideTitle(o) { return o.kind === 'item' ? '' : q(NS.tr(o.rec.title)); }
   function openLeadButton(o) {
-    if (o.kind === 'lead') return '<button class="bigbtn sec" data-a="hintFile" data-v="request" data-id="' + esc(o.rec.id) + '" data-verbatim>' + esc(FR() ? 'Ouvrir la piste ' + guideTitle(o) : 'Open the lead ' + guideTitle(o)) + '</button>';
-    if (o.kind === 'interview') return '<button class="bigbtn sec" data-a="hintFile" data-v="interview" data-id="' + esc(o.rec.id) + '" data-verbatim>' + esc(FR() ? 'Ouvrir l’audition ' + guideTitle(o) : 'Open the interview ' + guideTitle(o)) + '</button>';
+    if (o.kind === 'lead') return '<button class="bigbtn sec" data-a="hintFile" data-v="request" data-id="' + esc(o.rec.id) + '" data-verbatim>' + esc(copy('Open the lead ' + guideTitle(o), 'Ouvrir la piste ' + guideTitle(o), 'Abrir la pista ' + guideTitle(o))) + '</button>';
+    if (o.kind === 'interview') return '<button class="bigbtn sec" data-a="hintFile" data-v="interview" data-id="' + esc(o.rec.id) + '" data-verbatim>' + esc(copy('Open the interview ' + guideTitle(o), 'Ouvrir l’audition ' + guideTitle(o), 'Abrir la entrevista ' + guideTitle(o))) + '</button>';
     return '';
   }
   /* Floating Evidence tab bar on every section root (design pass, 12 Dec). */
@@ -849,44 +851,43 @@
     ui.saveScroll(); st.length = 1; if (v !== 'root') st.push({ v: v }); NS.save(); ui.renderView();
   };
   NS.stuckGuide = function () { var o = objective(); return o && { kind: o.kind, id: o.rec && o.rec.id, checks: guideChecks(o).map(function (c) { return c.phone ? { phone: c.phone } : { key: c.key, label: c.label, place: c.key && placeOf(c.key) }; }) }; };
-  function guideButton() { return objective() ? '<button class="bigbtn sec" data-a="guideWhere" style="margin:14px 0 4px" data-verbatim>' + esc(FR() ? 'Toujours bloqué ? Où regarder' : 'Still stuck? Show me where to look') + '</button>' : ''; }
+  function guideButton() { return objective() ? '<button class="bigbtn sec" data-a="guideWhere" style="margin:14px 0 4px" data-verbatim>' + esc(copy('Still stuck? Show me where to look', 'Toujours bloqué ? Où regarder')) + '</button>' : ''; }
   function showGuide(exact) {
     var o = objective(); if (!o) { showHint(false); return; }
-    var checks = guideChecks(o), fr = FR(), html = '';
+    var checks = guideChecks(o), html = '';
     if (!checks.length) {
-      html = '<p class="hintp" data-verbatim>' + esc(fr ? (o.kind === 'interview' ? 'Tu as déjà ce qu’il faut pour cette audition. Ouvre-la et présente tes preuves quand il nie.' : 'Tu as déjà enregistré tout ce qu’il faut pour ' + guideTitle(o) + '. Ouvre la piste, touche « Joindre des preuves », choisis les éléments en vert et envoie.')
-        : (o.kind === 'interview' ? 'You already have what this interview needs. Open it and present your evidence when he denies something.' : 'You’ve already saved everything ' + guideTitle(o) + ' needs. Open the lead, tap Attach evidence, pick the green items and send.')) + '</p>' + openLeadButton(o);
-      ui.sheet({ title: fr ? 'Où regarder' : 'Where to look', html: html }); return;
+      html = '<p class="hintp" data-verbatim>' + esc(copy(o.kind === 'interview' ? 'You already have what this interview needs. Open it and present your evidence when he denies something.' : 'You’ve already saved everything ' + guideTitle(o) + ' needs. Open the lead, tap Attach evidence, pick the green items and send.', o.kind === 'interview' ? 'Tu as déjà ce qu’il faut pour cette audition. Ouvre-la et présente tes preuves quand il nie.' : 'Tu as déjà enregistré tout ce qu’il faut pour ' + guideTitle(o) + '. Ouvre la piste, touche « Joindre des preuves », choisis les éléments en vert et envoie.', o.kind === 'interview' ? NS.tr('You already have what this interview needs. Open it and present your evidence when he denies something.') : 'Ya tienes todo lo necesario para ' + guideTitle(o) + '. Abre la pista, toca «Adjuntar pruebas», elige las verdes y envíalas.')) + '</p>' + openLeadButton(o);
+      ui.sheet({ title: copy('Where to look', 'Où regarder'), html: html }); return;
     }
-    if (o.kind !== 'item') html += '<p class="hintp" data-verbatim>' + esc(fr ? (o.kind === 'lead' ? 'Pour la piste ' : 'Pour l’audition ') + guideTitle(o) + ' :' : 'For ' + (o.kind === 'lead' ? 'the lead ' : 'the interview ') + guideTitle(o) + ':') + '</p>';
+    if (o.kind !== 'item') html += '<p class="hintp" data-verbatim>' + esc(copy('For ' + (o.kind === 'lead' ? 'the lead ' : 'the interview ') + guideTitle(o) + ':', (o.kind === 'lead' ? 'Pour la piste ' : 'Pour l’audition ') + guideTitle(o) + ' :', (o.kind === 'lead' ? 'Pista ' : 'Entrevista ') + guideTitle(o))) + '</p>';
     checks.forEach(function (c, i) {
       var pl = c.key && placeOf(c.key), line, extra = '', btn = '';
       if (c.phone) {
-        line = exact ? (fr ? 'Ouvre ' + devName(c.phone) + ' : Preuves → Copies des téléphones, puis parcours ses applis.' : 'Open ' + devName(c.phone) + ': Evidence → Forensic images, then look through its apps.')
-          : (fr ? 'As-tu ouvert ' + devName(c.phone) + ' ? (Preuves → Copies des téléphones)' : 'Have you opened ' + devName(c.phone) + '? (Evidence → Forensic images)');
-        btn = exact ? '<button class="bigbtn sec" data-a="hintPhone" data-id="' + esc(c.phone) + '" data-verbatim>' + esc(fr ? 'Ouvrir ce téléphone' : 'Open this phone') + '</button>' : '';
+        line = exact ? (copy('Open ' + devName(c.phone) + ': Evidence → Forensic images, then look through its apps.', 'Ouvre ' + devName(c.phone) + ' : Preuves → Copies des téléphones, puis parcours ses applis.', 'Abre ' + devName(c.phone) + ' desde Pruebas → Copias forenses y revisa sus apps.'))
+          : (copy('Have you opened ' + devName(c.phone) + '? (Evidence → Forensic images)', 'As-tu ouvert ' + devName(c.phone) + ' ? (Preuves → Copies des téléphones)', '¿Ya abriste ' + devName(c.phone) + '? (Pruebas → Copias forenses)'));
+        btn = exact ? '<button class="bigbtn sec" data-a="hintPhone" data-id="' + esc(c.phone) + '" data-verbatim>' + esc(copy('Open this phone', 'Ouvrir ce téléphone')) + '</button>' : '';
       } else if (!pl) {
-        line = fr ? 'Ce qu’il te manque n’est pas encore accessible. Avance sur les autres pistes ou relis les nouveaux messages de Namjoon.' : 'What you need isn’t reachable yet. Work on the other leads or reread Namjoon’s latest messages.';
+        line = copy('What you need isn’t reachable yet. Work on the other leads or reread Namjoon’s latest messages.', 'Ce qu’il te manque n’est pas encore accessible. Avance sur les autres pistes ou relis les nouveaux messages de Namjoon.');
       } else if (!exact) {
         line = pl.recording
-          ? (fr ? 'As-tu écouté jusqu’au bout un enregistrement dans ' + appName(pl.app) + ' sur ' + devName(pl.dev) + ' ?' : 'Have you played a recording all the way through in ' + appName(pl.app) + ' on ' + devName(pl.dev) + '?')
-          : (fr ? 'As-tu regardé dans ' + appName(pl.app) + ' sur ' + devName(pl.dev) + ' ?' : 'Have you checked ' + appName(pl.app) + ' on ' + devName(pl.dev) + '?');
-        if (pl.where.length && pl.where.some(function (w) { return /Archiv|Hidden|Caché|Deleted|Supprimé|Voicemail|Messagerie|Recents|récents|récupérés|recovered|search|cherche/.test(w); }))
-          extra = (fr ? 'Pense à regarder : ' : 'Don’t forget: ') + pl.where.map(function (w) { return /^(search|cherche) /.test(w) ? (fr ? 'une recherche' : 'a search') : w; }).join(' · ');
+          ? (copy('Have you played a recording all the way through in ' + appName(pl.app) + ' on ' + devName(pl.dev) + '?', 'As-tu écouté jusqu’au bout un enregistrement dans ' + appName(pl.app) + ' sur ' + devName(pl.dev) + ' ?', '¿Viste alguna grabación hasta el final en ' + appName(pl.app) + ' en ' + devName(pl.dev) + '?'))
+          : (copy('Have you checked ' + appName(pl.app) + ' on ' + devName(pl.dev) + '?', 'As-tu regardé dans ' + appName(pl.app) + ' sur ' + devName(pl.dev) + ' ?', '¿Ya revisaste ' + appName(pl.app) + ' en ' + devName(pl.dev) + '?'));
+        if (pl.where.length && pl.where.some(function (w) { return /Archiv|Hidden|Caché|Deleted|Supprimé|Voicemail|Messagerie|Recents|récents|récupérés|recovered|Oculto|Eliminadas|Buzón|Recientes|recuperados|busca|search|cherche/.test(w); }))
+          extra = (copy('Don’t forget: ', 'Pense à regarder : ', 'No olvides revisar ')) + pl.where.map(function (w) { return /^(search|cherche|busca) /.test(w) ? (copy('a search', 'une recherche')) : w; }).join(' · ');
       } else {
-        line = (fr ? 'Ouvre ' : 'Open ') + q(pl.name) + (fr ? ' dans ' : ' in ') + appName(pl.app) + (pl.where.length ? ' → ' + pl.where.join(' → ') : '') + (fr ? ' sur ' : ' on ') + devName(pl.dev) + '.';
-        extra = pl.recording ? (fr ? 'Lance-le jusqu’au bout, ou ouvre la transcription et lis chaque ligne.' : 'Play it to the end, or open the transcript and read every line.')
-          : pl.lock ? (fr ? 'La note est verrouillée. Indice : ' : 'The note is locked. Clue: ') + q(NS.tr(pl.lock.hint || '')) + ((pl.lock.help || []).length ? ' · ' + NS.tr(pl.lock.help[pl.lock.help.length - 1]) : '')
-          : c.read ? (fr ? 'Ouvre-le et lis-le jusqu’au bout.' : 'Open it and read it all the way through.')
-          : (fr ? 'Appuie longuement dessus (clic droit sur ordinateur), puis « Ajouter aux preuves ».' : 'Press and hold it (right-click on a computer), then Save to Evidence.');
-        btn = '<button class="bigbtn sec" data-a="hintItem" data-k="' + esc(pl.key) + '" data-verbatim>' + esc(fr ? 'L’ouvrir' : 'Open it') + '</button>';
+        line = (copy('Open ', 'Ouvre ', 'Abre ')) + q(pl.name) + (copy(' in ', ' dans ', ' en ')) + appName(pl.app) + (pl.where.length ? ' → ' + pl.where.join(' → ') : '') + (copy(' on ', ' sur ', ' en ')) + devName(pl.dev) + '.';
+        extra = pl.recording ? (copy('Play it to the end, or open the transcript and read every line.', 'Lance-le jusqu’au bout, ou ouvre la transcription et lis chaque ligne.'))
+          : pl.lock ? (copy('The note is locked. Clue: ', 'La note est verrouillée. Indice : ', 'La nota está bloqueada. Esta es la pista ')) + q(NS.tr(pl.lock.hint || '')) + ((pl.lock.help || []).length ? ' · ' + NS.tr(pl.lock.help[pl.lock.help.length - 1]) : '')
+          : c.read ? (copy('Open it and read it all the way through.', 'Ouvre-le et lis-le jusqu’au bout.'))
+          : (copy('Press and hold it (right-click on a computer), then Save to Evidence.', 'Appuie longuement dessus (clic droit sur ordinateur), puis « Ajouter aux preuves ».'));
+        btn = '<button class="bigbtn sec" data-a="hintItem" data-k="' + esc(pl.key) + '" data-verbatim>' + esc(copy('Open it', 'L’ouvrir')) + '</button>';
       }
       html += '<div class="hintstep"><span>' + (i + 1) + '</span><p data-verbatim>' + (c.label ? '<b>' + esc(NS.tr(c.label)) + '</b><br>' : '') + esc(line) + (extra ? '<br><small>' + esc(extra) + '</small>' : '') + '</p></div>' + btn;
     });
-    if (exact && o.kind !== 'item') html += '<p class="hintp" data-verbatim>' + esc(fr ? (o.kind === 'lead' ? 'Ensuite, ouvre la piste, touche « Joindre des preuves » et choisis ces éléments.' : 'Ensuite, ouvre l’audition et présente ces éléments quand il nie.') : (o.kind === 'lead' ? 'Then open the lead, tap Attach evidence and pick these items.' : 'Then open the interview and present these items when he denies something.')) + '</p>' + openLeadButton(o);
-    if (!exact) html += '<button class="bigbtn sec" data-a="guideExact" style="margin:14px 0 4px" data-verbatim>' + esc(fr ? 'Voir la solution' : 'Show the solution') + '</button>';
+    if (exact && o.kind !== 'item') html += '<p class="hintp" data-verbatim>' + esc(copy(o.kind === 'lead' ? 'Then open the lead, tap Attach evidence and pick these items.' : 'Then open the interview and present these items when he denies something.', o.kind === 'lead' ? 'Ensuite, ouvre la piste, touche « Joindre des preuves » et choisis ces éléments.' : 'Ensuite, ouvre l’audition et présente ces éléments quand il nie.', NS.tr(o.kind === 'lead' ? 'Then open the lead, tap Attach evidence and pick these items.' : 'Then open the interview and present these items when he denies something.'))) + '</p>' + openLeadButton(o);
+    if (!exact) html += '<button class="bigbtn sec" data-a="guideExact" style="margin:14px 0 4px" data-verbatim>' + esc(copy('Show the solution', 'Voir la solution')) + '</button>';
     NS.flag('guide:' + (exact ? 'exact' : 'where'));
-    ui.sheet({ title: exact ? 'Solution' : (fr ? 'Où regarder' : 'Where to look'), html: html });
+    ui.sheet({ title: exact ? 'Solution' : (copy('Where to look', 'Où regarder')), html: html });
   }
   NS.showGuide = showGuide;
   ui.actions.guideWhere = function () { ui.closeLayer(); setTimeout(function () { showGuide(false); }, 280); };
@@ -927,14 +928,13 @@
       Object.keys(NS.S.flags).filter(function (f) { return f.indexOf('phase:') === 0; }).length, t ? t.sig : 'none'].join('|');
   }
   function offerHelp(t) {
-    var fr = FR(), st = NS.S.stall;
-    ui.dialog({ title: fr ? 'Un coup de main ?' : 'Need a hand?',
-      text: fr ? 'L’enquête n’avance plus depuis un moment. Tu veux un indice, ou directement la solution ? (Tu peux désactiver ces propositions dans Réglages → Enquête.)'
-               : 'The case hasn’t moved for a while. Want a clue, or the solution? (You can turn these offers off in Settings → Investigation.)',
+    var st = NS.S.stall;
+    ui.dialog({ title: copy('Need a hand?', 'Un coup de main ?'),
+      text: copy('The case hasn’t moved for a while. Want a clue, or the solution? (You can turn these offers off in Settings → Investigation.)', 'L’enquête n’avance plus depuis un moment. Tu veux un indice, ou directement la solution ? (Tu peux désactiver ces propositions dans Réglages → Enquête.)'),
       buttons: [
-        { label: fr ? 'Où regarder ?' : 'Where should I look?', pri: true, fn: function () { setTimeout(function () { if (t.guide) showGuide(false); else showHint(false); }, 280); } },
-        { label: fr ? 'Voir la solution' : 'Show the solution', fn: function () { if (t.hint) NS.S.hintStep[t.hint.id] = (t.hint.steps || []).length; NS.flag('guide:answer'); setTimeout(function () { if (t.guide) showGuide(true); else showHint(false); }, 280); } },
-        { label: fr ? 'Pas maintenant' : 'Not now', fn: function () { st.snoozes = (st.snoozes || 0) + 1; NS.save(); } }
+        { label: copy('Where should I look?', 'Où regarder ?'), pri: true, fn: function () { setTimeout(function () { if (t.guide) showGuide(false); else showHint(false); }, 280); } },
+        { label: copy('Show the solution', 'Voir la solution'), fn: function () { if (t.hint) NS.S.hintStep[t.hint.id] = (t.hint.steps || []).length; NS.flag('guide:answer'); setTimeout(function () { if (t.guide) showGuide(true); else showHint(false); }, 280); } },
+        { label: copy('Not now', 'Pas maintenant'), fn: function () { st.snoozes = (st.snoozes || 0) + 1; NS.save(); } }
       ] });
   }
   function stallTick() {

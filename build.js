@@ -59,9 +59,15 @@ for (const {src,gen} of Object.values(story.photos)) {
   if (gen.s === 'fundraiser' && gen.circle) plates[src] = {circle:true};
 }
 const inlineJSON = object => JSON.stringify(object).replace(/</g,'\\u003c');
+// All distribution paths embed the same catalog, including portable Reader exports.
+const pack = {
+  entries: require('./localization/catalog.cjs').compile(story).entries,
+  ui: require('./localization/ui.json'), aliases: require('./localization/aliases.json')
+};
 const template = read('src/index.template.html');
 const render = storyRows => template.replace(/@@FILE:([a-z0-9.-]+)@@/g, (token, file) => {
   let source = read('src/'+file);
+  if (file==='localization.js') source = pack ? 'window.NS_LANGUAGE_PACK='+inlineJSON(pack)+';\n'+source : '';
   if (file==='story-payload.js') source = source.replace('@@STORY_ROWS@@', () => inlineJSON(storyRows));
   if (file==='photo-detail.js') source = source
     .replace('@@DETAIL_LICENSE@@', () => read('scripts/photo-detail/LICENSE.txt'))

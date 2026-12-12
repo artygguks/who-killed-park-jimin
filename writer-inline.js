@@ -233,6 +233,75 @@ function postPhotosEditor(post,status,setBusy,selectedIndex){
     }
   };
 }
+// Use the same undo stack, draft store and publish/export path as ordinary Writer changes.
+function openTranslations(){
+  if(!NS.catalog||document.getElementById('wi-dialog'))return;
+  const panel=document.createElement('div');
+  panel.id='wi-dialog';
+  panel.setAttribute('data-verbatim','');
+  panel.innerHTML=`<section role="dialog" aria-modal="true" aria-label="Translations">
+    <header><b>Translations</b><button type="button" data-close aria-label="Close">×</button></header>
+    <div class="wi-fields"><label>Find a field<input type="search" data-find placeholder="Text, phone or record ID"></label>
+    <label>Show<select data-filter><option value="">All fields</option><option value="stale">Needs review</option></select></label>
+    <label>Record<select data-key></select></label>
+    <div class="wi-info" data-path></div>
+    <label>English<textarea lang="en" rows="3"></textarea></label>
+    <label>Français<textarea lang="fr" rows="3"></textarea></label>
+    <label>Español<textarea lang="es" rows="3"></textarea></label>
+    </div><div class="wi-status" aria-live="polite"></div>
+    <footer><button data-close>Cancel</button><button data-save>Save changes</button></footer></section>`;
+  const q=s=>panel.querySelector(s), fields=[...panel.querySelectorAll('textarea')];
+  const menu=q('[data-key]'),status=q('.wi-status'),search=q('[data-find]'),filter=q('[data-filter]');
+  let entry,changed=new Set();
+  function show(){
+    changed.clear();entry=NS.catalog.entries().get(menu.value);
+    q('[data-path]').textContent=entry?.key||'No matching fields';
+    for(const field of fields){field.value=entry?.[field.lang]??'';field.disabled=!entry;}
+    q('[data-save]').disabled=!entry;
+    status.textContent=entry?.stale.length?'New or changed text. Review '+entry.stale.join(', ')+' before publishing.':'';
+  }
+  function list(){
+    const term=NS.norm(search.value), options=[];
+    let count=0;
+    for(const r of NS.catalog.entries().values()){
+      if(filter.value&&!r.stale.length)continue;
+      if(term&&!NS.norm([r.key,r.en,r.fr,r.es].join(' ')).includes(term))continue;
+      if(++count<=150)options.push(new Option((r.stale.length?'⚠ ':'')+r.key+' · '+r.en.slice(0,55),r.key));
+    }
+    menu.replaceChildren(...options);show();
+    if(count>150)status.textContent+=' Showing 150 of '+count+'. Narrow your search to see more.';
+  }
+  search.oninput=filter.onchange=list;menu.onchange=show;
+  for(const field of fields)field.oninput=()=>{
+    changed.add(field.lang);search.disabled=filter.disabled=menu.disabled=true;
+    if(changed.has('en'))status.textContent='Other languages keep their wording and are marked for review unless you edit them here.';
+  };
+  panel.querySelectorAll('[data-close]').forEach(b=>b.onclick=()=>panel.remove());
+  q('[data-save]').onclick=()=>{
+    if(!entry||!changed.size)return;
+    const {key}=entry, current=NS.catalog.entries().get(key);
+    if(!current||JSON.stringify(current)!==JSON.stringify(entry)){status.textContent='This record changed. Reopen it before editing.';return;}
+    const values=Object.fromEntries(fields.map(f=>[f.lang,f.value]));
+    if([...changed].some(lang=>!values[lang].trim())){status.textContent='A translation cannot be blank.';return;}
+    const {table,id,record}=NS.catalog.locate(key);
+    const meta=clone(NS.M),records={'meta/main':meta};
+    const original=table==='meta'?meta:clone(record);
+    if(changed.has('en')){
+      const target=NS.catalog.locate(key,{[table]:{[id]:original}});
+      target.row[target.field]=values.en;
+      records[table+'/'+id]=original;
+    }
+    meta.localizedEdits??={};
+    const edits=meta.localizedEdits[key]??={};
+    for(const code of ['fr','es']){
+      if(changed.has(code))edits[code]={source:values.en,value:values[code]};
+      else if(changed.has('en')&&!edits[code]&&entry[code])edits[code]={source:entry.en,value:entry[code]};
+    }
+    commit(records);panel.remove();notify('Draft updated');
+  };
+  document.body.append(panel);list();search.focus();
+}
+
 function open(t){
 if(document.getElementById('wi-dialog'))return;
 if(!t)return notify('Open the item you want to edit first');
@@ -297,7 +366,20 @@ if(musicPlaylist||musicProfile){
     fieldsBox.append(recordListEditor(field,obj[field]||[],catalog,labelFor,rows=>{changes[field]=rows;}));
   }
 }
-let french=[];for(const f of fields.filter(f=>['q','resumeLabel','pauseNote','revisit','x','label','body','title','sub','bio','name','subj','notes','note','ask','brief','desc','description','about'].includes(f)&&(typeof obj[f]==='string'||f==='about'&&t.forumUser)&&(obj[f]||musicPlaylist||t.forumUser||base.story&&f==='x')&&!musicTrack&&!musicEntry&&!(forumCommunity&&f==='name')&&!(t.forumUser&&f==='name'))){let label=document.createElement('label');label.textContent='French — '+(names[f]||f);let input=document.createElement('textarea');input.rows=3;input.value=inlineFr?(obj.fr?.[f]??obj[f]??''):(NS.M.frenchEdits?.[obj[f]]??window.NS_LOCALES?.fr?.[obj[f]]??obj[f]);label.append(input);fieldsBox.append(label);input.oninput=()=>{const hit=french.find(x=>x.f===f);if(hit)hit.value=input.value;else french.push({f,value:input.value});};}
+const localChanges={};
+if(NS.catalog){
+  for(const f of fields){
+    const k=NS.catalog.key(obj,f),entry=NS.catalog.entries().get(k);
+    if(!entry)continue;
+    for(const lang of ['fr','es']){
+      const label=document.createElement('label'),input=document.createElement('textarea');
+      label.textContent=NS.catalog.labels[lang]+' — '+(names[f]||f)+(entry.stale.includes(lang)?' · review English change':'');
+      input.lang=lang;input.rows=3;input.value=entry[lang];label.append(input);fieldsBox.append(label);
+      input.oninput=()=>{(localChanges[f]??={})[lang]=input.value;};
+    }
+  }
+}
+let french=[];for(const f of fields.filter(f=>!NS.catalog?.key(obj,f)).filter(f=>['q','resumeLabel','pauseNote','revisit','x','label','body','title','sub','bio','name','subj','notes','note','ask','brief','desc','description','about'].includes(f)&&(typeof obj[f]==='string'||f==='about'&&t.forumUser)&&(obj[f]||musicPlaylist||t.forumUser||base.story&&f==='x')&&!musicTrack&&!musicEntry&&!(forumCommunity&&f==='name')&&!(t.forumUser&&f==='name'))){let label=document.createElement('label');label.textContent='French — '+(names[f]||f);let input=document.createElement('textarea');input.rows=3;input.value=inlineFr?(obj.fr?.[f]??obj[f]??''):(NS.M.frenchEdits?.[obj[f]]??window.NS_LOCALES?.fr?.[obj[f]]??obj[f]);label.append(input);fieldsBox.append(label);input.oninput=()=>{const hit=french.find(x=>x.f===f);if(hit)hit.value=input.value;else french.push({f,value:input.value});};}
 if(!fields.length&&!imageFields.length)fieldsBox.textContent='Open the full record to edit this item.';
 let uploaded={};for(const f of imageFields){const label=document.createElement('label');label.textContent=names[f]||'Replace '+f;const inp=document.createElement('input');inp.type='file';inp.accept='image/*';label.append(inp);images.append(label);inp.onchange=async()=>{if(!inp.files[0])return;pending=true;modal.querySelector('[data-save]').disabled=true;status.textContent='Reading picture…';try{uploaded[f]=await NS.author.imageFile(inp.files[0]);status.textContent='Picture ready to save';}catch(e){status.textContent='Could not read the image. Try JPEG or PNG.';}finally{pending=false;modal.querySelector('[data-save]').disabled=false;}};}
 const close=()=>modal.remove();modal.querySelectorAll('[data-close]').forEach(b=>b.onclick=close);if(t.seed&&base.story)modal.querySelector('[data-more]').hidden=true;modal.querySelector('[data-more]').onclick=()=>{close();ST.editKey(t.table+':'+t.id);document.body.classList.remove('st-phone');};
@@ -327,7 +409,22 @@ Object.assign(dest,changes);const records={};if(inlineFr&&french.length){dest.fr
 if(photoEditor&&!photoEditor.apply(fresh,records))return;
 if(t.seed&&fresh.story&&!(fresh.imgs||[]).length&&!fresh.x?.trim()){status.textContent='Add at least one photo or caption before saving.';return;}
 if(Object.keys(changes).length||Object.keys(uploaded).length||photoEditor?.dirty||t.seed&&fresh.story)records[t.table+'/'+t.id]=fresh;
-if(!inlineFr&&!musicTrack&&!musicEntry&&(french.length||Object.keys(changes).some(f=>typeof obj[f]==='string'&&(NS.M.frenchEdits?.[obj[f]]!==undefined||window.NS_LOCALES?.fr?.[obj[f]]!==undefined)))){const meta=clone(NS.M);meta.frenchEdits={...meta.frenchEdits};for(const f of Object.keys(changes)){const original=obj[f];if(typeof original==='string'&&typeof changes[f]==='string'&&changes[f]!==original){const translation=meta.frenchEdits[original]??window.NS_LOCALES?.fr?.[original];if(translation!==undefined)meta.frenchEdits[changes[f]]=translation;}}for(const item of french)meta.frenchEdits[changes[item.f]??obj[item.f]]=item.value;records['meta/'+meta.id]=meta;}
+if(!inlineFr&&!musicTrack&&!musicEntry&&(french.length||Object.keys(changes).some(f=>!NS.catalog?.key(obj,f)&&typeof obj[f]==='string'&&(NS.M.frenchEdits?.[obj[f]]!==undefined||window.NS_LOCALES?.fr?.[obj[f]]!==undefined)))){const meta=clone(NS.M);meta.frenchEdits={...meta.frenchEdits};for(const f of Object.keys(changes)){if(NS.catalog?.key(obj,f))continue;const original=obj[f];if(typeof original==='string'&&typeof changes[f]==='string'&&changes[f]!==original){const translation=meta.frenchEdits[original]??window.NS_LOCALES?.fr?.[original];if(translation!==undefined)meta.frenchEdits[changes[f]]=translation;}}for(const item of french)meta.frenchEdits[changes[item.f]??obj[item.f]]=item.value;records['meta/'+meta.id]=meta;}
+if(NS.catalog){
+  for(const f of new Set([...Object.keys(changes),...Object.keys(localChanges)])){
+    const k=NS.catalog.key(obj,f),entry=NS.catalog.entries().get(k);
+    if(!entry)continue;
+    const meta=records['meta/main']??=clone(NS.M);
+    const edits=(meta.localizedEdits??={})[k]??={};
+    for(const code of ['fr','es']){
+      const text=localChanges[f]?.[code];
+      if(text!==undefined){
+        if(!text.trim()){status.textContent='A translation cannot be blank.';return;}
+        edits[code]={source:dest[f],value:text};
+      }else if(changes[f]!==undefined&&!edits[code]&&entry[code])edits[code]={source:entry.en,value:entry[code]};
+    }
+  }
+}
 if(t.type==='line' && changes.x && NS.S.iv?.[t.id]){
   for(const entry of NS.S.iv[t.id].log)if(entry.w===obj.w && entry.x===obj.x){entry.x=changes.x;if(changes.w)entry.w=changes.w;}
 }
@@ -403,6 +500,11 @@ const init=ST.init;ST.init=function(){
   init.apply(this,arguments);if(bar||!NS.canEdit)return;
   bar=document.createElement('div');bar.id='wi-bar';bar.classList.add('wi-collapsed');
   bar.innerHTML='<button data-wi-grip aria-expanded="false" aria-label="Writer tools, tap to open or drag to move">✎ Writer ▾</button><select data-phone aria-label="Choose phone"></select><button data-studio>Studio</button><button data-mode>Edit on phone</button><button data-undo>Undo</button><button data-redo>Redo</button><button data-screen>Edit screen</button><button data-add-story hidden>Add story</button>';
+  if(NS.catalog){
+    const button=document.createElement('button');
+    button.dataset.translations='';button.textContent='Translations';button.onclick=openTranslations;
+    bar.querySelector('[data-screen]').after(button);
+  }
   document.body.append(bar);
   mobileToolbar();
   const phones=bar.querySelector('[data-phone]');

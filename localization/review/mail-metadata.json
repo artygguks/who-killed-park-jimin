@@ -1,0 +1,542 @@
+{
+  "ml_j_suspend": {
+    "fromName": {
+      "source": "Hanseong Academy",
+      "fr": "Académie Hanseong",
+      "es": "Academia Hanseong"
+    },
+    "toName": {
+      "source": "Park Jimin",
+      "fr": "Park Jimin",
+      "es": "Park Jimin"
+    }
+  },
+  "ml_j_cam": {
+    "fromName": {
+      "source": "Hanseong Facilities",
+      "fr": "Service technique de Hanseong",
+      "es": "Mantenimiento de Hanseong"
+    },
+    "toName": {
+      "source": "Park Jimin",
+      "fr": "Park Jimin",
+      "es": "Park Jimin"
+    }
+  },
+  "ml_j_snu": {
+    "fromName": {
+      "source": "University Admissions Office",
+      "fr": "Service des admissions universitaires",
+      "es": "Servicio de admisiones universitarias"
+    },
+    "toName": {
+      "source": "Park Jimin",
+      "fr": "Park Jimin",
+      "es": "Park Jimin"
+    }
+  },
+  "ml_j_herald": {
+    "fromName": {
+      "source": "Office of the Mayor · Communications",
+      "fr": "Cabinet du maire · Communication",
+      "es": "Gabinete del alcalde · Comunicación"
+    },
+    "toName": {
+      "source": "Park Jimin",
+      "fr": "Park Jimin",
+      "es": "Park Jimin"
+    }
+  },
+  "ml_j_council": {
+    "fromName": {
+      "source": "Han Seoyoung",
+      "fr": "Han Seoyoung",
+      "es": "Han Seoyoung"
+    },
+    "toName": {
+      "source": "Park Jimin",
+      "fr": "Park Jimin",
+      "es": "Park Jimin"
+    }
+  },
+  "ml_j_wellness": {
+    "fromName": {
+      "source": "Principal Kang Minho",
+      "fr": "Proviseur Kang Minho",
+      "es": "Director Kang Minho"
+    },
+    "toName": {
+      "source": "Park Jimin",
+      "fr": "Park Jimin",
+      "es": "Park Jimin"
+    }
+  },
+  "ml_j_lego": {
+    "fromName": {
+      "source": "Brick Store",
+      "fr": "Brick Store",
+      "es": "Brick Store"
+    },
+    "toName": {
+      "source": "Park Jimin",
+      "fr": "Park Jimin",
+      "es": "Park Jimin"
+    }
+  },
+  "ml_s_schol": {
+    "fromName": {
+      "source": "Hanseong Scholarship Office",
+      "fr": "Service des bourses de Hanseong",
+      "es": "Servicio de becas de Hanseong"
+    },
+    "toName": {
+      "source": "Choi Sehyun",
+      "fr": "Choi Sehyun",
+      "es": "Choi Sehyun"
+    }
+  },
+  "ml_s_counsel1": {
+    "fromName": {
+      "source": "Choi Sehyun",
+      "fr": "Choi Sehyun",
+      "es": "Choi Sehyun"
+    },
+    "toName": {
+      "source": "Counselling Office",
+      "fr": "Service d'accompagnement psychologique",
+      "es": "Servicio de orientación"
+    }
+  },
+  "ml_s_counsel_auto": {
+    "fromName": {
+      "source": "Counselling Office",
+      "fr": "Service d'accompagnement psychologique",
+      "es": "Servicio de orientación"
+    },
+    "toName": {
+      "source": "Choi Sehyun",
+      "fr": "Choi Sehyun",
+      "es": "Choi Sehyun"
+    }
+  },
+  "ml_s_counsel2": {
+    "fromName": {
+      "source": "Choi Sehyun",
+      "fr": "Choi Sehyun",
+      "es": "Choi Sehyun"
+    },
+    "toName": {
+      "source": "Counselling Office",
+      "fr": "Service d'accompagnement psychologique",
+      "es": "Servicio de orientación"
+    }
+  },
+  "ml_s_transfer": {
+    "fromName": {
+      "source": "Choi Sehyun",
+      "fr": "Choi Sehyun",
+      "es": "Choi Sehyun"
+    },
+    "toName": {
+      "source": "Office of the Principal",
+      "fr": "Bureau du proviseur",
+      "es": "Dirección"
+    }
+  },
+  "ml_s_denial": {
+    "fromName": {
+      "source": "Office of the Principal",
+      "fr": "Bureau du proviseur",
+      "es": "Dirección"
+    },
+    "toName": {
+      "source": "Choi Sehyun",
+      "fr": "Choi Sehyun",
+      "es": "Choi Sehyun"
+    }
+  },
+  "ml_s_kaist": {
+    "fromName": {
+      "source": "KAIST Summer Camp",
+      "fr": "Stage d'été KAIST",
+      "es": "Campamento de verano KAIST"
+    },
+    "toName": {
+      "source": "Choi Sehyun",
+      "fr": "Choi Sehyun",
+      "es": "Choi Sehyun"
+    }
+  },
+  "ml_s_olymp": {
+    "fromName": {
+      "source": "Seoul Mathematics Olympiad",
+      "fr": "Olympiades de mathématiques de Séoul",
+      "es": "Olimpiada de Matemáticas de Seúl"
+    },
+    "toName": {
+      "source": "Choi Sehyun",
+      "fr": "Choi Sehyun",
+      "es": "Choi Sehyun"
+    }
+  },
+  "ml_sjw_chief": {
+    "fromName": {
+      "source": "Chief Supt. Oh Taesik",
+      "fr": "Commissaire Oh Taesik",
+      "es": "Comisario jefe Oh Taesik"
+    },
+    "toName": {
+      "source": "Kim Seokjin",
+      "fr": "Kim Seokjin",
+      "es": "Kim Seokjin"
+    }
+  },
+  "ml_sjw_lab": {
+    "fromName": {
+      "source": "Evidence Lab",
+      "fr": "Laboratoire de police scientifique",
+      "es": "Laboratorio de criminalística"
+    },
+    "toName": {
+      "source": "Kim Seokjin",
+      "fr": "Kim Seokjin",
+      "es": "Kim Seokjin"
+    }
+  },
+  "ml_sjw_kang": {
+    "fromName": {
+      "source": "Office of the Principal",
+      "fr": "Bureau du proviseur",
+      "es": "Dirección"
+    },
+    "toName": {
+      "source": "Kim Seokjin",
+      "fr": "Kim Seokjin",
+      "es": "Kim Seokjin"
+    }
+  },
+  "ml_sjw_hr": {
+    "fromName": {
+      "source": "Personnel Office",
+      "fr": "Service du personnel",
+      "es": "Servicio de personal"
+    },
+    "toName": {
+      "source": "Kim Seokjin",
+      "fr": "Kim Seokjin",
+      "es": "Kim Seokjin"
+    }
+  },
+  "ml_sjw_nj": {
+    "fromName": {
+      "source": "Kim Namjoon",
+      "fr": "Kim Namjoon",
+      "es": "Kim Namjoon"
+    },
+    "toName": {
+      "source": "Kim Seokjin",
+      "fr": "Kim Seokjin",
+      "es": "Kim Seokjin"
+    }
+  },
+  "ml_sjw_press": {
+    "fromName": {
+      "source": "Press Office",
+      "fr": "Service de presse",
+      "es": "Gabinete de prensa"
+    },
+    "toName": {
+      "source": "Kim Seokjin",
+      "fr": "Kim Seokjin",
+      "es": "Kim Seokjin"
+    }
+  },
+  "ml_sj_contractor": {
+    "fromName": {
+      "source": "Daeil Security (contractor)",
+      "fr": "Daeil Security (prestataire)",
+      "es": "Daeil Security (contratista)"
+    },
+    "toName": {
+      "source": "Kim Seokjin",
+      "fr": "Kim Seokjin",
+      "es": "Kim Seokjin"
+    }
+  },
+  "ml_sj_chief1": {
+    "fromName": {
+      "source": "Kim Seokjin",
+      "fr": "Kim Seokjin",
+      "es": "Kim Seokjin"
+    },
+    "toName": {
+      "source": "Chief Supt. Oh Taesik",
+      "fr": "Commissaire Oh Taesik",
+      "es": "Comisario jefe Oh Taesik"
+    }
+  },
+  "ml_sj_chief2": {
+    "fromName": {
+      "source": "Chief Supt. Oh Taesik",
+      "fr": "Commissaire Oh Taesik",
+      "es": "Comisario jefe Oh Taesik"
+    },
+    "toName": {
+      "source": "Kim Seokjin",
+      "fr": "Kim Seokjin",
+      "es": "Kim Seokjin"
+    }
+  },
+  "ml_sjw_reports": {
+    "fromName": {
+      "source": "Kim Namjoon",
+      "fr": "Kim Namjoon",
+      "es": "Kim Namjoon"
+    },
+    "toName": {
+      "source": "Kim Seokjin",
+      "fr": "Kim Seokjin",
+      "es": "Kim Seokjin"
+    }
+  },
+  "ml_sjw_closed": {
+    "fromName": {
+      "source": "Chief Supt. Oh Taesik",
+      "fr": "Commissaire Oh Taesik",
+      "es": "Comisario jefe Oh Taesik"
+    },
+    "toName": {
+      "source": "Kim Seokjin",
+      "fr": "Kim Seokjin",
+      "es": "Kim Seokjin"
+    }
+  },
+  "ml_nj_leave": {
+    "fromName": {
+      "source": "Personnel · Major Crimes",
+      "fr": "Personnel · Brigade criminelle",
+      "es": "Personal · Delitos graves"
+    },
+    "toName": {
+      "source": "Kim Namjoon",
+      "fr": "Kim Namjoon",
+      "es": "Kim Namjoon"
+    }
+  },
+  "ml_nj_chief1": {
+    "fromName": {
+      "source": "Chief Supt. Oh Taesik",
+      "fr": "Commissaire Oh Taesik",
+      "es": "Comisario jefe Oh Taesik"
+    },
+    "toName": {
+      "source": "Kim Namjoon",
+      "fr": "Kim Namjoon",
+      "es": "Kim Namjoon"
+    }
+  },
+  "ml_nj_records": {
+    "fromName": {
+      "source": "Case Records System",
+      "fr": "Système de gestion des dossiers",
+      "es": "Sistema de gestión de expedientes"
+    },
+    "toName": {
+      "source": "Kim Namjoon",
+      "fr": "Kim Namjoon",
+      "es": "Kim Namjoon"
+    }
+  },
+  "ml_nj_chief2": {
+    "fromName": {
+      "source": "Chief Supt. Oh Taesik",
+      "fr": "Commissaire Oh Taesik",
+      "es": "Comisario jefe Oh Taesik"
+    },
+    "toName": {
+      "source": "Kim Namjoon",
+      "fr": "Kim Namjoon",
+      "es": "Kim Namjoon"
+    }
+  },
+  "ml_daily_j_library": {
+    "fromName": {
+      "source": "Hanseong Library",
+      "fr": "Bibliothèque de Hanseong",
+      "es": "Biblioteca de Hanseong"
+    },
+    "toName": {
+      "source": "Park Jimin",
+      "fr": "Park Jimin",
+      "es": "Park Jimin"
+    }
+  },
+  "ml_daily_j_portal": {
+    "fromName": {
+      "source": "Hanseong IT",
+      "fr": "Informatique Hanseong",
+      "es": "Informática de Hanseong"
+    },
+    "toName": {
+      "source": "Park Jimin",
+      "fr": "Park Jimin",
+      "es": "Park Jimin"
+    }
+  },
+  "ml_daily_j_tailor": {
+    "fromName": {
+      "source": "Atelier Receipt",
+      "fr": "Atelier · Reçu",
+      "es": "Atelier · Recibo"
+    },
+    "toName": {
+      "source": "Park Jimin",
+      "fr": "Park Jimin",
+      "es": "Park Jimin"
+    }
+  },
+  "ml_daily_j_lunch": {
+    "fromName": {
+      "source": "Hanseong Dining",
+      "fr": "Restauration Hanseong",
+      "es": "Comedor de Hanseong"
+    },
+    "toName": {
+      "source": "Park Jimin",
+      "fr": "Park Jimin",
+      "es": "Park Jimin"
+    }
+  },
+  "ml_daily_s_library": {
+    "fromName": {
+      "source": "Hanseong Library",
+      "fr": "Bibliothèque de Hanseong",
+      "es": "Biblioteca de Hanseong"
+    },
+    "toName": {
+      "source": "Choi Sehyun",
+      "fr": "Choi Sehyun",
+      "es": "Choi Sehyun"
+    }
+  },
+  "ml_daily_s_worksheet": {
+    "fromName": {
+      "source": "Mathematics Department",
+      "fr": "Département de mathématiques",
+      "es": "Departamento de Matemáticas"
+    },
+    "toName": {
+      "source": "Choi Sehyun",
+      "fr": "Choi Sehyun",
+      "es": "Choi Sehyun"
+    }
+  },
+  "ml_daily_s_portal": {
+    "fromName": {
+      "source": "Hanseong IT",
+      "fr": "Informatique Hanseong",
+      "es": "Informática de Hanseong"
+    },
+    "toName": {
+      "source": "Choi Sehyun",
+      "fr": "Choi Sehyun",
+      "es": "Choi Sehyun"
+    }
+  },
+  "ml_daily_sjw_training": {
+    "fromName": {
+      "source": "Training Office",
+      "fr": "Service formation",
+      "es": "Servicio de formación"
+    },
+    "toName": {
+      "source": "Kim Seokjin",
+      "fr": "Kim Seokjin",
+      "es": "Kim Seokjin"
+    }
+  },
+  "ml_daily_sjw_printer": {
+    "fromName": {
+      "source": "IT Helpdesk",
+      "fr": "Assistance informatique",
+      "es": "Soporte informático"
+    },
+    "toName": {
+      "source": "Kim Seokjin",
+      "fr": "Kim Seokjin",
+      "es": "Kim Seokjin"
+    }
+  },
+  "ml_daily_sjw_canteen": {
+    "fromName": {
+      "source": "Administration",
+      "fr": "Administration",
+      "es": "Administración"
+    },
+    "toName": {
+      "source": "Kim Seokjin",
+      "fr": "Kim Seokjin",
+      "es": "Kim Seokjin"
+    }
+  },
+  "ml_daily_sj_building": {
+    "fromName": {
+      "source": "Building Management",
+      "fr": "Gestion de l'immeuble",
+      "es": "Administración del edificio"
+    },
+    "toName": {
+      "source": "Kim Seokjin",
+      "fr": "Kim Seokjin",
+      "es": "Kim Seokjin"
+    }
+  },
+  "ml_daily_sj_bill": {
+    "fromName": {
+      "source": "Home Services",
+      "fr": "Services à domicile",
+      "es": "Servicios del hogar"
+    },
+    "toName": {
+      "source": "Kim Seokjin",
+      "fr": "Kim Seokjin",
+      "es": "Kim Seokjin"
+    }
+  },
+  "ml_daily_nj_training": {
+    "fromName": {
+      "source": "Training Office",
+      "fr": "Service formation",
+      "es": "Servicio de formación"
+    },
+    "toName": {
+      "source": "Kim Namjoon",
+      "fr": "Kim Namjoon",
+      "es": "Kim Namjoon"
+    }
+  },
+  "ml_daily_nj_newsletter": {
+    "fromName": {
+      "source": "Seoul Books",
+      "fr": "Seoul Books",
+      "es": "Seoul Books"
+    },
+    "toName": {
+      "source": "Kim Namjoon",
+      "fr": "Kim Namjoon",
+      "es": "Kim Namjoon"
+    }
+  },
+  "ml_daily_nj_admin": {
+    "fromName": {
+      "source": "Personnel Office",
+      "fr": "Service du personnel",
+      "es": "Servicio de personal"
+    },
+    "toName": {
+      "source": "Kim Namjoon",
+      "fr": "Kim Namjoon",
+      "es": "Kim Namjoon"
+    }
+  }
+}

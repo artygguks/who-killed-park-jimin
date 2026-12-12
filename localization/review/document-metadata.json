@@ -1,0 +1,546 @@
+{
+  "d_inc_report": {
+    "org": {
+      "source": "Metropolitan Police · Major Crimes",
+      "fr": "Police métropolitaine · Brigade criminelle",
+      "es": "Policía Metropolitana · Delitos graves"
+    },
+    "folder": {
+      "source": "2026-HS-0211",
+      "fr": "2026-HS-0211",
+      "es": "2026-HS-0211"
+    },
+    "kind": {
+      "source": "Report",
+      "fr": "Rapport",
+      "es": "Informe"
+    }
+  },
+  "d_autopsy": {
+    "org": {
+      "source": "Metropolitan Police · Major Crimes",
+      "fr": "Police métropolitaine · Brigade criminelle",
+      "es": "Policía Metropolitana · Delitos graves"
+    },
+    "folder": {
+      "source": "2026-HS-0211",
+      "fr": "2026-HS-0211",
+      "es": "2026-HS-0211"
+    },
+    "kind": {
+      "source": "Medical",
+      "fr": "Médical",
+      "es": "Médico"
+    }
+  },
+  "d_summary_sj": {
+    "org": {
+      "source": "Metropolitan Police · Major Crimes",
+      "fr": "Police métropolitaine · Brigade criminelle",
+      "es": "Policía Metropolitana · Delitos graves"
+    },
+    "folder": {
+      "source": "2026-HS-0211",
+      "fr": "2026-HS-0211",
+      "es": "2026-HS-0211"
+    },
+    "kind": {
+      "source": "Summary",
+      "fr": "Synthèse",
+      "es": "Resumen"
+    }
+  },
+  "d_stmt_librarian": {
+    "org": {
+      "source": "Metropolitan Police · Major Crimes",
+      "fr": "Police métropolitaine · Brigade criminelle",
+      "es": "Policía Metropolitana · Delitos graves"
+    },
+    "folder": {
+      "source": "2026-HS-0211",
+      "fr": "2026-HS-0211",
+      "es": "2026-HS-0211"
+    },
+    "kind": {
+      "source": "Statement",
+      "fr": "Déposition",
+      "es": "Declaración"
+    }
+  },
+  "d_guard1": {
+    "org": {
+      "source": "Metropolitan Police · Major Crimes",
+      "fr": "Police métropolitaine · Brigade criminelle",
+      "es": "Policía Metropolitana · Delitos graves"
+    },
+    "folder": {
+      "source": "2026-HS-0211",
+      "fr": "2026-HS-0211",
+      "es": "2026-HS-0211"
+    },
+    "kind": {
+      "source": "Statement",
+      "fr": "Déposition",
+      "es": "Declaración"
+    }
+  },
+  "d_file2025": {
+    "org": {
+      "source": "Metropolitan Police · Gangnam",
+      "fr": "Police métropolitaine · Gangnam",
+      "es": "Policía Metropolitana · Gangnam"
+    },
+    "folder": {
+      "source": "Archive",
+      "fr": "Archives",
+      "es": "Archivo"
+    },
+    "kind": {
+      "source": "Closed file",
+      "fr": "Dossier classé",
+      "es": "Expediente cerrado"
+    }
+  },
+  "d_nj_official": {
+    "org": {
+      "source": "Metropolitan Police · Major Crimes",
+      "fr": "Police métropolitaine · Brigade criminelle",
+      "es": "Policía Metropolitana · Delitos graves"
+    },
+    "folder": {
+      "source": "Final reports",
+      "fr": "Rapports finaux",
+      "es": "Informes finales"
+    },
+    "kind": {
+      "source": "Report",
+      "fr": "Rapport",
+      "es": "Informe"
+    }
+  },
+  "d_nj_conf": {
+    "org": {
+      "source": "Metropolitan Police · Major Crimes",
+      "fr": "Police métropolitaine · Brigade criminelle",
+      "es": "Policía Metropolitana · Delitos graves"
+    },
+    "folder": {
+      "source": "Final reports",
+      "fr": "Rapports finaux",
+      "es": "Informes finales"
+    },
+    "kind": {
+      "source": "Report",
+      "fr": "Rapport",
+      "es": "Informe"
+    }
+  },
+  "d_nj_timeline": {
+    "org": {
+      "source": "Metropolitan Police · Major Crimes",
+      "fr": "Police métropolitaine · Brigade criminelle",
+      "es": "Policía Metropolitana · Delitos graves"
+    },
+    "folder": {
+      "source": "Working",
+      "fr": "En cours",
+      "es": "En curso"
+    },
+    "kind": {
+      "source": "Notes",
+      "fr": "Notes",
+      "es": "Notas"
+    }
+  },
+  "d_stmt_tae": {
+    "org": {
+      "source": "Metropolitan Police · Major Crimes",
+      "fr": "Police métropolitaine · Brigade criminelle",
+      "es": "Policía Metropolitana · Delitos graves"
+    },
+    "folder": {
+      "source": "Interview summaries",
+      "fr": "Synthèses d'audition",
+      "es": "Resúmenes de entrevistas"
+    },
+    "kind": {
+      "source": "Summary",
+      "fr": "Synthèse",
+      "es": "Resumen"
+    }
+  },
+  "d_stmt_jk": {
+    "org": {
+      "source": "Metropolitan Police · Major Crimes",
+      "fr": "Police métropolitaine · Brigade criminelle",
+      "es": "Policía Metropolitana · Delitos graves"
+    },
+    "folder": {
+      "source": "Interview summaries",
+      "fr": "Synthèses d'audition",
+      "es": "Resúmenes de entrevistas"
+    },
+    "kind": {
+      "source": "Summary",
+      "fr": "Synthèse",
+      "es": "Resumen"
+    }
+  },
+  "d_stmt_hoseok": {
+    "org": {
+      "source": "Metropolitan Police · Major Crimes",
+      "fr": "Police métropolitaine · Brigade criminelle",
+      "es": "Policía Metropolitana · Delitos graves"
+    },
+    "folder": {
+      "source": "Interview summaries",
+      "fr": "Synthèses d'audition",
+      "es": "Resúmenes de entrevistas"
+    },
+    "kind": {
+      "source": "Summary",
+      "fr": "Synthèse",
+      "es": "Resumen"
+    }
+  },
+  "d_stmt_yoongi": {
+    "org": {
+      "source": "Metropolitan Police · Major Crimes",
+      "fr": "Police métropolitaine · Brigade criminelle",
+      "es": "Policía Metropolitana · Delitos graves"
+    },
+    "folder": {
+      "source": "Interview summaries",
+      "fr": "Synthèses d'audition",
+      "es": "Resúmenes de entrevistas"
+    },
+    "kind": {
+      "source": "Summary",
+      "fr": "Synthèse",
+      "es": "Resumen"
+    }
+  },
+  "d_access_log": {
+    "org": {
+      "source": "Metropolitan Police · Major Crimes",
+      "fr": "Police métropolitaine · Brigade criminelle",
+      "es": "Policía Metropolitana · Delitos graves"
+    },
+    "folder": {
+      "source": "Records",
+      "fr": "Registres",
+      "es": "Registros"
+    },
+    "kind": {
+      "source": "Log",
+      "fr": "Journal",
+      "es": "Registro"
+    }
+  },
+  "d_cctv_2025": {
+    "org": {
+      "source": "Metropolitan Police · Major Crimes",
+      "fr": "Police métropolitaine · Brigade criminelle",
+      "es": "Policía Metropolitana · Delitos graves"
+    },
+    "folder": {
+      "source": "Records",
+      "fr": "Registres",
+      "es": "Registros"
+    },
+    "kind": {
+      "source": "Analysis",
+      "fr": "Analyse",
+      "es": "Análisis"
+    }
+  },
+  "d_tae_conf": {
+    "org": {
+      "source": "Metropolitan Police · Major Crimes",
+      "fr": "Police métropolitaine · Brigade criminelle",
+      "es": "Policía Metropolitana · Delitos graves"
+    },
+    "folder": {
+      "source": "Statements",
+      "fr": "Dépositions",
+      "es": "Declaraciones"
+    },
+    "kind": {
+      "source": "Statement",
+      "fr": "Déposition",
+      "es": "Declaración"
+    }
+  },
+  "d_registry": {
+    "org": {
+      "source": "Metropolitan Police · Major Crimes",
+      "fr": "Police métropolitaine · Brigade criminelle",
+      "es": "Policía Metropolitana · Delitos graves"
+    },
+    "folder": {
+      "source": "Records",
+      "fr": "Registres",
+      "es": "Registros"
+    },
+    "kind": {
+      "source": "Registry",
+      "fr": "État civil",
+      "es": "Registro civil"
+    }
+  },
+  "d_guard2": {
+    "org": {
+      "source": "Metropolitan Police · Major Crimes",
+      "fr": "Police métropolitaine · Brigade criminelle",
+      "es": "Policía Metropolitana · Delitos graves"
+    },
+    "folder": {
+      "source": "Statements",
+      "fr": "Dépositions",
+      "es": "Declaraciones"
+    },
+    "kind": {
+      "source": "Statement",
+      "fr": "Déposition",
+      "es": "Declaración"
+    }
+  },
+  "d_parking": {
+    "org": {
+      "source": "Metropolitan Police · Major Crimes",
+      "fr": "Police métropolitaine · Brigade criminelle",
+      "es": "Policía Metropolitana · Delitos graves"
+    },
+    "folder": {
+      "source": "Records",
+      "fr": "Registres",
+      "es": "Registros"
+    },
+    "kind": {
+      "source": "Log",
+      "fr": "Journal",
+      "es": "Registro"
+    }
+  },
+  "d_fullext": {
+    "org": {
+      "source": "Metropolitan Police · Major Crimes",
+      "fr": "Police métropolitaine · Brigade criminelle",
+      "es": "Policía Metropolitana · Delitos graves"
+    },
+    "folder": {
+      "source": "Records",
+      "fr": "Registres",
+      "es": "Registros"
+    },
+    "kind": {
+      "source": "Lab note",
+      "fr": "Note du laboratoire",
+      "es": "Nota del laboratorio"
+    }
+  },
+  "d_closure": {
+    "org": {
+      "source": "Metropolitan Police · Major Crimes",
+      "fr": "Police métropolitaine · Brigade criminelle",
+      "es": "Policía Metropolitana · Delitos graves"
+    },
+    "folder": {
+      "source": "Closure",
+      "fr": "Clôture",
+      "es": "Cierre"
+    },
+    "kind": {
+      "source": "Notice",
+      "fr": "Avis",
+      "es": "Notificación"
+    }
+  },
+  "d_arrest": {
+    "org": {
+      "source": "Metropolitan Police · Major Crimes",
+      "fr": "Police métropolitaine · Brigade criminelle",
+      "es": "Policía Metropolitana · Delitos graves"
+    },
+    "folder": {
+      "source": "Closure",
+      "fr": "Clôture",
+      "es": "Cierre"
+    },
+    "kind": {
+      "source": "Charge",
+      "fr": "Accusation",
+      "es": "Acusación"
+    }
+  },
+  "d_iv_hoseok": {
+    "org": {
+      "source": "Metropolitan Police · Major Crimes",
+      "fr": "Police métropolitaine · Brigade criminelle",
+      "es": "Policía Metropolitana · Delitos graves"
+    },
+    "folder": {
+      "source": "Statements",
+      "fr": "Dépositions",
+      "es": "Declaraciones"
+    },
+    "kind": {
+      "source": "Statement",
+      "fr": "Déposition",
+      "es": "Declaración"
+    }
+  },
+  "d_iv_jaehyun": {
+    "org": {
+      "source": "Metropolitan Police · Major Crimes",
+      "fr": "Police métropolitaine · Brigade criminelle",
+      "es": "Policía Metropolitana · Delitos graves"
+    },
+    "folder": {
+      "source": "Statements",
+      "fr": "Dépositions",
+      "es": "Declaraciones"
+    },
+    "kind": {
+      "source": "Statement",
+      "fr": "Déposition",
+      "es": "Declaración"
+    }
+  },
+  "d_iv_yoongi": {
+    "org": {
+      "source": "Metropolitan Police · Major Crimes",
+      "fr": "Police métropolitaine · Brigade criminelle",
+      "es": "Policía Metropolitana · Delitos graves"
+    },
+    "folder": {
+      "source": "Statements",
+      "fr": "Dépositions",
+      "es": "Declaraciones"
+    },
+    "kind": {
+      "source": "Statement",
+      "fr": "Déposition",
+      "es": "Declaración"
+    }
+  },
+  "d_iv_taehyung": {
+    "org": {
+      "source": "Metropolitan Police · Major Crimes",
+      "fr": "Police métropolitaine · Brigade criminelle",
+      "es": "Policía Metropolitana · Delitos graves"
+    },
+    "folder": {
+      "source": "Statements",
+      "fr": "Dépositions",
+      "es": "Declaraciones"
+    },
+    "kind": {
+      "source": "Statement",
+      "fr": "Déposition",
+      "es": "Declaración"
+    }
+  },
+  "d_iv_mingyu": {
+    "org": {
+      "source": "Metropolitan Police · Major Crimes",
+      "fr": "Police métropolitaine · Brigade criminelle",
+      "es": "Policía Metropolitana · Delitos graves"
+    },
+    "folder": {
+      "source": "Statements",
+      "fr": "Dépositions",
+      "es": "Declaraciones"
+    },
+    "kind": {
+      "source": "Statement",
+      "fr": "Déposition",
+      "es": "Declaración"
+    }
+  },
+  "d_iv_jungkook": {
+    "org": {
+      "source": "Metropolitan Police · Major Crimes",
+      "fr": "Police métropolitaine · Brigade criminelle",
+      "es": "Policía Metropolitana · Delitos graves"
+    },
+    "folder": {
+      "source": "Statements",
+      "fr": "Dépositions",
+      "es": "Declaraciones"
+    },
+    "kind": {
+      "source": "Statement",
+      "fr": "Déposition",
+      "es": "Declaración"
+    }
+  },
+  "d_iv_kang": {
+    "org": {
+      "source": "Metropolitan Police · Major Crimes",
+      "fr": "Police métropolitaine · Brigade criminelle",
+      "es": "Policía Metropolitana · Delitos graves"
+    },
+    "folder": {
+      "source": "Statements",
+      "fr": "Dépositions",
+      "es": "Declaraciones"
+    },
+    "kind": {
+      "source": "Statement",
+      "fr": "Déposition",
+      "es": "Declaración"
+    }
+  },
+  "d_yoongi_alibi": {
+    "org": {
+      "source": "Metropolitan Police · Major Crimes",
+      "fr": "Police métropolitaine · Brigade criminelle",
+      "es": "Policía Metropolitana · Delitos graves"
+    },
+    "folder": {
+      "source": "Records",
+      "fr": "Registres",
+      "es": "Registros"
+    },
+    "kind": {
+      "source": "Record",
+      "fr": "Pièce",
+      "es": "Registro"
+    }
+  },
+  "lx_d_doors": {
+    "org": {
+      "source": "Hanseong Academy · Facilities",
+      "fr": "Académie Hanseong · Service technique",
+      "es": "Academia Hanseong · Mantenimiento"
+    },
+    "folder": {
+      "source": "Records",
+      "fr": "Registres",
+      "es": "Registros"
+    },
+    "kind": {
+      "source": "Record",
+      "fr": "Pièce",
+      "es": "Registro"
+    }
+  },
+  "lx_d_ahn": {
+    "org": {
+      "source": "Hanseong Academy",
+      "fr": "Académie Hanseong",
+      "es": "Academia Hanseong"
+    },
+    "folder": {
+      "source": "Records",
+      "fr": "Registres",
+      "es": "Registros"
+    },
+    "kind": {
+      "source": "Correspondence",
+      "fr": "Correspondance",
+      "es": "Correspondencia"
+    }
+  }
+}

@@ -290,3 +290,8 @@
 .toast.on{animation:gToast .42s var(--spring)}
 @keyframes gToast{from{transform:translate(-50%,-14px) scale(.92)}to{transform:translate(-50%,0) scale(1)}}
 .os.reduce .pview,.os.reduce .toast.on{animation:none}
+
+/* WebKit can terminate the page while switching devices if the entire home
+   screen's blur is animated. Keep the blur, zoom and fade, interpolating
+   only the transform and opacity. */
+.os .home{transition-property:transform,opacity}
