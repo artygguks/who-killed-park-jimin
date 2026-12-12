@@ -151,3 +151,39 @@ console.log('Reader checks passed in English and French, including both endings 
   assert.ok(apps.includes("NS.tr(n.body || '')"));
   assert.ok(NS.guideCopy.some(pair=>pair[1].includes('Copies des téléphones')));
 }
+
+
+// A fresh or restarted investigation must ask for a language even if the
+// browser or an earlier save already remembers one. Returning readers resume.
+{
+  const previous=NS.S, oldGet=NS.lsGet, oldSet=NS.lsSet;
+  const os={panels:[],appendChild(el){this.panels.push(el);}};
+  document.querySelector=selector=>{assert.equal(selector,'#os');return os;};
+  document.createElement=tag=>{
+    assert.equal(tag,'section');
+    return {setAttribute(){},querySelector(){return {focus(){}};},remove(){os.panels=os.panels.filter(x=>x!==this);}};
+  };
+  let remembered='fr', calls=0;
+  NS.lsGet=key=>key==='nsfp_language'?remembered:null;
+  NS.lsSet=(key,value)=>{if(key==='nsfp_language')remembered=value;return true;};
+  function begin(introDone,language) {
+    NS.S=NS.freshState();NS.S.introDone=introDone;
+    if(language)NS.S.settings.language=language;
+    calls=0;NS.readerStart(()=>calls++);
+  }
+  function choose(code) {
+    const panel=os.panels[0];assert.ok(panel,'Language picker is visible');
+    assert.match(panel.innerHTML,/Choose your language/);
+    assert.match(panel.innerHTML,/Choisissez votre langue/);
+    assert.match(panel.innerHTML,/data-lang="en"/);assert.match(panel.innerHTML,/data-lang="fr"/);
+    panel.onclick({target:{closest:()=>({dataset:{lang:code}})}});
+    assert.equal(os.panels.length,0);assert.equal(calls,1);
+    assert.equal(NS.S.settings.language,code);assert.equal(NS.language(),code);
+  }
+  begin(false,undefined);assert.equal(calls,0);choose('en');
+  begin(false,'en');assert.equal(calls,0);choose('fr');
+  begin(true,'fr');assert.equal(calls,1);assert.equal(os.panels.length,0);assert.equal(NS.language(),'fr');
+  remembered=null;begin(true,undefined);assert.equal(calls,0);choose('en');
+  NS.S=previous;NS.lsGet=oldGet;NS.lsSet=oldSet;
+  console.log('Language onboarding: first launch, remembered preference, restart and existing saves passed.');
+}

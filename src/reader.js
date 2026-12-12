@@ -65,9 +65,9 @@
     stay.onclick = () => el.remove();
     reload.focus();
   });
-  function picker(done){const el=panel('language-panel');el.innerHTML='<div class="reader-inner"><h1 data-verbatim>Choose your language</h1><div class="language-list">'+Object.entries(labels).map(([k,v])=>'<button data-lang="'+k+'" lang="'+k+'" data-verbatim>'+v+'<span>›</span></button>').join('')+'</div></div>';el.querySelector('button').focus();el.onclick=e=>{const b=e.target.closest('[data-lang]');if(!b)return;el.remove();set(b.dataset.lang);done();};}
+  function picker(done){const el=panel('language-panel');el.innerHTML='<div class="reader-inner"><h1 data-verbatim>Choose your language</h1><p data-verbatim lang="fr">Choisissez votre langue</p><div class="language-list">'+Object.entries(labels).map(([k,v])=>'<button data-lang="'+k+'" lang="'+k+'" data-verbatim>'+v+'<span>›</span></button>').join('')+'</div></div>';el.querySelector('button').focus();el.onclick=e=>{const b=e.target.closest('[data-lang]');if(!b)return;el.remove();set(b.dataset.lang);done();};}
   NS.pickLanguage=picker;
-  NS.readerStart=done=>{const saved=NS.S.settings.language||NS.lsGet('nsfp_language');if(!labels[saved]){picker(done);return;}set(saved);done();};
+  NS.readerStart=done=>{const saved=NS.S.settings.language||NS.lsGet('nsfp_language');if(!NS.S.introDone||!Object.hasOwn(labels,saved)){picker(done);return;}set(saved);done();};
   NS.languageLabel=()=>labels[lang];
   NS.textBubbles=function(value){let text=translate(value).trim().replace(/\.{2,}/g,'…');if(!text)return [''];
     // Protect periods inside handles, URLs, times and initials. Full stops between thoughts become bubble breaks.
