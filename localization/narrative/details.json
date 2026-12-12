@@ -1,0 +1,821 @@
+{
+  "devices": {
+    "jimin": {
+      "used": {
+        "source": "323.6 GB used",
+        "fr": "323,6 Go utilisés",
+        "es": "323,6 GB en uso"
+      }
+    },
+    "sehyun": {
+      "carrier": {
+        "source": "No Service",
+        "fr": "Aucun service",
+        "es": "Sin servicio"
+      },
+      "aboutNote": {
+        "source": "Family-restricted records were withheld when this image was archived. Ask an investigator if you need them released.",
+        "fr": "Les documents familiaux à accès restreint ont été écartés lors de l’archivage de cette copie. Adresse-toi à un enquêteur pour en demander l’accès.",
+        "es": "Al archivar la copia se excluyeron los registros familiares de acceso restringido. Pide a un investigador que autorice el acceso si los necesitas."
+      }
+    },
+    "jaehyun": {
+      "contacts/seoyoung": {
+        "source": "Seo (yearbook)",
+        "fr": "Seo (album de promo)",
+        "es": "Seo (anuario)"
+      }
+    }
+  },
+  "convs": {
+    "c_jh": {
+      "receipt/hoseok": {
+        "source": "Delivered",
+        "fr": "Distribué",
+        "es": "Entregado"
+      }
+    },
+    "c_s_hyung": {
+      "receipt/seokjin": {
+        "source": "Not Delivered",
+        "fr": "Non distribué",
+        "es": "No entregado"
+      }
+    },
+    "c_jaehyun_mingyu": {
+      "receipt/jaehyun": {
+        "source": "Read",
+        "fr": "Lu",
+        "es": "Leído"
+      },
+      "receipt/mingyu": {
+        "source": "Delivered",
+        "fr": "Distribué",
+        "es": "Entregado"
+      }
+    },
+    "c_jimin_jaehyun": {
+      "receipt/jaehyun": {
+        "source": "Delivered",
+        "fr": "Distribué",
+        "es": "Entregado"
+      }
+    },
+    "c_jimin_mingyu": {
+      "receipt/mingyu": {
+        "source": "Delivered",
+        "fr": "Distribué",
+        "es": "Entregado"
+      }
+    }
+  },
+  "calls": {
+    "k_s_0212": {
+      "number": {
+        "source": "Restricted (family)",
+        "fr": "Accès restreint (famille)",
+        "es": "Restringido (familia)"
+      }
+    },
+    "k_s_0215": {
+      "number": {
+        "source": "Restricted (family)",
+        "fr": "Accès restreint (famille)",
+        "es": "Restringido (familia)"
+      },
+      "kind": {
+        "source": "No answer",
+        "fr": "Sans réponse",
+        "es": "Sin respuesta"
+      }
+    },
+    "k_s_0216": {
+      "number": {
+        "source": "Restricted (family)",
+        "fr": "Accès restreint (famille)",
+        "es": "Restringido (familia)"
+      }
+    },
+    "k_s_0104": {
+      "number": {
+        "source": "Restricted (family)",
+        "fr": "Accès restreint (famille)",
+        "es": "Restringido (familia)"
+      }
+    },
+    "k_sj_0216": {
+      "kind": {
+        "source": "Outgoing · no answer",
+        "fr": "Appel sortant · Sans réponse",
+        "es": "Saliente · Sin respuesta"
+      }
+    }
+  },
+  "photos": {
+    "p_wifi": {
+      "gen/text": {
+        "source": "Wi-Fi\nSEAGLASS_2F\n\npw: seaglass1013",
+        "fr": "Wi-Fi\nSEAGLASS_2F\n\nmdp : seaglass1013",
+        "es": "Wi-Fi\nSEAGLASS_2F\n\nclave: seaglass1013"
+      }
+    },
+    "p_bday16": {
+      "gen/text": {
+        "source": "happy 16th jimin",
+        "fr": "joyeux 16 ans jimin",
+        "es": "felices 16 jimin"
+      }
+    },
+    "p_j_bridge": {
+      "gen/text": {
+        "source": "Warren truss — load spreads through triangles.\nPratt truss — diagonals in tension.\nMy design: 40cm, popsicle sticks.",
+        "fr": "Warren — les triangles répartissent la charge.\nPratt — diagonales en traction.\nMon projet : 40 cm, bâtons de glace.",
+        "es": "Warren — los triángulos reparten la carga.\nPratt — diagonales en tensión.\nMi diseño: 40 cm, palitos de helado."
+      },
+      "gen/title": {
+        "source": "TRUSS BRIDGES",
+        "fr": "PONTS EN TREILLIS",
+        "es": "PUENTES DE CELOSÍA"
+      },
+      "gen/hand": {
+        "source": "by Park Jihyun 7-2",
+        "fr": "par Park Jihyun 7-2",
+        "es": "por Park Jihyun 7-2"
+      }
+    },
+    "p_lego": {
+      "gen/text": {
+        "source": "Order confirmed\nLEGO Technic 42143\nDeliver to: Hanseong Academy, Hall A\nGift wrap: yes",
+        "fr": "Commande confirmée\nLEGO Technic 42143\nLivraison : lycée Hanseong, bâtiment A\nPapier cadeau : oui",
+        "es": "Pedido confirmado\nLEGO Technic 42143\nEntrega: Academia Hanseong, pabellón A\nPara regalo: sí"
+      },
+      "gen/screen": {
+        "source": "Order confirmed\nLEGO Technic 42143\nDeliver to: Hanseong Academy, Hall A\nGift wrap: yes",
+        "fr": "Commande confirmée\nLEGO Technic 42143\nLivraison : lycée Hanseong, bâtiment A\nPapier cadeau : oui",
+        "es": "Pedido confirmado\nLEGO Technic 42143\nEntrega: Academia Hanseong, pabellón A\nPara regalo: sí"
+      }
+    },
+    "p_hidden_list": {
+      "gen/text": {
+        "source": "if anyone asks:\n\nwe were in my room.\nmovie. pizza.\nmingyu left at 12.\n\nsame story. no extras.",
+        "fr": "si on nous demande\n\non était dans ma chambre.\nfilm. pizza.\nmingyu est parti à minuit.\n\nmême version. on rajoute rien.",
+        "es": "por si preguntan\n\nestábamos en mi cuarto.\npeli. pizza.\nmingyu se fue a las 12.\n\ntodos lo mismo. ni una palabra más."
+      }
+    },
+    "p_t_problem": {
+      "gen/text": {
+        "source": "f(x) = (2x−5)/(x+2)\nf′(x) = [2(x+2) − (2x−5)] / (x+2)²\n= 9/(x+2)²   at x = …\n\n(where did the negative go??)",
+        "fr": "f(x) = (2x−5)/(x+2)\nf′(x) = [2(x+2) − (2x−5)] / (x+2)²\n= 9/(x+2)²   pour x = …\n\n(il est où le moins ??)",
+        "es": "f(x) = (2x−5)/(x+2)\nf′(x) = [2(x+2) − (2x−5)] / (x+2)²\n= 9/(x+2)²   para x = …\n\n(y el signo menos??)"
+      },
+      "gen/title": {
+        "source": "Set 6 — #7",
+        "fr": "Série 6 — n° 7",
+        "es": "Serie 6 — n.º 7"
+      },
+      "meta/cam": {
+        "source": "Received in Messages from Jungkook, 21:10",
+        "fr": "Reçue de Jungkook dans Messages, 21 h 10",
+        "es": "Recibida de Jungkook por Mensajes, 21:10"
+      }
+    },
+    "p_s_cert": {
+      "gen/text": {
+        "source": "First Prize, Senior Division · Seoul Region · 2023",
+        "fr": "Premier Prix, Division senior · Région de Séoul · 2023",
+        "es": "Primer premio, categoría superior · Seúl · 2023"
+      },
+      "gen/title": {
+        "source": "Regional Mathematics Olympiad",
+        "fr": "Olympiade régionale de mathématiques",
+        "es": "Olimpiada Regional de Matemáticas"
+      }
+    },
+    "p_s_transfer": {
+      "gen/text": {
+        "source": "Student: Choi Sehyun (scholarship)\nReason: personal circumstances\nRequested effective: immediately\n\nI would like to transfer as soon as possible.",
+        "fr": "Élève : Choi Sehyun (boursier)\nMotif : raisons personnelles\nDate souhaitée : effet immédiat\n\nJe souhaite changer de lycée au plus vite.",
+        "es": "Alumno: Choi Sehyun (becado)\nMotivo: circunstancias personales\nFecha solicitada: inmediata\n\nSolicito el traslado lo antes posible."
+      },
+      "gen/head": {
+        "source": "HANSEONG ACADEMY · STUDENT SERVICES",
+        "fr": "LYCÉE HANSEONG · VIE SCOLAIRE",
+        "es": "ACADEMIA HANSEONG · SERVICIOS ESTUDIANTILES"
+      }
+    },
+    "p_sj_s2": {
+      "gen/text": {
+        "source": "Dear Choi Sehyun,\nWe are delighted to offer you a place with a full scholarship…",
+        "fr": "Cher Choi Sehyun,\nNous avons le plaisir de vous proposer une place avec une bourse complète…",
+        "es": "Estimado Choi Sehyun:\nNos complace ofrecerle una plaza con beca completa…"
+      },
+      "gen/title": {
+        "source": "Letter of admission",
+        "fr": "Lettre d'admission",
+        "es": "Carta de admisión"
+      },
+      "gen/hand": {
+        "source": "hyung look!!!",
+        "fr": "hyung regarde !!!",
+        "es": "hyung mira!!!"
+      },
+      "gen/head": {
+        "source": "HANSEONG ACADEMY",
+        "fr": "LYCÉE HANSEONG",
+        "es": "ACADEMIA HANSEONG"
+      }
+    },
+    "p_nj_letter": {
+      "gen/text": {
+        "source": "Namjoon,\n\nYou’re a better detective than I\never was. I know what you chose and\nwhat it cost you, and I’m sorry I\nput you there.\n\nI don’t regret what I did. I can’t\nstand beside you and pretend to\nbelieve in the thing that failed him.\nSo I’m going.\n\nNobody gave Sehyun justice. Not the\nschool, not the law, not me in time.\nI gave him the only kind I had left.\n\nForgive yourself before you forgive me.\n\n— Seokjin",
+        "fr": "Namjoon,\n\nTu es un meilleur enquêteur que\nje ne l’ai jamais été. Je sais ce\nque tu as choisi et ce que ça t’a\ncoûté. Pardon de t’avoir mis dans\ncette situation.\n\nJe ne regrette pas ce que j’ai fait.\nJe ne peux pas rester à tes côtés\net faire semblant de croire encore\nen ce qui l’a laissé tomber.\nAlors je pars.\n\nPersonne n’a rendu justice à Sehyun.\nNi le lycée ni la loi. Moi non plus,\npas à temps. Je lui ai rendu la seule\njustice qu’il me restait.\n\nPardonne-toi avant de me pardonner.\n\n— Seokjin",
+        "es": "Namjoon,\n\nEres mejor investigador de lo que\nyo fui nunca. Sé qué elegiste y\nlo que te costó. Perdona por\nponerte en esa situación.\n\nNo me arrepiento de lo que hice.\nNo puedo seguir a tu lado fingiendo\nque creo en lo que le falló.\nPor eso me voy.\n\nNadie le hizo justicia a Sehyun.\nNi el colegio, ni la ley. Yo tampoco\nllegué a tiempo. Le di la única\njusticia que me quedaba.\n\nAntes de perdonarme, perdónate tú.\n\n— Seokjin"
+      }
+    },
+    "p_nj_badge": {
+      "gen/text": {
+        "source": "I resign my position effective immediately, for personal reasons, and to pursue other opportunities.\n\nKim Seokjin\nBadge 4417",
+        "fr": "Je démissionne de mes fonctions avec effet immédiat, pour raisons personnelles et afin de saisir d’autres opportunités professionnelles.\n\nKim Seokjin\nMatricule 4417",
+        "es": "Presento mi renuncia con efecto inmediato por motivos personales y para emprender nuevos proyectos profesionales.\n\nKim Seokjin\nPlaca 4417"
+      },
+      "gen/title": {
+        "source": "LETTER OF RESIGNATION",
+        "fr": "LETTRE DE DÉMISSION",
+        "es": "CARTA DE RENUNCIA"
+      },
+      "gen/stamp": {
+        "source": "RECEIVED",
+        "fr": "REÇU",
+        "es": "RECIBIDO"
+      }
+    },
+    "p_nj_plaque": {
+      "gen/text": {
+        "source": "“Perseverance is the bridge between who we are and who we hope to be.”",
+        "fr": "La persévérance est le pont entre qui nous sommes et qui nous espérons être.",
+        "es": "«La perseverancia es el puente entre quienes somos y quienes aspiramos a ser»."
+      }
+    },
+    "p6_u1": {
+      "gen/text": {
+        "source": "SPOTTED\n\nsame designer bag since september and it's a shopping bag. minho do you need us to start a collection",
+        "fr": "APERÇU\n\nle même sac de luxe depuis septembre et c’est le sac du magasin. minho tu veux qu’on lance une cagnotte",
+        "es": "VISTO\n\ndesde septiembre con el mismo bolso de marca y resulta que es la bolsa de la tienda. minho hacemos una colecta o qué"
+      }
+    },
+    "p6_u2": {
+      "gen/text": {
+        "source": "IN OUR INBOX\n\nnari spent rehearsal telling everyone she should be first chair apparently. did you guys hear her solo",
+        "fr": "DANS NOS DM\n\napparemment nari a passé la répète à dire qu’elle méritait la place de premier violon. vous avez entendu son solo vous",
+        "es": "NOS CUENTAN\n\nparece que nari se pasó el ensayo diciendo que debería ser primer violín. oyeron su solo?"
+      }
+    },
+    "p6_u3": {
+      "gen/text": {
+        "source": "ANONYMOUS TIP\n\nmingyu allegedly asked a junior to put his name on their project. apparently he hadn't even opened the slides",
+        "fr": "INFO ANONYME\n\nmingyu aurait demandé à un élève de la classe en dessous de mettre son nom sur son projet. apparemment il avait même pas ouvert le diapo",
+        "es": "DATO ANÓNIMO\n\ndicen que mingyu le pidió a alguien de un curso menor que le pusiera su nombre al proyecto. ni había abierto la presentación al parecer"
+      }
+    },
+    "p6_u4": {
+      "gen/text": {
+        "source": "WELCOME BACK\n\nseoyoung was apparently telling the first years where they were and weren't allowed to sit at orientation",
+        "fr": "BONNE RENTRÉE\n\napparemment à la journée d’accueil seoyoung disait aux secondes où ils avaient le droit de s’asseoir ou pas",
+        "es": "FELIZ REGRESO\n\ndicen que en la bienvenida seoyoung les iba diciendo a los de primero dónde podían sentarse y dónde no"
+      }
+    },
+    "p6_u5": {
+      "gen/text": {
+        "source": "HAPPY BIRTHDAY\n\nhappy birthday to the only student council member worth keeping around",
+        "fr": "JOYEUX ANNIV\n\njoyeux anniv à la seule personne du conseil des élèves qui mérite qu’on la garde",
+        "es": "FELIZ CUMPLE\n\nfeliz cumple a la única persona del consejo estudiantil que vale la pena conservar"
+      }
+    },
+    "p6_u6": {
+      "gen/text": {
+        "source": "FUNDRAISER TEA\n\nsomeone said yuna was asking to be credited on every poster after showing up to one rehearsal",
+        "fr": "LES POTINS DU GALA\n\non nous dit que yuna aurait réclamé son nom sur toutes les affiches après être venue à UNE répète",
+        "es": "CHISME DEL FESTIVAL BENÉFICO\n\nnos dicen que yuna pidió que pusieran su nombre en todos los carteles después de ir a un solo ensayo"
+      }
+    },
+    "p6_u7": {
+      "gen/text": {
+        "source": "SUBMISSION REJECTED\n\nsomeone sent us a tip accusing jaehyun of posting other people's photos. maybe check the credits before embarrassing yourself",
+        "fr": "ENVOI REFUSÉ\n\nquelqu’un nous a écrit pour accuser jaehyun de poster les photos des autres. vérifie les crédits avant de te taper la honte",
+        "es": "RECHAZADO\n\nnos llegó un mensaje acusando a jaehyun de publicar fotos ajenas. miren los créditos antes de hacer el ridículo"
+      }
+    },
+    "p6_u8": {
+      "gen/text": {
+        "source": "STUDIO B\n\nword is hoseok already knows who's getting front row before auditions even start. why bother showing up if you're not in the gc",
+        "fr": "STUDIO B\n\nil paraît que hoseok sait déjà qui sera au premier rang avant même les auditions. ça sert à quoi de venir si t’es pas dans le groupe",
+        "es": "ESTUDIO B\n\ndicen que antes de las audiciones hoseok ya sabe quién va en primera fila. para qué ir si no estás en el grupo"
+      }
+    },
+    "p6_cl1": {
+      "gen/text": {
+        "source": "CLUB FAIR\n\nFriday 12 September\nMain hall · lunch\n\nsign up for everything",
+        "fr": "FORUM DES CLUBS\n\nVendredi 12 septembre\nHall principal · midi\n\ninscrivez-vous partout",
+        "es": "FERIA DE CLUBES\n\nViernes 12 de septiembre\nVestíbulo principal · almuerzo\n\napúntate a todo"
+      }
+    },
+    "p6_cl2": {
+      "gen/text": {
+        "source": "WINTER FUNDRAISER\n\nFriday 12 December\n17:00 · gym\n\nraffle · carols · bake sale",
+        "fr": "VENTE DE CHARITÉ D’HIVER\n\nVendredi 12 décembre\n17 h · gymnase\n\ntombola · chants · gâteaux",
+        "es": "FESTIVAL BENÉFICO DE INVIERNO\n\nViernes 12 de diciembre\n17:00 · gimnasio\n\nrifa · villancicos · venta de dulces"
+      }
+    },
+    "p6_bb1": {
+      "gen/text": {
+        "source": "FINAL\n\nHANSEONG 62\nSEONGHWA 58",
+        "fr": "FINAL\n\nHANSEONG 62\nSEONGHWA 58",
+        "es": "FINAL\n\nHANSEONG 62\nSEONGHWA 58"
+      }
+    },
+    "p6_bb2": {
+      "gen/text": {
+        "source": "FINAL\n\nHANSEONG 54\nDAEWON 56",
+        "fr": "FINAL\n\nHANSEONG 54\nDAEWON 56",
+        "es": "FINAL\n\nHANSEONG 54\nDAEWON 56"
+      }
+    },
+    "p6_lb1": {
+      "gen/text": {
+        "source": "OCTOBER READING CHALLENGE\n\nread 3 books\nwin a bookmark\n\nask at the desk",
+        "fr": "DÉFI LECTURE D’OCTOBRE\n\nlisez 3 livres\ngagnez un marque-page\n\ndemandez à l’accueil",
+        "es": "RETO DE LECTURA DE OCTUBRE\n\nlee 3 libros\ngana un separador\n\npregunta en el mostrador"
+      }
+    },
+    "p_unfiltered_extra_1": {
+      "gen/text": {
+        "source": "IN OUR INBOX\n\nsomeone told their entire table their dad bought them a new phone. turns out it belongs to their cousin 💀",
+        "fr": "DANS NOS DM\n\nquelqu’un a raconté à toute sa table que son père lui avait acheté un nouveau tél. en fait c’est celui de son cousin 💀",
+        "es": "NOS CUENTAN\n\nalguien le dijo a toda su mesa que su papá le compró un teléfono nuevo. resulta que es de su primo 💀"
+      }
+    },
+    "p_unfiltered_extra_2": {
+      "gen/text": {
+        "source": "ANONYMOUS SUBMISSION\n\nsaw someone take the free sandwiches from the club meeting and put three in their bag",
+        "fr": "ENVOI ANONYME\n\nj’ai vu quelqu’un prendre les sandwichs gratuits à la réunion du club et en mettre trois dans son sac",
+        "es": "ENVÍO ANÓNIMO\n\nvi a alguien llevarse los sándwiches gratis de la reunión del club y guardar tres en su mochila"
+      }
+    },
+    "p_unfiltered_extra_3": {
+      "gen/text": {
+        "source": "FRIDAY ROUNDUP\n\nsomeone spent the whole week bragging about a date and got left on read at the station",
+        "fr": "RÉCAP DU VENDREDI\n\nça se vante d’avoir un date toute la semaine et ça finit en vu à la gare",
+        "es": "RESUMEN DEL VIERNES\n\nalguien se pasó la semana presumiendo de su cita y lo dejaron en visto en la estación"
+      }
+    },
+    "p_unfiltered_extra_4": {
+      "gen/text": {
+        "source": "SUBMITTED\n\nmy lab partner put the wrong answer on every slide and still asked to present first",
+        "fr": "ON NOUS ÉCRIT\n\nmon binôme de tp a mis la mauvaise réponse sur toutes les diapos et il a quand même demandé à passer en premier",
+        "es": "NOS LLEGÓ ESTO\n\nmi compañero de laboratorio puso la respuesta equivocada en todas las diapositivas y encima pidió exponer primero"
+      }
+    },
+    "p_unfiltered_extra_5": {
+      "gen/text": {
+        "source": "CLOSE FRIENDS LEAK\n\nyou can't post a crying selfie calling everyone fake and then ask the same people to go out on saturday",
+        "fr": "FUITE DES AMIS PROCHES\n\ntu peux pas poster un selfie en larmes en disant que tout le monde est faux et demander aux mêmes gens s’ils sortent samedi",
+        "es": "SE FILTRÓ DE MEJORES AMIGOS\n\nno puedes subir una selfie llorando y diciendo que todos son unos falsos y después preguntarles a los mismos si salen el sábado"
+      }
+    },
+    "p_unfiltered_extra_6": {
+      "gen/text": {
+        "source": "COUNCIL WATCH\n\nanother meeting where everyone took credit for the work except the people who actually stayed late",
+        "fr": "CÔTÉ CONSEIL\n\nencore une réunion où tout le monde s’attribue le mérite du boulot sauf ceux qui sont restés tard pour le faire",
+        "es": "OJO AL CONSEJO\n\notra reunión donde todos se llevaron el mérito menos los que se quedaron hasta tarde haciendo el trabajo"
+      }
+    },
+    "p_y_seating": {
+      "gen/text": {
+        "source": "Min Sangwook (CEO)\nMin Yoongi\nYoon Hyejin (CFO)\nPark Daesung\nLee Sora\nKang Minjae\nChoi Hyunwoo\nJeon Ara",
+        "fr": "Min Sangwook (PDG)\nMin Yoongi\nYoon Hyejin (dir. financière)\nPark Daesung\nLee Sora\nKang Minjae\nChoi Hyunwoo\nJeon Ara",
+        "es": "Min Sangwook (director general)\nMin Yoongi\nYoon Hyejin (directora financiera)\nPark Daesung\nLee Sora\nKang Minjae\nChoi Hyunwoo\nJeon Ara"
+      },
+      "gen/title": {
+        "source": "MIN CORPORATION · 10.02.2026 · TABLE 3",
+        "fr": "MIN CORPORATION · 10.02.2026 · TABLE 3",
+        "es": "MIN CORPORATION · 10.02.2026 · MESA 3"
+      },
+      "gen/hand": {
+        "source": "arr. 19:10 — dep. 00:38 (valet)",
+        "fr": "arr. 19 h 10 — dép. 00 h 38 (voiturier)",
+        "es": "llegada 19:10 — salida 00:38 (servicio de estacionamiento)"
+      }
+    },
+    "p_jae_hoodie": {
+      "gen/text": {
+        "source": "Order confirmed ✓\n\nCouncil hoodie — black\nSize L\n\nPick up: council office",
+        "fr": "Commande confirmée ✓\n\nSweat du conseil — noir\nTaille L\n\nRetrait : bureau du conseil",
+        "es": "Pedido confirmado ✓\n\nSudadera del consejo — negra\nTalla L\n\nRecoger en la oficina del consejo"
+      }
+    },
+    "p_jae_storage": {
+      "gen/text": {
+        "source": "iPhone Storage\n\n231.4 GB of 256 GB used\n\nPhotos · 142 GB\nSystem Data · 41 GB\nMessages · 18 GB",
+        "fr": "Stockage iPhone\n\n231,4 Go utilisés sur 256 Go\n\nPhotos · 142 Go\nDonnées système · 41 Go\nMessages · 18 Go",
+        "es": "Almacenamiento del iPhone\n\n231,4 GB de 256 GB en uso\n\nFotos · 142 GB\nDatos del sistema · 41 GB\nMensajes · 18 GB"
+      }
+    },
+    "p_mg_score": {
+      "gen/text": {
+        "source": "HOME 54\nGUEST 56",
+        "fr": "DOMICILE 54\nVISITEURS 56",
+        "es": "LOCAL 54\nVISITANTE 56"
+      }
+    },
+    "p_mg_card": {
+      "gen/text": {
+        "source": "you are the best coach\n(after coach yoon)\n🏀🏀🏀",
+        "fr": "tu es le meilleur coach\n(après coach yoon)\n🏀🏀🏀",
+        "es": "eres el mejor entrenador\n(después del entrenador yoon)\n🏀🏀🏀"
+      },
+      "gen/title": {
+        "source": "FOR COACH GYU",
+        "fr": "POUR COACH GYU",
+        "es": "PARA EL ENTRENADOR GYU"
+      },
+      "gen/hand": {
+        "source": "from Ara",
+        "fr": "de la part d’Ara",
+        "es": "de Ara"
+      }
+    },
+    "p_jae_plan": {
+      "gen/text": {
+        "source": "fair (2) — raffle + stage\ncouncil (retake!!)\nbasketball (??)\ndance — TBC w/ hobi",
+        "fr": "forum (2) — tombola + scène\nconseil (à refaire !!)\nbasket (??)\ndanse — à confirmer avec hobi",
+        "es": "feria (2) — rifa + escenario\nconsejo (repetir!!)\nbásquet (??)\nbaile — confirmar con hobi"
+      },
+      "gen/title": {
+        "source": "WINTER — p. 42",
+        "fr": "HIVER — p. 42",
+        "es": "INVIERNO — pág. 42"
+      }
+    },
+    "p_mg_drills": {
+      "gen/text": {
+        "source": "1. form shooting — 5 min\n2. red tape relay\n3. free throws — losers pick up the balls",
+        "fr": "1. gestuelle de tir — 5 min\n2. relais scotch rouge\n3. lancers francs — les perdants ramassent les ballons",
+        "es": "1. técnica de tiro — 5 min\n2. relevos con cinta roja\n3. tiros libres — los que pierdan recogen los balones"
+      },
+      "gen/title": {
+        "source": "SAT DRILLS",
+        "fr": "EXERCICES DU SAMEDI",
+        "es": "EJERCICIOS DEL SÁBADO"
+      }
+    },
+    "p_council": {
+      "gen/board": {
+        "source": "COUNCIL — AGENDA\n1. Welcome week\n2. Peer support (cont.)\n3. Winter gala",
+        "fr": "CONSEIL — ORDRE DU JOUR\n1. Semaine d’accueil\n2. Entraide entre élèves (suite)\n3. Gala d’hiver",
+        "es": "CONSEJO — ORDEN DEL DÍA\n1. Semana de bienvenida\n2. Apoyo entre compañeros (cont.)\n3. Gala de invierno"
+      }
+    },
+    "p_s_kaist": {
+      "gen/board": {
+        "source": "KAIST Summer Camp\nStructures 101\nσ = F / A",
+        "fr": "Stage d’été du KAIST\nBases des structures\nσ = F / A",
+        "es": "Curso de verano del KAIST\nEstructuras básicas\nσ = F / A"
+      }
+    },
+    "p_s_wall": {
+      "gen/screen": {
+        "source": "statics_v3.py\n> load test: 4.2 kg\n> PASS",
+        "fr": "statics_v3.py\n> test de charge : 4,2 kg\n> RÉUSSI",
+        "es": "statics_v3.py\n> prueba de carga: 4,2 kg\n> APROBADA"
+      }
+    },
+    "p_lib": {
+      "meta/extra/0/0": {
+        "source": "Shared",
+        "fr": "Partage",
+        "es": "Compartido"
+      }
+    },
+    "p_hidden_sehyun": {
+      "meta/extra/0/0": {
+        "source": "Shared",
+        "fr": "Partage",
+        "es": "Compartido"
+      },
+      "meta/extra/0/1": {
+        "source": "Instagram DM → lee.jaehyun, 21:31",
+        "fr": "MP Instagram → lee.jaehyun, 21 h 31",
+        "es": "Mensaje de Instagram → lee.jaehyun, 21:31"
+      }
+    },
+    "p_sj_scene1": {
+      "meta/extra/0/0": {
+        "source": "Note",
+        "fr": "Remarque",
+        "es": "Nota"
+      },
+      "meta/extra/0/1": {
+        "source": "Taken before the unit camera arrived",
+        "fr": "Prise avant l’arrivée de l’appareil de l’unité",
+        "es": "Tomada antes de que llegara la cámara de la unidad"
+      },
+      "meta/cam": {
+        "source": "iPhone 15 Pro (personal)",
+        "fr": "iPhone 15 Pro (personnel)",
+        "es": "iPhone 15 Pro (personal)"
+      }
+    },
+    "p_j_y_shot1": {
+      "meta/extra/0/0": {
+        "source": "Album",
+        "fr": "Album",
+        "es": "Álbum"
+      },
+      "meta/extra/0/1": {
+        "source": "Hidden",
+        "fr": "Caché",
+        "es": "Oculto"
+      },
+      "gen/lines/0/x": {
+        "source": "she's not waking up properly",
+        "fr": "elle se réveille pas vraiment",
+        "es": "no se despierta bien"
+      },
+      "gen/lines/1/x": {
+        "source": "it's what i brought. it's mine",
+        "fr": "c’est moi qui l’ai apporté. c’est à moi",
+        "es": "es lo que traje yo. es mío"
+      },
+      "gen/lines/2/x": {
+        "source": "if anyone asks i was never here tonight",
+        "fr": "si on vous demande j’étais pas là ce soir",
+        "es": "si preguntan yo no estuve aquí esta noche"
+      }
+    },
+    "p_t_film3": {
+      "gen/titles/0": {
+        "source": "Calculus II",
+        "fr": "Calcul II",
+        "es": "Cálculo II"
+      },
+      "gen/titles/1": {
+        "source": "Physics",
+        "fr": "Physique",
+        "es": "Física"
+      },
+      "gen/titles/2": {
+        "source": "Statics",
+        "fr": "Statique",
+        "es": "Estática"
+      },
+      "gen/titles/3": {
+        "source": "Lit. Anthology",
+        "fr": "Anthologie littéraire",
+        "es": "Antología literaria"
+      },
+      "gen/titles/4": {
+        "source": "SAT Math",
+        "fr": "Maths du SAT",
+        "es": "Matemáticas del SAT"
+      },
+      "gen/titles/5": {
+        "source": "History",
+        "fr": "Histoire",
+        "es": "Historia"
+      }
+    },
+    "p_sjw_court": {
+      "meta/cam": {
+        "source": "iPhone 16e (issued) · Det. Kim S.",
+        "fr": "iPhone 16e (de service) · Insp. Kim S.",
+        "es": "iPhone 16e (de servicio) · Insp. Kim S."
+      }
+    },
+    "p_sjw_shoes": {
+      "meta/cam": {
+        "source": "iPhone 16e (issued) · Det. Kim S.",
+        "fr": "iPhone 16e (de service) · Insp. Kim S.",
+        "es": "iPhone 16e (de servicio) · Insp. Kim S."
+      }
+    },
+    "p_sj_cctv": {
+      "gen/cam": {
+        "source": "CAM 04  MAIN BLDG E-ENTR",
+        "fr": "CAM 04 BÂT. PRINCIPAL ENTRÉE EST",
+        "es": "CÁM. 04 EDIF. PRINCIPAL ENTR. E"
+      }
+    },
+    "p_news_roof": {
+      "gen/cam": {
+        "source": "CAM R2  ROOF (BACKUP SRV)",
+        "fr": "CAM R2 TOIT (SERVEUR DE SECOURS)",
+        "es": "CÁM. R2 AZOTEA (RESPALDO)"
+      },
+      "gen/label": {
+        "source": "released by the school board",
+        "fr": "rendues publiques par le conseil d’administration de l’école",
+        "es": "publicado por el consejo escolar"
+      }
+    },
+    "p_s_unfilt_shot": {
+      "gen/post/cap": {
+        "source": "spotted: scholarship boy studying alone AGAIN. does he ever go home 😭  — mingyu.dunk LMAOOO · lee.jaehyun 🤡 · parkjimin.13 😂😂",
+        "fr": "repéré : le boursier qui révise ENCORE tout seul. il rentre jamais chez lui ou quoi 😭  — mingyu.dunk MDRRR · lee.jaehyun 🤡 · parkjimin.13 😂😂",
+        "es": "visto: el becado estudiando solo OTRA VEZ. nunca se va a su casa o qué 😭  — mingyu.dunk JAJAJA · lee.jaehyun 🤡 · parkjimin.13 😂😂"
+      }
+    },
+    "p_s_unfilt_shot2": {
+      "gen/post/cap": {
+        "source": "the scholarship wing’s new fit 🧥 (it was new in 2019)  — parkjimin.13 liked this",
+        "fr": "la nouvelle tenue du dortoir des boursiers 🧥 (elle était neuve en 2019)  — aimé par parkjimin.13",
+        "es": "el look nuevo del ala de becados 🧥 (era nuevo en 2019)  — le gustó a parkjimin.13"
+      }
+    },
+    "p_cctv1": {
+      "gen/label": {
+        "source": "SUBJECT 1 · alone",
+        "fr": "INDIVIDU 1 · seul",
+        "es": "SUJETO 1 · solo"
+      }
+    },
+    "p_cctv2": {
+      "gen/label": {
+        "source": "ENHANCED · probable IDs",
+        "fr": "IMAGE AMÉLIORÉE · identités probables",
+        "es": "AMPLIACIÓN · identidades probables"
+      }
+    },
+    "p_cctv3": {
+      "gen/label": {
+        "source": "EXIT · three subjects",
+        "fr": "SORTIE · trois personnes",
+        "es": "SALIDA · tres personas"
+      }
+    }
+  },
+  "docs": {
+    "d_nj_conf": {
+      "conf": {
+        "source": "CONFIDENTIAL · DRAFT · DO NOT FILE WITHOUT AUTHORISATION",
+        "fr": "CONFIDENTIEL · BROUILLON · NE PAS VERSER AU DOSSIER SANS AUTORISATION",
+        "es": "CONFIDENCIAL · BORRADOR · NO INCORPORAR AL EXPEDIENTE SIN AUTORIZACIÓN"
+      }
+    },
+    "d_registry": {
+      "conf": {
+        "source": "RESTRICTED",
+        "fr": "ACCÈS RESTREINT",
+        "es": "ACCESO RESTRINGIDO"
+      }
+    }
+  },
+  "contacts": {
+    "k_j_hoseok": {
+      "birthday": {
+        "source": "February 18",
+        "fr": "18 février",
+        "es": "18 de febrero"
+      }
+    },
+    "k_j_jihyun": {
+      "birthday": {
+        "source": "February 14, 2012",
+        "fr": "14 février 2012",
+        "es": "14 de febrero de 2012"
+      }
+    },
+    "k_h_jimin": {
+      "birthday": {
+        "source": "October 13",
+        "fr": "13 octobre",
+        "es": "13 de octubre"
+      }
+    },
+    "k_sj_s": {
+      "birthday": {
+        "source": "August 15, 2007",
+        "fr": "15 août 2007",
+        "es": "15 de agosto de 2007"
+      }
+    },
+    "k_s_mom": {
+      "phone": {
+        "source": "Restricted (family)",
+        "fr": "Accès restreint (famille)",
+        "es": "Restringido (familia)"
+      }
+    },
+    "k_s_hyung": {
+      "phone": {
+        "source": "Restricted (family)",
+        "fr": "Accès restreint (famille)",
+        "es": "Restringido (familia)"
+      }
+    }
+  },
+  "playlists": {
+    "pl_j_practice": {
+      "title": {
+        "source": "library",
+        "fr": "bibli",
+        "es": "biblioteca"
+      },
+      "description": {
+        "source": "for getting through senior study",
+        "fr": "pour tenir jusqu’à la fin de l’étude",
+        "es": "para sobrevivir a las horas de estudio del último año"
+      }
+    },
+    "pl_j_commute": {
+      "title": {
+        "source": "on the way",
+        "fr": "dans les transports",
+        "es": "de camino"
+      },
+      "description": {
+        "source": "Jihyun gets one skip per bus ride. one.",
+        "fr": "Jihyun peut passer UNE chanson par trajet. une.",
+        "es": "Jihyun puede saltarse una canción por viaje en bus. una."
+      }
+    },
+    "pl_t_film": {
+      "title": {
+        "source": "film rolls",
+        "fr": "pellicules",
+        "es": "rollos de película"
+      },
+      "description": {
+        "source": "stuff I can walk to without counting my steps",
+        "fr": "pour marcher sans compter mes pas",
+        "es": "para caminar sin ir contando los pasos"
+      }
+    },
+    "pl_t_home": {
+      "title": {
+        "source": "room",
+        "fr": "ma chambre",
+        "es": "mi cuarto"
+      },
+      "description": {
+        "source": "quiet enough for the wall between my room and next door",
+        "fr": "le mur entre les deux chambres est vraiment pas épais",
+        "es": "lo bastante suave para que no se oiga en el cuarto de al lado"
+      }
+    },
+    "pl_s_study": {
+      "title": {
+        "source": "3f",
+        "fr": "3e étage",
+        "es": "3.er piso"
+      },
+      "description": {
+        "source": "for working in the library",
+        "fr": "pour travailler à la bibliothèque",
+        "es": "para estudiar en la biblioteca"
+      }
+    },
+    "pl_s_bus": {
+      "title": {
+        "source": "the empty bus",
+        "fr": "le bus vide",
+        "es": "el bus vacío"
+      },
+      "description": {
+        "source": "last three are for the bit after the tunnel",
+        "fr": "les trois dernières c’est pour après le tunnel",
+        "es": "las tres últimas son para cuando sales del túnel"
+      }
+    },
+    "pl_j_repeat": {
+      "title": {
+        "source": "on repeat",
+        "fr": "en boucle",
+        "es": "en bucle"
+      },
+      "description": {
+        "source": "this was supposed to be temporary",
+        "fr": "à la base c’était provisoire",
+        "es": "se suponía que esto era temporal"
+      }
+    },
+    "pl_t_jazz": {
+      "title": {
+        "source": "sunday records",
+        "fr": "disques du dimanche",
+        "es": "discos del domingo"
+      },
+      "description": {
+        "source": "coffee & records",
+        "fr": "café et vinyles",
+        "es": "café y vinilos"
+      }
+    },
+    "pl_t_walk": {
+      "title": {
+        "source": "walk home",
+        "fr": "sur le chemin du retour",
+        "es": "de vuelta a casa"
+      }
+    }
+  }
+}

@@ -196,7 +196,12 @@ async function investigate({ language, ending, explore, stop }) {
     await phone(work);ui.openEvidence({v:'interview',id});
     const sel='.iv-actions [data-a="ivAddendum"][data-i="'+aid+'"]';
     await until(()=>button(sel),'supplement unavailable '+id+':'+aid);input(sel);await wait(60);
-    if(N.ivBusy(N.S.iv[id]))input('.iv-actions [data-a="ivReadNow"]');
+    // On touch WebKit the transcript may repaint later than the next animation frame.
+    // Wait for either natural completion or the actual fast-forward control.
+    const readNow='.iv-actions [data-a="ivReadNow"]';
+    await until(()=>!N.ivBusy(N.S.iv[id])||!!button(readNow),'no transcript control '+id+':'+aid);
+    if(N.ivBusy(N.S.iv[id]))input(readNow);
+    await until(()=>!N.ivBusy(N.S.iv[id]),'supplement still busy '+id+':'+aid);
     if(!N.S.iv[id].addenda[aid])throw Error('Supplement not recorded '+aid);
     console.log('QA supplement '+id+':'+aid);
   }
@@ -273,7 +278,9 @@ async function investigate({ language, ending, explore, stop }) {
     saved:N.S.savedOrder.length,transcripts:watched.size};
 }
 async function route(browser,opt,after) {
-  const page=await browser.newPage({viewport:opt.explore?{width:1280,height:900}:{width:375,height:667}});
+  const page=await browser.newPage(opt.mobile?{
+    viewport:{width:390,height:844},hasTouch:true,isMobile:true,reducedMotion:opt.reduce?'reduce':'no-preference'
+  }:{viewport:opt.explore?{width:1280,height:900}:{width:375,height:667}});
   const errors=[];page.on('pageerror',e=>errors.push(String(e)));
   page.on('console',m=>{if(m.text().startsWith('QA '))console.log(opt.language,m.text());});
   await page.addInitScript(()=>{window.NS_FAST=.002;});
