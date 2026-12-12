@@ -1,0 +1,634 @@
+{
+  "c_sjw_nj": {
+    "n1": {
+      "source": "Running 15 min late. Did the Chief call you too?",
+      "fr": "J'aurai 15 min de retard. Le commissaire t'a appelé aussi ?",
+      "es": "Voy con 15 min de retraso. ¿Te llamó también el comisario?"
+    },
+    "n2": {
+      "source": "Just leaving now.",
+      "fr": "Je pars à l'instant.",
+      "es": "Estoy saliendo ahora."
+    },
+    "finished": {
+      "source": "First interviews done. Are you coming up to the conference room?",
+      "fr": "Premières auditions terminées. Tu montes en salle de réunion ?",
+      "es": "Ya terminaron los primeros interrogatorios. ¿Subes a la sala de reuniones?"
+    },
+    "fivemin": {
+      "source": "Five minutes.",
+      "fr": "Cinq minutes.",
+      "es": "Cinco minutos."
+    },
+    "n5": {
+      "source": "Before you send that off, have a look at the paragraph on lividity. Last line.",
+      "fr": "Avant d'envoyer ça, regarde le paragraphe sur les lividités. Dernière ligne.",
+      "es": "Antes de enviarlo, échale un vistazo al párrafo sobre las livideces. Última línea."
+    },
+    "n6": {
+      "source": "I saw it. The examiner says he can’t rule it out. Attach the full report.",
+      "fr": "Je l'ai vu. Le médecin légiste dit qu'il ne peut pas exclure cette possibilité. Joins le rapport complet.",
+      "es": "Lo vi. El médico forense dice que no puede descartarlo. Adjunta el informe completo."
+    },
+    "n7": {
+      "source": "Hoseok asked who gets to read his statement. Twice. Did he ask you that too?",
+      "fr": "Hoseok a demandé qui aurait accès à sa déposition. Deux fois. Il te l'a demandé aussi ?",
+      "es": "Hoseok preguntó quién iba a tener acceso a su declaración. Dos veces. ¿Te lo preguntó a ti también?"
+    },
+    "n8": {
+      "source": "Try him again with the others out of earshot.",
+      "fr": "Réinterroge-le sans que les autres puissent entendre.",
+      "es": "Vuelve a hablar con él donde los demás no puedan oírlo."
+    },
+    "n9": {
+      "source": "Taking today off. Personal.",
+      "fr": "Je prends ma journée. Raisons personnelles.",
+      "es": "Me tomo el día libre. Motivos personales."
+    },
+    "n10": {
+      "source": "Alright. I'll take the calls.",
+      "fr": "D'accord. Je m'occupe des appels.",
+      "es": "De acuerdo. Yo me encargo de las llamadas."
+    }
+  },
+  "c_sjw_chief": {
+    "carafe1": {
+      "source": "Are you by the kitchenette? Does the new coffee pot fit in the cupboard?",
+      "fr": "Tu es près de la kitchenette ? La nouvelle cafetière rentre dans le placard ?",
+      "es": "¿Estás cerca de la cocina? ¿Cabe la cafetera nueva en el armario?"
+    },
+    "carafe2": {
+      "source": "It fits. The cupboard won’t shut.",
+      "fr": "Elle rentre. Le placard ne ferme plus.",
+      "es": "Cabe. El armario no cierra."
+    },
+    "carafe3": {
+      "source": "Try turning it sideways.",
+      "fr": "Essaie de la tourner de côté.",
+      "es": "Prueba a ponerla de lado."
+    },
+    "extra_n1": {
+      "source": "You’re on my morning sheet. Are you coming in?",
+      "fr": "Tu es sur mon planning de ce matin. Tu viens ?",
+      "es": "Figuras en mi cuadrante de esta mañana. ¿Vienes?"
+    },
+    "extra_rota": {
+      "source": "I’m off today. It was approved Friday, it’s on the amended rota",
+      "fr": "Je suis en repos aujourd'hui. Ça a été validé vendredi, c'est sur le planning rectifié",
+      "es": "Hoy tengo el día libre. Se aprobó el viernes, figura en el cuadrante actualizado"
+    },
+    "extra_n3": {
+      "source": "My mistake. I have the old rota.",
+      "fr": "Autant pour moi. J'ai l'ancien planning.",
+      "es": "Error mío. Tengo el cuadrante antiguo."
+    },
+    "extra_n4": {
+      "source": "Call me when you’re up. Hanseong Academy, a student. It’s the mayor’s son",
+      "fr": "Appelle-moi quand tu seras debout. Académie Hanseong, un élève. C'est le fils du maire",
+      "es": "Llámame cuando te levantes. Academia Hanseong, un alumno. Es el hijo del alcalde"
+    },
+    "extra_n5": {
+      "source": "I'm up. Send me the address.",
+      "fr": "Je suis debout. Envoie-moi l'adresse.",
+      "es": "Ya estoy despierto. Mándame la dirección."
+    },
+    "n1": {
+      "source": "Mayor's office has rung twice. I need something for press by noon. Facts only. Keep the family out of it.",
+      "fr": "Le cabinet du maire a appelé deux fois. Il me faut des éléments pour la presse avant midi. Uniquement les faits. Laisse la famille en dehors de ça.",
+      "es": "El despacho del alcalde ha llamado dos veces. Necesito información para la prensa antes del mediodía. Solo hechos. Deja a la familia al margen."
+    },
+    "n2": {
+      "source": "Understood.",
+      "fr": "Compris.",
+      "es": "Entendido."
+    },
+    "n3": {
+      "source": "What can I report to the Commissioner at this stage?",
+      "fr": "Qu'est-ce que je peux communiquer au directeur à ce stade ?",
+      "es": "¿De qué puedo informar al jefe de policía por ahora?"
+    },
+    "n4": {
+      "source": "Scene consistent with a fall. Interviews ongoing. No evidence of anyone else on the roof.",
+      "fr": "Les constatations sont compatibles avec une chute. Auditions en cours. Aucun élément attestant la présence d'une autre personne sur le toit.",
+      "es": "La escena es compatible con una caída. Interrogatorios en curso. No hay pruebas de la presencia de otra persona en la azotea."
+    },
+    "n5": {
+      "source": "Use that wording for now. I want a call if it changes.",
+      "fr": "Garde cette formulation pour l'instant. Appelle-moi si ça change.",
+      "es": "Utiliza esa formulación por ahora. Llámame si hay algún cambio."
+    }
+  },
+  "c_sj_mom": {
+    "mittens1": {
+      "source": "Seokjin-ah I found your old school mittens in the linen cupboard. Shall I keep them?",
+      "fr": "Seokjin-ah, j'ai retrouvé tes vieilles moufles d'école dans l'armoire à linge. Je les garde ?",
+      "es": "Seokjin-ah, encontré tus manoplas del colegio en el armario de la ropa de cama. ¿Las guardo?"
+    },
+    "mittens2": {
+      "source": "Mom 😂 They're going to be a bit small",
+      "fr": "Maman 😂 Elles vont être un peu petites",
+      "es": "Mamá 😂 Me van a quedar un poco pequeñas"
+    },
+    "mittens3": {
+      "source": "I embroidered your name on those myself. I can't throw them away.",
+      "fr": "J'ai brodé ton prénom dessus moi-même. Je n'arrive pas à les jeter.",
+      "es": "Yo misma les bordé tu nombre. No soy capaz de tirarlas."
+    },
+    "mittens4": {
+      "source": "Okay keep them. I'll take them next time.",
+      "fr": "D'accord, garde-les. Je les prendrai la prochaine fois.",
+      "es": "Vale, guárdalas. Me las llevo la próxima vez."
+    },
+    "n1": {
+      "source": "Seokjin-ah. The school called. Sehyun. Please come.",
+      "fr": "Seokjin-ah. Le lycée a appelé. Sehyun. Viens, s'il te plaît.",
+      "es": "Seokjin-ah. Han llamado del colegio. Sehyun. Ven, por favor."
+    },
+    "iknow": {
+      "source": "I know, Mom. I'm on my way.",
+      "fr": "Je sais, maman. Je suis en route.",
+      "es": "Lo sé, mamá. Estoy de camino."
+    },
+    "n3": {
+      "source": "Mom, the department says it's closed. Detective Park says there's nothing more.",
+      "fr": "Maman, le service dit que l'enquête est classée. L'inspecteur Park dit qu'il n'y a rien de plus.",
+      "es": "Mamá, en comisaría dicen que el caso está cerrado. El detective Park dice que no hay nada más."
+    },
+    "n4": {
+      "source": "Then it's closed. Let him rest.",
+      "fr": "Alors c'est fini. Laisse-le reposer en paix.",
+      "es": "Entonces se acabó. Déjalo descansar en paz."
+    },
+    "n5": {
+      "source": "You've been looking after everyone. Have you had anything to eat today?",
+      "fr": "Tu t'occupes de tout le monde. Tu as mangé quelque chose aujourd'hui ?",
+      "es": "Estás pendiente de todo el mundo. ¿Has comido algo hoy?"
+    },
+    "n6": {
+      "source": "I tried again, Mom. They said no.",
+      "fr": "J'ai réessayé, maman. Ils ont refusé.",
+      "es": "Lo intenté otra vez, mamá. Me dijeron que no."
+    },
+    "n7": {
+      "source": "Tried what?",
+      "fr": "Tu as essayé quoi ?",
+      "es": "¿Qué intentaste?"
+    },
+    "n8": {
+      "source": "Nothing. Work.",
+      "fr": "Rien. Le travail.",
+      "es": "Nada. Cosas del trabajo."
+    },
+    "extra_n1": {
+      "source": "I left soup on your step. Doenjang. It’s still hot",
+      "fr": "J'ai laissé de la soupe devant ta porte. Du doenjang. Elle est encore chaude",
+      "es": "Te dejé sopa delante de la puerta. De doenjang. Todavía está caliente"
+    },
+    "extra_n2": {
+      "source": "Got it. Thank you, Mom",
+      "fr": "Je l'ai récupérée. Merci, maman",
+      "es": "Ya la recogí. Gracias, mamá"
+    },
+    "extra_n3": {
+      "source": "Come and eat here next time instead of just bringing the pot back.",
+      "fr": "Viens manger ici la prochaine fois au lieu de juste me rapporter la casserole.",
+      "es": "La próxima vez ven a comer aquí, en vez de venir solo a devolverme la olla."
+    },
+    "extra_n4": {
+      "source": "Left your pot by the register on my way to work",
+      "fr": "J'ai laissé ta casserole près de la caisse en allant au travail",
+      "es": "Dejé tu olla junto a la caja de camino al trabajo"
+    },
+    "extra_n5": {
+      "source": "There was an envelope inside",
+      "fr": "Il y avait une enveloppe dedans",
+      "es": "Había un sobre dentro"
+    },
+    "extra_n6": {
+      "source": "For the electricity. Use it please",
+      "fr": "Pour l'électricité. Sers-t'en, s'il te plaît",
+      "es": "Para la luz. Úsalo, por favor"
+    },
+    "n9": {
+      "source": "Just saw the news. It's Sehyun's school again. Are you on that case?",
+      "fr": "Je viens de voir les infos. Encore le lycée de Sehyun. Tu es chargé de cette affaire ?",
+      "es": "Acabo de ver las noticias. Otra vez el colegio de Sehyun. ¿Llevas tú ese caso?"
+    },
+    "justacase": {
+      "source": "I'm fine, Mom. It's just a case.",
+      "fr": "Ça va, maman. C'est juste une affaire.",
+      "es": "Estoy bien, mamá. Es solo un caso."
+    },
+    "n11": {
+      "source": "One year today. I went to the columbarium. I told him you're working hard.",
+      "fr": "Un an aujourd'hui. Je suis allée au columbarium. Je lui ai dit que tu travaillais beaucoup.",
+      "es": "Hoy hace un año. Fui al columbario. Le conté que estás trabajando mucho."
+    },
+    "n12": {
+      "source": "I'll go next Sunday.",
+      "fr": "J'irai dimanche prochain.",
+      "es": "Iré el próximo domingo."
+    },
+    "n13": {
+      "source": "There's rice in the freezer. You can heat it in the container. Call me when you get home.",
+      "fr": "Il y a du riz au congélateur. Tu peux le réchauffer dans la boîte. Appelle-moi quand tu rentreras.",
+      "es": "Hay arroz en el congelador. Puedes calentarlo en el recipiente. Llámame cuando llegues a casa."
+    }
+  },
+  "c_sj_nj": {
+    "mandarin1": {
+      "source": "Jiwoo says thank you for the mandarins. There are only two of us you know 😂",
+      "fr": "Jiwoo te remercie pour les mandarines. On est que deux à la maison tu sais 😂",
+      "es": "Jiwoo te da las gracias por las mandarinas. Solo somos dos en casa, ya sabes 😂"
+    },
+    "mandarin2": {
+      "source": "Tell that to my mother. She packed them.",
+      "fr": "Dis ça à ma mère. C'est elle qui a rempli le carton.",
+      "es": "Díselo a mi madre. Las puso ella."
+    },
+    "mandarin3": {
+      "source": "No thanks. We'll manage.",
+      "fr": "Non merci. On va se débrouiller.",
+      "es": "No, gracias. Nos las arreglamos."
+    },
+    "offtoday": {
+      "source": "You okay? You seemed off today.",
+      "fr": "Ça va ? Tu avais l'air ailleurs aujourd'hui.",
+      "es": "¿Estás bien? Hoy te noté raro."
+    },
+    "justtired": {
+      "source": "Fine. Just tired. See you tomorrow.",
+      "fr": "Ça va. Juste fatigué. À demain.",
+      "es": "Bien. Solo cansado. Hasta mañana."
+    },
+    "n3": {
+      "source": "The 2025 footage came through. It's in the file. You should see it too.",
+      "fr": "On a reçu les images de 2025. Elles sont au dossier. Tu devrais les regarder aussi.",
+      "es": "Llegaron las grabaciones de 2025. Están en el expediente. Deberías verlas tú también."
+    },
+    "n4": {
+      "source": "I'll look in the morning.",
+      "fr": "Je regarderai demain matin.",
+      "es": "Las veré por la mañana."
+    }
+  },
+  "c_nj_tae": {
+    "n1": {
+      "source": "thank you for not making me go through it all again",
+      "fr": "merci de pas m'avoir obligé à tout raconter encore une fois",
+      "es": "gracias por no hacerme pasar por todo eso otra vez"
+    },
+    "n2": {
+      "source": "You've done enough for today. Make sure you keep your copy of the statement.",
+      "fr": "Tu en as assez fait pour aujourd'hui. Pense à garder ton exemplaire de la déposition.",
+      "es": "Ya has hecho suficiente por hoy. Asegúrate de guardar tu copia de la declaración."
+    },
+    "n3": {
+      "source": "you didn't answer my question on the bench",
+      "fr": "vous avez pas répondu à ma question sur le banc",
+      "es": "no me respondió a lo que le pregunté en el banco"
+    },
+    "n4": {
+      "source": "I know.",
+      "fr": "Je sais.",
+      "es": "Lo sé."
+    },
+    "n5": {
+      "source": "what are you going to do?",
+      "fr": "vous allez faire quoi ?",
+      "es": "qué va a hacer?"
+    },
+    "dontknow": {
+      "source": "I don't know yet. I'll tell you when I do.",
+      "fr": "Je ne sais pas encore. Je te le dirai quand je saurai.",
+      "es": "Todavía no lo sé. Te lo diré cuando lo sepa."
+    },
+    "dahye": {
+      "source": "Dahye stood up. at the assembly. then everyone did",
+      "fr": "Dahye s'est levée. à la réunion. puis tout le monde s'est levé",
+      "es": "Dahye se puso de pie. en la asamblea. luego todos hicieron lo mismo"
+    },
+    "n8": {
+      "source": "they said his name. out loud. in that room",
+      "fr": "ils ont dit son nom. à voix haute. dans cette salle",
+      "es": "dijeron su nombre. en voz alta. en esa sala"
+    },
+    "n9": {
+      "source": "Did you get a chance to speak to her afterwards?",
+      "fr": "Tu as pu lui parler après ?",
+      "es": "¿Pudiste hablar con ella después?"
+    }
+  },
+  "c_nj_wife": {
+    "puzzle1": {
+      "source": "did you finish the puzzle after i went to bed??",
+      "fr": "t'as fini le puzzle après que je suis allée me coucher ??",
+      "es": "terminaste el puzle después de que me fui a dormir??"
+    },
+    "puzzle2": {
+      "source": "Almost. Left you the window.",
+      "fr": "Presque. Je t'ai laissé la fenêtre.",
+      "es": "Casi. Te dejé la ventana."
+    },
+    "puzzle3": {
+      "source": "you left me the beige bit 😭",
+      "fr": "tu m'as laissé le bout tout beige 😭",
+      "es": "me dejaste la parte beige 😭"
+    },
+    "puzzle4": {
+      "source": "It has a window 😂",
+      "fr": "Il y a une fenêtre dessus 😂",
+      "es": "Tiene una ventana 😂"
+    },
+    "n1": {
+      "source": "it's nearly 3. the porch light is still on for you",
+      "fr": "il est presque 3h. j'ai laissé la lumière de l'entrée allumée pour toi",
+      "es": "son casi las 3. te dejé la luz de la entrada encendida"
+    },
+    "n2": {
+      "source": "Sorry, love. Pulled an old file. I need to check something I signed.",
+      "fr": "Désolé, mon cœur. J'ai ressorti un ancien dossier. Il faut que je vérifie quelque chose que j'ai signé.",
+      "es": "Perdón, amor. Saqué un expediente antiguo. Tengo que comprobar algo que firmé."
+    },
+    "ed_copy": {
+      "source": "is this about busan",
+      "fr": "c'est à propos de busan",
+      "es": "es por lo de busan"
+    },
+    "ed_copy2": {
+      "source": "The week we were away, yes",
+      "fr": "La semaine où on était partis, oui",
+      "es": "La semana en que estuvimos fuera, sí"
+    },
+    "ed_copy3": {
+      "source": "you signed something while we were away?",
+      "fr": "t'as signé un truc pendant qu'on était partis ?",
+      "es": "firmaste algo mientras estábamos fuera?"
+    },
+    "ed_copy4": {
+      "source": "When we got back. I remember complaining about the pile on my desk",
+      "fr": "À notre retour. Je me souviens m'être plaint de la pile de dossiers sur mon bureau",
+      "es": "Cuando volvimos. Recuerdo que me quejé de la montaña de papeles que tenía en el escritorio"
+    },
+    "ed_copy5": {
+      "source": "are you in trouble namjoon",
+      "fr": "t'as des ennuis namjoon",
+      "es": "estás en problemas namjoon"
+    },
+    "n3": {
+      "source": "namjoon did you even leave the station",
+      "fr": "namjoon t'es au moins sorti du commissariat",
+      "es": "namjoon al menos saliste de comisaría"
+    },
+    "n4": {
+      "source": "In the car. I'll be home soon.",
+      "fr": "Je suis dans la voiture. Je rentre bientôt.",
+      "es": "Estoy en el coche. Llegaré pronto."
+    },
+    "n5": {
+      "source": "pull over and call me if you're too tired to drive",
+      "fr": "arrête-toi et appelle-moi si t'es trop fatigué pour conduire",
+      "es": "para y llámame si estás demasiado cansado para conducir"
+    },
+    "n6": {
+      "source": "please come home. if you change your mind again in the morning i'll drive you back myself",
+      "fr": "rentre stp. si tu changes encore d'avis demain matin je te ramène moi-même",
+      "es": "ven a casa por favor. si mañana vuelves a cambiar de opinión te llevo yo"
+    }
+  },
+  "c_nj_sj": {
+    "mandarin1": {
+      "source": "Jiwoo says thank you for the mandarins. There are only two of us you know 😂",
+      "fr": "Jiwoo te remercie pour les mandarines. On est que deux à la maison tu sais 😂",
+      "es": "Jiwoo te da las gracias por las mandarinas. Solo somos dos en casa, ya sabes 😂"
+    },
+    "mandarin2": {
+      "source": "Tell that to my mother. She packed them.",
+      "fr": "Dis ça à ma mère. C'est elle qui a rempli le carton.",
+      "es": "Díselo a mi madre. Las puso ella."
+    },
+    "mandarin3": {
+      "source": "No thanks. We'll manage.",
+      "fr": "Non merci. On va se débrouiller.",
+      "es": "No, gracias. Nos las arreglamos."
+    },
+    "n1": {
+      "source": "You okay? You seemed off today.",
+      "fr": "Ça va ? Tu avais l'air ailleurs aujourd'hui.",
+      "es": "¿Estás bien? Hoy te noté raro."
+    },
+    "n2": {
+      "source": "Fine. Just tired. See you tomorrow.",
+      "fr": "Ça va. Juste fatigué. À demain.",
+      "es": "Bien. Solo cansado. Hasta mañana."
+    },
+    "feb_n3": {
+      "source": "The 2025 footage came through. It's in the file. You should see it too.",
+      "fr": "On a reçu les images de 2025. Elles sont au dossier. Tu devrais les regarder aussi.",
+      "es": "Llegaron las grabaciones de 2025. Están en el expediente. Deberías verlas tú también."
+    },
+    "feb_n4": {
+      "source": "I'll look in the morning.",
+      "fr": "Je regarderai demain matin.",
+      "es": "Las veré por la mañana."
+    },
+    "n3": {
+      "source": "I need time.",
+      "fr": "J'ai besoin de temps.",
+      "es": "Necesito tiempo."
+    },
+    "notgoing": {
+      "source": "Take all the time you need. I'm not going anywhere.",
+      "fr": "Prends tout le temps qu'il te faudra. Je ne bouge pas.",
+      "es": "Tómate todo el tiempo que necesites. No me voy a ninguna parte."
+    },
+    "n5": {
+      "source": "Your desk is empty.",
+      "fr": "Ton bureau est vide.",
+      "es": "Tu escritorio está vacío."
+    },
+    "n6": {
+      "source": "Seokjin.",
+      "fr": "Seokjin.",
+      "es": "Seokjin."
+    }
+  },
+  "c_x_press": {
+    "n1": {
+      "source": "Hello Detective Kim, Moon Iseul from the Seoul Courier. I was given your number by the press office. Can police confirm the death at Hanseong is being treated as unexplained?",
+      "fr": "Bonjour, inspecteur Kim. Moon Iseul, du Seoul Courier. Le service de presse m'a communiqué votre numéro. La police peut-elle confirmer que les circonstances du décès à Hanseong restent indéterminées ?",
+      "es": "Hola, detective Kim. Soy Moon Iseul, del Seoul Courier. El gabinete de prensa me facilitó su número. ¿Puede confirmar la policía que se está investigando la muerte en Hanseong como un fallecimiento de causa no esclarecida?"
+    },
+    "n2": {
+      "source": "Please direct any questions to the press office. I can't comment.",
+      "fr": "Veuillez adresser vos questions au service de presse. Je ne peux pas faire de commentaires.",
+      "es": "Por favor, dirija sus preguntas al gabinete de prensa. No puedo hacer declaraciones."
+    },
+    "n3": {
+      "source": "Understood. Thank you",
+      "fr": "Je comprends. Merci",
+      "es": "Entendido. Gracias"
+    },
+    "n4": {
+      "source": "We’re running a piece on the roof cameras. The school says they were out of service. Can I say police are aware of the fault?",
+      "fr": "Nous préparons un article sur les caméras du toit. Le lycée dit qu'elles étaient hors service. Puis-je écrire que la police a connaissance de cette panne ?",
+      "es": "Estamos preparando un artículo sobre las cámaras de la azotea. El colegio afirma que estaban fuera de servicio. ¿Puedo decir que la policía está al tanto de la avería?"
+    },
+    "n5": {
+      "source": "Attribute that to the school. It hasn't come from us.",
+      "fr": "Attribuez cette information au lycée. Elle ne vient pas de nous.",
+      "es": "Atribuya esa información al colegio. No procede de nosotros."
+    },
+    "n6": {
+      "source": "Understood, thank you.",
+      "fr": "Je comprends, merci.",
+      "es": "Entendido, gracias."
+    },
+    "n6b": {
+      "source": "Off the record, have you seen the thread claiming someone switched the cameras off? Parents are forwarding it to us.",
+      "fr": "Entre nous, avez-vous vu le fil qui affirme que quelqu'un a délibérément éteint les caméras ? Des parents nous le transmettent.",
+      "es": "Extraoficialmente, ¿ha visto el hilo que afirma que alguien apagó las cámaras a propósito? Hay padres que nos lo están reenviando."
+    },
+    "n6c": {
+      "source": "You’ve got the school’s statement. I have nothing to add.",
+      "fr": "Vous avez le communiqué du lycée. Je n'ai rien à ajouter.",
+      "es": "Tiene el comunicado del colegio. No tengo nada que añadir."
+    },
+    "n6d": {
+      "source": "Understood.",
+      "fr": "Compris.",
+      "es": "Entendido."
+    },
+    "n7": {
+      "source": "We're due to publish a story about the February 2025 footage this morning. If you'd like to respond before publication, please let me know.",
+      "fr": "Nous allons publier un article sur les images de février 2025 ce matin. Si vous souhaitez réagir avant publication, merci de me le faire savoir.",
+      "es": "Tenemos previsto publicar esta mañana un artículo sobre las grabaciones de febrero de 2025. Si desea responder antes de que se publique, por favor avíseme."
+    }
+  },
+  "c_sms_warmup": {
+    "count1": {
+      "source": "speaker died and all 12 of them finished the routine without it",
+      "fr": "l'enceinte a lâché et les 12 ont fini la choré sans musique",
+      "es": "se murió el altavoz y los 12 terminaron la coreo sin música"
+    },
+    "count2": {
+      "source": "SEE!!!! clapping works",
+      "fr": "TU VOIS !!!! taper dans les mains ça marche",
+      "es": "VES!!!! lo de las palmas funciona"
+    },
+    "count3": {
+      "source": "they were doing your counts out loud too",
+      "fr": "ils faisaient tes comptes à voix haute en plus",
+      "es": "encima marcaban los tiempos en voz alta como tú"
+    },
+    "count4": {
+      "source": "noooo did they do the voice",
+      "fr": "noooon ils ont imité ma voix",
+      "es": "noooo imitaron mi voz"
+    },
+    "count5": {
+      "source": "pretty accurate actually",
+      "fr": "plutôt ressemblant en vrai",
+      "es": "bastante bien la imitaron la verdad"
+    },
+    "count6": {
+      "source": "im never coming back",
+      "fr": "je reviens plus jamais",
+      "es": "no vuelvo nunca más"
+    },
+    "n1": {
+      "source": "we've done the ending 3 times without you. coming back or no?",
+      "fr": "on a fait la fin 3 fois sans toi. tu reviens ou pas ?",
+      "es": "hicimos el final 3 veces sin ti. vuelves o no?"
+    },
+    "library": {
+      "source": "cant. meeting jimin at the library after 9",
+      "fr": "je peux pas. je vois jimin à la biblio après 21h",
+      "es": "no puedo. quedé con jimin en la biblioteca después de las 9 de la noche"
+    },
+    "n3": {
+      "source": "tomorrow then. 7, studio B",
+      "fr": "demain alors. 7h, studio B",
+      "es": "mañana entonces. a las 7, estudio B"
+    },
+    "n4": {
+      "source": "send me the vid pls 😭 i'll learn it tonight",
+      "fr": "envoie la vidéo stp 😭 je l'apprends ce soir",
+      "es": "mándame el vídeo porfa 😭 me la aprendo esta noche"
+    },
+    "n5": {
+      "source": "im outside ur hall with food. it's getting cold",
+      "fr": "jsuis devant ta résidence avec à manger. ça refroidit",
+      "es": "estoy fuera de tu residencia con comida. se está enfriando"
+    },
+    "n6": {
+      "source": "you don’t have to talk. just come down",
+      "fr": "t'es pas obligé de parler. descends juste",
+      "es": "no tienes que hablar. solo baja"
+    },
+    "n7": {
+      "source": "ok",
+      "fr": "ok",
+      "es": "ok"
+    },
+    "n8": {
+      "source": "coming",
+      "fr": "j'arrive",
+      "es": "voy"
+    }
+  },
+  "c_sms_nj_lab": {
+    "n1": {
+      "source": "We've received your request for the Hanseong recording from 2025. We need the lead detective's signature on the form.",
+      "fr": "Nous avons reçu votre demande concernant l'enregistrement de Hanseong de 2025. Il nous faut la signature de l'enquêteur responsable sur le formulaire.",
+      "es": "Hemos recibido su solicitud de la grabación de Hanseong de 2025. Necesitamos la firma del detective responsable en el formulario."
+    },
+    "n2": {
+      "source": "It’s a closed 2025 file. The Chief signed it. Second page",
+      "fr": "C'est un dossier classé de 2025. Le commissaire l'a signé. Deuxième page",
+      "es": "Es un expediente cerrado de 2025. Lo firmó el comisario. Segunda página"
+    },
+    "n3": {
+      "source": "Found the signature. Give us a day, it's an older format.",
+      "fr": "Nous avons trouvé la signature. Il nous faut une journée, c'est un ancien format.",
+      "es": "Encontramos la firma. Denos un día, está en un formato antiguo."
+    },
+    "n4": {
+      "source": "It’s on the server under the 2025 file number. The original stays sealed",
+      "fr": "C'est sur le serveur, sous le numéro de dossier de 2025. L'original reste sous scellés",
+      "es": "Está en el servidor con el número de expediente de 2025. El original permanece precintado"
+    },
+    "n5": {
+      "source": "Received, thank you. I'll review it now.",
+      "fr": "Bien reçu, merci. Je vais le consulter.",
+      "es": "Recibido, gracias. Lo revisaré ahora."
+    }
+  },
+  "c_sms_nj_guard": {
+    "n1": {
+      "source": "Found the logbook for the 10th. The handwritten one, not the computer records.",
+      "fr": "J'ai retrouvé le registre du 10. Celui rempli à la main, pas les relevés informatiques.",
+      "es": "Encontré el libro de registro del día 10. El manuscrito, no los registros informáticos."
+    },
+    "n2": {
+      "source": "Thank you. Please leave it in your office. I'll collect it in person this afternoon.",
+      "fr": "Merci. Laissez-le dans votre bureau, s'il vous plaît. Je passerai le récupérer en personne cet après-midi.",
+      "es": "Gracias. Por favor, déjelo en su despacho. Pasaré a recogerlo en persona esta tarde."
+    },
+    "n3": {
+      "source": "Please don't give it to anyone in the meantime.",
+      "fr": "Ne le remettez à personne d'ici là, s'il vous plaît.",
+      "es": "Por favor, no se lo entregue a nadie hasta entonces."
+    },
+    "n4": {
+      "source": "Not even your partner?",
+      "fr": "Même pas à votre collègue ?",
+      "es": "¿Ni siquiera a su compañero?"
+    },
+    "n5": {
+      "source": "Not even him",
+      "fr": "Même pas à lui",
+      "es": "Ni siquiera a él"
+    }
+  }
+}
