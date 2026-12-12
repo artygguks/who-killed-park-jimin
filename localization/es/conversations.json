@@ -50,7 +50,7 @@
       },
       "ed_ps": {
         "source": "u left your earphones in my blazer",
-        "es": "te dejaste los audífonos en mi chaqueta"
+        "es": "te dejaste los auriculares en mi chaqueta"
       },
       "ed_ps2": {
         "source": "omg i made yuna empty her whole bag",
@@ -58,7 +58,7 @@
       },
       "ed_ps3": {
         "source": "i know i'm watching",
-        "es": "ya sé os estoy viendo"
+        "es": "ya sé los estoy viendo"
       },
       "ed_ps4": {
         "source": "COME HELP ME PUT IT ALL BACK THEN",
@@ -90,7 +90,7 @@
       },
       "n18": {
         "source": "love you. still mad at me?",
-        "es": "te quiero. sigues enfadado conmigo?"
+        "es": "te quiero. sigues molesto conmigo?"
       },
       "always": {
         "source": "no 😭 love u too",
@@ -206,7 +206,7 @@
       },
       "n32": {
         "source": "yeah. do u want rice balls or those gross chips",
-        "es": "sí. quieres bolitas de arroz o esas papas asquerosas"
+        "es": "sí. quieres bolitas de arroz o esas chips asquerosas"
       },
       "here": {
         "source": "im here where r u",
@@ -292,7 +292,7 @@
       },
       "n9": {
         "source": "Sorae booked for Jihyun's birthday on Saturday, 7 pm. Let me know if you can all make it.",
-        "es": "He reservado en Sorae el sábado a las 19:00 por el cumpleaños de Jihyun. Avisadme si podéis venir todos."
+        "es": "Reservé en Sorae el sábado a las 19:00 por el cumpleaños de Jihyun. Avísenme si pueden venir todos."
       },
       "n10": {
         "source": "I'll be there.",
@@ -304,7 +304,7 @@
       },
       "n12": {
         "source": "can we do the cake before he gets there then",
-        "es": "podemos comer la tarta antes de que llegue entonces"
+        "es": "podemos comer el pastel antes de que llegue entonces"
       },
       "n13": {
         "source": "Jihyun.",
@@ -329,6 +329,224 @@
       "n18": {
         "source": "I'll be there at 7.",
         "es": "Estaré allí a las siete."
+      }
+    },
+    "c_jihyun": {
+      "n1": {
+        "source": "hyung i have to make a bridge for friday and this thing is NOT standing",
+        "es": "hyung tengo que hacer un puente para el viernes y esta cosa NO se sostiene"
+      },
+      "n2": {
+        "source": "send me what u have",
+        "es": "mándame lo que tienes"
+      },
+      "n4": {
+        "source": "thats the truss part",
+        "es": "esa es la parte de la celosía"
+      },
+      "n5": {
+        "source": "wait that looks pretty good actually",
+        "es": "espera pues te está quedando bastante bien"
+      },
+      "n6": {
+        "source": "fix the arrows and you're done. dont restart it",
+        "es": "arregla las flechas y listo. no empieces de nuevo"
+      },
+      "n7": {
+        "source": "🥹 ok",
+        "es": "🥹 ok"
+      },
+      "crane1": {
+        "source": "hyung quick are u good at claw machines",
+        "es": "hyung rápido se te dan bien las máquinas de peluches"
+      },
+      "crane2": {
+        "source": "no why",
+        "es": "no por qué"
+      },
+      "crane3": {
+        "source": "theres a duck holding a BABY DUCK",
+        "es": "hay un pato que tiene un PATITO EN BRAZOS"
+      },
+      "crane4": {
+        "source": "ok show me the duck",
+        "es": "ok enséñame el pato"
+      },
+      "crane5": {
+        "source": "okay im out of money",
+        "es": "bueno me quedé sin dinero"
+      },
+      "crane6": {
+        "source": "... how much did you spend",
+        "es": "... cuánto te gastaste"
+      },
+      "crane7": {
+        "source": "i may have used my bus money",
+        "es": "puede que haya usado el dinero del bus"
+      },
+      "crane8": {
+        "source": "stay by the doors. coming to get you",
+        "es": "quédate junto a las puertas. voy a buscarte"
+      },
+      "n8": {
+        "source": "mom says ur too busy for my birthday",
+        "es": "mamá dice que estás muy ocupado para mi cumple"
+      },
+      "n9": {
+        "source": "mom hasn't asked me lol",
+        "es": "mamá ni me ha preguntado jajaja"
+      },
+      "n10": {
+        "source": "ill come dw. already have ur present 🤫",
+        "es": "voy a ir tranqui. ya tengo tu regalo 🤫"
+      },
+      "n11": {
+        "source": "LEGO TECHNIC???????",
+        "es": "LEGO TECHNIC???????"
+      },
+      "n12": {
+        "source": "🤐",
+        "es": "🤐"
+      },
+      "ed_patch": {
+        "source": "can u sew",
+        "es": "sabes coser"
+      },
+      "ed_patch2": {
+        "source": "what did you do",
+        "es": "qué hiciste"
+      },
+      "ed_patch3": {
+        "source": "nothing",
+        "es": "nada"
+      },
+      "ed_patch4": {
+        "source": "how hot does an iron get",
+        "es": "a qué temperatura llega una plancha"
+      },
+      "ed_patch5": {
+        "source": "put it down. call me",
+        "es": "suéltala. llámame"
+      },
+      "extra_n1": {
+        "source": "mom booked sorae for saturday",
+        "es": "mamá reservó en sorae para el sábado"
+      },
+      "extra_n2": {
+        "source": "sit next to me pls if dad sits there it's gonna be herald herald herald",
+        "es": "siéntate a mi lado porfa si se sienta papá va a ser herald herald herald"
+      },
+      "extra_n3": {
+        "source": "i’ll sit next to you",
+        "es": "me siento contigo"
+      },
+      "extra_n4": {
+        "source": "if he starts i'll ask how the budget hearings are going",
+        "es": "si empieza le pregunto qué tal van las comparecencias del presupuesto"
+      },
+      "extra_n5": {
+        "source": "HELP",
+        "es": "JAJAJA AYUDA"
+      },
+      "extra_n6": {
+        "source": "ur literally my only brother and im still picking u",
+        "es": "literal eres mi único hermano y aun así te elijo a ti"
+      },
+      "bday": {
+        "source": "hyung r u coming home saturday?? its my birthday in case u forgot 🙄 im gonna be 14, thats basically ur age",
+        "es": "hyung vienes a casa el sábado?? es mi cumple por si se te olvidó 🙄 voy a cumplir 14 o sea casi tengo tu edad"
+      }
+    },
+    "c_jmom": {
+      "perilla1": {
+        "source": "Your brother made breakfast this morning. Did he tell you?",
+        "es": "Tu hermano hizo el desayuno esta mañana. ¿Te lo ha contado?"
+      },
+      "perilla2": {
+        "source": "yeah apparently putting perilla on toast makes him a chef",
+        "es": "sí al parecer poner perilla en una tostada ya te convierte en chef"
+      },
+      "perilla3": {
+        "source": "He was so pleased with himself ❤️",
+        "es": "Estaba tan orgulloso de sí mismo ❤️"
+      },
+      "perilla4": {
+        "source": "lol i asked for seconds",
+        "es": "jajaja le pedí más"
+      },
+      "n1": {
+        "source": "Mrs. Choi said she left your breakfast in the fridge and it was still there when she got back. Did you eat?",
+        "es": "La señora Choi dice que te dejó el desayuno en la nevera y que seguía ahí cuando volvió. ¿Has comido?"
+      },
+      "n2": {
+        "source": "mom i had breakfast at school 😭",
+        "es": "mamá desayuné en la escuela 😭"
+      },
+      "n3": {
+        "source": "Your father has the budget hearings coming up. Try not to argue with him this week.",
+        "es": "Tu padre tiene pronto las comparecencias del presupuesto. Intenta no discutir con él esta semana."
+      },
+      "n4": {
+        "source": "mom when does he ever not have something coming up",
+        "es": "mamá cuándo no tiene algo encima"
+      },
+      "n5": {
+        "source": "Alright. There's some fruit in your bag, eat it today ❤️",
+        "es": "Está bien. Tienes fruta en la mochila, cómetela hoy ❤️"
+      },
+      "n6": {
+        "source": "Jimin-ah, the school called. Where are you?",
+        "es": "Jimin-ah, han llamado de la escuela. ¿Dónde estás?"
+      },
+      "n7": {
+        "source": "Please call me.",
+        "es": "Llámame, por favor."
+      },
+      "n8": {
+        "source": "Jimin-ah, call your father. Please.",
+        "es": "Jimin-ah, llama a tu padre. Por favor."
+      }
+    },
+    "c_appa": {
+      "lx_ap1": {
+        "source": "Dad are you awake? Someone fell at school. If you get a call I had nothing to do with it.",
+        "es": "Papá, ¿estás despierto? Alguien se cayó en la escuela. Si te llaman, yo no tuve nada que ver."
+      },
+      "lx_ap2": {
+        "source": "Who else have you told?",
+        "es": "¿A quién más se lo has contado?"
+      },
+      "lx_ap3": {
+        "source": "Delete this.",
+        "es": "Borra esto."
+      },
+      "n1": {
+        "source": "Kang called about the council budget. Well done. Send the figures through by Friday.",
+        "es": "Kang me llamó por el presupuesto del consejo estudiantil. Bien hecho. Envía las cifras antes del viernes."
+      },
+      "n2": {
+        "source": "Thank you, Father. I'll have them sent over.",
+        "es": "Gracias, padre. Haré que se las envíen."
+      },
+      "lx_ap4": {
+        "source": "Can you call me? It's about last February.",
+        "es": "¿Puedes llamarme? Es por lo de febrero pasado."
+      },
+      "lx_ap5": {
+        "source": "Not in writing. I’ll call from the car.",
+        "es": "Por escrito no. Te llamaré desde el coche."
+      },
+      "lx_ap6": {
+        "source": "Keep it to yourself. Deal with it quietly.",
+        "es": "Que quede entre nosotros. Resuélvelo con discreción."
+      },
+      "lx_ap7": {
+        "source": "Yes, Father.",
+        "es": "Sí, padre."
+      },
+      "n3": {
+        "source": "Call me immediately.",
+        "es": "Llámame inmediatamente."
       }
     }
   }
