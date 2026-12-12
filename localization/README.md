@@ -1,6 +1,6 @@
 # Trilingual editorial review (#145)
 
-Status: work in progress; not shipped. The author explicitly approved Spanish and a native French/English re-review on 12 December 2026. This supersedes only the old no-Spanish rule. The current reader, Writer and existing French overrides are untouched by this staging directory.
+Status: full trilingual overhaul in progress. A conservative subset of 699 French keys was shipped separately in #148/#149; Spanish remains disabled. The author explicitly approved Spanish and a native French/English re-review on 12 December 2026. This supersedes only the old no-Spanish rule. The staging directory itself is not a runtime locale. The separate interim French release preserves existing Writer overrides.
 
 ## Workflow
 
@@ -22,6 +22,7 @@ Terminology references: Apple's ES Messages support (https://support.apple.com/e
 
 - 56/56 conversations: 958/958 nonempty text messages, each with a proposed French and Spanish adaptation (1,916 localized message entries). All source snapshots verified against the conversation table, no missing entries or source-key conflicts in this pass. English was read for context and retained; a separate English editorial review remains open.
 - Instagram: 106/106 post records, 237 nonempty captions/comments, plus 9 location/highlight fields. X: 121/121 post records, 168 nonempty tweets/comments. Profiles: 41/41 account records, 42 nonempty bios/location fields. Total: 456 staged social text fields per language. Source text, author, timestamps and comment indexes validated; no canonical social content changed.
-- Remaining: review first-pass conversation and social adaptations in context; reconcile existing French Writer overrides; localize Reddit, notes, documents, emails, calendars, dynamic threads, evidence, UI, interviews, captions, endings, and other apps; implement Writer editing, search/passwords, tests and deployment.
-- No translation is currently wired into the runtime. Existing French Writer overrides must be reconciled, not automatically replaced. The English-text dictionary may have context collisions; prefer record-aware lookup when necessary.
-- Do not expose Spanish in the public selector until all supported paths are localized and tested. #143 is now merged and deployed separately; rebase against current main before integration.
+- Reddit: 18/18 threads, 182/182 titles, bodies and comments staged in French and Spanish; stable source IDs and exact English text verified with zero missing or mismatched fields.
+- Remaining: review first-pass conversation and social adaptations in context; reconcile existing French Writer overrides; localize notes, documents, emails, calendars, dynamic threads, evidence, UI, interviews, captions, endings, and other apps; implement Writer editing, search/passwords, tests and deployment.
+- The 699-key French subset is wired into the runtime on main; the rest of the reviewed material, including Spanish and Reddit, remains staged. Existing French Writer overrides must be reconciled, not automatically replaced. The English-text dictionary may have context collisions; prefer record-aware lookup when necessary.
+- Do not expose Spanish in the public selector until all supported paths are localized and tested. #143 is now merged and deployed separately; #148/#149 French interim update is live on GitHub Pages and Render; rebase against current main before further integration.
