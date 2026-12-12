@@ -12,13 +12,11 @@ assert s.count("var keys = NS.S.savedOrder.slice().reverse();")==4
 s=s.replace("var keys = NS.S.savedOrder.slice().reverse();","var keys = NS.S.savedOrder.slice().reverse().filter(k=>!k.startsWith('audio:')||NS.has('heard:'+k.slice(6)));")
 replace("return NS.itemInfo(k); }); }\n  function pickRows","return NS.itemInfo(k)&&(!k.startsWith('audio:')||NS.has('heard:'+k.slice(6))); }); }\n  function pickRows")
 replace("NS.saveItem(key); ui.sound('save'); ui.toast('Saved to Evidence', NS.ic.bookmarkFill);","if(NS.saveItem(key)){ui.sound('save'); ui.toast('Saved to Evidence', NS.ic.bookmarkFill);}")
-# Board only shows explicitly pinned people, plus the victim. Old explicit links imply a prior manual selection.
-replace("function pins() { return NS.list('board', function (b) { return b.type === 'pin' && NS.okReal(b.req); }); }","function pins() { NS.ensureManualPins();return NS.list('board', function (b) { return b.type === 'pin' && NS.okReal(b.req) && (b.char==='jimin'||NS.S.poiAdded[b.char]); }); }")
+# The shared board workspace now implements explicit people pins and hides unsolved timeline labels.
+# Retain the reader-specific People directory controls.
 replace("function onBoard(charId) { var p = NS.list('poi', function (x) { return x.char === charId && x.section !== 'inv' && NS.okReal(x.req); })[0]; return !!p || !!NS.S.poiAdded[charId]; }","function onBoard(charId) { NS.ensureManualPins();return charId==='jimin'||!!NS.S.poiAdded[charId]; }")
 replace("var board = recs.filter(function (p) { return p.section !== 'inv'; }).map(function (p) { return p.char; });","NS.ensureManualPins();var board = [];")
 replace("'People appear here as the case brings them in. You can also flag anyone with +.'","'Discover people in the case, then use + to add them yourself.'")
-replace("h.nav({ back: 'Evidence', title: 'Board' })","h.nav({ back: 'Evidence', title: 'Board', right:h.icbtn(NS.ic.plus,'poiAdd','','Flag a person') })")
-replace("esc(x.label) + '</b>' + (info ?","esc(k?x.label:NS.tr('What happened at')+' '+x.t+(NS.language()==='fr'?'\\u202f?':'?')) + '</b>' + (info ?")
 replace("var known = NS.list('characters', function (ch) { return ch.known && NS.okReal(ch.known); });","var known = NS.list('characters', function (ch) { return ch.id!=='jimin'&&ch.known && NS.okReal(ch.known); });")
 old_toggle="if (NS.S.poiAdded[id]) delete NS.S.poiAdded[id]; else { NS.S.poiAdded[id] = Date.now(); NS.flag('flagged:' + id); }"
 assert s.count(old_toggle)==2
