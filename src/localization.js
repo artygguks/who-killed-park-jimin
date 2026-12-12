@@ -27,7 +27,9 @@
       const result={key,en:source,stale:[]};
       for(const lang of ['fr','es']){
         const edit=edits?.[lang];
-        const legacy=lang==='fr'?(inline??NS.M.frenchEdits?.[source]):undefined;
+        const legacyValue=NS.M.frenchEdits?.[source], reviewed=bundled?.[3];
+        const author=reviewed && reviewed[0]===legacyValue ? reviewed[1] : legacyValue;
+        const legacy=lang==='fr'?(inline??author):undefined;
         const stale=edit?edit.source!==source:legacy==null&&bundled?.[0]!==source;
         if(stale)result.stale.push(lang);
         const text=edit?.value??legacy??bundled?.[index[lang]];

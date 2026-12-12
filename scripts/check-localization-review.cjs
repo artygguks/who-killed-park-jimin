@@ -10,6 +10,7 @@ const meta = read('content/meta.json').main;
 const dir = 'localization/review';
 const files = fs.readdirSync(path.join(root,dir)).filter(p=>/^conversations-.*\.json$/.test(p)).sort();
 const expected = new Map(), reviewed = new Set(), errors = [], collisions = [], overrides = [];
+const decisions=read('localization/french-review.json'),resolved=new Set(),corrections=[];
 const dictionaries = {fr:new Map(),es:new Map()};
 for(const [cid,c] of Object.entries(convs)) for(const m of c.msgs||[]) {
   if(typeof m.x==='string' && m.x.trim()) expected.set(cid+'/'+m.id,m.x);
@@ -26,13 +27,24 @@ for(const f of files) for(const [cid,rows] of Object.entries(read(dir+'/'+f))) {
       if(old && old.text!==r[lang]) collisions.push({lang,first:old.key,second:key});
       else dictionaries[lang].set(r.source,{key,text:r[lang]});
     }
-    if(Object.hasOwn(meta.frenchEdits||{},r.source) && meta.frenchEdits[r.source]!==r.fr)
-      overrides.push(key);
+    if(Object.hasOwn(meta.frenchEdits||{},r.source) && meta.frenchEdits[r.source]!==r.fr){
+      const d=decisions[key];
+      if(!d||d.author!==meta.frenchEdits[r.source]||d.proposal!==r.fr) overrides.push(key);
+      else {
+        resolved.add(key);
+        if(d.display){
+          if(!d.display.trim()||!d.reason?.trim())errors.push('Unexplained correction '+key);
+          corrections.push(key);
+        }
+      }
+    }
   }
 }
 const missing=[...expected.keys()].filter(k=>!reviewed.has(k));
 console.log(JSON.stringify({totalTextMessages:expected.size,reviewedMessages:expected.size-missing.length,
   missingMessages:missing.length,reviewFiles:files.length,sourceKeyCollisions:collisions,
+  reviewedOverrides:resolved.size,corrections,
+  retiredDecisions:Object.keys(decisions).filter(k=>!resolved.has(k)),
   existingFrenchOverridesRequiringReview:overrides,errors},null,2));
 if(process.argv.includes('--complete-conversations') && missing.length) {
   console.error('Conversation editorial coverage is incomplete. Do not release Spanish.');

@@ -1,0 +1,865 @@
+{
+  "c_sjw_nj/n1": {
+    "author": "J'ai 15 min de retard. Le chef t'a appelé aussi ?",
+    "proposal": "J'aurai 15 min de retard. Le commissaire t'a appelé aussi ?",
+    "reason": "Retard déjà en cours. Chef reste distinct de commissaire au message n3."
+  },
+  "c_sjw_nj/n10": {
+    "author": "D'accord. Je prends les appels.",
+    "proposal": "D'accord. Je m'occupe des appels."
+  },
+  "c_sjw_chief/carafe3": {
+    "author": "Essaie de la mettre de côté.",
+    "proposal": "Essaie de la tourner de côté.",
+    "reason": "La carafe bloque la porte du placard. La tourner sur le côté indique le geste précis.",
+    "display": "Essaie de la tourner sur le côté."
+  },
+  "c_sjw_chief/extra_n3": {
+    "author": "Au temps pour moi. J'ai l'ancien planning.",
+    "proposal": "Autant pour moi. J'ai l'ancien planning.",
+    "reason": "La formule d’excuse est correcte telle quelle."
+  },
+  "c_sjw_chief/n2": {
+    "author": "Bien compris.",
+    "proposal": "Compris."
+  },
+  "c_sjw_chief/n3": {
+    "author": "Qu'est-ce que je peux communiquer au commissaire à ce stade ?",
+    "proposal": "Qu'est-ce que je peux communiquer au directeur à ce stade ?",
+    "reason": "Commissioner désigne le commissaire. Directeur changerait la fonction."
+  },
+  "c_sj_mom/mittens1": {
+    "author": "Seokjin-ah j'ai retrouvé tes vieilles moufles d'école dans le placard à linge. Je les garde ?",
+    "proposal": "Seokjin-ah, j'ai retrouvé tes vieilles moufles d'école dans l'armoire à linge. Je les garde ?",
+    "reason": "Garder Seokjin-ah et le ton spontané de sa mère."
+  },
+  "c_sj_mom/mittens3": {
+    "author": "J'ai brodé ton prénom dessus moi-même. Je peux pas les jeter.",
+    "proposal": "J'ai brodé ton prénom dessus moi-même. Je n'arrive pas à les jeter."
+  },
+  "c_sj_mom/mittens4": {
+    "author": "Bon garde-les. Je les prendrai la prochaine fois.",
+    "proposal": "D'accord, garde-les. Je les prendrai la prochaine fois."
+  },
+  "c_sj_mom/n5": {
+    "author": "Tu t'es occupé de tout le monde. Est-ce que tu as mangé aujourd'hui ?",
+    "proposal": "Tu t'occupes de tout le monde. Tu as mangé quelque chose aujourd'hui ?",
+    "reason": "Sa mère insiste sur le repas du jour. Garder sa question directe."
+  },
+  "c_sj_mom/extra_n3": {
+    "author": "Viens manger ici la prochaine fois au lieu de juste me ramener la casserole.",
+    "proposal": "Viens manger ici la prochaine fois au lieu de juste me rapporter la casserole."
+  },
+  "c_sj_mom/extra_n6": {
+    "author": "Pour l'électricité. Sers-t'en s'il te plaît",
+    "proposal": "Pour l'électricité. Sers-t'en, s'il te plaît"
+  },
+  "c_sj_mom/n9": {
+    "author": "Je viens de voir les infos. C'est encore le lycée de Sehyun. Tu travailles sur cette affaire ?",
+    "proposal": "Je viens de voir les infos. Encore le lycée de Sehyun. Tu es chargé de cette affaire ?"
+  },
+  "c_sj_nj/mandarin2": {
+    "author": "Dis ça à ma mère. C'est elle qui les a préparées.",
+    "proposal": "Dis ça à ma mère. C'est elle qui a rempli le carton.",
+    "reason": "Le pronom renvoie aux mandarines. La proposition ajoutait un carton."
+  },
+  "c_nj_tae/n1": {
+    "author": "merci de pas m'avoir fait tout raconter encore une fois",
+    "proposal": "merci de pas m'avoir obligé à tout raconter encore une fois"
+  },
+  "c_nj_tae/n2": {
+    "author": "Tu en as assez fait pour aujourd'hui. Garde bien ton exemplaire de la déposition.",
+    "proposal": "Tu en as assez fait pour aujourd'hui. Pense à garder ton exemplaire de la déposition."
+  },
+  "c_nj_wife/puzzle3": {
+    "author": "tu m'as laissé la partie beige 😭",
+    "proposal": "tu m'as laissé le bout tout beige 😭"
+  },
+  "c_nj_wife/puzzle4": {
+    "author": "Y a une fenêtre 😂",
+    "proposal": "Il y a une fenêtre dessus 😂"
+  },
+  "c_nj_sj/mandarin2": {
+    "author": "Dis ça à ma mère. C'est elle qui les a préparées.",
+    "proposal": "Dis ça à ma mère. C'est elle qui a rempli le carton.",
+    "reason": "Même échange vu de l’autre téléphone. Conserver la même phrase."
+  },
+  "c_x_press/n1": {
+    "author": "Bonjour inspecteur Kim, Moon Iseul du Seoul Courier. Le service de presse m'a transmis votre numéro. La police peut-elle confirmer que les circonstances du décès à Hanseong restent indéterminées ?",
+    "proposal": "Bonjour, inspecteur Kim. Moon Iseul, du Seoul Courier. Le service de presse m'a communiqué votre numéro. La police peut-elle confirmer que les circonstances du décès à Hanseong restent indéterminées ?",
+    "reason": "La journaliste demande une confirmation, sans conclure sur les circonstances du décès."
+  },
+  "c_x_press/n2": {
+    "author": "Merci d'adresser vos questions au service de presse. Je ne peux pas faire de commentaire.",
+    "proposal": "Veuillez adresser vos questions au service de presse. Je ne peux pas faire de commentaires."
+  },
+  "c_x_press/n5": {
+    "author": "Attribuez cette information au lycée. Elle ne vient pas de nos services.",
+    "proposal": "Attribuez cette information au lycée. Elle ne vient pas de nous.",
+    "reason": "L’attribution au lycée doit rester explicite."
+  },
+  "c_x_press/n6": {
+    "author": "Bien compris, merci.",
+    "proposal": "Je comprends, merci."
+  },
+  "c_x_press/n6d": {
+    "author": "Bien compris.",
+    "proposal": "Compris."
+  },
+  "c_x_press/n7": {
+    "author": "Nous prévoyons de publier un article sur les images de février 2025 ce matin. Si vous souhaitez réagir avant publication, merci de me le faire savoir.",
+    "proposal": "Nous allons publier un article sur les images de février 2025 ce matin. Si vous souhaitez réagir avant publication, merci de me le faire savoir.",
+    "reason": "Prévision de publication, pas publication acquise."
+  },
+  "c_sms_warmup/count2": {
+    "author": "TU VOIS !!!! ça sert de taper dans les mains",
+    "proposal": "TU VOIS !!!! taper dans les mains ça marche"
+  },
+  "c_sms_warmup/count3": {
+    "author": "ils comptaient à voix haute comme toi en plus",
+    "proposal": "ils faisaient tes comptes à voix haute en plus",
+    "reason": "Ils comptent à voix haute. Leurs comptes désignerait autre chose."
+  },
+  "c_sms_warmup/count6": {
+    "author": "je reviens plus",
+    "proposal": "je reviens plus jamais"
+  },
+  "c_sms_warmup/n5": {
+    "author": "je suis devant ton bâtiment avec à manger. ça refroidit",
+    "proposal": "jsuis devant ta résidence avec à manger. ça refroidit"
+  },
+  "c_sms_nj_lab/n1": {
+    "author": "Nous avons reçu votre demande concernant l'enregistrement de Hanseong de 2025. Il nous faut la signature de l'enquêteur en charge sur le formulaire.",
+    "proposal": "Nous avons reçu votre demande concernant l'enregistrement de Hanseong de 2025. Il nous faut la signature de l'enquêteur responsable sur le formulaire.",
+    "reason": "Conserver le terme administratif utilisé par le service."
+  },
+  "c_sms_nj_lab/n3": {
+    "author": "Signature retrouvée. Comptez une journée, c'est un ancien format.",
+    "proposal": "Nous avons trouvé la signature. Il nous faut une journée, c'est un ancien format."
+  },
+  "c_sms_nj_guard/n1": {
+    "author": "J'ai retrouvé le registre du 10. Celui sur papier, pas les données informatiques.",
+    "proposal": "J'ai retrouvé le registre du 10. Celui rempli à la main, pas les relevés informatiques.",
+    "reason": "Le registre est sur papier. Rien ne dit ici qu’il est rempli à la main."
+  },
+  "c_sms_nj_guard/n2": {
+    "author": "Merci. Laissez-le dans votre bureau s'il vous plaît. Je passerai le récupérer en personne cet après-midi.",
+    "proposal": "Merci. Laissez-le dans votre bureau, s'il vous plaît. Je passerai le récupérer en personne cet après-midi."
+  },
+  "c_sms_nj_guard/n3": {
+    "author": "Merci de ne le remettre à personne d'ici là.",
+    "proposal": "Ne le remettez à personne d'ici là, s'il vous plaît."
+  },
+  "c_jh/n1": {
+    "author": "JOYEUX ANNIVERSAIRE JIMINNNNN 🎂",
+    "proposal": "JOYEUX ANNIV JIMINNNNN 🎂",
+    "reason": "Garder le prénom étiré et les majuscules de Hoseok."
+  },
+  "c_jh/n2": {
+    "author": "17 ans c'est fou tu deviens VIEUX",
+    "proposal": "17 ans déjà t'es un VIEUX"
+  },
+  "c_jh/n8": {
+    "author": "j'ai réussi à avoir la salle d'étude au 3e !! 17h ?",
+    "proposal": "j'ai réservé la salle de travail au 3e !! 17h ?"
+  },
+  "c_jh/n20": {
+    "author": "JOYEUX NOËL DIS À TA MÈRE QUE JE L'AIME 😭 ma mère a adoré l'écharpe aussi",
+    "proposal": "JOYEUX NOËL DIS À TA MÈRE QUE JE L'AIME 😭 la mienne a adoré l'écharpe aussi"
+  },
+  "c_jh/n24": {
+    "author": "pq tu fais ça",
+    "proposal": "pq tu réagis comme ça"
+  },
+  "c_jh/n29": {
+    "author": "J'AI LES VANS !!! 3. gare à 19h le 20. je fais plus jamais ça",
+    "proposal": "J'AI LES MINIBUS !!! 3. gare à 19h le 20. plus jamais je fais ça",
+    "reason": "Vans repris dans la discussion de groupe, y compris les trois véhicules et l’heure du rendez-vous."
+  },
+  "c_family/n1": {
+    "author": "Vendredi 13, 16h. Photographe du Herald. Costume bleu marine et chemise blanche. J'enverrai la voiture.",
+    "proposal": "Vendredi 13, 16 h. Photographe du Herald. Costume bleu marine et chemise blanche. J'enverrai la voiture."
+  },
+  "c_family/n2": {
+    "author": "Lis la note que mon cabinet t'enverra avant l'entretien.",
+    "proposal": "Lis la note que t'enverra mon cabinet avant l'entretien."
+  },
+  "c_family/n9": {
+    "author": "J'ai réservé à Sorae samedi à 19h pour l'anniversaire de Jihyun. Dites-moi si vous pouvez tous venir.",
+    "proposal": "J'ai réservé à Sorae samedi à 19 h pour l'anniversaire de Jihyun. Dites-moi si vous pouvez tous venir."
+  },
+  "c_family/n15": {
+    "author": "M. Seo te verra jeudi à 7h pour préparer l'entretien. Sois à l'heure.",
+    "proposal": "M. Seo te recevra jeudi à 7 h pour préparer l'entretien. Sois à l'heure."
+  },
+  "c_jihyun/crane1": {
+    "author": "hyung vite t'es fort aux pinces",
+    "proposal": "hyung vite t'es fort aux machines à pince",
+    "reason": "Le contexte de l’arcade suffit pour comprendre les pinces. Garder hyung."
+  },
+  "c_jihyun/crane7": {
+    "author": "j'ai peut-être utilisé mon argent du bus",
+    "proposal": "j'ai peut-être dépensé l'argent de mon bus"
+  },
+  "c_jihyun/n9": {
+    "author": "maman m'a pas demandé mdr",
+    "proposal": "maman m'a même pas demandé mdr"
+  },
+  "c_jihyun/extra_n2": {
+    "author": "assieds-toi à côté de moi stp si papa est là ça va être herald herald herald",
+    "proposal": "mets-toi à côté de moi stp si papa est à côté ça va parler du herald h24"
+  },
+  "c_jmom/perilla2": {
+    "author": "oui apparemment mettre du shiso sur du pain fait de lui un chef",
+    "proposal": "ouais apparemment mettre du shiso sur du pain ça fait de lui un chef",
+    "reason": "Le message conserve la plaisanterie sur le pain. L’appellation familiale est maintenue."
+  },
+  "c_jmom/n1": {
+    "author": "Mme Choi m'a dit qu'elle t'avait laissé ton petit-déjeuner au frigo et qu'il était encore là à son retour. Tu as mangé ?",
+    "proposal": "Mme Choi m'a dit qu'elle t'avait laissé ton petit-déjeuner au frigo et qu'il y était encore à son retour. Tu as mangé ?"
+  },
+  "c_jmom/n3": {
+    "author": "Ton père a les audiences budgétaires qui approchent. Essaie de ne pas te disputer avec lui cette semaine.",
+    "proposal": "Ton père a bientôt les débats sur le budget. Essaie de ne pas te disputer avec lui cette semaine."
+  },
+  "c_jmom/n5": {
+    "author": "D'accord. Il y a des fruits dans ton sac, mange-les aujourd'hui ❤️",
+    "proposal": "Bon. Je t'ai mis des fruits dans ton sac, mange-les dans la journée ❤️"
+  },
+  "c_appa/n1": {
+    "author": "Kang a appelé au sujet du budget du conseil. Bravo. Transmets les chiffres d'ici vendredi.",
+    "proposal": "Kang a appelé au sujet du budget du conseil des élèves. Bravo. Transmets les chiffres d'ici vendredi."
+  },
+  "c_appa/n2": {
+    "author": "Merci, Père. Je les ferai transmettre.",
+    "proposal": "Merci, père. Je les ferai transmettre.",
+    "reason": "La majuscule à Père marque la distance de Jimin."
+  },
+  "c_jt/n8": {
+    "author": "j'ai juste été pris en option calme-toi",
+    "proposal": "c'est juste une option calme-toi"
+  },
+  "c_center/n1": {
+    "author": "UN AN AVANT D'ÊTRE EN TERMINALE",
+    "proposal": "PLUS QU'UN AN AVANT LA TERMINALE"
+  },
+  "c_center/n2": {
+    "author": "comme si tu te comportais pas déjà comme un terminale",
+    "proposal": "comme si tu te prenais pas déjà pour un terminale"
+  },
+  "c_center/n12": {
+    "author": "j'ai même pas parlé si fort 😭",
+    "proposal": "je parlais même pas si fort 😭"
+  },
+  "c_center/n13": {
+    "author": "il a ENCORE corrigé lee en maths aujourd'hui au fait",
+    "proposal": "au fait il a ENCORE repris lee en maths aujourd'hui"
+  },
+  "c_center/n19": {
+    "author": "il a dû retourner jusqu'à sa chambre comme ça. vous êtes vraiment gênants",
+    "proposal": "il a dû retourner jusqu'à sa chambre comme ça. vous faites vraiment honte",
+    "reason": "Garder l’objection de Seoyoung sans durcir le reproche."
+  },
+  "c_center/n20": {
+    "author": "ok seoyoung on t'a entendue",
+    "proposal": "ok seoyoung on a compris"
+  },
+  "c_center/n23": {
+    "author": "ramène l'enceinte cette fois putain",
+    "proposal": "ramène l'enceinte cette fois bordel"
+  },
+  "c_center/n44": {
+    "author": "maison au bord de mer le 20. 30 personnes MAX. invitez personne avant que j'envoie la liste. hobi a les vans",
+    "proposal": "maison au bord de la mer le 20. 30 personnes MAX. invitez personne tant que j'ai pas envoyé la liste. hobi s'occupe des minibus",
+    "reason": "Même vocabulaire que la réservation de Hoseok. Maintenir le plafond de trente personnes."
+  },
+  "c_center/n45": {
+    "author": "PQ C'EST TOUJOURS MOI QUI GÈRE LES VANS 😭",
+    "proposal": "PQ C'EST TOUJOURS MOI QUI DOIS GÉRER LES MINIBUS 😭",
+    "reason": "Écho direct au message sur les vans."
+  },
+  "c_center/n47": {
+    "author": "je gère",
+    "proposal": "je m'en occupe"
+  },
+  "c_center/n48": {
+    "author": "quelqu'un peut ME DIRE si c'est lui svp",
+    "proposal": "quelqu'un peut me dire SVP si c'est lui"
+  },
+  "c_center/n50": {
+    "author": "La police est dans la cour. Quelqu'un l'a vu ?",
+    "proposal": "Il y a des policiers dans la cour. Quelqu'un l'a vu ?"
+  },
+  "c_j_jaehyun_dm/n1": {
+    "author": "OUVRE LES COMMENTAIRES 😭😭",
+    "proposal": "VA VOIR LES COMS 😭😭"
+  },
+  "c_x_bus/n3": {
+    "author": "FAUSSE MANIP",
+    "proposal": "J'AI CLIQUÉ SANS FAIRE EXPRÈS",
+    "reason": "La formule courte fonctionne comme une excuse improvisée."
+  },
+  "c_x_bus/n4": {
+    "author": "bien sûr 😭",
+    "proposal": "mais oui 😭"
+  },
+  "c_i_edits/n1": {
+    "author": "att celle-là est trop bien sortie",
+    "proposal": "att elle est trop bien celle-là"
+  },
+  "c_i_edits/n2": {
+    "author": "Y a un seconde derrière près du banc",
+    "proposal": "Y a un élève de première année derrière près du banc",
+    "reason": "Un seconde désigne ici un élève en première année de lycée."
+  },
+  "c_i_edits/n4": {
+    "author": "oh merde je vais le recadrer pour qu'on le voie pas",
+    "proposal": "ah merde je vais recadrer pour qu'on le voie pas"
+  },
+  "c_i_edits/n5": {
+    "author": "recadre tout le monde sauf moi stp",
+    "proposal": "recadre pour qu'on voie que moi stp"
+  },
+  "c_sms_jersey/n7": {
+    "author": "On a pris du retard. Demain au petit-déj ?",
+    "proposal": "On prend du retard. Petit-déj demain ?"
+  },
+  "c_i_seoyoung/n2": {
+    "author": "Dis-moi stp que c'est pas toi qui as écrit ça",
+    "proposal": "Dis-moi que c'est pas toi qui as écrit ça stp"
+  },
+  "c_jimin_jaehyun/n1": {
+    "author": "JSP MR LE PRÉSIDENT 🥳 oublie pas les potes quand tu seras maire",
+    "proposal": "BON ANNIV MONSIEUR LE PRÉSIDENT 🥳 pense à nous quand tu seras maire",
+    "reason": "HBD marque un anniversaire. JSP serait compris comme je sais pas. Conserver la blague sur le maire.",
+    "display": "BON ANNIV MR LE PRÉSIDENT 🥳 oublie pas les potes quand tu seras maire"
+  },
+  "c_jimin_jaehyun/n2": {
+    "author": "je te réserverai une place de parking",
+    "proposal": "je te ferai avoir une place de parking"
+  },
+  "c_jimin_jaehyun/n3": {
+    "author": "marché conclu",
+    "proposal": "ça marche"
+  },
+  "c_jimin_jaehyun/n4": {
+    "author": "pas gratuitement par contre",
+    "proposal": "pas gratos par contre"
+  },
+  "c_jimin_jaehyun/n5": {
+    "author": "mec si je dois encore prendre une photo de ton père qui serre la main à quelqu'un",
+    "proposal": "frère si je dois encore prendre une photo de ton père qui serre la main à quelqu'un"
+  },
+  "c_jimin_jaehyun/n6": {
+    "author": "essaie d'être son fils",
+    "proposal": "essaie d'être son fils pour voir"
+  },
+  "c_jimin_jaehyun/n11": {
+    "author": "C'EST PLUS CHER",
+    "proposal": "IL COÛTE PLUS CHER"
+  },
+  "c_jimin_jaehyun/n16": {
+    "author": "il faisait ça avec moi aussi. laisse-le un peu",
+    "proposal": "il me faisait pareil avant. laisse-le un peu tranquille"
+  },
+  "c_jimin_jaehyun/n19": {
+    "author": "j'ai envoyé les photos tu les as reçues",
+    "proposal": "je t'ai envoyé les photos tu les as reçues"
+  },
+  "c_jimin_jaehyun/n22": {
+    "author": "tais-toiiii",
+    "proposal": "ta gueuuuule",
+    "reason": "Le registre de la proposition était plus agressif."
+  },
+  "c_jimin_jaehyun/n29": {
+    "author": "j'ai retrouvé la photo de la tombola mdr t'as une tête de con",
+    "proposal": "j'ai retrouvé la photo de la tombola ptdr t'as une tête de con"
+  },
+  "c_jimin_mingyu/n1": {
+    "author": "JSP MEC DESCENDS",
+    "proposal": "BON ANNIV FRÈRE DESCENDS",
+    "reason": "Le cadeau évoqué ensuite confirme l’anniversaire. Conserver mec et les majuscules.",
+    "display": "BON ANNIV MEC DESCENDS"
+  },
+  "c_jimin_mingyu/n5": {
+    "author": "viens faire des paniers jme fais chier",
+    "proposal": "viens faire des paniers je me fais chier"
+  },
+  "c_jimin_mingyu/n7": {
+    "author": "bah pars 10 min",
+    "proposal": "bah barre-toi 10 min"
+  },
+  "c_jimin_mingyu/n9": {
+    "author": "ton père sait au moins ce que tu fais de tes journées",
+    "proposal": "ton père il sait au moins ce que tu fais de tes journées"
+  },
+  "c_jimin_mingyu/n10": {
+    "author": "son assistante lui envoie mon emploi du temps",
+    "proposal": "son assistant lui envoie mon emploi du temps",
+    "reason": "Le genre du poste est indéterminé en anglais. Conserver celui choisi par l’autrice."
+  },
+  "c_jimin_mingyu/n15": {
+    "author": "elle me regardait même pas mec",
+    "proposal": "elle voulait même pas me regarder frère"
+  },
+  "c_jimin_mingyu/n16": {
+    "author": "elle va s'en remettre attends demain",
+    "proposal": "elle va s'en remettre laisse-lui une journée"
+  },
+  "c_jimin_mingyu/n24": {
+    "author": "distributeur sûrement. faut que je finisse ça",
+    "proposal": "un truc du distributeur sûrement. faut que je finisse ça"
+  },
+  "c_jimin_mingyu/n25": {
+    "author": "mange un vrai truc mec",
+    "proposal": "mange un vrai repas mec"
+  },
+  "c_hy/n1": {
+    "author": "salutt désolé jimin m'a donné ton numéro !! on organise les vans pour la maison le 19. à la gare à 16h, t'as besoin d'une place ?",
+    "proposal": "saluuut désolé jimin m'a filé ton numéro !! on organise les minibus pour aller à la maison le 19. gare à 16h, il te faut une place ?",
+    "reason": "Ne pas déplacer au 20 une proposition de trajet pour le 19."
+  },
+  "c_hy/n3": {
+    "author": "omg merci 😭 une personne de moins",
+    "proposal": "omg merci 😭 une personne en moins"
+  },
+  "c_hy/speaker1": {
+    "author": "TON CÂBLE EST DANS MON SAC DÉSOLÉ 😭 aussi c'était écrit ne pas plier et euh",
+    "proposal": "J'AI TON CÂBLE DANS MON SAC PARDON 😭 et aussi c'était écrit de pas le plier et euh"
+  },
+  "c_hy/speaker2": {
+    "author": "il marche encore",
+    "proposal": "il marche toujours"
+  },
+  "c_hy/speaker3": {
+    "author": "oui des deux côtés !!",
+    "proposal": "ouais des deux côtés !!"
+  },
+  "c_hy/speaker4": {
+    "author": "alors c'est bon",
+    "proposal": "bah c'est bon alors"
+  },
+  "c_hmom/n1": {
+    "author": "Hoseok tu as écrit la carte pour la maman de Jimin ? Elle a presque tout payé à Jeju. N'oublie pas de la remercier",
+    "proposal": "Hoseok, tu as écrit la carte pour la maman de Jimin ? Elle a payé presque tout à Jeju. N'oublie pas de la remercier"
+  },
+  "c_hmom/n2": {
+    "author": "OUIII j'ai même acheté la jolie enveloppe",
+    "proposal": "OUIIII j'ai même pris la belle enveloppe"
+  },
+  "c_hmom/n4": {
+    "author": "la répète était tellement longue ajd 😭 ça va",
+    "proposal": "l'entraînement était interminable aujourd'hui 😭 ça va",
+    "reason": "La répète et ajd conviennent à la relation avec sa mère."
+  },
+  "c_hmom/n5": {
+    "author": "Et avec Jimin ça se passe bien ?",
+    "proposal": "Et avec Jimin, ça se passe bien ?"
+  },
+  "c_hmom/n6": {
+    "author": "mamannnn ça va",
+    "proposal": "mamaaan ça va très bien"
+  },
+  "c_hmom/n11": {
+    "author": "D'accord mon chéri. Je garde mon téléphone allumé. Envoie-moi juste un sticker ou quelque chose plus tard",
+    "proposal": "D'accord mon cœur. Je garde mon téléphone allumé. Envoie-moi juste un sticker ou quelque chose plus tard"
+  },
+  "c_hmom/hl2": {
+    "author": "Il y a des psychologues au bâtiment A jusqu'à 17h. Tu veux aller en voir un ?",
+    "proposal": "Il y a des psychologues dans le hall A jusqu'à 17h. Tu veux bien aller en voir un ?",
+    "reason": "Le bâtiment A et l’heure limite restent explicites."
+  },
+  "c_hmom/hl4": {
+    "author": "Ils disent aussi que les élèves ne doivent pas parler aux journalistes. Quelqu'un t'a abordé ?",
+    "proposal": "Ils ont aussi dit que les enfants ne devaient pas parler aux journalistes. Quelqu'un est venu te voir ?",
+    "reason": "La consigne porte sur les élèves."
+  },
+  "c_hmom/hl7": {
+    "author": "Très bien. Tu n'as rien à raconter aux inconnus",
+    "proposal": "Bien. Tu n'as rien à raconter à des inconnus"
+  },
+  "c_hdance/n1": {
+    "author": "La répète de demain est décalée à 7h, studio B",
+    "proposal": "Demain répétition à 7h finalement, studio B"
+  },
+  "c_hdance/n3": {
+    "author": "pq je suis encore dans ce gc",
+    "proposal": "pq je suis encore dans ce groupe",
+    "reason": "Le raccourci gc est propre à ce participant."
+  },
+  "c_hdance/n4": {
+    "author": "ah oui les tteokbokki. rien dit",
+    "proposal": "ah oui les tteokbokki. oubliez"
+  },
+  "c_hdance/n5": {
+    "author": "Répète annulée aujourd'hui. Restez chez vous svp",
+    "proposal": "La répétition est annulée aujourd'hui. Restez chez vous svp"
+  },
+  "c_s_mom/n9": {
+    "author": "C'est pas grave. Tu as des repas chauds là-bas ?",
+    "proposal": "Ce n'est pas grave. Vous avez des repas chauds là-bas ?"
+  },
+  "c_s_mom/n10": {
+    "author": "Sehyun-ah, il y a quelque chose qui ne va pas ? Tu avais l'air contrarié tout à l'heure.",
+    "proposal": "Sehyun-ah, quelque chose ne va pas ? Tu avais l'air contrarié tout à l'heure."
+  },
+  "c_s_mom/n12": {
+    "author": "J'ai mis de l'argent sur ta carte. Pour MANGER, d'accord ? Tu as assez de livres.",
+    "proposal": "J'ai mis un peu d'argent sur ta carte. Pour MANGER, d'accord ? Tu as assez de livres."
+  },
+  "c_s_hyung/n5": {
+    "author": "Je vous invite tous les deux samedi. Choisis où tu veux.",
+    "proposal": "Je vous invite tous les deux samedi. Choisis où tu veux aller."
+  },
+  "c_s_hyung/n9": {
+    "author": "premier jour fini. pq tout le monde ici a l'air de sortir d'un drama",
+    "proposal": "premier jour fini. pq on dirait que tout le monde ici sort d'un drama"
+  },
+  "c_s_hyung/n14": {
+    "author": "hyung question comme ça les gens à ton boulot savent que t'es mon frère",
+    "proposal": "hyung question comme ça au boulot ils savent que t'es mon frère",
+    "reason": "Garder hyung et la façon indirecte d’aborder le lien familial."
+  },
+  "c_s_hyung/n15": {
+    "author": "Pas vraiment. Je parle pas de la famille au travail. Pourquoi ?",
+    "proposal": "Pas vraiment. Je ne parle pas de ma famille au travail. Pourquoi ?"
+  },
+  "c_s_hyung/n18": {
+    "author": "Ça dépend. Qui a posté quoi ?",
+    "proposal": "Ça dépend. Qui a publié quoi ?"
+  },
+  "c_s_hyung/n22": {
+    "author": "Maman dit que tu n'es pas rentré. Tout va bien ?",
+    "proposal": "Maman dit que tu n'es pas rentré à la maison. Tout va bien ?"
+  },
+  "c_s_hyung/n25": {
+    "author": "Il s'est passé quoi ?",
+    "proposal": "Qu'est-ce qui s'est passé ?"
+  },
+  "c_s_hyung/n35": {
+    "author": "bon courage pour l'enquête ❤️",
+    "proposal": "bon courage pour ton affaire ❤️"
+  },
+  "c_s_minho/n2": {
+    "author": "DÉSOLÉ DÉSOLÉ presque fini",
+    "proposal": "PARDON PARDON j'ai presque fini"
+  },
+  "c_s_minho/toast3": {
+    "author": "IL EST NOIR. genre complètement noir",
+    "proposal": "C'EST NOIR. genre complètement noir",
+    "reason": "Le masculin reprend le toast évoqué juste avant."
+  },
+  "c_s_minho/toast5": {
+    "author": "et ils ont donné le prix de maths à TOI",
+    "proposal": "et dire que c'est TOI qui as eu le prix de maths"
+  },
+  "c_s_minho/n5": {
+    "author": "ton chargeur est là au fait",
+    "proposal": "au fait ton chargeur est ici"
+  },
+  "c_s_minho/n6": {
+    "author": "hey tu dors toujours pas ? tu veux que j'allume la lampe",
+    "proposal": "t'es encore réveillé ? tu veux que j'allume la lampe"
+  },
+  "c_s_minho/n8": {
+    "author": "non reste ici mec. je peux te tenir compagnie",
+    "proposal": "mais non mec reste ici. je peux te tenir compagnie"
+  },
+  "c_s_dahye/n1": {
+    "author": "sehyun tu peux venir en robotique genre là",
+    "proposal": "sehyun tu peux venir au club robotique genre là tout de suite"
+  },
+  "c_s_dahye/n3": {
+    "author": "le bras du robot est tombé et j'arrive pas à le remettre",
+    "proposal": "le bras du robot s'est détaché et j'arrive pas à le remettre"
+  },
+  "c_s_dahye/n6": {
+    "author": "SEHYUNNNNN FÉLICITATIONS OMG",
+    "proposal": "SEHYUNNNNN BRAVO OMG"
+  },
+  "c_s_dahye/n8": {
+    "author": "ENVOIE-MOI DES PHOTOS LÀ-BAS",
+    "proposal": "ENVOIE-MOI DES PHOTOS QUAND T'ARRIVES",
+    "reason": "La destination reste implicite et les photos sont demandées pour le séjour."
+  },
+  "c_s_dahye/robot2": {
+    "author": "c'est la bande noire sur ta chaussure 😭 il croit que c'est la piste",
+    "proposal": "c'est la bande noire sur ta chaussure 😭 il croit que c'est le parcours",
+    "reason": "Le robot suit la piste. Le sens de la plaisanterie est intact."
+  },
+  "c_s_dahye/n15": {
+    "author": "je sais que non. j'y étais toute la pause",
+    "proposal": "je sais que non j'étais là toute la pause"
+  },
+  "c_s_schol/n1": {
+    "author": "LES GARS kimchi jjigae à volonté le mardi de rien",
+    "proposal": "LES GARS on peut se resservir du kimchi jjigae gratos le mardi de rien"
+  },
+  "c_s_schol/n2": {
+    "author": "aussi évitez la table du milieu",
+    "proposal": "et asseyez-vous pas près de la table du milieu"
+  },
+  "c_s_schol/n3": {
+    "author": "bibliothèque 3e après 21h au fait. personne vient",
+    "proposal": "au fait biblio 3e étage après 21h. y a personne"
+  },
+  "c_s_schol/n4": {
+    "author": "noté 🫡",
+    "proposal": "c'est noté 🫡"
+  },
+  "c_s_anon/n1": {
+    "author": "vu tes débuts sur unfiltered 🙂",
+    "proposal": "j'ai vu tes petits débuts sur unfiltered 🙂",
+    "reason": "Le sourire menaçant garde son ambiguïté."
+  },
+  "c_s_anon/n2": {
+    "author": "imagine quelqu'un qui méritait vraiment cette bourse et ils t'ont choisi toi",
+    "proposal": "imagine quelqu'un méritait vraiment cette bourse et ils t'ont choisi toi"
+  },
+  "c_i_pencil/n1": {
+    "author": "SEHYUN LA BIBLIOTHÈQUE A POSTÉ LA GRENOUILLE 😭",
+    "proposal": "SEHYUN LA BIBLIO A POSTÉ LA GRENOUILLE 😭"
+  },
+  "c_i_pencil/n3": {
+    "author": "alors pq il a une tête",
+    "proposal": "pq il a une tête alors"
+  },
+  "c_i_pencil/n5": {
+    "author": "interdiction à vous deux de toucher à mon cahier",
+    "proposal": "vous avez plus le droit de toucher à mon cahier ni l'un ni l'autre"
+  },
+  "c_sms_bluepaper/n1": {
+    "author": "Bonjour Mme Seo, désolé de vous déranger. Le secrétariat a pris mon formulaire de transfert mais ne veut pas me donner d'exemplaire tamponné.",
+    "proposal": "Bonjour Mme Seo, désolé de vous déranger. L'administration a pris ma demande de changement de lycée mais refuse de me donner une copie tamponnée.",
+    "reason": "Conserver formulaire et exemplaire pour la reprise au masculin dans les deux messages suivants."
+  },
+  "c_sms_bluepaper/n4": {
+    "author": "Merci encore. Je vais le garder dans l'enveloppe.",
+    "proposal": "Merci encore. Je la garderai dans l'enveloppe.",
+    "reason": "Le pronom renvoie à l’exemplaire tamponné."
+  },
+  "c_sms_bluepaper/n5": {
+    "author": "Range-le en lieu sûr. Tu peux venir déjeuner ici quand tu veux, Sehyun.",
+    "proposal": "Garde-la en lieu sûr. Tu peux venir déjeuner ici quand tu veux, Sehyun.",
+    "reason": "Même référent masculin que dans les deux messages précédents."
+  },
+  "c_tk/n3": {
+    "author": "liste de classe. désolé si c'est bizarre",
+    "proposal": "la liste de la classe. désolé si c'est bizarre"
+  },
+  "c_tk/n4": {
+    "author": "nonnon tkt 😭",
+    "proposal": "nonnn tkt 😭"
+  },
+  "c_tk/n8": {
+    "author": "ils vont pas t'emmerder aussi du coup ??",
+    "proposal": "mais ils vont pas t'embêter toi aussi du coup ??"
+  },
+  "c_tk/freethrow1": {
+    "author": "j'en ai mis 9 d'affilée aujourd'hui !!!!",
+    "proposal": "j'ai mis 9 paniers d'affilée aujourd'hui !!!!"
+  },
+  "c_tk/freethrow2": {
+    "author": "il s'est passé quoi au 10e",
+    "proposal": "et le dixième"
+  },
+  "c_tk/freethrow4": {
+    "author": "il a rebondi et je me le suis pris dans le nez 😐",
+    "proposal": "le ballon a rebondi et je me le suis pris dans le nez 😐"
+  },
+  "c_tk/n10": {
+    "author": "mr lee avait UNE HEURE ENTIÈRE pq t'as mis 4 minutes",
+    "proposal": "m lee nous a laissé UNE HEURE pq t'as mis 4 minutes",
+    "reason": "Le texto reprend le nom du professeur tel que saisi. Le contraste une heure contre quatre minutes est conservé."
+  },
+  "c_tk/n11": {
+    "author": "jsp j'ai lu la question",
+    "proposal": "jsp j'ai lu l'énoncé"
+  },
+  "c_tk/n14": {
+    "author": "hyung le 7 😭 aide",
+    "proposal": "hyung le 7 😭 à l'aide"
+  },
+  "c_tk/n21": {
+    "author": "je déteste de nouveau les maths au fait",
+    "proposal": "au fait je redéteste les maths"
+  },
+  "c_tk/n23": {
+    "author": "J'AI FINIIII",
+    "proposal": "J'AI FINIIIIII"
+  },
+  "c_tk/n25": {
+    "author": "le gars d'à côté passe encore cette chanson. je connais toutes les paroles maintenant",
+    "proposal": "le mec d'à côté passe encore cette chanson. je connais toutes les paroles maintenant"
+  },
+  "c_tk/n31": {
+    "author": "Ils m'ont dit que je devais voir les inspecteurs après manger",
+    "proposal": "Ils m'ont dit que je devais voir les inspecteurs après le déjeuner",
+    "reason": "Le rendez-vous est après le déjeuner dans la source. Rétablir cette précision temporelle.",
+    "display": "Ils m'ont dit que je devais voir les inspecteurs après le déjeuner"
+  },
+  "c_tmom/n3": {
+    "author": "Ça fait longtemps que tu ne parles plus de lui. Vous vous êtes disputés ?",
+    "proposal": "Ça fait longtemps que tu ne m'as pas parlé de lui. Vous vous êtes disputés ?"
+  },
+  "c_tmom/n5": {
+    "author": "Ah. Tu veux que je vienne te chercher ?",
+    "proposal": "Oh. Tu veux que je vienne te chercher ?"
+  },
+  "c_tmom/n5j": {
+    "author": "D'accord. Décroche si je t'appelle s'il te plaît",
+    "proposal": "D'accord. Décroche si je t'appelle, s'il te plaît"
+  },
+  "c_ty/amp4": {
+    "author": "j'avais démonté tout le truc avant de comprendre",
+    "proposal": "j'ai démonté le truc entier avant de comprendre"
+  },
+  "c_ty/amp5": {
+    "author": "ok moins gênant du coup",
+    "proposal": "ok j'ai moins honte alors"
+  },
+  "c_ty/n6": {
+    "author": "j'ai dit qu'il avait des plans pour la semaine prochaine. c'est ce que je savais",
+    "proposal": "j'ai dit qu'il avait des trucs prévus la semaine prochaine. c'est ce que je savais",
+    "reason": "Ne pas faire des projets de la semaine suivante une certitude sur l’état de Jimin."
+  },
+  "c_ty/y_t2": {
+    "author": "comment tu sais pour ça",
+    "proposal": "comment tu sais ça"
+  },
+  "c_i_borrow/credits1": {
+    "author": "ma mère a vu ta story et elle croit que j'ai fait le film 😭 le générique défile trop vite",
+    "proposal": "ma mère a vu ta story elle croit que c'est moi qui ai fait le film 😭 le générique passait trop vite"
+  },
+  "c_i_borrow/credits2": {
+    "author": "laisse-la croire ça",
+    "proposal": "laisse-la y croire"
+  },
+  "c_i_borrow/credits4": {
+    "author": "oui je me souviens",
+    "proposal": "ouais je m'en souviens"
+  },
+  "c_i_borrow/credits5": {
+    "author": "tu peux m'envoyer la photo du film par contre elle veut la garder",
+    "proposal": "tu peux m'envoyer le photogramme quand même elle veut le garder",
+    "reason": "Photo du film est plus spontané entre amis que photogramme."
+  },
+  "c_i_borrow/n1": {
+    "author": "ton écharpe était sur ma chaise au fait",
+    "proposal": "au fait ton écharpe était sur ma chaise"
+  },
+  "c_i_borrow/n5": {
+    "author": "je l'ai mise dans mon sac. ils déplacent les chaises le vendredi pour le ménage",
+    "proposal": "je l'ai mise dans mon sac. ils déplacent les chaises pour le ménage le vendredi"
+  },
+  "c_sms_contactsheet/n1": {
+    "author": "hey c'est toi qui as pris la photo de midi ? quelqu'un m'a demandé",
+    "proposal": "salut c'est toi qui as pris cette photo à midi ? on m'a demandé"
+  },
+  "c_sms_contactsheet/n3": {
+    "author": "ah ok. tu sais qui c'était ?",
+    "proposal": "ah ok. tu sais qui l'a prise ?",
+    "reason": "Qui c’était laisse la même marge d’interprétation à la question sur l’auteur de la photo."
+  },
+  "c_x_negatives/n1": {
+    "author": "j'ai trouvé une enveloppe de négatifs au labo avec juste écrit KIM",
+    "proposal": "j'ai trouvé une enveloppe de négatifs au labo photo y a juste écrit KIM dessus"
+  },
+  "c_x_negatives/n2": {
+    "author": "comme si ça aidait 😭",
+    "proposal": "comme si ça aidait à savoir à qui c'est 😭"
+  },
+  "c_x_negatives/n5": {
+    "author": "j'aime trop celle-là en vrai. tu lui as montrée",
+    "proposal": "je l'aime bien celle-là d'ailleurs. tu lui as montrée"
+  },
+  "c_x_negatives/n7": {
+    "author": "je les laisse à l'accueil de la bibliothèque avec mme seo",
+    "proposal": "je les laisse à l'accueil de la biblio chez mme seo"
+  },
+  "c_jaehyun_mingyu/wm06": {
+    "author": "ouais il me hurlait dessus. je pouvais même pas parler",
+    "proposal": "ouais il me hurlait dessus. impossible d'en placer une"
+  },
+  "c_jaehyun_mingyu/wm07": {
+    "author": "bah laisse la photo supprimée",
+    "proposal": "bah remets pas la photo",
+    "reason": "Garder la demande de laisser la photo supprimée. Aucune nouvelle suppression n’est demandée."
+  },
+  "c_jaehyun_mingyu/wm12": {
+    "author": "ton chargeur reste chez moi",
+    "proposal": "je garde ton chargeur"
+  },
+  "c_jaehyun_mingyu/wm15": {
+    "author": "personne essaie de s'habiller comme toi",
+    "proposal": "personne a envie de s'habiller comme toi"
+  },
+  "c_w_jh_sol/n5": {
+    "author": "il me faut la photo DE GROUPE pour l'album de promo",
+    "proposal": "il me faut la photo DE GROUPE pour l'album"
+  },
+  "c_w_jh_sol/n6": {
+    "author": "bon attends deux sec",
+    "proposal": "ok laisse-moi une sec"
+  },
+  "c_w_jh_sol/print1": {
+    "author": "je mets ton nom sous les photos d'hiver ?",
+    "proposal": "je mets ton nom sur les photos d'hiver ?"
+  },
+  "c_w_jh_sol/n7": {
+    "author": "hey te prends pas la tête à envoyer les autres photos cette semaine",
+    "proposal": "tkt pour les autres photos cette semaine"
+  },
+  "c_w_mg_seoyoung/n3": {
+    "author": "ok tranquille",
+    "proposal": "ok putain",
+    "reason": "Conserver la réaction plus douce choisie pour ce personnage."
+  },
+  "c_w_mg_seoyoung/tape2": {
+    "author": "Quel scotch ? On a celui en papier, le double-face et le rouge pour le sol",
+    "proposal": "Quel scotch ? On a celui en papier, le double face et le rouge pour le sol"
+  },
+  "c_w_mg_hobi/n1": {
+    "author": "pq yuna me demande de venir à la répète",
+    "proposal": "pq yuna me demande de venir à la répète de danse"
+  },
+  "c_w_mg_hobi/n2": {
+    "author": "AH MDRRR C'EST MOI",
+    "proposal": "AH HAHAHA JE LUI AI DIT",
+    "reason": "C’est moi fonctionne comme un aveu en réponse à la question précédente."
+  },
+  "c_w_mg_hobi/n4": {
+    "author": "mais tu sais porter les enceintes 🥰",
+    "proposal": "par contre tu peux porter les enceintes 🥰"
+  },
+  "c_w_jh_seoyoung/n6": {
+    "author": "Oui. T'auras le L. Je change plus",
+    "proposal": "Oui. Tu auras la taille L. Je ne la change plus"
+  },
+  "c_w_jh_seoyoung/n8": {
+    "author": "Voilà.",
+    "proposal": "Exactement."
+  },
+  "c_w_jh_ig_sol/n2": {
+    "author": "portra 400. il me reste 2 photos je crois",
+    "proposal": "portra 400. je crois qu'il me reste 2 poses"
+  },
+  "c_w_mg_ig_jimin/n1": {
+    "author": "JI MIN 😭 la 2e photo",
+    "proposal": "JI MIN 😭 deuxième photo"
+  },
+  "c_w_mg_ig_jimin/n2": {
+    "author": "hobi m'a dit que si je poste la vidéo c'est fini entre nous",
+    "proposal": "hobi m'a dit que si je poste la vidéo on est plus potes",
+    "reason": "Garder le sous-entendu sur leur relation. La proposition précisait inutilement qu’ils étaient amis."
+  },
+  "c_w_mg_ig_jimin/n3": {
+    "author": "BAH ENVOIE ICI",
+    "proposal": "BAH ENVOIE-LA ICI"
+  },
+  "c_w_jh_x_mg/n2": {
+    "author": "j'ai mute score. enfin libre",
+    "proposal": "score masqué. je suis libre",
+    "reason": "Conserver le nom abrégé et le verbe mute du message privé."
+  }
+}

@@ -26,9 +26,9 @@ for(const lang of ['en','fr','es']){
   N.setLanguage(lang);
   assert.equal(N.language(),lang);
   const variants=new Map();
-  for(const [key,[source,fr,es]] of Object.entries(entries)){
+  for(const [key,[source,fr,es,review]] of Object.entries(entries)){
     const {row,field,inline}=N.catalog.locate(key);
-    const expected=lang==='fr'?(inline??N.M.frenchEdits?.[source]??fr):lang==='es'?es:source;
+    const expected=lang==='fr'?(inline??review?.[1]??N.M.frenchEdits?.[source]??fr):lang==='es'?es:source;
     assert.equal(N.catalog.entries().get(key).stale.length,0,key);
     assert.ok(expected.trim(),key);
     assert.doesNotMatch(expected,/\uFFFD|\[object Object\]|\b(?:Kim|Kang) Sehyun\b/i,key);
@@ -66,6 +66,13 @@ assert.ok(snapshot===JSON.stringify(story),'Language operations changed story re
 const key=overrides.find(k=>k.startsWith('convs/')&&k.includes('/msgs/'));
 const {row,field,source}=N.catalog.locate(key);
 const before=N.catalog.entries().get(key);
+const birthday='convs/c_jimin_jaehyun/msgs/@n1/x';
+const original=N.catalog.locate(birthday).source;
+N.setLanguage('fr');
+assert.ok(N.catalog.read(birthday,original).startsWith('BON ANNIV'));
+N.DRAFT={'meta/main':{...story.meta.main,frenchEdits:{...story.meta.main.frenchEdits,[original]:'Nouvelle version'}}};
+N.mergeStory();
+assert.equal(N.catalog.read(birthday,original),'Nouvelle version');
 const state=N.S;
 state.flags.checked=true;
 const edit={fr:{source,value:'Essai privé'},es:{source,value:'Prueba privada'}};

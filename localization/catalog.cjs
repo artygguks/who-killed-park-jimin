@@ -2,6 +2,7 @@
 // Build and audit the same entries. An array index is used only when there is
 // no stable child ID (e.g. Instagram comments, checked against author + time).
 const fs=require('node:fs'), path=require('node:path');
+const decisions=require('./french-review.json');
 const sources={audio:'audio',calendar:'cal',conversations:'convs',documents:'docs',
   document:'docs',instagram:'posts',twitter:'posts',mails:'mails',mail:'mails',
   notes:'notes',reddit:'rposts',social:'posts',web:'web'};
@@ -39,7 +40,13 @@ function compile(story,strict=false){
     const author=obj.fr?.[field]??parent?.fr?.[parts.at(-1)]?.[field]??story.meta.main.frenchEdits?.[r.source];
     if(author&&author!==r.fr)overrides.push(k);
     counts[table]=(counts[table]||0)+1;
-    entries[k]=[r.source,r.fr,r.es];
+    const entry=entries[k]=[r.source,r.fr,r.es];
+    // Optional correction for one reviewed legacy value. A subsequent Writer
+    // change invalidates this pair and always takes priority at runtime.
+    const msg=table==='convs' && /^msgs\/@([^/]+)\/x$/.exec(p);
+    const decision=msg&&decisions[id+'/'+msg[1]];
+    if(decision?.display && decision.author===author && decision.proposal===r.fr)
+      entry.push([author,decision.display]);
   }
   if(strict&&stale.length)errors.push('stale or missing '+stale.join(', '));
   if(errors.length)throw Error(errors.join('\n'));
