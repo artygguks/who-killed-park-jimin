@@ -24,7 +24,7 @@
       unavailable: ['This feature isn’t available in the recovered copy.', 'Cette fonctionnalité est indisponible dans la copie récupérée.']
     };
     var pair = messages[kind] || messages.unavailable;
-    ui.toast(pair[fr ? 1 : 0]);
+    ui.toast(NS.copy ? NS.copy(...pair) : pair[fr ? 1 : 0]);
   }
 
   function devHas(devId, rec) { if (!rec.device) return true; return Array.isArray(rec.device) ? rec.device.indexOf(devId) >= 0 : rec.device === devId; }
@@ -53,7 +53,7 @@
   var P = NS.player = { cur: null };
   function spokenLine(line) {
     // The interview asks for a version; the final text asks for a report.
-    if (line === 'The true one.') return {fr:'La vraie.'}[NS.language()] || line;
+    if (line === 'The true one.') return {fr:'La vraie.',es:'La de verdad.'}[NS.language()] || line;
     return NS.tr(line);
   }
   function waveBars(id, count) {
@@ -106,7 +106,7 @@
       '<label class="memo-speed">'+esc(NS.tr('Playback speed'))+
       '<select aria-label="'+esc(NS.tr('Playback speed'))+'">'+
       [1,.85,.75].map(rate=>'<option value="'+rate+'"'+(savedPlaybackRate()===rate?' selected':'')+'>'+
-        (NS.language()==='fr'?String(rate).replace('.',','):rate)+'×</option>').join('')+'</select></label>'+
+        (NS.language()==='en'?rate:String(rate).replace('.',','))+'×</option>').join('')+'</select></label>'+
       '<button class="memo-unmute" data-a="pUnmute" hidden>'+esc(NS.tr('Turn sound on'))+'</button>'+
       '<div class="memo-status" role="status"></div><div class="memo-recovery" hidden>'+
       (url?'<a href="'+esc(url)+'" target="_blank" rel="noopener">'+esc(NS.tr('Open the audio file'))+'</a>':'')+'</div>'+
@@ -354,7 +354,7 @@
   }
   NS.msgsFor = msgsFor;
   function lastMsg(c, devId) { var ms = msgsFor(c, devId); return ms[ms.length - 1]; }
-  function msgPreview(m) { if (!m) return ''; if (m.x) return m.f === 'sys' ? m.x : NS.textBubbles(m.x).slice(-1)[0]; if (m.img) return 'Photo'; if (m.post) return 'Shared a post'; if (m.aud) return 'Audio Message'; if (m.doc) return 'Attachment'; if (m.link) return 'Link'; return ''; }
+  function msgPreview(m) { if (!m) return ''; if (m.x) return m.f === 'sys' ? m.x : NS.textBubbles(m.x,m).slice(-1)[0]; if (m.img) return 'Photo'; if (m.post) return 'Shared a post'; if (m.aud) return 'Audio Message'; if (m.doc) return 'Attachment'; if (m.link) return 'Link'; return ''; }
   function liveUnread(c, devId) { return c.live && devId === NS.mainDev() && NS.S ? (NS.S.unread[c.live] || 0) : 0; }
   function isUnread(c, devId) { return (!!(c.unread && c.unread[devId]) && !NS.D(devId).seen[c.id]) || liveUnread(c, devId) > 0; }
   A.messages = {
@@ -409,7 +409,7 @@
       (list.length ? list.map(function (x) {
         var m = lastMsg(x, devId), un = isUnread(x, devId), title2 = NS.convTitle(x, devId);
         var other = (x.members || []).filter(function (m2) { return m2 !== c.dev.owner; });
-        return '<button class="row" data-a="conv" data-id="' + esc(x.id) + '" data-q="' + esc(NS.norm(title2 + ' ' + msgsFor(x, devId).map(function(y){return (y.x || '')+' '+NS.tr(y.x || '');}).join(' ')).slice(0, 4000)) + '">' + (un ? '<span class="udot"></span>' : '<span style="width:6px"></span>') + (x.group ? h.avGroup(other, 52, x) : h.av(other[0], 52)) +
+        return '<button class="row" data-a="conv" data-id="' + esc(x.id) + '" data-q="' + esc(NS.norm(title2 + ' ' + NS.tr(title2) + ' ' + msgsFor(x, devId).map(function(y){return (y.x || '')+' '+NS.field(y,'x');}).join(' '))) + '">' + (un ? '<span class="udot"></span>' : '<span style="width:6px"></span>') + (x.group ? h.avGroup(other, 52, x) : h.av(other[0], 52)) +
           '<span class="rb"><span class="rh"><span class="rt">' + esc(title2) + '</span><span>' + esc(m ? NS.rel(m.t, c.now) : '') + NS.ic.chev + '</span></span><span class="rs">' + esc(m && m.f === c.dev.owner ? (x.group ? NS.tr('You') + ': ' : '') : (x.group && m ? NS.contactName(devId, m.f).split(' ')[0] + ': ' : '')) + esc(msgPreview(m)) + '</span></span></button>';
       }).join('') : h.empty(folder ? 'Nothing here' : 'No Messages')) + (!folder ? withheldFor(devId).map(function (x) { return '<button class="row" data-a="withheld"><span style="width:6px"></span><span class="av" style="width:52px;height:52px;background:var(--fill)">' + NS.ic.lock + '</span><span class="rb"><span class="rh"><span class="rt" style="color:var(--label2)">Restricted contact</span><span>' + NS.ic.lock + '</span></span><span class="rs">Encrypted conversation · waiting for lab release.</span></span></button>'; }).join('') : '') + '</div>' +
       (!folder && (arch || del) ? '<div class="grp" style="margin-top:12px">' + (arch ? rowBtn({ a: 'folder', data: ' data-id="archived"', lead: iconSq(NS.ic.inbox, '#8e8e93'), title: 'Archived', val: String(arch) }) : '') + (del ? rowBtn({ a: 'folder', data: ' data-id="deleted"', lead: iconSq(NS.ic.trash, '#ff9500'), title: 'Recently Deleted', val: String(del) }) : '') + '</div>' : '') +
@@ -431,7 +431,7 @@
     if (!m.x || m.f === 'sys') return [m];
     var out = [];
     if (m.img || m.post) { var media = Object.assign({}, m); delete media.x; out.push(media); }
-    NS.textBubbles(m.x).forEach(function (x, i) {
+    NS.textBubbles(m.x,m).forEach(function (x, i) {
       var n = out.length;
       var part = Object.assign({}, m, { x: x, id: n ? m.id + '__' + n : m.id, sourceId: m.id });
       delete part.img; delete part.post;
@@ -459,13 +459,13 @@
       var bi = bubbleInner(m, devId);
       var key = m.tkey || ('m:' + conv.id + ':' + (m.sourceId || m.id));
       var rq = '';
-      if (m.re) { var orig = (conv.msgs || []).filter(function (x) { return x.id === m.re; })[0]; if (orig) rq = '<div class="rq">' + esc((orig.f === owner ? 'You' : NS.contactName(devId, orig.f).split(' ')[0]) + ': ' + NS.excerpt(orig.x || 'Attachment',70)) + '</div>'; }
+      if (m.re) { var orig = (conv.msgs || []).filter(function (x) { return x.id === m.re; })[0]; if (orig) rq = '<div class="rq">' + esc((orig.f === owner ? 'You' : NS.contactName(devId, orig.f).split(' ')[0]) + ': ' + NS.excerpt((NS.catalog?NS.field(orig,'x'):orig.x) || 'Attachment',70)) + '</div>'; }
       var recovered = m.del && m.del.indexOf(devId) >= 0;
       var tb = m.tb && m.tb.length ? '<span class="tapback">' + m.tb.map(function (t) { return esc(t[1]); }).join('') + '</span>' : '';
       out.push('<div class="mrow' + (me ? ' me' : '') + (sms ? ' sms' : '') + (last ? ' last' : '') + (prevF !== m.f && !gap ? ' gap' : '') + (tb ? ' hastb' : '') + '" id="m_' + esc(m.id) + '">' + (me ? '' : h.av(m.f, 30)) +
         '<div class="bub ' + bi.cls + (recovered ? ' deleted' : '') + h.savedMark(key) + '"' + h.lp(key) + '>' + rq + bi.html + tb + '</div></div>');
       if (recovered) out.push('<div class="recovered-tag">Recovered · deleted on this device' + (m.delAt ? ' ' + esc(NS.rel(m.delAt, c.now)) : '') + '</div>');
-      if (me && !next && !conv.group) { var rc = conv.receipt && conv.receipt[devId]; out.push('<div class="receipt">' + (rc ? '<b>' + esc(rc.split(' ')[0]) + '</b> ' + esc(rc.split(' ').slice(1).join(' ')) : '<b>Delivered</b>') + '</div>'); }
+      if (me && !next && !conv.group) { var rc = conv.receipt && (NS.catalog?NS.field(conv.receipt,devId):conv.receipt[devId]); out.push('<div class="receipt">' + (rc ? '<b>' + esc(rc.split(' ')[0]) + '</b> ' + esc(rc.split(' ').slice(1).join(' ')) : '<b>Delivered</b>') + '</div>'); }
       prevT = m.t; prevF = m.f;
     });
     if (conv.live && devId === NS.mainDev() && NS.typingFor(conv.live)) out.push('<div class="typing"><i></i><i></i><i></i></div>');
@@ -473,13 +473,13 @@
     /* only the newest open question gets reply buttons; an older one you never answered just passes */
     var dlOpen = conv.live && devId === NS.mainDev() ? NS.dialoguesFor(conv.live).slice(-1) : [];
     var dlHead = (dlOpen[0] || {}).head || '';
-    if (conv.live && devId === NS.mainDev()) chips = dlOpen.map(function (d) { return (d.opts || []).filter(function (o) { return !o.req || NS.okReal(o.req); }).map(function (o) { return '<button class="chip glass' + (o.silent ? ' quiet' : '') + '" data-a="choose" data-d="' + esc(d.id) + '" data-i="' + d.opts.indexOf(o) + '">' + esc(o.label) + '</button>'; }).join(''); }).join('');
+    if (conv.live && devId === NS.mainDev()) chips = dlOpen.map(function (d) { return (d.opts || []).filter(function (o) { return !o.req || NS.okReal(o.req); }).map(function (o) { return '<button class="chip glass' + (o.silent ? ' quiet' : '') + '" data-a="choose" data-d="' + esc(d.id) + '" data-i="' + d.opts.indexOf(o) + '">' + esc(NS.catalog?NS.field(o,'label'):o.label) + '</button>'; }).join(''); }).join('');
     var draft = (conv.msgs || []).filter(function (m) { return m.draft && (!m.req || NS.ok(m.req)) && (!m.on || m.on === devId); })[0];
     var hdr = '<div class="chatfade"></div><button class="chathead" data-a="info" data-id="' + esc(conv.id) + '">' + (conv.group ? h.avGroup(others, 52, conv) : h.av(others[0], 52)) + '<span class="glass">' + esc(title) + ' ›</span></button>';
     var html = h.nav({ back: '', left: undefined, right: conv.group ? '' : h.icbtn(NS.ic.video, 'ro', ' data-block="call"', 'FaceTime') }) + hdr +
       '<div class="scroll notop"><div class="chat"' + (chips ? ' style="padding-bottom:150px"' : '') + '>' + (ms.length ? out.join('') : '<div class="sys">No messages in this backup.</div>') + '</div></div>' +
       (chips ? '<div class="inputbar" style="flex-direction:column;align-items:stretch"><div class="chips">' + (dlHead ? '<div class="chiphead">' + esc(dlHead) + '</div>' : '') + chips + '</div><div style="display:flex;gap:8px">' : '<div class="inputbar">') + '<button class="plus glass" data-a="ro" data-block="attach" aria-label="More">' + NS.ic.plus + '</button>' +
-      (draft ? '<button class="fld glass draft"' + h.lp('m:' + conv.id + ':' + draft.id) + ' data-a="ro" data-block="draft"><span>' + esc(draft.x) + '</span><span class="dlab">UNSENT DRAFT</span></button>' : '<button class="fld glass" data-a="ro" data-block="reply">' + (sms ? 'Text Message' : 'iMessage') + '</button>') + '</div>' + (chips ? '</div>' : '');
+      (draft ? '<button class="fld glass draft"' + h.lp('m:' + conv.id + ':' + draft.id) + ' data-a="ro" data-block="draft"><span>' + esc(NS.catalog?NS.field(draft,'x'):draft.x) + '</span><span class="dlab">UNSENT DRAFT</span></button>' : '<button class="fld glass" data-a="ro" data-block="reply">' + (sms ? 'Text Message' : 'iMessage') + '</button>') + '</div>' + (chips ? '</div>' : '');
     return view(html, { bottom: true, cls: 'chatv' });
   }
   function afterConv(v, r, c) {
@@ -518,12 +518,12 @@
       if (tab === 'recents') {
         var calls = items('calls', devId).sort(byTd);
         body = big('Recents') + '<div class="grp">' + (calls.length ? calls.map(function (k) {
-          var nm = NS.contactName(devId, k.who);
-          return '<button class="row" data-a="call" data-id="' + esc(k.id) + '"' + h.lp('calls:' + k.id) + '>' + h.av(k.who,38) + '<span class="rb"><span class="rt" style="' + (k.dir === 'missed' ? 'color:var(--red)' : '') + '">' + esc(nm) + (k.count > 1 ? ' (' + k.count + ')' : '') + '</span><span class="rs">' + (k.dir === 'out' ? '↗︎ ' : '') + esc(k.kind || (k.dir === 'missed' ? 'Missed' : 'mobile')) + '</span></span><span class="rv">' + esc(NS.rel(k.t, c.now)) + ' ' + NS.ic.info.replace('width="22"', 'width="20"').replace('height="22"', 'height="20"') + '</span></button>';
+          var nm = NS.tr(NS.contactName(devId, k.who));
+          return '<button class="row" data-a="call" data-id="' + esc(k.id) + '"' + h.lp('calls:' + k.id) + '>' + h.av(k.who,38) + '<span class="rb"><span class="rt" style="' + (k.dir === 'missed' ? 'color:var(--red)' : '') + '">' + esc(nm) + (k.count > 1 ? ' (' + k.count + ')' : '') + '</span><span class="rs">' + (k.dir === 'out' ? '↗︎ ' : '') + esc(k.kind ? NS.field(k,'kind') : NS.tr(k.dir === 'missed' ? 'Missed' : 'mobile')) + '</span></span><span class="rv">' + esc(NS.rel(k.t, c.now)) + ' ' + NS.ic.info.replace('width="22"', 'width="20"').replace('height="22"', 'height="20"') + '</span></button>';
         }).join('') : h.empty('No Recents')) + '</div>';
       } else if (tab === 'contacts') {
         var cs = items('contacts', devId).sort(function (a, b) { return (a.name || '').localeCompare(b.name || ''); });
-        body = big('Contacts') + '<div class="searchf">' + NS.ic.search + '<input placeholder="Search" data-cfilter="1"></div><div class="grp">' + (cs.length ? cs.map(function (k) { return '<button class="row" data-a="contact" data-id="' + esc(k.id) + '" data-q="' + esc(NS.norm(k.name)) + '"' + h.lp('contacts:' + k.id) + '>' + h.av(k.char || k.name, 36, '', k) + '<span class="rb"><span class="rt">' + esc(k.name) + '</span></span></button>'; }).join('') : h.empty('No Contacts')) + '</div>';
+        body = big('Contacts') + '<div class="searchf">' + NS.ic.search + '<input placeholder="Search" data-cfilter="1"></div><div class="grp">' + (cs.length ? cs.map(function (k) { return '<button class="row" data-a="contact" data-id="' + esc(k.id) + '" data-q="' + esc(searchIndex([k.name])) + '"' + h.lp('contacts:' + k.id) + '>' + h.av(k.char || k.name, 36, '', k) + '<span class="rb"><span class="rt">' + esc(k.name) + '</span></span></button>'; }).join('') : h.empty('No Contacts')) + '</div>';
       } else {
         var vms = items('audio', devId, function (a) { return a.kind === 'voicemail'; }).sort(byTd);
         body = big('Voicemail') + '<div class="grp">' + (vms.length ? vms.map(function (a) { return '<button class="row" data-a="vm" data-id="' + esc(a.id) + '"' + h.lp('audio:' + a.id) + '>' + h.av(a.who,38) + '<span class="rb"><span class="rt">' + esc(NS.contactName(devId, a.who) || a.title) + '</span><span class="rs">' + esc((a.lines && a.lines[0] ? a.lines[0].x : '')) + '</span></span><span class="rv">' + esc(NS.rel(a.t, c.now)) + NS.ic.chev + '</span></button>'; }).join('') : h.empty('No Voicemail')) + '</div>';
@@ -589,7 +589,7 @@
         var all = photosFor(devId, function (p) { return !p.hidden && !p.deleted; });
         const years=[...new Set(all.map(p=>String(p.t||'').slice(0,4)).filter(Boolean))].sort();
         const range=years.length>1 ? years[0]+'–'+years[years.length-1] : years[0];
-        body = '<div class="ltitle">Library</div><div class="lsub">' + all.length + (all.length===1?' photo':' photos') + (range?' · '+esc(range):'') + '</div>' + grid(all, '');
+        body = '<div class="ltitle">' + NS.copy('Library','Photothèque','Fototeca') + '</div><div class="lsub">' + all.length + (all.length===1?' photo':' photos') + (range?' · '+esc(range):'') + '</div>' + grid(all, '');
       } else {
         var albums = albumNames(devId);
         body = big('Albums') + '<div class="albums">' + albums.map(function (a) {
@@ -598,8 +598,8 @@
           return '<button class="album" data-a="album" data-id="' + esc(a.name) + '"><span class="ac" style="' + (cover && !locked ? 'background-image:url(\'' + h.photoUrl(cover.id) + '\')' : '') + '">' + (locked ? NS.ic.lock : (!cover ? NS.ic.grid : '')) + '</span><b>' + esc(a.name) + '</b><span>' + (locked ? 'Locked' : ps.length) + '</span></button>';
         }).join('') + '</div>';
       }
-      var tb = '<div class="tabbar glass">' + [['library', 'Library', NS.ic.grid], ['albums', 'Albums', NS.ic.folder]].map(function (t) { return '<button class="' + (tab === t[0] ? 'on' : '') + '" data-a="tab" data-t="' + t[0] + '">' + t[2] + t[1] + '</button>'; }).join('') + '</div>';
-      return view(h.nav({ title: tab === 'library' ? 'Library' : 'Albums' }) + '<div class="scroll">' + body + '</div>' + tb, { bottom: tab === 'library' });
+      var tb = '<div class="tabbar glass">' + [['library', NS.copy('Library','Photothèque','Fototeca'), NS.ic.grid], ['albums', 'Albums', NS.ic.folder]].map(function (t) { return '<button class="' + (tab === t[0] ? 'on' : '') + '" data-a="tab" data-t="' + t[0] + '">' + t[2] + t[1] + '</button>'; }).join('') + '</div>';
+      return view(h.nav({ title: tab === 'library' ? NS.copy('Library','Photothèque','Fototeca') : 'Albums' }) + '<div class="scroll">' + body + '</div>' + tb, { bottom: tab === 'library' });
     },
     act: {
       tab: function (el) { if ((ui.route().tab || 'home') !== el.dataset.t) ui.push({v:'root',tab:el.dataset.t}); },
@@ -716,7 +716,7 @@
         var list = ns.filter(function (n) { return r.id === 'All' ? !n.deleted : r.id === 'Recently Deleted' ? n.deleted : (n.folder || 'Notes') === r.id && !n.deleted; });
         list.sort(function (a, b) { if (!!a.pinned !== !!b.pinned) return a.pinned ? -1 : 1; return (b.t || '') > (a.t || '') ? 1 : -1; });
         return view(h.nav({ back: 'Folders', title: r.id }) + '<div class="scroll">' + big(r.id) + '<div class="searchf">' + NS.ic.search + '<input placeholder="Search" data-nfilter="1"></div><div class="grp">' +
-          (list.length ? list.map(function (n) { return '<button class="row" data-a="note" data-id="' + esc(n.id) + '" data-q="' + esc(searchIndex([n.title, n.lock ? '' : n.body])) + '"' + (n.lock && !noteOpen(n) ? '' : h.lp('notes:' + n.id)) + '><span class="rb"><span class="rt" style="font-weight:600">' + (n.pinned ? '<span aria-hidden="true">📌</span> ' : '') + esc(n.title) + '</span><span class="rs"><span>' + esc(NS.rel(n.t, c.now)) + '</span>  <span>' + esc(n.lock ? 'Locked' : NS.tr(n.body || '').replace(/[#*\[\]=]/g, '').split('\n').filter(Boolean)[0] || 'No additional text') + '</span></span></span>' + (n.lock ? '<span class="rv">' + NS.ic.lock + '</span>' : '') + '</button>'; }).join('') : h.empty('No Notes')) + '</div></div>', { grouped: true });
+          (list.length ? list.map(function (n) { return '<button class="row" data-a="note" data-id="' + esc(n.id) + '" data-q="' + esc(searchIndex([n.title, n.lock ? '' : n.body])) + '"' + (n.lock && !noteOpen(n) ? '' : h.lp('notes:' + n.id)) + '><span class="rb"><span class="rt" style="font-weight:600">' + (n.pinned ? '<span aria-hidden="true">📌</span> ' : '') + esc(NS.catalog?NS.field(n,'title'):n.title) + '</span><span class="rs"><span>' + esc(NS.rel(n.t, c.now)) + '</span>  <span>' + esc(n.lock ? 'Locked' : NS.tr(n.body || '').replace(/[#*\[\]=]/g, '').split('\n').filter(Boolean)[0] || 'No additional text') + '</span></span></span>' + (n.lock ? '<span class="rv">' + NS.ic.lock + '</span>' : '') + '</button>'; }).join('') : h.empty('No Notes')) + '</div></div>', { grouped: true });
       }
       var folders = {}; ns.forEach(function (n) { if (!n.deleted) folders[n.folder || 'Notes'] = (folders[n.folder || 'Notes'] || 0) + 1; });
       var del = ns.filter(function (n) { return n.deleted; }).length;
@@ -734,7 +734,7 @@
       noteHelp: function (el) { NS.S.lockHelp = NS.S.lockHelp || {}; NS.S.lockHelp[el.dataset.id] = (NS.S.lockHelp[el.dataset.id] || 0) + 1; NS.save(); ui.rerender(); },
       unlockNote: function (el) {
         var n = NS.rec('notes', el.dataset.id);
-        ui.dialog({ title: 'Enter Password', text: n.lock.hint ? 'Hint: ' + n.lock.hint : 'This note is locked.', input: { ph: 'Password', type: 'password' }, buttons: [{ label: 'Cancel' }, { label: 'OK', pri: true, fn: function (v) {
+        ui.dialog({ title: 'Enter Password', text: n.lock.hint ? NS.tr('Hint:') + ' ' + NS.field(n.lock,'hint') : 'This note is locked.', input: { ph: 'Password', type: 'password' }, buttons: [{ label: 'Cancel' }, { label: 'OK', pri: true, fn: function (v) {
           var ok = [].concat(n.lock.pw).some(function (p) { return NS.norm(p) === NS.norm(v); });
           if (ok) { NS.flag('solved:' + n.id); ui.sound('unlock'); ui.toast('Note unlocked', NS.ic.unlock); ui.rerender(); } else { ui.sound('err'); ui.toast('Incorrect password'); NS.flag('notefail:' + n.id); }
         } }] });
@@ -747,11 +747,11 @@
     if (!n) return view(h.nav({ back: '' }) + h.empty('Note unavailable'));
     if (!noteOpen(n)) {
       var helpN = (NS.S.lockHelp || {})[n.id] || 0, helps = n.lock.help || [];
-      return view(h.nav({ back: 'Notes' }) + '<div class="locked"><span class="lk">' + NS.ic.lock + '</span><b>This note is locked.</b>' + (n.lock.hint ? '<span><span>Password hint:</span> <span>' + esc(n.lock.hint) + '</span></span>' : esc('Enter the note password to view.')) +
+      return view(h.nav({ back: 'Notes' }) + '<div class="locked"><span class="lk">' + NS.ic.lock + '</span><b>This note is locked.</b>' + (n.lock.hint ? '<span><span>Password hint:</span> <span>' + esc(NS.field(n.lock,'hint')) + '</span></span>' : esc('Enter the note password to view.')) +
         '<button data-a="unlockNote" data-id="' + esc(n.id) + '">View Note</button>' +
-        (helps.length ? '<div class="lkhelp">' + helps.slice(0, helpN).map(function (x) { return '<p>💡 ' + esc(x) + '</p>'; }).join('') + (helpN < helps.length ? '<button class="lkforgot" data-a="noteHelp" data-id="' + esc(n.id) + '">Forgot password?</button>' : '') + '</div>' : '') + '</div>');
+        (helps.length ? '<div class="lkhelp">' + helps.slice(0, helpN).map(function (x,i) { return '<p>💡 ' + esc(NS.catalog?NS.field(helps,i):x) + '</p>'; }).join('') + (helpN < helps.length ? '<button class="lkforgot" data-a="noteHelp" data-id="' + esc(n.id) + '">Forgot password?</button>' : '') + '</div>' : '') + '</div>');
     }
-    return view(h.nav({ back: 'Notes', title: '', right: h.icbtn(NS.isSaved('notes:' + n.id) ? NS.ic.bookmarkFill : NS.ic.bookmark, 'saveNote', ' data-id="' + esc(n.id) + '"', 'Save to Evidence') }) + '<div class="scroll notop"><div class="note-view"' + h.lp('notes:' + n.id) + '><div class="nd">' + esc(NS.fullDate(n.t) + ' at ' + NS.hm(n.t)) + (n.created ? ' · created ' + esc(NS.fullDate(n.created)) : '') + (n.deleted ? ' · <span style="color:var(--orange)">recovered</span>' : '') + '</div><h1>' + esc(n.title) + '</h1>' + NS.md(n.body) + '</div></div>');
+    return view(h.nav({ back: 'Notes', title: '', right: h.icbtn(NS.isSaved('notes:' + n.id) ? NS.ic.bookmarkFill : NS.ic.bookmark, 'saveNote', ' data-id="' + esc(n.id) + '"', 'Save to Evidence') }) + '<div class="scroll notop"><div class="note-view"' + h.lp('notes:' + n.id) + '><div class="nd">' + esc(NS.fullDate(n.t) + NS.copy(' at ',' à ',' a las ') + NS.hm(n.t)) + (n.created ? ' · ' + NS.copy('created ','créée le ','creada el ') + esc(NS.fullDate(n.created)) : '') + (n.deleted ? ' · <span style="color:var(--orange)">recovered</span>' : '') + '</div><h1>' + esc(NS.catalog?NS.field(n,'title'):n.title) + '</h1>' + NS.md(NS.catalog?NS.field(n,'body'):n.body) + '</div></div>');
   }
   ui.actions.saveNote = function (el) { var k = 'notes:' + el.dataset.id; if (NS.isSaved(k)) NS.unsaveItem(k); else { NS.saveItem(k); ui.sound('save'); ui.toast('Saved to Evidence', NS.ic.bookmarkFill); } ui.rerender(); };
 
@@ -818,13 +818,13 @@
   NS.attHtml = attHtml;
   function mailView(r, c) {
     var m = NS.rec('mails', r.id); if (!m || (!NS.preview.all && (!devHas(c.devId, m) || !NS.visible(m, c.devId)))) return view(h.nav({ back: '' }) + h.empty('Message unavailable'));
-    var html = h.nav({ back: '', right: h.icbtn(NS.isSaved('mails:' + m.id) ? NS.ic.bookmarkFill : NS.ic.bookmark, 'saveMail', ' data-id="' + esc(m.id) + '"', 'Save to Evidence') }) + '<div class="scroll notop"><div class="mail-h"' + h.lp('mails:' + m.id) + '><div class="fr">' + h.av(m.fromChar || m.fromName || m.from, 40) + '<div><b>' + esc(m.fromName || m.from) + '</b><div class="mt">' + esc(NS.tr('To:')) + ' ' + esc(NS.tr(m.toName || m.to || '')) + (m.cc ? ' · Cc: ' + esc(m.cc) : '') + '</div></div></div><h2>' + esc(m.subj) + '</h2><div class="mt">' + esc(NS.fullDate(m.t) + ' at ' + NS.hm(m.t)) + (m.box === 'recovered' ? ' · recovered' : '') + '</div></div><div class="mail-b"' + h.lp('mails:' + m.id) + '>' + NS.md(m.body) + attHtml(m.att) + '</div></div>';
+    var html = h.nav({ back: '', right: h.icbtn(NS.isSaved('mails:' + m.id) ? NS.ic.bookmarkFill : NS.ic.bookmark, 'saveMail', ' data-id="' + esc(m.id) + '"', 'Save to Evidence') }) + '<div class="scroll notop"><div class="mail-h"' + h.lp('mails:' + m.id) + '><div class="fr">' + h.av(m.fromChar || m.fromName || m.from, 40) + '<div><b>' + esc(m.fromName || m.from) + '</b><div class="mt">' + esc(NS.tr('To:')) + ' ' + esc(NS.tr(m.toName || m.to || '')) + (m.cc ? ' · Cc: ' + esc(m.cc) : '') + '</div></div></div><h2>' + esc(m.subj) + '</h2><div class="mt">' + esc(NS.fullDate(m.t) + NS.copy(' at ',' à ',' a las ') + NS.hm(m.t)) + (m.box === 'recovered' ? ' · '+NS.tr('recovered') : '') + '</div></div><div class="mail-b"' + h.lp('mails:' + m.id) + '>' + NS.md(NS.catalog?NS.field(m,'body'):m.body) + attHtml(m.att) + '</div></div>';
     return view(html);
   }
 
   /* ======================== Files / documents ======================== */
   NS.docHtml = function (d) {
-    return '<div class="paper"' + h.lp('docs:' + d.id) + '>' + (d.conf ? '<div class="conf">' + esc(d.conf) + '</div>' : '') + '<div class="hd"><span>' + esc(d.org || '') + '</span><span>' + esc(d.ref || '') + '</span></div><h1>' + esc(d.title) + '</h1>' + NS.md(d.body) +
+    return '<div class="paper"' + h.lp('docs:' + d.id) + '>' + (d.conf ? '<div class="conf">' + esc(d.conf) + '</div>' : '') + '<div class="hd"><span>' + esc(d.org || '') + '</span><span>' + esc(d.ref || '') + '</span></div><h1>' + esc(d.title) + '</h1>' + NS.md(NS.catalog?NS.field(d,'body'):d.body) +
       (d.imgs ? d.imgs.map(function (p) { return '<img src="' + h.photoUrl(p) + '" style="margin:10px 0;border-radius:2px" data-a="openPhotoSheet" data-id="' + esc(p) + '" alt="' + esc((NS.rec('photos', p) || {}).cap || '') + '">'; }).join('') : '') +
       (d.audio ? '<div style="font-family:var(--font)">' + attHtml(d.audio.map(function (x) { return 'a:' + x; })) + '</div>' : '') + '</div>';
   };
@@ -1136,11 +1136,11 @@
   /* 5m · 3h · 2d · 1w, as in comment threads */
   function agoShort(t, now) {
     var s = Math.max(0, secsBetween(t, now));
-    if (s < 60) return fr() ? 'à l’instant' : 'now';
-    if (s < 3600) return Math.floor(s / 60) + (fr() ? ' min' : 'm');
-    if (s < 86400) return Math.floor(s / 3600) + (fr() ? ' h' : 'h');
-    if (s < 604800) return Math.floor(s / 86400) + (fr() ? ' j' : 'd');
-    return Math.floor(s / 604800) + (fr() ? ' sem.' : 'w');
+    if (s < 60) return NS.copy('now','à l’instant','ahora');
+    if (s < 3600) return Math.floor(s / 60) + (NS.copy('m',' min',' min'));
+    if (s < 86400) return Math.floor(s / 3600) + (NS.copy('h',' h',' h'));
+    if (s < 604800) return Math.floor(s / 86400) + (NS.copy('d',' j',' d'));
+    return Math.floor(s / 604800) + (NS.copy('w',' sem.',' sem'));
   }
   function sameYear(t, now) { var a = NS.pd(t), b = NS.pd(now); return a && b && a.getUTCFullYear() === b.getUTCFullYear(); }
   /* X rows: 3h, then "Feb 10", then "Feb 10, 2025" */
@@ -1164,7 +1164,7 @@
   function xFull(t) { return clock(t) + ' · ' + fmtD(t, { month: 'short', day: 'numeric', year: 'numeric' }); }
   function vb(s) { return '<span data-verbatim>' + esc(s) + '</span>'; }
   /* Words whose French depends on the app (Instagram « Suivi(e) », X « Abonné »). */
-  function L2(en, frs) { return vb(fr() ? frs : en); }
+  function L2(en, frs) { return vb(NS.copy(en,frs)); }
   function hnum(s) { var x = 7; s = String(s); for (var i = 0; i < s.length; i++) x = (x * 31 + s.charCodeAt(i)) >>> 0; return x; }
   function xViews(p) { return p.views || Math.max(14, Math.round((p.likes || 0) * 27 + (p.reposts || 0) * 55 + hnum(p.id) % 260)); }
   function cnt(n) { return n ? '<b>' + esc(nfmt(n)) + '</b>' : ''; }
@@ -1209,12 +1209,12 @@
       '<div class="ph2"><button class="ph2-av" data-a="prof" data-id="' + by + '" aria-label="' + esc(profName(p.by)) + '">' + profAv(p.by, 32) + '</button><div><button class="ph2-name" data-a="prof" data-id="' + by + '">' + esc(profName(p.by)) + badge(pr) + '</button>' + (p.place ? '<span>' + esc(p.place) + '</span>' : '') + '</div><button class="igp-more" data-a="ro" aria-label="More">' + SI.dots + '</button></div>' +
       igMedia(p) +
       '<div class="pact"><span class="ia">' + SI.heart + cnt(p.likes) + '</span><button class="ia" data-a="glOpen" data-id="' + esc(p.id) + '" aria-label="Comments">' + SI.comment + cnt(cmts.length) + '</button><span class="ia">' + SI.repost + '</span><span class="ia">' + SI.send + '</span><span class="sp"></span><span class="ia' + (saved ? ' saved' : '') + '">' + (saved ? SI.bookmarkOn : SI.bookmark) + '</span></div>' +
-      (p.x ? '<div class="cap"><button class="cap-name" data-a="prof" data-id="' + by + '">' + esc(profName(p.by)) + '</button> ' + richText(p.x, 'glimpse') + '</div>' : '') +
+      (p.x ? '<div class="cap"><button class="cap-name" data-a="prof" data-id="' + by + '">' + esc(profName(p.by)) + '</button> ' + richText(NS.catalog?NS.field(p,'x'):p.x, 'glimpse') + '</div>' : '') +
       (cmts.length && !full ? '<button class="when" data-a="glOpen" data-id="' + esc(p.id) + '">' + (cmts.length === 1 ? 'View 1 comment' : 'View all ' + cmts.length + ' comments') + '</button>' : '') +
       '<div class="ptime"><time datetime="' + esc(p.t) + '">' + vb(igWhen(p.t, now) + (full ? ' · ' + clock(p.t) : '')) + '</time></div>' +
       (p.deleted ? '<div class="rec">RECOVERED · DELETED BY ACCOUNT</div>' : p.archived ? '<div class="rec" style="color:var(--label2)">ARCHIVED · ONLY VISIBLE TO OWNER</div>' : '') +
       (full ? '<section class="igc"><div class="igc-grab"></div><h3>Comments</h3>' + (cmts.length ? cmts.map(function (cm) {
-        return '<div class="igcm"><button aria-label="' + esc(profName(cm.by)) + '" data-a="prof" data-id="' + esc(cm.by) + '">' + profAv(cm.by, 32) + '</button><div class="cmt-b"><div class="cmt-h"><button class="cmt-name" data-a="prof" data-id="' + esc(cm.by) + '">' + esc(profName(cm.by)) + '</button><span class="cmt-t">' + (cm.t ? vb(agoShort(cm.t, now)) : '') + '</span></div><div class="cmt-x">' + richText(cm.x, 'glimpse') + '</div><div class="cmt-f"><span>Reply</span>' + (cm.likes ? '<span>' + cm.likes + ' likes</span>' : '') + '</div></div><span class="cmt-l">' + sz(SI.heart, 14) + '</span></div>';
+        return '<div class="igcm"><button aria-label="' + esc(profName(cm.by)) + '" data-a="prof" data-id="' + esc(cm.by) + '">' + profAv(cm.by, 32) + '</button><div class="cmt-b"><div class="cmt-h"><button class="cmt-name" data-a="prof" data-id="' + esc(cm.by) + '">' + esc(profName(cm.by)) + '</button><span class="cmt-t">' + (cm.t ? vb(agoShort(cm.t, now)) : '') + '</span></div><div class="cmt-x">' + richText(NS.catalog?NS.field(cm,'x'):cm.x, 'glimpse') + '</div><div class="cmt-f"><span>Reply</span>' + (cm.likes ? '<span>' + cm.likes + ' likes</span>' : '') + '</div></div><span class="cmt-l">' + sz(SI.heart, 14) + '</span></div>';
       }).join('') : '<div class="igc-none"><b>No comments yet</b><span>Start the conversation.</span></div>') + '</section>' : '') +
       '</article>';
   }
@@ -1320,8 +1320,8 @@
     var mutual = me && !own ? NS.list('profiles', function (x) { return x.app === 'glimpse' && x.id !== me.id && x.id !== pid && (me.following || []).indexOf(x.id) >= 0 && (x.following || []).indexOf(pid) >= 0; }) : [];
     function tiles(list) { return list.length ? '<div class="pgrid ig-grid">' + list.map(function (x) { return '<button data-a="glOpen" data-id="' + esc(x.id) + '" style="background-image:url(\'' + h.photoUrl(x.imgs[0]) + '\')"' + h.lp('posts:' + x.id) + ' aria-label="' + esc(NS.excerpt(x.x || 'Post', 60)) + '">' + ((x.imgs || []).length > 1 ? '<span class="multi-ic">❐</span>' : '') + (NS.isSaved('posts:' + x.id) ? '<span class="sv">' + sz(SI.bookmarkOn, 14) + '</span>' : '') + '</button>'; }).join('') + '</div>' : ''; }
     var body = '<div class="gl-head"><button class="gl-av' + (hasStory ? ' ring' : '') + '" data-a="' + (hasStory ? 'story' : 'noop') + '" data-id="' + esc(pid) + '">' + profAv(pid, 86) + '</button><div class="gl-right"><b class="gl-name">' + esc(p.name || p.handle) + '</b><div class="gl-stats"><div><b>' + posts.length + '</b><span>' + L2('posts', 'publications') + '</span></div><div><b>' + nfmt(p.followers) + '</b><span>' + L2('followers', 'followers') + '</span></div><div><b>' + nfmt(p.followingCount || (p.following || []).length) + '</b><span>' + L2('following', 'suivi(e)s') + '</span></div></div></div></div>' +
-      (p.bio ? '<div class="gl-bio">' + richText(p.bio, 'glimpse') + '</div>' : '') +
-      (mutual.length ? '<div class="gl-mutual"><span class="mav2">' + mutual.slice(0, 2).map(function (x) { return profAv(x.id, 20); }).join('') + '</span><span data-verbatim>' + (fr() ? 'Suivi par ' : 'Followed by ') + '<b>' + esc(mutual.slice(0, 2).map(function (x) { return x.handle; }).join(', ')) + '</b>' + (mutual.length > 2 ? (fr() ? ' et ' + (mutual.length - 2) + ' autres personnes' : ' and ' + (mutual.length - 2) + ' others') : '') + '</span></div>' : '') +
+      (p.bio ? '<div class="gl-bio">' + richText(NS.catalog?NS.field(p,'bio'):p.bio, 'glimpse') + '</div>' : '') +
+      (mutual.length ? '<div class="gl-mutual"><span class="mav2">' + mutual.slice(0, 2).map(function (x) { return profAv(x.id, 20); }).join('') + '</span><span data-verbatim>' + (NS.copy('Followed by ','Suivi par ','Le siguen ')) + '<b>' + esc(mutual.slice(0, 2).map(function (x) { return x.handle; }).join(', ')) + '</b>' + (mutual.length > 2 ? (NS.copy(' and ',' et ',' y ') + (mutual.length - 2) + NS.copy(' others',' autres personnes',' más')) : '') + '</span></div>' : '') +
       (own ? '<div class="gl-btns"><button class="gl-b" data-a="ro" data-block="profile">Edit profile</button><button class="gl-b" data-a="ro" data-block="share">Share profile</button><button class="gl-b sq" data-a="ro" aria-label="Suggested people">' + SI.personAdd + '</button></div>'
         : me ? '<div class="gl-btns"><span class="gl-b' + (follows ? '' : ' blue') + '">' + (follows ? L2('Following', 'Suivi(e)') : L2('Follow', 'Suivre')) + (follows ? ' ' + SI.down : '') + '</span><button class="gl-b" data-a="dmWith" data-id="' + esc(pid) + '">Message</button><button class="gl-b sq" data-a="ro" aria-label="Suggested people">' + SI.personAdd + '</button></div>' : '') +
       (Object.keys(hls).length || own ? '<div class="gl-hl">' + Object.keys(hls).map(function (k) { var s = hls[k]; return '<button data-a="story" data-id="' + esc(pid) + '" data-hl="' + esc(k) + '"><span class="hc"><div style="background-image:url(\'' + (s.imgs && s.imgs[0] ? h.photoUrl(s.imgs[0]) : '') + '\')"></div></span>' + esc(k) + '</button>'; }).join('') + (own ? '<button data-a="ro" data-block="story"><span class="hc new">+</span>New</button>' : '') + '</div>' : '') +
@@ -1383,7 +1383,7 @@
       prevT = m.t; prevF = m.f;
     });
     var lastMine = ms.length && ms[ms.length - 1].f === owner;
-    if (lastMine && !conv.group) { var rc = conv.receipt && conv.receipt[devId]; out.push('<div class="receipt">' + esc(rc ? rc : (ig ? 'Sent' : 'Sent')) + '</div>'); }
+    if (lastMine && !conv.group) { var rc = conv.receipt && (NS.catalog?NS.field(conv.receipt,devId):conv.receipt[devId]); out.push('<div class="receipt">' + esc(rc ? rc : (ig ? 'Sent' : 'Sent')) + '</div>'); }
     var headAv = conv.group ? h.avGroup(others, ig ? 32 : 30, conv) : (op ? profAv(op.id, ig ? 32 : 30) : h.av(others[0], ig ? 32 : 30));
     var head = '<div class="nav always socnav dmnav"><button class="sn-back" data-a="back" aria-label="Back">' + SI.left + '</button>' +
       '<button class="dmhead"' + (op ? ' data-a="' + profAct(app) + '" data-id="' + esc(op.id) + '"' : ' data-a="noop"') + '>' + headAv + '<span><b>' + esc(title) + badge(op) + '</b>' + (op ? '<small data-verbatim>' + esc(ig ? op.handle : '@' + op.handle) + '</small>' : '<small>' + esc(others.length + 1 + ' members') + '</small>') + '</span></button>' +
@@ -1446,7 +1446,7 @@
     var name = '<button class="tw-name" data-a="chProf" data-id="' + esc(p.by) + '"><b>' + esc(pr.name || '') + '</b>' + badge(pr) + lockMark(pr) + '</button>';
     var handle = '<span class="tw-h" data-verbatim>@' + esc(profName(p.by)) + '</span>';
     var reply = parent ? '<span class="tw-re">Replying to <span class="mention" data-a="chProf" data-id="' + esc(parent.by) + '">@' + esc(profName(parent.by)) + '</span></span>' : '';
-    var text = p.x ? '<span class="tx2" style="display:block">' + richText(p.x, 'chirp') + '</span>' : '';
+    var text = p.x ? '<span class="tx2" style="display:block">' + richText(NS.catalog?NS.field(p,'x'):p.x, 'chirp') + '</span>' : '';
     var media = (p.imgs || []).length ? '<img loading="lazy" src="' + h.photoUrl(p.imgs[0]) + '" alt="' + esc((NS.rec('photos', p.imgs[0]) || {}).alt || '') + '" data-a="openPhoto" data-id="' + esc(p.imgs[0]) + '">' : '';
     var quote = q ? (q.gone ? '<span class="quote gone">This post is unavailable.</span>' : '<span class="quote" data-a="chOpen" data-id="' + esc(q.id) + '"><span class="qh">' + profAv(q.by, 20) + '<b>' + esc((NS.rec('profiles', q.by) || {}).name || '') + '</b>' + badge(NS.rec('profiles', q.by)) + ' <span data-verbatim>@' + esc(profName(q.by)) + ' · ' + esc(xWhen(q.t, now)) + '</span></span><span class="qx">' + esc(NS.excerpt(q.x, 180)) + '</span>' + ((q.imgs || []).length ? '<img loading="lazy" src="' + h.photoUrl(q.imgs[0]) + '" alt="">' : '') + '</span>') : '';
     var acts = '<span class="ta"><span>' + sz(SI.comment, 18) + cnt(nReplies) + '</span><span>' + sz(SI.repost, 18) + cnt(p.reposts) + '</span><span>' + sz(SI.heart, 18) + cnt(p.likes) + '</span>' + (opts.isComment ? '' : '<span>' + SI.views + cnt(xViews(p)) + '</span>') + '<span class="ta-r"><span' + (saved ? ' class="saved"' : '') + '>' + sz(saved ? SI.bookmarkOn : SI.bookmark, 18) + '</span><span>' + SI.share + '</span></span></span>';
@@ -1512,13 +1512,13 @@
     }
     var banner = NS.safeUrl(pr.banner);
     var btn = own ? '<span class="x-btn ghost">Edit profile</span>' : me ? '<span class="x-btn' + (follows ? ' ghost' : '') + '">' + (follows ? L2('Following', 'Abonné') : L2('Follow', 'Suivre')) + '</span>' : '';
-    var joined = (fr() ? 'Inscrit en ' : 'Joined ') + fmtD(joinedOf(pr), { month: 'long', year: 'numeric' });
+    var joined = (NS.copy('Joined ','Inscrit en ','Se unió en ')) + fmtD(joinedOf(pr), { month: 'long', year: 'numeric' });
     var meta = (pr.loc ? '<span>' + NS.ic.pin + esc(pr.loc) + '</span>' : '') + (pr.url ? '<span class="x-url">' + SI.link + '<span data-verbatim>' + esc(pr.url) + '</span></span>' : '') + '<span>' + SI.cal + vb(joined) + '</span>';
-    var mutualLine = mutual.length ? '<div class="x-mutual"><span class="mav2">' + mutual.slice(0, 3).map(function (x) { return profAv(x.id, 20); }).join('') + '</span><span>' + vb((fr() ? 'Suivi par ' : 'Followed by ') + mutual.slice(0, 2).map(function (x) { return x.name; }).join(', ') + (mutual.length > 2 ? (fr() ? ' et ' + (mutual.length - 2) + ' autres personnes que vous suivez' : ', and ' + (mutual.length - 2) + ' others you follow') : '')) + '</span></div>' : '';
+    var mutualLine = mutual.length ? '<div class="x-mutual"><span class="mav2">' + mutual.slice(0, 3).map(function (x) { return profAv(x.id, 20); }).join('') + '</span><span>' + vb((NS.copy('Followed by ','Suivi par ','Le siguen ')) + mutual.slice(0, 2).map(function (x) { return x.name; }).join(', ') + (mutual.length > 2 ? (NS.copy(', and ',' et ',' y ') + (mutual.length - 2) + NS.copy(' others you follow',' autres personnes que vous suivez',' más')) : '')) + '</span></div>' : '';
     var nav = '<div class="nav always socnav xpnav">' + (isTab ? '<span></span>' : '<button class="xp-btn" data-a="back" aria-label="Back">' + SI.left + '</button>') + '<div class="nt2"></div><div class="nbs"><span class="xp-btn">' + sz(SI.search, 20) + '</span><span class="xp-btn">' + SI.dots + '</span></div></div>';
     return view(nav + '<div class="scroll notop chirp"><div class="x-banner"' + (banner ? ' style="background-image:url(\'' + esc(banner) + '\')"' : '') + '></div>' +
       '<div class="x-pf"><div class="x-pf-top">' + profAv(pid, 80) + btn + '</div><h2>' + esc(pr.name) + badge(pr) + lockMark(pr) + '</h2><div class="hn"><span data-verbatim>@' + esc(pr.handle) + '</span>' + (followsYou ? ' <span class="fy">Follows you</span>' : '') + '</div>' +
-      (pr.bio ? '<p>' + richText(pr.bio, 'chirp') + '</p>' : '') + '<div class="x-meta">' + meta + '</div>' +
+      (pr.bio ? '<p>' + richText(NS.catalog?NS.field(pr,'bio'):pr.bio, 'chirp') + '</p>' : '') + '<div class="x-meta">' + meta + '</div>' +
       '<div class="fl"><span><b>' + nfmt(pr.followingCount || (pr.following || []).length) + '</b> ' + L2('Following', 'abonnements') + '</span><span><b>' + nfmt(pr.followers) + '</b> ' + L2('Followers', 'abonnés') + '</span></div>' + mutualLine + '</div>' +
       '<div class="x-ptabs">' + [['posts', 'Posts'], ['replies', 'Replies'], ['media', 'Media']].map(function (t) { return '<button class="' + (ptab === t[0] ? 'on' : '') + '" data-a="ptab" data-t="' + t[0] + '"><span>' + t[1] + '</span></button>'; }).join('') + '</div>' +
       content + '</div>' + (isTab || own ? xFab() : '') + chTabs(isTab ? 'me' : tab, devId), { cls: 'xv' });
@@ -1651,19 +1651,21 @@
     }
     var groups = [];
     function add(title, rows) { if (rows.length) groups.push('<div class="sgh">' + esc(title) + '</div><div class="sgrp">' + rows.slice(0, 6).join('') + '</div>'); }
-    function hit(s) { return NS.norm(s+' '+NS.tr(s)).indexOf(n) >= 0; }
+    function hit(row, ...fields) {
+      return fields.some(field=>field && row[field] && (NS.norm(row[field]).includes(n) || NS.norm(NS.field(row,field)).includes(n)));
+    }
     function r2(key, app, title, sub) { return '<button class="row" data-a="spotOpen" data-k="' + esc(key) + '"><span class="ai">' + NS.appIconSvg(app) + '</span><span class="rb"><span class="rt">' + esc(title) + '</span><span class="rs">' + esc(sub || '') + '</span></span></button>'; }
-    add('Contacts', items('contacts', devId, function (k) { return hit(k.name + ' ' + (k.phone || '') + ' ' + (k.email || '')); }).map(function (k) { return r2('contacts:' + k.id, 'contacts', k.name, k.phone || k.email); }));
+    add('Contacts', items('contacts', devId, function (k) { return hit(k,'name','phone','email'); }).map(function (k) { return r2('contacts:' + k.id, 'contacts', k.name, k.phone || k.email); }));
     var mrows = [];
-    convsFor(devId).forEach(function (c) { msgsFor(c, devId).forEach(function (m) { if (m.x && hit(m.x)) mrows.push(r2('m:' + c.id + ':' + m.id, 'messages', NS.convTitle(c, devId), m.x)); }); });
+    convsFor(devId).forEach(function (c) { msgsFor(c, devId).forEach(function (m) { if (m.x && hit(m,'x')) mrows.push(r2('m:' + c.id + ':' + m.id, 'messages', NS.convTitle(c, devId), NS.field(m,'x'))); }); });
     add('Messages', mrows);
-    add('Notes', items('notes', devId, function (x) { return !x.deleted && hit(x.title + ' ' + (x.lock && !NS.has('solved:' + x.id) ? '' : x.body)); }).map(function (x) { return r2('notes:' + x.id, 'notes', x.title, x.lock ? 'Locked note' : NS.excerpt(x.body,80)); }));
-    add('Mail', items('mails', devId, function (x) { return hit([x.subj, x.fromName, x.from, x.body].join(' ')); }).map(function (x) { return r2('mails:' + x.id, 'mail', x.subj, x.fromName || x.from); }));
-    add('Files', items('docs', devId, function (x) { return hit(x.title + ' ' + x.body); }).map(function (x) { return r2('docs:' + x.id, 'files', x.title, x.folder || 'Documents'); }));
-    add('Photos', NS.photosFor(devId, function (x) { return !x.hidden && hit((x.cap || '') + ' ' + (x.place || '') + ' ' + (x.alt || '')); }).map(function (x) { return r2('photos:' + x.id, 'photos', x.cap || 'Photo', NS.fullDate(x.t)); }));
-    add('Calendar', items('cal', devId, function (x) { return hit(x.title + ' ' + (x.notes || '') + ' ' + (x.place || '')); }).map(function (x) { return r2('cal:' + x.id, 'calendar', x.title, NS.fullDate(x.start)); }));
-    add('Voice Memos', items('audio', devId, function (x) { return hit(x.title + ' ' + (x.lines || []).map(function (l) { return l.x; }).join(' ')); }).map(function (x) { return r2('audio:' + x.id, x.kind === 'voicemail' ? 'phone' : 'voicememos', x.title, NS.fullDate(x.t)); }));
-    add('Safari History', NS.list('web', function (w) { return w.hist && w.hist[devId] && NS.browserAllows(w,devId) && w.hist[devId] <= NS.devNow(devId) && hit(w.title + ' ' + (w.body || '')); }).map(function (w) { return r2('web:' + w.id, 'safari', w.title, w.url || w.site); }));
+    add('Notes', items('notes', devId, function (x) { return !x.deleted && hit(x,'title',(!x.lock||NS.has('solved:'+x.id))&&'body'); }).map(function (x) { return r2('notes:' + x.id, 'notes', x.title, x.lock ? 'Locked note' : NS.excerpt(x.body,80)); }));
+    add('Mail', items('mails', devId, function (x) { return hit(x,'subj','fromName','from','body'); }).map(function (x) { return r2('mails:' + x.id, 'mail', x.subj, x.fromName || x.from); }));
+    add('Files', items('docs', devId, function (x) { return hit(x,'title','body'); }).map(function (x) { return r2('docs:' + x.id, 'files', x.title, x.folder || 'Documents'); }));
+    add('Photos', NS.photosFor(devId, function (x) { return !x.hidden && hit(x,'cap','place','alt'); }).map(function (x) { return r2('photos:' + x.id, 'photos', x.cap || 'Photo', NS.fullDate(x.t)); }));
+    add('Calendar', items('cal', devId, function (x) { return hit(x,'title','notes','place'); }).map(function (x) { return r2('cal:' + x.id, 'calendar', x.title, NS.fullDate(x.start)); }));
+    add('Voice Memos', items('audio', devId, function (x) { return hit(x,'title') || (NS.has('heard:'+x.id) && (x.lines || []).some(l=>hit(l,'x'))); }).map(function (x) { return r2('audio:' + x.id, x.kind === 'voicemail' ? 'phone' : 'voicememos', x.title, NS.fullDate(x.t)); }));
+    add('Safari History', NS.list('web', function (w) { return w.hist && w.hist[devId] && NS.browserAllows(w,devId) && w.hist[devId] <= NS.devNow(devId) && hit(w,'title','body'); }).map(function (w) { return r2('web:' + w.id, 'safari', w.title, w.url || w.site); }));
     var web = '<div class="sgh">Search the web</div><div class="sgrp"><button class="row" data-a="spotWeb" data-q="' + esc(q) + '"><span class="ai">' + NS.appIconSvg('safari') + '</span><span class="rb"><span class="rt">' + esc(q) + '</span><span class="rs">Search in Safari</span></span></button></div>';
     return (groups.length ? groups.join('') : '<div class="empty" style="padding:30px 10px">No results on this device.</div>') + ((dv.apps || []).indexOf('safari') >= 0 ? web : '');
   };

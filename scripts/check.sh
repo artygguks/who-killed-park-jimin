@@ -6,6 +6,13 @@ node build.js --studio
 node test/references.js
 node test/solve.js
 node test/reader.js
+# Separate editorial source-snapshot validation from normal Writer publishing.
+if [[ "${WKPJ_STRICT_LOCALIZATION:-0}" == 1 ]]; then
+  node scripts/check-localization-review.cjs --complete-conversations
+  node scripts/check-social-localization.cjs
+  node scripts/check-record-localization.cjs
+  node test/trilingual.js
+fi
 node test/spotify.js
 node test/audio.js
 node test/chronology.js
@@ -24,4 +31,5 @@ node test/spoilers.js       # spoiler regressions on the release build (needs _s
 node test/lore.js           # supporting lore: chronology, gates and endings (audit, 12 Dec)
 python3 prepare-writer.py   # private Writer in writer-preview/ (never deployed)
 node test/silent-recordings.js
+node test/release-languages.js
 echo "All checks passed."

@@ -401,10 +401,16 @@
     var print = gen.print && NS.safeUrl(gen.print[NS.language()]);
     if (print) return print;
     if (NS.tr && NS.language() !== 'en') {
-      gen = Object.assign({},gen);
-      ['text','title','board','screen'].forEach(function(k){if(typeof gen[k]==='string')gen[k]=NS.tr(gen[k]);});
-      if(gen.lines)gen.lines=gen.lines.map(function(line){return Object.assign({},line,{x:NS.tr(line.x)});});
-      if(gen.post)gen.post=Object.assign({},gen.post,{cap:NS.tr(gen.post.cap)});
+      const source=gen;
+      const local=(row,key)=>NS.catalog ? NS.field(row,key) : NS.tr(row[key]);
+      gen = Object.assign({},source);
+      const keys=['text','title','board','screen'];
+      if(NS.catalog)keys.push('label','head','stamp','hand','titles');
+      keys.forEach(function(k){
+        if(typeof source[k]==='string'||Array.isArray(source[k]))gen[k]=local(source,k);
+      });
+      if(source.lines)gen.lines=source.lines.map(function(line){return Object.assign({},line,{x:local(line,'x')});});
+      if(source.post)gen.post=Object.assign({},source.post,{cap:local(source.post,'cap')});
     }
     var key = JSON.stringify(gen) + '|' + (id || '');
     if (cache[key]) return cache[key];

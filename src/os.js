@@ -222,14 +222,14 @@
     return '<button class="nt ' + (extra || '') + (n.count > 1 ? ' stack' : '') + '" data-a="notifGo" data-n="' + esc(n.id || '') + '">' +
       '<span class="ni">' + icon + avatar + '</span><span class="nb"><span class="nh"><b>' + esc(n.title || ui.appName(app)) + '</b><span>' + esc(when) + '</span></span>' +
       (n.live ? '<span class="live">' + (n.kind === 'device' ? 'EVIDENCE · ADDED TO THE CASE' : 'EVIDENCE · CASE 2026-HS-0211') + '</span>' : '') +
-      '<span class="nx">' + esc(n.x || '') + '</span>' + (n.count > 1 ? '<span class="napp">' + (n.count - 1) + ' more notification' + (n.count > 2 ? 's' : '') + '</span>' : '') + '</span></button>';
+      '<span class="nx">' + esc(NS.catalog&&NS.chatText&&(n.localeKey||n.chatFull)?NS.chatText(n):n.x||'') + '</span>' + (n.count > 1 ? '<span class="napp">' + (n.count - 1) + ' more notification' + (n.count > 2 ? 's' : '') + '</span>' : '') + '</span></button>';
   }
   ui.ntHtml = ntHtml;
   function renderLock() {
     var dv = NS.dev(), now = NS.caseNow();
     var ns = lockNotifs();
     els.lock.innerHTML = '<div class="ldate">' + esc(NS.longDate(now)) + '</div><div class="ltime">' + esc(NS.clockTxt(now)) + '</div>' +
-      (NS.S.active === NS.mainDev() ? '' : '<div class="lsrc glass-dark">' + esc(dv.source || 'Forensic image') + ' · ' + esc(dv.label || '') + '</div>') +
+      (NS.S.active === NS.mainDev() ? '' : '<div class="lsrc glass-dark">' + esc(NS.field(dv,'source') || NS.tr('Forensic image')) + ' · ' + esc(NS.field(dv,'label')) + '</div>') +
       '<div class="lnotifs">' + ns.map(function (n, i) { n.id = n.id || ('ln' + i); return ntHtml(n, 'glass-dark'); }).join('') + '</div>' +
       '<div class="lbot"><span class="glass-dark">' + NS.ic.sun.replace('width="20"', 'width="22"') + '</span><span class="glass-dark"><svg width="22" height="22" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="3" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="13.5" r="3.5" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M8.5 7 10 4.5h4L15.5 7" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></span></div>' +
       '<div class="swipe">' + (needsCode() ? 'Swipe up to unlock' : 'Swipe up to open') + '</div>';
@@ -553,7 +553,7 @@
     var hist = lockNotifs();
     els.ncenter.innerHTML = '<div class="bgblur"></div><div class="ncin"><div class="nch"><h3>Notifications</h3>' + (live.length ? '<button data-a="ncClear">Clear</button>' : '') + '</div>' +
       (live.length ? '<div class="nsec">Evidence · live investigation</div>' + live.slice(0, 40).map(function (n) { return ntHtml(n, 'glass-dark'); }).join('') : '<div class="nsec">No new investigation updates</div>') +
-      (hist.length ? '<div class="nsec">On ' + esc(dv.label || 'this device') + ' · recovered</div>' + hist.map(function (n, i) { n.id = n.id || ('ln' + i); return ntHtml(n, 'glass-dark'); }).join('') : '') +
+      (hist.length ? '<div class="nsec">' + NS.copy('On ','Sur ','En ') + esc(NS.field(dv,'label') || NS.tr('this device')) + ' · '+NS.tr('recovered')+'</div>' + hist.map(function (n, i) { n.id = n.id || ('ln' + i); return ntHtml(n, 'glass-dark'); }).join('') : '') +
       '</div><button class="nc-dismiss" data-a="closeOv" aria-label="Close"></button>';
     els.ncenter.classList.add('on');
   };
@@ -583,7 +583,7 @@
       var unread = devUnread(d.id);
       return '<button class="swc' + (d.id === cur ? ' cur' : '') + '" data-a="swDev" data-d="' + esc(d.id) + '"><span class="shead">' + h.av(d.owner, 26) + '<span>' + esc(d.label || d.id) + '</span></span>' +
         '<span class="scard" style="' + (url ? 'background-image:url(\'' + url + '\')' : 'background:' + (w.css || '#333')) + '"><span class="stime">' + esc(NS.clockTxt(now)) + '</span>' + (unread ? '<span class="badge ublob" style="position:absolute">' + unread + '</span>' : '') +
-        '<span class="sin glass-dark">' + esc(d.source || 'Recovered device') + '<br><b>' + (NS.preview.all || D.unlocked || !d.passcode ? (D.app ? 'Last open: ' + esc(ui.appName(D.app)) : 'Unlocked') : 'Locked · passcode required') + '</b></span></span>' +
+        '<span class="sin glass-dark">' + esc(d.source || 'Recovered device') + '<br><b>' + (NS.preview.all || D.unlocked || !d.passcode ? (D.app ? NS.copy('Last open: ','Dernière app ouverte : ','Última app abierta: ') + esc(NS.tr(ui.appName(D.app))) : 'Unlocked') : 'Locked · passcode required') + '</b></span></span>' +
         '<span class="ssub">' + esc(d.sub || '') + '</span></button>';
     }).join('') + '</div><div class="swhint">Tap a device to switch · Evidence keeps one shared case file</div>';
     els.switcher.classList.add('on');

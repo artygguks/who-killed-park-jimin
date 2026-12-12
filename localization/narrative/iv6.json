@@ -1,0 +1,181 @@
+{
+  "interviews": {
+    "iv_kang": {
+      "title": {
+        "source": "Follow-up · Kang Minho",
+        "es": "Segunda entrevista · Kang Minho",
+        "fr": "Audition complémentaire · Kang Minho"
+      },
+      "sub": {
+        "source": "School office · records interview",
+        "es": "Dirección del colegio · revisión de registros",
+        "fr": "Bureau du proviseur · audition sur les registres"
+      },
+      "intro/0/x": {
+        "source": "We've obtained the correspondence with the family. I'd like you to clarify one entry in the register.",
+        "es": "Ya tenemos la correspondencia con la familia. Quisiera que me aclarara una anotación del registro.",
+        "fr": "Nous avons obtenu les échanges avec la famille. J'aimerais que vous précisiez une inscription au registre."
+      },
+      "intro/1/x": {
+        "source": "Of course. I asked the office to leave me the correspondence register.",
+        "es": "Por supuesto. Pedí en secretaría que me dejaran el registro de correspondencia.",
+        "fr": "Bien sûr. J’ai demandé au secrétariat de me laisser le registre du courrier."
+      },
+      "outro/0/x": {
+        "source": "I would like to read the wording before I sign.",
+        "es": "Me gustaría leer la redacción exacta antes de firmar.",
+        "fr": "Je souhaite relire la formulation avant de signer."
+      },
+      "steps/0/qs/0/q": {
+        "source": "Who answers the address on your school website?",
+        "es": "¿Quién responde a los correos que llegan a la dirección que figura en la web del colegio?",
+        "fr": "Qui répond aux messages envoyés à l’adresse du site ?"
+      },
+      "steps/0/qs/0/a/0/x": {
+        "source": "The Student Services team monitors that inbox. Urgent correspondence is referred to me. The procedure was the same at the time.",
+        "es": "El equipo de Atención al Estudiante supervisa ese buzón. A mí me remiten los asuntos urgentes. En aquel entonces se seguía el mismo procedimiento.",
+        "fr": "Le service de la vie scolaire gère cette boîte. Les courriers urgents me sont transmis. La procédure était déjà la même à l'époque."
+      },
+      "steps/1/claim/0/x": {
+        "source": "Who met the student after the transfer request?",
+        "es": "¿Quién se reunió con el alumno después de que solicitara el traslado?",
+        "fr": "Qui a reçu l’élève après sa demande de transfert ?"
+      },
+      "steps/1/claim/1/x": {
+        "source": "A case marked handled would normally indicate that somebody had met the family.",
+        "es": "En condiciones normales, si el caso figura como atendido, cabe entender que alguien se reunió con la familia.",
+        "fr": "Un dossier marqué « traité » signifie en principe que quelqu’un a reçu la famille."
+      },
+      "steps/1/press/0/x": {
+        "source": "Which field gives the meeting date?",
+        "es": "¿En qué casilla figura la fecha de la reunión?",
+        "fr": "Dans quelle case figure la date de l’entretien ?"
+      },
+      "steps/1/press/1/x": {
+        "source": "There’s a field for the date of the response.",
+        "es": "Hay una casilla para la fecha de la respuesta.",
+        "fr": "Une case indique la date de la réponse."
+      },
+      "steps/1/skip/0/x": {
+        "source": "I’ll leave the register with reception.",
+        "es": "Dejaré el registro en recepción.",
+        "fr": "Je laisserai le registre à l’accueil."
+      },
+      "steps/1/ok/0/x": {
+        "source": "I can give you the date we wrote to him. If you need the name of someone who sat down with them, I’ll have to get back to you.",
+        "es": "Puedo darle la fecha en que le escribimos. Si necesita el nombre de la persona que se reunió con ellos, tendré que consultarlo y avisarle.",
+        "fr": "Je peux vous donner la date du courrier qu’on lui a adressé. Pour le nom de la personne qui les a reçus, il faudra que je revienne vers vous."
+      },
+      "steps/1/challenge/wrong/0/x": {
+        "source": "I can answer for the school register. Is that an entry from it?",
+        "es": "Puedo responder por el registro del colegio. ¿Esa anotación procede de ahí?",
+        "fr": "Je peux répondre du registre de l’établissement. Est-ce un extrait de ce registre ?"
+      },
+      "steps/1/challenge/denial/0/x": {
+        "source": "That is a correspondence register. 'Handled' does not necessarily mean an appointment was held.",
+        "es": "Es un registro de correspondencia. Que figure como «atendido» no implica necesariamente que se haya celebrado una reunión.",
+        "fr": "Il s'agit d'un registre de correspondance. « Traité » ne signifie pas nécessairement qu'un rendez-vous a eu lieu."
+      },
+      "steps/1/challenge/repair/0/x": {
+        "source": "I can speak to the form. Questions about the family’s feelings should go to them.",
+        "es": "Puedo aclarar lo que consta en el formulario. Si desea saber cómo se siente la familia, tendrá que preguntárselo a ellos.",
+        "fr": "Je peux vous expliquer le formulaire. Quant au ressenti de la famille, adressez-vous à elle."
+      },
+      "steps/1/challenge/rounds/0/0/label": {
+        "source": "I realise how much paper lands on your desk.",
+        "es": "Entiendo que por su escritorio pasan muchísimos documentos.",
+        "fr": "Je sais combien de dossiers arrivent sur votre bureau."
+      },
+      "steps/1/challenge/rounds/0/0/lines/0/x": {
+        "source": "Quite. We had close to a thousand pupils that year.",
+        "es": "En efecto. Ese año teníamos cerca de mil alumnos.",
+        "fr": "En effet. Nous avions près d’un millier d’élèves cette année-là."
+      },
+      "steps/1/challenge/rounds/0/1/label": {
+        "source": "Which field gives the meeting date?",
+        "es": "¿En qué casilla figura la fecha de la reunión?",
+        "fr": "Dans quelle case figure la date de l’entretien ?"
+      },
+      "steps/1/challenge/rounds/0/1/lines/0/x": {
+        "source": "There’s a field for the date of the response.",
+        "es": "Hay una casilla para la fecha de la respuesta.",
+        "fr": "Une case indique la date de la réponse."
+      },
+      "steps/1/challenge/rounds/0/2/label": {
+        "source": "Please stop speaking on behalf of the family.",
+        "es": "Le ruego que deje de hablar en nombre de la familia.",
+        "fr": "Cessez de parler au nom de la famille, s’il vous plaît."
+      },
+      "steps/1/challenge/rounds/0/2/lines/0/x": {
+        "source": "I had understood you were asking about our procedure.",
+        "es": "Tenía entendido que me preguntaba por nuestro procedimiento.",
+        "fr": "J’avais cru comprendre que vous m’interrogiez sur notre procédure."
+      },
+      "steps/1/challenge/rounds/0/3/label": {
+        "source": "Wait for the witness to speak.",
+        "es": "Esperar a que hable.",
+        "fr": "Laisser le témoin reprendre la parole."
+      },
+      "steps/1/challenge/rounds/0/3/lines/0/x": {
+        "source": "I’m quite happy to wait while you consult your notes.",
+        "es": "No tengo inconveniente en esperar a que consulte sus notas.",
+        "fr": "Prenez le temps de consulter vos notes, je vous en prie."
+      },
+      "steps/1/challenge/rounds/1/0/label": {
+        "source": "What would you have done in their place?",
+        "es": "¿Qué habría hecho usted en su lugar?",
+        "fr": "Qu’auriez-vous fait à leur place ?"
+      },
+      "steps/1/challenge/rounds/1/0/lines/0/x": {
+        "source": "I hardly think it would be fair for me to speculate.",
+        "es": "No creo que me corresponda hacer conjeturas.",
+        "fr": "Je suis mal placé pour me livrer à des suppositions."
+      },
+      "steps/1/challenge/rounds/1/1/label": {
+        "source": "Did you meet him yourself?",
+        "es": "¿Se reunió usted con él?",
+        "fr": "L’avez-vous reçu personnellement ?"
+      },
+      "steps/1/challenge/rounds/1/1/lines/0/x": {
+        "source": "I signed the outgoing letter. That is the action I can date.",
+        "es": "Firmé la carta de respuesta. Esa es la actuación que puedo fechar.",
+        "fr": "J’ai signé le courrier de réponse. Voilà l’acte que je peux dater."
+      },
+      "steps/1/challenge/rounds/1/2/label": {
+        "source": "Read me the name beside “appointment”.",
+        "es": "Léame el nombre que figura junto a «cita».",
+        "fr": "Lisez-moi le nom en face de « rendez-vous »."
+      },
+      "steps/1/challenge/rounds/1/2/lines/0/x": {
+        "source": "There’s no entry with that name.",
+        "es": "No hay ninguna anotación con ese nombre.",
+        "fr": "Aucune rubrique ne porte ce nom."
+      },
+      "resumeLabel": {
+        "source": "Shall we return to the entry?",
+        "es": "¿Volvemos a la anotación?",
+        "fr": "Revenons à cette entrée du registre, voulez-vous ?"
+      },
+      "pauseNote": {
+        "source": "The principal asks for a clean copy of the form.",
+        "es": "El director solicita un ejemplar del formulario sin anotaciones.",
+        "fr": "Le proviseur demande un exemplaire vierge du formulaire."
+      },
+      "resume/0/x": {
+        "source": "I have the same form in front of me now.",
+        "es": "Ahora tengo delante el mismo formulario.",
+        "fr": "J’ai maintenant le même formulaire sous les yeux."
+      },
+      "addenda/0/q": {
+        "source": "The desk offered a paper slip. His email got an automatic reply. Which one gives him a time to come in?",
+        "es": "En recepción le ofrecieron un comprobante en papel. Su correo recibió una respuesta automática. ¿En cuál de los dos se le indica a qué hora acudir?",
+        "fr": "L’accueil lui a proposé un formulaire papier. Il a reçu une réponse automatique à son mail. Sur lequel des deux figure une heure de rendez-vous ?"
+      },
+      "addenda/0/lines/0/x": {
+        "source": "Neither. You'd need the diary for that. I can ask the office to check whether he was given a time.",
+        "es": "En ninguno. Para eso habría que consultar la agenda. Puedo pedir en secretaría que comprueben si le asignaron una hora.",
+        "fr": "Aucun des deux. Il faudrait consulter l’agenda. Je peux demander au secrétariat de vérifier si un créneau lui a été proposé."
+      }
+    }
+  }
+}

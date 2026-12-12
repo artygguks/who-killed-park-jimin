@@ -2,7 +2,7 @@
 (() => {
   "use strict";
   const NS=window.NS, P=NS.player, ui=NS.ui;
-  const text=(en,fr)=>NS.language()==="fr"?fr:en;
+  const text=(en,fr)=>NS.copy?NS.copy(en,fr):NS.language()==="fr"?fr:en;
   const esc=NS.esc;
   const label=(root,on)=>{const b=root.querySelector(".pp");b.innerHTML=on?NS.ic.pause:NS.ic.play;b.setAttribute("aria-label",NS.tr(on?"Pause":"Play"));};
   P.syncVolume=()=>{};
@@ -24,7 +24,7 @@
     const ranges=()=>review()[a.id]||(review()[a.id]=[]);
     function addCoverage(from,to){const next=[...ranges(),[from,to]].sort((a,b)=>a[0]-b[0]),merged=[];for(const r of next){const prev=merged[merged.length-1];if(prev&&r[0]<=prev[1]+.03)prev[1]=Math.max(prev[1],r[1]);else merged.push(r.slice());}review()[a.id]=merged;}
     function complete(){return ranges().length===1&&ranges()[0][0]<=.05&&ranges()[0][1]>=duration-.05;}
-    const spoken=l=>l.x==="The true one."?text(l.x,"La vraie."):NS.tr(l.x);
+    const spoken=l=>l.x==="The true one."?(NS.copy?NS.copy(l.x,"La vraie.","La de verdad."):text(l.x,"La vraie.")):(NS.catalog?NS.field(l,'x'):NS.tr(l.x));
     const pages=lines.map((l,i)=>window.NSCaptions.schedule(l.s,lines[i+1]?.s??duration,spoken(l)));
     const who=root.querySelector(".who"),sub=root.querySelector(".sx"),tx=root.querySelectorAll(".tx [data-i]");
     let lastCue=-2,lastPage=-2;
@@ -95,14 +95,16 @@
     .replace(/([?!])\s+(?=[\p{L}¿¡])/gu,"$1\v")
     .split(/[\v\n]+/).map(x=>x.trim()).filter(x=>x&&!/^[”"’']$/.test(x));
   NS.chatText=a=>{
-    if(!a.chatFull||!a.chatCount)return String(NS.tr(a.x||""));
-    const parts=splitCanonical(NS.tr(a.chatFull));
+    const raw=a.chatFull||a.x||"";
+    const full=String(a.localeKey&&NS.catalog ? NS.catalog.read(a.localeKey,raw) : NS.tr(raw));
+    if(!a.chatFull||!a.chatCount)return full;
+    const parts=splitCanonical(full);
     if(parts.length>=a.chatCount){
       const start=Math.floor(a.chatIndex*parts.length/a.chatCount),end=Math.floor((a.chatIndex+1)*parts.length/a.chatCount);
       return parts.slice(start,end).join(". ");
     }
     // A changed language may have fewer sentences: split into nonempty word groups.
-    const words=String(NS.tr(a.chatFull)).trim().split(/\s+/);
+    const words=full.trim().split(/\s+/);
     const start=Math.floor(a.chatIndex*words.length/a.chatCount),end=Math.floor((a.chatIndex+1)*words.length/a.chatCount);
     return words.slice(start,end).join(" ");
   };
@@ -116,7 +118,7 @@
       return Array.from({length:n},(_,i)=>{
         const last=i===n-1;
         const part=last?{...a}:{d:i===0?a.d:.15,...(a.me?{me:a.me,confirmed:a.confirmed}:{msg:a.msg}),silent:a.silent};
-        return {...part,d:i===0?a.d:.15,id:last?id:id+"__p"+(i+1),x:en.slice(Math.floor(i*en.length/n),Math.floor((i+1)*en.length/n)).join(". "),chatFull:a.x,chatIndex:i,chatCount:n,chatFinal:last,sourceKey:last?a.sourceKey:undefined};
+        return {...part,d:i===0?a.d:.15,id:last?id:id+"__p"+(i+1),x:en.slice(Math.floor(i*en.length/n),Math.floor((i+1)*en.length/n)).join(". "),localeKey:a.localeKey,chatFull:a.x,chatIndex:i,chatCount:n,chatFinal:last,sourceKey:last?a.sourceKey:undefined};
       });
     });
   }
@@ -222,7 +224,7 @@
 (() => {
   "use strict";
   const NS=window.NS,ui=NS.ui,esc=NS.esc;
-  const tr=(en,fr)=>NS.language()==="fr"?fr:en;
+  const tr=(en,fr)=>NS.copy?NS.copy(en,fr):NS.language()==="fr"?fr:en;
   let previous="";
   function queue(s){return s.pace||(s.pace=[]);}
   NS.ivBusy=s=>!!s?.pace?.length;
@@ -231,11 +233,11 @@
     let at=Math.max(Date.now(),q[q.length-1]?.due||0);
     for(const l of lines||[]){
       const speaking=l.w!=="sys"&&l.w!=="ev"&&!l.flag;
-      const len=[...String(NS.tr(l.x||""))].length;
+      const len=[...String(l.localeKey&&NS.catalog?NS.catalog.read(l.localeKey,l.x):NS.tr(l.x||""))].length;
       const reaction=l.beat==="silence"?1.5:l.beat==="hesitate"?.95:l.beat==="interrupt"?.05:speaking?(l.w==="me"?.18:.45):.18;
       const duration=speaking?Math.max(l.w==="me"?1.2:1.6,Math.min(l.w==="me"?7:10,.6+len/(l.w==="me"?17:14))):.2;
       const start=at+reaction*1000,due=start+duration*1000;
-      q.push({line:{w:l.w,x:l.x,k:l.k,flag:l.flag},start,due});
+      q.push({line:{w:l.w,x:l.x,k:l.k,flag:l.flag,localeKey:l.localeKey,pointerSource:l.pointerSource},start,due});
       at=due;
     }
   };
@@ -250,7 +252,7 @@
   function info(s){
     const p=s?.pace?.[0],now=Date.now();
     if(!p||now<p.start||p.line.flag||["sys","ev"].includes(p.line.w))return null;
-    return {side:p.line.w==="me"?"me":"them",draft:String(NS.tr(p.line.x||"")),key:String(p.start)+":"+String(p.due),progress:Math.max(0,Math.min(1,(now-p.start)/(p.due-p.start)))};
+    return {side:p.line.w==="me"?"me":"them",draft:String(p.line.localeKey&&NS.catalog?NS.catalog.read(p.line.localeKey,p.line.x):NS.tr(p.line.x||"")),key:String(p.start)+":"+String(p.due),progress:Math.max(0,Math.min(1,(now-p.start)/(p.due-p.start)))};
   }
   NS.ivPacingMarkup=(s,iv)=>{
     const i=info(s),p=s?.pace?.[0];
@@ -396,7 +398,7 @@ NS.releaseLiveHistory=()=>{
      if(c.id==="c_sjw_nj"&&m.id==="n6"&&!NS.has("view:d_autopsy"))continue;
      if(c.id==="c_sjw_nj"&&["n7","n8"].includes(m.id)&&!NS.has("heard:a_int_hoseok"))continue;
      map[k]="queued";
-     actions.push({d:.6,...(m.f===owner?{me:c.live}:{msg:c.live}),id:"hist_"+c.id+"_"+m.id,x:m.x,img:m.img,doc:m.doc,aud:m.aud,sourceKey:k,chatFinal:true});
+     actions.push({d:.6,...(m.f===owner?{me:c.live}:{msg:c.live}),id:"hist_"+c.id+"_"+m.id,x:m.x,localeKey:NS.catalog?.key(m,"x"),img:m.img,doc:m.doc,aud:m.aud,sourceKey:k,chatFinal:true});
    }
    if(actions.length)NS.runActions(actions,"live-history:"+c.id);
  }
@@ -481,7 +483,7 @@ document.head.append(style);
 (()=>{
   "use strict";
   const NS=window.NS,ui=NS&&NS.ui;if(!NS||!ui)return;
-  const text=(en,fr)=>NS.language()==="fr"?fr:en;
+  const text=(en,fr)=>NS.copy?NS.copy(en,fr):NS.language()==="fr"?fr:en;
   const conditions=req=>[].concat(req||[]).flatMap(r=>String(r).split("|"));
   const locked=id=>{const d=NS.rec("docs",id);return !!(d&&d.req&&!NS.okReal(d.req));};
   const recordingFor=id=>{

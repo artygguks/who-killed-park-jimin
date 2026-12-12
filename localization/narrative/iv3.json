@@ -1,0 +1,241 @@
+{
+  "interviews": {
+    "iv_taehyung": {
+      "title": {
+        "source": "Follow-up · Kim Taehyung",
+        "es": "Segunda entrevista · Kim Taehyung",
+        "fr": "Nouvelle audition · Kim Taehyung"
+      },
+      "sub": {
+        "source": "Interview room 2",
+        "es": "Sala de entrevistas 2",
+        "fr": "Salle d’audition 2"
+      },
+      "intro/0/x": {
+        "source": "Taehyung, you remember what you said about Jimin on Wednesday?",
+        "es": "Taehyung, ¿recuerdas lo que dijiste de Jimin el miércoles?",
+        "fr": "Taehyung, tu te souviens de ce que tu as dit sur Jimin mercredi ?"
+      },
+      "intro/1/x": {
+        "source": "Kim Taehyung answers every question looking at the window.",
+        "es": "Kim Taehyung responde a todas las preguntas con la vista fija en la ventana.",
+        "fr": "Kim Taehyung répond à chaque question en regardant par la fenêtre."
+      },
+      "intro/2/x": {
+        "source": "I remember. Are you going to read it back to me again?",
+        "es": "Me acuerdo. ¿Me lo va a leer otra vez?",
+        "fr": "Je m’en souviens. Vous allez encore me le relire ?"
+      },
+      "steps/0/qs/0/q": {
+        "source": "When you stopped speaking to Jimin, did anybody ask you why?",
+        "es": "Cuando dejaste de hablar con Jimin, ¿alguien te preguntó por qué?",
+        "fr": "Quand tu as arrêté de parler à Jimin, quelqu’un t’a demandé pourquoi ?"
+      },
+      "steps/0/qs/0/a/0/x": {
+        "source": "Everybody asked what I'd done to him. I'd been eating at his house for years.",
+        "es": "Todos me preguntaban qué le había hecho. Llevaba años comiendo en su casa.",
+        "fr": "Tout le monde m’a demandé ce que je lui avais fait. Ça faisait des années que j’allais manger chez lui."
+      },
+      "steps/0/qs/1/q": {
+        "source": "Why call Jaehyun rather than report the lunch picture to the school?",
+        "es": "¿Por qué llamaste a Jaehyun en vez de avisar al colegio de lo de la foto del comedor?",
+        "fr": "Pourquoi appeler Jaehyun plutôt que signaler la photo au lycée ?"
+      },
+      "steps/0/qs/1/a/0/x": {
+        "source": "Because the school would've done fuck all. Jaehyun could take it down right then. I'd seen them do it to someone else before.",
+        "es": "Porque en el colegio no iban a hacer una mierda. Jaehyun podía borrarla en ese mismo momento. Ya los había visto hacérselo a otra persona.",
+        "fr": "Parce que le lycée aurait rien foutu. Jaehyun pouvait la supprimer tout de suite. Je les avais déjà vus faire ça à quelqu'un d'autre."
+      },
+      "steps/0/qs/2/q": {
+        "source": "Does Jungkook know what happened between you and Jimin?",
+        "es": "¿Jungkook sabe qué pasó entre Jimin y tú?",
+        "fr": "Jungkook sait ce qui s’est passé entre Jimin et toi ?"
+      },
+      "steps/0/qs/2/a/0/x": {
+        "source": "He knows to stay away from them. That's enough. He's only just got here.",
+        "es": "Sabe que tiene que mantenerse lejos de ellos. Con eso basta. Acaba de llegar.",
+        "fr": "Il sait qu'il doit les éviter. Ça suffit. Il vient d'arriver ici."
+      },
+      "steps/1/claim/0/x": {
+        "source": "Apart from being in your room, what were you doing between nine and ten on Tuesday?",
+        "es": "El martes, entre las nueve y las diez, aparte de estar en tu habitación, ¿qué hacías?",
+        "fr": "Mardi entre neuf et dix heures du soir, tu étais dans ta chambre. Tu faisais quoi ?"
+      },
+      "steps/1/claim/1/x": {
+        "source": "Studying. On my own.",
+        "es": "Estudiaba. Solo.",
+        "fr": "Je révisais. Tout seul."
+      },
+      "steps/1/ok/0/x": {
+        "source": "Homework. Calc. Questions seven and eight. He kept getting different answers to seven. I'd already put my books away.",
+        "es": "Tarea. Cálculo. Los ejercicios siete y ocho. El siete le daba distinto cada vez. Yo ya había guardado los libros.",
+        "fr": "Les devoirs. Les maths. Les questions sept et huit. Il trouvait une réponse différente à chaque fois pour la sept. J'avais déjà rangé mes livres."
+      },
+      "steps/1/ok/1/x": {
+        "source": "He asked me to make Jimin stop. I knew how that would sound if you read it. He's sixteen.",
+        "es": "Me pidió que hiciera que Jimin parara. Sabía cómo iba a sonar eso si lo leían. Tiene dieciséis años.",
+        "fr": "Il m’a demandé de faire en sorte que Jimin arrête. Je savais ce que vous alliez en penser en lisant ça. Il a seize ans."
+      },
+      "steps/1/press/0/x": {
+        "source": "Did you speak to anyone during that hour?",
+        "es": "¿Hablaste con alguien durante esa hora?",
+        "fr": "Tu as parlé à quelqu’un pendant cette heure-là ?"
+      },
+      "steps/1/press/1/x": {
+        "source": "Nobody came to my room.",
+        "es": "Nadie vino a mi habitación.",
+        "fr": "Personne n’est venu dans ma chambre."
+      },
+      "steps/1/bad": {
+        "source": "“That doesn't say where I was,” he says.",
+        "es": "«Eso no dice dónde estaba yo», responde.",
+        "fr": "« Ça ne dit pas où j’étais », dit-il."
+      },
+      "steps/1/skip/0/x": {
+        "source": "Are we done?",
+        "es": "¿Ya terminamos?",
+        "fr": "On a fini ?"
+      },
+      "steps/1/help/0": {
+        "source": "He could be alone in his room and still have a witness. Who needed his help that evening?",
+        "es": "Podía estar solo en su habitación y aun así tener un testigo. ¿Quién necesitaba su ayuda esa noche?",
+        "fr": "Même seul dans sa chambre, il peut avoir un témoin. Qui lui a demandé de l’aide ce soir-là ?"
+      },
+      "steps/1/help/1": {
+        "source": "Taehyung's phone, Messages, Jeon Jungkook, 10 February from 21:06: “yeah. send it”. Save it.",
+        "es": "En el teléfono de Taehyung, abre los mensajes de Jeon Jungkook del 10 de febrero a partir de las 21:06. Guarda «sí. mándalo».",
+        "fr": "Dans les messages de Taehyung, ouvre la conversation avec Jeon Jungkook au 10 février à partir de 21 h 06. Enregistre « ouais. envoie »."
+      },
+      "steps/1/challenge/denial/0/x": {
+        "source": "Yeah, I texted someone. That doesn't mean I wasn't alone.",
+        "es": "Sí, le escribí a alguien. Eso no quiere decir que hubiera alguien conmigo.",
+        "fr": "Ouais, j’ai envoyé des messages. Ça veut pas dire que j’étais pas seul."
+      },
+      "steps/1/challenge/denial/1/x": {
+        "source": "Why are you going through his messages?",
+        "es": "¿Por qué está leyendo sus mensajes?",
+        "fr": "Pourquoi vous fouillez dans ses messages ?"
+      },
+      "steps/1/challenge/rounds/0/0/label": {
+        "source": "You can leave the personal bits out. When did he text you?",
+        "es": "Puedes omitir lo personal. ¿Cuándo te escribió?",
+        "fr": "Tu peux garder les détails personnels pour toi. Il t’a écrit à quelle heure ?"
+      },
+      "steps/1/challenge/rounds/0/0/lines/0/x": {
+        "source": "Then why are we talking about him?",
+        "es": "¿Entonces por qué estamos hablando de él?",
+        "fr": "Alors pourquoi on parle de lui ?"
+      },
+      "steps/1/challenge/rounds/0/1/label": {
+        "source": "You could have told us this from the start. Why didn't you?",
+        "es": "Podías habérnoslo dicho desde el principio. ¿Por qué no lo hiciste?",
+        "fr": "Tu aurais pu nous le dire dès le début. Pourquoi tu ne l’as pas fait ?"
+      },
+      "steps/1/challenge/rounds/0/1/lines/0/x": {
+        "source": "Because you would've dragged him into it. Which is exactly what you're doing.",
+        "es": "Porque lo habrían metido en esto. Justo lo que están haciendo.",
+        "fr": "Parce que vous l’auriez mêlé à ça. C’est exactement ce que vous faites."
+      },
+      "steps/1/challenge/rounds/0/2/label": {
+        "source": "Taehyung, I need you to answer the question.",
+        "es": "Taehyung, necesito que contestes a la pregunta.",
+        "fr": "Taehyung, j'ai besoin que tu répondes à la question."
+      },
+      "steps/1/challenge/rounds/0/2/lines/0/x": {
+        "source": "You want me to say I killed him or something? Because I didn't.",
+        "es": "¿Quiere que le diga que lo maté yo o qué? Porque yo no fui.",
+        "fr": "Vous voulez que je dise que je l’ai tué ou quoi ? Parce que je l’ai pas fait."
+      },
+      "steps/1/challenge/rounds/0/3/label": {
+        "source": "Wait for the witness to speak.",
+        "es": "Esperar a que hable.",
+        "fr": "Laisser le témoin reprendre la parole."
+      },
+      "steps/1/challenge/rounds/0/3/lines/0/x": {
+        "source": "Is any of this going in his school file?",
+        "es": "¿Algo de esto va a quedar en su expediente escolar?",
+        "fr": "Tout ça va être mis dans son dossier scolaire ?"
+      },
+      "steps/1/challenge/rounds/1/0/label": {
+        "source": "We can stick to the homework. Which question was he on?",
+        "es": "Hablemos solo de la tarea. ¿Qué ejercicio estaba haciendo?",
+        "fr": "On peut s’en tenir aux devoirs. Il en était à quelle question ?"
+      },
+      "steps/1/challenge/rounds/1/0/lines/0/x": {
+        "source": "...Fine. But don't make him explain why we were talking.",
+        "es": "...Está bien. Pero no le pidan que explique por qué hablábamos.",
+        "fr": "...D’accord. Mais lui demandez pas de justifier pourquoi on se parlait."
+      },
+      "steps/1/challenge/rounds/1/1/label": {
+        "source": "Nine to ten. Start there. What were you doing?",
+        "es": "De nueve a diez. Empecemos por ahí. ¿Qué hacías?",
+        "fr": "Entre neuf et dix heures. On commence par là. Tu faisais quoi ?"
+      },
+      "steps/1/challenge/rounds/1/1/lines/0/x": {
+        "source": "At my desk. Helping him with his homework.",
+        "es": "Estaba en mi escritorio. Ayudándolo con la tarea.",
+        "fr": "À mon bureau. Je l’aidais pour ses devoirs."
+      },
+      "steps/1/challenge/rounds/1/2/label": {
+        "source": "Maybe he'll be more willing to talk.",
+        "es": "Quizá él quiera hablar.",
+        "fr": "Il sera peut-être plus disposé à parler."
+      },
+      "steps/1/challenge/rounds/1/2/lines/0/x": {
+        "source": "For fuck's sake, leave him alone.",
+        "es": "Por favor, déjenlo en paz de una maldita vez.",
+        "fr": "Putain, laissez-le tranquille."
+      },
+      "steps/1/challenge/rounds/1/2/lines/1/x": {
+        "source": "Taehyung turns away. The question remains unanswered.",
+        "es": "Taehyung se da la vuelta. La pregunta queda sin respuesta.",
+        "fr": "Taehyung détourne le regard. La question reste sans réponse."
+      },
+      "steps/1/challenge/repair/0/x": {
+        "source": "You keep talking about him like he's part of this. I'm not answering until you stop.",
+        "es": "Sigue hablando de él como si tuviera algo que ver. Hasta que no pare, no contesto.",
+        "fr": "Vous continuez à parler de lui comme s’il était mêlé à ça. Je répondrai pas tant que vous arrêterez pas."
+      },
+      "steps/1/challenge/wrong/0/x": {
+        "source": "That has nothing to do with where I was on Tuesday.",
+        "es": "Eso no tiene nada que ver con dónde estaba yo el martes.",
+        "fr": "Ça a rien à voir avec l’endroit où j’étais mardi."
+      },
+      "steps/1/revisit": {
+        "source": "Can we go over the times on Tuesday?",
+        "es": "¿Podemos repasar los horarios del martes?",
+        "fr": "On peut reprendre les horaires de mardi ?"
+      },
+      "outro/0/x": {
+        "source": "Leave Jungkook out of whatever you write.",
+        "es": "Escriba lo que escriba, deje a Jungkook fuera.",
+        "fr": "Laissez Jungkook en dehors de ce que vous écrirez."
+      },
+      "resumeLabel": {
+        "source": "Can we continue with the times?",
+        "es": "¿Seguimos con los horarios?",
+        "fr": "On reprend les horaires ?"
+      },
+      "pauseNote": {
+        "source": "Taehyung steps outside. The accompanying adult stays with him.",
+        "es": "Taehyung sale un momento. El adulto que lo acompaña se queda con él.",
+        "fr": "Taehyung sort avec l’adulte qui l’accompagne."
+      },
+      "resume/0/x": {
+        "source": "The times. Fine.",
+        "es": "Los horarios. Bien.",
+        "fr": "Les horaires. D’accord."
+      },
+      "addenda/0/q": {
+        "source": "Jungkook asked for a still from your film. Which one did you send him?",
+        "es": "Jungkook te pidió un fotograma de tu película. ¿Cuál le mandaste?",
+        "fr": "Jungkook t’a demandé une image de ton film. Tu lui as envoyé laquelle ?"
+      },
+      "addenda/0/lines/0/x": {
+        "source": "Both versions. I made his name bigger on the second one. His mum missed it when he showed her the first one.",
+        "es": "Las dos versiones. En la segunda puse su nombre más grande. Su mamá ni lo vio cuando le enseñó la primera.",
+        "fr": "Les deux versions. Sur la deuxième j’ai agrandi son nom. Sa mère l’avait raté quand il lui a montré la première."
+      }
+    }
+  }
+}

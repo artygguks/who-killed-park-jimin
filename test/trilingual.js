@@ -1,0 +1,95 @@
+/* Run after node build.js. Checks every supported reader language against the same case. */
+'use strict';
+const assert = require('node:assert/strict');
+const vm = require('node:vm'), fs = require('node:fs'), path = require('node:path');
+const root = path.join(__dirname, '..');
+const document = {body:{nodeType:0},documentElement:{}};
+const ctx = {console,document,Date,Intl,JSON,Math,setTimeout:()=>0,clearTimeout:()=>{},setInterval:()=>0,clearInterval:()=>{},
+  localStorage:{getItem:()=>null,setItem:()=>{},removeItem:()=>{}},
+  MutationObserver:class {observe() {}},atob:s=>Buffer.from(s,'base64').toString('binary')};
+ctx.window = ctx;
+vm.createContext(ctx);
+const story=JSON.parse(fs.readFileSync(path.join(root,'test/story.plain.json')));
+const snapshot=JSON.stringify(story);
+const {compile}=require('../localization/catalog.cjs');
+const {entries,counts,overrides}=compile(story,true);
+const aliases=require('../localization/aliases.json'),ui=require('../localization/ui.json');
+ctx.NS_LANGUAGE_PACK={entries,aliases,ui};
+for(const file of ['util','core','locale-data','edition-fr','editorial-fr-convs','editorial-fr-social','editorial-fr-documents','editorial-fr-web','editorial-fr','localization','reader']){
+  vm.runInContext(fs.readFileSync(path.join(root,'src',file+'.js'),'utf8'),ctx,{filename:file+'.js'});
+}
+const N=ctx.NS;
+N.BASE=story; N.mergeStory(); N.S=N.freshState();
+assert.equal(N.catalog.entries().size,Object.keys(entries).length);
+assert.equal(Object.keys(story.interviews).length,7);
+for(const lang of ['en','fr','es']){
+  N.setLanguage(lang);
+  assert.equal(N.language(),lang);
+  const variants=new Map();
+  for(const [key,[source,fr,es,review]] of Object.entries(entries)){
+    const {row,field,inline}=N.catalog.locate(key);
+    const expected=lang==='fr'?(inline??review?.[1]??N.M.frenchEdits?.[source]??fr):lang==='es'?es:source;
+    assert.equal(N.catalog.entries().get(key).stale.length,0,key);
+    assert.ok(expected.trim(),key);
+    assert.doesNotMatch(expected,/\uFFFD|\[object Object\]|\b(?:Kim|Kang) Sehyun\b/i,key);
+    assert.equal(N.field(row,field),expected,key);
+    assert.equal(N.catalog.read(key,source),expected,key);
+    if(!variants.has(source))variants.set(source,new Set());
+    variants.get(source).add(expected);
+  }
+  for(const [source,choices] of variants)if(choices.size>1)assert.equal(N.catalog.dictionary(lang)[source],undefined,source);
+  const rules=N.field(story.reddit.main,'rules');
+  assert.ok(Array.isArray(rules)&&rules.length===3&&rules.every(s=>s.trim()));
+  if(lang==='fr')assert.deepEqual([...rules],story.reddit.main.fr.rules);
+  if(lang==='es'){
+    for(const [source,target] of Object.entries(ui.es)){
+      assert.ok(source.trim()&&target.trim());
+      assert.deepEqual(source.match(/\{\w+\}/g),target.match(/\{\w+\}/g),source);
+    }
+    assert.equal(N.tr('View all 12 comments'),'Ver los 12 comentarios');
+    assert.equal(N.tr('Search saved evidence'),'Buscar pruebas guardadas');
+    assert.equal(N.tr('Settings'),'Ajustes');
+    assert.equal(N.canonicalQuery(' ¿CÁMARAS de seguridad? '),'CCTV');
+    assert.equal(N.canonicalQuery('BÉCAS…'),'scholarship');
+  }
+  for(const [q,term] of Object.entries(aliases[lang]||{})){
+    assert.equal(N.norm(N.canonicalQuery(q)),N.norm(term),q);
+    N.searched(q);
+    assert.ok(N.has('search:'+N.norm(term)),q);
+  }
+  for(const path of ['canon','alt']){
+    const {flags}=N.solve({path});
+    assert.ok(flags['ending:'+path]&&flags.epilogueDone,lang+' '+path);
+  }
+}
+assert.ok(snapshot===JSON.stringify(story),'Language operations changed story records');
+const key=overrides.find(k=>k.startsWith('convs/')&&k.includes('/msgs/'));
+const {row,field,source}=N.catalog.locate(key);
+const before=N.catalog.entries().get(key);
+const birthday='convs/c_jimin_jaehyun/msgs/@n1/x';
+const original=N.catalog.locate(birthday).source;
+N.setLanguage('fr');
+assert.ok(N.catalog.read(birthday,original).startsWith('BON ANNIV'));
+N.DRAFT={'meta/main':{...story.meta.main,frenchEdits:{...story.meta.main.frenchEdits,[original]:'Nouvelle version'}}};
+N.mergeStory();
+assert.equal(N.catalog.read(birthday,original),'Nouvelle version');
+const state=N.S;
+state.flags.checked=true;
+const edit={fr:{source,value:'Essai privé'},es:{source,value:'Prueba privada'}};
+N.DRAFT={'meta/main':{...story.meta.main,localizedEdits:{[key]:edit}}}; N.mergeStory();
+for(const lang of ['es','fr','en']){
+  N.setLanguage(lang);
+  assert.equal(N.field(row,field),lang==='en'?source:edit[lang].value);
+  assert.equal(N.S.flags.checked,true);
+}
+assert.equal(story.meta.main.frenchEdits[source],before.fr);
+const {table,id,record}=N.catalog.locate(key);
+N.DRAFT[table+'/'+id]=structuredClone(record);
+N.catalog.locate(key,{[table]:{[id]:N.DRAFT[table+'/'+id]}}).row[field]='Updated original';
+N.mergeStory();N.setLanguage('es');
+assert.equal(N.catalog.entries().get(key).stale.join(','),'fr,es');
+assert.equal(N.field(N.catalog.locate(key).row,field),'Updated original');
+assert.equal(N.catalog.entries().get(key).es,edit.es.value);
+assert.equal(N.catalog.entries().get(key).fr,edit.fr.value);
+assert.ok(snapshot===JSON.stringify(story));
+console.log('PASS: '+Object.keys(entries).length+' fields in '+Object.keys(counts).length+' tables, '+Object.keys(ui.es).length+' Spanish interface entries, both endings × 3, aliases and Writer isolation.');

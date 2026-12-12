@@ -317,7 +317,7 @@
       var c = NS.rec('convs', p[1]); if (!c || !NS.ok(c.req)) return null;
       var m = (c.msgs || []).filter(function (x) { return x.id === p[2]; })[0]; if (!m) return null;
       var who = m.f === 'sys' ? 'System' : NS.char(m.f).name;
-      return { key: key, table: 'convs', id: c.id, msg: m, dev: (c.devices || [])[0], app: c.app || 'messages', t: m.t, title: who + (c.group ? ' in ' + (c.name || 'group chat') : ''), sub: NS.convTitle(c, (c.devices || [])[0]), text: m.x || (m.img ? '[Photo]' : m.aud ? '[Audio message]' : ''), img: m.img };
+      return { key: key, table: 'convs', id: c.id, msg: m, dev: (c.devices || [])[0], app: c.app || 'messages', t: m.t, title: who + (c.group ? (NS.catalog?NS.copy(' in ',' dans ',' en '):' in ') + NS.tr(c.name || 'group chat') : ''), sub: NS.convTitle(c, (c.devices || [])[0]), text: (NS.catalog&&m.x?NS.field(m,'x'):m.x) || (m.img ? '[Photo]' : m.aud ? '[Audio message]' : ''), img: m.img };
     }
     if (t === 't') {
       var tm = null, th = null;
@@ -325,8 +325,10 @@
       if (!tm) return null;
       var lc = NS.liveConv(th), main = NS.mainDev();
       var who = tm.from === 'me' ? (lc ? NS.dev(main).owner : 'me') : tm.from;
-      if (lc) return { key: key, table: 'thread', id: tm.id, thread: th, conv: lc.id, dev: main, t: tm.t, title: who === 'sys' ? 'System' : NS.char(who).name, sub: NS.convTitle(lc, main), text: tm.x || (tm.img ? '[Photo]' : tm.doc ? '[Attachment]' : ''), img: tm.img, app: 'messages' };
-      return { key: key, table: 'thread', id: tm.id, thread: th, t: tm.t, title: NS.char(tm.from).name + ' · Evidence', sub: 'Investigation channel', text: tm.x, app: 'evidence' };
+      var whole = tm.chatFinal && tm.chatFull ? tm.chatFull : tm.x;
+      var translated = NS.catalog && tm.localeKey ? NS.catalog.read(tm.localeKey,whole) : whole;
+      if (lc) return { key: key, table: 'thread', id: tm.id, thread: th, conv: lc.id, dev: main, t: tm.t, title: who === 'sys' ? 'System' : NS.char(who).name, sub: NS.convTitle(lc, main), text: translated || (tm.img ? '[Photo]' : tm.doc ? '[Attachment]' : ''), img: tm.img, app: 'messages' };
+      return { key: key, table: 'thread', id: tm.id, thread: th, t: tm.t, title: NS.char(tm.from).name + ' · Evidence', sub: 'Investigation channel', text: translated, app: 'evidence' };
     }
     var id = p.slice(1).join(':'), r = NS.rec(t, id); if (!r) return null;
     var info = { key: key, table: t, id: id, dev: r.device, t: r.t || r.start, rec: r };
@@ -337,11 +339,18 @@
       case 'docs': info.app = 'files'; info.title = r.title; info.text = NS.excerpt(r.body,160); break;
       case 'web': info.app = 'safari'; info.title = r.title; info.sub = r.site; info.text = NS.excerpt(r.body,160); break;
       case 'cal': info.app = 'calendar'; info.title = r.title; info.text = r.notes || r.place || ''; break;
-      case 'audio': info.app = r.kind === 'voicemail' ? 'phone' : 'voicememos'; info.title = r.title; info.text = (r.lines || []).slice(0, 2).map(function (l) { return NS.tr(l.x); }).join(' '); break;
+      case 'audio': info.app = r.kind === 'voicemail' ? 'phone' : 'voicememos'; info.title = r.title; info.text = (r.lines || []).slice(0, 2).map(function (l) { return NS.catalog?NS.field(l,'x'):NS.tr(l.x); }).join(' '); break;
       case 'calls': info.app = 'phone'; info.title = (r.dir === 'missed' ? 'Missed call' : r.dir === 'out' ? 'Outgoing call' : 'Incoming call') + ' · ' + NS.contactName(r.device, r.who); info.text = NS.longDate(r.t) + ' ' + NS.hm(r.t) + (r.dur ? ' · ' + NS.durLong(r.dur) : ''); break;
-      case 'posts': info.app = (r.app || 'glimpse'); var pr = NS.rec('profiles', r.by); info.title = (pr ? '@' + pr.handle : 'Post'); info.text = r.x || ''; info.img = (r.imgs || [])[0]; info.dev = null; break;
+      case 'posts': info.app = (r.app || 'glimpse'); var pr = NS.rec('profiles', r.by); info.title = (pr ? '@' + pr.handle : 'Post'); info.text = (NS.catalog?NS.field(r,'x'):r.x) || ''; info.img = (r.imgs || [])[0]; info.dev = null; break;
       case 'contacts': info.app = 'phone'; info.title = r.name; info.text = [r.phone, r.email].filter(Boolean).join(' · '); break;
       default: info.title = r.title || id; info.text = '';
+    }
+    if(NS.catalog){
+      const key=t==='mails'?'subj':t==='contacts'?'name':t==='photos'?'cap':'title';
+      if(r[key])info.title=NS.field(r,key);
+      if(t==='photos')info.text=NS.field(r,r.cap?'cap':'alt');
+      if(['notes','mails','docs','web'].includes(t))info.text=NS.excerpt(NS.field(r,'body'),160);
+      if(t==='cal')info.text=NS.field(r,r.notes?'notes':'place');
     }
     return info;
   };
@@ -393,8 +402,8 @@
         var lc = NS.liveConv(thread), main = NS.mainDev();
         var body = m.x || (m.img ? 'Photo' : m.aud ? 'Audio Message' : m.doc ? 'Attachment' : '');
         if (!m.silent) {
-          if (lc) NS.notify({ app: 'messages', dev: main, title: NS.contactName(main, m.from), x: body, go: { dev: main, app: 'messages', r: { v: 'conv', id: lc.id } }, sound: true, msg: true });
-          else NS.notify({ app: 'evidence', title: NS.char(m.from).name, x: body, go: { app: 'evidence', thread: thread }, live: true, sound: true });
+          if (lc) NS.notify({ app: 'messages', dev: main, title: NS.contactName(main, m.from), x: body, localeKey:m.localeKey, chatFull:m.chatFull, chatCount:m.chatCount, chatIndex:m.chatIndex, go: { dev: main, app: 'messages', r: { v: 'conv', id: lc.id } }, sound: true, msg: true });
+          else NS.notify({ app: 'evidence', title: NS.char(m.from).name, x: body, localeKey:m.localeKey, chatFull:m.chatFull, chatCount:m.chatCount, chatIndex:m.chatIndex, go: { app: 'evidence', thread: thread }, live: true, sound: true });
         }
       }
     } else if (m.from === 'me' && NS.ui && NS.ui.sound && !m.silent) { NS.ui.sound('sent'); }
@@ -416,6 +425,12 @@
   // Keep the rest of the exchange with its unsent line. Switching phones, closing
   // a sheet or restoring the save can never stand in for tapping that line.
   NS.prepareReplies = function (actions, source) {
+    // Preserve the record key on queued, split and restored messages. Leave
+    // canonical event objects untouched, including in the Writer.
+    if(NS.catalog)actions=actions.map(function(a){
+      const key=a.localeKey||NS.catalog.key(a,a.sys?'sys':'x');
+      return key ? Object.assign({},a,{localeKey:key}) : a;
+    });
     var index = actions.findIndex(function (a) { return a.me && !a.confirmed; });
     if (index < 0) return actions;
     var action = actions[index];
@@ -468,10 +483,10 @@
   function doAction(a) {
     if (a.offerReply) offerReply(a.offerReply);
     if (a.msg) {
-      NS.pushThread(a.msg, { id: a.id, from: a.msg, x: a.x, img: a.img, att: a.att, doc: a.doc, aud: a.aud, silent: a.silent });
+      NS.pushThread(a.msg, { id: a.id, from: a.msg, localeKey:a.localeKey, x: a.x, img: a.img, att: a.att, doc: a.doc, aud: a.aud, silent: a.silent });
     }
-    if (a.me) NS.pushThread(a.me, { id: a.id, from: 'me', x: a.x, img: a.img, doc: a.doc });
-    if (a.sys) NS.pushThread(a.thread || 'namjoon', { id: a.id, from: 'sys', x: a.sys, silent: true });
+    if (a.me) NS.pushThread(a.me, { id: a.id, localeKey:a.localeKey, from: 'me', x: a.x, img: a.img, doc: a.doc });
+    if (a.sys) NS.pushThread(a.thread || 'namjoon', { id: a.id, from: 'sys', localeKey:a.localeKey, x: a.sys, silent: true });
     if (a.flag) [].concat(a.flag).forEach(function (f) { NS.flag(f); });
     if (a.unflag) [].concat(a.unflag).forEach(function (f) { NS.unflag(f); });
     if (a.clock && a.clock > NS.caseNow()) NS.setClock(a.clock);
@@ -622,14 +637,14 @@
     var drafts = Object.entries(NS.S.replyDrafts || {}).filter(function (entry) { return entry[1].thread === thread; });
     if (!drafts.length) return choices;
     var first = drafts[0];
-    return [{ id: first[0], head: 'Send a reply', thread: thread, opts: [{ label: first[1].line.chatFull || first[1].line.x }] }];
+    return [{ id: first[0], head: 'Send a reply', thread: thread, opts: [{ label: first[1].line.chatFull || first[1].line.x, localeKey:first[1].line.localeKey }] }];
   };
   NS.choose = function (did, idx) {
     if (NS.S.replyDrafts[did]) { NS.sendReplyDraft(did, idx); return; }
     var d = NS.rec('dialogues', did); if (!d || !NS.okReal(d.req) || NS.S.chosen[did] !== undefined) return;
     var o = (d.opts || [])[idx]; if (!o || !NS.okReal(o.req)) return;
     NS.S.chosen[did] = idx;
-    if (!o.silent) NS.pushThread(d.thread || 'namjoon', { from: 'me', x: o.say || o.label });
+    if (!o.silent) NS.pushThread(d.thread || 'namjoon', { from: 'me', x: o.say || o.label, localeKey:NS.catalog?.key(o,o.say?'say':'label') });
     NS.flag('c:' + did); NS.flag('c:' + did + ':' + idx);
     if (o.flag) [].concat(o.flag).forEach(function (f) { NS.flag(f); });
     NS.runActions(o.then || [], 'dlg:' + did);
@@ -662,11 +677,18 @@
   /* ---------- open/view hooks from apps ---------- */
   NS.viewed = function (table, id) { NS.flag('view:' + id); };
   NS.searched = function (q) {
-    var n = NS.norm(q); if (!n) return;
+    var n = NS.norm(NS.catalog?NS.canonicalQuery(q):q); if (!n) return;
     var kws = {};
     NS.list('web').forEach(function (w) { (w.kw || []).forEach(function (k) { kws[NS.norm(k)] = 1; }); });
     (NS.M.searchKeywords || []).forEach(function (k) { kws[NS.norm(k)] = 1; });
-    for (var k in kws) if (k && (n === k || n.indexOf(k) >= 0 || (k.indexOf(n) >= 0 && n.length >= 4))) NS.flag('search:' + k);
+    // General results can be fuzzy. A hidden page needs its full search
+    // phrase, so searching for a scholarship alone never implies a death.
+    const gates=new Set();
+    NS.list('web').filter(w=>w.hidden).forEach(w=>String(w.req||'').split('|').forEach(clause=>{
+      if(clause.startsWith('search:'))gates.add(NS.norm(clause.slice(7)));
+    }));
+    for (var k in kws) if (k && (gates.has(k) ? (' '+n+' ').includes(' '+k+' ') :
+        n === k || n.indexOf(k) >= 0 || (k.indexOf(n) >= 0 && n.length >= 4))) NS.flag('search:' + k);
   };
 
   /* ---------- solver: simulate a perfect player to check progression ---------- */
