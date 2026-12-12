@@ -588,8 +588,8 @@
   NS.evidenceBadge = function(k,requestId,interviewId) {
     var status=NS.evidenceStatus(k,requestId,interviewId);
     var labels={green:['Ready to submit','Prête à envoyer'],orange:['Potentially useful later','Potentiellement utile plus tard'],red:['Not relevant to submissions','Non pertinente pour les envois'],used:['Used evidence','Preuve utilisée']};
-    var colors={green:'#269a53',orange:'#c47d12',red:'#d34b50',used:'#85858b'};
-    return '<small style="display:block;font-weight:600;color:'+colors[status]+'"><span aria-hidden="true">● </span>'+labels[status][NS.language()==='fr'?1:0]+'</small>';
+    // Colours live in glass.css (.evst-*), so light and dark mode stay consistent.
+    return '<small class="evst evst-'+status+'"><span aria-hidden="true">●</span>'+labels[status][NS.language()==='fr'?1:0]+'</small>';
   };
   NS.submitRequest = function (rid, keys) {
     var r = NS.rec('requests', rid);

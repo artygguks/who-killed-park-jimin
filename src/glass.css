@@ -1,0 +1,283 @@
+/* ============================================================================
+   glass.css: iOS 27-inspired design system (Claude, 12 Dec 2026)
+   Loaded after every other stylesheet. Glass belongs to the system and native
+   apps only: the shell, Evidence, Interview Room, Settings, Messages, Notes,
+   Photos, Phone, Mail, Files, Voice Memos, Calendar and Safari. Instagram, X,
+   Reddit and Spotify keep their own branding: no rule below reaches
+   `.appwin:not(.native)`.
+   Performance: backdrop blur is used only on floating chrome (bars, sheets,
+   menus, banners, dock, widgets). Lists and cards use flat translucent fills.
+   ========================================================================== */
+
+/* ---------- 1. Tokens ---------- */
+.os{
+  --r-xs:10px;--r-sm:14px;--r-md:20px;--r-lg:26px;--r-xl:34px;--r-pill:999px;
+  --spring:cubic-bezier(.32,.72,0,1);--spring-soft:cubic-bezier(.25,.9,.3,1.04);--ease-out:cubic-bezier(.2,.8,.2,1);
+  --d-fast:.18s;--d-med:.32s;--d-slow:.46s;
+  --blur:blur(26px) saturate(185%);--blur-strong:blur(34px) saturate(190%);
+  /* light: frosted white */
+  --canvas:linear-gradient(180deg,#f4f5f9 0%,#eef0f5 55%,#e9ebf1 100%);
+  --mat-chrome:rgba(255,255,255,.62);--mat-sheet:rgba(250,250,252,.78);--mat-card:rgba(255,255,255,.82);--mat-tint:rgba(255,255,255,.5);
+  --edge:rgba(255,255,255,.95);--stroke:rgba(15,20,40,.07);--hair:rgba(60,60,67,.16);
+  --shadow-1:0 1px 2px rgba(15,20,40,.04),0 4px 14px rgba(15,20,40,.05);
+  --shadow-2:0 2px 6px rgba(15,20,40,.06),0 14px 34px rgba(15,20,40,.10);
+  --shadow-3:0 10px 30px rgba(15,20,40,.12),0 30px 70px rgba(15,20,40,.16);
+  --ok:#248a4a;--warn:#b86e00;--bad:#d1363c;--muted:#8a8a90;
+  --ok-bg:rgba(52,199,89,.13);--warn-bg:rgba(255,159,10,.15);--bad-bg:rgba(255,59,48,.11);--muted-bg:rgba(120,120,128,.13);
+}
+.os.dark{
+  /* dark: graphite and smoky glass, never flat black */
+  --canvas:linear-gradient(180deg,#121317 0%,#0d0e11 60%,#0a0b0d 100%);
+  --mat-chrome:rgba(44,44,50,.56);--mat-sheet:rgba(30,30,35,.78);--mat-card:rgba(255,255,255,.065);--mat-tint:rgba(255,255,255,.08);
+  --edge:rgba(255,255,255,.16);--stroke:rgba(255,255,255,.07);--hair:rgba(255,255,255,.1);
+  --shadow-1:0 1px 2px rgba(0,0,0,.3),0 6px 18px rgba(0,0,0,.25);
+  --shadow-2:0 2px 8px rgba(0,0,0,.35),0 16px 40px rgba(0,0,0,.4);
+  --shadow-3:0 12px 34px rgba(0,0,0,.45),0 34px 80px rgba(0,0,0,.5);
+  --ok:#3ddc7a;--warn:#ffb340;--bad:#ff6b63;--muted:#9a9aa2;
+  --ok-bg:rgba(48,209,88,.16);--warn-bg:rgba(255,159,10,.17);--bad-bg:rgba(255,69,58,.15);--muted-bg:rgba(120,120,128,.22);
+}
+/* The shared .glass material, refined: brighter edge, softer shade. */
+.os .glass{background:var(--mat-chrome);-webkit-backdrop-filter:var(--blur);backdrop-filter:var(--blur);
+  box-shadow:inset 0 1px 0 var(--edge),inset 0 0 0 .5px var(--stroke),var(--shadow-1)}
+
+/* ---------- 2. Shell: home, dock, widgets, folders, lock, island ---------- */
+.dock{border-radius:38px;-webkit-backdrop-filter:var(--blur-strong);backdrop-filter:var(--blur-strong);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.45),inset 0 0 0 .5px rgba(255,255,255,.28),0 10px 30px rgba(0,0,0,.18)}
+.app-ic .ai{box-shadow:0 1px 2px rgba(0,0,0,.18),0 6px 14px rgba(0,0,0,.14),inset 0 0 0 .5px rgba(255,255,255,.28);transition:transform .22s var(--spring)}
+.app-ic:active .ai{transform:scale(.88)}
+.app-ic .lbl{font-weight:500;letter-spacing:.1px;text-shadow:0 1px 2px rgba(0,0,0,.35)}
+.widget{border-radius:26px;box-shadow:inset 0 1px 0 rgba(255,255,255,.5),inset 0 0 0 .5px rgba(255,255,255,.3),0 10px 28px rgba(0,0,0,.16);transition:transform .25s var(--spring)}
+.widget:active{transform:scale(.97)}
+.folderView .fbox{border-radius:40px;box-shadow:inset 0 1px 0 rgba(255,255,255,.5),0 20px 50px rgba(0,0,0,.2)}
+.folderView{transition:opacity .28s var(--ease-out)}
+.folderView .fbox{transform:scale(.86);transition:transform .38s var(--spring)}
+.folderView.on .fbox{transform:none}
+.lock .nt{border-radius:24px;box-shadow:inset 0 1px 0 rgba(255,255,255,.35),0 8px 24px rgba(0,0,0,.18)}
+.hsearch{box-shadow:inset 0 1px 0 rgba(255,255,255,.4)}
+.island{transition:width .5s var(--spring-soft),height .5s var(--spring-soft),border-radius .45s var(--spring)}
+
+/* Notifications slide in on a spring and settle without overshooting text. */
+.banner{transition:transform .5s var(--spring)}
+.banner .nt{border-radius:24px;box-shadow:inset 0 1px 0 var(--edge),inset 0 0 0 .5px var(--stroke),var(--shadow-3)}
+
+/* App open and close: from the icon's scale, with a softer corner. */
+.appwin{transition:transform .46s var(--spring),opacity .22s var(--ease-out),border-radius .46s var(--spring)}
+.home{transition:transform .46s var(--spring),opacity .3s var(--ease-out),filter .3s}
+
+/* ---------- 3. Sheets, menus, dialogs, toasts ---------- */
+.sheet{border-radius:var(--r-xl);background:var(--mat-sheet);-webkit-backdrop-filter:var(--blur-strong);backdrop-filter:var(--blur-strong);
+  box-shadow:inset 0 1px 0 var(--edge),inset 0 0 0 .5px var(--stroke),var(--shadow-3);transition:transform .48s var(--spring)}
+.sheet .grab{width:38px;opacity:.7}
+.sheet .sh h3{font-size:18px;font-weight:650;letter-spacing:-.2px}
+.ctx{border-radius:22px;background:var(--mat-sheet);-webkit-backdrop-filter:var(--blur-strong);backdrop-filter:var(--blur-strong);
+  box-shadow:inset 0 1px 0 var(--edge),inset 0 0 0 .5px var(--stroke),var(--shadow-3);transition:transform .32s var(--spring-soft),opacity .16s}
+.ctx button{border-radius:12px;margin:0 6px;width:calc(100% - 12px)}
+.scrim{transition:opacity .28s var(--ease-out)}
+.dlg .db{border-radius:30px;background:var(--mat-sheet);-webkit-backdrop-filter:var(--blur-strong);backdrop-filter:var(--blur-strong);
+  box-shadow:inset 0 1px 0 var(--edge),inset 0 0 0 .5px var(--stroke),var(--shadow-3);transition:transform .38s var(--spring-soft)}
+.dlg .db .bts button{border-radius:var(--r-pill);transition:transform .16s var(--spring),filter .16s}
+.dlg .db .bts button:active{transform:scale(.97);filter:brightness(.95)}
+.toast{background:var(--mat-chrome);-webkit-backdrop-filter:var(--blur);backdrop-filter:var(--blur);box-shadow:inset 0 1px 0 var(--edge),var(--shadow-2);transition:transform .38s var(--spring),opacity .22s}
+
+/* ---------- 4. Native app chrome ---------- */
+.appwin.native .view.grouped,.appwin.native .view.grouped .scroll{background:var(--canvas)}
+/* Floating glass navigation buttons: circles for icons, capsules for labels. */
+.appwin.native .nav .nb,.appwin.native .phone-back{background:var(--mat-chrome);-webkit-backdrop-filter:var(--blur);backdrop-filter:var(--blur);
+  box-shadow:inset 0 1px 0 var(--edge),inset 0 0 0 .5px var(--stroke),var(--shadow-1);border-radius:var(--r-pill);min-height:44px;
+  transition:transform .2s var(--spring),background .2s}
+.appwin.native .nav .nb:active,.appwin.native .phone-back:active{transform:scale(.92)}
+.appwin.native .nav .nb.icon{width:44px}
+.appwin.native .phone-back{display:inline-flex;align-items:center;gap:5px;padding:0 14px 0 12px;height:44px;color:var(--label);font-weight:500}
+.appwin.native .navfade{-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);-webkit-mask-image:linear-gradient(#000 55%,transparent);mask-image:linear-gradient(#000 55%,transparent)}
+.appwin.native .nav .nt2{font-weight:650;letter-spacing:-.2px}
+.appwin.native .ltitle{font-size:34px;font-weight:750;letter-spacing:-.7px;padding:2px 20px 6px}
+.appwin.native .lsub{font-size:15px;line-height:1.35;padding:0 20px 14px}
+/* Grouped lists: larger radius, flat material, hairline edge. */
+.appwin.native .view.grouped .grp{border-radius:var(--r-lg);background:var(--mat-card);box-shadow:inset 0 0 0 .5px var(--stroke),var(--shadow-1)}
+.appwin.native .gh{letter-spacing:.2px;font-weight:600}
+.appwin.native .row{min-height:52px;transition:background .15s}
+.appwin.native .row:active{background:var(--fill2)}
+.appwin.native .row .sq{border-radius:9px;box-shadow:inset 0 0 0 .5px rgba(255,255,255,.2)}
+/* Search: a floating capsule. */
+.appwin.native .searchf{height:44px;border-radius:var(--r-pill);padding:0 14px;background:var(--mat-tint);
+  box-shadow:inset 0 1px 0 var(--edge),inset 0 0 0 .5px var(--stroke)}
+/* Segmented control: translucent track, raised glass thumb. */
+.appwin.native .seg{border-radius:var(--r-pill);padding:3px;background:var(--fill2);box-shadow:inset 0 0 0 .5px var(--stroke)}
+.appwin.native .seg button{border-radius:var(--r-pill);height:34px;transition:background .25s var(--spring),box-shadow .25s,color .2s}
+.appwin.native .seg button.on{background:var(--mat-card);box-shadow:inset 0 1px 0 var(--edge),0 2px 8px rgba(0,0,0,.12)}
+.os.dark .appwin.native .seg button.on{background:rgba(255,255,255,.16)}
+/* Floating tab bars. */
+.appwin.native .tabbar{border-radius:var(--r-pill);height:64px;bottom:22px;left:18px;right:18px;background:var(--mat-chrome);
+  -webkit-backdrop-filter:var(--blur-strong);backdrop-filter:var(--blur-strong);box-shadow:inset 0 1px 0 var(--edge),inset 0 0 0 .5px var(--stroke),var(--shadow-2)}
+.appwin.native .tabbar button{border-radius:var(--r-pill);transition:background .28s var(--spring),color .2s,transform .2s var(--spring)}
+.appwin.native .tabbar button:active{transform:scale(.94)}
+/* Big buttons: capsules with press feedback. */
+.appwin.native .bigbtn{border-radius:var(--r-pill);transition:transform .18s var(--spring),filter .18s}
+.appwin.native .bigbtn:active{transform:scale(.97);filter:brightness(.94)}
+
+/* Push and pop: a short spring, no theatrics. */
+.appwin.native .view.push-in{animation:gPush .42s var(--spring)}
+.appwin.native .view.pop-in{animation:gPop .34s var(--spring)}
+@keyframes gPush{from{transform:translateX(42%);opacity:.4}to{transform:none;opacity:1}}
+@keyframes gPop{from{transform:translateX(-18%);opacity:.55}to{transform:none;opacity:1}}
+
+/* ---------- 5. Evidence ---------- */
+.appwin.native .evi .ltitle small{order:2;font-size:13px;font-weight:600;letter-spacing:.3px;color:var(--label2);margin:4px 0 0;text-transform:none}
+.appwin.native .evi .ltitle:has(small){display:flex;flex-direction:column-reverse}
+/* Case card: the hero, dark smoked glass in both modes. */
+.appwin.native .evcase{border-radius:var(--r-lg);padding:18px;background:
+  radial-gradient(120% 90% at 100% 0%,rgba(127,209,255,.22),transparent 55%),
+  radial-gradient(90% 80% at 0% 100%,rgba(120,140,255,.14),transparent 60%),
+  linear-gradient(150deg,#1d2533 0%,#121821 60%,#0d1118 100%);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.16),inset 0 0 0 .5px rgba(255,255,255,.08),var(--shadow-2)}
+.appwin.native .evcase h3{font-size:21px;letter-spacing:-.3px}
+.appwin.native .evcase .ph span{border-radius:var(--r-pill);background:rgba(255,255,255,.1);box-shadow:inset 0 0 0 .5px rgba(255,255,255,.14)}
+/* Tiles: tactile cards. */
+.appwin.native .evtile{border-radius:var(--r-md);background:var(--mat-card);box-shadow:inset 0 0 0 .5px var(--stroke),var(--shadow-1);transition:transform .22s var(--spring),box-shadow .22s}
+.appwin.native .evtile:active{transform:scale(.965)}
+.appwin.native .evtile .ti{border-radius:11px;box-shadow:inset 0 1px 0 rgba(255,255,255,.3)}
+.appwin.native .evtiles.nb .evtile{background:var(--mat-tint);border:0;box-shadow:inset 0 0 0 1px var(--hair)}
+.appwin.native .nbhead{border-top:0;padding-top:6px}
+/* Story progress: a ring beside the heading (the bar stays for accessibility). */
+.appwin.native .case-progress{border-radius:var(--r-lg);background:var(--mat-card);box-shadow:inset 0 0 0 .5px var(--stroke),var(--shadow-1);padding:16px 18px}
+.case-progress .progress-heading{position:relative;min-height:64px;padding-right:76px}
+.case-progress .progress-heading b{font-size:17px}
+.case-progress .ring{position:absolute;right:0;top:50%;transform:translateY(-50%);width:64px;height:64px;border-radius:50%;
+  background:conic-gradient(var(--blue) calc(var(--p,0) * 1%),var(--fill) 0);
+  -webkit-mask:radial-gradient(farthest-side,transparent calc(100% - 7px),#000 calc(100% - 6px));mask:radial-gradient(farthest-side,transparent calc(100% - 7px),#000 calc(100% - 6px))}
+.case-progress .progress-heading > span{position:absolute;right:0;width:64px;text-align:center;font-size:15px;font-weight:700;letter-spacing:-.3px}
+.appwin.native .case-progress progress{height:4px;opacity:.7}
+/* Leads: cards with a status capsule. */
+.appwin.native .req{border-radius:var(--r-lg);background:var(--mat-card);box-shadow:inset 0 0 0 .5px var(--stroke),var(--shadow-1);padding:16px;transition:transform .22s var(--spring)}
+.appwin.native .req:active{transform:scale(.98)}
+.appwin.native .req .rby{display:inline-block;padding:3px 9px;border-radius:var(--r-pill);background:var(--ok-bg);color:var(--ok);font-size:11.5px;letter-spacing:.2px}
+.appwin.native .req.done .rby{background:var(--muted-bg);color:var(--muted)}
+.appwin.native .req.done{opacity:.72;box-shadow:inset 0 0 0 .5px var(--stroke)}
+.appwin.native .req .rg span{border-radius:var(--r-pill);background:var(--fill2);padding:5px 10px}
+/* Evidence rows: thumbnail, title, and a status capsule. */
+.appwin.native .evi .item{padding:12px 16px;transition:background .15s}
+.appwin.native .evi .item:active{background:var(--fill2)}
+.appwin.native .evi .item .it{width:46px;height:46px;border-radius:12px;box-shadow:inset 0 0 0 .5px var(--stroke)}
+.evst{display:inline-flex!important;align-items:center;gap:5px;margin-top:6px;padding:3px 9px 3px 7px;border-radius:999px;font-size:11.5px!important;font-weight:650;letter-spacing:.1px;width:max-content;max-width:100%}
+.evst > span{font-size:9px;line-height:1}
+.evst-green{color:var(--ok,#248a4a)!important;background:var(--ok-bg,rgba(52,199,89,.13))}
+.evst-orange{color:var(--warn,#b86e00)!important;background:var(--warn-bg,rgba(255,159,10,.15))}
+.evst-red{color:var(--bad,#d1363c)!important;background:var(--bad-bg,rgba(255,59,48,.11))}
+.evst-used{color:var(--muted,#8a8a90)!important;background:var(--muted-bg,rgba(120,120,128,.13))}
+/* The Evidence tab bar floats over every section root. */
+.evtabs{position:absolute;left:14px;right:14px;bottom:20px;z-index:31;height:64px;display:flex;align-items:center;justify-content:space-around;padding:0 6px;border-radius:999px}
+.evtabs button{flex:1;height:54px;border-radius:999px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;font-size:10.5px;font-weight:600;color:var(--label2);transition:background .28s var(--spring),color .2s,transform .2s var(--spring)}
+.evtabs button svg{width:22px;height:22px}
+.evtabs button.on{color:var(--blue);background:var(--fill2)}
+.evtabs button:active{transform:scale(.93)}
+.view.has-evtabs .scroll{padding-bottom:120px}
+.view.has-evtabs .tabbar{display:none}
+/* Case files and documents: the paper floats on the canvas. */
+.appwin.native .docwrap .paper{border-radius:14px;box-shadow:0 1px 2px rgba(0,0,0,.08),0 18px 40px rgba(15,20,40,.14)}
+.os.dark .appwin.native .docwrap .paper{box-shadow:0 18px 44px rgba(0,0,0,.55)}
+
+/* ---------- 6. Reduced motion and fallbacks ---------- */
+.os.reduce .appwin.native .view.push-in,.os.reduce .appwin.native .view.pop-in{animation:none}
+@media (prefers-reduced-motion:reduce){
+  .os *{animation-duration:.01ms!important;transition-duration:.01ms!important}
+}
+/* Without backdrop blur, materials become near-opaque so text stays readable. */
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){
+  .os{--mat-chrome:rgba(248,248,250,.96);--mat-sheet:rgba(248,248,250,.98)}
+  .os.dark{--mat-chrome:rgba(38,38,42,.97);--mat-sheet:rgba(28,28,32,.98)}
+}
+
+/* ======================= pass 2: chrome contrast, Messages, Voice Memos, Interview Room, Board, Timeline ======================= */
+.os{--stroke2:rgba(15,20,40,.1);--dot:rgba(15,20,40,.13);--board:#fbfbfd}
+.os.dark{--stroke2:rgba(255,255,255,.13);--dot:rgba(255,255,255,.08);--board:#17181c}
+/* Glass buttons must stay visible on white: a firmer hairline and a soft lift. */
+.appwin.native .nav .nb,.appwin.native .phone-back{box-shadow:inset 0 1px 0 var(--edge),inset 0 0 0 .5px var(--stroke2),0 2px 10px rgba(15,20,40,.08)}
+.os.dark .appwin.native .nav .nb,.os.dark .appwin.native .phone-back{box-shadow:inset 0 1px 0 var(--edge),inset 0 0 0 .5px var(--stroke2),0 4px 14px rgba(0,0,0,.4)}
+
+/* Messages: floating input capsule, glass name chip, softer bubbles. */
+.appwin.native .inputbar{bottom:24px}
+.appwin.native .inputbar .plus{width:42px;height:42px;border-radius:50%}
+.appwin.native .inputbar .fld{min-height:42px;border-radius:var(--r-pill);padding:10px 16px}
+.appwin.native .inputbar .plus,.appwin.native .inputbar .fld{box-shadow:inset 0 1px 0 var(--edge),inset 0 0 0 .5px var(--stroke2),0 4px 16px rgba(15,20,40,.08)}
+.appwin.native .chathead > .glass{border-radius:var(--r-pill);padding:4px 11px;font-weight:600}
+.appwin.native .bub{border-radius:20px}
+.appwin.native .mrow.me .bub{background:linear-gradient(180deg,#2b95ff,var(--blue))}
+.appwin.native .mrow.me.sms .bub{background:linear-gradient(180deg,#3ad36a,var(--green))}
+.appwin.native .typing{border-radius:20px}
+.appwin.native .chips .chip{border-radius:var(--r-pill);transition:transform .16s var(--spring)}
+.appwin.native .chips .chip:active{transform:scale(.95)}
+
+/* Voice Memos: a quiet card, rounded waveform, a single strong control. */
+.appwin.native .player{border-radius:28px;background:var(--mat-card);box-shadow:inset 0 0 0 .5px var(--stroke),var(--shadow-1);padding:20px}
+.appwin.native .wave{gap:3px;height:60px}
+.appwin.native .wave i{border-radius:3px;min-height:3px;background:var(--label3);transition:background .2s}
+.appwin.native .wave i.p{background:linear-gradient(180deg,#ff5a4e,var(--red))}
+.appwin.native .wave .ph{width:2px;background:var(--red);box-shadow:0 0 0 1px rgba(255,59,48,.18)}
+.appwin.native .player .pp{width:62px;height:62px;border-radius:50%;background:var(--label);color:var(--bg3);display:inline-flex;align-items:center;justify-content:center;
+  box-shadow:0 6px 18px rgba(0,0,0,.16);transition:transform .2s var(--spring)}
+.appwin.native .player .pp:active{transform:scale(.92)}
+.appwin.native .player .pp svg{width:26px;height:26px}
+.appwin.native .player .subs{border-radius:20px;background:linear-gradient(180deg,#15161a,#0c0d10);box-shadow:inset 0 1px 0 rgba(255,255,255,.08),0 8px 22px rgba(0,0,0,.18)}
+.appwin.native .memo-speed select{border-radius:var(--r-pill);padding:4px 10px;background:var(--fill2);border:0;color:var(--label)}
+
+/* Interview Room: an official transcript, with a glass control deck. */
+.appwin.native .iv-actions{background:var(--mat-sheet);-webkit-backdrop-filter:var(--blur-strong);backdrop-filter:var(--blur-strong);
+  border-top:0;border-radius:28px 28px 0 0;box-shadow:inset 0 1px 0 var(--edge),0 -10px 30px rgba(15,20,40,.08);padding:12px 14px 30px}
+.os.dark .appwin.native .iv-actions{box-shadow:inset 0 1px 0 var(--edge),0 -10px 30px rgba(0,0,0,.4)}
+.appwin.native .iv-choices .chip{border-radius:16px;min-height:44px;padding:11px 14px;background:var(--mat-tint);box-shadow:inset 0 0 0 .5px var(--stroke2);transition:transform .16s var(--spring),background .2s}
+.appwin.native .iv-choices .chip:active{transform:scale(.98)}
+.appwin.native .iv-choices .chip.primary{box-shadow:0 6px 16px rgba(10,132,255,.28)}
+.appwin.native .iv-file-icon{border-radius:12px}
+.appwin.native .iv-exhibit{border-radius:14px}
+.appwin.native .iv-status-dot.live{animation:gLive 1.6s ease-in-out infinite}
+@keyframes gLive{50%{box-shadow:0 0 0 6px color-mix(in srgb,var(--red) 8%,transparent)}}
+
+/* Board: a native canvas. Dot grid, glass cards, hairline connections. */
+.appwin.native .cork{border-radius:28px;background:radial-gradient(circle,var(--dot) 1px,transparent 1.5px) 0 0/18px 18px,var(--board);
+  box-shadow:inset 0 0 0 .5px var(--stroke2),var(--shadow-1)}
+.appwin.native .cork .strings line{stroke:var(--blue);stroke-width:.45;opacity:.9;filter:none}
+.appwin.native .pin{background:var(--mat-card);border-radius:18px;padding:7px 6px 6px;width:70px;gap:4px;
+  box-shadow:inset 0 1px 0 var(--edge),inset 0 0 0 .5px var(--stroke2),var(--shadow-2);transform:translate(-50%,-50%);transition:transform .25s var(--spring),box-shadow .25s}
+.os.dark .appwin.native .pin{background:rgba(48,48,54,.92)}
+.appwin.native .pin .av{border-radius:50%!important;width:46px!important;height:46px!important}
+.appwin.native .pin span{color:var(--label);font-weight:650}
+.appwin.native .pin .tack{display:none}
+.appwin.native .pin.sel{transform:translate(-50%,-50%) scale(1.08);box-shadow:0 0 0 2.5px var(--blue),var(--shadow-2)}
+.appwin.native .bdlink{border-left:0;border-radius:16px;background:var(--mat-card);box-shadow:inset 0 0 0 .5px var(--stroke)}
+.appwin.native .bdlink::before{content:"";width:3px;align-self:stretch;border-radius:3px;background:var(--blue);flex:none}
+.appwin.native .tline{border-left:1.5px solid var(--hair)}
+.appwin.native .slot{border-radius:16px;background:var(--mat-card);border:1px dashed var(--stroke2);transition:background .2s,box-shadow .25s var(--spring)}
+.appwin.native .slot.on{border:0;box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--ok) 40%,transparent);animation:gValid .5s var(--spring)}
+.appwin.native .slot::before{background:var(--bg2);border-color:var(--label3)}
+.appwin.native .slot.on::before{background:var(--ok);border-color:var(--ok)}
+.appwin.native .tray{background:var(--mat-chrome);-webkit-backdrop-filter:var(--blur-strong);backdrop-filter:var(--blur-strong);border-top:0;
+  box-shadow:inset 0 1px 0 var(--edge),0 -8px 24px rgba(15,20,40,.08);border-radius:26px 26px 0 0}
+.appwin.native .tcard{border-radius:14px;background:var(--mat-card);box-shadow:inset 0 0 0 .5px var(--stroke2),var(--shadow-1)}
+.appwin.native .tcard.ghost{border-radius:14px;box-shadow:var(--shadow-3)}
+@keyframes gValid{0%{transform:scale(.97)}60%{transform:scale(1.01)}100%{transform:none}}
+
+/* Timeline: a hairline spine and refined capsules. */
+.appwin.native .tle::before{width:9px;height:9px;box-shadow:0 0 0 3px var(--bg2)}
+.appwin.native .tle .tg{border-radius:var(--r-pill);padding:2px 7px;letter-spacing:.2px}
+.appwin.native .tle small{letter-spacing:.1px}
+
+/* Board canvas zoom (pass 2b). */
+.cork{overflow:hidden;touch-action:pan-y}
+.cork.zoomed{touch-action:none}
+.cork-pan{position:absolute;inset:0;transform-origin:0 0;will-change:transform}
+.cork-zoom{position:absolute;right:10px;bottom:10px;z-index:3;display:flex;gap:2px;padding:3px;border-radius:999px}
+.cork-zoom button{min-width:34px;height:34px;padding:0 10px;border-radius:999px;font-size:17px;font-weight:600;color:var(--label);transition:background .2s,transform .16s}
+.cork-zoom button:active{transform:scale(.92);background:var(--fill2)}
+.cork-zoom [data-zoom=fit]{font-size:13px}
+.evtabs{background:var(--mat-sheet)}
+
+/* ---------- Writer: refreshed, but clearly an authoring tool (warm paper, not glass) ---------- */
+#studio .st-btn{border-radius:10px;transition:transform .15s var(--spring,ease),box-shadow .15s,background .15s}
+#studio .st-btn:active{transform:scale(.97)}
+#studio .st-card{border-radius:16px;box-shadow:0 1px 2px rgba(0,0,0,.04),0 8px 24px rgba(0,0,0,.05)}
+#studio .st-nav button{border-radius:10px}
+.st-floater .st-btn{border-radius:999px;background:rgba(255,253,248,.86);-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);box-shadow:0 1px 0 rgba(255,255,255,.8) inset,0 8px 22px rgba(0,0,0,.14)}
+
+/* Narrow phones: the Evidence tab bar keeps every label readable. */
+@container (max-width:360px){.evtabs{left:8px;right:8px;padding:0 3px}.evtabs button{font-size:9.5px;letter-spacing:-.1px}.evtabs button svg{width:20px;height:20px}}
+.evtabs button.on{background:color-mix(in srgb,var(--blue) 13%,var(--mat-card))}

@@ -280,14 +280,65 @@
   function links() { return NS.list('board', function (b) { return b.type === 'link' && NS.okReal(b.req) && pinOf(b.a) && pinOf(b.b); }); }
   function slots() { return NS.list('board', function (b) { return b.type === 'slot' && NS.okReal(b.req); }).sort(function (a, b) { return String(a.t).replace(/[^\d:]/g, '').localeCompare(String(b.t).replace(/[^\d:]/g, '')) || a.id.localeCompare(b.id); }); }
   var boardSel = null;
+  /* Pinch, ctrl+wheel or the floating buttons zoom the people canvas; one finger pans once zoomed.
+     A short tap still selects a person. The zoom survives re-renders within the session. */
+  var boardZoom = { s: 1, x: 0, y: 0 };
+  function bindBoardZoom(v) {
+    var cork = v.querySelector('.cork'), pan = cork && cork.querySelector('.cork-pan'); if (!pan) return;
+    var z = boardZoom, pts = new Map(), start = null, moved = false;
+    function clamp() {
+      z.s = Math.max(1, Math.min(3, z.s));
+      var w = cork.clientWidth, hgt = cork.clientHeight;
+      z.x = Math.min(0, Math.max(w - w * z.s, z.x)); z.y = Math.min(0, Math.max(hgt - hgt * z.s, z.y));
+    }
+    function apply(anim) {
+      clamp(); pan.style.transition = anim ? 'transform .32s cubic-bezier(.32,.72,0,1)' : 'none';
+      pan.style.transform = 'translate(' + z.x + 'px,' + z.y + 'px) scale(' + z.s + ')';
+      cork.classList.toggle('zoomed', z.s > 1.01);
+    }
+    function zoomAt(scale, cx, cy, anim) {
+      var r = cork.getBoundingClientRect(), px = cx - r.left, py = cy - r.top, k = Math.max(1, Math.min(3, scale)) / z.s;
+      z.x = px - (px - z.x) * k; z.y = py - (py - z.y) * k; z.s = Math.max(1, Math.min(3, scale)); apply(anim);
+    }
+    cork.addEventListener('pointerdown', function (e) {
+      if (e.target.closest('.cork-zoom')) return;
+      pts.set(e.pointerId, { x: e.clientX, y: e.clientY }); moved = false;
+      start = { s: z.s, x: z.x, y: z.y, pts: new Map(pts) };
+    });
+    cork.addEventListener('pointermove', function (e) {
+      if (!pts.has(e.pointerId) || !start) return;
+      pts.set(e.pointerId, { x: e.clientX, y: e.clientY });
+      var a = [...pts.values()], b = [...start.pts.values()];
+      if (a.length >= 2 && b.length >= 2) {
+        var d0 = Math.hypot(b[0].x - b[1].x, b[0].y - b[1].y) || 1, d1 = Math.hypot(a[0].x - a[1].x, a[0].y - a[1].y);
+        z.s = start.s; z.x = start.x; z.y = start.y; zoomAt(start.s * d1 / d0, (a[0].x + a[1].x) / 2, (a[0].y + a[1].y) / 2);
+        moved = true; e.preventDefault();
+      } else if (z.s > 1.01 && b.length) {
+        var dx = a[0].x - b[0].x, dy = a[0].y - b[0].y;
+        if (Math.abs(dx) + Math.abs(dy) > 6) { moved = true; z.x = start.x + dx; z.y = start.y + dy; apply(); e.preventDefault(); }
+      }
+    }, { passive: false });
+    function end(e) { pts.delete(e.pointerId); if (!pts.size) start = null; else start = { s: z.s, x: z.x, y: z.y, pts: new Map(pts) }; }
+    cork.addEventListener('pointerup', end); cork.addEventListener('pointercancel', end);
+    // A pan or pinch must not also count as a tap on a person.
+    cork.addEventListener('click', function (e) { if (moved && e.target.closest('.pin')) { e.stopPropagation(); e.preventDefault(); moved = false; } }, true);
+    cork.addEventListener('wheel', function (e) { if (!e.ctrlKey) return; e.preventDefault(); zoomAt(z.s * Math.exp(-e.deltaY / 200), e.clientX, e.clientY); }, { passive: false });
+    cork.querySelector('.cork-zoom').addEventListener('click', function (e) {
+      var b = e.target.closest('[data-zoom]'); if (!b) return; e.stopPropagation();
+      var r = cork.getBoundingClientRect(), cx = r.left + r.width / 2, cy = r.top + r.height / 2;
+      if (b.dataset.zoom === 'fit') { z.s = 1; z.x = 0; z.y = 0; apply(true); } else zoomAt(z.s * (b.dataset.zoom === 'in' ? 1.4 : 1 / 1.4), cx, cy, true);
+    });
+    cork.addEventListener('dblclick', function (e) { if (e.target.closest('.pin,.cork-zoom')) return; if (z.s > 1.01) { z.s = 1; z.x = 0; z.y = 0; apply(true); } else zoomAt(2, e.clientX, e.clientY, true); });
+    apply();
+  }
   function boardView() {
     st();
     var P = pins(), Ls = links(), Ss = slots(), made = NS.S.board.links, put = NS.S.board.slots;
     var nL = Ls.filter(function (l) { return made[l.id]; }).length, nS = Ss.filter(function (x) { return put[x.id]; }).length;
     var strings = Ls.filter(function (l) { return made[l.id]; }).map(function (l) { var a = pinOf(l.a), b = pinOf(l.b); return '<line x1="' + a.x + '" y1="' + a.y + '" x2="' + b.x + '" y2="' + b.y + '"/>'; }).join('');
-    var cork = '<div class="cork"><svg class="strings" viewBox="0 0 100 100" preserveAspectRatio="none">' + strings + '</svg>' + P.map(function (p, i) {
+    var cork = '<div class="cork"><div class="cork-pan"><svg class="strings" viewBox="0 0 100 100" preserveAspectRatio="none">' + strings + '</svg>' + P.map(function (p, i) {
       return '<button class="pin' + (boardSel === p.char ? ' sel' : '') + '" style="left:' + p.x + '%;top:' + p.y + '%;--tilt:' + ((i % 3) - 1) * 3 + 'deg" data-a="bdPin" data-c="' + esc(p.char) + '"><i class="tack"></i>' + h.av(p.char, 44) + '<span>' + esc(charShort(p.char)) + '</span></button>';
-    }).join('') + '</div>';
+    }).join('') + '</div><div class="cork-zoom glass" data-verbatim><button data-zoom="in" aria-label="Zoom in">+</button><button data-zoom="out" aria-label="Zoom out">−</button><button data-zoom="fit" aria-label="Fit">' + (NS.language() === 'fr' ? 'Ajuster' : 'Fit') + '</button></div></div>';
     var made2 = Ls.filter(function (l) { return made[l.id]; }).map(function (l) {
       var info = NS.itemInfo(made[l.id]);
       return '<div class="bdlink"><span class="bdpair">' + h.av(l.a, 24) + h.av(l.b, 24) + '</span><span class="rb"><b>' + esc(NS.char(l.a).name.split(' ').slice(1).join(' ') || NS.char(l.a).name) + ' — ' + esc(NS.char(l.b).name.split(' ').slice(1).join(' ') || NS.char(l.b).name) + '</b><span>' + esc(l.label) + '</span>' + (info ? '<small>' + esc(info.title) + '</small>' : '') + '</span></div>';
@@ -382,7 +433,7 @@
   };
   E.after = function (v, r, c) {
     if (r.v === 'interview') { var sc = v.querySelector('.scroll'); if (sc) sc.scrollTop = sc.scrollHeight; return; }
-    if (r.v === 'board') { bindDrag(v); lastView = v; return; }
+    if (r.v === 'board') { bindDrag(v); bindBoardZoom(v); lastView = v; return; }
     if (r.v === 'interviews') return;
     return baseAfter(v, r, c);
   };

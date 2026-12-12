@@ -7753,3 +7753,9 @@ Object.assign(window.NS_LOCALES.fr, {
   "Offer help when I’m stuck": "Proposer de l’aide quand je bloque",
   "If the case doesn’t move for about ten minutes, the game offers a clue. You can always ask with Stuck? in Evidence.": "Si l’enquête n’avance pas pendant une dizaine de minutes, le jeu propose un indice. Tu peux toujours en demander un avec Bloqué ? dans Preuves."
 });
+
+/* Design pass (Claude, 12 Dec): Evidence tab bar. */
+Object.assign(window.NS_LOCALES.fr, {
+  "Case": "Dossier",
+  "Board": "Tableau"
+});

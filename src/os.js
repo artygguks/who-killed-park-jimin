@@ -415,6 +415,8 @@
   function renderView(anim) {
     var D = NS.D(); var app = D.app; if (!app) return;
     var A = NS.apps[app]; var r = ui.route(); var c = ctx();
+    // Native apps take the system glass; third-party apps keep their own look (design pass, 12 Dec).
+    els.appwin.dataset.app = app; els.appwin.classList.toggle('native', ['glimpse', 'chirp', 'reddit', 'spotify'].indexOf(app) < 0);
     var dv = NS.dev();
     var html;
     ui._darkTop = false;
@@ -436,6 +438,7 @@
       if (navBar) { var leading = navBar.firstElementChild; leading.before(back); if (leading && !leading.textContent.trim() && !leading.querySelector('button,svg')) leading.remove(); else if (leading) leading.classList.add('nav-leading'); }
       else { v.classList.add('with-back'); v.prepend(back); }
     }
+    if (v && app === 'evidence' && NS.evTabsHtml) { var evTabs = NS.evTabsHtml(r); if (evTabs) { v.insertAdjacentHTML('beforeend', evTabs); v.classList.add('has-evtabs'); } }
     if (v && anim === 'push') v.classList.add('push-in');
     if (v && anim === 'pop') v.classList.add('pop-in');
     var sc = v && v.querySelector('.scroll');

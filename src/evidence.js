@@ -182,7 +182,7 @@
     var percent = storyProgress(), reached = reachedCheckpoints(percent), latest = reached[reached.length - 1];
     var entry = NS.S.theories[latest.id];
     var number = new Intl.NumberFormat(NS.language ? NS.language() : 'en', { style: 'percent' }).format(percent / 100);
-    return '<section class="case-progress"><div class="progress-heading"><b id="story-progress-label">Story progress</b><span>' + esc(number) + '</span></div>' +
+    return '<section class="case-progress" style="--p:' + percent + '"><div class="progress-heading"><b id="story-progress-label">Story progress</b><i class="ring" aria-hidden="true"></i><span>' + esc(number) + '</span></div>' +
       '<progress aria-labelledby="story-progress-label" max="100" value="' + percent + '"></progress>' +
       '<button data-a="go" data-v="theories" data-id="' + latest.id + '"><span><strong>' +
       (entry && (entry.suspect || entry.reason) ? 'Revisit my theory' : 'Record a theory') +
@@ -709,6 +709,26 @@
     if (o.kind === 'interview') return '<button class="bigbtn sec" data-a="hintFile" data-v="interview" data-id="' + esc(o.rec.id) + '" data-verbatim>' + esc(FR() ? 'Ouvrir l’audition ' + guideTitle(o) : 'Open the interview ' + guideTitle(o)) + '</button>';
     return '';
   }
+  /* Floating Evidence tab bar on every section root (design pass, 12 Dec). */
+  var EV_TABS = [
+    ['root', 'Case', '<svg viewBox="0 0 24 24"><path d="M3 7.2c0-1 .8-1.7 1.7-1.7h4.5l2 2h8.1c1 0 1.7.8 1.7 1.7v8.6c0 1-.8 1.7-1.7 1.7H4.7c-1 0-1.7-.8-1.7-1.7z" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>'],
+    ['requests', 'Leads', '<svg viewBox="0 0 24 24"><path d="M5 21V4m0 0h11l-2 4 2 4H5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/></svg>'],
+    ['interviews', 'Interviews', '<svg viewBox="0 0 24 24"><path d="M20 11.5a8 8 0 0 1-11.6 7.1L4 20l1.4-4.1A8 8 0 1 1 20 11.5z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>'],
+    ['board', 'Board', '<svg viewBox="0 0 24 24"><circle cx="6" cy="7" r="2.4" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="18" cy="6" r="2.4" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="12" cy="17.5" r="2.4" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="m8.2 7.6 7.6-1.2M7.2 9.1l3.6 6.3m6-7.3-3.4 7.3" fill="none" stroke="currentColor" stroke-width="1.4"/></svg>'],
+    ['timeline', 'Timeline', '<svg viewBox="0 0 24 24"><path d="M6 4v16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="6" cy="7" r="2" fill="currentColor"/><circle cx="6" cy="17" r="2" fill="currentColor"/><path d="M11 7h8M11 12h6M11 17h8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>']
+  ];
+  NS.evTabsHtml = function (r) {
+    var st = ui.navOf('evidence'), here = r && r.v || 'root';
+    // The board is a full canvas with its own tray, so it keeps its back button instead of the tab bar.
+    if (st.length > 2 || here === 'board' || !EV_TABS.some(function (t) { return t[0] === here; })) return '';
+    return '<nav class="evtabs glass" aria-label="Evidence">' + EV_TABS.map(function (t) {
+      return '<button data-a="evTab" data-v="' + t[0] + '"' + (t[0] === here ? ' class="on" aria-current="page"' : '') + '>' + t[2] + '<span>' + t[1] + '</span></button>';
+    }).join('') + '</nav>';
+  };
+  ui.actions.evTab = function (el) {
+    var st = ui.navOf('evidence'), v = el.dataset.v; if ((ui.route() || {}).v === v) return;
+    st.length = 1; if (v !== 'root') st.push({ v: v }); NS.save(); ui.rerender();
+  };
   NS.stuckGuide = function () { var o = objective(); return o && { kind: o.kind, id: o.rec && o.rec.id, checks: guideChecks(o).map(function (c) { return c.phone ? { phone: c.phone } : { key: c.key, label: c.label, place: c.key && placeOf(c.key) }; }) }; };
   function guideButton() { return objective() ? '<button class="bigbtn sec" data-a="guideWhere" style="margin:14px 0 4px" data-verbatim>' + esc(FR() ? 'Toujours bloqué ? Où regarder' : 'Still stuck? Show me where to look') + '</button>' : ''; }
   function showGuide(exact) {
