@@ -38,7 +38,7 @@
     var info = inspectable(key); if (!info) return '';
     var s = NS.S.saved[key] || {};
     var dv = info.dev && NS.dev(info.dev);
-    var src = [dv && dv.label, NS.ui.appName(info.app), info.t ? NS.fullDate(info.t) : ''].filter(Boolean).join(' · ');
+    var src = [dv && NS.field(dv,'label'), NS.ui.appName(info.app), info.t ? NS.fullDate(info.t) : ''].filter(Boolean).join(' · ');
     return '<button class="item' + (opts.sel ? ' sel' : '') + '" data-a="' + (opts.act || 'evOpen') + '" data-k="' + esc(key) + '"' + (opts.noLp ? '' : h.lp(key)) + '>' + itemThumb(info) + '<span class="ib"><b>' + esc(info.title || '') + '</b>' + (info.text && info.text!==info.title ? '<p>' + esc(info.text) + '</p>' : '') + '<small>' + esc(src) + '</small>' + (s.note ? '<small style="display:block;color:var(--blue)">✎ ' + esc(s.note) + '</small>' : '') + (opts.status ? NS.evidenceBadge(key,opts.requestId) : '') + '</span>' + (opts.check ? '<span class="ck">' + (opts.sel ? NS.ic.check : '') + '</span>' : '') + '</button>';
   }
 
@@ -385,7 +385,7 @@
     var html = h.nav({ back: 'Evidence', title: 'Devices' }) + '<div class="scroll">' + big('Forensic images', 'Phones added to case 2026-HS-0211. Each one opens on its own. Tap ◀ Evidence at the top left to come back.') + '<div class="grp">' + list.map(function (d) {
       var w = d.wallpaper || {}, url = NS.wallUrl(w);
       var D = NS.D(d.id), cur = d.id === NS.S.active;
-      return '<button class="devcard" data-a="swDev" data-d="' + esc(d.id) + '"><span class="mini" style="' + (url ? 'background-image:url(\'' + url + '\')' : 'background:' + (w.css || '#333')) + '"></span><span><b>' + esc(d.label) + '</b><span>' + esc(d.source || '') + '</span><span>' + esc(d.sub || '') + '</span><span class="st' + (cur ? ' cur' : '') + '">' + (d.id === NS.mainDev() ? 'His phone · the one in your hand' : cur ? 'Open now' : (D.unlocked || !d.passcode) ? 'Accessible' : 'Locked · passcode required') + '</span></span></button>';
+      return '<button class="devcard" data-a="swDev" data-d="' + esc(d.id) + '"><span class="mini" style="' + (url ? 'background-image:url(\'' + url + '\')' : 'background:' + (w.css || '#333')) + '"></span><span><b>' + esc(NS.field(d,'label')) + '</b><span>' + esc(NS.field(d,'source')) + '</span><span>' + esc(NS.field(d,'sub')) + '</span><span class="st' + (cur ? ' cur' : '') + '">' + (d.id === NS.mainDev() ? 'His phone · the one in your hand' : cur ? 'Open now' : (D.unlocked || !d.passcode) ? 'Accessible' : 'Locked · passcode required') + '</span></span></button>';
     }).join('') + '</div><div class="gf">You can also swipe up and hold from the bottom edge (or double-click the bar) to switch phones.</div></div>';
     return view(html, { grouped: true });
   }
@@ -555,7 +555,7 @@
     if (i.table === 'docs' || i.table === 'notes' || i.table === 'mails' || i.table === 'web') body = (i.rec.body || '').replace(/[#*=|]/g, '');
     if (i.table === 'audio') body = (i.rec.lines || []).map(function (l) { return (NS.char(l.who).name || '') + ': ' + l.x; }).join('\n');
     if (i.table === 'calls') body = i.text;
-    return '<div class="cc"><small>' + esc([dv && dv.label, ui.appName(i.app), i.t ? NS.fullDate(i.t) + ' ' + NS.hm(i.t) : ''].filter(Boolean).join(' · ')) + '</small>' + (i.img ? '<img src="' + h.photoUrl(i.img) + '" alt="">' : '') + '<b style="display:block;margin-bottom:4px">' + esc(i.title || '') + '</b><div class="ctext">' + esc(body) + '</div><button class="att" style="margin-top:8px;background:var(--fill2)" data-a="evOpen" data-k="' + esc(k) + '">' + NS.ic.link + ' Open at source</button></div>';
+    return '<div class="cc"><small>' + esc([dv && NS.field(dv,'label'), ui.appName(i.app), i.t ? NS.fullDate(i.t) + ' ' + NS.hm(i.t) : ''].filter(Boolean).join(' · ')) + '</small>' + (i.img ? '<img src="' + h.photoUrl(i.img) + '" alt="">' : '') + '<b style="display:block;margin-bottom:4px">' + esc(i.title || '') + '</b><div class="ctext">' + esc(body) + '</div><button class="att" style="margin-top:8px;background:var(--fill2)" data-a="evOpen" data-k="' + esc(k) + '">' + NS.ic.link + ' Open at source</button></div>';
   }
   function compareView(r) {
     var keys = NS.S.savedOrder.slice().reverse();

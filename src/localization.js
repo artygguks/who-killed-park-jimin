@@ -31,7 +31,7 @@
         const legacyValue=NS.M.frenchEdits?.[source], reviewed=bundled?.[3];
         const author=reviewed && reviewed[0]===legacyValue ? reviewed[1] : legacyValue;
         const legacy=lang==='fr'?(inline??author):undefined;
-        const stale=edit?edit.source!==source:legacy==null&&bundled?.[0]!==source;
+        const stale=edit?edit.source!==source:bundled?bundled[0]!==source:legacy==null;
         if(stale)result.stale.push(lang);
         const text=edit?.value??legacy??bundled?.[index[lang]];
         result[lang]=text??'';
@@ -61,6 +61,7 @@
   }
   NS.catalog={
     labels,locate,field,refresh,
+    ui:(key,lang)=>pack.ui[lang]?.[key],
     entries:()=>fields,
     key:(row,key)=>references.get(row)?.get(String(key))?.key,
     read:(key,source,lang=NS.language())=>{

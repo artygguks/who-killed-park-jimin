@@ -23,6 +23,8 @@
     if(s.includes(' · '))return s.split(' · ').map(translate).join(' · ');
     if(s.includes(' — '))return s.split(' — ').map(translate).join(' — ');
     if(NS.catalog){
+      const added=k.match(/^(.+) has been added to the case\.$/);
+      if(added)return literal(added[1])+' '+literal('has been added to the case.');
       const count=k.match(/^(\d+) (items?|devices?|members?|comments?|messages?|notifications?|more notifications?|leads?|photos?|recordings?|contacts?|unread messages?|results?|open|pinned)$/);
       if(count&&lang==='es')return count[1]+' '+(count[2]==='open'&&count[1]==='1'?'abierta':literal(count[2]));
     }
@@ -37,7 +39,7 @@
     const tail=k.match(/^(.+?)(\s+(?:\d.*|[›🤍❤️]))$/u);if(tail&&own(dictionary,tail[1]))return literal(tail[1])+tail[2];
     return s;}
   NS.tr=translate;NS.language=()=>lang;
-  NS.copy=(en,fr,es)=>({en,fr,es})[lang]??translate(en);
+  NS.copy=(en,fr,es)=>({en,fr,es})[lang]??NS.catalog?.ui(en,lang)??translate(en);
   NS.field=(row,key)=>NS.catalog?NS.catalog.field(row,key):translate(row?.[key]);
   const normalize=s=>keep(s).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^\p{L}\p{N}]+/gu,' ').trim();
   NS.canonicalQuery=function(q){if(lang==='en')return q;const n=normalize(q);const terms=NS.list('web').flatMap(w=>w.kw||[]).concat(NS.M.searchKeywords||[]);const alias=NS.catalog?.canonical(q,lang,normalize);

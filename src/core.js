@@ -317,7 +317,7 @@
       var c = NS.rec('convs', p[1]); if (!c || !NS.ok(c.req)) return null;
       var m = (c.msgs || []).filter(function (x) { return x.id === p[2]; })[0]; if (!m) return null;
       var who = m.f === 'sys' ? 'System' : NS.char(m.f).name;
-      return { key: key, table: 'convs', id: c.id, msg: m, dev: (c.devices || [])[0], app: c.app || 'messages', t: m.t, title: who + (c.group ? ' in ' + (c.name || 'group chat') : ''), sub: NS.convTitle(c, (c.devices || [])[0]), text: m.x || (m.img ? '[Photo]' : m.aud ? '[Audio message]' : ''), img: m.img };
+      return { key: key, table: 'convs', id: c.id, msg: m, dev: (c.devices || [])[0], app: c.app || 'messages', t: m.t, title: who + (c.group ? (NS.catalog?NS.copy(' in ',' dans ',' en '):' in ') + NS.tr(c.name || 'group chat') : ''), sub: NS.convTitle(c, (c.devices || [])[0]), text: (NS.catalog&&m.x?NS.field(m,'x'):m.x) || (m.img ? '[Photo]' : m.aud ? '[Audio message]' : ''), img: m.img };
     }
     if (t === 't') {
       var tm = null, th = null;
@@ -325,8 +325,10 @@
       if (!tm) return null;
       var lc = NS.liveConv(th), main = NS.mainDev();
       var who = tm.from === 'me' ? (lc ? NS.dev(main).owner : 'me') : tm.from;
-      if (lc) return { key: key, table: 'thread', id: tm.id, thread: th, conv: lc.id, dev: main, t: tm.t, title: who === 'sys' ? 'System' : NS.char(who).name, sub: NS.convTitle(lc, main), text: tm.x || (tm.img ? '[Photo]' : tm.doc ? '[Attachment]' : ''), img: tm.img, app: 'messages' };
-      return { key: key, table: 'thread', id: tm.id, thread: th, t: tm.t, title: NS.char(tm.from).name + ' · Evidence', sub: 'Investigation channel', text: tm.x, app: 'evidence' };
+      var whole = tm.chatFinal && tm.chatFull ? tm.chatFull : tm.x;
+      var translated = NS.catalog && tm.localeKey ? NS.catalog.read(tm.localeKey,whole) : whole;
+      if (lc) return { key: key, table: 'thread', id: tm.id, thread: th, conv: lc.id, dev: main, t: tm.t, title: who === 'sys' ? 'System' : NS.char(who).name, sub: NS.convTitle(lc, main), text: translated || (tm.img ? '[Photo]' : tm.doc ? '[Attachment]' : ''), img: tm.img, app: 'messages' };
+      return { key: key, table: 'thread', id: tm.id, thread: th, t: tm.t, title: NS.char(tm.from).name + ' · Evidence', sub: 'Investigation channel', text: translated, app: 'evidence' };
     }
     var id = p.slice(1).join(':'), r = NS.rec(t, id); if (!r) return null;
     var info = { key: key, table: t, id: id, dev: r.device, t: r.t || r.start, rec: r };
@@ -337,11 +339,18 @@
       case 'docs': info.app = 'files'; info.title = r.title; info.text = NS.excerpt(r.body,160); break;
       case 'web': info.app = 'safari'; info.title = r.title; info.sub = r.site; info.text = NS.excerpt(r.body,160); break;
       case 'cal': info.app = 'calendar'; info.title = r.title; info.text = r.notes || r.place || ''; break;
-      case 'audio': info.app = r.kind === 'voicemail' ? 'phone' : 'voicememos'; info.title = r.title; info.text = (r.lines || []).slice(0, 2).map(function (l) { return NS.tr(l.x); }).join(' '); break;
+      case 'audio': info.app = r.kind === 'voicemail' ? 'phone' : 'voicememos'; info.title = r.title; info.text = (r.lines || []).slice(0, 2).map(function (l) { return NS.catalog?NS.field(l,'x'):NS.tr(l.x); }).join(' '); break;
       case 'calls': info.app = 'phone'; info.title = (r.dir === 'missed' ? 'Missed call' : r.dir === 'out' ? 'Outgoing call' : 'Incoming call') + ' · ' + NS.contactName(r.device, r.who); info.text = NS.longDate(r.t) + ' ' + NS.hm(r.t) + (r.dur ? ' · ' + NS.durLong(r.dur) : ''); break;
-      case 'posts': info.app = (r.app || 'glimpse'); var pr = NS.rec('profiles', r.by); info.title = (pr ? '@' + pr.handle : 'Post'); info.text = r.x || ''; info.img = (r.imgs || [])[0]; info.dev = null; break;
+      case 'posts': info.app = (r.app || 'glimpse'); var pr = NS.rec('profiles', r.by); info.title = (pr ? '@' + pr.handle : 'Post'); info.text = (NS.catalog?NS.field(r,'x'):r.x) || ''; info.img = (r.imgs || [])[0]; info.dev = null; break;
       case 'contacts': info.app = 'phone'; info.title = r.name; info.text = [r.phone, r.email].filter(Boolean).join(' · '); break;
       default: info.title = r.title || id; info.text = '';
+    }
+    if(NS.catalog){
+      const key=t==='mails'?'subj':t==='contacts'?'name':t==='photos'?'cap':'title';
+      if(r[key])info.title=NS.field(r,key);
+      if(t==='photos')info.text=NS.field(r,r.cap?'cap':'alt');
+      if(['notes','mails','docs','web'].includes(t))info.text=NS.excerpt(NS.field(r,'body'),160);
+      if(t==='cal')info.text=NS.field(r,r.notes?'notes':'place');
     }
     return info;
   };

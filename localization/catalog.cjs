@@ -34,7 +34,12 @@ function compile(story,strict=false){
     seen.add(k);
     if(![r.source,r.fr,r.es].every(v=>typeof v==='string'&&v.trim()))errors.push('empty '+k);
     if(!obj||obj[field]!==r.source||('by' in r&&obj.by!==r.by)||('t' in r&&obj.t!==r.t)){
-      stale.push(k);continue;
+      stale.push(k);
+      // A newer English field keeps the previous text in the Writer review list.
+      // Deleted children or changed social identities cannot inherit an old edit.
+      if(typeof obj?.[field]==='string' && (!('by' in r)||obj.by===r.by) && (!('t' in r)||obj.t===r.t))
+        entries[k]=[r.source,r.fr,r.es];
+      continue;
     }
     const parent=parts.slice(0,-1).reduce(resolve,story[table][id]);
     const author=obj.fr?.[field]??parent?.fr?.[parts.at(-1)]?.[field]??story.meta.main.frenchEdits?.[r.source];

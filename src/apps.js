@@ -479,7 +479,7 @@
     var html = h.nav({ back: '', left: undefined, right: conv.group ? '' : h.icbtn(NS.ic.video, 'ro', ' data-block="call"', 'FaceTime') }) + hdr +
       '<div class="scroll notop"><div class="chat"' + (chips ? ' style="padding-bottom:150px"' : '') + '>' + (ms.length ? out.join('') : '<div class="sys">No messages in this backup.</div>') + '</div></div>' +
       (chips ? '<div class="inputbar" style="flex-direction:column;align-items:stretch"><div class="chips">' + (dlHead ? '<div class="chiphead">' + esc(dlHead) + '</div>' : '') + chips + '</div><div style="display:flex;gap:8px">' : '<div class="inputbar">') + '<button class="plus glass" data-a="ro" data-block="attach" aria-label="More">' + NS.ic.plus + '</button>' +
-      (draft ? '<button class="fld glass draft"' + h.lp('m:' + conv.id + ':' + draft.id) + ' data-a="ro" data-block="draft"><span>' + esc(draft.x) + '</span><span class="dlab">UNSENT DRAFT</span></button>' : '<button class="fld glass" data-a="ro" data-block="reply">' + (sms ? 'Text Message' : 'iMessage') + '</button>') + '</div>' + (chips ? '</div>' : '');
+      (draft ? '<button class="fld glass draft"' + h.lp('m:' + conv.id + ':' + draft.id) + ' data-a="ro" data-block="draft"><span>' + esc(NS.catalog?NS.field(draft,'x'):draft.x) + '</span><span class="dlab">UNSENT DRAFT</span></button>' : '<button class="fld glass" data-a="ro" data-block="reply">' + (sms ? 'Text Message' : 'iMessage') + '</button>') + '</div>' + (chips ? '</div>' : '');
     return view(html, { bottom: true, cls: 'chatv' });
   }
   function afterConv(v, r, c) {
@@ -518,12 +518,12 @@
       if (tab === 'recents') {
         var calls = items('calls', devId).sort(byTd);
         body = big('Recents') + '<div class="grp">' + (calls.length ? calls.map(function (k) {
-          var nm = NS.contactName(devId, k.who);
-          return '<button class="row" data-a="call" data-id="' + esc(k.id) + '"' + h.lp('calls:' + k.id) + '>' + h.av(k.who,38) + '<span class="rb"><span class="rt" style="' + (k.dir === 'missed' ? 'color:var(--red)' : '') + '">' + esc(nm) + (k.count > 1 ? ' (' + k.count + ')' : '') + '</span><span class="rs">' + (k.dir === 'out' ? '↗︎ ' : '') + esc(k.kind || (k.dir === 'missed' ? 'Missed' : 'mobile')) + '</span></span><span class="rv">' + esc(NS.rel(k.t, c.now)) + ' ' + NS.ic.info.replace('width="22"', 'width="20"').replace('height="22"', 'height="20"') + '</span></button>';
+          var nm = NS.tr(NS.contactName(devId, k.who));
+          return '<button class="row" data-a="call" data-id="' + esc(k.id) + '"' + h.lp('calls:' + k.id) + '>' + h.av(k.who,38) + '<span class="rb"><span class="rt" style="' + (k.dir === 'missed' ? 'color:var(--red)' : '') + '">' + esc(nm) + (k.count > 1 ? ' (' + k.count + ')' : '') + '</span><span class="rs">' + (k.dir === 'out' ? '↗︎ ' : '') + esc(k.kind ? NS.field(k,'kind') : NS.tr(k.dir === 'missed' ? 'Missed' : 'mobile')) + '</span></span><span class="rv">' + esc(NS.rel(k.t, c.now)) + ' ' + NS.ic.info.replace('width="22"', 'width="20"').replace('height="22"', 'height="20"') + '</span></button>';
         }).join('') : h.empty('No Recents')) + '</div>';
       } else if (tab === 'contacts') {
         var cs = items('contacts', devId).sort(function (a, b) { return (a.name || '').localeCompare(b.name || ''); });
-        body = big('Contacts') + '<div class="searchf">' + NS.ic.search + '<input placeholder="Search" data-cfilter="1"></div><div class="grp">' + (cs.length ? cs.map(function (k) { return '<button class="row" data-a="contact" data-id="' + esc(k.id) + '" data-q="' + esc(NS.norm(k.name)) + '"' + h.lp('contacts:' + k.id) + '>' + h.av(k.char || k.name, 36, '', k) + '<span class="rb"><span class="rt">' + esc(k.name) + '</span></span></button>'; }).join('') : h.empty('No Contacts')) + '</div>';
+        body = big('Contacts') + '<div class="searchf">' + NS.ic.search + '<input placeholder="Search" data-cfilter="1"></div><div class="grp">' + (cs.length ? cs.map(function (k) { return '<button class="row" data-a="contact" data-id="' + esc(k.id) + '" data-q="' + esc(searchIndex([k.name])) + '"' + h.lp('contacts:' + k.id) + '>' + h.av(k.char || k.name, 36, '', k) + '<span class="rb"><span class="rt">' + esc(k.name) + '</span></span></button>'; }).join('') : h.empty('No Contacts')) + '</div>';
       } else {
         var vms = items('audio', devId, function (a) { return a.kind === 'voicemail'; }).sort(byTd);
         body = big('Voicemail') + '<div class="grp">' + (vms.length ? vms.map(function (a) { return '<button class="row" data-a="vm" data-id="' + esc(a.id) + '"' + h.lp('audio:' + a.id) + '>' + h.av(a.who,38) + '<span class="rb"><span class="rt">' + esc(NS.contactName(devId, a.who) || a.title) + '</span><span class="rs">' + esc((a.lines && a.lines[0] ? a.lines[0].x : '')) + '</span></span><span class="rv">' + esc(NS.rel(a.t, c.now)) + NS.ic.chev + '</span></button>'; }).join('') : h.empty('No Voicemail')) + '</div>';
@@ -734,7 +734,7 @@
       noteHelp: function (el) { NS.S.lockHelp = NS.S.lockHelp || {}; NS.S.lockHelp[el.dataset.id] = (NS.S.lockHelp[el.dataset.id] || 0) + 1; NS.save(); ui.rerender(); },
       unlockNote: function (el) {
         var n = NS.rec('notes', el.dataset.id);
-        ui.dialog({ title: 'Enter Password', text: n.lock.hint ? 'Hint: ' + n.lock.hint : 'This note is locked.', input: { ph: 'Password', type: 'password' }, buttons: [{ label: 'Cancel' }, { label: 'OK', pri: true, fn: function (v) {
+        ui.dialog({ title: 'Enter Password', text: n.lock.hint ? NS.tr('Hint:') + ' ' + NS.field(n.lock,'hint') : 'This note is locked.', input: { ph: 'Password', type: 'password' }, buttons: [{ label: 'Cancel' }, { label: 'OK', pri: true, fn: function (v) {
           var ok = [].concat(n.lock.pw).some(function (p) { return NS.norm(p) === NS.norm(v); });
           if (ok) { NS.flag('solved:' + n.id); ui.sound('unlock'); ui.toast('Note unlocked', NS.ic.unlock); ui.rerender(); } else { ui.sound('err'); ui.toast('Incorrect password'); NS.flag('notefail:' + n.id); }
         } }] });
@@ -747,11 +747,11 @@
     if (!n) return view(h.nav({ back: '' }) + h.empty('Note unavailable'));
     if (!noteOpen(n)) {
       var helpN = (NS.S.lockHelp || {})[n.id] || 0, helps = n.lock.help || [];
-      return view(h.nav({ back: 'Notes' }) + '<div class="locked"><span class="lk">' + NS.ic.lock + '</span><b>This note is locked.</b>' + (n.lock.hint ? '<span><span>Password hint:</span> <span>' + esc(n.lock.hint) + '</span></span>' : esc('Enter the note password to view.')) +
+      return view(h.nav({ back: 'Notes' }) + '<div class="locked"><span class="lk">' + NS.ic.lock + '</span><b>This note is locked.</b>' + (n.lock.hint ? '<span><span>Password hint:</span> <span>' + esc(NS.field(n.lock,'hint')) + '</span></span>' : esc('Enter the note password to view.')) +
         '<button data-a="unlockNote" data-id="' + esc(n.id) + '">View Note</button>' +
-        (helps.length ? '<div class="lkhelp">' + helps.slice(0, helpN).map(function (x) { return '<p>💡 ' + esc(x) + '</p>'; }).join('') + (helpN < helps.length ? '<button class="lkforgot" data-a="noteHelp" data-id="' + esc(n.id) + '">Forgot password?</button>' : '') + '</div>' : '') + '</div>');
+        (helps.length ? '<div class="lkhelp">' + helps.slice(0, helpN).map(function (x,i) { return '<p>💡 ' + esc(NS.catalog?NS.field(helps,i):x) + '</p>'; }).join('') + (helpN < helps.length ? '<button class="lkforgot" data-a="noteHelp" data-id="' + esc(n.id) + '">Forgot password?</button>' : '') + '</div>' : '') + '</div>');
     }
-    return view(h.nav({ back: 'Notes', title: '', right: h.icbtn(NS.isSaved('notes:' + n.id) ? NS.ic.bookmarkFill : NS.ic.bookmark, 'saveNote', ' data-id="' + esc(n.id) + '"', 'Save to Evidence') }) + '<div class="scroll notop"><div class="note-view"' + h.lp('notes:' + n.id) + '><div class="nd">' + esc(NS.fullDate(n.t) + ' at ' + NS.hm(n.t)) + (n.created ? ' · created ' + esc(NS.fullDate(n.created)) : '') + (n.deleted ? ' · <span style="color:var(--orange)">recovered</span>' : '') + '</div><h1>' + esc(NS.catalog?NS.field(n,'title'):n.title) + '</h1>' + NS.md(NS.catalog?NS.field(n,'body'):n.body) + '</div></div>');
+    return view(h.nav({ back: 'Notes', title: '', right: h.icbtn(NS.isSaved('notes:' + n.id) ? NS.ic.bookmarkFill : NS.ic.bookmark, 'saveNote', ' data-id="' + esc(n.id) + '"', 'Save to Evidence') }) + '<div class="scroll notop"><div class="note-view"' + h.lp('notes:' + n.id) + '><div class="nd">' + esc(NS.fullDate(n.t) + NS.copy(' at ',' à ',' a las ') + NS.hm(n.t)) + (n.created ? ' · ' + NS.copy('created ','créée le ','creada el ') + esc(NS.fullDate(n.created)) : '') + (n.deleted ? ' · <span style="color:var(--orange)">recovered</span>' : '') + '</div><h1>' + esc(NS.catalog?NS.field(n,'title'):n.title) + '</h1>' + NS.md(NS.catalog?NS.field(n,'body'):n.body) + '</div></div>');
   }
   ui.actions.saveNote = function (el) { var k = 'notes:' + el.dataset.id; if (NS.isSaved(k)) NS.unsaveItem(k); else { NS.saveItem(k); ui.sound('save'); ui.toast('Saved to Evidence', NS.ic.bookmarkFill); } ui.rerender(); };
 
@@ -818,7 +818,7 @@
   NS.attHtml = attHtml;
   function mailView(r, c) {
     var m = NS.rec('mails', r.id); if (!m || (!NS.preview.all && (!devHas(c.devId, m) || !NS.visible(m, c.devId)))) return view(h.nav({ back: '' }) + h.empty('Message unavailable'));
-    var html = h.nav({ back: '', right: h.icbtn(NS.isSaved('mails:' + m.id) ? NS.ic.bookmarkFill : NS.ic.bookmark, 'saveMail', ' data-id="' + esc(m.id) + '"', 'Save to Evidence') }) + '<div class="scroll notop"><div class="mail-h"' + h.lp('mails:' + m.id) + '><div class="fr">' + h.av(m.fromChar || m.fromName || m.from, 40) + '<div><b>' + esc(m.fromName || m.from) + '</b><div class="mt">' + esc(NS.tr('To:')) + ' ' + esc(NS.tr(m.toName || m.to || '')) + (m.cc ? ' · Cc: ' + esc(m.cc) : '') + '</div></div></div><h2>' + esc(m.subj) + '</h2><div class="mt">' + esc(NS.fullDate(m.t) + ' at ' + NS.hm(m.t)) + (m.box === 'recovered' ? ' · recovered' : '') + '</div></div><div class="mail-b"' + h.lp('mails:' + m.id) + '>' + NS.md(NS.catalog?NS.field(m,'body'):m.body) + attHtml(m.att) + '</div></div>';
+    var html = h.nav({ back: '', right: h.icbtn(NS.isSaved('mails:' + m.id) ? NS.ic.bookmarkFill : NS.ic.bookmark, 'saveMail', ' data-id="' + esc(m.id) + '"', 'Save to Evidence') }) + '<div class="scroll notop"><div class="mail-h"' + h.lp('mails:' + m.id) + '><div class="fr">' + h.av(m.fromChar || m.fromName || m.from, 40) + '<div><b>' + esc(m.fromName || m.from) + '</b><div class="mt">' + esc(NS.tr('To:')) + ' ' + esc(NS.tr(m.toName || m.to || '')) + (m.cc ? ' · Cc: ' + esc(m.cc) : '') + '</div></div></div><h2>' + esc(m.subj) + '</h2><div class="mt">' + esc(NS.fullDate(m.t) + NS.copy(' at ',' à ',' a las ') + NS.hm(m.t)) + (m.box === 'recovered' ? ' · '+NS.tr('recovered') : '') + '</div></div><div class="mail-b"' + h.lp('mails:' + m.id) + '>' + NS.md(NS.catalog?NS.field(m,'body'):m.body) + attHtml(m.att) + '</div></div>';
     return view(html);
   }
 
