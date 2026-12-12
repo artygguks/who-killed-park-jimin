@@ -9,7 +9,7 @@ const ctx = {console,document,Date,Intl,JSON,Math,setTimeout:()=>0,clearTimeout:
   MutationObserver:class {observe() {}},atob:s=>Buffer.from(s,'base64').toString('binary')};
 ctx.window = ctx;
 vm.createContext(ctx);
-for (const file of ['util','core','locale-data','edition-fr','editorial-fr-convs','editorial-fr-social','editorial-fr-documents','editorial-fr','reader']) {
+for (const file of ['util','core','locale-data','edition-fr','editorial-fr-convs','editorial-fr-social','editorial-fr-documents','editorial-fr-web','editorial-fr','reader']) {
   vm.runInContext(fs.readFileSync(path.join(root,'src',file+'.js'),'utf8'),ctx,{filename:file+'.js'});
 }
 const NS = ctx.NS, story = JSON.parse(fs.readFileSync(path.join(root,'test/story.plain.json')));
@@ -227,5 +227,33 @@ NS.setLanguage('fr');
  assert.ok(fs.readFileSync(path.join(root,'index.html'),'utf8').includes('window.NS_EDITORIAL_FR_DOCUMENTS ='));
  NS.setLanguage('en');
  for(const source of Object.keys(docs))assert.equal(NS.tr(source),source);
+ NS.setLanguage('fr');
+}
+
+// Safari and Reddit use reviewed French copy without changing source records.
+{
+ const web=ctx.NS_EDITORIAL_FR_WEB;
+ assert.ok(Object.keys(web).length>=250);
+ const sourceTexts=new Set();
+ for(const r of Object.values(story.web)){
+  for(const k of ['title','body','site','section','by','kicker','summary','rating','warning','category'])if(typeof r[k]==='string')sourceTexts.add(r[k].trim());
+  for(const tag of r.tags||[])sourceTexts.add(tag.trim());
+  for(const ch of r.chapters||[])for(const field of ch)sourceTexts.add(field.trim());
+  for(const g of r.gallery||[])if(g.cap)sourceTexts.add(g.cap.trim());
+ }
+ for(const r of Object.values(story.rposts)){
+  sourceTexts.add(r.title.trim());sourceTexts.add(r.body.trim());
+  for(const c of r.comments||[])sourceTexts.add(c.body.trim());
+ }
+ NS.setLanguage('fr');
+ for(const [source,fr] of Object.entries(web)){
+  if(!sourceTexts.has(source))continue;
+  if([ctx.NS_EDITORIAL_FR_CONVS,ctx.NS_EDITORIAL_FR_SOCIAL,ctx.NS_EDITORIAL_FR_DOCUMENTS].some(d=>Object.hasOwn(d,source)))continue;
+  assert.equal(NS.tr(source),story.meta.main.frenchEdits?.[source]??fr,source);
+ }
+ assert.ok(fs.readFileSync(path.join(root,'index.html'),'utf8').includes('window.NS_EDITORIAL_FR_WEB ='));
+ for(const r of Object.values(story.web).filter(r=>r.archive==='work'))assert.ok(!Object.hasOwn(web,r.body));
+ NS.setLanguage('en');
+ for(const source of Object.keys(web))assert.equal(NS.tr(source),source);
  NS.setLanguage('fr');
 }
