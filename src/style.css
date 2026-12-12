@@ -331,6 +331,11 @@ input[type=range].sl::-webkit-slider-thumb{-webkit-appearance:none;width:26px;he
 .dlg .db .bts button{flex:1;height:46px;border-radius:23px;background:var(--fill2);font-size:17px;font-weight:500}
 .dlg .db .bts button.pri{background:var(--blue);color:#fff;font-weight:600}
 .dlg .db .bts button.destructive{background:var(--red);color:#fff}
+/* Three or more actions stack, as on iOS. */
+.dlg .db .bts.stack{flex-direction:column;gap:8px}
+.dlg .db .bts.stack button{flex:none;width:100%}
+.dlg.ios-alert .db .bts.stack{gap:0}
+.dlg.ios-alert .db .bts.stack button+button{border-left:0;border-top:1px solid var(--sep)}
 /* Native-style iOS confirmation alert: compact sheet and separated text actions. */
 .dlg.ios-alert{background:rgba(0,0,0,.36)}
 .dlg.ios-alert .db{box-sizing:border-box;width:270px;max-width:calc(100% - 40px);padding:19px 0 0;border-radius:26px;overflow:hidden;background:var(--bg3);background:color-mix(in srgb,var(--bg3) 87%,transparent);backdrop-filter:blur(32px) saturate(155%);-webkit-backdrop-filter:blur(32px) saturate(155%);box-shadow:0 12px 42px rgba(0,0,0,.18);transform:scale(.94);}

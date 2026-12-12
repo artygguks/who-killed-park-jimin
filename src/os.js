@@ -685,7 +685,7 @@
     var l = els.layer;
     NS.player?.stopWithin(l);
     l.innerHTML = '<div class="dlg' + (o.systemAlert ? ' ios-alert' : '') + '" role="' + (o.systemAlert ? 'alertdialog' : 'dialog') + '" aria-modal="true" aria-labelledby="dlgTitle"><div class="db glass"><h4 id="dlgTitle">' + esc(o.title || '') + '</h4>' + (o.text ? '<p>' + esc(o.text) + '</p>' : '') + (o.input ? '<input id="dlgIn" type="' + (o.input.type || 'text') + '" placeholder="' + esc(o.input.ph || '') + '" autocomplete="off">' : '') +
-      '<div class="bts">' + (o.buttons || [{ label: 'OK', pri: true }]).map(function (b, i) { return '<button class="' + (b.pri ? 'pri' : '') + (b.destructive ? ' destructive' : '') + '" data-i="' + i + '">' + esc(b.label) + '</button>'; }).join('') + '</div></div></div>';
+      '<div class="bts' + ((o.buttons || []).length > 2 ? ' stack' : '') + '">' + (o.buttons || [{ label: 'OK', pri: true }]).map(function (b, i) { return '<button class="' + (b.pri ? 'pri' : '') + (b.destructive ? ' destructive' : '') + '" data-i="' + i + '">' + esc(b.label) + '</button>'; }).join('') + '</div></div></div>';
     var d = l.querySelector('.dlg');
     requestAnimationFrame(function () { d.classList.add('on'); var inp = $('#dlgIn', l); if (inp) inp.focus(); });
     $$('.bts button', d).forEach(function (btn) {

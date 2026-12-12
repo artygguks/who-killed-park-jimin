@@ -7746,3 +7746,10 @@ Object.assign(window.NS_LOCALES.fr, {
   "The counselling corridor opens on Ms Ahn's code. It closes again at 21:34.": "Le couloir de la psychologue s’ouvre avec le code de Mme Ahn. Il se referme à 21 h 34.",
   "Jimin asks his father to call about “last February”. The mayor: “Deal with it quietly.”": "Jimin demande à son père de l’appeler à propos de « février dernier ». Le maire : « Règle ça discrètement. »"
 });
+
+/* Stuck guide and help offer (Claude, 12 Dec). */
+Object.assign(window.NS_LOCALES.fr, {
+  "Help": "Aide",
+  "Offer help when I’m stuck": "Proposer de l’aide quand je bloque",
+  "If the case doesn’t move for about ten minutes, the game offers a clue. You can always ask with Stuck? in Evidence.": "Si l’enquête n’avance pas pendant une dizaine de minutes, le jeu propose un indice. Tu peux toujours en demander un avec Bloqué ? dans Preuves."
+});
