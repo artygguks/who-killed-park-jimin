@@ -9,7 +9,7 @@ const ctx = {console,document,Date,Intl,JSON,Math,setTimeout:()=>0,clearTimeout:
   MutationObserver:class {observe() {}},atob:s=>Buffer.from(s,'base64').toString('binary')};
 ctx.window = ctx;
 vm.createContext(ctx);
-for (const file of ['util','core','locale-data','edition-fr','reader']) {
+for (const file of ['util','core','locale-data','edition-fr','editorial-fr-convs','editorial-fr-social','editorial-fr-documents','editorial-fr-web','editorial-fr','reader']) {
   vm.runInContext(fs.readFileSync(path.join(root,'src',file+'.js'),'utf8'),ctx,{filename:file+'.js'});
 }
 const NS = ctx.NS, story = JSON.parse(fs.readFileSync(path.join(root,'test/story.plain.json')));
@@ -150,4 +150,110 @@ console.log('Reader checks passed in English and French, including both endings 
   assert.ok(apps.includes("<span aria-hidden=\"true\">📌</span> "));
   assert.ok(apps.includes("NS.tr(n.body || '')"));
   assert.ok(NS.guideCopy.some(pair=>pair[1].includes('Copies des téléphones')));
+}
+
+
+// A fresh or restarted investigation must ask for a language even if the
+// browser or an earlier save already remembers one. Returning readers resume.
+{
+  const previous=NS.S, oldGet=NS.lsGet, oldSet=NS.lsSet;
+  const os={panels:[],appendChild(el){this.panels.push(el);}};
+  document.querySelector=selector=>{assert.equal(selector,'#os');return os;};
+  document.createElement=tag=>{
+    assert.equal(tag,'section');
+    return {setAttribute(){},querySelector(){return {focus(){}};},remove(){os.panels=os.panels.filter(x=>x!==this);}};
+  };
+  let remembered='fr', calls=0;
+  NS.lsGet=key=>key==='nsfp_language'?remembered:null;
+  NS.lsSet=(key,value)=>{if(key==='nsfp_language')remembered=value;return true;};
+  function begin(introDone,language) {
+    NS.S=NS.freshState();NS.S.introDone=introDone;
+    if(language)NS.S.settings.language=language;
+    calls=0;NS.readerStart(()=>calls++);
+  }
+  function choose(code) {
+    const panel=os.panels[0];assert.ok(panel,'Language picker is visible');
+    assert.match(panel.innerHTML,/Choose your language/);
+    assert.match(panel.innerHTML,/Choisissez votre langue/);
+    assert.match(panel.innerHTML,/data-lang="en"/);assert.match(panel.innerHTML,/data-lang="fr"/);
+    panel.onclick({target:{closest:()=>({dataset:{lang:code}})}});
+    assert.equal(os.panels.length,0);assert.equal(calls,1);
+    assert.equal(NS.S.settings.language,code);assert.equal(NS.language(),code);
+  }
+  begin(false,undefined);assert.equal(calls,0);choose('en');
+  begin(false,'en');assert.equal(calls,0);choose('fr');
+  begin(true,'fr');assert.equal(calls,1);assert.equal(os.panels.length,0);assert.equal(NS.language(),'fr');
+  remembered=null;begin(true,undefined);assert.equal(calls,0);choose('en');
+  NS.S=previous;NS.lsGet=oldGet;NS.lsSet=oldSet;
+  console.log('Language onboarding: first launch, remembered preference, restart and existing saves passed.');
+}
+
+// The conservative editorial pass must load in the shared runtime without overriding author edits.
+NS.setLanguage('fr');
+{
+ const conv=ctx.NS_EDITORIAL_FR_CONVS,social=ctx.NS_EDITORIAL_FR_SOCIAL;
+ assert.ok(Object.keys(conv).length>=400);
+ assert.ok(Object.keys(social).length>=200);
+ const sourceTexts=new Set();
+ for(const c of Object.values(story.convs))for(const m of c.msgs||[])if(m.x)sourceTexts.add(m.x.trim());
+ for(const p of Object.values(story.posts)){for(const k of ['x','place','hl'])if(p[k])sourceTexts.add(p[k].trim());for(const c of p.cmts||[])if(c.x)sourceTexts.add(c.x.trim());}
+ for(const p of Object.values(story.profiles))for(const k of ['bio','loc'])if(p[k])sourceTexts.add(p[k].trim());
+ for(const [source,fr] of Object.entries({...conv,...social})){
+   // Writer edits may replace a source sentence later; unused editorial entries are inert.
+   if(!sourceTexts.has(source))continue;
+   if(Object.hasOwn(conv,source)&&Object.hasOwn(social,source)&&conv[source]!==social[source])continue;
+   assert.equal(NS.tr(source),story.meta.main.frenchEdits?.[source]??fr,source);
+ }
+ const html=fs.readFileSync(path.join(root,'index.html'),'utf8');
+ assert.ok(html.includes('window.NS_EDITORIAL_FR_CONVS ='));
+ assert.ok(html.includes('window.NS_EDITORIAL_FR_SOCIAL ='));
+ NS.setLanguage('en');
+ for(const source of Object.keys(conv))assert.equal(NS.tr(source),source);
+ NS.setLanguage('fr');
+}
+
+// Notes, calendar, mail and police documents use the same presentation dictionary.
+{
+ const docs=ctx.NS_EDITORIAL_FR_DOCUMENTS;
+ assert.ok(Object.keys(docs).length>=200);
+ const sourceTexts=new Set();
+ for(const table of ['notes','cal','mails','docs'])for(const record of Object.values(story[table]))for(const field of ['title','body','folder','place','notes','subj','fromName','toName','org','kind'])if(typeof record[field]==='string')sourceTexts.add(record[field].trim());
+ NS.setLanguage('fr');
+ for(const [source,fr] of Object.entries(docs)){
+   if(!sourceTexts.has(source))continue;
+   if(Object.hasOwn(ctx.NS_EDITORIAL_FR_CONVS,source)||Object.hasOwn(ctx.NS_EDITORIAL_FR_SOCIAL,source))continue;
+   assert.equal(NS.tr(source),story.meta.main.frenchEdits?.[source]??fr,source);
+ }
+ assert.ok(fs.readFileSync(path.join(root,'index.html'),'utf8').includes('window.NS_EDITORIAL_FR_DOCUMENTS ='));
+ NS.setLanguage('en');
+ for(const source of Object.keys(docs))assert.equal(NS.tr(source),source);
+ NS.setLanguage('fr');
+}
+
+// Safari and Reddit use reviewed French copy without changing source records.
+{
+ const web=ctx.NS_EDITORIAL_FR_WEB;
+ assert.ok(Object.keys(web).length>=250);
+ const sourceTexts=new Set();
+ for(const r of Object.values(story.web)){
+  for(const k of ['title','body','site','section','by','kicker','summary','rating','warning','category'])if(typeof r[k]==='string')sourceTexts.add(r[k].trim());
+  for(const tag of r.tags||[])sourceTexts.add(tag.trim());
+  for(const ch of r.chapters||[])for(const field of ch)sourceTexts.add(field.trim());
+  for(const g of r.gallery||[])if(g.cap)sourceTexts.add(g.cap.trim());
+ }
+ for(const r of Object.values(story.rposts)){
+  sourceTexts.add(r.title.trim());sourceTexts.add(r.body.trim());
+  for(const c of r.comments||[])sourceTexts.add(c.body.trim());
+ }
+ NS.setLanguage('fr');
+ for(const [source,fr] of Object.entries(web)){
+  if(!sourceTexts.has(source))continue;
+  if([ctx.NS_EDITORIAL_FR_CONVS,ctx.NS_EDITORIAL_FR_SOCIAL,ctx.NS_EDITORIAL_FR_DOCUMENTS].some(d=>Object.hasOwn(d,source)))continue;
+  assert.equal(NS.tr(source),story.meta.main.frenchEdits?.[source]??fr,source);
+ }
+ assert.ok(fs.readFileSync(path.join(root,'index.html'),'utf8').includes('window.NS_EDITORIAL_FR_WEB ='));
+ for(const r of Object.values(story.web).filter(r=>r.archive==='work'))assert.ok(!Object.hasOwn(web,r.body));
+ NS.setLanguage('en');
+ for(const source of Object.keys(web))assert.equal(NS.tr(source),source);
+ NS.setLanguage('fr');
 }
