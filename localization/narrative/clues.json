@@ -715,6 +715,27 @@
         "fr": "Retrouve leur échange sur ce qu’il devait apporter à la soirée, puis les messages du 7 février sur le réapprovisionnement.",
         "es": "Busca la conversación sobre lo que iba a llevar a la fiesta y los mensajes del 7 de febrero sobre reponer las existencias."
       }
+    },
+    "h_first_recordings": {
+      "steps/0": {
+        "source": "Open Voice Memos on Seokjin’s work phone. Review both Jungkook’s and Yoongi’s interviews before choosing a lead.",
+        "fr": "Ouvre Dictaphone sur le téléphone pro de Seokjin. Écoute les auditions de Jungkook et Yoongi avant de choisir une piste.",
+        "es": "Abre Notas de Voz en el móvil del trabajo de Seokjin. Revisa las entrevistas de Jungkook y Yoongi antes de elegir una pista."
+      }
+    },
+    "h_choose_lead": {
+      "steps/0": {
+        "source": "Return to Messages and answer Namjoon. Your choice determines which lead opens first.",
+        "fr": "Retourne dans Messages et réponds à Namjoon. Ton choix détermine la première piste à suivre.",
+        "es": "Vuelve a Mensajes y responde a Namjoon. Tu elección determina qué pista se abre primero."
+      }
+    },
+    "h_followup_recordings": {
+      "steps/0": {
+        "source": "Review Taehyung’s interview on the work phone before submitting his alibi. Hoseok’s interview is also available now.",
+        "fr": "Écoute l’audition de Taehyung sur le téléphone pro avant de transmettre les éléments sur son alibi. Celle de Hoseok est aussi disponible.",
+        "es": "Revisa la entrevista de Taehyung en el móvil del trabajo antes de presentar su coartada. La de Hoseok también está disponible."
+      }
     }
   },
   "poi": {
