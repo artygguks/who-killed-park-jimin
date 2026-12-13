@@ -6,11 +6,12 @@ vm.createContext(ctx);
 for(const f of ['util.js','core.js']) vm.runInContext(fs.readFileSync(path.join(__dirname,'../src',f),'utf8'),ctx,{filename:f});
 const NS=ctx.NS; NS.BASE=JSON.parse(fs.readFileSync(path.join(__dirname,'story.plain.json'),'utf8')); NS.mergeStory(); NS.S=NS.freshState();
 const required=['in:jimin','req:r_last','dev:hoseok','dev:taehyung','req:r_photo','req:r_alibi','req:r_sehyun','dev:sehyun','req:r_inst','req:r_social','req:r_contra','dev:seokjin','req:r_family','req:r_duty_copy','fullext','req:r_night','deduced','confronted','dev:namjoon','epilogueDone'];
-for(const ending of ['canon','alt']){
-  const result=NS.solve({path:ending});
+for(const firstLead of ['photo','yoongi'])for(const ending of ['canon','alt']){
+  const result=NS.solve({path:ending,firstLead});
   for(const flag of [...required,'ending:'+ending]) assert.ok(result.flags[flag],ending+' missed '+flag);
   assert.ok(!result.flags['ending:'+(ending==='canon'?'alt':'canon')]);
-  console.log(ending+' reached the epilogue in '+result.steps+' steps.');
+  assert(firstLead==='photo'?result.log.indexOf('Request r_photo')<result.log.indexOf('Request r_yoongi'):result.log.indexOf('Request r_yoongi')<result.log.indexOf('Request r_photo'));
+  console.log(firstLead+'/'+ending+' reached the epilogue in '+result.steps+' steps.');
 }
 const early=NS.solve({path:'canon',stopAt:'dev:seokjin'});
 assert.ok(!early.seen['convs/c_s_hyung'],'The encrypted family thread surfaced early');
