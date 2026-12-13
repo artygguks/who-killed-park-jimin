@@ -122,9 +122,10 @@
           esc(NS.char(l.who).name||l.who||'')+'</b>'+esc(spokenLine(l.x))+'</p></div>';
       }).join('')+'</div>';
   }
+  P.available = function(a) { return !!a && (NS.preview.all || (NS.has('heard:'+a.id) || NS.visible(a,a.device))); };
   P.html = function(aid,opts) {
     var a=NS.rec('audio',aid);
-    if(!a)return h.empty('Recording unavailable');
+    if(!P.available(a))return h.empty('Recording unavailable');
     return '<div class="player" data-aid="'+esc(aid)+'"'+h.lp('audio:'+aid)+'>'+
       (opts?.noTitle?'':'<h3>'+esc(a.title)+'</h3><div class="pm">'+esc([(NS.field?NS.field(a,'place'):a.place),a.t?NS.fullDate(a.t)+' · '+NS.hm(a.t):''].filter(Boolean).join(' · '))+'</div>')+
       '<div class="memo-body">'+trackBody(a)+'</div></div>';
@@ -308,7 +309,7 @@
     document.querySelectorAll('audio[controls]').forEach(other=>{if(other!==e.target&&!other.paused)other.pause();});
   },true);
   window.addEventListener('pagehide',P.stop);
-  ui.openAudioSheet = function (aid) { var sh = ui.sheet({ title: (NS.rec('audio', aid) || {}).title || 'Audio', html: P.html(aid, { noTitle: false }) }); P.bind(sh.querySelector('.player')); NS.viewed('audio', aid); };
+  ui.openAudioSheet = function (aid) { if(!P.available(NS.rec('audio',aid))) { ui.toast('Recording unavailable'); return; } var sh = ui.sheet({ title: (NS.rec('audio', aid) || {}).title || 'Audio', html: P.html(aid, { noTitle: false }) }); P.bind(sh.querySelector('.player')); NS.viewed('audio', aid); };
   ui.actions.openAudio = function (el) { ui.openAudioSheet(el.dataset.id); };
   ui.actions.openPhotoSheet = function (el) { NS.ui.openPhoto(el.dataset.id); };
 
@@ -938,13 +939,13 @@
   A.voicememos = {
     render: function (r, c) {
       var devId = c.devId;
-      if (r.v === 'memo') { var a = NS.rec('audio', r.id); return view(h.nav({ back: 'All Recordings', title: a ? a.title : '' }) + '<div class="scroll">' + big(a ? a.title : 'Recording', a ? NS.fullDate(a.t) + ' · ' + NS.hm(a.t) + (a.place ? ' · ' + (NS.field?NS.field(a,'place'):a.place) : '') : '') + P.html(r.id, { noTitle: true }) + (a && a.desc ? '<div class="gf" style="margin-top:-6px">' + esc(a.desc) + '</div>' : '') + '</div>', { grouped: true }); }
+      if (r.v === 'memo') { var a = NS.rec('audio', r.id); if(!P.available(a))return view(h.nav({back:'All Recordings'})+h.empty('Recording unavailable')); return view(h.nav({ back: 'All Recordings', title: a ? a.title : '' }) + '<div class="scroll">' + big(a ? a.title : 'Recording', a ? NS.fullDate(a.t) + ' · ' + NS.hm(a.t) + (a.place ? ' · ' + (NS.field?NS.field(a,'place'):a.place) : '') : '') + P.html(r.id, { noTitle: true }) + (a && a.desc ? '<div class="gf" style="margin-top:-6px">' + esc(a.desc) + '</div>' : '') + '</div>', { grouped: true }); }
       var list = items('audio', devId, function (a) { return !a.id.startsWith('a_clip_') && a.kind !== 'voicemail' && a.kind !== 'call' && !(a.deleted && !(a.delReq && NS.ok(a.delReq))); }).sort(byTd);
       var normal = list.filter(function (a) { return !a.deleted; }), del = list.filter(function (a) { return a.deleted; });
       function rowsOf(l) { return l.map(function (a) { return '<button class="row" data-a="memo" data-id="' + esc(a.id) + '"' + h.lp('audio:' + a.id) + '><span class="vm-symbol" aria-hidden="true">' + NS.ic.wave + '</span><span class="rb"><span class="rt" style="font-weight:600">' + esc(a.title) + '</span><span class="rs">' + esc(NS.shortDate(a.t)) + ' · ' + esc((NS.field?NS.field(a,'place'):a.place) || '') + '</span></span><span class="rv">' + NS.dur(P.dur(a)) + NS.ic.chev + '</span></button>'; }).join(''); }
       return view(h.nav({ title: 'All Recordings' }) + '<div class="scroll vm">' + big('All Recordings') + '<div class="grp">' + (normal.length ? rowsOf(normal) : h.empty('No Recordings')) + '</div>' + (del.length ? '<div class="gh">Recently Deleted · recovered</div><div class="grp">' + rowsOf(del) + '</div>' : '') + '</div>', { grouped: true });
     },
-    after: function (v, r) { if (r.v === 'memo') { P.bind(v.querySelector('.player')); NS.viewed('audio', r.id); } },
+    after: function (v, r) { if (r.v === 'memo' && P.available(NS.rec('audio',r.id))) { P.bind(v.querySelector('.player')); NS.viewed('audio', r.id); } },
     act: { memo: function (el) { ui.push({ v: 'memo', id: el.dataset.id }); } }
   };
 
