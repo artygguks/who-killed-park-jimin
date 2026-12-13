@@ -28,7 +28,7 @@
   }
 
   /* =================== follow-up interviews =================== */
-  function available(iv) { return !!iv && ((NS.canEdit && NS.preview && NS.preview.all) || NS.okReal(iv.req)); }
+  function available(iv) { return !!iv && ((NS.canEdit && NS.preview && NS.preview.all) || NS.has('iv:'+iv.id) || NS.okReal(iv.req)); }
   function ivList() { return NS.list('interviews', available).sort(function (a, b) { return (a.order || 0) - (b.order || 0); }); }
   function ivState(id) {
     st();
