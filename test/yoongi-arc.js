@@ -40,6 +40,8 @@ assert.equal(lines.length,2);
 NS.S=NS.freshState(); NS.S.flags['heard:a_int_yoongi']=1;
 assert.deepEqual(lines.map(l=>NS.ok(l.req)),[true,false]);
 NS.S.flags['ev:e_y_alibi']=1;
+assert.deepEqual(lines.map(l=>NS.ok(l.req)),[true,false]);
+NS.S.flags['view:d_yoongi_alibi']=1;
 assert.deepEqual(lines.map(l=>NS.ok(l.req)),[false,true]);
 // 5. French for every new line the player can read.
 const strings=[r.title,r.ask,r.brief,...r.groups.map(g=>g.label),...r.success.map(s=>s.x),...ST.events.e_y_alibi.do.map(s=>s.x),

@@ -238,7 +238,10 @@
       "d:d_file2025"
     ],
     "body": "Attached the 2025 file. Can you look through it when you get a chance?\n\nNo student interviews, no social media records, no examination of the phone. Case closed in three days.\n\nAm I missing something?\nN.",
-    "id": "ml_sjw_nj"
+    "id": "ml_sjw_nj",
+    "req": [
+      "phase:5"
+    ]
   },
   "ml_sjw_press": {
     "device": "seokjin_work",
@@ -301,7 +304,10 @@
     "fromChar": "namjoon",
     "subj": "Final report — 2026-HS-0211",
     "t": "2026-03-13T22:58",
-    "req": "ev:e_confront",
+    "req": [
+      "ev:e_confront",
+      "final_reports_delivered"
+    ],
     "att": [
       "d:d_nj_official",
       "d:d_nj_conf"

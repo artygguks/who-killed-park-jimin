@@ -1164,7 +1164,11 @@
     "cap": "cam 04 · 22:52",
     "alt": "CCTV still, 22:52: a single figure entering the Main Building.",
     "id": "p_cctv1",
-    "src": "media/plate-east-2252-6b58ba44.webp"
+    "src": "media/plate-east-2252-6b58ba44.webp",
+    "req": [
+      "phase:6",
+      "footage_delivered"
+    ]
   },
   "p_cctv2": {
     "device": "evidence",
@@ -1184,7 +1188,10 @@
     "alt": "CCTV still, 22:57: three figures entering, boxed and labelled with probable initials.",
     "id": "p_cctv2",
     "src": "media/plate-east-analysis-b4047aa0.webp",
-    "req": "phase:6"
+    "req": [
+      "phase:6",
+      "footage_delivered"
+    ]
   },
   "p_cctv3": {
     "device": "evidence",
@@ -1198,7 +1205,11 @@
     "cap": "cam 04 · 23:15",
     "alt": "CCTV still, 23:15: three figures leaving.",
     "id": "p_cctv3",
-    "src": "media/plate-east-2315-0219884e.webp"
+    "src": "media/plate-east-2315-0219884e.webp",
+    "req": [
+      "phase:6",
+      "footage_delivered"
+    ]
   },
   "p_news_courtyard": {
     "device": "world",
@@ -3081,7 +3092,10 @@
       "hand": "arr. 19:10 — dep. 00:38 (valet)"
     },
     "cap": "",
-    "alt": "Seating plan for table three at the Min Corporation dinner, 10 February 2026. Min Yoongi is seated next to his father. A handwritten note: “arr. 19:10 — dep. 00:38 (valet)”."
+    "alt": "Seating plan for table three at the Min Corporation dinner, 10 February 2026. Min Yoongi is seated next to his father. A handwritten note: “arr. 19:10 — dep. 00:38 (valet)”.",
+    "req": [
+      "yoongi_alibi_delivered"
+    ]
   },
   "p_y_frame": {
     "id": "p_y_frame",

@@ -267,7 +267,7 @@
     "kind": "fact",
     "id": "tl_y_dinner",
     "req": [
-      "ev:e_y_alibi"
+      "view:d_yoongi_alibi"
     ],
     "x": "Dinner records place Yoongi at table three in Gangnam. His car is brought round at 00:38."
   },
@@ -285,7 +285,7 @@
     "t": "2026-02-10T21:11",
     "kind": "fact",
     "req": [
-      "req:r_jae_night"
+      "view:lx_d_doors"
     ],
     "x": "The counselling corridor opens on Ms Ahn's code. It closes again at 21:34."
   },

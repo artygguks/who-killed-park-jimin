@@ -123,3 +123,34 @@ for(const firstLead of ["photo","yoongi"])for(const path of ["canon","alt"]){
 }
 for(const iv of N.list("interviews"))assert(iv.intro[0].w==="me",iv.id);
 console.log("PASS: staged recordings and summaries, both lead orders, delivered documents, four complete paths.");
+
+// Full-story continuity: neither a scheduled event nor a phase may disclose a
+// document or its derived timeline fact before the corresponding handoff.
+N.S=N.freshState();N.S.clock={t:"2026-03-14T00:00",at:Date.now()};
+const vis=(table,id)=>N.visible(N.rec(table,id));
+const okreq=(table,id)=>N.okReal(N.rec(table,id).req);
+const set=(...flags)=>flags.forEach(f=>N.S.flags[f]=1);
+assert(!vis("photos","p_cctv1")&&!vis("photos","p_cctv3"));
+set("phase:6","ev:e_y_alibi");
+assert(!vis("photos","p_cctv2")&&!vis("photos","p_y_seating"));
+assert(!okreq("timeline","tl_y_dinner"));
+set("footage_delivered","yoongi_alibi_delivered");
+assert(["p_cctv1","p_cctv2","p_cctv3"].every(id=>vis("photos",id)));
+assert(vis("photos","p_y_seating")&&!okreq("timeline","tl_y_dinner"));
+set("view:d_yoongi_alibi");assert(okreq("timeline","tl_y_dinner"));
+set("fullext");for(const id of ["d_guard2","d_parking","d_fullext"])assert(!vis("docs",id));
+set("extraction_docs_delivered");for(const id of ["d_guard2","d_parking","d_fullext"])assert(vis("docs",id));
+set("req:r_jae_night");assert(!vis("docs","lx_d_doors")&&!vis("docs","lx_d_ahn"));
+set("jae_doors_delivered");assert(vis("docs","lx_d_doors")&&!vis("docs","lx_d_ahn"));
+set("jae_ahn_delivered");assert(vis("docs","lx_d_ahn")&&!okreq("timeline","lx_tl_jae_admin"));
+set("view:lx_d_doors");assert(okreq("timeline","lx_tl_jae_admin"));
+set("ev:e_confront","phase:9");assert(!vis("mails","ml_sjw_reports"));
+set("final_reports_delivered");assert(vis("mails","ml_sjw_reports"));
+const family=N.rec("requests","r_family");
+assert(!N.requestProof(family,["calls:k_s_0212","mails:ml_sjw_hr"]).ok);
+assert(N.requestProof(family,["calls:k_s_0212","calls:k_sj_0212"]).ok);
+assert(N.requestProof(family,["mails:ml_s_schol","mails:ml_sjw_hr"]).ok);
+assert(!N.requestProof(N.rec("requests","r_photo"),["m:c_center:post","m:c_center:cap","docs:d_stmt_jk"]).ok);
+assert(!N.requestProof(N.rec("requests","r_yoongi"),["docs:d_iv_yoongi","calls:k_j5"]).ok);
+assert(N.requestProof(N.rec("requests","r_yoongi"),["m:c_yoongi:favors","m:c_yoongi:wait"]).ok);
+console.log("PASS: downstream facts follow actual handoffs, matching evidence pairs and valid proof.");

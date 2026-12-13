@@ -147,7 +147,7 @@
         "k": "Whereabouts, 10 Feb",
         "req": [
           "heard:a_int_yoongi",
-          "!ev:e_y_alibi"
+          "!view:d_yoongi_alibi"
         ],
         "x": "Says he was at his father’s company dinner in Gangnam, 19:00 until after midnight. Not yet confirmed."
       },
@@ -155,7 +155,7 @@
         "k": "Whereabouts, 10 Feb",
         "x": "The company’s photos show him at table three between 19:12 and 00:21, phone in hand at 21:33. The valet brought the car round at 00:38.",
         "req": [
-          "ev:e_y_alibi"
+          "view:d_yoongi_alibi"
         ]
       },
       {

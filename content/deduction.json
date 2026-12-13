@@ -1,6 +1,9 @@
 {
   "main": {
-    "req": "req:r_night",
+    "req": [
+      "req:r_night",
+      "view:d_yoongi_alibi"
+    ],
     "title": "Reconstruct the case",
     "cta": "Reconstruct the case",
     "intro": "Say what happened and back every point with what you saved. Only what holds up counts.",

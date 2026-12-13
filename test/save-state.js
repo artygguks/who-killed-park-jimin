@@ -31,7 +31,7 @@ assert.equal(N.load(),true);assert.equal(N.S.flags['in:jimin'],1);assert.equal(N
   const old=JSON.parse(JSON.stringify(N.S));delete old.sequenceRevision;
   old.chosen.dl_leads=1;old.flags['c:dl_leads:1']=1;
   store.set(key,JSON.stringify(old));assert(N.load());assert(N.S.flags.lead_yoongi_open);
-  assert(!N.S.flags.lead_photo_open);assert.equal(N.S.sequenceRevision,1);
+  assert(!N.S.flags.lead_photo_open);assert.equal(N.S.sequenceRevision,2);
   old.flags['req:r_yoongi']=1;old.reqDone.r_yoongi=1;
   store.set(key,JSON.stringify(old));assert(N.load());assert(N.S.flags.lead_yoongi_reported&&N.S.flags.lead_photo_open);
   old.flags['req:r_photo']=1;old.reqDone.r_photo=1;old.flags['phase:6']=1;old.flags['ev:e_y_alibi']=1;

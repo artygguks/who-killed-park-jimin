@@ -857,7 +857,11 @@
       },
       {
         "id": "lx_counsel",
-        "req": "req:r_jae_night",
+        "req": [
+          "req:r_jae_night",
+          "view:lx_d_doors",
+          "view:lx_d_ahn"
+        ],
         "sources": [
           [
             "docs:lx_d_doors"
@@ -1333,7 +1337,7 @@
       },
       {
         "id": "y_dinner",
-        "req": "ev:e_y_alibi",
+        "req": "view:d_yoongi_alibi",
         "sources": [
           [
             "docs:d_yoongi_alibi",
