@@ -620,7 +620,10 @@
     "when": [
       "req:r_last",
       "heard:a_int_jk",
-      "heard:a_int_yoongi"
+      "heard:a_int_yoongi",
+      "!req:r_photo",
+      "!req:r_yoongi",
+      "!c:dl_leads"
     ],
     "do": [
       {
