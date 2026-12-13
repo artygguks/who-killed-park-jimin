@@ -1,0 +1,1036 @@
+{
+  "baseline": "d043fccea48fa754e1bbb868d3e81143517c832c",
+  "scope": "Contextual textual AI review of narrative/iv4.json; not native human certification",
+  "fields": 54,
+  "languageValues": 108,
+  "changed": 8,
+  "protected": 0,
+  "rows": [
+    {
+      "key": "interviews/iv_mingyu/title",
+      "source": "Follow-up · Kim Mingyu",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Nouvelle audition · Kim Mingyu",
+          "proposed": "Nouvelle audition · Kim Mingyu",
+          "effective": "Nouvelle audition · Kim Mingyu"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Segunda entrevista · Kim Mingyu",
+          "proposed": "Segunda entrevista · Kim Mingyu"
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_mingyu/sub",
+      "source": "Interview room 1",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Salle d’audition 1",
+          "proposed": "Salle d’audition 1",
+          "effective": "Salle d’audition 1"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Sala de entrevistas 1",
+          "proposed": "Sala de entrevistas 1"
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_mingyu/intro/0/x",
+      "source": "Mingyu, I need to ask you about the fifteenth of February last year.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Mingyu, je dois te poser des questions sur le quinze février de l'année dernière.",
+          "proposed": "Mingyu, je dois te poser des questions sur le quinze février de l'année dernière.",
+          "effective": "Mingyu, je dois te poser des questions sur le quinze février de l'année dernière."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Mingyu, tengo que preguntarte por el quince de febrero del año pasado.",
+          "proposed": "Mingyu, tengo que preguntarte por el quince de febrero del año pasado."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_mingyu/intro/1/x",
+      "source": "Kim Mingyu keeps his team jacket zipped up. He asks whether his coach will get a copy.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Kim Mingyu garde sa veste de l’équipe fermée jusqu’au cou. Il demande si son entraîneur aura une copie.",
+          "proposed": "Kim Mingyu garde sa veste de l’équipe fermée jusqu’au cou. Il demande si son entraîneur aura une copie.",
+          "effective": "Kim Mingyu garde sa veste de l’équipe fermée jusqu’au cou. Il demande si son entraîneur aura une copie."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Kim Mingyu sigue con la chaqueta del equipo cerrada hasta el cuello. Pregunta si su entrenador recibirá una copia.",
+          "proposed": "Kim Mingyu sigue con la chaqueta del equipo cerrada hasta el cuello. Pregunta si su entrenador recibirá una copia."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_mingyu/intro/2/x",
+      "source": "Can you tell me what you’ve got first?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Vous pouvez me dire ce que vous avez, d’abord ?",
+          "proposed": "Vous pouvez me dire ce que vous avez, d’abord ?",
+          "effective": "Vous pouvez me dire ce que vous avez, d’abord ?"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "¿Me puede decir primero qué tienen?",
+          "proposed": "¿Me puede decir primero qué tienen?"
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_mingyu/steps/0/qs/0/q",
+      "source": "Who can account for you after basketball practice?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Qui peut confirmer où tu étais après l’entraînement ?",
+          "proposed": "Qui peut confirmer où tu étais après l’entraînement ?",
+          "effective": "Qui peut confirmer où tu étais après l’entraînement ?"
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Contextual spoken register, formal address, clue precision or natural phrasing.",
+          "existing": "¿Quién puede confirmar dónde estabas después del entrenamiento de básquet?",
+          "proposed": "¿Quién puede confirmar dónde estabas después del entrenamiento de baloncesto?"
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_mingyu/steps/0/qs/0/a/0/x",
+      "source": "My roommate. We finished at eight, I showered and went back. He was there already.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Mon coloc. On a fini à huit heures, j'ai pris ma douche et je suis rentré. Il était déjà là.",
+          "proposed": "Mon coloc. On a fini à huit heures, j'ai pris ma douche et je suis rentré. Il était déjà là.",
+          "effective": "Mon coloc. On a fini à huit heures, j'ai pris ma douche et je suis rentré. Il était déjà là."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Mi compañero de habitación. Terminamos a las ocho, me duché y volví. Él ya estaba ahí.",
+          "proposed": "Mi compañero de habitación. Terminamos a las ocho, me duché y volví. Él ya estaba ahí."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_mingyu/steps/0/qs/1/q",
+      "source": "What happened before you sent the lunch picture to your friends?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Qu’est-ce qui s’est passé avant que tu envoies la photo de la cantine à tes amis ?",
+          "proposed": "Qu’est-ce qui s’est passé avant que tu envoies la photo de la cantine à tes amis ?",
+          "effective": "Qu’est-ce qui s’est passé avant que tu envoies la photo de la cantine à tes amis ?"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "¿Qué pasó antes de que les mandaras a tus amigos la foto del comedor?",
+          "proposed": "¿Qué pasó antes de que les mandaras a tus amigos la foto del comedor?"
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_mingyu/steps/0/qs/1/a/0/x",
+      "source": "I took it. He was sitting on his own. I sent it to the guys because I thought they'd find it funny. I didn't think Jae was gonna post it.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Je l'ai prise. Il était assis tout seul. Je l'ai envoyée aux gars parce que je pensais qu'ils trouveraient ça drôle. Je pensais pas que Jae allait la poster.",
+          "proposed": "Je l'ai prise. Il était assis tout seul. Je l'ai envoyée aux gars parce que je pensais qu'ils trouveraient ça drôle. Je pensais pas que Jae allait la poster.",
+          "effective": "Je l'ai prise. Il était assis tout seul. Je l'ai envoyée aux gars parce que je pensais qu'ils trouveraient ça drôle. Je pensais pas que Jae allait la poster."
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Contextual spoken register, formal address, clue precision or natural phrasing.",
+          "existing": "La saqué yo. Estaba sentado solo. Se la mandé a los chicos porque pensé que les iba a dar risa. No pensé que Jae la fuera a subir.",
+          "proposed": "La hice yo. Estaba sentado solo. Se la mandé a los chicos porque pensé que les haría gracia. No pensé que Jae la fuera a subir."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_mingyu/steps/0/qs/2/q",
+      "source": "Did you ever speak to Sehyun outside class?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Tu as déjà parlé à Sehyun en dehors des cours ?",
+          "proposed": "Tu as déjà parlé à Sehyun en dehors des cours ?",
+          "effective": "Tu as déjà parlé à Sehyun en dehors des cours ?"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "¿Alguna vez hablaste con Sehyun fuera de clase?",
+          "proposed": "¿Alguna vez hablaste con Sehyun fuera de clase?"
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_mingyu/steps/0/qs/2/a/0/x",
+      "source": "I knew him from calc. He used to correct Mr Lee. I don't think I ever asked him anything that wasn't about school.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Je le connaissais des maths. Il corrigeait souvent monsieur Lee. Je crois pas lui avoir déjà posé une question qui concernait pas les cours.",
+          "proposed": "Je le connaissais des maths. Il corrigeait souvent monsieur Lee. Je crois pas lui avoir déjà posé une question qui concernait pas les cours.",
+          "effective": "Je le connaissais des maths. Il corrigeait souvent monsieur Lee. Je crois pas lui avoir déjà posé une question qui concernait pas les cours."
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Contextual spoken register, formal address, clue precision or natural phrasing.",
+          "existing": "Lo conocía de cálculo. Corregía al profesor Lee. Creo que nunca le pregunté nada que no fuera del colegio.",
+          "proposed": "Lo conocía de mates. Solía corregir al profesor Lee. Creo que nunca le pregunté nada que no fuera del colegio."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_mingyu/steps/1/claim/0/x",
+      "source": "Where were you on 15 February last year, around eleven at night?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Tu étais où le 15 février de l’année dernière, vers onze heures du soir ?",
+          "proposed": "Tu étais où le 15 février de l’année dernière, vers onze heures du soir ?",
+          "effective": "Tu étais où le 15 février de l’année dernière, vers onze heures du soir ?"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "¿Dónde estabas el 15 de febrero del año pasado, sobre las once de la noche?",
+          "proposed": "¿Dónde estabas el 15 de febrero del año pasado, sobre las once de la noche?"
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_mingyu/steps/1/claim/1/x",
+      "source": "At Jimin's. We watched a movie. Pizza. I left at twelve.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Chez Jimin. On a regardé un film. Pizza. Je suis parti à minuit.",
+          "proposed": "Chez Jimin. On a regardé un film. Pizza. Je suis parti à minuit.",
+          "effective": "Chez Jimin. On a regardé un film. Pizza. Je suis parti à minuit."
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Contextual spoken register, formal address, clue precision or natural phrasing.",
+          "existing": "Con Jimin, en su casa. Vimos una película. Comimos pizza. Me fui a las doce.",
+          "proposed": "En el cuarto de Jimin. Vimos una peli. Pizza. Me fui a las doce."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_mingyu/steps/1/ok/0/x",
+      "source": "Jimin said we should go to the main building. I stayed on the stairs. I swear, I didn't go up with them.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Jimin a dit qu'on devait aller au bâtiment principal. Je suis resté dans l'escalier. Je vous jure, je suis pas monté avec eux.",
+          "proposed": "Jimin a dit qu'on devait aller au bâtiment principal. Je suis resté dans l'escalier. Je vous jure, je suis pas monté avec eux.",
+          "effective": "Jimin a dit qu'on devait aller au bâtiment principal. Je suis resté dans l'escalier. Je vous jure, je suis pas monté avec eux."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Jimin dijo que fuéramos al edificio principal. Yo me quedé en las escaleras. Le juro que no subí con ellos.",
+          "proposed": "Jimin dijo que fuéramos al edificio principal. Yo me quedé en las escaleras. Le juro que no subí con ellos."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_mingyu/steps/1/ok/1/x",
+      "source": "I could hear them upstairs. I couldn't make out what they were saying. I just stayed there.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Je les entendais en haut. J'arrivais pas à comprendre ce qu'ils disaient. Je suis juste resté là.",
+          "proposed": "Je les entendais en haut. J'arrivais pas à comprendre ce qu'ils disaient. Je suis juste resté là.",
+          "effective": "Je les entendais en haut. J'arrivais pas à comprendre ce qu'ils disaient. Je suis juste resté là."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Los oía arriba. No entendía lo que decían. Me quedé ahí.",
+          "proposed": "Los oía arriba. No entendía lo que decían. Me quedé ahí."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_mingyu/steps/1/ok/2/x",
+      "source": "I want my dad here. I'm not saying anything else.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Je veux mon père. Je dirai rien de plus.",
+          "proposed": "Je veux mon père. Je dirai rien de plus.",
+          "effective": "Je veux mon père. Je dirai rien de plus."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Quiero que venga mi padre. No voy a decir nada más.",
+          "proposed": "Quiero que venga mi padre. No voy a decir nada más."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_mingyu/steps/1/press/0/x",
+      "source": "What movie?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Quel film ?",
+          "proposed": "Quel film ?",
+          "effective": "Quel film ?"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "¿Qué película?",
+          "proposed": "¿Qué película?"
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_mingyu/steps/1/press/1/x",
+      "source": "I don't remember. It was a year ago. Movie, pizza, I left at twelve.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Je ne sais plus. C’était il y a un an. Film, pizza, je suis parti à minuit.",
+          "proposed": "Je ne sais plus. C’était il y a un an. Film, pizza, je suis parti à minuit.",
+          "effective": "Je ne sais plus. C’était il y a un an. Film, pizza, je suis parti à minuit."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "No me acuerdo. Fue hace un año. Película, pizza, me fui a las doce.",
+          "proposed": "No me acuerdo. Fue hace un año. Película, pizza, me fui a las doce."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_mingyu/steps/1/bad",
+      "source": "Mingyu doesn't even look at it. “I left at twelve.”",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Mingyu ne regarde même pas. « Je suis parti à minuit. »",
+          "proposed": "Mingyu ne regarde même pas. « Je suis parti à minuit. »",
+          "effective": "Mingyu ne regarde même pas. « Je suis parti à minuit. »"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Mingyu ni mira la prueba. «Me fui a las doce».",
+          "proposed": "Mingyu ni mira la prueba. «Me fui a las doce»."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_mingyu/steps/1/skip/0/x",
+      "source": "Can I call my dad?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Je peux appeler mon père ?",
+          "proposed": "Je peux appeler mon père ?",
+          "effective": "Je peux appeler mon père ?"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "¿Puedo llamar a mi padre?",
+          "proposed": "¿Puedo llamar a mi padre?"
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_mingyu/steps/1/help/0",
+      "source": "Someone saw Jimin, Mingyu and Jaehyun that night, and wrote to Jimin about it a few hours later.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Quelqu’un a vu Jimin, Mingyu et Jaehyun cette nuit-là, et en a parlé à Jimin quelques heures plus tard.",
+          "proposed": "Quelqu’un a vu Jimin, Mingyu et Jaehyun cette nuit-là, et en a parlé à Jimin quelques heures plus tard.",
+          "effective": "Quelqu’un a vu Jimin, Mingyu et Jaehyun cette nuit-là, et en a parlé à Jimin quelques heures plus tard."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Alguien vio a Jimin, Mingyu y Jaehyun esa noche y unas horas más tarde le escribió a Jimin sobre lo que vio.",
+          "proposed": "Alguien vio a Jimin, Mingyu y Jaehyun esa noche y unas horas más tarde le escribió a Jimin sobre lo que vio."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_mingyu/steps/1/help/1",
+      "source": "Taehyung's chat with Jimin (Jimin's phone, Messages → Archived), 16 February 2025: “i saw you”. Save the next message.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Sur le téléphone de Jimin, ouvre Messages → Archivés, puis la conversation avec Taehyung au 16 février 2025. Enregistre le message juste après « je t'ai vu ».",
+          "proposed": "Sur le téléphone de Jimin, ouvre Messages → Archivés, puis la conversation avec Taehyung au 16 février 2025. Enregistre le message juste après « je t'ai vu ».",
+          "effective": "Sur le téléphone de Jimin, ouvre Messages → Archivés, puis la conversation avec Taehyung au 16 février 2025. Enregistre le message juste après « je t'ai vu »."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "En el teléfono de Jimin, abre Mensajes → Archivados y busca el chat con Taehyung del 16 de febrero de 2025. Guarda el mensaje que viene después de «te vi».",
+          "proposed": "En el teléfono de Jimin, abre Mensajes → Archivados y busca el chat con Taehyung del 16 de febrero de 2025. Guarda el mensaje que viene después de «te vi»."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_mingyu/steps/1/challenge/denial/0/x",
+      "source": "That's... Wait. That was a different night.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "C’est... Attendez. C’était un autre soir.",
+          "proposed": "C’est... Attendez. C’était un autre soir.",
+          "effective": "C’est... Attendez. C’était un autre soir."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Eso... Espere. Eso fue otra noche.",
+          "proposed": "Eso... Espere. Eso fue otra noche."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_mingyu/steps/1/challenge/denial/1/x",
+      "source": "We went there all the time. I don't remember which day that was.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "On y allait tout le temps. Je sais pas quel jour c’était.",
+          "proposed": "On y allait tout le temps. Je sais pas quel jour c’était.",
+          "effective": "On y allait tout le temps. Je sais pas quel jour c’était."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Íbamos ahí todo el tiempo. No me acuerdo de qué día era.",
+          "proposed": "Íbamos ahí todo el tiempo. No me acuerdo de qué día era."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_mingyu/steps/1/challenge/denial/2/x",
+      "source": "Mingyu keeps looking toward the door.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Mingyu n’arrête pas de regarder la porte.",
+          "proposed": "Mingyu n’arrête pas de regarder la porte.",
+          "effective": "Mingyu n’arrête pas de regarder la porte."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Mingyu no deja de mirar hacia la puerta.",
+          "proposed": "Mingyu no deja de mirar hacia la puerta."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_mingyu/steps/1/challenge/rounds/0/0/label",
+      "source": "What film were you watching when you left?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "C’était quel film, celui que vous regardiez quand tu es parti ?",
+          "proposed": "C’était quel film, celui que vous regardiez quand tu es parti ?",
+          "effective": "C’était quel film, celui que vous regardiez quand tu es parti ?"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "¿Qué película estaban viendo cuando te fuiste?",
+          "proposed": "¿Qué película estaban viendo cuando te fuiste?"
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_mingyu/steps/1/challenge/rounds/0/0/lines/0/x",
+      "source": "I don't... I don't know. It's been a year.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Je... Je sais pas. Ça fait un an.",
+          "proposed": "Je... Je sais pas. Ça fait un an.",
+          "effective": "Je... Je sais pas. Ça fait un an."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "No... No sé. Ya pasó un año.",
+          "proposed": "No... No sé. Ya pasó un año."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_mingyu/steps/1/challenge/rounds/0/1/label",
+      "source": "I'm asking about February fifteenth. Not another night.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Je te parle du quinze février. Pas d’un autre soir.",
+          "proposed": "Je te parle du quinze février. Pas d’un autre soir.",
+          "effective": "Je te parle du quinze février. Pas d’un autre soir."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Te estoy preguntando por el quince de febrero. No por otra noche.",
+          "proposed": "Te estoy preguntando por el quince de febrero. No por otra noche."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_mingyu/steps/1/challenge/rounds/0/1/lines/0/x",
+      "source": "I know. I know what you're asking.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Je sais. Je sais ce que vous demandez.",
+          "proposed": "Je sais. Je sais ce que vous demandez.",
+          "effective": "Je sais. Je sais ce que vous demandez."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Ya sé. Ya sé qué me está preguntando.",
+          "proposed": "Ya sé. Ya sé qué me está preguntando."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_mingyu/steps/1/challenge/rounds/0/2/label",
+      "source": "You told me pizza and a movie. Now you're saying you went to the building?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Tu m’as parlé d’une pizza et d’un film. Et là, tu me dis que tu es allé dans le bâtiment ?",
+          "proposed": "Tu m’as parlé d’une pizza et d’un film. Et là, tu me dis que tu es allé dans le bâtiment ?",
+          "effective": "Tu m’as parlé d’une pizza et d’un film. Et là, tu me dis que tu es allé dans le bâtiment ?"
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Contextual spoken register, formal address, clue precision or natural phrasing.",
+          "existing": "Me dijiste que comieron pizza y vieron una película. ¿Ahora dices que fueron al edificio?",
+          "proposed": "Me dijiste que comisteis pizza y visteis una película. ¿Ahora dices que fuisteis al edificio?"
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_mingyu/steps/1/challenge/rounds/0/2/lines/0/x",
+      "source": "That's not— I didn't say that!",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "C’est pas... J’ai pas dit ça !",
+          "proposed": "C’est pas... J’ai pas dit ça !",
+          "effective": "C’est pas... J’ai pas dit ça !"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "¡Eso no... Yo no dije eso!",
+          "proposed": "¡Eso no... Yo no dije eso!"
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_mingyu/steps/1/challenge/rounds/0/3/label",
+      "source": "Wait for the witness to speak.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Laisser le témoin reprendre la parole.",
+          "proposed": "Laisser le témoin reprendre la parole.",
+          "effective": "Laisser le témoin reprendre la parole."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Esperar a que hable.",
+          "proposed": "Esperar a que hable."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_mingyu/steps/1/challenge/rounds/0/3/lines/0/x",
+      "source": "Could you turn the paper so I can read it properly?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Vous pouvez tourner la feuille pour que je puisse la lire ?",
+          "proposed": "Vous pouvez tourner la feuille pour que je puisse la lire ?",
+          "effective": "Vous pouvez tourner la feuille pour que je puisse la lire ?"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "¿Puede darle la vuelta a la hoja para que pueda leer bien?",
+          "proposed": "¿Puede darle la vuelta a la hoja para que pueda leer bien?"
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_mingyu/steps/1/challenge/rounds/1/0/label",
+      "source": "You don't have to guess. Start with what you know you did.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Tu n’as pas à deviner. Commence par ce que tu es sûr d’avoir fait.",
+          "proposed": "Tu n’as pas à deviner. Commence par ce que tu es sûr d’avoir fait.",
+          "effective": "Tu n’as pas à deviner. Commence par ce que tu es sûr d’avoir fait."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "No hace falta que adivines. Empieza por lo que recuerdas haber hecho.",
+          "proposed": "No hace falta que adivines. Empieza por lo que recuerdas haber hecho."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_mingyu/steps/1/challenge/rounds/1/0/lines/0/x",
+      "source": "...We went there together.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "...On y est allés ensemble.",
+          "proposed": "...On y est allés ensemble.",
+          "effective": "...On y est allés ensemble."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "...Fuimos juntos.",
+          "proposed": "...Fuimos juntos."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_mingyu/steps/1/challenge/rounds/1/1/label",
+      "source": "Who went through that door with you?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Qui a passé cette porte avec toi ?",
+          "proposed": "Qui a passé cette porte avec toi ?",
+          "effective": "Qui a passé cette porte avec toi ?"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "¿Quién cruzó esa puerta contigo?",
+          "proposed": "¿Quién cruzó esa puerta contigo?"
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_mingyu/steps/1/challenge/rounds/1/1/lines/0/x",
+      "source": "Jimin. And Jae. And me.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Jimin. Et Jae. Et moi.",
+          "proposed": "Jimin. Et Jae. Et moi.",
+          "effective": "Jimin. Et Jae. Et moi."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Jimin. Y Jae. Y yo.",
+          "proposed": "Jimin. Y Jae. Y yo."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_mingyu/steps/1/challenge/rounds/1/2/label",
+      "source": "You keep pretending you can't remember.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Tu continues à faire semblant d’avoir oublié.",
+          "proposed": "Tu continues à faire semblant d’avoir oublié.",
+          "effective": "Tu continues à faire semblant d’avoir oublié."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Sigues fingiendo que no te acuerdas.",
+          "proposed": "Sigues fingiendo que no te acuerdas."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_mingyu/steps/1/challenge/rounds/1/2/lines/0/x",
+      "source": "I want my dad. Can you turn that off until he gets here?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Je veux mon père. Vous pouvez couper en attendant qu’il arrive ?",
+          "proposed": "Je veux mon père. Vous pouvez couper en attendant qu’il arrive ?",
+          "effective": "Je veux mon père. Vous pouvez couper en attendant qu’il arrive ?"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Quiero que venga mi padre. ¿Puede apagar eso hasta que llegue?",
+          "proposed": "Quiero que venga mi padre. ¿Puede apagar eso hasta que llegue?"
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_mingyu/steps/1/challenge/repair/0/x",
+      "source": "Can you stop for a second? Please. I know what you're asking.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Vous pouvez arrêter deux secondes ? S’il vous plaît. Je sais ce que vous me demandez.",
+          "proposed": "Vous pouvez arrêter deux secondes ? S’il vous plaît. Je sais ce que vous me demandez.",
+          "effective": "Vous pouvez arrêter deux secondes ? S’il vous plaît. Je sais ce que vous me demandez."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "¿Puede parar un segundo? Por favor. Ya sé qué me está preguntando.",
+          "proposed": "¿Puede parar un segundo? Por favor. Ya sé qué me está preguntando."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_mingyu/steps/1/challenge/wrong/0/x",
+      "source": "I don't know how that's supposed to tell you where I was.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Je comprends pas comment ça vous dit où j’étais.",
+          "proposed": "Je comprends pas comment ça vous dit où j’étais.",
+          "effective": "Je comprends pas comment ça vous dit où j’étais."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "No sé cómo se supone que eso le va a decir dónde estaba yo.",
+          "proposed": "No sé cómo se supone que eso le va a decir dónde estaba yo."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_mingyu/steps/1/revisit",
+      "source": "Can we return to the evening of the fifteenth?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "On peut revenir sur la soirée du 15 ?",
+          "proposed": "On peut revenir sur la soirée du 15 ?",
+          "effective": "On peut revenir sur la soirée du 15 ?"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "¿Volvemos a la noche del día quince?",
+          "proposed": "¿Volvemos a la noche del día quince?"
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_mingyu/outro/0/x",
+      "source": "Mingyu's father arrives. The interview ends.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Le père de Mingyu arrive. L’audition s’arrête là.",
+          "proposed": "Le père de Mingyu arrive. L’audition s’arrête là.",
+          "effective": "Le père de Mingyu arrive. L’audition s’arrête là."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Llega el padre de Mingyu. Termina la entrevista.",
+          "proposed": "Llega el padre de Mingyu. Termina la entrevista."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_mingyu/resumeLabel",
+      "source": "Your father is here. Are you happy to continue?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Ton père est là. Tu veux bien reprendre ?",
+          "proposed": "Ton père est là. Tu veux bien reprendre ?",
+          "effective": "Ton père est là. Tu veux bien reprendre ?"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Tu padre ya está aquí. ¿Quieres continuar?",
+          "proposed": "Tu padre ya está aquí. ¿Quieres continuar?"
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_mingyu/pauseNote",
+      "source": "The recording stops. Mingyu is given privacy to speak with his father.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "L’enregistrement s’arrête. Mingyu peut parler à son père en privé.",
+          "proposed": "L’enregistrement s’arrête. Mingyu peut parler à son père en privé.",
+          "effective": "L’enregistrement s’arrête. Mingyu peut parler à son père en privé."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Se interrumpe la grabación. Mingyu puede hablar a solas con su padre.",
+          "proposed": "Se interrumpe la grabación. Mingyu puede hablar a solas con su padre."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_mingyu/resume/0/x",
+      "source": "Yeah. Dad, can you let me answer it this time?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Oui. Papa, cette fois, tu me laisses répondre ?",
+          "proposed": "Oui. Papa, cette fois, tu me laisses répondre ?",
+          "effective": "Oui. Papa, cette fois, tu me laisses répondre ?"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Sí. Papá, ¿esta vez me dejas contestar a mí?",
+          "proposed": "Sí. Papá, ¿esta vez me dejas contestar a mí?"
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_mingyu/addenda/0/q",
+      "source": "The kids you coach on Saturdays. Were any of them at the court that Tuesday?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Les enfants que tu entraînes le samedi étaient au gymnase ce mardi-là ?",
+          "proposed": "Les enfants que tu entraînes le samedi étaient au gymnase ce mardi-là ?",
+          "effective": "Les enfants que tu entraînes le samedi étaient au gymnase ce mardi-là ?"
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Contextual spoken register, formal address, clue precision or natural phrasing.",
+          "existing": "Los chicos que entrenas los sábados. ¿Alguno estaba en la cancha ese martes?",
+          "proposed": "Los niños que entrenas los sábados. ¿Alguno estaba en la pista ese martes?"
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_mingyu/addenda/0/lines/0/x",
+      "source": "No. They only come on Saturdays. You're not going to start calling their parents, are you?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Non. Ils viennent que le samedi. Vous allez pas appeler leurs parents quand même ?",
+          "proposed": "Non. Ils viennent que le samedi. Vous allez pas appeler leurs parents quand même ?",
+          "effective": "Non. Ils viennent que le samedi. Vous allez pas appeler leurs parents quand même ?"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "No. Solo vienen los sábados. No va a empezar a llamar a sus padres, ¿verdad?",
+          "proposed": "No. Solo vienen los sábados. No va a empezar a llamar a sus padres, ¿verdad?"
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_mingyu/addenda/1/q",
+      "source": "What did he mean when he told you to say you went in there on your own?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Quand il t’a demandé de dire que tu y étais entré seul, de quoi il parlait ?",
+          "proposed": "Quand il t’a demandé de dire que tu y étais entré seul, de quoi il parlait ?",
+          "effective": "Quand il t’a demandé de dire que tu y étais entré seul, de quoi il parlait ?"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Cuando te dijo que dijeras que habías entrado solo, ¿a qué se refería?",
+          "proposed": "Cuando te dijo que dijeras que habías entrado solo, ¿a qué se refería?"
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_mingyu/addenda/1/lines/0/x",
+      "source": "About last year. At the main building. We'd agreed on what to say and then he wanted me to say I was there on my own.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Pour l'année dernière. Au bâtiment principal. On s'était mis d'accord sur ce qu'on allait dire et puis il voulait que je dise que j'étais là tout seul.",
+          "proposed": "Pour l'année dernière. Au bâtiment principal. On s'était mis d'accord sur ce qu'on allait dire et puis il voulait que je dise que j'étais là tout seul.",
+          "effective": "Pour l'année dernière. Au bâtiment principal. On s'était mis d'accord sur ce qu'on allait dire et puis il voulait que je dise que j'étais là tout seul."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "A lo del año pasado. En el edificio principal. Ya habíamos quedado en qué decir y luego quiso que dijera que había ido yo solo.",
+          "proposed": "A lo del año pasado. En el edificio principal. Ya habíamos quedado en qué decir y luego quiso que dijera que había ido yo solo."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_mingyu/addenda/1/lines/1/x",
+      "source": "Why bring up your coach?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Pourquoi parler de ton entraîneur ?",
+          "proposed": "Pourquoi parler de ton entraîneur ?",
+          "effective": "Pourquoi parler de ton entraîneur ?"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "¿Por qué sacaste el tema de tu entrenador?",
+          "proposed": "¿Por qué sacaste el tema de tu entrenador?"
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_mingyu/addenda/1/lines/2/x",
+      "source": "Scouts are coming next month. Coach picks who starts. I'm meant to tell him what we did and ask him to put me in the starting five?",
+      "locales": {
+        "fr": {
+          "status": "REWRITE",
+          "reason": "Contextual spoken register, formal address, clue precision or natural phrasing.",
+          "existing": "Les recruteurs viennent le mois prochain. C’est le coach qui choisit qui commence. Je suis censé lui raconter ce qu’on a fait et lui demander de me mettre dans le cinq de départ ?",
+          "proposed": "Les recruteurs viennent le mois prochain. C'est le coach qui choisit les titulaires. Je suis censé lui raconter ce qu'on a fait et lui demander de me mettre dans le cinq majeur ?",
+          "effective": "Les recruteurs viennent le mois prochain. C'est le coach qui choisit les titulaires. Je suis censé lui raconter ce qu'on a fait et lui demander de me mettre dans le cinq majeur ?"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "El mes que viene vienen a vernos los cazatalentos. El entrenador elige a los titulares. ¿Se supone que le cuento lo que hicimos y después le pido que me ponga en el quinteto inicial?",
+          "proposed": "El mes que viene vienen a vernos los cazatalentos. El entrenador elige a los titulares. ¿Se supone que le cuento lo que hicimos y después le pido que me ponga en el quinteto inicial?"
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_mingyu/addenda/1/lines/3/x",
+      "source": "Was your roommate with you all night?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Ton colocataire était avec toi toute la soirée ?",
+          "proposed": "Ton colocataire était avec toi toute la soirée ?",
+          "effective": "Ton colocataire était avec toi toute la soirée ?"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "¿Tu compañero de habitación estuvo contigo toda la noche?",
+          "proposed": "¿Tu compañero de habitación estuvo contigo toda la noche?"
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_mingyu/addenda/1/lines/4/x",
+      "source": "He was there when I got back. He went out for food at some point. I was on my headset. I couldn't tell you when he left.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Il était là quand je suis rentré. À un moment il est sorti s’acheter à manger. J’avais mon casque. Je sais pas à quelle heure il est parti.",
+          "proposed": "Il était là quand je suis rentré. À un moment il est sorti s’acheter à manger. J’avais mon casque. Je sais pas à quelle heure il est parti.",
+          "effective": "Il était là quand je suis rentré. À un moment il est sorti s’acheter à manger. J’avais mon casque. Je sais pas à quelle heure il est parti."
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Contextual spoken register, formal address, clue precision or natural phrasing.",
+          "existing": "Estaba cuando volví. En algún momento salió a comprar comida. Yo tenía los audífonos puestos. No sabría decirle cuándo salió.",
+          "proposed": "Estaba cuando volví. En algún momento salió a comprar comida. Yo tenía los cascos puestos. No sabría decirle cuándo salió."
+        }
+      }
+    }
+  ]
+}

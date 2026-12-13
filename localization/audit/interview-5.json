@@ -1,0 +1,675 @@
+{
+  "baseline": "d043fccea48fa754e1bbb868d3e81143517c832c",
+  "scope": "Contextual textual AI review of narrative/iv5.json; not native human certification",
+  "fields": 35,
+  "languageValues": 70,
+  "changed": 5,
+  "protected": 0,
+  "rows": [
+    {
+      "key": "interviews/iv_jungkook/title",
+      "source": "Follow-up · Jeon Jungkook",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Audition complémentaire · Jeon Jungkook",
+          "proposed": "Audition complémentaire · Jeon Jungkook",
+          "effective": "Audition complémentaire · Jeon Jungkook"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Segunda entrevista · Jeon Jungkook",
+          "proposed": "Segunda entrevista · Jeon Jungkook"
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_jungkook/sub",
+      "source": "Student welfare room · adult of his choice present",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Salle de vie scolaire · adulte de son choix présent",
+          "proposed": "Salle de vie scolaire · adulte de son choix présent",
+          "effective": "Salle de vie scolaire · adulte de son choix présent"
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Contextual spoken register, formal address, clue precision or natural phrasing.",
+          "existing": "Sala de bienestar estudiantil · acompañado por un adulto de su elección",
+          "proposed": "Sala de orientación escolar · acompañado por un adulto de su elección"
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_jungkook/intro/0/x",
+      "source": "Jungkook, you asked for a change to your statement. Which part?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Jungkook, tu voulais rectifier ta déposition. Quel passage ?",
+          "proposed": "Jungkook, tu voulais rectifier ta déposition. Quel passage ?",
+          "effective": "Jungkook, tu voulais rectifier ta déposition. Quel passage ?"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Jungkook, pediste que se corrigiera tu declaración. ¿Qué parte?",
+          "proposed": "Jungkook, pediste que se corrigiera tu declaración. ¿Qué parte?"
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_jungkook/intro/1/x",
+      "source": "The bit about who got it taken down. Can I read what you wrote first?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Le passage sur la personne qui a fait retirer la photo. Je peux d’abord lire ce que vous avez écrit ?",
+          "proposed": "Le passage sur la personne qui a fait retirer la photo. Je peux d’abord lire ce que vous avez écrit ?",
+          "effective": "Le passage sur la personne qui a fait retirer la photo. Je peux d’abord lire ce que vous avez écrit ?"
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Contextual spoken register, formal address, clue precision or natural phrasing.",
+          "existing": "Lo de quién hizo que borraran la foto. ¿Puedo leer primero lo que escribió?",
+          "proposed": "Lo de quién consiguió que quitaran la foto. ¿Puedo leer primero lo que escribió?"
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_jungkook/outro/0/x",
+      "source": "Can I have the copy with that bit fixed? I’d like my mum to see it.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Je peux avoir la copie avec ce passage corrigé ? J’aimerais la montrer à ma mère.",
+          "proposed": "Je peux avoir la copie avec ce passage corrigé ? J’aimerais la montrer à ma mère.",
+          "effective": "Je peux avoir la copie avec ce passage corrigé ? J’aimerais la montrer à ma mère."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "¿Me da una copia con esa parte corregida? Me gustaría que la viera mi madre.",
+          "proposed": "¿Me da una copia con esa parte corregida? Me gustaría que la viera mi madre."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_jungkook/steps/0/qs/0/q",
+      "source": "Where were you sitting when you sent the maths problem?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Tu étais où quand tu as envoyé le problème de maths ?",
+          "proposed": "Tu étais où quand tu as envoyé le problème de maths ?",
+          "effective": "Tu étais où quand tu as envoyé le problème de maths ?"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "¿Dónde estabas sentado cuando mandaste el ejercicio de matemáticas?",
+          "proposed": "¿Dónde estabas sentado cuando mandaste el ejercicio de matemáticas?"
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_jungkook/steps/0/qs/0/a/0/x",
+      "source": "My desk. See that dent in the corner? I have to put a book under the page or my pen goes straight through it.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "À mon bureau. Vous voyez le creux dans le coin ? Je dois mettre un livre sous la feuille sinon mon stylo passe à travers.",
+          "proposed": "À mon bureau. Vous voyez le creux dans le coin ? Je dois mettre un livre sous la feuille sinon mon stylo passe à travers.",
+          "effective": "À mon bureau. Vous voyez le creux dans le coin ? Je dois mettre un livre sous la feuille sinon mon stylo passe à travers."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "En mi escritorio. ¿Ve esa hendidura en la esquina? Tengo que poner un libro debajo de la hoja porque si no la atravieso con el bolígrafo.",
+          "proposed": "En mi escritorio. ¿Ve esa hendidura en la esquina? Tengo que poner un libro debajo de la hoja porque si no la atravieso con el bolígrafo."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_jungkook/steps/1/claim/0/x",
+      "source": "What did you actually see Taehyung do about the post?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Pour cette publication, qu’est-ce que tu as vu Taehyung faire, toi ?",
+          "proposed": "Pour cette publication, qu’est-ce que tu as vu Taehyung faire, toi ?",
+          "effective": "Pour cette publication, qu’est-ce que tu as vu Taehyung faire, toi ?"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "En cuanto a la publicación, ¿qué viste hacer a Taehyung tú mismo?",
+          "proposed": "En cuanto a la publicación, ¿qué viste hacer a Taehyung tú mismo?"
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_jungkook/steps/1/claim/1/x",
+      "source": "He got it taken down. I told you that.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Il l’a fait enlever. Je vous l’ai déjà dit.",
+          "proposed": "Il l’a fait enlever. Je vous l’ai déjà dit.",
+          "effective": "Il l’a fait enlever. Je vous l’ai déjà dit."
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Contextual spoken register, formal address, clue precision or natural phrasing.",
+          "existing": "Consiguió que la borraran. Ya se lo dije.",
+          "proposed": "Consiguió que la quitaran. Ya se lo dije."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_jungkook/steps/1/press/0/x",
+      "source": "Did you hear the call yourself?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Tu as entendu l’appel toi-même ?",
+          "proposed": "Tu as entendu l’appel toi-même ?",
+          "effective": "Tu as entendu l’appel toi-même ?"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "¿Oíste la llamada tú mismo?",
+          "proposed": "¿Oíste la llamada tú mismo?"
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_jungkook/steps/1/press/1/x",
+      "source": "No, I was in Building C. I wasn't with him.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Non, j'étais au bâtiment C. J'étais pas avec lui.",
+          "proposed": "Non, j'étais au bâtiment C. J'étais pas avec lui.",
+          "effective": "Non, j'étais au bâtiment C. J'étais pas avec lui."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "No, yo estaba en el edificio C. No estaba con él.",
+          "proposed": "No, yo estaba en el edificio C. No estaba con él."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_jungkook/steps/1/skip/0/x",
+      "source": "Leave the link in there. It was my picture.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Laissez le lien dans le dossier. C’était ma photo.",
+          "proposed": "Laissez le lien dans le dossier. C’était ma photo.",
+          "effective": "Laissez le lien dans le dossier. C’était ma photo."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Deje el enlace ahí. Era una foto mía.",
+          "proposed": "Deje el enlace ahí. Era una foto mía."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_jungkook/steps/1/ok/0/x",
+      "source": "I didn't hear him make the call. I kept opening the link. At some point I just got that thing saying the page wasn't available.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Je l’ai pas entendu passer le coup de fil. Je rouvrais le lien en boucle. À un moment je suis tombé sur le truc qui dit que la page est indisponible.",
+          "proposed": "Je l’ai pas entendu passer le coup de fil. Je rouvrais le lien en boucle. À un moment je suis tombé sur le truc qui dit que la page est indisponible.",
+          "effective": "Je l’ai pas entendu passer le coup de fil. Je rouvrais le lien en boucle. À un moment je suis tombé sur le truc qui dit que la page est indisponible."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "No lo oí llamar. Yo abría el enlace una y otra vez. En algún momento me salió eso de que la página no estaba disponible.",
+          "proposed": "No lo oí llamar. Yo abría el enlace una y otra vez. En algún momento me salió eso de que la página no estaba disponible."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_jungkook/steps/1/challenge/wrong/0/x",
+      "source": "I can talk about my account. I can’t tell you who had somebody else’s phone.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Je peux parler de mon compte. Je peux pas vous dire qui tenait le téléphone d’un autre.",
+          "proposed": "Je peux parler de mon compte. Je peux pas vous dire qui tenait le téléphone d’un autre.",
+          "effective": "Je peux parler de mon compte. Je peux pas vous dire qui tenait le téléphone d’un autre."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Puedo hablarle de mi cuenta. No le puedo decir quién tenía el teléfono de otra persona.",
+          "proposed": "Puedo hablarle de mi cuenta. No le puedo decir quién tenía el teléfono de otra persona."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_jungkook/steps/1/challenge/denial/0/x",
+      "source": "That’s Tae telling me it would go. Where do you want me to look?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Là, c’est Tae qui dit qu’elle va disparaître. Vous voulez que je regarde quoi ?",
+          "proposed": "Là, c’est Tae qui dit qu’elle va disparaître. Vous voulez que je regarde quoi ?",
+          "effective": "Là, c’est Tae qui dit qu’elle va disparaître. Vous voulez que je regarde quoi ?"
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Contextual spoken register, formal address, clue precision or natural phrasing.",
+          "existing": "Ahí Tae me está diciendo que la van a borrar. ¿En qué parte quiere que me fije?",
+          "proposed": "Ahí Tae me está diciendo que la van a quitar. ¿En qué parte quiere que me fije?"
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_jungkook/steps/1/challenge/repair/0/x",
+      "source": "I’ll wait for you to cross out “witnessed the call.” Then I’ll answer.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Je vais attendre que vous rayiez « a entendu l’appel ». Après, je réponds.",
+          "proposed": "Je vais attendre que vous rayiez « a entendu l’appel ». Après, je réponds.",
+          "effective": "Je vais attendre que vous rayiez « a entendu l’appel ». Après, je réponds."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Voy a esperar a que tache «presenció la llamada». Después le contesto.",
+          "proposed": "Voy a esperar a que tache «presenció la llamada». Después le contesto."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_jungkook/steps/1/challenge/rounds/0/0/label",
+      "source": "What did your own screen show?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Qu’est-ce que tu voyais sur ton écran à toi ?",
+          "proposed": "Qu’est-ce que tu voyais sur ton écran à toi ?",
+          "effective": "Qu’est-ce que tu voyais sur ton écran à toi ?"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "¿Qué viste en tu pantalla?",
+          "proposed": "¿Qué viste en tu pantalla?"
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_jungkook/steps/1/challenge/rounds/0/0/lines/0/x",
+      "source": "The post was there. I refreshed and it was gone.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "La photo était là. J’ai actualisé et elle avait disparu.",
+          "proposed": "La photo était là. J’ai actualisé et elle avait disparu.",
+          "effective": "La photo était là. J’ai actualisé et elle avait disparu."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Estaba la publicación. Actualicé y ya no estaba.",
+          "proposed": "Estaba la publicación. Actualicé y ya no estaba."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_jungkook/steps/1/challenge/rounds/0/1/label",
+      "source": "Did you hear the call yourself?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Tu as entendu l’appel toi-même ?",
+          "proposed": "Tu as entendu l’appel toi-même ?",
+          "effective": "Tu as entendu l’appel toi-même ?"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "¿Oíste la llamada tú mismo?",
+          "proposed": "¿Oíste la llamada tú mismo?"
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_jungkook/steps/1/challenge/rounds/0/1/lines/0/x",
+      "source": "No, I was in Building C. I wasn't with him.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Non, j'étais au bâtiment C. J'étais pas avec lui.",
+          "proposed": "Non, j'étais au bâtiment C. J'étais pas avec lui.",
+          "effective": "Non, j'étais au bâtiment C. J'étais pas avec lui."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "No, yo estaba en el edificio C. No estaba con él.",
+          "proposed": "No, yo estaba en el edificio C. No estaba con él."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_jungkook/steps/1/challenge/rounds/0/2/label",
+      "source": "Were you just repeating his story, then?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Donc tu répétais simplement sa version ?",
+          "proposed": "Donc tu répétais simplement sa version ?",
+          "effective": "Donc tu répétais simplement sa version ?"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Entonces, ¿solo estabas repitiendo su versión?",
+          "proposed": "Entonces, ¿solo estabas repitiendo su versión?"
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_jungkook/steps/1/challenge/rounds/0/2/lines/0/x",
+      "source": "Is that how you’re going to write it? Like I made it up?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "C’est ça que vous allez écrire ? Que j’ai inventé ?",
+          "proposed": "C’est ça que vous allez écrire ? Que j’ai inventé ?",
+          "effective": "C’est ça que vous allez écrire ? Que j’ai inventé ?"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "¿Así lo va a escribir? ¿Como si me lo hubiera inventado?",
+          "proposed": "¿Así lo va a escribir? ¿Como si me lo hubiera inventado?"
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_jungkook/steps/1/challenge/rounds/0/3/label",
+      "source": "Wait for the witness to speak.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Laisser le témoin reprendre la parole.",
+          "proposed": "Laisser le témoin reprendre la parole.",
+          "effective": "Laisser le témoin reprendre la parole."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Esperar a que hable.",
+          "proposed": "Esperar a que hable."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_jungkook/steps/1/challenge/rounds/0/3/lines/0/x",
+      "source": "Can I just explain what I saw?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Je peux juste expliquer ce que j'ai vu ?",
+          "proposed": "Je peux juste expliquer ce que j'ai vu ?",
+          "effective": "Je peux juste expliquer ce que j'ai vu ?"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "¿Puedo explicar lo que vi y ya?",
+          "proposed": "¿Puedo explicar lo que vi y ya?"
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_jungkook/steps/1/challenge/rounds/1/0/label",
+      "source": "Tell me exactly what you saw yourself.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Dis-moi exactement ce que tu as vu toi-même.",
+          "proposed": "Dis-moi exactement ce que tu as vu toi-même.",
+          "effective": "Dis-moi exactement ce que tu as vu toi-même."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Dime exactamente qué viste tú.",
+          "proposed": "Dime exactamente qué viste tú."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_jungkook/steps/1/challenge/rounds/1/0/lines/0/x",
+      "source": "I opened the same link twice. Second time I got an error.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "J’ai ouvert deux fois le même lien. La deuxième fois, j’ai eu un message d’erreur.",
+          "proposed": "J’ai ouvert deux fois le même lien. La deuxième fois, j’ai eu un message d’erreur.",
+          "effective": "J’ai ouvert deux fois le même lien. La deuxième fois, j’ai eu un message d’erreur."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Abrí el mismo enlace dos veces. La segunda me salió un error.",
+          "proposed": "Abrí el mismo enlace dos veces. La segunda me salió un error."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_jungkook/steps/1/challenge/rounds/1/1/label",
+      "source": "Which part did you learn from him afterwards?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Qu’est-ce qu’il t’a raconté après coup ?",
+          "proposed": "Qu’est-ce qu’il t’a raconté après coup ?",
+          "effective": "Qu’est-ce qu’il t’a raconté après coup ?"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "¿Qué parte te contó él después?",
+          "proposed": "¿Qué parte te contó él después?"
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_jungkook/steps/1/challenge/rounds/1/1/lines/0/x",
+      "source": "That he rang somebody. He told me.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Qu’il avait appelé quelqu’un. C’est lui qui me l’a dit.",
+          "proposed": "Qu’il avait appelé quelqu’un. C’est lui qui me l’a dit.",
+          "effective": "Qu’il avait appelé quelqu’un. C’est lui qui me l’a dit."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Que llamó a alguien. Eso me lo dijo él.",
+          "proposed": "Que llamó a alguien. Eso me lo dijo él."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_jungkook/steps/1/challenge/rounds/1/2/label",
+      "source": "Are you sure he even helped?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Tu es sûr qu’il t’a aidé, au moins ?",
+          "proposed": "Tu es sûr qu’il t’a aidé, au moins ?",
+          "effective": "Tu es sûr qu’il t’a aidé, au moins ?"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "¿Estás seguro de que te ayudó?",
+          "proposed": "¿Estás seguro de que te ayudó?"
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_jungkook/steps/1/challenge/rounds/1/2/lines/0/x",
+      "source": "I wanted him to help. I asked him to. How does that make me a liar?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Je voulais qu’il m’aide. Je lui ai demandé. En quoi ça fait de moi un menteur ?",
+          "proposed": "Je voulais qu’il m’aide. Je lui ai demandé. En quoi ça fait de moi un menteur ?",
+          "effective": "Je voulais qu’il m’aide. Je lui ai demandé. En quoi ça fait de moi un menteur ?"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Yo quería que me ayudara. Se lo pedí yo. ¿Por qué eso me convierte en un mentiroso?",
+          "proposed": "Yo quería que me ayudara. Se lo pedí yo. ¿Por qué eso me convierte en un mentiroso?"
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_jungkook/resumeLabel",
+      "source": "Is this wording clearer?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Cette formulation te convient mieux ?",
+          "proposed": "Cette formulation te convient mieux ?",
+          "effective": "Cette formulation te convient mieux ?"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "¿Queda más claro escrito así?",
+          "proposed": "¿Queda más claro escrito así?"
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_jungkook/pauseNote",
+      "source": "Jungkook takes a break with the adult he chose.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Jungkook fait une pause avec l’adulte qu’il a choisi.",
+          "proposed": "Jungkook fait une pause avec l’adulte qu’il a choisi.",
+          "effective": "Jungkook fait une pause avec l’adulte qu’il a choisi."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Jungkook se toma un descanso con el adulto que eligió.",
+          "proposed": "Jungkook se toma un descanso con el adulto que eligió."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_jungkook/resume/0/x",
+      "source": "Yes. I want my answer in my own words.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Oui. Je tiens à ce que vous gardiez mes mots.",
+          "proposed": "Oui. Je tiens à ce que vous gardiez mes mots.",
+          "effective": "Oui. Je tiens à ce que vous gardiez mes mots."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Sí. Quiero que ponga mi respuesta tal como la dije.",
+          "proposed": "Sí. Quiero que ponga mi respuesta tal como la dije."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_jungkook/addenda/0/q",
+      "source": "The school programme only names the director. What did you want your mother to see?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Le programme du lycée cite seulement le réalisateur. Qu’est-ce que tu voulais montrer à ta mère ?",
+          "proposed": "Le programme du lycée cite seulement le réalisateur. Qu’est-ce que tu voulais montrer à ta mère ?",
+          "effective": "Le programme du lycée cite seulement le réalisateur. Qu’est-ce que tu voulais montrer à ta mère ?"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "En el programa del colegio solo figura el director. ¿Qué querías que viera tu madre?",
+          "proposed": "En el programa del colegio solo figura el director. ¿Qué querías que viera tu madre?"
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_jungkook/addenda/0/lines/0/x",
+      "source": "My name in the credits. I just carried a tripod, but he put me in there with everybody else. I wanted her to see it.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Mon nom au générique. J'ai juste porté un trépied, mais il m'a mis avec tout le monde. Je voulais qu'elle le voie.",
+          "proposed": "Mon nom au générique. J'ai juste porté un trépied, mais il m'a mis avec tout le monde. Je voulais qu'elle le voie.",
+          "effective": "Mon nom au générique. J'ai juste porté un trépied, mais il m'a mis avec tout le monde. Je voulais qu'elle le voie."
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Contextual spoken register, formal address, clue precision or natural phrasing.",
+          "existing": "Mi nombre en los créditos. Yo solo cargué un trípode, pero me puso ahí con todos los demás. Quería que ella lo viera.",
+          "proposed": "Mi nombre en los créditos. Yo solo llevé el trípode, pero me puso ahí con todos los demás. Quería que mi madre lo viera."
+        }
+      }
+    }
+  ]
+}

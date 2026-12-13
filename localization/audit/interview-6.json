@@ -1,0 +1,675 @@
+{
+  "baseline": "d043fccea48fa754e1bbb868d3e81143517c832c",
+  "scope": "Contextual textual AI review of narrative/iv6.json; not native human certification",
+  "fields": 35,
+  "languageValues": 70,
+  "changed": 5,
+  "protected": 0,
+  "rows": [
+    {
+      "key": "interviews/iv_kang/title",
+      "source": "Follow-up · Kang Minho",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Audition complémentaire · Kang Minho",
+          "proposed": "Audition complémentaire · Kang Minho",
+          "effective": "Audition complémentaire · Kang Minho"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Segunda entrevista · Kang Minho",
+          "proposed": "Segunda entrevista · Kang Minho"
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_kang/sub",
+      "source": "School office · records interview",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Bureau du proviseur · audition sur les registres",
+          "proposed": "Bureau du proviseur · audition sur les registres",
+          "effective": "Bureau du proviseur · audition sur les registres"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Dirección del colegio · revisión de registros",
+          "proposed": "Dirección del colegio · revisión de registros"
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_kang/intro/0/x",
+      "source": "We've obtained the correspondence with the family. I'd like you to clarify one entry in the register.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Nous avons obtenu les échanges avec la famille. J'aimerais que vous précisiez une inscription au registre.",
+          "proposed": "Nous avons obtenu les échanges avec la famille. J'aimerais que vous précisiez une inscription au registre.",
+          "effective": "Nous avons obtenu les échanges avec la famille. J'aimerais que vous précisiez une inscription au registre."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Ya tenemos la correspondencia con la familia. Quisiera que me aclarara una anotación del registro.",
+          "proposed": "Ya tenemos la correspondencia con la familia. Quisiera que me aclarara una anotación del registro."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_kang/intro/1/x",
+      "source": "Of course. I asked the office to leave me the correspondence register.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Bien sûr. J’ai demandé au secrétariat de me laisser le registre du courrier.",
+          "proposed": "Bien sûr. J’ai demandé au secrétariat de me laisser le registre du courrier.",
+          "effective": "Bien sûr. J’ai demandé au secrétariat de me laisser le registre du courrier."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Por supuesto. Pedí en secretaría que me dejaran el registro de correspondencia.",
+          "proposed": "Por supuesto. Pedí en secretaría que me dejaran el registro de correspondencia."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_kang/outro/0/x",
+      "source": "I would like to read the wording before I sign.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Je souhaite relire la formulation avant de signer.",
+          "proposed": "Je souhaite relire la formulation avant de signer.",
+          "effective": "Je souhaite relire la formulation avant de signer."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Me gustaría leer la redacción exacta antes de firmar.",
+          "proposed": "Me gustaría leer la redacción exacta antes de firmar."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_kang/steps/0/qs/0/q",
+      "source": "Who answers the address on your school website?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Qui répond aux messages envoyés à l’adresse du site ?",
+          "proposed": "Qui répond aux messages envoyés à l’adresse du site ?",
+          "effective": "Qui répond aux messages envoyés à l’adresse du site ?"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "¿Quién responde a los correos que llegan a la dirección que figura en la web del colegio?",
+          "proposed": "¿Quién responde a los correos que llegan a la dirección que figura en la web del colegio?"
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_kang/steps/0/qs/0/a/0/x",
+      "source": "The Student Services team monitors that inbox. Urgent correspondence is referred to me. The procedure was the same at the time.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Le service de la vie scolaire gère cette boîte. Les courriers urgents me sont transmis. La procédure était déjà la même à l'époque.",
+          "proposed": "Le service de la vie scolaire gère cette boîte. Les courriers urgents me sont transmis. La procédure était déjà la même à l'époque.",
+          "effective": "Le service de la vie scolaire gère cette boîte. Les courriers urgents me sont transmis. La procédure était déjà la même à l'époque."
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Contextual spoken register, formal address, clue precision or natural phrasing.",
+          "existing": "El equipo de Atención al Estudiante supervisa ese buzón. A mí me remiten los asuntos urgentes. En aquel entonces se seguía el mismo procedimiento.",
+          "proposed": "El equipo de atención al alumnado supervisa ese buzón. A mí me remiten los asuntos urgentes. En aquel entonces se seguía el mismo procedimiento."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_kang/steps/1/claim/0/x",
+      "source": "Who met the student after the transfer request?",
+      "locales": {
+        "fr": {
+          "status": "REWRITE",
+          "reason": "Contextual spoken register, formal address, clue precision or natural phrasing.",
+          "existing": "Qui a reçu l’élève après sa demande de transfert ?",
+          "proposed": "Qui a reçu l'élève après sa demande de changement d'établissement ?",
+          "effective": "Qui a reçu l'élève après sa demande de changement d'établissement ?"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "¿Quién se reunió con el alumno después de que solicitara el traslado?",
+          "proposed": "¿Quién se reunió con el alumno después de que solicitara el traslado?"
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_kang/steps/1/claim/1/x",
+      "source": "A case marked handled would normally indicate that somebody had met the family.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Un dossier marqué « traité » signifie en principe que quelqu’un a reçu la famille.",
+          "proposed": "Un dossier marqué « traité » signifie en principe que quelqu’un a reçu la famille.",
+          "effective": "Un dossier marqué « traité » signifie en principe que quelqu’un a reçu la famille."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "En condiciones normales, si el caso figura como atendido, cabe entender que alguien se reunió con la familia.",
+          "proposed": "En condiciones normales, si el caso figura como atendido, cabe entender que alguien se reunió con la familia."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_kang/steps/1/press/0/x",
+      "source": "Which field gives the meeting date?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Dans quelle case figure la date de l’entretien ?",
+          "proposed": "Dans quelle case figure la date de l’entretien ?",
+          "effective": "Dans quelle case figure la date de l’entretien ?"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "¿En qué casilla figura la fecha de la reunión?",
+          "proposed": "¿En qué casilla figura la fecha de la reunión?"
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_kang/steps/1/press/1/x",
+      "source": "There’s a field for the date of the response.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Une case indique la date de la réponse.",
+          "proposed": "Une case indique la date de la réponse.",
+          "effective": "Une case indique la date de la réponse."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Hay una casilla para la fecha de la respuesta.",
+          "proposed": "Hay una casilla para la fecha de la respuesta."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_kang/steps/1/skip/0/x",
+      "source": "I’ll leave the register with reception.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Je laisserai le registre à l’accueil.",
+          "proposed": "Je laisserai le registre à l’accueil.",
+          "effective": "Je laisserai le registre à l’accueil."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Dejaré el registro en recepción.",
+          "proposed": "Dejaré el registro en recepción."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_kang/steps/1/ok/0/x",
+      "source": "I can give you the date we wrote to him. If you need the name of someone who sat down with them, I’ll have to get back to you.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Je peux vous donner la date du courrier qu’on lui a adressé. Pour le nom de la personne qui les a reçus, il faudra que je revienne vers vous.",
+          "proposed": "Je peux vous donner la date du courrier qu’on lui a adressé. Pour le nom de la personne qui les a reçus, il faudra que je revienne vers vous.",
+          "effective": "Je peux vous donner la date du courrier qu’on lui a adressé. Pour le nom de la personne qui les a reçus, il faudra que je revienne vers vous."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Puedo darle la fecha en que le escribimos. Si necesita el nombre de la persona que se reunió con ellos, tendré que consultarlo y avisarle.",
+          "proposed": "Puedo darle la fecha en que le escribimos. Si necesita el nombre de la persona que se reunió con ellos, tendré que consultarlo y avisarle."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_kang/steps/1/challenge/wrong/0/x",
+      "source": "I can answer for the school register. Is that an entry from it?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Je peux répondre du registre de l’établissement. Est-ce un extrait de ce registre ?",
+          "proposed": "Je peux répondre du registre de l’établissement. Est-ce un extrait de ce registre ?",
+          "effective": "Je peux répondre du registre de l’établissement. Est-ce un extrait de ce registre ?"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Puedo responder por el registro del colegio. ¿Esa anotación procede de ahí?",
+          "proposed": "Puedo responder por el registro del colegio. ¿Esa anotación procede de ahí?"
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_kang/steps/1/challenge/denial/0/x",
+      "source": "That is a correspondence register. 'Handled' does not necessarily mean an appointment was held.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Il s'agit d'un registre de correspondance. « Traité » ne signifie pas nécessairement qu'un rendez-vous a eu lieu.",
+          "proposed": "Il s'agit d'un registre de correspondance. « Traité » ne signifie pas nécessairement qu'un rendez-vous a eu lieu.",
+          "effective": "Il s'agit d'un registre de correspondance. « Traité » ne signifie pas nécessairement qu'un rendez-vous a eu lieu."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Es un registro de correspondencia. Que figure como «atendido» no implica necesariamente que se haya celebrado una reunión.",
+          "proposed": "Es un registro de correspondencia. Que figure como «atendido» no implica necesariamente que se haya celebrado una reunión."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_kang/steps/1/challenge/repair/0/x",
+      "source": "I can speak to the form. Questions about the family’s feelings should go to them.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Je peux vous expliquer le formulaire. Quant au ressenti de la famille, adressez-vous à elle.",
+          "proposed": "Je peux vous expliquer le formulaire. Quant au ressenti de la famille, adressez-vous à elle.",
+          "effective": "Je peux vous expliquer le formulaire. Quant au ressenti de la famille, adressez-vous à elle."
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Contextual spoken register, formal address, clue precision or natural phrasing.",
+          "existing": "Puedo aclarar lo que consta en el formulario. Si desea saber cómo se siente la familia, tendrá que preguntárselo a ellos.",
+          "proposed": "Puedo aclarar lo que consta en el formulario. Si desea saber cómo se siente la familia, tendrá que preguntárselo a sus miembros."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_kang/steps/1/challenge/rounds/0/0/label",
+      "source": "I realise how much paper lands on your desk.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Je sais combien de dossiers arrivent sur votre bureau.",
+          "proposed": "Je sais combien de dossiers arrivent sur votre bureau.",
+          "effective": "Je sais combien de dossiers arrivent sur votre bureau."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Entiendo que por su escritorio pasan muchísimos documentos.",
+          "proposed": "Entiendo que por su escritorio pasan muchísimos documentos."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_kang/steps/1/challenge/rounds/0/0/lines/0/x",
+      "source": "Quite. We had close to a thousand pupils that year.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "En effet. Nous avions près d’un millier d’élèves cette année-là.",
+          "proposed": "En effet. Nous avions près d’un millier d’élèves cette année-là.",
+          "effective": "En effet. Nous avions près d’un millier d’élèves cette année-là."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "En efecto. Ese año teníamos cerca de mil alumnos.",
+          "proposed": "En efecto. Ese año teníamos cerca de mil alumnos."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_kang/steps/1/challenge/rounds/0/1/label",
+      "source": "Which field gives the meeting date?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Dans quelle case figure la date de l’entretien ?",
+          "proposed": "Dans quelle case figure la date de l’entretien ?",
+          "effective": "Dans quelle case figure la date de l’entretien ?"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "¿En qué casilla figura la fecha de la reunión?",
+          "proposed": "¿En qué casilla figura la fecha de la reunión?"
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_kang/steps/1/challenge/rounds/0/1/lines/0/x",
+      "source": "There’s a field for the date of the response.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Une case indique la date de la réponse.",
+          "proposed": "Une case indique la date de la réponse.",
+          "effective": "Une case indique la date de la réponse."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Hay una casilla para la fecha de la respuesta.",
+          "proposed": "Hay una casilla para la fecha de la respuesta."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_kang/steps/1/challenge/rounds/0/2/label",
+      "source": "Please stop speaking on behalf of the family.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Cessez de parler au nom de la famille, s’il vous plaît.",
+          "proposed": "Cessez de parler au nom de la famille, s’il vous plaît.",
+          "effective": "Cessez de parler au nom de la famille, s’il vous plaît."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Le ruego que deje de hablar en nombre de la familia.",
+          "proposed": "Le ruego que deje de hablar en nombre de la familia."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_kang/steps/1/challenge/rounds/0/2/lines/0/x",
+      "source": "I had understood you were asking about our procedure.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "J’avais cru comprendre que vous m’interrogiez sur notre procédure.",
+          "proposed": "J’avais cru comprendre que vous m’interrogiez sur notre procédure.",
+          "effective": "J’avais cru comprendre que vous m’interrogiez sur notre procédure."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Tenía entendido que me preguntaba por nuestro procedimiento.",
+          "proposed": "Tenía entendido que me preguntaba por nuestro procedimiento."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_kang/steps/1/challenge/rounds/0/3/label",
+      "source": "Wait for the witness to speak.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Laisser le témoin reprendre la parole.",
+          "proposed": "Laisser le témoin reprendre la parole.",
+          "effective": "Laisser le témoin reprendre la parole."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Esperar a que hable.",
+          "proposed": "Esperar a que hable."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_kang/steps/1/challenge/rounds/0/3/lines/0/x",
+      "source": "I’m quite happy to wait while you consult your notes.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Prenez le temps de consulter vos notes, je vous en prie.",
+          "proposed": "Prenez le temps de consulter vos notes, je vous en prie.",
+          "effective": "Prenez le temps de consulter vos notes, je vous en prie."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "No tengo inconveniente en esperar a que consulte sus notas.",
+          "proposed": "No tengo inconveniente en esperar a que consulte sus notas."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_kang/steps/1/challenge/rounds/1/0/label",
+      "source": "What would you have done in their place?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Qu’auriez-vous fait à leur place ?",
+          "proposed": "Qu’auriez-vous fait à leur place ?",
+          "effective": "Qu’auriez-vous fait à leur place ?"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "¿Qué habría hecho usted en su lugar?",
+          "proposed": "¿Qué habría hecho usted en su lugar?"
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_kang/steps/1/challenge/rounds/1/0/lines/0/x",
+      "source": "I hardly think it would be fair for me to speculate.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Je suis mal placé pour me livrer à des suppositions.",
+          "proposed": "Je suis mal placé pour me livrer à des suppositions.",
+          "effective": "Je suis mal placé pour me livrer à des suppositions."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "No creo que me corresponda hacer conjeturas.",
+          "proposed": "No creo que me corresponda hacer conjeturas."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_kang/steps/1/challenge/rounds/1/1/label",
+      "source": "Did you meet him yourself?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "L’avez-vous reçu personnellement ?",
+          "proposed": "L’avez-vous reçu personnellement ?",
+          "effective": "L’avez-vous reçu personnellement ?"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "¿Se reunió usted con él?",
+          "proposed": "¿Se reunió usted con él?"
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_kang/steps/1/challenge/rounds/1/1/lines/0/x",
+      "source": "I signed the outgoing letter. That is the action I can date.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "J’ai signé le courrier de réponse. Voilà l’acte que je peux dater.",
+          "proposed": "J’ai signé le courrier de réponse. Voilà l’acte que je peux dater.",
+          "effective": "J’ai signé le courrier de réponse. Voilà l’acte que je peux dater."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Firmé la carta de respuesta. Esa es la actuación que puedo fechar.",
+          "proposed": "Firmé la carta de respuesta. Esa es la actuación que puedo fechar."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_kang/steps/1/challenge/rounds/1/2/label",
+      "source": "Read me the name beside “appointment”.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Lisez-moi le nom en face de « rendez-vous ».",
+          "proposed": "Lisez-moi le nom en face de « rendez-vous ».",
+          "effective": "Lisez-moi le nom en face de « rendez-vous »."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Léame el nombre que figura junto a «cita».",
+          "proposed": "Léame el nombre que figura junto a «cita»."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_kang/steps/1/challenge/rounds/1/2/lines/0/x",
+      "source": "There’s no entry with that name.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Aucune rubrique ne porte ce nom.",
+          "proposed": "Aucune rubrique ne porte ce nom.",
+          "effective": "Aucune rubrique ne porte ce nom."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "No hay ninguna anotación con ese nombre.",
+          "proposed": "No hay ninguna anotación con ese nombre."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_kang/resumeLabel",
+      "source": "Shall we return to the entry?",
+      "locales": {
+        "fr": {
+          "status": "REWRITE",
+          "reason": "Contextual spoken register, formal address, clue precision or natural phrasing.",
+          "existing": "Revenons à cette entrée du registre, voulez-vous ?",
+          "proposed": "Revenons à cette inscription au registre, voulez-vous ?",
+          "effective": "Revenons à cette inscription au registre, voulez-vous ?"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "¿Volvemos a la anotación?",
+          "proposed": "¿Volvemos a la anotación?"
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_kang/pauseNote",
+      "source": "The principal asks for a clean copy of the form.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Le proviseur demande un exemplaire vierge du formulaire.",
+          "proposed": "Le proviseur demande un exemplaire vierge du formulaire.",
+          "effective": "Le proviseur demande un exemplaire vierge du formulaire."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "El director solicita un ejemplar del formulario sin anotaciones.",
+          "proposed": "El director solicita un ejemplar del formulario sin anotaciones."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_kang/resume/0/x",
+      "source": "I have the same form in front of me now.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "J’ai maintenant le même formulaire sous les yeux.",
+          "proposed": "J’ai maintenant le même formulaire sous les yeux.",
+          "effective": "J’ai maintenant le même formulaire sous les yeux."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Ahora tengo delante el mismo formulario.",
+          "proposed": "Ahora tengo delante el mismo formulario."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_kang/addenda/0/q",
+      "source": "The desk offered a paper slip. His email got an automatic reply. Which one gives him a time to come in?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "L’accueil lui a proposé un formulaire papier. Il a reçu une réponse automatique à son mail. Sur lequel des deux figure une heure de rendez-vous ?",
+          "proposed": "L’accueil lui a proposé un formulaire papier. Il a reçu une réponse automatique à son mail. Sur lequel des deux figure une heure de rendez-vous ?",
+          "effective": "L’accueil lui a proposé un formulaire papier. Il a reçu une réponse automatique à son mail. Sur lequel des deux figure une heure de rendez-vous ?"
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Contextual spoken register, formal address, clue precision or natural phrasing.",
+          "existing": "En recepción le ofrecieron un comprobante en papel. Su correo recibió una respuesta automática. ¿En cuál de los dos se le indica a qué hora acudir?",
+          "proposed": "En recepción le ofrecieron un formulario en papel. Su correo recibió una respuesta automática. ¿En cuál de los dos se le indica a qué hora acudir?"
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_kang/addenda/0/lines/0/x",
+      "source": "Neither. You'd need the diary for that. I can ask the office to check whether he was given a time.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Aucun des deux. Il faudrait consulter l’agenda. Je peux demander au secrétariat de vérifier si un créneau lui a été proposé.",
+          "proposed": "Aucun des deux. Il faudrait consulter l’agenda. Je peux demander au secrétariat de vérifier si un créneau lui a été proposé.",
+          "effective": "Aucun des deux. Il faudrait consulter l’agenda. Je peux demander au secrétariat de vérifier si un créneau lui a été proposé."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "En ninguno. Para eso habría que consultar la agenda. Puedo pedir en secretaría que comprueben si le asignaron una hora.",
+          "proposed": "En ninguno. Para eso habría que consultar la agenda. Puedo pedir en secretaría que comprueben si le asignaron una hora."
+        }
+      }
+    }
+  ]
+}
