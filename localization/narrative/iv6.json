@@ -33,13 +33,13 @@
       },
       "steps/0/qs/0/a/0/x": {
         "source": "The Student Services team monitors that inbox. Urgent correspondence is referred to me. The procedure was the same at the time.",
-        "es": "El equipo de Atención al Estudiante supervisa ese buzón. A mí me remiten los asuntos urgentes. En aquel entonces se seguía el mismo procedimiento.",
+        "es": "El equipo de atención al alumnado supervisa ese buzón. A mí me remiten los asuntos urgentes. En aquel entonces se seguía el mismo procedimiento.",
         "fr": "Le service de la vie scolaire gère cette boîte. Les courriers urgents me sont transmis. La procédure était déjà la même à l'époque."
       },
       "steps/1/claim/0/x": {
         "source": "Who met the student after the transfer request?",
         "es": "¿Quién se reunió con el alumno después de que solicitara el traslado?",
-        "fr": "Qui a reçu l’élève après sa demande de transfert ?"
+        "fr": "Qui a reçu l'élève après sa demande de changement d'établissement ?"
       },
       "steps/1/claim/1/x": {
         "source": "A case marked handled would normally indicate that somebody had met the family.",
@@ -78,7 +78,7 @@
       },
       "steps/1/challenge/repair/0/x": {
         "source": "I can speak to the form. Questions about the family’s feelings should go to them.",
-        "es": "Puedo aclarar lo que consta en el formulario. Si desea saber cómo se siente la familia, tendrá que preguntárselo a ellos.",
+        "es": "Puedo aclarar lo que consta en el formulario. Si desea saber cómo se siente la familia, tendrá que preguntárselo a sus miembros.",
         "fr": "Je peux vous expliquer le formulaire. Quant au ressenti de la famille, adressez-vous à elle."
       },
       "steps/1/challenge/rounds/0/0/label": {
@@ -154,7 +154,7 @@
       "resumeLabel": {
         "source": "Shall we return to the entry?",
         "es": "¿Volvemos a la anotación?",
-        "fr": "Revenons à cette entrée du registre, voulez-vous ?"
+        "fr": "Revenons à cette inscription au registre, voulez-vous ?"
       },
       "pauseNote": {
         "source": "The principal asks for a clean copy of the form.",
@@ -168,7 +168,7 @@
       },
       "addenda/0/q": {
         "source": "The desk offered a paper slip. His email got an automatic reply. Which one gives him a time to come in?",
-        "es": "En recepción le ofrecieron un comprobante en papel. Su correo recibió una respuesta automática. ¿En cuál de los dos se le indica a qué hora acudir?",
+        "es": "En recepción le ofrecieron un formulario en papel. Su correo recibió una respuesta automática. ¿En cuál de los dos se le indica a qué hora acudir?",
         "fr": "L’accueil lui a proposé un formulaire papier. Il a reçu une réponse automatique à son mail. Sur lequel des deux figure une heure de rendez-vous ?"
       },
       "addenda/0/lines/0/x": {
