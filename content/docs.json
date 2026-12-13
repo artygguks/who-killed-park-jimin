@@ -384,7 +384,10 @@
     "folder": "Records",
     "ref": "Det. Kim N.",
     "t": "2026-02-20T16:20",
-    "req": "ev:e_y_alibi",
+    "req": [
+      "ev:e_y_alibi",
+      "yoongi_alibi_delivered"
+    ],
     "kind": "Record",
     "id": "d_yoongi_alibi",
     "imgs": [
