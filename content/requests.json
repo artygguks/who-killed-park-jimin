@@ -260,7 +260,8 @@
       {
         "d": 3,
         "msg": "namjoon",
-        "x": "Check the earlier interviews as well."
+        "x": "Check the earlier interviews as well.",
+        "flag": "alibi_reported"
       }
     ],
     "id": "r_alibi"
@@ -270,7 +271,8 @@
     "req": [
       "req:r_photo",
       "read:c_jt|view:d_stmt_jk|view:n_tae_letter|search:sehyun|heard:a_int_jk",
-      "req:r_alibi"
+      "req:r_alibi",
+      "alibi_reported"
     ],
     "title": "Choi Sehyun",
     "ask": "A name keeps coming up. Find out what happened to him, and what links him to Jimin.",
@@ -626,8 +628,6 @@
         "label": "Sehyun’s side",
         "any": [
           "calls:k_s_0212",
-          "calls:k_s_0215",
-          "calls:k_s_0104",
           "cal:ev_s_hyung",
           "mails:ml_s_schol"
         ]
@@ -636,8 +636,6 @@
         "label": "The other end",
         "any": [
           "calls:k_sj_0212",
-          "calls:k_sj_0215",
-          "calls:k_sj_0104",
           "cal:ev_sj_visit",
           "mails:ml_sjw_hr",
           "contacts:k_sj_mom"
@@ -690,14 +688,6 @@
       [
         "calls:k_s_0212",
         "calls:k_sj_0212"
-      ],
-      [
-        "calls:k_s_0215",
-        "calls:k_sj_0215"
-      ],
-      [
-        "calls:k_s_0104",
-        "calls:k_sj_0104"
       ],
       [
         "cal:ev_s_hyung",
