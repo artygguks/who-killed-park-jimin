@@ -162,10 +162,7 @@
         "d": 2,
         "device": "taehyung",
         "x": "Kim Taehyung’s iPhone has been added to the case. No passcode given.",
-        "flag": [
-          "lead_photo_reported",
-          "lead_yoongi_open"
-        ]
+        "flag": "lead_photo_reported"
       }
     ],
     "id": "r_photo"
@@ -215,10 +212,7 @@
         "d": 3,
         "msg": "namjoon",
         "x": "I'll request the seating plan from Min Corporation. They may take a while to respond.",
-        "flag": [
-          "lead_yoongi_reported",
-          "lead_photo_open"
-        ]
+        "flag": "lead_yoongi_reported"
       }
     ],
     "id": "r_yoongi"
