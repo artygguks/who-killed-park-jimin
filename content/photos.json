@@ -1183,7 +1183,8 @@
     "cap": "cam 04 · 22:57 (enhanced)",
     "alt": "CCTV still, 22:57: three figures entering, boxed and labelled with probable initials.",
     "id": "p_cctv2",
-    "src": "media/plate-east-analysis-b4047aa0.webp"
+    "src": "media/plate-east-analysis-b4047aa0.webp",
+    "req": "phase:6"
   },
   "p_cctv3": {
     "device": "evidence",
@@ -3089,7 +3090,8 @@
     "place": "Gangnam · Min Corporation dinner",
     "cap": "Event photographer, frame 0412 · 21:33",
     "alt": "Event photographer’s frame, 21:33, Min Corporation dinner in a Gangnam hotel ballroom. Table three, white cloth, place cards. Min Yoongi (black hair, dark suit, no tie) sits beside his father with his phone held low under the table edge, looking down at it. Other guests mid-conversation; a waiter blurred in the foreground. Warm ballroom light, slight motion blur.",
-    "src": "media/roll-ballroom-351ae525.webp"
+    "src": "media/roll-ballroom-351ae525.webp",
+    "req": "yoongi_alibi_delivered"
   },
   "p_jae_fair": {
     "id": "p_jae_fair",
