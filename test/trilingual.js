@@ -51,6 +51,17 @@ for(const lang of ['en','fr','es']){
   assert.equal(N.copy('Last loaded','Dernier chargement','Última actualización'),lang==='fr'?'Dernier chargement':lang==='es'?'Última actualización':'Last loaded');
   const location=N.catalog.locate('audio/a_int_hoseok/place');
   assert.equal(N.field(location.row,location.field),lang==='fr'?'Hanseong · Bureau administratif':lang==='es'?'Hanseong · Administración':'Hanseong · Admin office');
+  const claim=N.catalog.locate('deduction/main/steps/7/items/0/x');
+  if(lang==='fr'){
+    assert.match(N.field(claim.row,claim.field),/cinq minutes après Choi Sehyun/);
+    assert.doesNotMatch(N.field(claim.row,claim.field),/cinq minutes après la mort/);
+  }
+  const msg=N.catalog.locate('convs/c_yoongi/msgs/@y_img2/x');
+  const timing=N.catalog.locate('timeline/tl_y_press/x');
+  assert.ok(N.field(timing.row,timing.field).includes(N.field(msg.row,msg.field)),lang+' timeline quote');
+  const speech=N.catalog.locate('audio/a_j_speech/lines/2/x');
+  const draft=N.catalog.locate('notes/n_j_speech/body');
+  if(lang==='es')assert.ok(N.field(draft.row,draft.field).includes(N.field(speech.row,speech.field)),lang+' speech draft');
   const rules=N.field(story.reddit.main,'rules');
   assert.ok(Array.isArray(rules)&&rules.length===3&&rules.every(s=>s.trim()));
   if(lang==='fr')assert.deepEqual([...rules],story.reddit.main.fr.rules);
