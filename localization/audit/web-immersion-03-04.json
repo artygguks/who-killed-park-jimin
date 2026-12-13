@@ -1,0 +1,1261 @@
+{
+  "baseline": "d043fccea48fa754e1bbb868d3e81143517c832c",
+  "scope": "web-03 and web-04 titles and bodies only",
+  "reviewer": "ChatGPT",
+  "fields": 54,
+  "languageValues": 108,
+  "changed": 18,
+  "protected": 8,
+  "rows": [
+    {
+      "path": "localization/review/web-03.json",
+      "key": "web/w_courier_resign/title",
+      "platform": "Safari",
+      "record": "w_courier_resign",
+      "source": "Mayor Park Geunhee resigns",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Le maire Park Geunhee démissionne",
+          "proposed": "Le maire Park Geunhee démissionne"
+        },
+        "es": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Dimite el alcalde Park Geunhee",
+          "proposed": "Dimite el alcalde Park Geunhee"
+        }
+      }
+    },
+    {
+      "path": "localization/review/web-03.json",
+      "key": "web/w_courier_resign/body",
+      "platform": "Safari",
+      "record": "w_courier_resign",
+      "source": "“I am deeply sorry for the failures that occurred under my oversight,” Mayor Park said in a brief statement at City Hall. “The loss of Choi Sehyun should never have happened.”\n\nHe said he would step down immediately to focus on his family.\n\nHe took no questions.",
+      "locales": {
+        "fr": {
+          "status": "REGISTER",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Natural wording for a mayor declining questions at a press event.",
+          "existing": "« Je regrette profondément les manquements qui se sont produits sous ma responsabilité », a déclaré le maire Park lors d'une brève allocution à l'hôtel de ville. « La mort de Choi Sehyun n'aurait jamais dû se produire. »\n\nIl a annoncé qu'il quitterait immédiatement ses fonctions pour se consacrer à sa famille.\n\nIl n'a répondu à aucune question.",
+          "proposed": "« Je regrette profondément les manquements qui se sont produits sous ma responsabilité », a déclaré le maire Park lors d'une brève allocution à l'hôtel de ville. « La mort de Choi Sehyun n'aurait jamais dû se produire. »\n\nIl a annoncé qu'il quitterait immédiatement ses fonctions pour se consacrer à sa famille.\n\nIl n'a accepté aucune question."
+        },
+        "es": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "«Lamento profundamente los fallos que se produjeron bajo mi responsabilidad», declaró el alcalde Park en una breve comparecencia en el Ayuntamiento. «La muerte de Choi Sehyun nunca debió ocurrir».\n\nAnunció que dejaría el cargo de inmediato para dedicarse a su familia.\n\nNo admitió preguntas.",
+          "proposed": "«Lamento profundamente los fallos que se produjeron bajo mi responsabilidad», declaró el alcalde Park en una breve comparecencia en el Ayuntamiento. «La muerte de Choi Sehyun nunca debió ocurrir».\n\nAnunció que dejaría el cargo de inmediato para dedicarse a su familia.\n\nNo admitió preguntas."
+        }
+      }
+    },
+    {
+      "path": "localization/review/web-03.json",
+      "key": "web/w_hanseong_review/title",
+      "platform": "Safari",
+      "record": "w_hanseong_review",
+      "source": "Our commitment to every student",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Notre engagement envers chaque élève",
+          "proposed": "Notre engagement envers chaque élève"
+        },
+        "es": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Nuestro compromiso con cada alumno",
+          "proposed": "Nuestro compromiso con cada alumno"
+        }
+      }
+    },
+    {
+      "path": "localization/review/web-03.json",
+      "key": "web/w_hanseong_review/body",
+      "platform": "Safari",
+      "record": "w_hanseong_review",
+      "source": "Hanseong Academy has commissioned an independent review of its anti-bullying policies, appointed a dedicated counsellor for scholarship students, and will hold a memorial assembly for Choi Sehyun on Monday 23 March.\n\nWe are committed to accountability, reform and lasting change.\n\n— The Board of Governors",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "L'académie Hanseong a commandé un audit indépendant de sa politique de lutte contre le harcèlement et nommé un psychologue dédié aux boursiers. Une cérémonie en hommage à Choi Sehyun aura lieu le lundi 23 mars.\n\nNous nous engageons à assumer nos responsabilités, à réformer nos pratiques et à apporter des changements durables.\n\n— Le conseil d'administration",
+          "proposed": "L'académie Hanseong a commandé un audit indépendant de sa politique de lutte contre le harcèlement et nommé un psychologue dédié aux boursiers. Une cérémonie en hommage à Choi Sehyun aura lieu le lundi 23 mars.\n\nNous nous engageons à assumer nos responsabilités, à réformer nos pratiques et à apporter des changements durables.\n\n— Le conseil d'administration"
+        },
+        "es": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "La Academia Hanseong ha encargado una revisión independiente de sus medidas contra el acoso y ha nombrado a un orientador específico para el alumnado becado. El lunes 23 de marzo se celebrará un acto en memoria de Choi Sehyun.\n\nNos comprometemos a asumir nuestras responsabilidades, reformar nuestras prácticas e impulsar cambios duraderos.\n\n— La junta directiva",
+          "proposed": "La Academia Hanseong ha encargado una revisión independiente de sus medidas contra el acoso y ha nombrado a un orientador específico para el alumnado becado. El lunes 23 de marzo se celebrará un acto en memoria de Choi Sehyun.\n\nNos comprometemos a asumir nuestras responsabilidades, reformar nuestras prácticas e impulsar cambios duraderos.\n\n— La junta directiva"
+        }
+      }
+    },
+    {
+      "path": "localization/review/web-03.json",
+      "key": "web/w_courier_plaque/title",
+      "platform": "Safari",
+      "record": "w_courier_plaque",
+      "source": "Six months on, Hanseong remembers Choi Sehyun",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Six mois plus tard, Hanseong rend hommage à Choi Sehyun",
+          "proposed": "Six mois plus tard, Hanseong rend hommage à Choi Sehyun"
+        },
+        "es": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Seis meses después, Hanseong recuerda a Choi Sehyun",
+          "proposed": "Seis meses después, Hanseong recuerda a Choi Sehyun"
+        }
+      }
+    },
+    {
+      "path": "localization/review/web-03.json",
+      "key": "web/w_courier_plaque/body",
+      "platform": "Safari",
+      "record": "w_courier_plaque",
+      "source": "A bronze plaque now hangs in the main hall of Hanseong Academy bearing the name of Choi Sehyun, the scholarship student who died there in February 2025.\n\nThe school’s new anti-bullying policy runs to forty pages. Students say the scholarship counsellor, appointed in April, is “the first adult here who actually notices”.\n\n“His name is on the wall now,” said one student. “People walk past it. Some of them stop.”\n\nThe police investigation into the death of Park Jimin, the Mayor’s son, was closed in March. No signs of foul play were found.",
+      "locales": {
+        "fr": {
+          "status": "REGISTER",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Use an idiomatic description of the counsellor's role.",
+          "existing": "Une plaque de bronze portant le nom de Choi Sehyun, l'élève boursier décédé en février 2025, est désormais installée dans le hall principal de l'académie Hanseong.\n\nLe nouveau protocole de lutte contre le harcèlement compte quarante pages. Selon les élèves, le psychologue dédié aux boursiers, nommé en avril, est « le premier adulte ici qui remarque vraiment quand ça va pas ».\n\n« Son nom est enfin sur le mur », confie un élève. « Les gens passent devant. Certains s'arrêtent. »\n\nL'enquête de police sur la mort de Park Jimin, fils du maire, a été classée en mars. Aucun indice d'intervention d'un tiers n'a été relevé.",
+          "proposed": "Une plaque de bronze portant le nom de Choi Sehyun, l'élève boursier décédé en février 2025, est désormais installée dans le hall principal de l'académie Hanseong.\n\nLe nouveau protocole de lutte contre le harcèlement compte quarante pages. Selon les élèves, le psychologue chargé d'accompagner les boursiers, nommé en avril, est « le premier adulte ici qui remarque vraiment quand ça va pas ».\n\n« Son nom est enfin sur le mur », confie un élève. « Les gens passent devant. Certains s'arrêtent. »\n\nL'enquête de police sur la mort de Park Jimin, fils du maire, a été classée en mars. Aucun indice d'intervention d'un tiers n'a été relevé."
+        },
+        "es": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Una placa de bronce con el nombre de Choi Sehyun, el alumno becado que falleció en febrero de 2025, cuelga ya en el vestíbulo principal de la Academia Hanseong.\n\nEl nuevo protocolo contra el acoso ocupa cuarenta páginas. Los alumnos dicen que el orientador para becados, nombrado en abril, es «el primer adulto de aquí que de verdad se da cuenta».\n\n«Su nombre ya está en la pared», cuenta un alumno. «La gente pasa por delante. Algunos se paran».\n\nLa investigación policial sobre la muerte de Park Jimin, hijo del alcalde, se cerró en marzo. No se hallaron indicios de intervención de terceros.",
+          "proposed": "Una placa de bronce con el nombre de Choi Sehyun, el alumno becado que falleció en febrero de 2025, cuelga ya en el vestíbulo principal de la Academia Hanseong.\n\nEl nuevo protocolo contra el acoso ocupa cuarenta páginas. Los alumnos dicen que el orientador para becados, nombrado en abril, es «el primer adulto de aquí que de verdad se da cuenta».\n\n«Su nombre ya está en la pared», cuenta un alumno. «La gente pasa por delante. Algunos se paran».\n\nLa investigación policial sobre la muerte de Park Jimin, hijo del alcalde, se cerró en marzo. No se hallaron indicios de intervención de terceros."
+        }
+      }
+    },
+    {
+      "path": "localization/review/web-03.json",
+      "key": "web/w_courier_arrest/title",
+      "platform": "Safari",
+      "record": "w_courier_arrest",
+      "source": "Detective arrested in death of mayor’s son",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Un inspecteur arrêté dans l'affaire de la mort du fils du maire",
+          "proposed": "Un inspecteur arrêté dans l'affaire de la mort du fils du maire"
+        },
+        "es": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Detenido un inspector de policía por la muerte del hijo del alcalde",
+          "proposed": "Detenido un inspector de policía por la muerte del hijo del alcalde"
+        }
+      }
+    },
+    {
+      "path": "localization/review/web-03.json",
+      "key": "web/w_courier_arrest/body",
+      "platform": "Safari",
+      "record": "w_courier_arrest",
+      "source": "A police detective was arrested on Saturday in connection with the death of Park Jimin, 17, the son of Mayor Park Geunhee.\n\nKim Seokjin, 33, who led the original investigation, was charged with murder. Police said he was the older half-brother of Choi Sehyun, a Hanseong student who died in 2025.\n\nThe Mayor’s office described the arrest as “justice for our son”.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Un inspecteur de police a été arrêté samedi dans le cadre de l'enquête sur la mort de Park Jimin, 17 ans, fils du maire Park Geunhee.\n\nKim Seokjin, 33 ans, qui dirigeait l'enquête initiale, est poursuivi pour meurtre. D'après la police, il était le demi-frère aîné de Choi Sehyun, un élève de Hanseong décédé en 2025.\n\nLe cabinet du maire a qualifié cette arrestation de « justice pour notre fils ».",
+          "proposed": "Un inspecteur de police a été arrêté samedi dans le cadre de l'enquête sur la mort de Park Jimin, 17 ans, fils du maire Park Geunhee.\n\nKim Seokjin, 33 ans, qui dirigeait l'enquête initiale, est poursuivi pour meurtre. D'après la police, il était le demi-frère aîné de Choi Sehyun, un élève de Hanseong décédé en 2025.\n\nLe cabinet du maire a qualifié cette arrestation de « justice pour notre fils »."
+        },
+        "es": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Un inspector de policía fue detenido el sábado en relación con la muerte de Park Jimin, de 17 años e hijo del alcalde Park Geunhee.\n\nKim Seokjin, de 33 años, que dirigió la investigación inicial, ha sido acusado de asesinato. Según la policía, era el medio hermano mayor de Choi Sehyun, un alumno de Hanseong fallecido en 2025.\n\nEl gabinete del alcalde calificó la detención de «justicia para nuestro hijo».",
+          "proposed": "Un inspector de policía fue detenido el sábado en relación con la muerte de Park Jimin, de 17 años e hijo del alcalde Park Geunhee.\n\nKim Seokjin, de 33 años, que dirigió la investigación inicial, ha sido acusado de asesinato. Según la policía, era el medio hermano mayor de Choi Sehyun, un alumno de Hanseong fallecido en 2025.\n\nEl gabinete del alcalde calificó la detención de «justicia para nuestro hijo»."
+        }
+      }
+    },
+    {
+      "path": "localization/review/web-03.json",
+      "key": "web/w_courier_trial/title",
+      "platform": "Safari",
+      "record": "w_courier_trial",
+      "source": "Trial of former detective to open next month",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Le procès de l'ancien inspecteur s'ouvrira le mois prochain",
+          "proposed": "Le procès de l'ancien inspecteur s'ouvrira le mois prochain"
+        },
+        "es": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "El juicio del exdetective comenzará el próximo mes",
+          "proposed": "El juicio del exdetective comenzará el próximo mes"
+        }
+      }
+    },
+    {
+      "path": "localization/review/web-03.json",
+      "key": "web/w_courier_trial/body",
+      "platform": "Safari",
+      "record": "w_courier_trial",
+      "source": "The trial of Kim Seokjin, the former detective accused of killing Park Jimin, will open in October.\n\nThe case has divided the city. Hanseong Academy, which has since unveiled a memorial plaque to Choi Sehyun, declined to comment.\n\nMr. Park, who resigned as mayor in March, is expected to attend every day.",
+      "locales": {
+        "fr": {
+          "status": "REGISTER",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Natural French press phrasing for declining comment.",
+          "existing": "Le procès de Kim Seokjin, l'ancien inspecteur accusé d'avoir tué Park Jimin, s'ouvrira en octobre.\n\nL'affaire divise la ville. L'académie Hanseong, qui a depuis inauguré une plaque en hommage à Choi Sehyun, a refusé de faire des commentaires.\n\nM. Park, qui a démissionné de ses fonctions de maire en mars, devrait assister à toutes les audiences.",
+          "proposed": "Le procès de Kim Seokjin, l'ancien inspecteur accusé d'avoir tué Park Jimin, s'ouvrira en octobre.\n\nL'affaire divise la ville. L'académie Hanseong, qui a depuis inauguré une plaque en hommage à Choi Sehyun, n'a pas souhaité faire de commentaire.\n\nM. Park, qui a démissionné de ses fonctions de maire en mars, devrait assister à toutes les audiences."
+        },
+        "es": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "El juicio de Kim Seokjin, el exdetective acusado de matar a Park Jimin, comenzará en octubre.\n\nEl caso ha dividido a la ciudad. La Academia Hanseong, que desde entonces ha inaugurado una placa en memoria de Choi Sehyun, ha declinado hacer comentarios.\n\nSe espera que el señor Park, que dimitió como alcalde en marzo, asista a todas las sesiones.",
+          "proposed": "El juicio de Kim Seokjin, el exdetective acusado de matar a Park Jimin, comenzará en octubre.\n\nEl caso ha dividido a la ciudad. La Academia Hanseong, que desde entonces ha inaugurado una placa en memoria de Choi Sehyun, ha declinado hacer comentarios.\n\nSe espera que el señor Park, que dimitió como alcalde en marzo, asista a todas las sesiones."
+        }
+      }
+    },
+    {
+      "path": "localization/review/web-03.json",
+      "key": "web/w_gate/title",
+      "platform": "Safari",
+      "record": "w_gate",
+      "source": "Visiting or collecting a student",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Rendre visite à un élève ou venir le chercher",
+          "proposed": "Rendre visite à un élève ou venir le chercher"
+        },
+        "es": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Visitas y recogida de alumnos",
+          "proposed": "Visitas y recogida de alumnos"
+        }
+      }
+    },
+    {
+      "path": "localization/review/web-03.json",
+      "key": "web/w_gate/body",
+      "platform": "Safari",
+      "record": "w_gate",
+      "source": "**Visitors** sign in at the Main Building security desk, 08:00–17:00, with photo ID.\n\n**Collecting a student** during the school day: come to the side entrance of Hall A, next to the car park, and give the student’s name and form number at the desk.\n\n**After 17:00** the main gate is staffed by security. Residence hall visits end at 20:00.\n\nThe school office is open Monday to Friday, 08:00–17:00.",
+      "locales": {
+        "fr": {
+          "status": "REWRITE",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Remove awkward repeated avec in the visitor instructions.",
+          "existing": "**Visiteurs :** présentez-vous au poste de sécurité du bâtiment principal, de 8 h à 17 h, avec une pièce d'identité avec photo.\n\n**Pour récupérer un élève** pendant la journée scolaire : rendez-vous à l'entrée latérale du hall A, près du parking, et indiquez son nom et son numéro de classe à l'accueil.\n\n**Après 17 h**, le portail principal reste surveillé par un agent de sécurité. Les visites aux résidences prennent fin à 20 h.\n\nLe secrétariat est ouvert du lundi au vendredi de 8 h à 17 h.",
+          "proposed": "**Visiteurs :** présentez-vous au poste de sécurité du bâtiment principal, de 8 h à 17 h, munis d'une pièce d'identité comportant une photo.\n\n**Pour récupérer un élève** pendant la journée scolaire : rendez-vous à l'entrée latérale du hall A, près du parking, et indiquez son nom et son numéro de classe à l'accueil.\n\n**Après 17 h**, le portail principal reste surveillé par un agent de sécurité. Les visites aux résidences prennent fin à 20 h.\n\nLe secrétariat est ouvert du lundi au vendredi de 8 h à 17 h."
+        },
+        "es": {
+          "status": "REGION",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Use Spain parking terminology.",
+          "existing": "**Visitantes:** regístrense en el puesto de seguridad del edificio principal, de 08:00 a 17:00, con un documento de identidad con fotografía.\n\n**Recogida de alumnos** durante la jornada escolar: acudan a la entrada lateral del hall A, junto al estacionamiento, e indiquen en recepción el nombre y el número de clase del alumno.\n\n**Después de las 17:00**, habrá personal de seguridad en la entrada principal. Las visitas a las residencias terminan a las 20:00.\n\nSecretaría abre de lunes a viernes de 08:00 a 17:00.",
+          "proposed": "**Visitantes:** regístrense en el puesto de seguridad del edificio principal, de 08:00 a 17:00, con un documento de identidad con fotografía.\n\n**Recogida de alumnos** durante la jornada escolar: acudan a la entrada lateral del hall A, junto al aparcamiento, e indiquen en recepción el nombre y el número de clase del alumno.\n\n**Después de las 17:00**, habrá personal de seguridad en la entrada principal. Las visitas a las residencias terminan a las 20:00.\n\nSecretaría abre de lunes a viernes de 08:00 a 17:00."
+        }
+      }
+    },
+    {
+      "path": "localization/review/web-03.json",
+      "key": "web/w_sorae/title",
+      "platform": "Safari",
+      "record": "w_sorae",
+      "source": "Reservations",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Réservations",
+          "proposed": "Réservations"
+        },
+        "es": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Reservas",
+          "proposed": "Reservas"
+        }
+      }
+    },
+    {
+      "path": "localization/review/web-03.json",
+      "key": "web/w_sorae/body",
+      "platform": "Safari",
+      "record": "w_sorae",
+      "source": "**Opening hours**\nLunch 11:30–14:30 | Dinner 17:30–22:00\nClosed Mondays.\n\n**Reservations**\nPrivate dining rooms seat 4–10 guests. Please call to reserve. We recommend booking at least one week ahead for Saturday evenings.\n\nCelebrating a birthday? Let us know when booking if you plan to bring a cake. We can refrigerate it until your table is ready.",
+      "locales": {
+        "fr": {
+          "status": "AUTHOR_REVIEW",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Legacy French restaurant wording is concise and idiomatic; preserve it.",
+          "existing": "**Horaires**\nDéjeuner 11 h 30–14 h 30 | Dîner 17 h 30–22 h\nFermé le lundi.\n\n**Réservations**\nNos salons privés accueillent de 4 à 10 personnes. Merci de réserver par téléphone. Pour le samedi soir, nous vous conseillons de réserver au moins une semaine à l'avance.\n\nUn anniversaire à fêter ? Précisez lors de votre réservation si vous apportez un gâteau. Nous pourrons le conserver au réfrigérateur jusqu'à ce que votre table soit prête.",
+          "proposed": "**Horaires**\nDéjeuner 11 h 30–14 h 30 | Dîner 17 h 30–22 h\nFermé le lundi.\n\n**Réservations**\nNos salons privés accueillent de 4 à 10 personnes. Merci de réserver par téléphone. Pour le samedi soir, nous vous conseillons de réserver au moins une semaine à l'avance.\n\nUn anniversaire à fêter ? Précisez lors de votre réservation si vous apportez un gâteau. Nous pourrons le conserver au réfrigérateur jusqu'à ce que votre table soit prête.",
+          "effectiveLegacy": "**Horaires**\nDéjeuner 11h30–14h30 | Dîner 17h30–22h\nFermé le lundi.\n\n**Réservations**\nSalons privés de 4 à 10 couverts. Réservation par téléphone. Pour le samedi soir, nous vous conseillons de réserver au moins une semaine à l'avance.\n\nUn anniversaire ? Prévenez-nous à la réservation si vous apportez un gâteau. Nous pourrons le conserver au frais jusqu'à votre arrivée."
+        },
+        "es": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "**Horario**\nComida 11:30–14:30 | Cena 17:30–22:00\nCerrado los lunes.\n\n**Reservas**\nNuestros comedores privados tienen capacidad para entre 4 y 10 personas. Reserva por teléfono. Para los sábados por la noche, recomendamos reservar con al menos una semana de antelación.\n\n¿Celebras un cumpleaños? Avísanos al reservar si vas a traer una tarta. Podemos guardarla en la nevera hasta que esté lista tu mesa.",
+          "proposed": "**Horario**\nComida 11:30–14:30 | Cena 17:30–22:00\nCerrado los lunes.\n\n**Reservas**\nNuestros comedores privados tienen capacidad para entre 4 y 10 personas. Reserva por teléfono. Para los sábados por la noche, recomendamos reservar con al menos una semana de antelación.\n\n¿Celebras un cumpleaños? Avísanos al reservar si vas a traer una tarta. Podemos guardarla en la nevera hasta que esté lista tu mesa."
+        }
+      }
+    },
+    {
+      "path": "localization/review/web-03.json",
+      "key": "web/w_photoform/title",
+      "platform": "Safari",
+      "record": "w_photoform",
+      "source": "Report an image of a student",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Signaler une image d'un élève",
+          "proposed": "Signaler une image d'un élève"
+        },
+        "es": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Denunciar una imagen de un alumno",
+          "proposed": "Denunciar una imagen de un alumno"
+        }
+      }
+    },
+    {
+      "path": "localization/review/web-03.json",
+      "key": "web/w_photoform/body",
+      "platform": "Safari",
+      "record": "w_photoform",
+      "source": "If a photo or video of you, or of another student, has been posted without permission, tell us. You can report it even if you are not the person in it.\n\n**How to report**\nFill in the form at the pastoral office, or email the council secretary with a link or a screenshot. Say which image it is and where it was posted.\n\n**What happens next**\n- Images on school or council accounts are removed the same day.\n- For other accounts, the pastoral office contacts the platform and the families of the students involved. We aim to reply within **two school days**.\n- We cannot remove posts from accounts the school does not run.\n\n**If it is happening now**\nSpeak to any member of staff. You do not have to wait for the form.",
+      "locales": {
+        "fr": {
+          "status": "REGISTER",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Natural school-day deadline phrasing.",
+          "existing": "Si une photo ou une vidéo de toi ou d'un autre élève a été publiée sans autorisation, signale-le-nous. Tu peux faire un signalement même si tu ne figures pas sur l'image.\n\n**Comment signaler**\nRemplis le formulaire au bureau de la vie scolaire ou envoie un mail à la secrétaire du conseil avec un lien ou une capture. Précise de quelle image il s'agit et où elle a été publiée.\n\n**Que se passe-t-il ensuite ?**\n- Les images publiées sur les comptes du lycée ou du conseil sont supprimées le jour même.\n- Pour les autres comptes, la vie scolaire contacte la plateforme et les familles des élèves concernés. Nous nous efforçons de répondre sous **deux jours de classe**.\n- Nous ne pouvons pas supprimer les publications des comptes que le lycée ne gère pas.\n\n**Si cela se passe en ce moment**\nAdresse-toi à un membre du personnel. Tu n'as pas besoin d'attendre de remplir le formulaire.",
+          "proposed": "Si une photo ou une vidéo de toi ou d'un autre élève a été publiée sans autorisation, signale-le-nous. Tu peux faire un signalement même si tu ne figures pas sur l'image.\n\n**Comment signaler**\nRemplis le formulaire au bureau de la vie scolaire ou envoie un mail à la secrétaire du conseil avec un lien ou une capture. Précise de quelle image il s'agit et où elle a été publiée.\n\n**Que se passe-t-il ensuite ?**\n- Les images publiées sur les comptes du lycée ou du conseil sont supprimées le jour même.\n- Pour les autres comptes, la vie scolaire contacte la plateforme et les familles des élèves concernés. Nous nous efforçons de répondre dans un délai de **deux jours scolaires**.\n- Nous ne pouvons pas supprimer les publications des comptes que le lycée ne gère pas.\n\n**Si cela se passe en ce moment**\nAdresse-toi à un membre du personnel. Tu n'as pas besoin d'attendre de remplir le formulaire."
+        },
+        "es": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Si han publicado sin permiso una foto o un vídeo tuyo o de otro alumno, avísanos. Puedes denunciarlo aunque no seas la persona que aparece.\n\n**Cómo denunciarlo**\nRellena el formulario en el servicio de convivencia o envía un correo a la secretaria del consejo con un enlace o una captura. Indica de qué imagen se trata y dónde se publicó.\n\n**Qué pasa después**\n- Las imágenes publicadas en cuentas del colegio o del consejo se retiran ese mismo día.\n- En el caso de otras cuentas, el servicio de convivencia contacta con la plataforma y con las familias de los alumnos implicados. Intentamos responder en un plazo de **dos días lectivos**.\n- No podemos eliminar publicaciones de cuentas que el centro no administra.\n\n**Si está ocurriendo ahora mismo**\nHabla con cualquier miembro del personal. No hace falta esperar a rellenar el formulario.",
+          "proposed": "Si han publicado sin permiso una foto o un vídeo tuyo o de otro alumno, avísanos. Puedes denunciarlo aunque no seas la persona que aparece.\n\n**Cómo denunciarlo**\nRellena el formulario en el servicio de convivencia o envía un correo a la secretaria del consejo con un enlace o una captura. Indica de qué imagen se trata y dónde se publicó.\n\n**Qué pasa después**\n- Las imágenes publicadas en cuentas del colegio o del consejo se retiran ese mismo día.\n- En el caso de otras cuentas, el servicio de convivencia contacta con la plataforma y con las familias de los alumnos implicados. Intentamos responder en un plazo de **dos días lectivos**.\n- No podemos eliminar publicaciones de cuentas que el centro no administra.\n\n**Si está ocurriendo ahora mismo**\nHabla con cualquier miembro del personal. No hace falta esperar a rellenar el formulario."
+        }
+      }
+    },
+    {
+      "path": "localization/review/web-03.json",
+      "key": "web/w_showcase/title",
+      "platform": "Safari",
+      "record": "w_showcase",
+      "source": "Dance club: spring showcase rehearsals",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Club de danse : répétitions du spectacle de printemps",
+          "proposed": "Club de danse : répétitions du spectacle de printemps"
+        },
+        "es": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Club de baile: ensayos del espectáculo de primavera",
+          "proposed": "Club de baile: ensayos del espectáculo de primavera"
+        }
+      }
+    },
+    {
+      "path": "localization/review/web-03.json",
+      "key": "web/w_showcase/body",
+      "platform": "Safari",
+      "record": "w_showcase",
+      "source": "**Spring showcase — Friday 20 March, Hall A**\n\nRehearsals: Tuesday and Thursday, 18:30–20:30, Studio B. Senior dancers may be asked to stay for the closing number.\n\nRehearsal leads: Jung Hoseok and Baek Yuna.\n\nEquipment update: one of the Studio B speakers is being repaired. Students using the studio outside rehearsal times should bring their own speaker.",
+      "locales": {
+        "fr": {
+          "status": "AUTHOR_REVIEW",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Legacy version uses bâtiment A where the bundle says hall A. Preserve pending institution-location glossary review.",
+          "existing": "**Spectacle de printemps — vendredi 20 mars, hall A**\n\nRépétitions : mardi et jeudi, de 18 h 30 à 20 h 30, studio B. Les danseurs de terminale pourront être amenés à rester pour le numéro final.\n\nResponsables des répétitions : Jung Hoseok et Baek Yuna.\n\nMatériel : l'une des enceintes du studio B est en réparation. Les élèves qui utilisent le studio en dehors des répétitions doivent apporter leur propre enceinte.",
+          "proposed": "**Spectacle de printemps — vendredi 20 mars, hall A**\n\nRépétitions : mardi et jeudi, de 18 h 30 à 20 h 30, studio B. Les danseurs de terminale pourront être amenés à rester pour le numéro final.\n\nResponsables des répétitions : Jung Hoseok et Baek Yuna.\n\nMatériel : l'une des enceintes du studio B est en réparation. Les élèves qui utilisent le studio en dehors des répétitions doivent apporter leur propre enceinte.",
+          "effectiveLegacy": "**Spectacle de printemps — vendredi 20 mars, bâtiment A**\n\nRépétitions : mardi et jeudi, 18h30–20h30, studio B. Les terminales pourront être amenés à rester pour le numéro final.\n\nResponsables des répétitions : Jung Hoseok et Baek Yuna.\n\nMatériel : l'une des enceintes du studio B est en réparation. Les élèves utilisant le studio en dehors des répétitions doivent apporter leur propre enceinte."
+        },
+        "es": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "**Espectáculo de primavera — viernes 20 de marzo, hall A**\n\nEnsayos: martes y jueves, de 18:30 a 20:30, estudio B. Puede que los bailarines de último curso tengan que quedarse para ensayar el número final.\n\nResponsables de los ensayos: Jung Hoseok y Baek Yuna.\n\nMaterial: uno de los altavoces del estudio B está en reparación. Los alumnos que utilicen el estudio fuera del horario de ensayos deberán traer su propio altavoz.",
+          "proposed": "**Espectáculo de primavera — viernes 20 de marzo, hall A**\n\nEnsayos: martes y jueves, de 18:30 a 20:30, estudio B. Puede que los bailarines de último curso tengan que quedarse para ensayar el número final.\n\nResponsables de los ensayos: Jung Hoseok y Baek Yuna.\n\nMaterial: uno de los altavoces del estudio B está en reparación. Los alumnos que utilicen el estudio fuera del horario de ensayos deberán traer su propio altavoz."
+        }
+      }
+    },
+    {
+      "path": "localization/review/web-03.json",
+      "key": "web/w_transfer/title",
+      "platform": "Safari",
+      "record": "w_transfer",
+      "source": "Leaving Hanseong: transfer requests",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Quitter Hanseong : demandes de changement d'établissement",
+          "proposed": "Quitter Hanseong : demandes de changement d'établissement"
+        },
+        "es": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Dejar Hanseong: solicitudes de traslado",
+          "proposed": "Dejar Hanseong: solicitudes de traslado"
+        }
+      }
+    },
+    {
+      "path": "localization/review/web-03.json",
+      "key": "web/w_transfer/body",
+      "platform": "Safari",
+      "record": "w_transfer",
+      "source": "Students who wish to move to another school should write to the Principal. The school office will acknowledge your request within five school days.\n\n**Scholarship students**\nA transfer during the school year needs the approval of the scholarship foundation as well as the school. Most requests are considered at the end of the year.\n\n**Keep a copy**\nKeep a copy of your letter. You can ask the office to date-stamp it when you hand it in.\n\nYou are welcome to talk to the pastoral office before you decide.",
+      "locales": {
+        "fr": {
+          "status": "REGISTER",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Natural school-day deadline phrasing.",
+          "existing": "Les élèves qui souhaitent changer d'établissement doivent adresser une demande écrite au proviseur. Le secrétariat en accusera réception dans un délai de cinq jours de classe.\n\n**Élèves boursiers**\nUn changement d'établissement en cours d'année nécessite l'accord de la fondation qui finance la bourse et celui du lycée. La plupart des demandes sont examinées en fin d'année.\n\n**Conservez un exemplaire**\nGardez une copie de votre lettre. Vous pouvez demander au secrétariat de la dater et de la tamponner lors du dépôt.\n\nVous pouvez consulter le service de la vie scolaire avant de prendre votre décision.",
+          "proposed": "Les élèves qui souhaitent changer d'établissement doivent adresser une demande écrite au proviseur. Le secrétariat en accusera réception dans un délai de cinq jours scolaires.\n\n**Élèves boursiers**\nUn changement d'établissement en cours d'année nécessite l'accord de la fondation qui finance la bourse et celui du lycée. La plupart des demandes sont examinées en fin d'année.\n\n**Conservez un exemplaire**\nGardez une copie de votre lettre. Vous pouvez demander au secrétariat de la dater et de la tamponner lors du dépôt.\n\nVous pouvez consulter le service de la vie scolaire avant de prendre votre décision."
+        },
+        "es": {
+          "status": "REWRITE",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Avoid repeating the same copy noun in consecutive lines.",
+          "existing": "Los alumnos que deseen trasladarse a otro centro deben presentar una solicitud por escrito al director. Secretaría acusará recibo en un plazo de cinco días lectivos.\n\n**Alumnos becados**\nUn traslado durante el curso requiere la aprobación tanto de la fundación que concede la beca como del colegio. La mayoría de las solicitudes se estudian al finalizar el curso.\n\n**Conserva una copia**\nGuarda una copia de tu carta. Puedes pedir en secretaría que la sellen con la fecha al entregarla.\n\nSi lo deseas, puedes consultar al servicio de convivencia antes de tomar una decisión.",
+          "proposed": "Los alumnos que deseen trasladarse a otro centro deben presentar una solicitud por escrito al director. Secretaría acusará recibo en un plazo de cinco días lectivos.\n\n**Alumnos becados**\nUn traslado durante el curso requiere la aprobación tanto de la fundación que concede la beca como del colegio. La mayoría de las solicitudes se estudian al finalizar el curso.\n\n**Conserva una copia**\nGuarda un ejemplar de tu carta. Puedes pedir en secretaría que la sellen con la fecha al entregarla.\n\nSi lo deseas, puedes consultar al servicio de convivencia antes de tomar una decisión."
+        }
+      }
+    },
+    {
+      "path": "localization/review/web-03.json",
+      "key": "web/w_maths/title",
+      "platform": "Safari",
+      "record": "w_maths",
+      "source": "Choi Sehyun wins the regional mathematics olympiad",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Choi Sehyun remporte les olympiades régionales de mathématiques",
+          "proposed": "Choi Sehyun remporte les olympiades régionales de mathématiques"
+        },
+        "es": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Choi Sehyun gana la olimpiada regional de matemáticas",
+          "proposed": "Choi Sehyun gana la olimpiada regional de matemáticas"
+        }
+      }
+    },
+    {
+      "path": "localization/review/web-03.json",
+      "key": "web/w_maths/body",
+      "platform": "Safari",
+      "record": "w_maths",
+      "source": "Congratulations to Choi Sehyun on taking first place at Saturday's regional mathematics olympiad.\n\nHis solution to the final problem used a single triangular diagram to compare the loads on two supports. The solution is displayed in the library. Students are encouraged to attempt the question before reading it.",
+      "locales": {
+        "fr": {
+          "status": "AUTHOR_REVIEW",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Legacy wording is natural and preserves the mathematical details.",
+          "existing": "Félicitations à Choi Sehyun, qui a décroché la première place aux olympiades régionales de mathématiques samedi.\n\nPour résoudre le dernier problème, il a utilisé un seul schéma triangulaire permettant de comparer les charges exercées sur deux appuis. Sa solution est affichée à la bibliothèque. Les élèves sont invités à tenter de résoudre le problème avant de consulter le corrigé.",
+          "proposed": "Félicitations à Choi Sehyun, qui a décroché la première place aux olympiades régionales de mathématiques samedi.\n\nPour résoudre le dernier problème, il a utilisé un seul schéma triangulaire permettant de comparer les charges exercées sur deux appuis. Sa solution est affichée à la bibliothèque. Les élèves sont invités à tenter de résoudre le problème avant de consulter le corrigé.",
+          "effectiveLegacy": "Félicitations à Choi Sehyun, qui a remporté samedi les olympiades régionales de mathématiques.\n\nPour le dernier problème, il a comparé les charges sur deux appuis à l'aide d'un seul schéma triangulaire. Sa solution est affichée à la bibliothèque. Les élèves sont invités à essayer de résoudre le problème avant de la consulter."
+        },
+        "es": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Enhorabuena a Choi Sehyun por haber conseguido el primer puesto en la olimpiada regional de matemáticas del sábado.\n\nPara resolver el último problema, utilizó un único diagrama triangular con el que comparó las cargas sobre dos apoyos. Su solución está expuesta en la biblioteca. Animamos al alumnado a intentar resolver el ejercicio antes de consultarla.",
+          "proposed": "Enhorabuena a Choi Sehyun por haber conseguido el primer puesto en la olimpiada regional de matemáticas del sábado.\n\nPara resolver el último problema, utilizó un único diagrama triangular con el que comparó las cargas sobre dos apoyos. Su solución está expuesta en la biblioteca. Animamos al alumnado a intentar resolver el ejercicio antes de consultarla."
+        }
+      }
+    },
+    {
+      "path": "localization/review/web-03.json",
+      "key": "web/w_flowers/title",
+      "platform": "Safari",
+      "record": "w_flowers",
+      "source": "Opening hours and orders",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Horaires et commandes",
+          "proposed": "Horaires et commandes"
+        },
+        "es": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Horario y pedidos",
+          "proposed": "Horario y pedidos"
+        }
+      }
+    },
+    {
+      "path": "localization/review/web-03.json",
+      "key": "web/w_flowers/body",
+      "platform": "Safari",
+      "record": "w_flowers",
+      "source": "Open daily from 07:00. Sunday closing time: 13:00.\n\nWhite chrysanthemum bouquets for columbarium visits are available every morning, wrapped without decoration. No advance booking needed.\n\nFor weddings and events, please place your order at least three days in advance.",
+      "locales": {
+        "fr": {
+          "status": "AUTHOR_REVIEW",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Legacy version has a natural terse florist-notice register; preserve it.",
+          "existing": "Ouvert tous les jours à partir de 7 h. Fermeture le dimanche à 13 h.\n\nDes bouquets de chrysanthèmes blancs pour les visites au columbarium sont disponibles chaque matin, dans un emballage sobre. Aucune réservation nécessaire.\n\nPour les mariages et événements, merci de passer commande au moins trois jours à l'avance.",
+          "proposed": "Ouvert tous les jours à partir de 7 h. Fermeture le dimanche à 13 h.\n\nDes bouquets de chrysanthèmes blancs pour les visites au columbarium sont disponibles chaque matin, dans un emballage sobre. Aucune réservation nécessaire.\n\nPour les mariages et événements, merci de passer commande au moins trois jours à l'avance.",
+          "effectiveLegacy": "Ouvert tous les jours dès 7h. Fermeture le dimanche à 13h.\n\nBouquets de chrysanthèmes blancs pour le columbarium disponibles chaque matin, emballage sobre. Sans réservation.\n\nMariages et événements : commande au moins trois jours à l'avance."
+        },
+        "es": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Abierto todos los días desde las 07:00. Los domingos cerramos a las 13:00.\n\nCada mañana disponemos de ramos de crisantemos blancos para visitas al columbario, envueltos sin adornos. No hace falta reservar.\n\nPara bodas y otros eventos, haz tu pedido con al menos tres días de antelación.",
+          "proposed": "Abierto todos los días desde las 07:00. Los domingos cerramos a las 13:00.\n\nCada mañana disponemos de ramos de crisantemos blancos para visitas al columbario, envueltos sin adornos. No hace falta reservar.\n\nPara bodas y otros eventos, haz tu pedido con al menos tres días de antelación."
+        }
+      }
+    },
+    {
+      "path": "localization/review/web-03.json",
+      "key": "web/w_auction/title",
+      "platform": "Safari",
+      "record": "w_auction",
+      "source": "Hanseong’s winter fundraiser, in pictures",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "La collecte d'hiver de Hanseong, en images",
+          "proposed": "La collecte d'hiver de Hanseong, en images"
+        },
+        "es": {
+          "status": "REGISTER",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Use a natural fundraising-event headline consistent with the body.",
+          "existing": "La recaudación de invierno de Hanseong, en imágenes",
+          "proposed": "La campaña benéfica de invierno de Hanseong, en imágenes"
+        }
+      }
+    },
+    {
+      "path": "localization/review/web-03.json",
+      "key": "web/w_auction/body",
+      "platform": "Safari",
+      "record": "w_auction",
+      "source": "More than four hundred parents, pupils and former students crowded outside the west gym at Hanseong Academy on Friday evening, 12 December, for the school’s winter fundraiser.\n\nThe raffle ran forty minutes over. The hotteok stall sold out by a quarter past seven. Former student Min Yoongi ran the sound desk, and the Year 11 basketball team decorated the school bus.\n\nThe evening raised 31 million won for the scholarship fund, the school said.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Plus de quatre cents parents, élèves et anciens élèves se sont rassemblés devant le gymnase ouest de l'académie Hanseong vendredi 12 décembre au soir, à l'occasion de la collecte d'hiver du lycée.\n\nLa tombola a duré quarante minutes de plus que prévu. Le stand de hotteok n'avait plus rien à vendre à 19 h 15. Min Yoongi, ancien élève, s'occupait de la régie son, tandis que l'équipe de basket des premières avait décoré le bus scolaire.\n\nLa soirée a permis de récolter 31 millions de wons pour le fonds de bourses, selon le lycée.",
+          "proposed": "Plus de quatre cents parents, élèves et anciens élèves se sont rassemblés devant le gymnase ouest de l'académie Hanseong vendredi 12 décembre au soir, à l'occasion de la collecte d'hiver du lycée.\n\nLa tombola a duré quarante minutes de plus que prévu. Le stand de hotteok n'avait plus rien à vendre à 19 h 15. Min Yoongi, ancien élève, s'occupait de la régie son, tandis que l'équipe de basket des premières avait décoré le bus scolaire.\n\nLa soirée a permis de récolter 31 millions de wons pour le fonds de bourses, selon le lycée."
+        },
+        "es": {
+          "status": "REGISTER",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Natural fundraising-event language.",
+          "existing": "Más de cuatrocientos padres, alumnos y antiguos alumnos se congregaron frente al gimnasio oeste de la Academia Hanseong la noche del viernes 12 de diciembre con motivo de la recaudación de invierno.\n\nEl sorteo se alargó cuarenta minutos. El puesto de hotteok agotó todas sus existencias a las 19:15. El antiguo alumno Min Yoongi se encargó del sonido y el equipo de baloncesto de penúltimo curso decoró el autobús escolar.\n\nLa velada recaudó 31 millones de wones para el fondo de becas, según el colegio.",
+          "proposed": "Más de cuatrocientos padres, alumnos y antiguos alumnos se congregaron frente al gimnasio oeste de la Academia Hanseong la noche del viernes 12 de diciembre con motivo de la campaña benéfica de invierno del centro.\n\nEl sorteo se alargó cuarenta minutos. El puesto de hotteok agotó todas sus existencias a las 19:15. El antiguo alumno Min Yoongi se encargó del sonido y el equipo de baloncesto de penúltimo curso decoró el autobús escolar.\n\nLa velada recaudó 31 millones de wones para el fondo de becas, según el colegio."
+        }
+      }
+    },
+    {
+      "path": "localization/review/web-04.json",
+      "key": "web/w_ao3/title",
+      "platform": "Safari",
+      "record": "w_ao3",
+      "source": "Archive of Our Own",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Archive of Our Own",
+          "proposed": "Archive of Our Own"
+        },
+        "es": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Archive of Our Own",
+          "proposed": "Archive of Our Own"
+        }
+      }
+    },
+    {
+      "path": "localization/review/web-04.json",
+      "key": "web/w_ao3/body",
+      "platform": "Safari",
+      "record": "w_ao3",
+      "source": "Browse the BTS bookshelf.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Parcourir les œuvres BTS.",
+          "proposed": "Parcourir les œuvres BTS."
+        },
+        "es": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Explorar las obras de BTS.",
+          "proposed": "Explorar las obras de BTS."
+        }
+      }
+    },
+    {
+      "path": "localization/review/web-04.json",
+      "key": "web/w_ao3_author/title",
+      "platform": "Safari",
+      "record": "w_ao3_author",
+      "source": "artygguk",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "artygguk",
+          "proposed": "artygguk"
+        },
+        "es": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "artygguk",
+          "proposed": "artygguk"
+        }
+      }
+    },
+    {
+      "path": "localization/review/web-04.json",
+      "key": "web/w_ao3_author/body",
+      "platform": "Safari",
+      "record": "w_ao3_author",
+      "source": "Visit artygguk on Archive of Our Own.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Retrouver artygguk sur Archive of Our Own.",
+          "proposed": "Retrouver artygguk sur Archive of Our Own."
+        },
+        "es": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Visitar a artygguk en Archive of Our Own.",
+          "proposed": "Visitar a artygguk en Archive of Our Own."
+        }
+      }
+    },
+    {
+      "path": "localization/review/web-04.json",
+      "key": "web/w_courier_updates/title",
+      "platform": "Safari",
+      "record": "w_courier_updates",
+      "source": "Hanseong: what people are saying",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Hanseong : ce qui se dit",
+          "proposed": "Hanseong : ce qui se dit"
+        },
+        "es": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Hanseong: lo que se comenta",
+          "proposed": "Hanseong: lo que se comenta"
+        }
+      }
+    },
+    {
+      "path": "localization/review/web-04.json",
+      "key": "web/w_courier_updates/body",
+      "platform": "Safari",
+      "record": "w_courier_updates",
+      "source": "Dated posts from the people at Hanseong, gathered by the education desk. We include a post when we can confirm who wrote it and when. Newest first.",
+      "locales": {
+        "fr": {
+          "status": "REGISTER",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Natural newsroom explanation of verification and display order.",
+          "existing": "Publications datées des personnes de Hanseong, recueillies par notre rubrique éducation. Nous les publions lorsque nous pouvons confirmer leur auteur et leur date. De la plus récente à la plus ancienne.",
+          "proposed": "Notre rubrique Éducation rassemble ici les publications de personnes liées à Hanseong, après vérification de leur auteur et de leur date. Les plus récentes apparaissent en premier."
+        },
+        "es": {
+          "status": "REGISTER",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Natural newsroom explanation of verification and display order.",
+          "existing": "Publicaciones fechadas de personas de Hanseong, recopiladas por la sección de educación. Incluimos cada publicación cuando podemos confirmar quién la escribió y cuándo. Las más recientes primero.",
+          "proposed": "La sección de Educación reúne aquí publicaciones fechadas de personas vinculadas a Hanseong. Solo las incluimos si podemos verificar quién las escribió y cuándo. Las más recientes aparecen primero."
+        }
+      }
+    },
+    {
+      "path": "localization/review/web-04.json",
+      "key": "web/w_courier_budget/title",
+      "platform": "Safari",
+      "record": "w_courier_budget",
+      "source": "Mayor Park’s budget enters a second week of hearings",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Le budget du maire Park entre dans sa deuxième semaine d'examen",
+          "proposed": "Le budget du maire Park entre dans sa deuxième semaine d'examen"
+        },
+        "es": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "El presupuesto del alcalde Park entra en su segunda semana de debate",
+          "proposed": "El presupuesto del alcalde Park entra en su segunda semana de debate"
+        }
+      }
+    },
+    {
+      "path": "localization/review/web-04.json",
+      "key": "web/w_courier_budget/body",
+      "platform": "Safari",
+      "record": "w_courier_budget",
+      "source": "City council members will question officials this week on Mayor Park Geunhee’s 2026 budget, including a plan to fund 120 new scholarship places at private academies.\n\nThe mayor has called the scholarships “the fairest money this city spends”. Opposition members asked on Friday how the academies would be chosen and who would check on the students once they arrived.\n\n“A place is not the same as a welcome,” said council member Ryu Hana, who chairs the education committee.\n\nThe mayor’s office said the scheme would be reviewed after its first year. Hearings continue on Tuesday.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Les conseillers municipaux interrogeront cette semaine les responsables du budget 2026 du maire Park Geunhee, qui prévoit notamment de financer 120 nouvelles places pour des élèves boursiers dans des établissements privés.\n\nLe maire a présenté ces bourses comme « la dépense la plus équitable de cette ville ». Vendredi, l'opposition a demandé comment seraient choisis les établissements et qui assurerait le suivi des élèves après leur arrivée.\n\n« Une place n'est pas synonyme d'accueil », a déclaré Ryu Hana, qui préside la commission municipale de l'éducation.\n\nLe cabinet du maire a indiqué que le dispositif serait évalué au bout d'un an. Les débats se poursuivront mardi.",
+          "proposed": "Les conseillers municipaux interrogeront cette semaine les responsables du budget 2026 du maire Park Geunhee, qui prévoit notamment de financer 120 nouvelles places pour des élèves boursiers dans des établissements privés.\n\nLe maire a présenté ces bourses comme « la dépense la plus équitable de cette ville ». Vendredi, l'opposition a demandé comment seraient choisis les établissements et qui assurerait le suivi des élèves après leur arrivée.\n\n« Une place n'est pas synonyme d'accueil », a déclaré Ryu Hana, qui préside la commission municipale de l'éducation.\n\nLe cabinet du maire a indiqué que le dispositif serait évalué au bout d'un an. Les débats se poursuivront mardi."
+        },
+        "es": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Los concejales interrogarán esta semana a los responsables del presupuesto de 2026 del alcalde Park Geunhee, que incluye un plan para financiar 120 nuevas plazas con beca en centros privados.\n\nEl alcalde ha definido las becas como «el gasto más justo de esta ciudad». El viernes, la oposición preguntó cómo se elegirían los centros y quién supervisaría a los alumnos una vez incorporados.\n\n«Tener una plaza no significa sentirse bienvenido», declaró Ryu Hana, quien preside la comisión de educación.\n\nEl gabinete del alcalde indicó que se evaluaría el programa después del primer año. Los debates continuarán el martes.",
+          "proposed": "Los concejales interrogarán esta semana a los responsables del presupuesto de 2026 del alcalde Park Geunhee, que incluye un plan para financiar 120 nuevas plazas con beca en centros privados.\n\nEl alcalde ha definido las becas como «el gasto más justo de esta ciudad». El viernes, la oposición preguntó cómo se elegirían los centros y quién supervisaría a los alumnos una vez incorporados.\n\n«Tener una plaza no significa sentirse bienvenido», declaró Ryu Hana, quien preside la comisión de educación.\n\nEl gabinete del alcalde indicó que se evaluaría el programa después del primer año. Los debates continuarán el martes."
+        }
+      }
+    },
+    {
+      "path": "localization/review/web-04.json",
+      "key": "web/w_courier_corrections/title",
+      "platform": "Safari",
+      "record": "w_courier_corrections",
+      "source": "Corrections and clarifications",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Rectificatifs et précisions",
+          "proposed": "Rectificatifs et précisions"
+        },
+        "es": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Correcciones y aclaraciones",
+          "proposed": "Correcciones y aclaraciones"
+        }
+      }
+    },
+    {
+      "path": "localization/review/web-04.json",
+      "key": "web/w_courier_corrections/body",
+      "platform": "Safari",
+      "record": "w_courier_corrections",
+      "source": "We correct our mistakes in the article where they appeared and list them here.\n\n**12 February** · *Hanseong roof cameras were not recording on night of student’s death, school says.* An earlier version said the school “had no working cameras”. The fault affected the main building’s roof-access cameras only.\n\n**11 February** · *Mayor’s son found dead at Hanseong Academy.* An earlier version carried a photograph in which two students unconnected to the story could be identified. It has been replaced.\n\nTo report an error, email corrections@seoulcourier.example.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Nous corrigeons nos erreurs dans les articles concernés et les recensons ici.\n\n**12 février** · *Les caméras du toit de Hanseong n'enregistraient pas la nuit du décès, selon le lycée.* Une version antérieure indiquait qu'« aucune caméra ne fonctionnait ». La panne concernait uniquement les caméras de l'accès au toit du bâtiment principal.\n\n**11 février** · *Le fils du maire retrouvé mort au lycée Hanseong.* Une version antérieure comportait une photographie permettant d'identifier deux élèves étrangers à l'affaire. Cette image a été remplacée.\n\nPour signaler une erreur, écrivez à corrections@seoulcourier.example.",
+          "proposed": "Nous corrigeons nos erreurs dans les articles concernés et les recensons ici.\n\n**12 février** · *Les caméras du toit de Hanseong n'enregistraient pas la nuit du décès, selon le lycée.* Une version antérieure indiquait qu'« aucune caméra ne fonctionnait ». La panne concernait uniquement les caméras de l'accès au toit du bâtiment principal.\n\n**11 février** · *Le fils du maire retrouvé mort au lycée Hanseong.* Une version antérieure comportait une photographie permettant d'identifier deux élèves étrangers à l'affaire. Cette image a été remplacée.\n\nPour signaler une erreur, écrivez à corrections@seoulcourier.example."
+        },
+        "es": {
+          "status": "REGISTER",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Idiomatic corrections-page wording.",
+          "existing": "Corregimos nuestros errores en el artículo en el que aparecieron y los recopilamos aquí.\n\n**12 de febrero** · *Las cámaras de la azotea de Hanseong no grababan la noche de la muerte del alumno, según el colegio.* Una versión anterior afirmaba que «ninguna cámara funcionaba». La avería afectaba únicamente a las cámaras del acceso a la azotea del edificio principal.\n\n**11 de febrero** · *Hallan muerto al hijo del alcalde en la Academia Hanseong.* Una versión anterior incluía una fotografía en la que se podía identificar a dos alumnos ajenos al caso. La imagen ha sido sustituida.\n\nPara comunicar un error, escribe a corrections@seoulcourier.example.",
+          "proposed": "Rectificamos los errores en los artículos correspondientes y los recogemos también aquí.\n\n**12 de febrero** · *Las cámaras de la azotea de Hanseong no grababan la noche de la muerte del alumno, según el colegio.* Una versión anterior afirmaba que «ninguna cámara funcionaba». La avería afectaba únicamente a las cámaras del acceso a la azotea del edificio principal.\n\n**11 de febrero** · *Hallan muerto al hijo del alcalde en la Academia Hanseong.* Una versión anterior incluía una fotografía en la que se podía identificar a dos alumnos ajenos al caso. La imagen ha sido sustituida.\n\nPara comunicar un error, escribe a corrections@seoulcourier.example."
+        }
+      }
+    },
+    {
+      "path": "localization/review/web-04.json",
+      "key": "web/w_courier_contact/title",
+      "platform": "Safari",
+      "record": "w_courier_contact",
+      "source": "Contact the newsroom",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Contacter la rédaction",
+          "proposed": "Contacter la rédaction"
+        },
+        "es": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Contactar con la redacción",
+          "proposed": "Contactar con la redacción"
+        }
+      }
+    },
+    {
+      "path": "localization/review/web-04.json",
+      "key": "web/w_courier_contact/body",
+      "platform": "Safari",
+      "record": "w_courier_contact",
+      "source": "**Send us a tip.** If you have information you think we should know, use the secure form on this page or post it to The Seoul Courier, Newsroom, 14 Sejong-daero. You don’t have to give your name. We will never publish a source’s identity without their agreement.\n\n**Documents and recordings.** We check every file before we report on it, including when and where it was made. Tell us what you know about where it came from.\n\n**Education desk.** Moon Iseul covers schools and universities.\n\n**Corrections.** corrections@seoulcourier.example",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "**Transmettez-nous une information.** Si vous disposez d'informations susceptibles de nous intéresser, utilisez le formulaire sécurisé de cette page ou écrivez à The Seoul Courier, Rédaction, 14 Sejong-daero. Vous n'êtes pas tenu de donner votre nom. Nous ne publierons jamais l'identité d'une source sans son accord.\n\n**Documents et enregistrements.** Nous vérifions chaque fichier avant d'en parler, notamment sa date et son lieu de création. Indiquez-nous ce que vous savez de sa provenance.\n\n**Rubrique éducation.** Moon Iseul couvre l'actualité des établissements scolaires et des universités.\n\n**Rectificatifs.** corrections@seoulcourier.example",
+          "proposed": "**Transmettez-nous une information.** Si vous disposez d'informations susceptibles de nous intéresser, utilisez le formulaire sécurisé de cette page ou écrivez à The Seoul Courier, Rédaction, 14 Sejong-daero. Vous n'êtes pas tenu de donner votre nom. Nous ne publierons jamais l'identité d'une source sans son accord.\n\n**Documents et enregistrements.** Nous vérifions chaque fichier avant d'en parler, notamment sa date et son lieu de création. Indiquez-nous ce que vous savez de sa provenance.\n\n**Rubrique éducation.** Moon Iseul couvre l'actualité des établissements scolaires et des universités.\n\n**Rectificatifs.** corrections@seoulcourier.example"
+        },
+        "es": {
+          "status": "REGISTER",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Use a newsroom invitation for information rather than an investigation command.",
+          "existing": "**Envíanos una pista.** Si tienes información que crees que deberíamos conocer, utiliza el formulario seguro de esta página o envíala por correo a The Seoul Courier, Redacción, 14 Sejong-daero. No tienes que dar tu nombre. Nunca publicaremos la identidad de una fuente sin su consentimiento.\n\n**Documentos y grabaciones.** Comprobamos todos los archivos antes de informar sobre ellos, incluida la fecha y el lugar en que se crearon. Cuéntanos qué sabes sobre su procedencia.\n\n**Sección de educación.** Moon Iseul cubre la actualidad de centros escolares y universidades.\n\n**Correcciones.** corrections@seoulcourier.example",
+          "proposed": "**Envíanos información.** Si tienes información que crees que deberíamos conocer, utiliza el formulario seguro de esta página o envíala por correo a The Seoul Courier, Redacción, 14 Sejong-daero. No tienes que dar tu nombre. Nunca publicaremos la identidad de una fuente sin su consentimiento.\n\n**Documentos y grabaciones.** Comprobamos todos los archivos antes de informar sobre ellos, incluida la fecha y el lugar en que se crearon. Cuéntanos qué sabes sobre su procedencia.\n\n**Sección de educación.** Moon Iseul cubre la actualidad de centros escolares y universidades.\n\n**Correcciones.** corrections@seoulcourier.example"
+        }
+      }
+    },
+    {
+      "path": "localization/review/web-04.json",
+      "key": "web/w_hanseong_parents/title",
+      "platform": "Safari",
+      "record": "w_hanseong_parents",
+      "source": "Letter to families · Wednesday 11 February",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Courrier aux familles · mercredi 11 février",
+          "proposed": "Courrier aux familles · mercredi 11 février"
+        },
+        "es": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Carta a las familias · miércoles 11 de febrero",
+          "proposed": "Carta a las familias · miércoles 11 de febrero"
+        }
+      }
+    },
+    {
+      "path": "localization/review/web-04.json",
+      "key": "web/w_hanseong_parents/body",
+      "platform": "Safari",
+      "record": "w_hanseong_parents",
+      "source": "Dear families,\n\nIt is with great sadness that I write to tell you that one of our senior students, Park Jimin, died on the school grounds last night. We are treating this as a tragic accident while the police complete their enquiries.\n\n**Classes.** Classes are suspended on Thursday 12 February. Residence halls remain open and supervised.\n\n**Support.** Counsellors are available in Hall A from 9:00 to 17:00 on Thursday and Friday. Students do not need an appointment.\n\n**Collecting your child.** Please use the side entrance to Hall A and give your child’s form number at the desk.\n\n**The press.** Please do not speak to journalists on the school’s behalf. Enquiries can be sent to the school office.\n\nIf your child has information that could help the police, they can speak to any member of staff, or contact the police directly.\n\nKang Minho, Principal",
+      "locales": {
+        "fr": {
+          "status": "REGISTER",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Natural school communication and location language.",
+          "existing": "Chères familles,\n\nC'est avec une grande tristesse que je vous informe du décès de Park Jimin, élève de terminale, survenu hier soir dans l'enceinte du lycée. Nous considérons qu'il s'agit d'un accident tragique dans l'attente des conclusions de l'enquête de police.\n\n**Cours.** Les cours sont suspendus jeudi 12 février. Les résidences restent ouvertes et surveillées.\n\n**Accompagnement.** Des psychologues sont disponibles au hall A de 9 h à 17 h, jeudi et vendredi. Les élèves peuvent s'y rendre sans rendez-vous.\n\n**Pour récupérer votre enfant.** Merci d'utiliser l'entrée latérale du hall A et d'indiquer le numéro de classe de votre enfant à l'accueil.\n\n**Presse.** Merci de ne pas vous exprimer au nom de l'établissement auprès des journalistes. Les demandes peuvent être adressées au secrétariat.\n\nSi votre enfant dispose d'informations susceptibles d'aider la police, il peut s'adresser à un membre du personnel ou contacter directement la police.\n\nKang Minho, proviseur",
+          "proposed": "Chères familles,\n\nC'est avec une grande tristesse que je vous informe du décès de Park Jimin, élève de terminale, survenu hier soir dans l'enceinte du lycée. Nous considérons qu'il s'agit d'un accident tragique dans l'attente des conclusions de l'enquête de police.\n\n**Cours.** Les cours sont suspendus jeudi 12 février. Les résidences restent ouvertes et surveillées.\n\n**Accompagnement.** Des psychologues sont disponibles dans le hall A de 9 h à 17 h, jeudi et vendredi. Les élèves peuvent s'y rendre sans rendez-vous.\n\n**Pour récupérer votre enfant.** Merci d'utiliser l'entrée latérale du hall A et d'indiquer le numéro de classe de votre enfant à l'accueil.\n\n**Presse.** Merci de ne pas vous exprimer au nom de l'établissement auprès des journalistes. Les demandes peuvent être adressées au secrétariat.\n\nSi votre enfant détient des informations susceptibles d'aider l'enquête, il peut s'adresser à un membre du personnel ou prendre directement contact avec la police.\n\nKang Minho, proviseur"
+        },
+        "es": {
+          "status": "REGISTER",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Natural school communication, retaining formal address.",
+          "existing": "Estimadas familias:\n\nCon gran tristeza les comunico que Park Jimin, uno de nuestros alumnos de último curso, falleció anoche en el recinto escolar. Consideramos que se trata de un trágico accidente mientras la policía concluye sus investigaciones.\n\n**Clases.** Se suspenden las clases del jueves 12 de febrero. Las residencias permanecerán abiertas y bajo supervisión.\n\n**Apoyo.** Habrá atención psicológica en el hall A de 9:00 a 17:00 el jueves y el viernes. Los alumnos no necesitan cita.\n\n**Recogida de su hijo.** Utilicen la entrada lateral del hall A e indiquen en recepción el número de clase de su hijo.\n\n**Prensa.** Les pedimos que no hagan declaraciones a periodistas en nombre del centro. Las consultas pueden dirigirse a secretaría.\n\nSi su hijo dispone de información que pueda ayudar a la policía, puede hablar con cualquier miembro del personal o contactar directamente con la policía.\n\nKang Minho, director",
+          "proposed": "Estimadas familias:\n\nCon gran tristeza les comunico que Park Jimin, uno de nuestros alumnos de último curso, falleció anoche en el recinto escolar. Consideramos que se trata de un trágico accidente mientras la policía concluye sus investigaciones.\n\n**Clases.** Se suspenden las clases del jueves 12 de febrero. Las residencias permanecerán abiertas y bajo supervisión.\n\n**Apoyo.** Habrá atención psicológica en el hall A de 9:00 a 17:00 el jueves y el viernes. Los alumnos no necesitan cita.\n\n**Recogida del alumnado.** Utilicen la entrada lateral del hall A e indiquen en recepción el número de clase de su hijo.\n\n**Prensa.** Les pedimos que no hagan declaraciones a periodistas en nombre del centro. Las consultas pueden dirigirse a secretaría.\n\nSi su hijo dispone de información que pueda ser útil para la investigación, puede hablar con cualquier miembro del personal o ponerse directamente en contacto con la policía.\n\nKang Minho, director"
+        }
+      }
+    },
+    {
+      "path": "localization/review/web-04.json",
+      "key": "web/w_hanseong_facilities/title",
+      "platform": "Safari",
+      "record": "w_hanseong_facilities",
+      "source": "Main Building: roof access and repairs",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Bâtiment principal : accès au toit et travaux",
+          "proposed": "Bâtiment principal : accès au toit et travaux"
+        },
+        "es": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Edificio principal: acceso a la azotea y reparaciones",
+          "proposed": "Edificio principal: acceso a la azotea y reparaciones"
+        }
+      }
+    },
+    {
+      "path": "localization/review/web-04.json",
+      "key": "web/w_hanseong_facilities/body",
+      "platform": "Safari",
+      "record": "w_hanseong_facilities",
+      "source": "**Roof.** The Main Building roof is closed to students at all times. This has not changed.\n\n**Roof-access cameras.** A fault with the cameras covering the roof stairwell and the roof door was reported to our contractor on **1 February**. A repair visit is booked for **16 February**.\n\n**Lighting.** Electricians will replace the lights in the east stairwell between 2 and 6 February. The stairwell stays open.\n\nQuestions about this notice can be sent to the facilities office.\n\n*Facilities office · posted 3 February 2026*",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "**Toit.** Accès interdit aux élèves en permanence sur le toit du bâtiment principal. Cette règle reste inchangée.\n\n**Caméras de l'accès au toit.** Une panne des caméras couvrant l'escalier et la porte d'accès au toit a été signalée à notre prestataire le **1er février**. Une intervention est prévue le **16 février**.\n\n**Éclairage.** Des électriciens remplaceront les éclairages de l'escalier est entre le 2 et le 6 février. L'escalier reste accessible.\n\nPour toute question concernant cet avis, veuillez contacter le service technique.\n\n*Service technique · publié le 3 février 2026*",
+          "proposed": "**Toit.** Accès interdit aux élèves en permanence sur le toit du bâtiment principal. Cette règle reste inchangée.\n\n**Caméras de l'accès au toit.** Une panne des caméras couvrant l'escalier et la porte d'accès au toit a été signalée à notre prestataire le **1er février**. Une intervention est prévue le **16 février**.\n\n**Éclairage.** Des électriciens remplaceront les éclairages de l'escalier est entre le 2 et le 6 février. L'escalier reste accessible.\n\nPour toute question concernant cet avis, veuillez contacter le service technique.\n\n*Service technique · publié le 3 février 2026*"
+        },
+        "es": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "**Azotea.** Acceso prohibido a los alumnos en todo momento a la azotea del edificio principal. Esta norma no ha cambiado.\n\n**Cámaras del acceso a la azotea.** La avería de las cámaras que cubren la escalera y la puerta de la azotea se notificó a nuestra empresa de mantenimiento el **1 de febrero**. Está prevista una visita técnica el **16 de febrero**.\n\n**Iluminación.** Los electricistas sustituirán las luces de la escalera este entre el 2 y el 6 de febrero. La escalera seguirá abierta.\n\nLas consultas sobre este aviso pueden dirigirse al servicio de mantenimiento.\n\n*Servicio de mantenimiento · publicado el 3 de febrero de 2026*",
+          "proposed": "**Azotea.** Acceso prohibido a los alumnos en todo momento a la azotea del edificio principal. Esta norma no ha cambiado.\n\n**Cámaras del acceso a la azotea.** La avería de las cámaras que cubren la escalera y la puerta de la azotea se notificó a nuestra empresa de mantenimiento el **1 de febrero**. Está prevista una visita técnica el **16 de febrero**.\n\n**Iluminación.** Los electricistas sustituirán las luces de la escalera este entre el 2 y el 6 de febrero. La escalera seguirá abierta.\n\nLas consultas sobre este aviso pueden dirigirse al servicio de mantenimiento.\n\n*Servicio de mantenimiento · publicado el 3 de febrero de 2026*"
+        }
+      }
+    },
+    {
+      "path": "localization/review/web-04.json",
+      "key": "web/w_hanseong_film/title",
+      "platform": "Safari",
+      "record": "w_hanseong_film",
+      "source": "Film night: “Windows”",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Soirée cinéma : « Windows »",
+          "proposed": "Soirée cinéma : « Windows »"
+        },
+        "es": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Noche de cine: «Windows»",
+          "proposed": "Noche de cine: «Windows»"
+        }
+      }
+    },
+    {
+      "path": "localization/review/web-04.json",
+      "key": "web/w_hanseong_film/body",
+      "platform": "Safari",
+      "record": "w_hanseong_film",
+      "source": "**Winter screening · 6 February, 18:00 · Hall A**\n\nThe film elective invites families and students to an evening of short films.\n\nProgramme: “Windows”, by Kim Taehyung (Year 12), a short assembled from 35mm photographs taken on the buses, in the library and on the walk from the west gate over the course of one term. Two Year 11 documentaries follow.\n\nAdmission free.",
+      "locales": {
+        "fr": {
+          "status": "AUTHOR_REVIEW",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Legacy wording omits 35 mm and uses bâtiment A. Flag the potentially significant omitted film detail without overwriting author wording.",
+          "existing": "**Projection d'hiver · 6 février, 18 h · hall A**\n\nL'option cinéma invite les familles et les élèves à une soirée de courts métrages.\n\nAu programme : « Windows », de Kim Taehyung (terminale), un court métrage composé de photographies argentiques 35 mm prises dans les bus, à la bibliothèque et sur le trajet depuis le portail ouest pendant un trimestre. Deux documentaires réalisés par des élèves de première suivront.\n\nEntrée libre.",
+          "proposed": "**Projection d'hiver · 6 février, 18 h · hall A**\n\nL'option cinéma invite les familles et les élèves à une soirée de courts métrages.\n\nAu programme : « Windows », de Kim Taehyung (terminale), un court métrage composé de photographies argentiques 35 mm prises dans les bus, à la bibliothèque et sur le trajet depuis le portail ouest pendant un trimestre. Deux documentaires réalisés par des élèves de première suivront.\n\nEntrée libre.",
+          "effectiveLegacy": "**Projection d'hiver · 6 février, 18h · bâtiment A**\n\nL'option cinéma invite les familles et les élèves à une soirée de courts-métrages.\n\nProgramme : « Windows », de Kim Taehyung (terminale), court-métrage composé de photographies argentiques prises dans les bus, à la bibliothèque et sur le trajet depuis l'entrée ouest au cours d'un trimestre. Deux documentaires d'élèves de première suivront.\n\nEntrée libre."
+        },
+        "es": {
+          "status": "REGISTER",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Use a natural event announcement.",
+          "existing": "**Proyección de invierno · 6 de febrero, 18:00 · hall A**\n\nLa optativa de cine invita a las familias y al alumnado a una noche de cortometrajes.\n\nPrograma: «Windows», de Kim Taehyung (último curso), un corto compuesto por fotografías en 35 mm tomadas durante un trimestre en los autobuses, en la biblioteca y en el camino desde la entrada oeste. A continuación, dos documentales del alumnado de penúltimo curso.\n\nEntrada gratuita.",
+          "proposed": "**Proyección de invierno · 6 de febrero, 18:00 · hall A**\n\nLa optativa de cine invita a las familias y al alumnado a una velada de cortometrajes.\n\nPrograma: «Windows», de Kim Taehyung (último curso), un corto compuesto por fotografías en 35 mm tomadas durante un trimestre en los autobuses, en la biblioteca y en el camino desde la entrada oeste. A continuación, dos documentales del alumnado de penúltimo curso.\n\nEntrada gratuita."
+        }
+      }
+    },
+    {
+      "path": "localization/review/web-04.json",
+      "key": "web/w_hanseong_sport/title",
+      "platform": "Safari",
+      "record": "w_hanseong_sport",
+      "source": "Sport round-up: January",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Bilan sportif : janvier",
+          "proposed": "Bilan sportif : janvier"
+        },
+        "es": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Resumen deportivo: enero",
+          "proposed": "Resumen deportivo: enero"
+        }
+      }
+    },
+    {
+      "path": "localization/review/web-04.json",
+      "key": "web/w_hanseong_sport/body",
+      "platform": "Safari",
+      "record": "w_hanseong_sport",
+      "source": "**Basketball**\nHanseong defeated Daewon 61–58 on 9 January. Kim Mingyu contributed 22 points, scoring the final four.\n\n**Swimming**\nJeon Jungkook (Year 11) placed second in the 100m freestyle at his first meet representing Hanseong. Our relay team came fourth.\n\n**Next fixture**\nHome basketball game, 21 February. Supporters are welcome.",
+      "locales": {
+        "fr": {
+          "status": "AUTHOR_REVIEW",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Legacy sports notice is natural; preserve the author's lexical preference.",
+          "existing": "**Basket**\nHanseong a battu Daewon 61–58 le 9 janvier. Kim Mingyu a inscrit 22 points, dont les quatre derniers.\n\n**Natation**\nJeon Jungkook (première) a terminé deuxième du 100 m nage libre lors de sa première compétition sous les couleurs de Hanseong. Notre équipe de relais a terminé quatrième.\n\n**Prochain rendez-vous**\nMatch de basket à domicile le 21 février. Les supporters sont les bienvenus.",
+          "proposed": "**Basket**\nHanseong a battu Daewon 61–58 le 9 janvier. Kim Mingyu a inscrit 22 points, dont les quatre derniers.\n\n**Natation**\nJeon Jungkook (première) a terminé deuxième du 100 m nage libre lors de sa première compétition sous les couleurs de Hanseong. Notre équipe de relais a terminé quatrième.\n\n**Prochain rendez-vous**\nMatch de basket à domicile le 21 février. Les supporters sont les bienvenus.",
+          "effectiveLegacy": "**Basketball**\nHanseong a battu Daewon 61–58 le 9 janvier. Kim Mingyu a inscrit 22 points, dont les quatre derniers.\n\n**Natation**\nJeon Jungkook (première) a terminé deuxième du 100 m nage libre lors de sa première compétition sous les couleurs de Hanseong. Notre relais a terminé quatrième.\n\n**Prochaine rencontre**\nMatch de basketball à domicile le 21 février. Venez encourager l'équipe."
+        },
+        "es": {
+          "status": "REGISTER",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Use idiomatic sports coverage and a school-team invitation.",
+          "existing": "**Baloncesto**\nHanseong venció a Daewon por 61–58 el 9 de enero. Kim Mingyu aportó 22 puntos, incluidos los cuatro últimos.\n\n**Natación**\nJeon Jungkook (penúltimo curso) quedó segundo en los 100 m libres en su primera competición representando a Hanseong. Nuestro equipo de relevos quedó cuarto.\n\n**Próximo encuentro**\nPartido de baloncesto en casa, el 21 de febrero. La afición es bienvenida.",
+          "proposed": "**Baloncesto**\nHanseong venció a Daewon por 61–58 el 9 de enero. Kim Mingyu aportó 22 puntos, incluidos los cuatro últimos.\n\n**Natación**\nJeon Jungkook (penúltimo curso) quedó segundo en los 100 m libres en su primera competición con los colores de Hanseong. Nuestro equipo de relevos quedó cuarto.\n\n**Próximo encuentro**\nPartido de baloncesto en casa, el 21 de febrero. Os animamos a venir a apoyar al equipo."
+        }
+      }
+    },
+    {
+      "path": "localization/review/web-04.json",
+      "key": "web/w_hanseong_robotics/title",
+      "platform": "Safari",
+      "record": "w_hanseong_robotics",
+      "source": "Robotics club takes regional engineering prize",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Le club robotique remporte le prix régional d'ingénierie",
+          "proposed": "Le club robotique remporte le prix régional d'ingénierie"
+        },
+        "es": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "El club de robótica gana el premio regional de ingeniería",
+          "proposed": "El club de robótica gana el premio regional de ingeniería"
+        }
+      }
+    },
+    {
+      "path": "localization/review/web-04.json",
+      "key": "web/w_hanseong_robotics/body",
+      "platform": "Safari",
+      "record": "w_hanseong_robotics",
+      "source": "Hanseong’s robotics club won the regional engineering prize on Saturday with a model truss bridge that held 4.2 kg, more than forty times its own weight.\n\nThe team: **Choi Sehyun**, **Yoon Dahye** and **Lee Minho**. Choi designed the bridge, Yoon built the test rig, and Lee drew the load diagrams the judges asked to keep.\n\nThe bridge is on display in the library until the end of term.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Le club robotique de Hanseong a remporté samedi le prix régional d'ingénierie grâce à une maquette de pont en treillis capable de supporter 4,2 kg, soit plus de quarante fois son propre poids.\n\nL'équipe : **Choi Sehyun**, **Yoon Dahye** et **Lee Minho**. Choi a conçu le pont, Yoon a fabriqué le banc d'essai et Lee a réalisé les schémas de charges que le jury a demandé à conserver.\n\nLe pont est exposé à la bibliothèque jusqu'à la fin du trimestre.",
+          "proposed": "Le club robotique de Hanseong a remporté samedi le prix régional d'ingénierie grâce à une maquette de pont en treillis capable de supporter 4,2 kg, soit plus de quarante fois son propre poids.\n\nL'équipe : **Choi Sehyun**, **Yoon Dahye** et **Lee Minho**. Choi a conçu le pont, Yoon a fabriqué le banc d'essai et Lee a réalisé les schémas de charges que le jury a demandé à conserver.\n\nLe pont est exposé à la bibliothèque jusqu'à la fin du trimestre."
+        },
+        "es": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "El club de robótica de Hanseong ganó el sábado el premio regional de ingeniería con una maqueta de puente de celosía que soportó 4,2 kg, más de cuarenta veces su propio peso.\n\nEl equipo: **Choi Sehyun**, **Yoon Dahye** y **Lee Minho**. Choi diseñó el puente, Yoon construyó el banco de pruebas y Lee dibujó los diagramas de cargas que el jurado pidió conservar.\n\nEl puente estará expuesto en la biblioteca hasta final de trimestre.",
+          "proposed": "El club de robótica de Hanseong ganó el sábado el premio regional de ingeniería con una maqueta de puente de celosía que soportó 4,2 kg, más de cuarenta veces su propio peso.\n\nEl equipo: **Choi Sehyun**, **Yoon Dahye** y **Lee Minho**. Choi diseñó el puente, Yoon construyó el banco de pruebas y Lee dibujó los diagramas de cargas que el jurado pidió conservar.\n\nEl puente estará expuesto en la biblioteca hasta final de trimestre."
+        }
+      }
+    },
+    {
+      "path": "localization/review/web-04.json",
+      "key": "web/w_arts_admissions/title",
+      "platform": "Safari",
+      "record": "w_arts_admissions",
+      "source": "Dance (2027 entry): auditions",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Danse (rentrée 2027) : auditions",
+          "proposed": "Danse (rentrée 2027) : auditions"
+        },
+        "es": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Danza (ingreso en 2027): audiciones",
+          "proposed": "Danza (ingreso en 2027): audiciones"
+        }
+      }
+    },
+    {
+      "path": "localization/review/web-04.json",
+      "key": "web/w_arts_admissions/body",
+      "platform": "Safari",
+      "record": "w_arts_admissions",
+      "source": "**2027 Dance programme — applications**\nApplications: 1 April–30 June.\n\nAuditions consist of ballet, contemporary dance and a self-choreographed solo (maximum two minutes).\n\nScholarships are available. Applicants may contact Admissions for further information before applying. Scholarship enquiries will not affect the assessment of an audition.",
+      "locales": {
+        "fr": {
+          "status": "AUTHOR_REVIEW",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Legacy version refers to classes during auditions. Flag the extra specificity and preserve existing wording.",
+          "existing": "**Formation en danse 2027 — candidatures**\nCandidatures : du 1er avril au 30 juin.\n\nLes auditions comprennent de la danse classique, de la danse contemporaine et un solo chorégraphié par le candidat (deux minutes maximum).\n\nDes bourses sont disponibles. Les candidats peuvent se renseigner auprès du service des admissions avant de déposer leur dossier. Une demande d'information sur les bourses n'aura aucune incidence sur l'évaluation de l'audition.",
+          "proposed": "**Formation en danse 2027 — candidatures**\nCandidatures : du 1er avril au 30 juin.\n\nLes auditions comprennent de la danse classique, de la danse contemporaine et un solo chorégraphié par le candidat (deux minutes maximum).\n\nDes bourses sont disponibles. Les candidats peuvent se renseigner auprès du service des admissions avant de déposer leur dossier. Une demande d'information sur les bourses n'aura aucune incidence sur l'évaluation de l'audition.",
+          "effectiveLegacy": "**Cursus danse 2027 — candidatures**\nDépôt des candidatures : du 1er avril au 30 juin.\n\nLes auditions comprennent un cours de danse classique, un cours de danse contemporaine et un solo de votre composition (deux minutes maximum).\n\nDes bourses sont proposées. Les candidats peuvent se renseigner auprès des admissions avant de postuler. Les demandes d'information relatives aux bourses n'auront aucune incidence sur l'évaluation de l'audition."
+        },
+        "es": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "**Programa de Danza 2027 — solicitudes**\nSolicitudes: del 1 de abril al 30 de junio.\n\nLas audiciones incluyen ballet, danza contemporánea y un solo de coreografía propia (dos minutos como máximo).\n\nHay becas disponibles. Los aspirantes pueden solicitar información al servicio de admisiones antes de presentar la solicitud. Las consultas sobre becas no influirán en la valoración de la audición.",
+          "proposed": "**Programa de Danza 2027 — solicitudes**\nSolicitudes: del 1 de abril al 30 de junio.\n\nLas audiciones incluyen ballet, danza contemporánea y un solo de coreografía propia (dos minutos como máximo).\n\nHay becas disponibles. Los aspirantes pueden solicitar información al servicio de admisiones antes de presentar la solicitud. Las consultas sobre becas no influirán en la valoración de la audición."
+        }
+      }
+    },
+    {
+      "path": "localization/review/web-04.json",
+      "key": "web/w_police_youth/title",
+      "platform": "Safari",
+      "record": "w_police_youth",
+      "source": "Talking to the police if you are under 18",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Parler à la police lorsqu'on a moins de 18 ans",
+          "proposed": "Parler à la police lorsqu'on a moins de 18 ans"
+        },
+        "es": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Hablar con la policía si tienes menos de 18 años",
+          "proposed": "Hablar con la policía si tienes menos de 18 años"
+        }
+      }
+    },
+    {
+      "path": "localization/review/web-04.json",
+      "key": "web/w_police_youth/body",
+      "platform": "Safari",
+      "record": "w_police_youth",
+      "source": "You can give a statement as a witness at any age.\n\n- You can ask for a parent, guardian or another adult you trust to be with you.\n- If you would rather not have a parent there, tell the officer. Another adult, such as a teacher or counsellor, can sit with you instead.\n- You can ask for a break at any time.\n- You can ask the officer to read your statement back to you before you sign it.\n\nIf you are worried about your safety because of what you know, tell the officer at the start.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Tu peux témoigner auprès de la police quel que soit ton âge.\n\n- Tu peux demander qu'un parent, un responsable légal ou un autre adulte de confiance soit présent.\n- Si tu préfères qu'un parent ne soit pas là, dis-le à l'enquêteur. Un autre adulte, comme un professeur ou un psychologue, peut t'accompagner.\n- Tu peux demander une pause à tout moment.\n- Tu peux demander à l'enquêteur de te relire ta déposition avant de la signer.\n\nSi ce que tu sais te fait craindre pour ta sécurité, parle-en à l'enquêteur dès le début.",
+          "proposed": "Tu peux témoigner auprès de la police quel que soit ton âge.\n\n- Tu peux demander qu'un parent, un responsable légal ou un autre adulte de confiance soit présent.\n- Si tu préfères qu'un parent ne soit pas là, dis-le à l'enquêteur. Un autre adulte, comme un professeur ou un psychologue, peut t'accompagner.\n- Tu peux demander une pause à tout moment.\n- Tu peux demander à l'enquêteur de te relire ta déposition avant de la signer.\n\nSi ce que tu sais te fait craindre pour ta sécurité, parle-en à l'enquêteur dès le début."
+        },
+        "es": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Puedes prestar declaración como testigo a cualquier edad.\n\n- Puedes pedir que te acompañe tu padre, tu madre, tu tutor legal u otro adulto de confianza.\n- Si prefieres que no esté presente uno de tus padres, díselo al agente. Puede acompañarte otro adulto, como un profesor u orientador.\n- Puedes pedir un descanso en cualquier momento.\n- Puedes pedir al agente que te lea tu declaración antes de firmarla.\n\nSi lo que sabes te hace temer por tu seguridad, díselo al agente al principio.",
+          "proposed": "Puedes prestar declaración como testigo a cualquier edad.\n\n- Puedes pedir que te acompañe tu padre, tu madre, tu tutor legal u otro adulto de confianza.\n- Si prefieres que no esté presente uno de tus padres, díselo al agente. Puede acompañarte otro adulto, como un profesor u orientador.\n- Puedes pedir un descanso en cualquier momento.\n- Puedes pedir al agente que te lea tu declaración antes de firmarla.\n\nSi lo que sabes te hace temer por tu seguridad, díselo al agente al principio."
+        }
+      }
+    },
+    {
+      "path": "localization/review/web-04.json",
+      "key": "web/w_student_desk_2024/title",
+      "platform": "Safari",
+      "record": "w_student_desk_2024",
+      "source": "Student services desk · winter hours",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Bureau de la vie scolaire · horaires d'hiver",
+          "proposed": "Bureau de la vie scolaire · horaires d'hiver"
+        },
+        "es": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Servicio de atención al alumnado · horario de invierno",
+          "proposed": "Servicio de atención al alumnado · horario de invierno"
+        }
+      }
+    },
+    {
+      "path": "localization/review/web-04.json",
+      "key": "web/w_student_desk_2024/body",
+      "platform": "Safari",
+      "record": "w_student_desk_2024",
+      "source": "**Student Services — winter term**\n\nRoom 104: appointment slips accepted on weekdays until 16:30. Fold the slip once and leave it in the Student Services tray. Please indicate when you are available to leave class.\n\nThe side reading room is available to students who need a quiet place to wait; ask at the library desk.\n\nSubmitting a slip does not guarantee a same-day appointment.",
+      "locales": {
+        "fr": {
+          "status": "AUTHOR_REVIEW",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Legacy wording is natural and retains the appointment procedure; preserve it.",
+          "existing": "**Vie scolaire — trimestre d'hiver**\n\nSalle 104 : les demandes de rendez-vous sont acceptées en semaine jusqu'à 16 h 30. Pliez le formulaire en deux et déposez-le dans le bac de la vie scolaire. Indiquez vos disponibilités pour quitter les cours.\n\nLa petite salle de lecture est accessible aux élèves ayant besoin d'un endroit calme pour attendre ; adressez-vous à l'accueil de la bibliothèque.\n\nLe dépôt d'une demande ne garantit pas un rendez-vous le jour même.",
+          "proposed": "**Vie scolaire — trimestre d'hiver**\n\nSalle 104 : les demandes de rendez-vous sont acceptées en semaine jusqu'à 16 h 30. Pliez le formulaire en deux et déposez-le dans le bac de la vie scolaire. Indiquez vos disponibilités pour quitter les cours.\n\nLa petite salle de lecture est accessible aux élèves ayant besoin d'un endroit calme pour attendre ; adressez-vous à l'accueil de la bibliothèque.\n\nLe dépôt d'une demande ne garantit pas un rendez-vous le jour même.",
+          "effectiveLegacy": "**Vie scolaire — trimestre d'hiver**\n\nSalle 104 : les demandes de rendez-vous sont acceptées en semaine jusqu'à 16h30. Pliez le formulaire en deux et déposez-le dans le bac Vie scolaire. Précisez à quel moment vous pouvez quitter votre cours.\n\nLes élèves souhaitant attendre au calme peuvent demander l'accès à la petite salle de lecture à l'accueil de la bibliothèque.\n\nLe dépôt d'une demande ne garantit pas un rendez-vous le jour même."
+        },
+        "es": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "**Servicio de atención al alumnado — trimestre de invierno**\n\nAula 104: se aceptan solicitudes de cita los días lectivos hasta las 16:30. Dobla el impreso una vez y déjalo en la bandeja del servicio. Indica cuándo puedes salir de clase.\n\nLa sala de lectura lateral está disponible para los alumnos que necesiten un lugar tranquilo donde esperar; pregunta en el mostrador de la biblioteca.\n\nEntregar una solicitud no garantiza una cita ese mismo día.",
+          "proposed": "**Servicio de atención al alumnado — trimestre de invierno**\n\nAula 104: se aceptan solicitudes de cita los días lectivos hasta las 16:30. Dobla el impreso una vez y déjalo en la bandeja del servicio. Indica cuándo puedes salir de clase.\n\nLa sala de lectura lateral está disponible para los alumnos que necesiten un lugar tranquilo donde esperar; pregunta en el mostrador de la biblioteca.\n\nEntregar una solicitud no garantiza una cita ese mismo día."
+        }
+      }
+    }
+  ]
+}

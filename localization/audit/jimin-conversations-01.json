@@ -1,0 +1,3982 @@
+{
+  "baseline": "d043fccea48fa754e1bbb868d3e81143517c832c",
+  "scope": "Seven conversations from conversations-jimin-01.json; AI review, not human native-speaker certification",
+  "conversations": 7,
+  "fields": 209,
+  "languageValues": 418,
+  "changed": 25,
+  "protected": 10,
+  "rows": [
+    {
+      "key": "convs/c_jh/msgs/@n1/x",
+      "source": "HAPPY BIRTHDAY JIMINNNNN 🎂",
+      "locales": {
+        "fr": {
+          "status": "AUTHOR_REVIEW",
+          "reason": "Preserve the effective French legacy wording; bundle differs.",
+          "existing": "JOYEUX ANNIV JIMINNNNN 🎂",
+          "proposed": "JOYEUX ANNIV JIMINNNNN 🎂",
+          "effective": "JOYEUX ANNIVERSAIRE JIMINNNNN 🎂"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "FELIZ CUMPLE JIMINNNNN 🎂",
+          "proposed": "FELIZ CUMPLE JIMINNNNN 🎂"
+        }
+      }
+    },
+    {
+      "key": "convs/c_jh/msgs/@n2/x",
+      "source": "17 is crazy you're getting OLD",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "17 ans c'est ouf tu deviens VIEUX",
+          "proposed": "17 ans c'est ouf tu deviens VIEUX",
+          "effective": "17 ans c'est ouf tu deviens VIEUX"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "17 años qué fuerte ya eres VIEJO",
+          "proposed": "17 años qué fuerte ya eres VIEJO"
+        }
+      }
+    },
+    {
+      "key": "convs/c_jh/msgs/@n3/x",
+      "source": "remember when i used to put my bag next to me so nobody sat there 😭 anyway ur stuck with me now love u so so much",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "tu te rappelles quand je mettais mon sac sur la chaise d'à côté pour que personne s'assoie 😭 bref maintenant tu m'as sur le dos je t'aime trop trop",
+          "proposed": "tu te rappelles quand je mettais mon sac sur la chaise d'à côté pour que personne s'assoie 😭 bref maintenant tu m'as sur le dos je t'aime trop trop",
+          "effective": "tu te rappelles quand je mettais mon sac sur la chaise d'à côté pour que personne s'assoie 😭 bref maintenant tu m'as sur le dos je t'aime trop trop"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "te acuerdas de cuando ponía la mochila en la silla de al lado para que nadie se sentara 😭 pues ahora te toca aguantarme te quiero muchísimo",
+          "proposed": "te acuerdas de cuando ponía la mochila en la silla de al lado para que nadie se sentara 😭 pues ahora te toca aguantarme te quiero muchísimo"
+        }
+      }
+    },
+    {
+      "key": "convs/c_jh/msgs/@n4/x",
+      "source": "ok ew why did i type all that",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "ok la gêne pourquoi j'ai écrit tout ça",
+          "proposed": "ok la gêne pourquoi j'ai écrit tout ça",
+          "effective": "ok la gêne pourquoi j'ai écrit tout ça"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "vale qué cringe por qué he escrito todo eso",
+          "proposed": "vale qué cringe por qué he escrito todo eso"
+        }
+      }
+    },
+    {
+      "key": "convs/c_jh/msgs/@n5/x",
+      "source": "HOBI 😭 it's been 14 minutes i thought u were still typing",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "HOBI 😭 ça fait 14 min je croyais que t'écrivais encore",
+          "proposed": "HOBI 😭 ça fait 14 min je croyais que t'écrivais encore",
+          "effective": "HOBI 😭 ça fait 14 min je croyais que t'écrivais encore"
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Preserve elapsed time and spontaneous reaction.",
+          "existing": "HOBI 😭 llevo 14 minutos pensando que seguías escribiendo",
+          "proposed": "HOBI 😭 han pasado 14 min pensaba que seguías escribiendo"
+        }
+      }
+    },
+    {
+      "key": "convs/c_jh/msgs/@n6/x",
+      "source": "love you too idiot 🫶",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "moi aussi je t'aime idiot 🫶",
+          "proposed": "moi aussi je t'aime idiot 🫶",
+          "effective": "moi aussi je t'aime idiot 🫶"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "yo también te quiero idiota 🫶",
+          "proposed": "yo también te quiero idiota 🫶"
+        }
+      }
+    },
+    {
+      "key": "convs/c_jh/msgs/@n7/x",
+      "source": "😭😭😭",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "😭😭😭",
+          "proposed": "😭😭😭",
+          "effective": "😭😭😭"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "😭😭😭",
+          "proposed": "😭😭😭"
+        }
+      }
+    },
+    {
+      "key": "convs/c_jh/msgs/@n8/x",
+      "source": "got us the study room on 3rd floor!! 5?",
+      "locales": {
+        "fr": {
+          "status": "REWRITE",
+          "reason": "Restore natural author wording about the study room.",
+          "existing": "j'ai eu la salle de travail du 3e !! 17h ?",
+          "proposed": "j'ai réussi à avoir la salle d'étude au 3e !! 17h ?",
+          "effective": "j'ai réussi à avoir la salle d'étude au 3e !! 17h ?"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "he pillado la sala de estudio del tercero!! a las 5?",
+          "proposed": "he pillado la sala de estudio del tercero!! a las 5?"
+        }
+      }
+    },
+    {
+      "key": "convs/c_jh/msgs/@n9/x",
+      "source": "something came up. tomorrow?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "j'ai eu un imprévu. demain ?",
+          "proposed": "j'ai eu un imprévu. demain ?",
+          "effective": "j'ai eu un imprévu. demain ?"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "me ha surgido algo. mañana?",
+          "proposed": "me ha surgido algo. mañana?"
+        }
+      }
+    },
+    {
+      "key": "convs/c_jh/msgs/@n10/x",
+      "source": "oh 😭 yea ofc",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "ah 😭 ouais bien sûr",
+          "proposed": "ah 😭 ouais bien sûr",
+          "effective": "ah 😭 ouais bien sûr"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "ah 😭 sí claro",
+          "proposed": "ah 😭 sí claro"
+        }
+      }
+    },
+    {
+      "key": "convs/c_jh/msgs/@n11/x",
+      "source": "tomorrow 👍",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "demain 👍",
+          "proposed": "demain 👍",
+          "effective": "demain 👍"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "mañana 👍",
+          "proposed": "mañana 👍"
+        }
+      }
+    },
+    {
+      "key": "convs/c_jh/msgs/@ed_ps/x",
+      "source": "u left your earphones in my blazer",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "t'as laissé tes écouteurs dans mon blazer",
+          "proposed": "t'as laissé tes écouteurs dans mon blazer",
+          "effective": "t'as laissé tes écouteurs dans mon blazer"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "te has dejado los cascos en mi americana",
+          "proposed": "te has dejado los cascos en mi americana"
+        }
+      }
+    },
+    {
+      "key": "convs/c_jh/msgs/@ed_ps2/x",
+      "source": "omg i made yuna empty her whole bag",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "omg j'ai fait vider tout son sac à yuna",
+          "proposed": "omg j'ai fait vider tout son sac à yuna",
+          "effective": "omg j'ai fait vider tout son sac à yuna"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "madre mía le he hecho vaciar la mochila entera a yuna",
+          "proposed": "madre mía le he hecho vaciar la mochila entera a yuna"
+        }
+      }
+    },
+    {
+      "key": "convs/c_jh/msgs/@ed_ps3/x",
+      "source": "i know i'm watching",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "je sais je te regarde faire",
+          "proposed": "je sais je te regarde faire",
+          "effective": "je sais je te regarde faire"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "ya lo sé te estoy viendo",
+          "proposed": "ya lo sé te estoy viendo"
+        }
+      }
+    },
+    {
+      "key": "convs/c_jh/msgs/@ed_ps4/x",
+      "source": "COME HELP ME PUT IT ALL BACK THEN",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "BAH VIENS M'AIDER À TOUT RANGER ALORS",
+          "proposed": "BAH VIENS M'AIDER À TOUT RANGER ALORS",
+          "effective": "BAH VIENS M'AIDER À TOUT RANGER ALORS"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "PUES VEN A AYUDARME A METERLO TODO OTRA VEZ",
+          "proposed": "PUES VEN A AYUDARME A METERLO TODO OTRA VEZ"
+        }
+      }
+    },
+    {
+      "key": "convs/c_jh/msgs/@n12/x",
+      "source": "sorry",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "désolé",
+          "proposed": "désolé",
+          "effective": "désolé"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "perdón",
+          "proposed": "perdón"
+        }
+      }
+    },
+    {
+      "key": "convs/c_jh/msgs/@n13/x",
+      "source": "sorry i snapped at you at lunch. i was in a shit mood",
+      "locales": {
+        "fr": {
+          "status": "REWRITE",
+          "reason": "Natural apology rather than literal snapped-at translation.",
+          "existing": "désolé de t'avoir aboyé dessus à midi. j'étais d'une humeur de merde",
+          "proposed": "désolé de t'avoir parlé comme ça à midi. j'étais d'une humeur de merde",
+          "effective": "désolé de t'avoir parlé comme ça à midi. j'étais d'une humeur de merde"
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Natural apology rather than literal snapped-at translation.",
+          "existing": "perdón por saltarte así en la comida. estaba de mala leche",
+          "proposed": "perdón por haberte contestado así a la hora de comer. estaba de mala leche"
+        }
+      }
+    },
+    {
+      "key": "convs/c_jh/msgs/@n14/x",
+      "source": "are u still coming over later",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "tu passes toujours tout à l'heure ?",
+          "proposed": "tu passes toujours tout à l'heure ?",
+          "effective": "tu passes toujours tout à l'heure ?"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "sigues viniendo luego a casa?",
+          "proposed": "sigues viniendo luego a casa?"
+        }
+      }
+    },
+    {
+      "key": "convs/c_jh/msgs/@n15/x",
+      "source": "of course",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "bien sûr",
+          "proposed": "bien sûr",
+          "effective": "bien sûr"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "claro",
+          "proposed": "claro"
+        }
+      }
+    },
+    {
+      "key": "convs/c_jh/msgs/@n16/x",
+      "source": "i was being loud anyway sorry",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "de toute façon je parlais trop fort désolé",
+          "proposed": "de toute façon je parlais trop fort désolé",
+          "effective": "de toute façon je parlais trop fort désolé"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "bueno yo también estaba hablando muy alto perdón",
+          "proposed": "bueno yo también estaba hablando muy alto perdón"
+        }
+      }
+    },
+    {
+      "key": "convs/c_jh/msgs/@n17/x",
+      "source": "no i was being a dick",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "non c'est moi qui ai été con",
+          "proposed": "non c'est moi qui ai été con",
+          "effective": "non c'est moi qui ai été con"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "no el gilipollas fui yo",
+          "proposed": "no el gilipollas fui yo"
+        }
+      }
+    },
+    {
+      "key": "convs/c_jh/msgs/@n18/x",
+      "source": "love you. still mad at me?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "je t'aime. tu m'en veux encore ?",
+          "proposed": "je t'aime. tu m'en veux encore ?",
+          "effective": "je t'aime. tu m'en veux encore ?"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "te quiero. sigues enfadado?",
+          "proposed": "te quiero. sigues enfadado?"
+        }
+      }
+    },
+    {
+      "key": "convs/c_jh/msgs/@always/x",
+      "source": "no 😭 love u too",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "non 😭 je t'aime aussi",
+          "proposed": "non 😭 je t'aime aussi",
+          "effective": "non 😭 je t'aime aussi"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "no 😭 yo también te quiero",
+          "proposed": "no 😭 yo también te quiero"
+        }
+      }
+    },
+    {
+      "key": "convs/c_jh/msgs/@n20/x",
+      "source": "MERRY CHRISTMAS TELL UR MOM I LOVE HER 😭 my mom loved the scarf too",
+      "locales": {
+        "fr": {
+          "status": "AUTHOR_REVIEW",
+          "reason": "Preserve the effective French legacy wording; bundle differs.",
+          "existing": "JOYEUX NOËL DIS À TA MÈRE QUE JE L'AIME 😭 la mienne a adoré l'écharpe aussi",
+          "proposed": "JOYEUX NOËL DIS À TA MÈRE QUE JE L'AIME 😭 la mienne a adoré l'écharpe aussi",
+          "effective": "JOYEUX NOËL DIS À TA MÈRE QUE JE L'AIME 😭 ma mère a adoré l'écharpe aussi"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "FELIZ NAVIDAD DILE A TU MADRE QUE LA QUIERO 😭 a la mía también le ha encantado la bufanda",
+          "proposed": "FELIZ NAVIDAD DILE A TU MADRE QUE LA QUIERO 😭 a la mía también le ha encantado la bufanda"
+        }
+      }
+    },
+    {
+      "key": "convs/c_jh/msgs/@n21/x",
+      "source": "she took like an hour to pick it lol merry christmas 🤍",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "elle a mis genre une heure à la choisir mdr joyeux noël 🤍",
+          "proposed": "elle a mis genre une heure à la choisir mdr joyeux noël 🤍",
+          "effective": "elle a mis genre une heure à la choisir mdr joyeux noël 🤍"
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Light affectionate laughter.",
+          "existing": "tardó como una hora en elegirla jajaja feliz navidad 🤍",
+          "proposed": "tardó como una hora en elegirla jaja feliz navidad 🤍"
+        }
+      }
+    },
+    {
+      "key": "convs/c_jh/msgs/@n22/x",
+      "source": "jimin did u see his face at lunch :/",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "jimin t'as vu sa tête à midi :/",
+          "proposed": "jimin t'as vu sa tête à midi :/",
+          "effective": "jimin t'as vu sa tête à midi :/"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "jimin has visto la cara que ha puesto en la comida :/",
+          "proposed": "jimin has visto la cara que ha puesto en la comida :/"
+        }
+      }
+    },
+    {
+      "key": "convs/c_jh/msgs/@n23/x",
+      "source": "hobi it's a joke 😭",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "hobi c'est une blague 😭",
+          "proposed": "hobi c'est une blague 😭",
+          "effective": "hobi c'est une blague 😭"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "hobi es una broma 😭",
+          "proposed": "hobi es una broma 😭"
+        }
+      }
+    },
+    {
+      "key": "convs/c_jh/msgs/@n24/x",
+      "source": "why are you being like this",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "pourquoi tu réagis comme ça",
+          "proposed": "pourquoi tu réagis comme ça",
+          "effective": "pourquoi tu réagis comme ça"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "por qué te pones así",
+          "proposed": "por qué te pones así"
+        }
+      }
+    },
+    {
+      "key": "convs/c_jh/msgs/@n25/x",
+      "source": "yeah ok sorry",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "ouais ok désolé",
+          "proposed": "ouais ok désolé",
+          "effective": "ouais ok désolé"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "vale ya perdón",
+          "proposed": "vale ya perdón"
+        }
+      }
+    },
+    {
+      "key": "convs/c_jh/msgs/@ed_slot/x",
+      "source": "GOT THE 9AM SLOT FOR THE AUDITION ON THE 20TH",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "J'AI LE CRÉNEAU DE 9H POUR L'AUDITION DU 20",
+          "proposed": "J'AI LE CRÉNEAU DE 9H POUR L'AUDITION DU 20",
+          "effective": "J'AI LE CRÉNEAU DE 9H POUR L'AUDITION DU 20"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "ME HAN DADO EL HUECO DE LAS 9 PARA LA AUDICIÓN DEL 20",
+          "proposed": "ME HAN DADO EL HUECO DE LAS 9 PARA LA AUDICIÓN DEL 20"
+        }
+      }
+    },
+    {
+      "key": "convs/c_jh/msgs/@ed_slot2/x",
+      "source": "wait i'll be first omg",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "att je vais passer en premier omg",
+          "proposed": "att je vais passer en premier omg",
+          "effective": "att je vais passer en premier omg"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "espera que voy el primero DIOS",
+          "proposed": "espera que voy el primero DIOS"
+        }
+      }
+    },
+    {
+      "key": "convs/c_jh/msgs/@ed_slot3/x",
+      "source": "are u busy",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "t'es occupé",
+          "proposed": "t'es occupé",
+          "effective": "t'es occupé"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "estás ocupado",
+          "proposed": "estás ocupado"
+        }
+      }
+    },
+    {
+      "key": "convs/c_jh/msgs/@ed_slot4/x",
+      "source": "sorry yeah. do u still have the number for the vans from last time",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "désolé ouais. t'as encore le numéro des vans de la dernière fois",
+          "proposed": "désolé ouais. t'as encore le numéro des vans de la dernière fois",
+          "effective": "désolé ouais. t'as encore le numéro des vans de la dernière fois"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "perdón sí. tienes todavía el número de las furgos de la otra vez",
+          "proposed": "perdón sí. tienes todavía el número de las furgos de la otra vez"
+        }
+      }
+    },
+    {
+      "key": "convs/c_jh/msgs/@ed_slot5/x",
+      "source": "yeah hang on",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "ouais att",
+          "proposed": "ouais att",
+          "effective": "ouais att"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "sí espera",
+          "proposed": "sí espera"
+        }
+      }
+    },
+    {
+      "key": "convs/c_jh/msgs/@n26/x",
+      "source": "sorry i went on abt applications forever 😭 are u busy now too",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "désolé j'ai parlé des dossiers pendant des heures 😭 t'es occupé là aussi ?",
+          "proposed": "désolé j'ai parlé des dossiers pendant des heures 😭 t'es occupé là aussi ?",
+          "effective": "désolé j'ai parlé des dossiers pendant des heures 😭 t'es occupé là aussi ?"
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Native Spain expression for a long explanation.",
+          "existing": "perdón por soltarte el rollo de las solicitudes 😭 estás liado ahora también?",
+          "proposed": "perdón por darte la chapa con lo de las solicitudes 😭 estás liado ahora también?"
+        }
+      }
+    },
+    {
+      "key": "convs/c_jh/msgs/@n27/x",
+      "source": "we'll do it later yeah?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "on voit ça plus tard ok ?",
+          "proposed": "on voit ça plus tard ok ?",
+          "effective": "on voit ça plus tard ok ?"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "lo vemos luego vale?",
+          "proposed": "lo vemos luego vale?"
+        }
+      }
+    },
+    {
+      "key": "convs/c_jh/msgs/@n28/x",
+      "source": "ok!!",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "ok !!",
+          "proposed": "ok !!",
+          "effective": "ok !!"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "ok!!",
+          "proposed": "ok!!"
+        }
+      }
+    },
+    {
+      "key": "convs/c_jh/msgs/@n29/x",
+      "source": "GOT THE VANS!!! 3. station at 7 on the 20th. im never doing this again",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "J'AI LES VANS !!! 3. rdv à la gare à 19h le 20. plus jamais je fais ça",
+          "proposed": "J'AI LES VANS !!! 3. rdv à la gare à 19h le 20. plus jamais je fais ça",
+          "effective": "J'AI LES VANS !!! 3. rdv à la gare à 19h le 20. plus jamais je fais ça"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "TENGO LAS FURGOS!!! 3. en la estación a las 7 el día 20. nunca más hago esto",
+          "proposed": "TENGO LAS FURGOS!!! 3. en la estación a las 7 el día 20. nunca más hago esto"
+        }
+      }
+    },
+    {
+      "key": "convs/c_jh/msgs/@n30/x",
+      "source": "what would i do without you 😘",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "qu'est-ce que je ferais sans toi 😘",
+          "proposed": "qu'est-ce que je ferais sans toi 😘",
+          "effective": "qu'est-ce que je ferais sans toi 😘"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "qué haría yo sin ti 😘",
+          "proposed": "qué haría yo sin ti 😘"
+        }
+      }
+    },
+    {
+      "key": "convs/c_jh/msgs/@y_jh1/x",
+      "source": "if yoongi asks about july just say you don't know",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "si yoongi te demande pour juillet dis juste que tu sais pas",
+          "proposed": "si yoongi te demande pour juillet dis juste que tu sais pas",
+          "effective": "si yoongi te demande pour juillet dis juste que tu sais pas"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "si yoongi te pregunta por julio dile que no sabes nada",
+          "proposed": "si yoongi te pregunta por julio dile que no sabes nada"
+        }
+      }
+    },
+    {
+      "key": "convs/c_jh/msgs/@y_jh2/x",
+      "source": "wait what happened in july??",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "att il s'est passé quoi en juillet ??",
+          "proposed": "att il s'est passé quoi en juillet ??",
+          "effective": "att il s'est passé quoi en juillet ??"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "espera qué pasó en julio??",
+          "proposed": "espera qué pasó en julio??"
+        }
+      }
+    },
+    {
+      "key": "convs/c_jh/msgs/@y_jh3/x",
+      "source": "exactly 🙂",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "exactement 🙂",
+          "proposed": "exactement 🙂",
+          "effective": "exactement 🙂"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "exacto 🙂",
+          "proposed": "exacto 🙂"
+        }
+      }
+    },
+    {
+      "key": "convs/c_jh/msgs/@mot_h1/x",
+      "source": "jimin i sent u the audition date last week. look at the 20th",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "jimin je t'ai envoyé la date de l'audition la semaine dernière. regarde le 20",
+          "proposed": "jimin je t'ai envoyé la date de l'audition la semaine dernière. regarde le 20",
+          "effective": "jimin je t'ai envoyé la date de l'audition la semaine dernière. regarde le 20"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "jimin te pasé la fecha de la audición la semana pasada. mira el 20",
+          "proposed": "jimin te pasé la fecha de la audición la semana pasada. mira el 20"
+        }
+      }
+    },
+    {
+      "key": "convs/c_jh/msgs/@mot_h2/x",
+      "source": "can u ask them to move it? who's getting everyone to the house",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "tu peux pas leur demander de décaler ? qui va emmener tout le monde à la maison sinon",
+          "proposed": "tu peux pas leur demander de décaler ? qui va emmener tout le monde à la maison sinon",
+          "effective": "tu peux pas leur demander de décaler ? qui va emmener tout le monde à la maison sinon"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "no puedes pedir que te la cambien? quién lleva a la gente a la casa si no",
+          "proposed": "no puedes pedir que te la cambien? quién lleva a la gente a la casa si no"
+        }
+      }
+    },
+    {
+      "key": "convs/c_jh/msgs/@mot_h3/x",
+      "source": "what do i tell them sorry my friend has a party???",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "je leur dis quoi désolé mon pote fait une soirée ???",
+          "proposed": "je leur dis quoi désolé mon pote fait une soirée ???",
+          "effective": "je leur dis quoi désolé mon pote fait une soirée ???"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "y qué les digo? perdón es que mi amigo da una fiesta???",
+          "proposed": "y qué les digo? perdón es que mi amigo da una fiesta???"
+        }
+      }
+    },
+    {
+      "key": "convs/c_jh/msgs/@mot_h4/x",
+      "source": "and what do i tell my dad when he asks who he's writing that recommendation for",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "et moi je dis quoi à mon père quand il me demandera pour qui il écrit cette lettre de recommandation",
+          "proposed": "et moi je dis quoi à mon père quand il me demandera pour qui il écrit cette lettre de recommandation",
+          "effective": "et moi je dis quoi à mon père quand il me demandera pour qui il écrit cette lettre de recommandation"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "y yo qué le digo a mi padre cuando me pregunte para quién escribe esa carta de recomendación",
+          "proposed": "y yo qué le digo a mi padre cuando me pregunte para quién escribe esa carta de recomendación"
+        }
+      }
+    },
+    {
+      "key": "convs/c_jh/msgs/@mot_h5/x",
+      "source": "i didn't even ask u for that letter",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "je t'ai jamais demandé cette lettre",
+          "proposed": "je t'ai jamais demandé cette lettre",
+          "effective": "je t'ai jamais demandé cette lettre"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "yo ni te he pedido esa carta",
+          "proposed": "yo ni te he pedido esa carta"
+        }
+      }
+    },
+    {
+      "key": "convs/c_jh/msgs/@mot_h6/x",
+      "source": "hobi please. come to the library we'll talk there",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "hobi stp. viens à la bibliothèque on en parle là-bas",
+          "proposed": "hobi stp. viens à la bibliothèque on en parle là-bas",
+          "effective": "hobi stp. viens à la bibliothèque on en parle là-bas"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "hobi porfa. ven a la biblioteca y hablamos ahí",
+          "proposed": "hobi porfa. ven a la biblioteca y hablamos ahí"
+        }
+      }
+    },
+    {
+      "key": "convs/c_jh/msgs/@mot_h7/x",
+      "source": "fine but im going to that audition",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "d'accord mais j'y vais à cette audition",
+          "proposed": "d'accord mais j'y vais à cette audition",
+          "effective": "d'accord mais j'y vais à cette audition"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "vale pero yo voy a esa audición",
+          "proposed": "vale pero yo voy a esa audición"
+        }
+      }
+    },
+    {
+      "key": "convs/c_jh/msgs/@lib/x",
+      "source": "at the library till 9. still coming by after? wanna go over the 20th",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "je suis à la bibli jusqu'à 21h. tu passes toujours après ? faut qu'on voie pour le 20",
+          "proposed": "je suis à la bibli jusqu'à 21h. tu passes toujours après ? faut qu'on voie pour le 20",
+          "effective": "je suis à la bibli jusqu'à 21h. tu passes toujours après ? faut qu'on voie pour le 20"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "estoy en la biblio hasta las 9. sigues pasándote luego? quiero que veamos lo del 20",
+          "proposed": "estoy en la biblio hasta las 9. sigues pasándote luego? quiero que veamos lo del 20"
+        }
+      }
+    },
+    {
+      "key": "convs/c_jh/msgs/@n32/x",
+      "source": "yeah. do u want rice balls or those gross chips",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "ouais. tu veux des onigiri ou tes chips dégueu",
+          "proposed": "ouais. tu veux des onigiri ou tes chips dégueu",
+          "effective": "ouais. tu veux des onigiri ou tes chips dégueu"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "sí. quieres onigiris o esas patatas asquerosas",
+          "proposed": "sí. quieres onigiris o esas patatas asquerosas"
+        }
+      }
+    },
+    {
+      "key": "convs/c_jh/msgs/@here/x",
+      "source": "im here where r u",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "jsuis là t'es où",
+          "proposed": "jsuis là t'es où",
+          "effective": "jsuis là t'es où"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "ya estoy aquí dónde estás",
+          "proposed": "ya estoy aquí dónde estás"
+        }
+      }
+    },
+    {
+      "key": "convs/c_jh/msgs/@n34/x",
+      "source": "did u go down??",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "t'es descendu ??",
+          "proposed": "t'es descendu ??",
+          "effective": "t'es descendu ??"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "has bajado??",
+          "proposed": "has bajado??"
+        }
+      }
+    },
+    {
+      "key": "convs/c_jh/msgs/@n35/x",
+      "source": "i brought both btw",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "j'ai pris les deux au fait",
+          "proposed": "j'ai pris les deux au fait",
+          "effective": "j'ai pris les deux au fait"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "por cierto he traído las dos cosas",
+          "proposed": "por cierto he traído las dos cosas"
+        }
+      }
+    },
+    {
+      "key": "convs/c_jh/msgs/@n36/x",
+      "source": "im outside ur room. can u open the door pls",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "jsuis devant ta chambre tu peux ouvrir stp",
+          "proposed": "jsuis devant ta chambre tu peux ouvrir stp",
+          "effective": "jsuis devant ta chambre tu peux ouvrir stp"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "estoy en la puerta de tu cuarto puedes abrir porfa",
+          "proposed": "estoy en la puerta de tu cuarto puedes abrir porfa"
+        }
+      }
+    },
+    {
+      "key": "convs/c_jh/msgs/@sleep/x",
+      "source": "ok im going to sleep. call me tomorrow pls",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "ok je vais dormir. appelle-moi demain stp",
+          "proposed": "ok je vais dormir. appelle-moi demain stp",
+          "effective": "ok je vais dormir. appelle-moi demain stp"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "vale me voy a dormir. llámame mañana porfa",
+          "proposed": "vale me voy a dormir. llámame mañana porfa"
+        }
+      }
+    },
+    {
+      "key": "convs/c_jh/msgs/@n38/x",
+      "source": "why are there police cars in the courtyard",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "pourquoi y a des voitures de police dans la cour",
+          "proposed": "pourquoi y a des voitures de police dans la cour",
+          "effective": "pourquoi y a des voitures de police dans la cour"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "por qué hay coches de policía en el patio",
+          "proposed": "por qué hay coches de policía en el patio"
+        }
+      }
+    },
+    {
+      "key": "convs/c_jh/msgs/@n39/x",
+      "source": "jimin",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "jimin",
+          "proposed": "jimin",
+          "effective": "jimin"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "jimin",
+          "proposed": "jimin"
+        }
+      }
+    },
+    {
+      "key": "convs/c_jh/msgs/@n40/x",
+      "source": "jimin please answer",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "jimin réponds stp",
+          "proposed": "jimin réponds stp",
+          "effective": "jimin réponds stp"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "jimin contesta por favor",
+          "proposed": "jimin contesta por favor"
+        }
+      }
+    },
+    {
+      "key": "convs/c_jh/msgs/@n41/x",
+      "source": "please",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "stp",
+          "proposed": "stp",
+          "effective": "stp"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "por favor",
+          "proposed": "por favor"
+        }
+      }
+    },
+    {
+      "key": "convs/c_jh/msgs/@sayingyou/x",
+      "source": "they're saying it's you",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "ils disent que c'est toi",
+          "proposed": "ils disent que c'est toi",
+          "effective": "ils disent que c'est toi"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "dicen que eres tú",
+          "proposed": "dicen que eres tú"
+        }
+      }
+    },
+    {
+      "key": "convs/c_jh/msgs/@n43/x",
+      "source": "it's not you right",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "c'est pas toi hein",
+          "proposed": "c'est pas toi hein",
+          "effective": "c'est pas toi hein"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "no eres tú verdad",
+          "proposed": "no eres tú verdad"
+        }
+      }
+    },
+    {
+      "key": "convs/c_jh/msgs/@draft/x",
+      "source": "omg some detective just stopped me about the scholarship kid from last year?? we're going up to the roof bc \"acoustics\" lmao who even says th",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "omg y a un inspecteur qui vient de m'arrêter pour le boursier de l'an dernier ?? on monte sur le toit pour « l'acoustique » mdr qui dit ç",
+          "proposed": "omg y a un inspecteur qui vient de m'arrêter pour le boursier de l'an dernier ?? on monte sur le toit pour « l'acoustique » mdr qui dit ç",
+          "effective": "omg y a un inspecteur qui vient de m'arrêter pour le boursier de l'an dernier ?? on monte sur le toit pour « l'acoustique » mdr qui dit ç"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "madre mía un inspector me acaba de parar por lo del becado del año pasado?? subimos a la azotea por la «acústica» jajaja quién dice es",
+          "proposed": "madre mía un inspector me acaba de parar por lo del becado del año pasado?? subimos a la azotea por la «acústica» jajaja quién dice es"
+        }
+      }
+    },
+    {
+      "key": "convs/c_family/msgs/@n1/x",
+      "source": "Friday 13th, 4 pm. Herald photographer. Navy suit and white shirt. I'll send the car.",
+      "locales": {
+        "fr": {
+          "status": "AUTHOR_REVIEW",
+          "reason": "Preserve the effective French legacy wording; bundle differs.",
+          "existing": "Vendredi 13, 16 h. Photographe du Herald. Costume bleu marine et chemise blanche. J'enverrai la voiture.",
+          "proposed": "Vendredi 13, 16 h. Photographe du Herald. Costume bleu marine et chemise blanche. J'enverrai la voiture.",
+          "effective": "Vendredi 13, 16h. Photographe du Herald. Costume bleu marine et chemise blanche. J'enverrai la voiture."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "Viernes 13, 16:00. Fotógrafo del Herald. Traje azul marino y camisa blanca. Te mando el coche.",
+          "proposed": "Viernes 13, 16:00. Fotógrafo del Herald. Traje azul marino y camisa blanca. Te mando el coche."
+        }
+      }
+    },
+    {
+      "key": "convs/c_family/msgs/@n2/x",
+      "source": "Read the briefing my office sends you before the interview.",
+      "locales": {
+        "fr": {
+          "status": "AUTHOR_REVIEW",
+          "reason": "Preserve the effective French legacy wording; bundle differs.",
+          "existing": "Lis la note que t'enverra mon cabinet avant l'entretien.",
+          "proposed": "Lis la note que t'enverra mon cabinet avant l'entretien.",
+          "effective": "Lis la note que mon cabinet t'enverra avant l'entretien."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "Lee la nota que te enviará mi despacho antes de la entrevista.",
+          "proposed": "Lee la nota que te enviará mi despacho antes de la entrevista."
+        }
+      }
+    },
+    {
+      "key": "convs/c_family/msgs/@n3/x",
+      "source": "Yes, Father.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "Oui, père.",
+          "proposed": "Oui, père.",
+          "effective": "Oui, père."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "Sí, padre.",
+          "proposed": "Sí, padre."
+        }
+      }
+    },
+    {
+      "key": "convs/c_family/msgs/@n4/x",
+      "source": "I'll bring the suit to school on Thursday ❤️",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "Je t'apporterai le costume au lycée jeudi ❤️",
+          "proposed": "Je t'apporterai le costume au lycée jeudi ❤️",
+          "effective": "Je t'apporterai le costume au lycée jeudi ❤️"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "El jueves te llevo el traje al colegio ❤️",
+          "proposed": "El jueves te llevo el traje al colegio ❤️"
+        }
+      }
+    },
+    {
+      "key": "convs/c_family/msgs/@n5/x",
+      "source": "wait am i in the article too",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "att je suis dans l'article aussi",
+          "proposed": "att je suis dans l'article aussi",
+          "effective": "att je suis dans l'article aussi"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "espera yo salgo en el artículo también",
+          "proposed": "espera yo salgo en el artículo también"
+        }
+      }
+    },
+    {
+      "key": "convs/c_family/msgs/@n6/x",
+      "source": "No.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "Non.",
+          "proposed": "Non.",
+          "effective": "Non."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "No.",
+          "proposed": "No."
+        }
+      }
+    },
+    {
+      "key": "convs/c_family/msgs/@n7/x",
+      "source": "wow ok",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "wow ok",
+          "proposed": "wow ok",
+          "effective": "wow ok"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "wow ok",
+          "proposed": "wow ok"
+        }
+      }
+    },
+    {
+      "key": "convs/c_family/msgs/@n8/x",
+      "source": "i'll interview u. first question where's my charger",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "moi je vais t'interviewer. première question il est où mon chargeur",
+          "proposed": "moi je vais t'interviewer. première question il est où mon chargeur",
+          "effective": "moi je vais t'interviewer. première question il est où mon chargeur"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "yo te entrevisto. primera pregunta: dónde está mi cargador",
+          "proposed": "yo te entrevisto. primera pregunta: dónde está mi cargador"
+        }
+      }
+    },
+    {
+      "key": "convs/c_family/msgs/@n9/x",
+      "source": "Sorae booked for Jihyun's birthday on Saturday, 7 pm. Let me know if you can all make it.",
+      "locales": {
+        "fr": {
+          "status": "AUTHOR_REVIEW",
+          "reason": "Preserve the effective French legacy wording; bundle differs.",
+          "existing": "J'ai réservé à Sorae samedi à 19 h pour l'anniversaire de Jihyun. Dites-moi si vous pouvez tous venir.",
+          "proposed": "J'ai réservé à Sorae samedi à 19 h pour l'anniversaire de Jihyun. Dites-moi si vous pouvez tous venir.",
+          "effective": "J'ai réservé à Sorae samedi à 19h pour l'anniversaire de Jihyun. Dites-moi si vous pouvez tous venir."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "He reservado en Sorae el sábado a las 19:00 para el cumpleaños de Jihyun. Avisadme si podéis venir todos.",
+          "proposed": "He reservado en Sorae el sábado a las 19:00 para el cumpleaños de Jihyun. Avisadme si podéis venir todos."
+        }
+      }
+    },
+    {
+      "key": "convs/c_family/msgs/@n10/x",
+      "source": "I'll be there.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "Je serai là.",
+          "proposed": "Je serai là.",
+          "effective": "Je serai là."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "Estaré allí.",
+          "proposed": "Estaré allí."
+        }
+      }
+    },
+    {
+      "key": "convs/c_family/msgs/@n11/x",
+      "source": "Council dinner until 8. I'll come for dessert.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "Dîner du conseil municipal jusqu'à 20 h. Je viendrai pour le dessert.",
+          "proposed": "Dîner du conseil municipal jusqu'à 20 h. Je viendrai pour le dessert.",
+          "effective": "Dîner du conseil municipal jusqu'à 20 h. Je viendrai pour le dessert."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "Cena del ayuntamiento hasta las 20:00. Llegaré para el postre.",
+          "proposed": "Cena del ayuntamiento hasta las 20:00. Llegaré para el postre."
+        }
+      }
+    },
+    {
+      "key": "convs/c_family/msgs/@n12/x",
+      "source": "can we do the cake before he gets there then",
+      "locales": {
+        "fr": {
+          "status": "REWRITE",
+          "reason": "Preserve the birthday celebration rather than imply baking.",
+          "existing": "on peut faire le gâteau avant qu'il arrive alors",
+          "proposed": "on peut couper le gâteau avant qu'il arrive alors",
+          "effective": "on peut couper le gâteau avant qu'il arrive alors"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "pues podemos hacer lo de la tarta antes de que llegue",
+          "proposed": "pues podemos hacer lo de la tarta antes de que llegue"
+        }
+      }
+    },
+    {
+      "key": "convs/c_family/msgs/@n13/x",
+      "source": "Jihyun.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "Jihyun.",
+          "proposed": "Jihyun.",
+          "effective": "Jihyun."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "Jihyun.",
+          "proposed": "Jihyun."
+        }
+      }
+    },
+    {
+      "key": "convs/c_family/msgs/@n14/x",
+      "source": "ok sorry",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "ok pardon",
+          "proposed": "ok pardon",
+          "effective": "ok pardon"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "ok perdón",
+          "proposed": "ok perdón"
+        }
+      }
+    },
+    {
+      "key": "convs/c_family/msgs/@n15/x",
+      "source": "Mr. Seo will see you Thursday at 7 am for interview prep. Be on time.",
+      "locales": {
+        "fr": {
+          "status": "AUTHOR_REVIEW",
+          "reason": "Preserve the effective French legacy wording; bundle differs.",
+          "existing": "M. Seo te recevra jeudi à 7 h pour préparer l'entretien. Sois à l'heure.",
+          "proposed": "M. Seo te recevra jeudi à 7 h pour préparer l'entretien. Sois à l'heure.",
+          "effective": "M. Seo te verra jeudi à 7h pour préparer l'entretien. Sois à l'heure."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "El señor Seo te recibirá el jueves a las 7:00 para preparar la entrevista. Sé puntual.",
+          "proposed": "El señor Seo te recibirá el jueves a las 7:00 para preparar la entrevista. Sé puntual."
+        }
+      }
+    },
+    {
+      "key": "convs/c_family/msgs/@n16/x",
+      "source": "Mr. Seo's driver was late. I was downstairs at 6:45.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "Le chauffeur de M. Seo était en retard. J'étais en bas à 6 h 45.",
+          "proposed": "Le chauffeur de M. Seo était en retard. J'étais en bas à 6 h 45.",
+          "effective": "Le chauffeur de M. Seo était en retard. J'étais en bas à 6 h 45."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "El chófer del señor Seo llegó tarde. Yo estaba abajo a las 6:45.",
+          "proposed": "El chófer del señor Seo llegó tarde. Yo estaba abajo a las 6:45."
+        }
+      }
+    },
+    {
+      "key": "convs/c_family/msgs/@n17/x",
+      "source": "Jimin.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "Jimin.",
+          "proposed": "Jimin.",
+          "effective": "Jimin."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "Jimin.",
+          "proposed": "Jimin."
+        }
+      }
+    },
+    {
+      "key": "convs/c_family/msgs/@n18/x",
+      "source": "I'll be there at 7.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "Je serai là à 7 h.",
+          "proposed": "Je serai là à 7 h.",
+          "effective": "Je serai là à 7 h."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "Estaré allí a las 7:00.",
+          "proposed": "Estaré allí a las 7:00."
+        }
+      }
+    },
+    {
+      "key": "convs/c_jihyun/msgs/@n1/x",
+      "source": "hyung i have to make a bridge for friday and this thing is NOT standing",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "hyung je dois faire un pont pour vendredi et ce truc tient PAS DEBOUT",
+          "proposed": "hyung je dois faire un pont pour vendredi et ce truc tient PAS DEBOUT",
+          "effective": "hyung je dois faire un pont pour vendredi et ce truc tient PAS DEBOUT"
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Natural model-building phrasing.",
+          "existing": "hyung tengo que hacer un puente para el viernes y esto NO SE AGUANTA DE PIE",
+          "proposed": "hyung tengo que hacer un puente para el viernes y esto NO SE MANTIENE EN PIE"
+        }
+      }
+    },
+    {
+      "key": "convs/c_jihyun/msgs/@n2/x",
+      "source": "send me what u have",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "envoie ce que t'as",
+          "proposed": "envoie ce que t'as",
+          "effective": "envoie ce que t'as"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "mándame lo que llevas",
+          "proposed": "mándame lo que llevas"
+        }
+      }
+    },
+    {
+      "key": "convs/c_jihyun/msgs/@n4/x",
+      "source": "thats the truss part",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "ça c'est le treillis",
+          "proposed": "ça c'est le treillis",
+          "effective": "ça c'est le treillis"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "esa es la parte de la celosía",
+          "proposed": "esa es la parte de la celosía"
+        }
+      }
+    },
+    {
+      "key": "convs/c_jihyun/msgs/@n5/x",
+      "source": "wait that looks pretty good actually",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "att en vrai c'est plutôt pas mal",
+          "proposed": "att en vrai c'est plutôt pas mal",
+          "effective": "att en vrai c'est plutôt pas mal"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "espera pues está bastante bien",
+          "proposed": "espera pues está bastante bien"
+        }
+      }
+    },
+    {
+      "key": "convs/c_jihyun/msgs/@n6/x",
+      "source": "fix the arrows and you're done. dont restart it",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "corrige les flèches et c'est bon. recommence pas tout",
+          "proposed": "corrige les flèches et c'est bon. recommence pas tout",
+          "effective": "corrige les flèches et c'est bon. recommence pas tout"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "arregla las flechas y ya. no lo empieces otra vez",
+          "proposed": "arregla las flechas y ya. no lo empieces otra vez"
+        }
+      }
+    },
+    {
+      "key": "convs/c_jihyun/msgs/@n7/x",
+      "source": "🥹 ok",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "🥹 ok",
+          "proposed": "🥹 ok",
+          "effective": "🥹 ok"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "🥹 ok",
+          "proposed": "🥹 ok"
+        }
+      }
+    },
+    {
+      "key": "convs/c_jihyun/msgs/@crane1/x",
+      "source": "hyung quick are u good at claw machines",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "hyung vite t'es fort aux machines à pinces ?",
+          "proposed": "hyung vite t'es fort aux machines à pinces ?",
+          "effective": "hyung vite t'es fort aux machines à pinces ?"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "hyung rápido se te dan bien las máquinas de gancho?",
+          "proposed": "hyung rápido se te dan bien las máquinas de gancho?"
+        }
+      }
+    },
+    {
+      "key": "convs/c_jihyun/msgs/@crane2/x",
+      "source": "no why",
+      "locales": {
+        "fr": {
+          "status": "REWRITE",
+          "reason": "Restore or adapt terse sibling shorthand.",
+          "existing": "non pourquoi",
+          "proposed": "non pq",
+          "effective": "non pq"
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Restore or adapt terse sibling shorthand.",
+          "existing": "no por",
+          "proposed": "no pq"
+        }
+      }
+    },
+    {
+      "key": "convs/c_jihyun/msgs/@crane3/x",
+      "source": "theres a duck holding a BABY DUCK",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "y a un canard qui tient un BÉBÉ CANARD",
+          "proposed": "y a un canard qui tient un BÉBÉ CANARD",
+          "effective": "y a un canard qui tient un BÉBÉ CANARD"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "hay un pato que lleva un PATITO",
+          "proposed": "hay un pato que lleva un PATITO"
+        }
+      }
+    },
+    {
+      "key": "convs/c_jihyun/msgs/@crane4/x",
+      "source": "ok show me the duck",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "ok montre le canard",
+          "proposed": "ok montre le canard",
+          "effective": "ok montre le canard"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "ok enséñame el pato",
+          "proposed": "ok enséñame el pato"
+        }
+      }
+    },
+    {
+      "key": "convs/c_jihyun/msgs/@crane5/x",
+      "source": "okay im out of money",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "bon j'ai plus de sous",
+          "proposed": "bon j'ai plus de sous",
+          "effective": "bon j'ai plus de sous"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "vale me he quedado sin dinero",
+          "proposed": "vale me he quedado sin dinero"
+        }
+      }
+    },
+    {
+      "key": "convs/c_jihyun/msgs/@crane6/x",
+      "source": "... how much did you spend",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "... t'as dépensé combien",
+          "proposed": "... t'as dépensé combien",
+          "effective": "... t'as dépensé combien"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "... cuánto te has gastado",
+          "proposed": "... cuánto te has gastado"
+        }
+      }
+    },
+    {
+      "key": "convs/c_jihyun/msgs/@crane7/x",
+      "source": "i may have used my bus money",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "j'ai peut-être utilisé l'argent du bus",
+          "proposed": "j'ai peut-être utilisé l'argent du bus",
+          "effective": "j'ai peut-être utilisé l'argent du bus"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "puede que me haya gastado lo del bus",
+          "proposed": "puede que me haya gastado lo del bus"
+        }
+      }
+    },
+    {
+      "key": "convs/c_jihyun/msgs/@crane8/x",
+      "source": "stay by the doors. coming to get you",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "reste près des portes. j'arrive",
+          "proposed": "reste près des portes. j'arrive",
+          "effective": "reste près des portes. j'arrive"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "quédate en la puerta. voy a por ti",
+          "proposed": "quédate en la puerta. voy a por ti"
+        }
+      }
+    },
+    {
+      "key": "convs/c_jihyun/msgs/@n8/x",
+      "source": "mom says ur too busy for my birthday",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "maman dit que t'es trop occupé pour mon anniv",
+          "proposed": "maman dit que t'es trop occupé pour mon anniv",
+          "effective": "maman dit que t'es trop occupé pour mon anniv"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "mamá dice que estás muy liado para venir a mi cumple",
+          "proposed": "mamá dice que estás muy liado para venir a mi cumple"
+        }
+      }
+    },
+    {
+      "key": "convs/c_jihyun/msgs/@n9/x",
+      "source": "mom hasn't asked me lol",
+      "locales": {
+        "fr": {
+          "status": "AUTHOR_REVIEW",
+          "reason": "Preserve the effective French legacy wording; bundle differs.",
+          "existing": "maman m'a même pas demandé mdr",
+          "proposed": "maman m'a même pas demandé mdr",
+          "effective": "maman m'a pas demandé mdr"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "mamá ni me ha preguntado jajaja",
+          "proposed": "mamá ni me ha preguntado jajaja"
+        }
+      }
+    },
+    {
+      "key": "convs/c_jihyun/msgs/@n10/x",
+      "source": "ill come dw. already have ur present 🤫",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "je viens tkt. j'ai déjà ton cadeau 🤫",
+          "proposed": "je viens tkt. j'ai déjà ton cadeau 🤫",
+          "effective": "je viens tkt. j'ai déjà ton cadeau 🤫"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "que sí voy tranqui. ya tengo tu regalo 🤫",
+          "proposed": "que sí voy tranqui. ya tengo tu regalo 🤫"
+        }
+      }
+    },
+    {
+      "key": "convs/c_jihyun/msgs/@n11/x",
+      "source": "LEGO TECHNIC???????",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "LEGO TECHNIC???????",
+          "proposed": "LEGO TECHNIC???????",
+          "effective": "LEGO TECHNIC???????"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "LEGO TECHNIC???????",
+          "proposed": "LEGO TECHNIC???????"
+        }
+      }
+    },
+    {
+      "key": "convs/c_jihyun/msgs/@n12/x",
+      "source": "🤐",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "🤐",
+          "proposed": "🤐",
+          "effective": "🤐"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "🤐",
+          "proposed": "🤐"
+        }
+      }
+    },
+    {
+      "key": "convs/c_jihyun/msgs/@ed_patch/x",
+      "source": "can u sew",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "tu sais coudre",
+          "proposed": "tu sais coudre",
+          "effective": "tu sais coudre"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "sabes coser",
+          "proposed": "sabes coser"
+        }
+      }
+    },
+    {
+      "key": "convs/c_jihyun/msgs/@ed_patch2/x",
+      "source": "what did you do",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "qu'est-ce que t'as fait",
+          "proposed": "qu'est-ce que t'as fait",
+          "effective": "qu'est-ce que t'as fait"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "qué has hecho",
+          "proposed": "qué has hecho"
+        }
+      }
+    },
+    {
+      "key": "convs/c_jihyun/msgs/@ed_patch3/x",
+      "source": "nothing",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "rien",
+          "proposed": "rien",
+          "effective": "rien"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "nada",
+          "proposed": "nada"
+        }
+      }
+    },
+    {
+      "key": "convs/c_jihyun/msgs/@ed_patch4/x",
+      "source": "how hot does an iron get",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "un fer à repasser ça chauffe jusqu'à combien",
+          "proposed": "un fer à repasser ça chauffe jusqu'à combien",
+          "effective": "un fer à repasser ça chauffe jusqu'à combien"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "cuánto se calienta una plancha",
+          "proposed": "cuánto se calienta una plancha"
+        }
+      }
+    },
+    {
+      "key": "convs/c_jihyun/msgs/@ed_patch5/x",
+      "source": "put it down. call me",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "pose ça. appelle-moi",
+          "proposed": "pose ça. appelle-moi",
+          "effective": "pose ça. appelle-moi"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "suelta eso. llámame",
+          "proposed": "suelta eso. llámame"
+        }
+      }
+    },
+    {
+      "key": "convs/c_jihyun/msgs/@extra_n1/x",
+      "source": "mom booked sorae for saturday",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "maman a réservé à sorae pour samedi",
+          "proposed": "maman a réservé à sorae pour samedi",
+          "effective": "maman a réservé à sorae pour samedi"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "mamá ha reservado en sorae para el sábado",
+          "proposed": "mamá ha reservado en sorae para el sábado"
+        }
+      }
+    },
+    {
+      "key": "convs/c_jihyun/msgs/@extra_n2/x",
+      "source": "sit next to me pls if dad sits there it's gonna be herald herald herald",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "mets-toi à côté de moi stp si papa s'assoit là ça va être herald herald herald",
+          "proposed": "mets-toi à côté de moi stp si papa s'assoit là ça va être herald herald herald",
+          "effective": "mets-toi à côté de moi stp si papa s'assoit là ça va être herald herald herald"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "siéntate a mi lado porfa que si se sienta papá va a ser herald herald herald",
+          "proposed": "siéntate a mi lado porfa que si se sienta papá va a ser herald herald herald"
+        }
+      }
+    },
+    {
+      "key": "convs/c_jihyun/msgs/@extra_n3/x",
+      "source": "i’ll sit next to you",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "je me mets à côté de toi",
+          "proposed": "je me mets à côté de toi",
+          "effective": "je me mets à côté de toi"
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Preserve next to you.",
+          "existing": "me siento contigo",
+          "proposed": "me siento a tu lado"
+        }
+      }
+    },
+    {
+      "key": "convs/c_jihyun/msgs/@extra_n4/x",
+      "source": "if he starts i'll ask how the budget hearings are going",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "s'il commence je lui demande comment se passent les séances sur le budget",
+          "proposed": "s'il commence je lui demande comment se passent les séances sur le budget",
+          "effective": "s'il commence je lui demande comment se passent les séances sur le budget"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "si empieza le pregunto qué tal van las sesiones del presupuesto",
+          "proposed": "si empieza le pregunto qué tal van las sesiones del presupuesto"
+        }
+      }
+    },
+    {
+      "key": "convs/c_jihyun/msgs/@extra_n5/x",
+      "source": "HELP",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "MDRRR AU SECOURS",
+          "proposed": "MDRRR AU SECOURS",
+          "effective": "MDRRR AU SECOURS"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "SOCORRO JAJAJA",
+          "proposed": "SOCORRO JAJAJA"
+        }
+      }
+    },
+    {
+      "key": "convs/c_jihyun/msgs/@extra_n6/x",
+      "source": "ur literally my only brother and im still picking u",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "t'es mon seul frère et même si j'avais le choix je te prendrais",
+          "proposed": "t'es mon seul frère et même si j'avais le choix je te prendrais",
+          "effective": "t'es mon seul frère et même si j'avais le choix je te prendrais"
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Natural affectionate emphasis.",
+          "existing": "eres literalmente mi único hermano y aun así te elegiría",
+          "proposed": "eres mi único hermano y aun así te elegiría a ti"
+        }
+      }
+    },
+    {
+      "key": "convs/c_jihyun/msgs/@bday/x",
+      "source": "hyung r u coming home saturday?? its my birthday in case u forgot 🙄 im gonna be 14, thats basically ur age",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "hyung tu rentres samedi ?? c'est mon anniv au cas où t'aurais oublié 🙄 je vais avoir 14 ans c'est presque ton âge",
+          "proposed": "hyung tu rentres samedi ?? c'est mon anniv au cas où t'aurais oublié 🙄 je vais avoir 14 ans c'est presque ton âge",
+          "effective": "hyung tu rentres samedi ?? c'est mon anniv au cas où t'aurais oublié 🙄 je vais avoir 14 ans c'est presque ton âge"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "hyung vienes a casa el sábado?? que es mi cumple por si se te ha olvidado 🙄 cumplo 14 que es casi tu edad",
+          "proposed": "hyung vienes a casa el sábado?? que es mi cumple por si se te ha olvidado 🙄 cumplo 14 que es casi tu edad"
+        }
+      }
+    },
+    {
+      "key": "convs/c_jmom/msgs/@perilla1/x",
+      "source": "Your brother made breakfast this morning. Did he tell you?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "Ton frère a préparé le petit-déjeuner ce matin. Il te l'a dit ?",
+          "proposed": "Ton frère a préparé le petit-déjeuner ce matin. Il te l'a dit ?",
+          "effective": "Ton frère a préparé le petit-déjeuner ce matin. Il te l'a dit ?"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "Tu hermano preparó el desayuno esta mañana. ¿Te lo contó?",
+          "proposed": "Tu hermano preparó el desayuno esta mañana. ¿Te lo contó?"
+        }
+      }
+    },
+    {
+      "key": "convs/c_jmom/msgs/@perilla2/x",
+      "source": "yeah apparently putting perilla on toast makes him a chef",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "ouais apparemment mettre une feuille de périlla sur une tartine ça fait de lui un chef",
+          "proposed": "ouais apparemment mettre une feuille de périlla sur une tartine ça fait de lui un chef",
+          "effective": "ouais apparemment mettre une feuille de périlla sur une tartine ça fait de lui un chef"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "sí por lo visto poner hojas de perilla en una tostada le convierte en chef",
+          "proposed": "sí por lo visto poner hojas de perilla en una tostada le convierte en chef"
+        }
+      }
+    },
+    {
+      "key": "convs/c_jmom/msgs/@perilla3/x",
+      "source": "He was so pleased with himself ❤️",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "Il était tellement fier de lui ❤️",
+          "proposed": "Il était tellement fier de lui ❤️",
+          "effective": "Il était tellement fier de lui ❤️"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "Estaba orgullosísimo ❤️",
+          "proposed": "Estaba orgullosísimo ❤️"
+        }
+      }
+    },
+    {
+      "key": "convs/c_jmom/msgs/@perilla4/x",
+      "source": "lol i asked for seconds",
+      "locales": {
+        "fr": {
+          "status": "REWRITE",
+          "reason": "Preserve asking for seconds; distinguish light amusement.",
+          "existing": "mdr j'en ai repris",
+          "proposed": "mdr j'en ai redemandé",
+          "effective": "mdr j'en ai redemandé"
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Preserve asking for seconds; distinguish light amusement.",
+          "existing": "jajaja repetí",
+          "proposed": "jaja pedí repetir"
+        }
+      }
+    },
+    {
+      "key": "convs/c_jmom/msgs/@n1/x",
+      "source": "Mrs. Choi said she left your breakfast in the fridge and it was still there when she got back. Did you eat?",
+      "locales": {
+        "fr": {
+          "status": "AUTHOR_REVIEW",
+          "reason": "Preserve the effective French legacy wording; bundle differs.",
+          "existing": "Mme Choi m'a dit qu'elle t'avait laissé ton petit-déjeuner au frigo et qu'il y était encore à son retour. Tu as mangé ?",
+          "proposed": "Mme Choi m'a dit qu'elle t'avait laissé ton petit-déjeuner au frigo et qu'il y était encore à son retour. Tu as mangé ?",
+          "effective": "Mme Choi m'a dit qu'elle t'avait laissé ton petit-déjeuner au frigo et qu'il était encore là à son retour. Tu as mangé ?"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "La señora Choi me dijo que te dejó el desayuno en la nevera y que seguía ahí cuando volvió. ¿Has comido?",
+          "proposed": "La señora Choi me dijo que te dejó el desayuno en la nevera y que seguía ahí cuando volvió. ¿Has comido?"
+        }
+      }
+    },
+    {
+      "key": "convs/c_jmom/msgs/@n2/x",
+      "source": "mom i had breakfast at school 😭",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "maman j'ai mangé au lycée 😭",
+          "proposed": "maman j'ai mangé au lycée 😭",
+          "effective": "maman j'ai mangé au lycée 😭"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "mamá que he desayunado en el colegio 😭",
+          "proposed": "mamá que he desayunado en el colegio 😭"
+        }
+      }
+    },
+    {
+      "key": "convs/c_jmom/msgs/@n3/x",
+      "source": "Your father has the budget hearings coming up. Try not to argue with him this week.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "Ton père a bientôt les séances sur le budget. Essaie de ne pas te disputer avec lui cette semaine.",
+          "proposed": "Ton père a bientôt les séances sur le budget. Essaie de ne pas te disputer avec lui cette semaine.",
+          "effective": "Ton père a bientôt les séances sur le budget. Essaie de ne pas te disputer avec lui cette semaine."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "Tu padre tiene pronto las sesiones del presupuesto. Intenta no discutir con él esta semana.",
+          "proposed": "Tu padre tiene pronto las sesiones del presupuesto. Intenta no discutir con él esta semana."
+        }
+      }
+    },
+    {
+      "key": "convs/c_jmom/msgs/@n4/x",
+      "source": "mom when does he ever not have something coming up",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "maman y a jamais un moment où il a rien",
+          "proposed": "maman y a jamais un moment où il a rien",
+          "effective": "maman y a jamais un moment où il a rien"
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Natural rhetorical complaint.",
+          "existing": "mamá cuándo no tiene algo",
+          "proposed": "mamá cuándo no tiene algo pendiente"
+        }
+      }
+    },
+    {
+      "key": "convs/c_jmom/msgs/@n5/x",
+      "source": "Alright. There's some fruit in your bag, eat it today ❤️",
+      "locales": {
+        "fr": {
+          "status": "AUTHOR_REVIEW",
+          "reason": "Preserve the effective French legacy wording; bundle differs.",
+          "existing": "Bon. Je t'ai mis des fruits dans ton sac, mange-les dans la journée ❤️",
+          "proposed": "Bon. Je t'ai mis des fruits dans ton sac, mange-les dans la journée ❤️",
+          "effective": "D'accord. Il y a des fruits dans ton sac, mange-les aujourd'hui ❤️"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "Bueno. Tienes fruta en la mochila, cómetela hoy ❤️",
+          "proposed": "Bueno. Tienes fruta en la mochila, cómetela hoy ❤️"
+        }
+      }
+    },
+    {
+      "key": "convs/c_jmom/msgs/@n6/x",
+      "source": "Jimin-ah, the school called. Where are you?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "Jimin-ah, le lycée a appelé. Tu es où ?",
+          "proposed": "Jimin-ah, le lycée a appelé. Tu es où ?",
+          "effective": "Jimin-ah, le lycée a appelé. Tu es où ?"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "Jimin-ah, han llamado del colegio. ¿Dónde estás?",
+          "proposed": "Jimin-ah, han llamado del colegio. ¿Dónde estás?"
+        }
+      }
+    },
+    {
+      "key": "convs/c_jmom/msgs/@n7/x",
+      "source": "Please call me.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "Appelle-moi s'il te plaît.",
+          "proposed": "Appelle-moi s'il te plaît.",
+          "effective": "Appelle-moi s'il te plaît."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "Llámame, por favor.",
+          "proposed": "Llámame, por favor."
+        }
+      }
+    },
+    {
+      "key": "convs/c_jmom/msgs/@n8/x",
+      "source": "Jimin-ah, call your father. Please.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "Jimin-ah, appelle ton père. S'il te plaît.",
+          "proposed": "Jimin-ah, appelle ton père. S'il te plaît.",
+          "effective": "Jimin-ah, appelle ton père. S'il te plaît."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "Jimin-ah, llama a tu padre. Por favor.",
+          "proposed": "Jimin-ah, llama a tu padre. Por favor."
+        }
+      }
+    },
+    {
+      "key": "convs/c_appa/msgs/@lx_ap1/x",
+      "source": "Dad are you awake? Someone fell at school. If you get a call I had nothing to do with it.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "Papa tu es réveillé ? Quelqu'un est tombé au lycée. Si on t'appelle, je n'y suis pour rien.",
+          "proposed": "Papa tu es réveillé ? Quelqu'un est tombé au lycée. Si on t'appelle, je n'y suis pour rien.",
+          "effective": "Papa tu es réveillé ? Quelqu'un est tombé au lycée. Si on t'appelle, je n'y suis pour rien."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "Papá, ¿estás despierto? Alguien se cayó en el colegio. Si te llaman, yo no tuve nada que ver.",
+          "proposed": "Papá, ¿estás despierto? Alguien se cayó en el colegio. Si te llaman, yo no tuve nada que ver."
+        }
+      }
+    },
+    {
+      "key": "convs/c_appa/msgs/@lx_ap2/x",
+      "source": "Who else have you told?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "À qui d'autre en as-tu parlé ?",
+          "proposed": "À qui d'autre en as-tu parlé ?",
+          "effective": "À qui d'autre en as-tu parlé ?"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "¿A quién más se lo has contado?",
+          "proposed": "¿A quién más se lo has contado?"
+        }
+      }
+    },
+    {
+      "key": "convs/c_appa/msgs/@lx_ap3/x",
+      "source": "Delete this.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "Efface ça.",
+          "proposed": "Efface ça.",
+          "effective": "Efface ça."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "Borra esto.",
+          "proposed": "Borra esto."
+        }
+      }
+    },
+    {
+      "key": "convs/c_appa/msgs/@n1/x",
+      "source": "Kang called about the council budget. Well done. Send the figures through by Friday.",
+      "locales": {
+        "fr": {
+          "status": "AUTHOR_REVIEW",
+          "reason": "Preserve the effective French legacy wording; bundle differs.",
+          "existing": "Kang a appelé au sujet du budget du conseil des élèves. Bravo. Transmets les chiffres d'ici vendredi.",
+          "proposed": "Kang a appelé au sujet du budget du conseil des élèves. Bravo. Transmets les chiffres d'ici vendredi.",
+          "effective": "Kang a appelé au sujet du budget du conseil. Bravo. Transmets les chiffres d'ici vendredi."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "Kang ha llamado por el presupuesto del consejo estudiantil. Bien hecho. Envía las cifras antes del viernes.",
+          "proposed": "Kang ha llamado por el presupuesto del consejo estudiantil. Bien hecho. Envía las cifras antes del viernes."
+        }
+      }
+    },
+    {
+      "key": "convs/c_appa/msgs/@n2/x",
+      "source": "Thank you, Father. I'll have them sent over.",
+      "locales": {
+        "fr": {
+          "status": "REWRITE",
+          "reason": "Restore the author's formal address and professional register.",
+          "existing": "Merci, père. Je les ferai envoyer.",
+          "proposed": "Merci, Père. Je les ferai transmettre.",
+          "effective": "Merci, Père. Je les ferai transmettre."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "Gracias, padre. Haré que se las envíen.",
+          "proposed": "Gracias, padre. Haré que se las envíen."
+        }
+      }
+    },
+    {
+      "key": "convs/c_appa/msgs/@lx_ap4/x",
+      "source": "Can you call me? It's about last February.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "Tu peux m'appeler ? C'est à propos de février dernier.",
+          "proposed": "Tu peux m'appeler ? C'est à propos de février dernier.",
+          "effective": "Tu peux m'appeler ? C'est à propos de février dernier."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "¿Puedes llamarme? Es por lo de febrero pasado.",
+          "proposed": "¿Puedes llamarme? Es por lo de febrero pasado."
+        }
+      }
+    },
+    {
+      "key": "convs/c_appa/msgs/@lx_ap5/x",
+      "source": "Not in writing. I’ll call from the car.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "Pas par écrit. Je t'appelle de la voiture.",
+          "proposed": "Pas par écrit. Je t'appelle de la voiture.",
+          "effective": "Pas par écrit. Je t'appelle de la voiture."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "Nada por escrito. Te llamo desde el coche.",
+          "proposed": "Nada por escrito. Te llamo desde el coche."
+        }
+      }
+    },
+    {
+      "key": "convs/c_appa/msgs/@lx_ap6/x",
+      "source": "Keep it to yourself. Deal with it quietly.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "Garde ça pour toi. Règle ça discrètement.",
+          "proposed": "Garde ça pour toi. Règle ça discrètement.",
+          "effective": "Garde ça pour toi. Règle ça discrètement."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "Que quede entre nosotros. Resuélvelo con discreción.",
+          "proposed": "Que quede entre nosotros. Resuélvelo con discreción."
+        }
+      }
+    },
+    {
+      "key": "convs/c_appa/msgs/@lx_ap7/x",
+      "source": "Yes, Father.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "Oui, père.",
+          "proposed": "Oui, père.",
+          "effective": "Oui, père."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "Sí, padre.",
+          "proposed": "Sí, padre."
+        }
+      }
+    },
+    {
+      "key": "convs/c_appa/msgs/@n3/x",
+      "source": "Call me immediately.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "Appelle-moi immédiatement.",
+          "proposed": "Appelle-moi immédiatement.",
+          "effective": "Appelle-moi immédiatement."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "Llámame de inmediato.",
+          "proposed": "Llámame de inmediato."
+        }
+      }
+    },
+    {
+      "key": "convs/c_yoongi/msgs/@favors/x",
+      "source": "sea house party on the 19th. 30 ppl. need party favors 🎉",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "soirée à la maison de la mer le 19. 30 personnes. faut que je prévoie de quoi faire la fête 🎉",
+          "proposed": "soirée à la maison de la mer le 19. 30 personnes. faut que je prévoie de quoi faire la fête 🎉",
+          "effective": "soirée à la maison de la mer le 19. 30 personnes. faut que je prévoie de quoi faire la fête 🎉"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "fiesta en la casa de la playa el 19. 30 personas. necesito unas cositas para la fiesta 🎉",
+          "proposed": "fiesta en la casa de la playa el 19. 30 personas. necesito unas cositas para la fiesta 🎉"
+        }
+      }
+    },
+    {
+      "key": "convs/c_yoongi/msgs/@n2/x",
+      "source": "same as last time?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "pareil que la dernière fois ?",
+          "proposed": "pareil que la dernière fois ?",
+          "effective": "pareil que la dernière fois ?"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "lo mismo que la otra vez?",
+          "proposed": "lo mismo que la otra vez?"
+        }
+      }
+    },
+    {
+      "key": "convs/c_yoongi/msgs/@n3/x",
+      "source": "yeah. i'll call you later about the rest",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "ouais. je t'appelle plus tard pour le reste",
+          "proposed": "ouais. je t'appelle plus tard pour le reste",
+          "effective": "ouais. je t'appelle plus tard pour le reste"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "sí. luego te llamo por lo demás",
+          "proposed": "sí. luego te llamo por lo demás"
+        }
+      }
+    },
+    {
+      "key": "convs/c_yoongi/msgs/@n4/x",
+      "source": "call. not here",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "appelle. pas ici",
+          "proposed": "appelle. pas ici",
+          "effective": "appelle. pas ici"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "llama. por aquí no",
+          "proposed": "llama. por aquí no"
+        }
+      }
+    },
+    {
+      "key": "convs/c_yoongi/msgs/@n5/x",
+      "source": "the sophomore girl from last night. she ok?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "la fille de seconde d'hier soir. elle va bien ?",
+          "proposed": "la fille de seconde d'hier soir. elle va bien ?",
+          "effective": "la fille de seconde d'hier soir. elle va bien ?"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "la chica de primero de anoche. está bien?",
+          "proposed": "la chica de primero de anoche. está bien?"
+        }
+      }
+    },
+    {
+      "key": "convs/c_yoongi/msgs/@n6/x",
+      "source": "she's fine. sent her home in a car",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "elle va bien. je l'ai renvoyée chez elle en voiture",
+          "proposed": "elle va bien. je l'ai renvoyée chez elle en voiture",
+          "effective": "elle va bien. je l'ai renvoyée chez elle en voiture"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "está bien. la mandé a casa en un coche",
+          "proposed": "está bien. la mandé a casa en un coche"
+        }
+      }
+    },
+    {
+      "key": "convs/c_yoongi/msgs/@lucky/x",
+      "source": "you got lucky jimin",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "t'as eu de la chance jimin",
+          "proposed": "t'as eu de la chance jimin",
+          "effective": "t'as eu de la chance jimin"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "tuviste suerte jimin",
+          "proposed": "tuviste suerte jimin"
+        }
+      }
+    },
+    {
+      "key": "convs/c_yoongi/msgs/@decisions/x",
+      "source": "it wasn't luck. i handled it",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "c'était pas de la chance. j'ai géré",
+          "proposed": "c'était pas de la chance. j'ai géré",
+          "effective": "c'était pas de la chance. j'ai géré"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "no fue suerte. me encargué yo",
+          "proposed": "no fue suerte. me encargué yo"
+        }
+      }
+    },
+    {
+      "key": "convs/c_yoongi/msgs/@y_del1/x",
+      "source": "delete what i sent you last night",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "supprime ce que je t'ai envoyé hier soir",
+          "proposed": "supprime ce que je t'ai envoyé hier soir",
+          "effective": "supprime ce que je t'ai envoyé hier soir"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "borra lo que te mandé anoche",
+          "proposed": "borra lo que te mandé anoche"
+        }
+      }
+    },
+    {
+      "key": "convs/c_yoongi/msgs/@y_del2/x",
+      "source": "already gone 👍",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "déjà supprimé 👍",
+          "proposed": "déjà supprimé 👍",
+          "effective": "déjà supprimé 👍"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "ya está borrado 👍",
+          "proposed": "ya está borrado 👍"
+        }
+      }
+    },
+    {
+      "key": "convs/c_yoongi/msgs/@y_sep1/x",
+      "source": "thing next saturday. you free?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "un truc samedi prochain. t'es dispo ?",
+          "proposed": "un truc samedi prochain. t'es dispo ?",
+          "effective": "un truc samedi prochain. t'es dispo ?"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "hay un plan el sábado que viene. estás libre?",
+          "proposed": "hay un plan el sábado que viene. estás libre?"
+        }
+      }
+    },
+    {
+      "key": "convs/c_yoongi/msgs/@y_sep2/x",
+      "source": "not doing that anymore. ask someone else",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "je fais plus ça. demande à quelqu'un d'autre",
+          "proposed": "je fais plus ça. demande à quelqu'un d'autre",
+          "effective": "je fais plus ça. demande à quelqu'un d'autre"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "ya no hago eso. pídeselo a otro",
+          "proposed": "ya no hago eso. pídeselo a otro"
+        }
+      }
+    },
+    {
+      "key": "convs/c_yoongi/msgs/@y_sep3/x",
+      "source": "lol",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "mdr",
+          "proposed": "mdr",
+          "effective": "mdr"
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Dry laughter rather than enthusiasm.",
+          "existing": "jajaja",
+          "proposed": "jaja"
+        }
+      }
+    },
+    {
+      "key": "convs/c_yoongi/msgs/@y_sep4/x",
+      "source": "what time. and find someone else next time",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "à quelle heure. et la prochaine fois trouve quelqu'un d'autre",
+          "proposed": "à quelle heure. et la prochaine fois trouve quelqu'un d'autre",
+          "effective": "à quelle heure. et la prochaine fois trouve quelqu'un d'autre"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "a qué hora. y búscate a otro la próxima vez",
+          "proposed": "a qué hora. y búscate a otro la próxima vez"
+        }
+      }
+    },
+    {
+      "key": "convs/c_yoongi/msgs/@y_dec1/x",
+      "source": "19th. same thing as september",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "le 19. pareil qu'en septembre",
+          "proposed": "le 19. pareil qu'en septembre",
+          "effective": "le 19. pareil qu'en septembre"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "el 19. lo mismo que en septiembre",
+          "proposed": "el 19. lo mismo que en septiembre"
+        }
+      }
+    },
+    {
+      "key": "convs/c_yoongi/msgs/@y_dec2/x",
+      "source": "september was the last time",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "septembre c'était la dernière fois",
+          "proposed": "septembre c'était la dernière fois",
+          "effective": "septembre c'était la dernière fois"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "septiembre fue la última vez",
+          "proposed": "septiembre fue la última vez"
+        }
+      }
+    },
+    {
+      "key": "convs/c_yoongi/msgs/@y_dec3/x",
+      "source": "you also said july never happened 🙂",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "tu disais aussi qu'il s'était rien passé en juillet 🙂",
+          "proposed": "tu disais aussi qu'il s'était rien passé en juillet 🙂",
+          "effective": "tu disais aussi qu'il s'était rien passé en juillet 🙂"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "también dijiste que en julio no había pasado nada 🙂",
+          "proposed": "también dijiste que en julio no había pasado nada 🙂"
+        }
+      }
+    },
+    {
+      "key": "convs/c_yoongi/msgs/@y_dec4/x",
+      "source": "delete that",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "efface ça",
+          "proposed": "efface ça",
+          "effective": "efface ça"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "borra eso",
+          "proposed": "borra eso"
+        }
+      }
+    },
+    {
+      "key": "convs/c_yoongi/msgs/@y_dec5/x",
+      "source": "relax lol. see you on the 19th",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "relax mdr. on se voit le 19",
+          "proposed": "relax mdr. on se voit le 19",
+          "effective": "relax mdr. on se voit le 19"
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Dismissive laugh in tense exchange.",
+          "existing": "relájate jajaja. nos vemos el 19",
+          "proposed": "relájate jaja. nos vemos el 19"
+        }
+      }
+    },
+    {
+      "key": "convs/c_yoongi/msgs/@n9/x",
+      "source": "can we talk? about the 20th",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "on peut parler ? pour le 20",
+          "proposed": "on peut parler ? pour le 20",
+          "effective": "on peut parler ? pour le 20"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "podemos hablar? por lo del 20",
+          "proposed": "podemos hablar? por lo del 20"
+        }
+      }
+    },
+    {
+      "key": "convs/c_yoongi/msgs/@n10/x",
+      "source": "east side 3rd floor. you have ten minutes",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "3e étage côté est. t'as dix minutes",
+          "proposed": "3e étage côté est. t'as dix minutes",
+          "effective": "3e étage côté est. t'as dix minutes"
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Spain floor terminology.",
+          "existing": "tercer piso lado este. tienes diez minutos",
+          "proposed": "tercera planta lado este. tienes diez minutos"
+        }
+      }
+    },
+    {
+      "key": "convs/c_yoongi/msgs/@wait/x",
+      "source": "ok. i'll wait till you restock then",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "ok. j'attendrai que t'aies refait le stock alors",
+          "proposed": "ok. j'attendrai que t'aies refait le stock alors",
+          "effective": "ok. j'attendrai que t'aies refait le stock alors"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "vale. pues espero a que tengas más",
+          "proposed": "vale. pues espero a que tengas más"
+        }
+      }
+    },
+    {
+      "key": "convs/c_yoongi/msgs/@dont/x",
+      "source": "don't wait jimin",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "attends pas jimin",
+          "proposed": "attends pas jimin",
+          "effective": "attends pas jimin"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "no esperes jimin",
+          "proposed": "no esperes jimin"
+        }
+      }
+    },
+    {
+      "key": "convs/c_yoongi/msgs/@mot_y1/x",
+      "source": "you know i still have the messages from july right",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "tu sais que j'ai toujours les messages de juillet hein",
+          "proposed": "tu sais que j'ai toujours les messages de juillet hein",
+          "effective": "tu sais que j'ai toujours les messages de juillet hein"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "sabes que sigo teniendo los mensajes de julio no?",
+          "proposed": "sabes que sigo teniendo los mensajes de julio no?"
+        }
+      }
+    },
+    {
+      "key": "convs/c_yoongi/msgs/@mot_y2/x",
+      "source": "why are we talking about july again",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "pourquoi tu me reparles de juillet",
+          "proposed": "pourquoi tu me reparles de juillet",
+          "effective": "pourquoi tu me reparles de juillet"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "por qué vuelves a hablar de julio",
+          "proposed": "por qué vuelves a hablar de julio"
+        }
+      }
+    },
+    {
+      "key": "convs/c_yoongi/msgs/@mot_y3/x",
+      "source": "the ones about what you brought. does your dad know about those",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "ceux sur ce que t'avais ramené. ton père est au courant ?",
+          "proposed": "ceux sur ce que t'avais ramené. ton père est au courant ?",
+          "effective": "ceux sur ce que t'avais ramené. ton père est au courant ?"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "los de lo que trajiste. tu padre lo sabe?",
+          "proposed": "los de lo que trajiste. tu padre lo sabe?"
+        }
+      }
+    },
+    {
+      "key": "convs/c_yoongi/msgs/@mot_y4/x",
+      "source": "you think my dad's not gonna call yours?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "tu crois que mon père va pas appeler le tien ?",
+          "proposed": "tu crois que mon père va pas appeler le tien ?",
+          "effective": "tu crois que mon père va pas appeler le tien ?"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "crees que mi padre no va a llamar al tuyo?",
+          "proposed": "crees que mi padre no va a llamar al tuyo?"
+        }
+      }
+    },
+    {
+      "key": "convs/c_yoongi/msgs/@mot_y5/x",
+      "source": "mine would sort it out. yours?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "le mien réglerait ça. le tien ?",
+          "proposed": "le mien réglerait ça. le tien ?",
+          "effective": "le mien réglerait ça. le tien ?"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "el mío lo arreglaría. el tuyo?",
+          "proposed": "el mío lo arreglaría. el tuyo?"
+        }
+      }
+    },
+    {
+      "key": "convs/c_yoongi/msgs/@mot_y6/x",
+      "source": "call me. right now",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "appelle-moi. maintenant",
+          "proposed": "appelle-moi. maintenant",
+          "effective": "appelle-moi. maintenant"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "llámame. ahora mismo",
+          "proposed": "llámame. ahora mismo"
+        }
+      }
+    },
+    {
+      "key": "convs/c_yoongi/msgs/@mot_y7/x",
+      "source": "i just gave you ten minutes",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "je viens de te donner dix minutes",
+          "proposed": "je viens de te donner dix minutes",
+          "effective": "je viens de te donner dix minutes"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "te acabo de dar diez minutos",
+          "proposed": "te acabo de dar diez minutos"
+        }
+      }
+    },
+    {
+      "key": "convs/c_yoongi/msgs/@y_img2/x",
+      "source": "just so we remember it the same way",
+      "locales": {
+        "fr": {
+          "status": "REWRITE",
+          "reason": "Natural understated warning.",
+          "existing": "juste pour qu'on ait le même souvenir",
+          "proposed": "juste pour qu'on se souvienne de la même chose",
+          "effective": "juste pour qu'on se souvienne de la même chose"
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Natural understated warning.",
+          "existing": "para que nos acordemos igual",
+          "proposed": "para que nos acordemos los dos de lo mismo"
+        }
+      }
+    },
+    {
+      "key": "convs/c_yoongi/msgs/@y_8a/x",
+      "source": "you told me you'd deleted that",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "tu m'avais dit que t'avais supprimé ça",
+          "proposed": "tu m'avais dit que t'avais supprimé ça",
+          "effective": "tu m'avais dit que t'avais supprimé ça"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "me dijiste que habías borrado eso",
+          "proposed": "me dijiste que habías borrado eso"
+        }
+      }
+    },
+    {
+      "key": "convs/c_yoongi/msgs/@y_8b/x",
+      "source": "i did. open the chat and look",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "je l'ai fait. ouvre la convo et regarde",
+          "proposed": "je l'ai fait. ouvre la convo et regarde",
+          "effective": "je l'ai fait. ouvre la convo et regarde"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "lo hice. abre el chat y mira",
+          "proposed": "lo hice. abre el chat y mira"
+        }
+      }
+    },
+    {
+      "key": "convs/c_yoongi/msgs/@y_8c/x",
+      "source": "what do you want",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "tu veux quoi",
+          "proposed": "tu veux quoi",
+          "effective": "tu veux quoi"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "qué quieres",
+          "proposed": "qué quieres"
+        }
+      }
+    },
+    {
+      "key": "convs/c_yoongi/msgs/@y_8d/x",
+      "source": "20th. same as usual. let me know by friday",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "le 20. comme d'hab. dis-moi d'ici vendredi",
+          "proposed": "le 20. comme d'hab. dis-moi d'ici vendredi",
+          "effective": "le 20. comme d'hab. dis-moi d'ici vendredi"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "el 20. lo de siempre. dime algo antes del viernes",
+          "proposed": "el 20. lo de siempre. dime algo antes del viernes"
+        }
+      }
+    },
+    {
+      "key": "convs/c_yoongi/msgs/@y_done/x",
+      "source": "i'm done. send it to whoever you want",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "j'arrête. envoie-le à qui tu veux",
+          "proposed": "j'arrête. envoie-le à qui tu veux",
+          "effective": "j'arrête. envoie-le à qui tu veux"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "se acabó. mándaselo a quien te dé la gana",
+          "proposed": "se acabó. mándaselo a quien te dé la gana"
+        }
+      }
+    },
+    {
+      "key": "convs/c_yoongi/msgs/@y_done2/x",
+      "source": "actually go ahead. send it to my dad",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "vas-y en fait. envoie-le à mon père",
+          "proposed": "vas-y en fait. envoie-le à mon père",
+          "effective": "vas-y en fait. envoie-le à mon père"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "es más, mándaselo a mi padre directamente",
+          "proposed": "es más, mándaselo a mi padre directamente"
+        }
+      }
+    },
+    {
+      "key": "convs/c_yoongi/msgs/@y_jm/x",
+      "source": "jimin.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "jimin.",
+          "proposed": "jimin.",
+          "effective": "jimin."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "jimin.",
+          "proposed": "jimin."
+        }
+      }
+    },
+    {
+      "key": "convs/c_yoongi/msgs/@y_answer/x",
+      "source": "answer me",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "réponds-moi",
+          "proposed": "réponds-moi",
+          "effective": "réponds-moi"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "contéstame",
+          "proposed": "contéstame"
+        }
+      }
+    },
+    {
+      "key": "convs/c_jt/msgs/@n1/x",
+      "source": "come over my mom made enough japchae for the whole school",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "viens chez moi ma mère a fait du japchae pour tout le lycée",
+          "proposed": "viens chez moi ma mère a fait du japchae pour tout le lycée",
+          "effective": "viens chez moi ma mère a fait du japchae pour tout le lycée"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "vente a casa que mi madre ha hecho japchae como para todo el insti",
+          "proposed": "vente a casa que mi madre ha hecho japchae como para todo el insti"
+        }
+      }
+    },
+    {
+      "key": "convs/c_jt/msgs/@n2/x",
+      "source": "omw",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "j'arrive",
+          "proposed": "j'arrive",
+          "effective": "j'arrive"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "ya voy",
+          "proposed": "ya voy"
+        }
+      }
+    },
+    {
+      "key": "convs/c_jt/msgs/@n3/x",
+      "source": "ur my favourite btw dont tell hobi",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "t'es mon préféré au fait le dis pas à hobi",
+          "proposed": "t'es mon préféré au fait le dis pas à hobi",
+          "effective": "t'es mon préféré au fait le dis pas à hobi"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "eres mi favorito eh no se lo digas a hobi",
+          "proposed": "eres mi favorito eh no se lo digas a hobi"
+        }
+      }
+    },
+    {
+      "key": "convs/c_jt/msgs/@n4/x",
+      "source": "you said that to him yesterday",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "tu lui as dit la même hier",
+          "proposed": "tu lui as dit la même hier",
+          "effective": "tu lui as dit la même hier"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "eso mismo se lo dijiste a él ayer",
+          "proposed": "eso mismo se lo dijiste a él ayer"
+        }
+      }
+    },
+    {
+      "key": "convs/c_jt/msgs/@n5/x",
+      "source": "i got into the film elective",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "j'suis pris en option ciné",
+          "proposed": "j'suis pris en option ciné",
+          "effective": "j'suis pris en option ciné"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "me han cogido en la optativa de cine",
+          "proposed": "me han cogido en la optativa de cine"
+        }
+      }
+    },
+    {
+      "key": "convs/c_jt/msgs/@n6/x",
+      "source": "TAE???? OMG",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "TAE ???? OMG",
+          "proposed": "TAE ???? OMG",
+          "effective": "TAE ???? OMG"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "TAE???? OMGGG",
+          "proposed": "TAE???? OMGGG"
+        }
+      }
+    },
+    {
+      "key": "convs/c_jt/msgs/@n7/x",
+      "source": "pick a wall before my mom starts moving furniture for your photos",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "choisis ton mur avant que ma mère se mette à pousser les meubles pour accrocher tes photos",
+          "proposed": "choisis ton mur avant que ma mère se mette à pousser les meubles pour accrocher tes photos",
+          "effective": "choisis ton mur avant que ma mère se mette à pousser les meubles pour accrocher tes photos"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "elige ya pared antes de que mi madre se ponga a mover muebles para colgar tus fotos",
+          "proposed": "elige ya pared antes de que mi madre se ponga a mover muebles para colgar tus fotos"
+        }
+      }
+    },
+    {
+      "key": "convs/c_jt/msgs/@n8/x",
+      "source": "i got into an elective calm down",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "c'est juste une option calme-toi",
+          "proposed": "c'est juste une option calme-toi",
+          "effective": "c'est juste une option calme-toi"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "es una optativa relájate",
+          "proposed": "es una optativa relájate"
+        }
+      }
+    },
+    {
+      "key": "convs/c_jt/msgs/@n9/x",
+      "source": "im happy for you dickhead",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "jsuis trop content pour toi abruti",
+          "proposed": "jsuis trop content pour toi abruti",
+          "effective": "jsuis trop content pour toi abruti"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "me alegro por ti gilipollas",
+          "proposed": "me alegro por ti gilipollas"
+        }
+      }
+    },
+    {
+      "key": "convs/c_jt/msgs/@ed_photo/x",
+      "source": "my mom wants a print of the one with me and jihyun",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "ma mère veut faire tirer celle avec moi et jihyun",
+          "proposed": "ma mère veut faire tirer celle avec moi et jihyun",
+          "effective": "ma mère veut faire tirer celle avec moi et jihyun"
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Natural syntax for the printed photo.",
+          "existing": "mi madre quiere imprimir la que salgo con jihyun",
+          "proposed": "mi madre quiere imprimir la foto en la que salgo con jihyun"
+        }
+      }
+    },
+    {
+      "key": "convs/c_jt/msgs/@ed_photo2/x",
+      "source": "which one",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "laquelle",
+          "proposed": "laquelle",
+          "effective": "laquelle"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "cuál",
+          "proposed": "cuál"
+        }
+      }
+    },
+    {
+      "key": "convs/c_jt/msgs/@ed_photo3/x",
+      "source": "she said the one where i look like myself",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "elle a dit celle où je me ressemble",
+          "proposed": "elle a dit celle où je me ressemble",
+          "effective": "elle a dit celle où je me ressemble"
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Natural description of recognizing oneself.",
+          "existing": "dice que la que salgo como soy",
+          "proposed": "dice que la que salgo como soy de verdad"
+        }
+      }
+    },
+    {
+      "key": "convs/c_jt/msgs/@ed_photo4/x",
+      "source": "the one where you're eating then",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "celle où tu manges du coup",
+          "proposed": "celle où tu manges du coup",
+          "effective": "celle où tu manges du coup"
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Natural teasing reply.",
+          "existing": "la que sales comiendo entonces",
+          "proposed": "pues la que sales comiendo"
+        }
+      }
+    },
+    {
+      "key": "convs/c_jt/msgs/@ed_photo5/x",
+      "source": "she said yes 😭",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "elle a dit oui 😭",
+          "proposed": "elle a dit oui 😭",
+          "effective": "elle a dit oui 😭"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "ha dicho que sí 😭",
+          "proposed": "ha dicho que sí 😭"
+        }
+      }
+    },
+    {
+      "key": "convs/c_jt/msgs/@couldhave/x",
+      "source": "that girl could have died last night jimin",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "cette fille aurait pu mourir hier soir jimin",
+          "proposed": "cette fille aurait pu mourir hier soir jimin",
+          "effective": "cette fille aurait pu mourir hier soir jimin"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "esa chica se podría haber muerto anoche jimin",
+          "proposed": "esa chica se podría haber muerto anoche jimin"
+        }
+      }
+    },
+    {
+      "key": "convs/c_jt/msgs/@n11/x",
+      "source": "she's fine tae. we checked",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "elle va bien tae. on a vérifié",
+          "proposed": "elle va bien tae. on a vérifié",
+          "effective": "elle va bien tae. on a vérifié"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "está bien tae. ya lo comprobamos",
+          "proposed": "está bien tae. ya lo comprobamos"
+        }
+      }
+    },
+    {
+      "key": "convs/c_jt/msgs/@n12/x",
+      "source": "you put her in a car jimin",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "tu l'as collée dans une voiture jimin",
+          "proposed": "tu l'as collée dans une voiture jimin",
+          "effective": "tu l'as collée dans une voiture jimin"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "la metiste en un coche jimin",
+          "proposed": "la metiste en un coche jimin"
+        }
+      }
+    },
+    {
+      "key": "convs/c_jt/msgs/@n13/x",
+      "source": "it was my house. i was the one who had to deal with it",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "c'était chez moi. c'est moi qui devais gérer",
+          "proposed": "c'était chez moi. c'est moi qui devais gérer",
+          "effective": "c'était chez moi. c'est moi qui devais gérer"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "era mi casa. me tocaba a mí encargarme",
+          "proposed": "era mi casa. me tocaba a mí encargarme"
+        }
+      }
+    },
+    {
+      "key": "convs/c_jt/msgs/@scares/x",
+      "source": "you were taking screenshots",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "tu faisais des screens",
+          "proposed": "tu faisais des screens",
+          "effective": "tu faisais des screens"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "estabas haciendo capturas",
+          "proposed": "estabas haciendo capturas"
+        }
+      }
+    },
+    {
+      "key": "convs/c_jt/msgs/@n15/x",
+      "source": "i saw you",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "je t'ai vu",
+          "proposed": "je t'ai vu",
+          "effective": "je t'ai vu"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "te vi",
+          "proposed": "te vi"
+        }
+      }
+    },
+    {
+      "key": "convs/c_jt/msgs/@n16/x",
+      "source": "?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "?",
+          "proposed": "?",
+          "effective": "?"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "?",
+          "proposed": "?"
+        }
+      }
+    },
+    {
+      "key": "convs/c_jt/msgs/@saw/x",
+      "source": "you and mingyu and jaehyun going into the main building. around 11",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "toi, mingyu et jaehyun en train de rentrer dans le bâtiment principal. vers 23h",
+          "proposed": "toi, mingyu et jaehyun en train de rentrer dans le bâtiment principal. vers 23h",
+          "effective": "toi, mingyu et jaehyun en train de rentrer dans le bâtiment principal. vers 23h"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "a ti, a mingyu y a jaehyun entrando en el edificio principal. como a las 11",
+          "proposed": "a ti, a mingyu y a jaehyun entrando en el edificio principal. como a las 11"
+        }
+      }
+    },
+    {
+      "key": "convs/c_jt/msgs/@n18/x",
+      "source": "we just went to get my charger",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "on est juste allés chercher mon chargeur",
+          "proposed": "on est juste allés chercher mon chargeur",
+          "effective": "on est juste allés chercher mon chargeur"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "solo fuimos a por mi cargador",
+          "proposed": "solo fuimos a por mi cargador"
+        }
+      }
+    },
+    {
+      "key": "convs/c_jt/msgs/@n19/x",
+      "source": "took all three of you to get a charger?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "fallait être trois pour un chargeur ?",
+          "proposed": "fallait être trois pour un chargeur ?",
+          "effective": "fallait être trois pour un chargeur ?"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "y hacíais falta los tres para un cargador?",
+          "proposed": "y hacíais falta los tres para un cargador?"
+        }
+      }
+    },
+    {
+      "key": "convs/c_jt/msgs/@n20/x",
+      "source": "tae go to bed",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "tae va te coucher",
+          "proposed": "tae va te coucher",
+          "effective": "tae va te coucher"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "tae vete a dormir",
+          "proposed": "tae vete a dormir"
+        }
+      }
+    },
+    {
+      "key": "convs/c_jt/msgs/@handle/x",
+      "source": "we just talked to him. if he couldn't handle one conversation that's not on me",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "on lui a juste parlé. s'il supporte pas une simple conversation c'est pas mon problème",
+          "proposed": "on lui a juste parlé. s'il supporte pas une simple conversation c'est pas mon problème",
+          "effective": "on lui a juste parlé. s'il supporte pas une simple conversation c'est pas mon problème"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "solo hablamos con él. si no aguanta una simple conversación no es mi problema",
+          "proposed": "solo hablamos con él. si no aguanta una simple conversación no es mi problema"
+        }
+      }
+    },
+    {
+      "key": "convs/c_jt/msgs/@whatconvo/x",
+      "source": "what conversation",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "quelle conversation",
+          "proposed": "quelle conversation",
+          "effective": "quelle conversation"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "qué conversación",
+          "proposed": "qué conversación"
+        }
+      }
+    },
+    {
+      "key": "convs/c_jt/msgs/@n23/x",
+      "source": "can we not do this tonight",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "on peut éviter ce soir stp",
+          "proposed": "on peut éviter ce soir stp",
+          "effective": "on peut éviter ce soir stp"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "podemos no hablar de esto hoy porfa",
+          "proposed": "podemos no hablar de esto hoy porfa"
+        }
+      }
+    },
+    {
+      "key": "convs/c_jt/msgs/@name/x",
+      "source": "his name was choi sehyun",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "il s'appelait choi sehyun",
+          "proposed": "il s'appelait choi sehyun",
+          "effective": "il s'appelait choi sehyun"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "se llamaba choi sehyun",
+          "proposed": "se llamaba choi sehyun"
+        }
+      }
+    },
+    {
+      "key": "convs/c_jt/msgs/@end/x",
+      "source": "don't text me again",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "m'écris plus",
+          "proposed": "m'écris plus",
+          "effective": "m'écris plus"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "no me escribas más",
+          "proposed": "no me escribas más"
+        }
+      }
+    },
+    {
+      "key": "convs/c_jt/msgs/@ok/x",
+      "source": "ok tae",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "ok tae",
+          "proposed": "ok tae",
+          "effective": "ok tae"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "ok tae",
+          "proposed": "ok tae"
+        }
+      }
+    },
+    {
+      "key": "convs/c_jt/msgs/@n27/x",
+      "source": "my mom asked if you were coming for cake. what am i meant to tell her",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "ma mère demande si tu viens pour le gâteau. j'lui dis quoi",
+          "proposed": "ma mère demande si tu viens pour le gâteau. j'lui dis quoi",
+          "effective": "ma mère demande si tu viens pour le gâteau. j'lui dis quoi"
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Natural invitation for birthday cake.",
+          "existing": "mi madre pregunta si vienes a la tarta. qué le digo",
+          "proposed": "mi madre pregunta si vienes a comer tarta. qué le digo"
+        }
+      }
+    },
+    {
+      "key": "convs/c_jt/msgs/@n28/x",
+      "source": "jae said u actually CALLED him over the lunch pic",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "jae dit que tu l'as carrément APPELÉ pour la photo du midi",
+          "proposed": "jae dit que tu l'as carrément APPELÉ pour la photo du midi",
+          "effective": "jae dit que tu l'as carrément APPELÉ pour la photo du midi"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "jae dice que le LLAMASTE y todo por la foto de la comida",
+          "proposed": "jae dice que le LLAMASTE y todo por la foto de la comida"
+        }
+      }
+    },
+    {
+      "key": "convs/c_jt/msgs/@leavehim/x",
+      "source": "leave jungkook alone",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "lâche jungkook",
+          "proposed": "lâche jungkook",
+          "effective": "lâche jungkook"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "deja en paz a jungkook",
+          "proposed": "deja en paz a jungkook"
+        }
+      }
+    },
+    {
+      "key": "convs/c_jt/msgs/@n30/x",
+      "source": "i'm supposed to know which one that is?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "et je suis censé savoir c'est lequel ?",
+          "proposed": "et je suis censé savoir c'est lequel ?",
+          "effective": "et je suis censé savoir c'est lequel ?"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "y yo tengo que saber quién es ese?",
+          "proposed": "y yo tengo que saber quién es ese?"
+        }
+      }
+    },
+    {
+      "key": "convs/c_jt/msgs/@n31/x",
+      "source": "don't fucking play stupid",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "fais pas le con putain",
+          "proposed": "fais pas le con putain",
+          "effective": "fais pas le con putain"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in chronological conversational context; no specific issue identified in this pass.",
+          "existing": "no te hagas el tonto joder",
+          "proposed": "no te hagas el tonto joder"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,1929 @@
+{
+  "baseline": "d043fccea48fa754e1bbb868d3e81143517c832c",
+  "scope": "Contextual textual AI review of narrative/iv1.json; not native human certification",
+  "fields": 101,
+  "languageValues": 202,
+  "changed": 10,
+  "protected": 0,
+  "rows": [
+    {
+      "key": "interviews/iv_jaehyun/title",
+      "source": "Follow-up · Lee Jaehyun",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Nouvelle audition · Lee Jaehyun",
+          "proposed": "Nouvelle audition · Lee Jaehyun",
+          "effective": "Nouvelle audition · Lee Jaehyun"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Segunda entrevista · Lee Jaehyun",
+          "proposed": "Segunda entrevista · Lee Jaehyun"
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_jaehyun/sub",
+      "source": "Interview room 2 · father present",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Salle d’audition 2 · en présence de son père",
+          "proposed": "Salle d’audition 2 · en présence de son père",
+          "effective": "Salle d’audition 2 · en présence de son père"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Sala de entrevistas 2 · padre presente",
+          "proposed": "Sala de entrevistas 2 · padre presente"
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_jaehyun/intro/0/x",
+      "source": "Jaehyun, how long was that picture of Jungkook up?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Jaehyun, elle est restée en ligne combien de temps, la photo de Jungkook ?",
+          "proposed": "Jaehyun, elle est restée en ligne combien de temps, la photo de Jungkook ?",
+          "effective": "Jaehyun, elle est restée en ligne combien de temps, la photo de Jungkook ?"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Jaehyun, ¿cuánto tiempo estuvo publicada esa foto de Jungkook?",
+          "proposed": "Jaehyun, ¿cuánto tiempo estuvo publicada esa foto de Jungkook?"
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_jaehyun/intro/1/x",
+      "source": "Lee Jaehyun came in with his father, who sits in the corner checking his phone.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Lee Jaehyun est venu avec son père, qui reste assis dans un coin à regarder son téléphone.",
+          "proposed": "Lee Jaehyun est venu avec son père, qui reste assis dans un coin à regarder son téléphone.",
+          "effective": "Lee Jaehyun est venu avec son père, qui reste assis dans un coin à regarder son téléphone."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Lee Jaehyun entra con su padre, que se sienta en un rincón a mirar el teléfono.",
+          "proposed": "Lee Jaehyun entra con su padre, que se sienta en un rincón a mirar el teléfono."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_jaehyun/intro/2/x",
+      "source": "Twenty minutes? Dad, I told you, it came straight down.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Vingt minutes ? Papa, je te l’ai dit, elle a été retirée tout de suite.",
+          "proposed": "Vingt minutes ? Papa, je te l’ai dit, elle a été retirée tout de suite.",
+          "effective": "Vingt minutes ? Papa, je te l’ai dit, elle a été retirée tout de suite."
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Contextual spoken register, formal address, clue precision or natural phrasing.",
+          "existing": "¿Veinte minutos? Papá, ya te dije que se borró enseguida.",
+          "proposed": "¿Veinte minutos? Papá, ya te dije que se quitó enseguida."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_jaehyun/steps/0/qs/0/q",
+      "source": "How does a photo end up on hanseong.unfiltered?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Comment une photo se retrouve-t-elle sur hanseong.unfiltered ?",
+          "proposed": "Comment une photo se retrouve-t-elle sur hanseong.unfiltered ?",
+          "effective": "Comment une photo se retrouve-t-elle sur hanseong.unfiltered ?"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "¿Cómo llega una foto a hanseong.unfiltered?",
+          "proposed": "¿Cómo llega una foto a hanseong.unfiltered?"
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_jaehyun/steps/0/qs/0/a/0/x",
+      "source": "People DM that account constantly. You can send a picture in the middle of class. Anyone can do it.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Les gens envoient des dm à ce compte toute la journée. Tu peux envoyer une photo en plein cours. N'importe qui peut le faire.",
+          "proposed": "Les gens envoient des dm à ce compte toute la journée. Tu peux envoyer une photo en plein cours. N'importe qui peut le faire.",
+          "effective": "Les gens envoient des dm à ce compte toute la journée. Tu peux envoyer une photo en plein cours. N'importe qui peut le faire."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "A esa cuenta le mandan mensajes a cada rato. Puedes mandar una foto en plena clase. Cualquiera puede hacerlo.",
+          "proposed": "A esa cuenta le mandan mensajes a cada rato. Puedes mandar una foto en plena clase. Cualquiera puede hacerlo."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_jaehyun/steps/0/qs/0/a/1/x",
+      "source": "I've followed them since first year. So has half the staff.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Je suis abonné depuis la seconde. La moitié des profs aussi.",
+          "proposed": "Je suis abonné depuis la seconde. La moitié des profs aussi.",
+          "effective": "Je suis abonné depuis la seconde. La moitié des profs aussi."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Yo los sigo desde primero. Y la mitad de los profesores también.",
+          "proposed": "Yo los sigo desde primero. Y la mitad de los profesores también."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_jaehyun/steps/0/qs/1/q",
+      "source": "You said you were gaming Tuesday. Could anyone confirm that?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Tu nous as dit que tu jouais mardi soir. Quelqu’un peut le confirmer ?",
+          "proposed": "Tu nous as dit que tu jouais mardi soir. Quelqu’un peut le confirmer ?",
+          "effective": "Tu nous as dit que tu jouais mardi soir. Quelqu’un peut le confirmer ?"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Dijiste que el martes estuviste jugando. ¿Alguien puede confirmarlo?",
+          "proposed": "Dijiste que el martes estuviste jugando. ¿Alguien puede confirmarlo?"
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_jaehyun/steps/0/qs/1/a/0/x",
+      "source": "Ask the guys I play with. I was still on at two. You can hear me through the wall, ask next door if you want.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Demandez aux gars avec qui je joue. À deux heures j’étais encore connecté. On m’entend à travers le mur, demandez à côté si vous voulez.",
+          "proposed": "Demandez aux gars avec qui je joue. À deux heures j’étais encore connecté. On m’entend à travers le mur, demandez à côté si vous voulez.",
+          "effective": "Demandez aux gars avec qui je joue. À deux heures j’étais encore connecté. On m’entend à travers le mur, demandez à côté si vous voulez."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Pregúnteles a los chicos con los que juego. A las dos seguía conectado. Se me oye hasta en la habitación de al lado, pregúnteles si quiere.",
+          "proposed": "Pregúnteles a los chicos con los que juego. A las dos seguía conectado. Se me oye hasta en la habitación de al lado, pregúnteles si quiere."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_jaehyun/steps/0/qs/2/q",
+      "source": "Did Mingyu contact you privately after the group chat found out?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Mingyu t’a écrit en privé quand les autres l’ont appris dans le groupe ?",
+          "proposed": "Mingyu t’a écrit en privé quand les autres l’ont appris dans le groupe ?",
+          "effective": "Mingyu t’a écrit en privé quand les autres l’ont appris dans le groupe ?"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Cuando se enteraron en el grupo, ¿Mingyu te escribió por privado?",
+          "proposed": "Cuando se enteraron en el grupo, ¿Mingyu te escribió por privado?"
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_jaehyun/steps/0/qs/2/a/0/x",
+      "source": "Yeah. He kept asking if they'd got the wrong person. I had no idea what to say to him. What would you say?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Ouais. Il arrêtait pas de me demander s’ils s’étaient trompés de personne. J’avais aucune idée de quoi lui répondre. Vous auriez dit quoi ?",
+          "proposed": "Ouais. Il arrêtait pas de me demander s’ils s’étaient trompés de personne. J’avais aucune idée de quoi lui répondre. Vous auriez dit quoi ?",
+          "effective": "Ouais. Il arrêtait pas de me demander s’ils s’étaient trompés de personne. J’avais aucune idée de quoi lui répondre. Vous auriez dit quoi ?"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Sí. No paraba de preguntarme si se habrían equivocado de persona. Yo ni sabía qué decirle. ¿Usted qué le diría?",
+          "proposed": "Sí. No paraba de preguntarme si se habrían equivocado de persona. Yo ni sabía qué decirle. ¿Usted qué le diría?"
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_jaehyun/steps/1/claim/0/x",
+      "source": "Who posted the photo of Jeon Jungkook?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Qui a publié la photo de Jeon Jungkook ?",
+          "proposed": "Qui a publié la photo de Jeon Jungkook ?",
+          "effective": "Qui a publié la photo de Jeon Jungkook ?"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "¿Quién publicó la foto de Jeon Jungkook?",
+          "proposed": "¿Quién publicó la foto de Jeon Jungkook?"
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_jaehyun/steps/1/claim/1/x",
+      "source": "It wasn't me. I saw it when it went up.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "C'était pas moi. Je l'ai vue quand elle est sortie.",
+          "proposed": "C'était pas moi. Je l'ai vue quand elle est sortie.",
+          "effective": "C'était pas moi. Je l'ai vue quand elle est sortie."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Yo no fui. La vi cuando la subieron.",
+          "proposed": "Yo no fui. La vi cuando la subieron."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_jaehyun/steps/1/ok/0/x",
+      "source": "Mingyu sent it in our group chat. I posted it, alright? I thought people would laugh and that would be it.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Mingyu l'a envoyée dans notre groupe. C'est moi qui l'ai postée, voilà. Je pensais que les gens allaient rigoler et qu'on passerait à autre chose.",
+          "proposed": "Mingyu l'a envoyée dans notre groupe. C'est moi qui l'ai postée, voilà. Je pensais que les gens allaient rigoler et qu'on passerait à autre chose.",
+          "effective": "Mingyu l'a envoyée dans notre groupe. C'est moi qui l'ai postée, voilà. Je pensais que les gens allaient rigoler et qu'on passerait à autre chose."
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Contextual spoken register, formal address, clue precision or natural phrasing.",
+          "existing": "Mingyu la mandó al grupo. La subí yo, ¿ya? Pensé que se iban a reír un rato y listo.",
+          "proposed": "Mingyu la mandó al grupo. La subí yo, ¿vale? Pensé que se iban a reír un rato y ya está."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_jaehyun/steps/1/ok/1/x",
+      "source": "Then Tae called. I couldn't even get a word in. I took it down while he was still yelling at me.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Puis Tae a appelé. J’arrivais même pas à en placer une. J’ai supprimé la photo alors qu’il me criait encore dessus.",
+          "proposed": "Puis Tae a appelé. J’arrivais même pas à en placer une. J’ai supprimé la photo alors qu’il me criait encore dessus.",
+          "effective": "Puis Tae a appelé. J’arrivais même pas à en placer une. J’ai supprimé la photo alors qu’il me criait encore dessus."
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Contextual spoken register, formal address, clue precision or natural phrasing.",
+          "existing": "Después me llamó Tae. Ni me dejó hablar. La borré mientras seguía gritándome.",
+          "proposed": "Después me llamó Tae. No me dejaba ni hablar. La quité mientras seguía gritándome."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_jaehyun/steps/1/press/0/x",
+      "source": "You're sure?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Tu en es sûr ?",
+          "proposed": "Tu en es sûr ?",
+          "effective": "Tu en es sûr ?"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "¿Estás seguro?",
+          "proposed": "¿Estás seguro?"
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_jaehyun/steps/1/press/1/x",
+      "source": "You can't prove anything. It's anonymous.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Vous pouvez rien prouver. C’est anonyme.",
+          "proposed": "Vous pouvez rien prouver. C’est anonyme.",
+          "effective": "Vous pouvez rien prouver. C’est anonyme."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "No puede probar nada. Es una cuenta anónima.",
+          "proposed": "No puede probar nada. Es una cuenta anónima."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_jaehyun/steps/1/bad",
+      "source": "“That's not even me,” he says, and leans back.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "« C’est même pas moi », dit-il en se renversant sur sa chaise.",
+          "proposed": "« C’est même pas moi », dit-il en se renversant sur sa chaise.",
+          "effective": "« C’est même pas moi », dit-il en se renversant sur sa chaise."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "«Si ese ni siquiera soy yo», dice, y se recuesta en la silla.",
+          "proposed": "«Si ese ni siquiera soy yo», dice, y se recuesta en la silla."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_jaehyun/steps/1/skip/0/x",
+      "source": "Are we done?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "On a fini ?",
+          "proposed": "On a fini ?",
+          "effective": "On a fini ?"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "¿Ya terminamos?",
+          "proposed": "¿Ya terminamos?"
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_jaehyun/steps/1/help/0",
+      "source": "Find the moment the photo went up, in the chat where Jimin's friends talk.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Trouve le moment où la photo a été mise en ligne, dans la conv des amis de Jimin.",
+          "proposed": "Trouve le moment où la photo a été mise en ligne, dans la conv des amis de Jimin.",
+          "effective": "Trouve le moment où la photo a été mise en ligne, dans la conv des amis de Jimin."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Busca el momento en que se publicó la foto en el chat de los amigos de Jimin.",
+          "proposed": "Busca el momento en que se publicó la foto en el chat de los amigos de Jimin."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_jaehyun/steps/1/help/1",
+      "source": "Jimin's phone, Messages, “center table”, 27 January at 12:34: “putting it on unfiltered lol. caption?” Save it.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Dans les messages de Jimin, ouvre « table du milieu ». Le 27 janvier à 12 h 34, retrouve « je le mets sur unfiltered mdr. une légende ? » et enregistre ce message.",
+          "proposed": "Dans les messages de Jimin, ouvre « table du milieu ». Le 27 janvier à 12 h 34, retrouve « je le mets sur unfiltered mdr. une légende ? » et enregistre ce message.",
+          "effective": "Dans les messages de Jimin, ouvre « table du milieu ». Le 27 janvier à 12 h 34, retrouve « je le mets sur unfiltered mdr. une légende ? » et enregistre ce message."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "En Mensajes del teléfono de Jimin, abre «mesa del centro». El 27 de enero a las 12:34, busca «lo subo a unfiltered jajaja. qué le pongo?» y guárdalo.",
+          "proposed": "En Mensajes del teléfono de Jimin, abre «mesa del centro». El 27 de enero a las 12:34, busca «lo subo a unfiltered jajaja. qué le pongo?» y guárdalo."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_jaehyun/steps/1/challenge/denial/0/x",
+      "source": "Okay? It's a screenshot of a chat. That doesn't mean I actually posted it.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Et alors ? C’est une capture d’un groupe. Ça veut pas dire que je l’ai vraiment postée.",
+          "proposed": "Et alors ? C’est une capture d’un groupe. Ça veut pas dire que je l’ai vraiment postée.",
+          "effective": "Et alors ? C’est une capture d’un groupe. Ça veut pas dire que je l’ai vraiment postée."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "¿Y? Es una captura de un chat. Eso no quiere decir que la haya subido.",
+          "proposed": "¿Y? Es una captura de un chat. Eso no quiere decir que la haya subido."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_jaehyun/steps/1/challenge/denial/1/x",
+      "source": "We say dumb shit in there all the time.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "On dit des conneries dedans tout le temps.",
+          "proposed": "On dit des conneries dedans tout le temps.",
+          "effective": "On dit des conneries dedans tout le temps."
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Contextual spoken register, formal address, clue precision or natural phrasing.",
+          "existing": "En ese grupo decimos estupideces todo el tiempo.",
+          "proposed": "En ese grupo decimos gilipolleces todo el rato."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_jaehyun/steps/1/challenge/rounds/0/0/label",
+      "source": "From the moment you saw it in the chat. Take me through it.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Reprends depuis le moment où tu as vu la photo dans le groupe. Raconte-moi.",
+          "proposed": "Reprends depuis le moment où tu as vu la photo dans le groupe. Raconte-moi.",
+          "effective": "Reprends depuis le moment où tu as vu la photo dans le groupe. Raconte-moi."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Desde que viste la foto en el chat. Cuéntame qué hiciste.",
+          "proposed": "Desde que viste la foto en el chat. Cuéntame qué hiciste."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_jaehyun/steps/1/challenge/rounds/0/0/lines/0/x",
+      "source": "I saved it. So what? Everyone saves stuff.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Je l’ai enregistrée. Et alors ? Tout le monde enregistre des trucs.",
+          "proposed": "Je l’ai enregistrée. Et alors ? Tout le monde enregistre des trucs.",
+          "effective": "Je l’ai enregistrée. Et alors ? Tout le monde enregistre des trucs."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "La guardé. ¿Y qué? Todo el mundo guarda cosas.",
+          "proposed": "La guardé. ¿Y qué? Todo el mundo guarda cosas."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_jaehyun/steps/1/challenge/rounds/0/1/label",
+      "source": "We can go through the rest of the conversation if it helps. Start with the picture.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "On peut reprendre le reste de la conversation si ça t'aide. Commence par la photo.",
+          "proposed": "On peut reprendre le reste de la conversation si ça t'aide. Commence par la photo.",
+          "effective": "On peut reprendre le reste de la conversation si ça t'aide. Commence par la photo."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Si te ayuda, podemos repasar el resto de la conversación. Empieza por la foto.",
+          "proposed": "Si te ayuda, podemos repasar el resto de la conversación. Empieza por la foto."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_jaehyun/steps/1/challenge/rounds/0/1/lines/0/x",
+      "source": "Dad, seriously? Are you just gonna sit there?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Papa, sérieux ? Tu vas juste rester assis là ?",
+          "proposed": "Papa, sérieux ? Tu vas juste rester assis là ?",
+          "effective": "Papa, sérieux ? Tu vas juste rester assis là ?"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Papá, ¿en serio? ¿Te vas a quedar ahí sin decir nada?",
+          "proposed": "Papá, ¿en serio? ¿Te vas a quedar ahí sin decir nada?"
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_jaehyun/steps/1/challenge/rounds/0/1/lines/1/x",
+      "source": "His father gestures for him to answer.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Son père lui fait signe de répondre.",
+          "proposed": "Son père lui fait signe de répondre.",
+          "effective": "Son père lui fait signe de répondre."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Su padre le hace un gesto para que conteste.",
+          "proposed": "Su padre le hace un gesto para que conteste."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_jaehyun/steps/1/challenge/rounds/0/2/label",
+      "source": "You've seen the message. I'm asking what you did next.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Tu as vu le message. Je te demande ce que tu as fait ensuite.",
+          "proposed": "Tu as vu le message. Je te demande ce que tu as fait ensuite.",
+          "effective": "Tu as vu le message. Je te demande ce que tu as fait ensuite."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Ya viste el mensaje. Te pregunto qué hiciste después.",
+          "proposed": "Ya viste el mensaje. Te pregunto qué hiciste después."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_jaehyun/steps/1/challenge/rounds/0/2/lines/0/x",
+      "source": "I'm answering you! You just don't like the answer.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Je vous réponds ! C’est juste que la réponse vous plaît pas.",
+          "proposed": "Je vous réponds ! C’est juste que la réponse vous plaît pas.",
+          "effective": "Je vous réponds ! C’est juste que la réponse vous plaît pas."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "¡Le estoy contestando! Lo que pasa es que no le gusta la respuesta.",
+          "proposed": "¡Le estoy contestando! Lo que pasa es que no le gusta la respuesta."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_jaehyun/steps/1/challenge/rounds/0/3/label",
+      "source": "Wait for the witness to speak.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Laisser le témoin reprendre la parole.",
+          "proposed": "Laisser le témoin reprendre la parole.",
+          "effective": "Laisser le témoin reprendre la parole."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Esperar a que hable.",
+          "proposed": "Esperar a que hable."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_jaehyun/steps/1/challenge/rounds/0/3/lines/0/x",
+      "source": "Is that thing still running?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Ça enregistre encore ?",
+          "proposed": "Ça enregistre encore ?",
+          "effective": "Ça enregistre encore ?"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "¿Eso sigue grabando?",
+          "proposed": "¿Eso sigue grabando?"
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_jaehyun/steps/1/challenge/rounds/1/0/label",
+      "source": "I know what the others sent you. Did you post it?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Je sais ce que les autres t’ont envoyé. C’est toi qui l’as publiée ?",
+          "proposed": "Je sais ce que les autres t’ont envoyé. C’est toi qui l’as publiée ?",
+          "effective": "Je sais ce que les autres t’ont envoyé. C’est toi qui l’as publiée ?"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Sé lo que te mandaron los demás. ¿La publicaste tú?",
+          "proposed": "Sé lo que te mandaron los demás. ¿La publicaste tú?"
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_jaehyun/steps/1/challenge/rounds/1/0/lines/0/x",
+      "source": "...Fuck.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "...Putain.",
+          "proposed": "...Putain.",
+          "effective": "...Putain."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "...Mierda.",
+          "proposed": "...Mierda."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_jaehyun/steps/1/challenge/rounds/1/1/label",
+      "source": "You knew when it went up, when it came down, and who wanted it removed. How?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Tu savais quand elle avait été publiée, quand elle avait été retirée et qui voulait qu’on la retire. Comment ça se fait ?",
+          "proposed": "Tu savais quand elle avait été publiée, quand elle avait été retirée et qui voulait qu’on la retire. Comment ça se fait ?",
+          "effective": "Tu savais quand elle avait été publiée, quand elle avait été retirée et qui voulait qu’on la retire. Comment ça se fait ?"
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Contextual spoken register, formal address, clue precision or natural phrasing.",
+          "existing": "Sabías cuándo la subieron, cuándo la borraron y quién quería que la quitaran. ¿Cómo?",
+          "proposed": "Sabías cuándo la subieron, cuándo la quitaron y quién quería que la quitaran. ¿Cómo?"
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_jaehyun/steps/1/challenge/rounds/1/1/lines/0/x",
+      "source": "All right, all right. It was me.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Ok, ok. C’était moi.",
+          "proposed": "Ok, ok. C’était moi.",
+          "effective": "Ok, ok. C’était moi."
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Contextual spoken register, formal address, clue precision or natural phrasing.",
+          "existing": "Bueno, ya. Fui yo.",
+          "proposed": "Vale, vale. Fui yo."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_jaehyun/steps/1/challenge/rounds/1/2/label",
+      "source": "You've looked at him every time I've asked you something difficult.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Tu regardes ton père chaque fois que je te pose une question difficile.",
+          "proposed": "Tu regardes ton père chaque fois que je te pose une question difficile.",
+          "effective": "Tu regardes ton père chaque fois que je te pose une question difficile."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Lo miras cada vez que te hago una pregunta difícil.",
+          "proposed": "Lo miras cada vez que te hago una pregunta difícil."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_jaehyun/steps/1/challenge/rounds/1/2/lines/0/x",
+      "source": "Leave my dad out of this. Jesus Christ.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Laissez mon père en dehors de ça. Putain.",
+          "proposed": "Laissez mon père en dehors de ça. Putain.",
+          "effective": "Laissez mon père en dehors de ça. Putain."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Deje a mi padre fuera de esto, por Dios.",
+          "proposed": "Deje a mi padre fuera de esto, por Dios."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_jaehyun/steps/1/challenge/rounds/1/2/lines/1/x",
+      "source": "Jaehyun folds his arms and stops answering.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Jaehyun croise les bras et cesse de répondre.",
+          "proposed": "Jaehyun croise les bras et cesse de répondre.",
+          "effective": "Jaehyun croise les bras et cesse de répondre."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Jaehyun cruza los brazos y deja de contestar.",
+          "proposed": "Jaehyun cruza los brazos y deja de contestar."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_jaehyun/steps/1/challenge/repair/0/x",
+      "source": "Ask me like a normal person and I'll answer. I'm not five.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Posez-moi la question normalement et je répondrai. J’ai pas cinq ans.",
+          "proposed": "Posez-moi la question normalement et je répondrai. J’ai pas cinq ans.",
+          "effective": "Posez-moi la question normalement et je répondrai. J’ai pas cinq ans."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Pregúnteme como a una persona normal y le contesto. No tengo cinco años.",
+          "proposed": "Pregúnteme como a una persona normal y le contesto. No tengo cinco años."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_jaehyun/steps/1/challenge/wrong/0/x",
+      "source": "That's not a login screen. That's not even my account. What exactly are you showing me?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "C’est pas un écran de connexion. C’est même pas mon compte. Vous me montrez quoi exactement ?",
+          "proposed": "C’est pas un écran de connexion. C’est même pas mon compte. Vous me montrez quoi exactement ?",
+          "effective": "C’est pas un écran de connexion. C’est même pas mon compte. Vous me montrez quoi exactement ?"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Esa no es la pantalla de inicio de sesión. Ni siquiera es mi cuenta. ¿Qué se supone que me está mostrando?",
+          "proposed": "Esa no es la pantalla de inicio de sesión. Ni siquiera es mi cuenta. ¿Qué se supone que me está mostrando?"
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_jaehyun/steps/1/revisit",
+      "source": "Let’s go back to who published the photo.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Revenons à la personne qui a publié la photo.",
+          "proposed": "Revenons à la personne qui a publié la photo.",
+          "effective": "Revenons à la personne qui a publié la photo."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Volvamos a quién publicó la foto.",
+          "proposed": "Volvamos a quién publicó la foto."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_jaehyun/steps/2/claim/0/x",
+      "source": "And the caption?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Et la légende ?",
+          "proposed": "Et la légende ?",
+          "effective": "Et la légende ?"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "¿Y el texto de la foto?",
+          "proposed": "¿Y el texto de la foto?"
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_jaehyun/steps/2/claim/1/x",
+      "source": "Mine. Obviously. I write all of them.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "La mienne. Évidemment. Je les écris toutes.",
+          "proposed": "La mienne. Évidemment. Je les écris toutes.",
+          "effective": "La mienne. Évidemment. Je les écris toutes."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Mío, obvio. Los escribo todos yo.",
+          "proposed": "Mío, obvio. Los escribo todos yo."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_jaehyun/steps/2/ok/0/x",
+      "source": "Jimin sent it. I copied the whole thing. He was better at coming up with captions than me.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Jimin l'a envoyée. J'ai tout copié. Il trouvait de meilleures légendes que moi.",
+          "proposed": "Jimin l'a envoyée. J'ai tout copié. Il trouvait de meilleures légendes que moi.",
+          "effective": "Jimin l'a envoyée. J'ai tout copié. Il trouvait de meilleures légendes que moi."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Me lo mandó Jimin. Lo copié entero. A él se le ocurrían cosas mejores que a mí.",
+          "proposed": "Me lo mandó Jimin. Lo copié entero. A él se le ocurrían cosas mejores que a mí."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_jaehyun/steps/2/ok/1/x",
+      "source": "I used to send him the replies. If he thought one was funny he'd ask me to pin it.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Je lui envoyais les commentaires. Quand y en avait un qui le faisait rire il me demandait de l’épingler.",
+          "proposed": "Je lui envoyais les commentaires. Quand y en avait un qui le faisait rire il me demandait de l’épingler.",
+          "effective": "Je lui envoyais les commentaires. Quand y en avait un qui le faisait rire il me demandait de l’épingler."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Yo le mandaba las respuestas. Si alguna le hacía gracia, me pedía que la fijara.",
+          "proposed": "Yo le mandaba las respuestas. Si alguna le hacía gracia, me pedía que la fijara."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_jaehyun/steps/2/press/0/x",
+      "source": "Every word?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Chaque mot ?",
+          "proposed": "Chaque mot ?",
+          "effective": "Chaque mot ?"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "¿Lo escribiste todo tú?",
+          "proposed": "¿Lo escribiste todo tú?"
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_jaehyun/steps/2/press/1/x",
+      "source": "What, you think someone dictated it to me?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Quoi, vous croyez qu’on me l’a dictée ?",
+          "proposed": "Quoi, vous croyez qu’on me l’a dictée ?",
+          "effective": "Quoi, vous croyez qu’on me l’a dictée ?"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "¿Qué pasa? ¿Cree que me lo dictaron?",
+          "proposed": "¿Qué pasa? ¿Cree que me lo dictaron?"
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_jaehyun/steps/2/bad",
+      "source": "He reads it and shrugs. “So?”",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Il lit et hausse les épaules. « Et alors ? »",
+          "proposed": "Il lit et hausse les épaules. « Et alors ? »",
+          "effective": "Il lit et hausse les épaules. « Et alors ? »"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Lo lee y se encoge de hombros. «¿Y?».",
+          "proposed": "Lo lee y se encoge de hombros. «¿Y?»."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_jaehyun/steps/2/skip/0/x",
+      "source": "Can we go? My dad has a meeting.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "On peut y aller ? Mon père a une réunion.",
+          "proposed": "On peut y aller ? Mon père a une réunion.",
+          "effective": "On peut y aller ? Mon père a une réunion."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "¿Nos podemos ir? Mi padre tiene una reunión.",
+          "proposed": "¿Nos podemos ir? Mi padre tiene una reunión."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_jaehyun/steps/2/help/0",
+      "source": "Someone suggested those exact words a minute after Jaehyun asked for a caption.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Quelqu’un a proposé exactement ces mots une minute après que Jaehyun a demandé une légende.",
+          "proposed": "Quelqu’un a proposé exactement ces mots une minute après que Jaehyun a demandé une légende.",
+          "effective": "Quelqu’un a proposé exactement ces mots une minute après que Jaehyun a demandé une légende."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Un minuto después de que Jaehyun preguntara qué poner, alguien sugirió esas mismas palabras.",
+          "proposed": "Un minuto después de que Jaehyun preguntara qué poner, alguien sugirió esas mismas palabras."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_jaehyun/steps/2/help/1",
+      "source": "Same chat, 12:35: Jimin's message is the caption word for word. Save it.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Même conv, 12 h 35 : le message de Jimin est la légende mot pour mot. Enregistre-le.",
+          "proposed": "Même conv, 12 h 35 : le message de Jimin est la légende mot pour mot. Enregistre-le.",
+          "effective": "Même conv, 12 h 35 : le message de Jimin est la légende mot pour mot. Enregistre-le."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "En ese mismo chat, a las 12:35, el mensaje de Jimin coincide palabra por palabra con el texto de la foto. Guárdalo.",
+          "proposed": "En ese mismo chat, a las 12:35, el mensaje de Jimin coincide palabra por palabra con el texto de la foto. Guárdalo."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_jaehyun/steps/2/challenge/denial/0/x",
+      "source": "That's just a suggestion. We all suggested shit. Doesn't mean that's what I used.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "C’est juste une idée. On proposait tous des conneries. Ça veut pas dire que j’ai utilisé ça.",
+          "proposed": "C’est juste une idée. On proposait tous des conneries. Ça veut pas dire que j’ai utilisé ça.",
+          "effective": "C’est juste une idée. On proposait tous des conneries. Ça veut pas dire que j’ai utilisé ça."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Solo es una idea. Todos mandábamos tonterías. No significa que yo usara esa.",
+          "proposed": "Solo es una idea. Todos mandábamos tonterías. No significa que yo usara esa."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_jaehyun/steps/2/challenge/denial/1/x",
+      "source": "Why does this even matter now?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Pourquoi ça compte encore maintenant ?",
+          "proposed": "Pourquoi ça compte encore maintenant ?",
+          "effective": "Pourquoi ça compte encore maintenant ?"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "¿Y qué importa eso ahora?",
+          "proposed": "¿Y qué importa eso ahora?"
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_jaehyun/steps/2/challenge/rounds/0/0/label",
+      "source": "Who decided what was funny enough to post?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Qui décidait de ce qui était assez drôle pour être publié ?",
+          "proposed": "Qui décidait de ce qui était assez drôle pour être publié ?",
+          "effective": "Qui décidait de ce qui était assez drôle pour être publié ?"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "¿Quién decidía qué tenía gracia y qué merecía publicarse?",
+          "proposed": "¿Quién decidía qué tenía gracia y qué merecía publicarse?"
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_jaehyun/steps/2/challenge/rounds/0/0/lines/0/x",
+      "source": "Nobody decided. It was a group chat, not a fucking business.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Personne. C’était un groupe, pas une putain d’entreprise.",
+          "proposed": "Personne. C’était un groupe, pas une putain d’entreprise.",
+          "effective": "Personne. C’était un groupe, pas une putain d’entreprise."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Nadie decidía nada. Era un chat de grupo, no una maldita empresa.",
+          "proposed": "Nadie decidía nada. Era un chat de grupo, no una maldita empresa."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_jaehyun/steps/2/challenge/rounds/0/1/label",
+      "source": "Look at the wording. Then look at what appeared online.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Regarde les mots qu’il a employés. Maintenant, regarde ce qui a été publié.",
+          "proposed": "Regarde les mots qu’il a employés. Maintenant, regarde ce qui a été publié.",
+          "effective": "Regarde les mots qu’il a employés. Maintenant, regarde ce qui a été publié."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Lee cómo está escrito. Ahora fíjate en lo que se publicó.",
+          "proposed": "Lee cómo está escrito. Ahora fíjate en lo que se publicó."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_jaehyun/steps/2/challenge/rounds/0/1/lines/0/x",
+      "source": "We had the same sense of humour. That's literally it.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "On avait le même humour. C’est tout, vraiment.",
+          "proposed": "On avait le même humour. C’est tout, vraiment.",
+          "effective": "On avait le même humour. C’est tout, vraiment."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Teníamos el mismo sentido del humor. Literalmente eso y ya.",
+          "proposed": "Teníamos el mismo sentido del humor. Literalmente eso y ya."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_jaehyun/steps/2/challenge/rounds/0/2/label",
+      "source": "You've already changed your story once. Don't make me ask a third time.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Tu as déjà changé de version une fois. Ne m’oblige pas à te le demander une troisième fois.",
+          "proposed": "Tu as déjà changé de version une fois. Ne m’oblige pas à te le demander une troisième fois.",
+          "effective": "Tu as déjà changé de version une fois. Ne m’oblige pas à te le demander une troisième fois."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Ya cambiaste de versión una vez. No me hagas preguntártelo por tercera vez.",
+          "proposed": "Ya cambiaste de versión una vez. No me hagas preguntártelo por tercera vez."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_jaehyun/steps/2/challenge/rounds/0/2/lines/0/x",
+      "source": "Oh my God. He's not even here to defend himself.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Putain. Il est même pas là pour se défendre.",
+          "proposed": "Putain. Il est même pas là pour se défendre.",
+          "effective": "Putain. Il est même pas là pour se défendre."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Dios. Si él ni siquiera está aquí para defenderse.",
+          "proposed": "Dios. Si él ni siquiera está aquí para defenderse."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_jaehyun/steps/2/challenge/rounds/0/3/label",
+      "source": "Wait for the witness to speak.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Laisser le témoin reprendre la parole.",
+          "proposed": "Laisser le témoin reprendre la parole.",
+          "effective": "Laisser le témoin reprendre la parole."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Esperar a que hable.",
+          "proposed": "Esperar a que hable."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_jaehyun/steps/2/challenge/rounds/0/3/lines/0/x",
+      "source": "Can you pause that while I talk to my dad?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Vous pouvez mettre sur pause le temps que je parle à mon père ?",
+          "proposed": "Vous pouvez mettre sur pause le temps que je parle à mon père ?",
+          "effective": "Vous pouvez mettre sur pause le temps que je parle à mon père ?"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "¿Puede pausar eso mientras hablo con mi padre?",
+          "proposed": "¿Puede pausar eso mientras hablo con mi padre?"
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_jaehyun/steps/2/challenge/rounds/1/0/label",
+      "source": "Just the words. Who wrote them first?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Juste les mots. Qui les a écrits en premier ?",
+          "proposed": "Juste les mots. Qui les a écrits en premier ?",
+          "effective": "Juste les mots. Qui les a écrits en premier ?"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Solo te pregunto por el texto. ¿Quién lo escribió primero?",
+          "proposed": "Solo te pregunto por el texto. ¿Quién lo escribió primero?"
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_jaehyun/steps/2/challenge/rounds/1/0/lines/0/x",
+      "source": "...Jimin.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "...Jimin.",
+          "proposed": "...Jimin.",
+          "effective": "...Jimin."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "...Jimin.",
+          "proposed": "...Jimin."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_jaehyun/steps/2/challenge/rounds/1/1/label",
+      "source": "There's no need to guess. Did you copy his message?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Pas besoin de deviner. Tu as copié son message ?",
+          "proposed": "Pas besoin de deviner. Tu as copié son message ?",
+          "effective": "Pas besoin de deviner. Tu as copié son message ?"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "No hace falta adivinar. ¿Copiaste su mensaje?",
+          "proposed": "No hace falta adivinar. ¿Copiaste su mensaje?"
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_jaehyun/steps/2/challenge/rounds/1/1/lines/0/x",
+      "source": "Yeah. I did.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Ouais. Je l’ai fait.",
+          "proposed": "Ouais. Je l’ai fait.",
+          "effective": "Ouais. Je l’ai fait."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Sí. Lo copié.",
+          "proposed": "Sí. Lo copié."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_jaehyun/steps/2/challenge/rounds/1/2/label",
+      "source": "That's what you're trying to tell me?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "C’est ça que tu essaies de me dire ?",
+          "proposed": "C’est ça que tu essaies de me dire ?",
+          "effective": "C’est ça que tu essaies de me dire ?"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "¿Eso es lo que intentas decirme?",
+          "proposed": "¿Eso es lo que intentas decirme?"
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_jaehyun/steps/2/challenge/rounds/1/2/lines/0/x",
+      "source": "No! Fuck, that's not what I said.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Non ! Putain, c’est pas ce que j’ai dit.",
+          "proposed": "Non ! Putain, c’est pas ce que j’ai dit.",
+          "effective": "Non ! Putain, c’est pas ce que j’ai dit."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "¡No! Mierda, yo no dije eso.",
+          "proposed": "¡No! Mierda, yo no dije eso."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_jaehyun/steps/2/challenge/repair/0/x",
+      "source": "I'm not going to sit here and talk shit about him just because you're getting angry.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Je vais pas rester là à dire du mal de lui juste parce que vous vous énervez.",
+          "proposed": "Je vais pas rester là à dire du mal de lui juste parce que vous vous énervez.",
+          "effective": "Je vais pas rester là à dire du mal de lui juste parce que vous vous énervez."
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Contextual spoken register, formal address, clue precision or natural phrasing.",
+          "existing": "Que usted se enoje no significa que yo vaya a sentarme aquí a hablar mal de él.",
+          "proposed": "No voy a quedarme aquí hablando mal de él solo porque se esté enfadando."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_jaehyun/steps/2/challenge/wrong/0/x",
+      "source": "You're asking who wrote the caption. Where's the caption in that?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Vous demandez qui a écrit la légende. Elle est où, la légende, là ?",
+          "proposed": "Vous demandez qui a écrit la légende. Elle est où, la légende, là ?",
+          "effective": "Vous demandez qui a écrit la légende. Elle est où, la légende, là ?"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Me está preguntando quién escribió el texto de la foto. ¿Dónde está el texto ahí?",
+          "proposed": "Me está preguntando quién escribió el texto de la foto. ¿Dónde está el texto ahí?"
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_jaehyun/steps/2/revisit",
+      "source": "I want to separate the caption from the photograph.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Je voudrais distinguer la légende de la photo.",
+          "proposed": "Je voudrais distinguer la légende de la photo.",
+          "effective": "Je voudrais distinguer la légende de la photo."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Quiero que hablemos por separado de la foto y de lo que se escribió.",
+          "proposed": "Quiero que hablemos por separado de la foto y de lo que se escribió."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_jaehyun/outro/0/x",
+      "source": "Are we done? My dad has a meeting.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "On a fini ? Mon père a une réunion.",
+          "proposed": "On a fini ? Mon père a une réunion.",
+          "effective": "On a fini ? Mon père a une réunion."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "¿Terminamos? Mi padre tiene una reunión.",
+          "proposed": "¿Terminamos? Mi padre tiene una reunión."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_jaehyun/resumeLabel",
+      "source": "Is it all right to continue with your father here?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "On peut continuer avec ton père ?",
+          "proposed": "On peut continuer avec ton père ?",
+          "effective": "On peut continuer avec ton père ?"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "¿Te parece bien que sigamos con tu padre aquí?",
+          "proposed": "¿Te parece bien que sigamos con tu padre aquí?"
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_jaehyun/pauseNote",
+      "source": "The recorder stops while Jaehyun speaks privately with his father.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "L’enregistrement s’arrête le temps que Jaehyun parle seul à seul avec son père.",
+          "proposed": "L’enregistrement s’arrête le temps que Jaehyun parle seul à seul avec son père.",
+          "effective": "L’enregistrement s’arrête le temps que Jaehyun parle seul à seul avec son père."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Se detiene la grabación mientras Jaehyun habla en privado con su padre.",
+          "proposed": "Se detiene la grabación mientras Jaehyun habla en privado con su padre."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_jaehyun/resume/0/x",
+      "source": "Ask me. He didn’t post anything.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Demandez-moi à moi. Il a rien posté, lui.",
+          "proposed": "Demandez-moi à moi. Il a rien posté, lui.",
+          "effective": "Demandez-moi à moi. Il a rien posté, lui."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Pregúnteme a mí. Él no publicó nada.",
+          "proposed": "Pregúnteme a mí. Él no publicó nada."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_jaehyun/addenda/0/q",
+      "source": "Why sign the yearbook pictures and leave your name off that account?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Pourquoi signer les photos de l’album et laisser ce compte anonyme ?",
+          "proposed": "Pourquoi signer les photos de l’album et laisser ce compte anonyme ?",
+          "effective": "Pourquoi signer les photos de l’album et laisser ce compte anonyme ?"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "¿Por qué firmas las fotos del anuario y en esa cuenta no pones tu nombre?",
+          "proposed": "¿Por qué firmas las fotos del anuario y en esa cuenta no pones tu nombre?"
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_jaehyun/addenda/0/lines/0/x",
+      "source": "My mum cuts the credits out of the yearbook. She's got them stuck to the fridge. I don't want her seeing those other ones.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Ma mère découpe les crédits dans l’album de promo. Elle les colle sur le frigo. Les autres, j’ai pas envie qu’elle les voie.",
+          "proposed": "Ma mère découpe les crédits dans l’album de promo. Elle les colle sur le frigo. Les autres, j’ai pas envie qu’elle les voie.",
+          "effective": "Ma mère découpe les crédits dans l’album de promo. Elle les colle sur le frigo. Les autres, j’ai pas envie qu’elle les voie."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Mi madre recorta los créditos del anuario. Los tiene pegados en la nevera. No quiero que vea las otras fotos.",
+          "proposed": "Mi madre recorta los créditos del anuario. Los tiene pegados en la nevera. No quiero que vea las otras fotos."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_jaehyun/addenda/1/q",
+      "source": "You wanted to see him in person that evening. Why were you worried about being expelled?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Tu voulais le voir en personne ce soir-là. Pourquoi avais-tu peur d'être renvoyé ?",
+          "proposed": "Tu voulais le voir en personne ce soir-là. Pourquoi avais-tu peur d'être renvoyé ?",
+          "effective": "Tu voulais le voir en personne ce soir-là. Pourquoi avais-tu peur d'être renvoyé ?"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Esa noche querías verlo en persona. ¿Por qué te preocupaba que te expulsaran?",
+          "proposed": "Esa noche querías verlo en persona. ¿Por qué te preocupaba que te expulsaran?"
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_jaehyun/addenda/1/lines/0/x",
+      "source": "He was going to give Kang my name. Dad, if they expel me, what am I supposed to put on my university applications?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Il allait donner mon nom à Kang. Papa, s’ils me virent, je mets quoi dans mes dossiers pour la fac ?",
+          "proposed": "Il allait donner mon nom à Kang. Papa, s’ils me virent, je mets quoi dans mes dossiers pour la fac ?",
+          "effective": "Il allait donner mon nom à Kang. Papa, s’ils me virent, je mets quoi dans mes dossiers pour la fac ?"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Iba a darle mi nombre a Kang. Papá, si me expulsan, ¿qué se supone que voy a poner en las solicitudes para la universidad?",
+          "proposed": "Iba a darle mi nombre a Kang. Papá, si me expulsan, ¿qué se supone que voy a poner en las solicitudes para la universidad?"
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_jaehyun/addenda/1/lines/1/x",
+      "source": "Did you meet him?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Tu l'as vu ?",
+          "proposed": "Tu l'as vu ?",
+          "effective": "Tu l'as vu ?"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "¿Llegaste a verlo?",
+          "proposed": "¿Llegaste a verlo?"
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_jaehyun/addenda/1/lines/2/x",
+      "source": "No. He said he was busy. I got on with the guys around nine.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Non. Il a dit qu’il était occupé. J’ai rejoint les autres en ligne vers neuf heures.",
+          "proposed": "Non. Il a dit qu’il était occupé. J’ai rejoint les autres en ligne vers neuf heures.",
+          "effective": "Non. Il a dit qu’il était occupé. J’ai rejoint les autres en ligne vers neuf heures."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "No. Dijo que estaba ocupado. Me conecté con los chicos como a las nueve.",
+          "proposed": "No. Dijo que estaba ocupado. Me conecté con los chicos como a las nueve."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_jaehyun/addenda/1/lines/3/x",
+      "source": "You stayed at your desk from nine until two?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Tu es resté à ton bureau de neuf heures à deux heures du matin ?",
+          "proposed": "Tu es resté à ton bureau de neuf heures à deux heures du matin ?",
+          "effective": "Tu es resté à ton bureau de neuf heures à deux heures du matin ?"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "¿Estuviste en tu escritorio de nueve a dos?",
+          "proposed": "¿Estuviste en tu escritorio de nueve a dos?"
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_jaehyun/addenda/1/lines/4/x",
+      "source": "I said I was logged in. You want me to remember every time I got up?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "J’ai dit que j’étais connecté. Vous voulez que je me rappelle chaque fois que je me suis levé ?",
+          "proposed": "J’ai dit que j’étais connecté. Vous voulez que je me rappelle chaque fois que je me suis levé ?",
+          "effective": "J’ai dit que j’étais connecté. Vous voulez que je me rappelle chaque fois que je me suis levé ?"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Dije que estaba conectado. ¿Quiere que me acuerde de cada vez que me levanté?",
+          "proposed": "Dije que estaba conectado. ¿Quiere que me acuerde de cada vez que me levanté?"
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_jaehyun/addenda/2/q",
+      "source": "Jimin's phone shows two missed calls from you on Tuesday, at 21:03 and 21:19. What were they about?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Le téléphone de Jimin montre deux appels manqués de ta part mardi, à 21 h 03 et 21 h 19. C’était pour quoi ?",
+          "proposed": "Le téléphone de Jimin montre deux appels manqués de ta part mardi, à 21 h 03 et 21 h 19. C’était pour quoi ?",
+          "effective": "Le téléphone de Jimin montre deux appels manqués de ta part mardi, à 21 h 03 et 21 h 19. C’était pour quoi ?"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "En el teléfono de Jimin figuran dos llamadas perdidas tuyas el martes, a las 21:03 y a las 21:19. ¿Por qué lo llamaste?",
+          "proposed": "En el teléfono de Jimin figuran dos llamadas perdidas tuyas el martes, a las 21:03 y a las 21:19. ¿Por qué lo llamaste?"
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_jaehyun/addenda/2/lines/0/x",
+      "source": "The account. He said he was busy and I didn't believe him.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Le compte. Il disait qu’il était occupé et je le croyais pas.",
+          "proposed": "Le compte. Il disait qu’il était occupé et je le croyais pas.",
+          "effective": "Le compte. Il disait qu’il était occupé et je le croyais pas."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Por la cuenta. Me dijo que estaba ocupado y no le creí.",
+          "proposed": "Por la cuenta. Me dijo que estaba ocupado y no le creí."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_jaehyun/addenda/2/lines/1/x",
+      "source": "He didn't pick up.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Il n’a pas décroché.",
+          "proposed": "Il n’a pas décroché.",
+          "effective": "Il n’a pas décroché."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "No contestó.",
+          "proposed": "No contestó."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_jaehyun/addenda/2/lines/2/x",
+      "source": "No. So I went back to the game. Ask the guys, I told you.",
+      "locales": {
+        "fr": {
+          "status": "REWRITE",
+          "reason": "Contextual spoken register, formal address, clue precision or natural phrasing.",
+          "existing": "Non. Donc je suis retourné dans la game. Demandez aux autres, je vous l’ai dit.",
+          "proposed": "Non. Donc j'ai repris la partie. Demandez aux autres, je vous l'ai dit.",
+          "effective": "Non. Donc j'ai repris la partie. Demandez aux autres, je vous l'ai dit."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "No. Así que volví a la partida. Ya le dije que les preguntara a los chicos.",
+          "proposed": "No. Así que volví a la partida. Ya le dije que les preguntara a los chicos."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_jaehyun/addenda/3/q",
+      "source": "Ms Ahn's code opened the counselling corridor at 21:11 on Tuesday. She was at home in Bundang. Where were you?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Mardi à 21 h 11, quelqu’un a utilisé le code de Mme Ahn pour accéder au couloir de son bureau. Elle était chez elle, à Bundang. Et toi, tu étais où ?",
+          "proposed": "Mardi à 21 h 11, quelqu’un a utilisé le code de Mme Ahn pour accéder au couloir de son bureau. Elle était chez elle, à Bundang. Et toi, tu étais où ?",
+          "effective": "Mardi à 21 h 11, quelqu’un a utilisé le code de Mme Ahn pour accéder au couloir de son bureau. Elle était chez elle, à Bundang. Et toi, tu étais où ?"
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Contextual spoken register, formal address, clue precision or natural phrasing.",
+          "existing": "El martes a las 21:11 se usó el código de la orientadora Ahn para abrir el pasillo de orientación. Ella estaba en su casa en Bundang. ¿Dónde estabas tú?",
+          "proposed": "El martes a las 21:11 se usó el código de la orientadora Ahn para acceder al pasillo de su despacho. Ella estaba en su casa en Bundang. ¿Dónde estabas tú?"
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_jaehyun/addenda/3/lines/0/x",
+      "source": "Can my dad wait outside?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Mon père peut attendre dehors ?",
+          "proposed": "Mon père peut attendre dehors ?",
+          "effective": "Mon père peut attendre dehors ?"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "¿Mi padre puede esperar fuera?",
+          "proposed": "¿Mi padre puede esperar fuera?"
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_jaehyun/addenda/3/lines/1/x",
+      "source": "His father doesn't move. Jaehyun looks at the table for a long time.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Son père ne bouge pas. Jaehyun fixe la table un long moment.",
+          "proposed": "Son père ne bouge pas. Jaehyun fixe la table un long moment.",
+          "effective": "Son père ne bouge pas. Jaehyun fixe la table un long moment."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Su padre no se mueve. Jaehyun se queda un buen rato mirando la mesa.",
+          "proposed": "Su padre no se mueve. Jaehyun se queda un buen rato mirando la mesa."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_jaehyun/addenda/3/lines/2/x",
+      "source": "I went in. I put everything back in the drawer.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "J’y suis entré. J’ai tout remis dans le tiroir.",
+          "proposed": "J’y suis entré. J’ai tout remis dans le tiroir.",
+          "effective": "J’y suis entré. J’ai tout remis dans le tiroir."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Entré yo. Lo dejé todo en el cajón como estaba.",
+          "proposed": "Entré yo. Lo dejé todo en el cajón como estaba."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_jaehyun/addenda/3/lines/3/x",
+      "source": "She found the appointment book on her desk. What were you looking for?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Elle a retrouvé son agenda sur le bureau. Tu cherchais quoi ?",
+          "proposed": "Elle a retrouvé son agenda sur le bureau. Tu cherchais quoi ?",
+          "effective": "Elle a retrouvé son agenda sur le bureau. Tu cherchais quoi ?"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Encontró la agenda de citas sobre el escritorio. ¿Qué buscabas?",
+          "proposed": "Encontró la agenda de citas sobre el escritorio. ¿Qué buscabas?"
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_jaehyun/addenda/3/lines/4/x",
+      "source": "Oh. That, yeah. Gyu saw her that afternoon. He’d told Jimin he nearly said something. I wanted to check if my name was in there.",
+      "locales": {
+        "fr": {
+          "status": "REWRITE",
+          "reason": "Contextual spoken register, formal address, clue precision or natural phrasing.",
+          "existing": "Ah. L’agenda, oui. Gyu l’avait vue l’après-midi. Il avait dit à Jimin qu’il avait failli parler. Je voulais voir s’il avait donné mon nom.",
+          "proposed": "Ah. L'agenda, oui. Gyu l'avait vue l'après-midi. Il avait dit à Jimin qu'il avait failli parler. Je voulais vérifier si mon nom y figurait.",
+          "effective": "Ah. L'agenda, oui. Gyu l'avait vue l'après-midi. Il avait dit à Jimin qu'il avait failli parler. Je voulais vérifier si mon nom y figurait."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Ah. Eso, sí. Gyu fue a verla esa tarde. Le había dicho a Jimin que casi se le escapaba algo. Quería ver si salía mi nombre.",
+          "proposed": "Ah. Eso, sí. Gyu fue a verla esa tarde. Le había dicho a Jimin que casi se le escapaba algo. Quería ver si salía mi nombre."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_jaehyun/addenda/3/lines/5/x",
+      "source": "And the call at 21:19?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Et l’appel de 21 h 19 ?",
+          "proposed": "Et l’appel de 21 h 19 ?",
+          "effective": "Et l’appel de 21 h 19 ?"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "¿Y la llamada de las 21:19?",
+          "proposed": "¿Y la llamada de las 21:19?"
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_jaehyun/addenda/3/lines/6/x",
+      "source": "I saw Jimin’s name when I flipped back. Every Thursday that autumn, in 2024. I called him from her office.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "En remontant les pages je suis tombé sur Jimin. Tous les jeudis, à l’automne 2024. Je l’ai appelé du bureau de Mme Ahn.",
+          "proposed": "En remontant les pages je suis tombé sur Jimin. Tous les jeudis, à l’automne 2024. Je l’ai appelé du bureau de Mme Ahn.",
+          "effective": "En remontant les pages je suis tombé sur Jimin. Tous les jeudis, à l’automne 2024. Je l’ai appelé du bureau de Mme Ahn."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Pasé unas páginas hacia atrás y vi el nombre de Jimin. Todos los jueves de ese otoño, en 2024. Lo llamé desde la oficina de ella.",
+          "proposed": "Pasé unas páginas hacia atrás y vi el nombre de Jimin. Todos los jueves de ese otoño, en 2024. Lo llamé desde la oficina de ella."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_jaehyun/addenda/3/lines/7/x",
+      "source": "How do you know her code?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Comment tu connais son code ?",
+          "proposed": "Comment tu connais son code ?",
+          "effective": "Comment tu connais son code ?"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "¿Cómo sabes su código?",
+          "proposed": "¿Cómo sabes su código?"
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_jaehyun/addenda/3/lines/8/x",
+      "source": "You can see her punch it in from the hall. I’ve known it since second year. How do you think I got all those names for the account?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Depuis le couloir on la voit taper le code. Je le connais depuis la deuxième année. Vous croyez que je les trouvais où, tous ces noms pour le compte ?",
+          "proposed": "Depuis le couloir on la voit taper le code. Je le connais depuis la deuxième année. Vous croyez que je les trouvais où, tous ces noms pour le compte ?",
+          "effective": "Depuis le couloir on la voit taper le code. Je le connais depuis la deuxième année. Vous croyez que je les trouvais où, tous ces noms pour le compte ?"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Desde el pasillo se ve cuando lo marca. Me lo sé desde segundo. ¿De dónde cree que saqué todos esos nombres para la cuenta?",
+          "proposed": "Desde el pasillo se ve cuando lo marca. Me lo sé desde segundo. ¿De dónde cree que saqué todos esos nombres para la cuenta?"
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_jaehyun/addenda/3/lines/9/x",
+      "source": "Choi Sehyun is in that book.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Choi Sehyun est dans cet agenda.",
+          "proposed": "Choi Sehyun est dans cet agenda.",
+          "effective": "Choi Sehyun est dans cet agenda."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Choi Sehyun figura en esa agenda.",
+          "proposed": "Choi Sehyun figura en esa agenda."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_jaehyun/addenda/3/lines/10/x",
+      "source": "He’d emailed her twice. She kept putting him on the waiting list.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Il lui avait envoyé deux mails. Elle le remettait sur liste d’attente.",
+          "proposed": "Il lui avait envoyé deux mails. Elle le remettait sur liste d’attente.",
+          "effective": "Il lui avait envoyé deux mails. Elle le remettait sur liste d’attente."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Le había mandado dos correos. Ella lo volvía a poner en lista de espera.",
+          "proposed": "Le había mandado dos correos. Ella lo volvía a poner en lista de espera."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_jaehyun/addenda/3/lines/11/x",
+      "source": "I wasn’t going to post Jimin’s. I just wanted him to know I’d seen it. He might’ve left me alone then.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Pour Jimin, j’allais rien publier. Je voulais juste qu’il sache que j’avais vu. Il m’aurait peut-être lâché après.",
+          "proposed": "Pour Jimin, j’allais rien publier. Je voulais juste qu’il sache que j’avais vu. Il m’aurait peut-être lâché après.",
+          "effective": "Pour Jimin, j’allais rien publier. Je voulais juste qu’il sache que j’avais vu. Il m’aurait peut-être lâché après."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Lo de Jimin no iba a publicarlo. Solo quería que supiera que lo había visto. A lo mejor así me dejaba en paz.",
+          "proposed": "Lo de Jimin no iba a publicarlo. Solo quería que supiera que lo había visto. A lo mejor así me dejaba en paz."
+        }
+      }
+    }
+  ]
+}

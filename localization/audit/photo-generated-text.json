@@ -1,0 +1,1449 @@
+{
+  "baseline": "d043fccea48fa754e1bbb868d3e81143517c832c",
+  "scope": "AI textual language audit only; repeated identical descriptions read once; not a visual audit of photographs, not native human certification",
+  "fields": 75,
+  "languageValues": 150,
+  "changed": 22,
+  "protected": 14,
+  "rows": [
+    {
+      "path": "localization/narrative/details.json",
+      "key": "photos/p_wifi/gen/text",
+      "source": "Wi-Fi\nSEAGLASS_2F\n\npw: seaglass1013",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Wi-Fi\nSEAGLASS_2F\n\nmdp : seaglass1013",
+          "proposed": "Wi-Fi\nSEAGLASS_2F\n\nmdp : seaglass1013"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Wi-Fi\nSEAGLASS_2F\n\nclave: seaglass1013",
+          "proposed": "Wi-Fi\nSEAGLASS_2F\n\nclave: seaglass1013"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/details.json",
+      "key": "photos/p_bday16/gen/text",
+      "source": "happy 16th jimin",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "joyeux 16 ans jimin",
+          "proposed": "joyeux 16 ans jimin"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "felices 16 jimin",
+          "proposed": "felices 16 jimin"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/details.json",
+      "key": "photos/p_j_bridge/gen/text",
+      "source": "Warren truss — load spreads through triangles.\nPratt truss — diagonals in tension.\nMy design: 40cm, popsicle sticks.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Warren — les triangles répartissent la charge.\nPratt — diagonales en traction.\nMon projet : 40 cm, bâtons de glace.",
+          "proposed": "Warren — les triangles répartissent la charge.\nPratt — diagonales en traction.\nMon projet : 40 cm, bâtons de glace."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Warren — los triángulos reparten la carga.\nPratt — diagonales en tensión.\nMi diseño: 40 cm, palitos de helado.",
+          "proposed": "Warren — los triángulos reparten la carga.\nPratt — diagonales en tensión.\nMi diseño: 40 cm, palitos de helado."
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/details.json",
+      "key": "photos/p_j_bridge/gen/title",
+      "source": "TRUSS BRIDGES",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "PONTS EN TREILLIS",
+          "proposed": "PONTS EN TREILLIS"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "PUENTES DE CELOSÍA",
+          "proposed": "PUENTES DE CELOSÍA"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/details.json",
+      "key": "photos/p_j_bridge/gen/hand",
+      "source": "by Park Jihyun 7-2",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "par Park Jihyun 7-2",
+          "proposed": "par Park Jihyun 7-2"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "por Park Jihyun 7-2",
+          "proposed": "por Park Jihyun 7-2"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/details.json",
+      "key": "photos/p_lego/gen/text",
+      "source": "Order confirmed\nLEGO Technic 42143\nDeliver to: Hanseong Academy, Hall A\nGift wrap: yes",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Commande confirmée\nLEGO Technic 42143\nLivraison : lycée Hanseong, bâtiment A\nPapier cadeau : oui",
+          "proposed": "Commande confirmée\nLEGO Technic 42143\nLivraison : lycée Hanseong, bâtiment A\nPapier cadeau : oui"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Pedido confirmado\nLEGO Technic 42143\nEntrega: Academia Hanseong, pabellón A\nPara regalo: sí",
+          "proposed": "Pedido confirmado\nLEGO Technic 42143\nEntrega: Academia Hanseong, pabellón A\nPara regalo: sí"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/details.json",
+      "key": "photos/p_lego/gen/screen",
+      "source": "Order confirmed\nLEGO Technic 42143\nDeliver to: Hanseong Academy, Hall A\nGift wrap: yes",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Commande confirmée\nLEGO Technic 42143\nLivraison : lycée Hanseong, bâtiment A\nPapier cadeau : oui",
+          "proposed": "Commande confirmée\nLEGO Technic 42143\nLivraison : lycée Hanseong, bâtiment A\nPapier cadeau : oui"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Pedido confirmado\nLEGO Technic 42143\nEntrega: Academia Hanseong, pabellón A\nPara regalo: sí",
+          "proposed": "Pedido confirmado\nLEGO Technic 42143\nEntrega: Academia Hanseong, pabellón A\nPara regalo: sí"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/details.json",
+      "key": "photos/p_hidden_list/gen/text",
+      "source": "if anyone asks:\n\nwe were in my room.\nmovie. pizza.\nmingyu left at 12.\n\nsame story. no extras.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "si on nous demande\n\non était dans ma chambre.\nfilm. pizza.\nmingyu est parti à minuit.\n\nmême version. on rajoute rien.",
+          "proposed": "si on nous demande\n\non était dans ma chambre.\nfilm. pizza.\nmingyu est parti à minuit.\n\nmême version. on rajoute rien."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "por si preguntan\n\nestábamos en mi cuarto.\npeli. pizza.\nmingyu se fue a las 12.\n\ntodos lo mismo. ni una palabra más.",
+          "proposed": "por si preguntan\n\nestábamos en mi cuarto.\npeli. pizza.\nmingyu se fue a las 12.\n\ntodos lo mismo. ni una palabra más."
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/details.json",
+      "key": "photos/p_t_problem/gen/text",
+      "source": "f(x) = (2x−5)/(x+2)\nf′(x) = [2(x+2) − (2x−5)] / (x+2)²\n= 9/(x+2)²   at x = …\n\n(where did the negative go??)",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "f(x) = (2x−5)/(x+2)\nf′(x) = [2(x+2) − (2x−5)] / (x+2)²\n= 9/(x+2)²   pour x = …\n\n(il est où le moins ??)",
+          "proposed": "f(x) = (2x−5)/(x+2)\nf′(x) = [2(x+2) − (2x−5)] / (x+2)²\n= 9/(x+2)²   pour x = …\n\n(il est où le moins ??)"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "f(x) = (2x−5)/(x+2)\nf′(x) = [2(x+2) − (2x−5)] / (x+2)²\n= 9/(x+2)²   para x = …\n\n(y el signo menos??)",
+          "proposed": "f(x) = (2x−5)/(x+2)\nf′(x) = [2(x+2) − (2x−5)] / (x+2)²\n= 9/(x+2)²   para x = …\n\n(y el signo menos??)"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/details.json",
+      "key": "photos/p_t_problem/gen/title",
+      "source": "Set 6 — #7",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Série 6 — n° 7",
+          "proposed": "Série 6 — n° 7"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Serie 6 — n.º 7",
+          "proposed": "Serie 6 — n.º 7"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/details.json",
+      "key": "photos/p_s_cert/gen/text",
+      "source": "First Prize, Senior Division · Seoul Region · 2023",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Premier Prix, Division senior · Région de Séoul · 2023",
+          "proposed": "Premier Prix, Division senior · Région de Séoul · 2023"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Primer premio, categoría superior · Seúl · 2023",
+          "proposed": "Primer premio, categoría superior · Seúl · 2023"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/details.json",
+      "key": "photos/p_s_cert/gen/title",
+      "source": "Regional Mathematics Olympiad",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Olympiade régionale de mathématiques",
+          "proposed": "Olympiade régionale de mathématiques"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Olimpiada Regional de Matemáticas",
+          "proposed": "Olimpiada Regional de Matemáticas"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/details.json",
+      "key": "photos/p_s_transfer/gen/text",
+      "source": "Student: Choi Sehyun (scholarship)\nReason: personal circumstances\nRequested effective: immediately\n\nI would like to transfer as soon as possible.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Élève : Choi Sehyun (boursier)\nMotif : raisons personnelles\nDate souhaitée : effet immédiat\n\nJe souhaite changer de lycée au plus vite.",
+          "proposed": "Élève : Choi Sehyun (boursier)\nMotif : raisons personnelles\nDate souhaitée : effet immédiat\n\nJe souhaite changer de lycée au plus vite."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Alumno: Choi Sehyun (becado)\nMotivo: circunstancias personales\nFecha solicitada: inmediata\n\nSolicito el traslado lo antes posible.",
+          "proposed": "Alumno: Choi Sehyun (becado)\nMotivo: circunstancias personales\nFecha solicitada: inmediata\n\nSolicito el traslado lo antes posible."
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/details.json",
+      "key": "photos/p_s_transfer/gen/head",
+      "source": "HANSEONG ACADEMY · STUDENT SERVICES",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "LYCÉE HANSEONG · VIE SCOLAIRE",
+          "proposed": "LYCÉE HANSEONG · VIE SCOLAIRE"
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Align student services terminology.",
+          "existing": "ACADEMIA HANSEONG · SERVICIOS ESTUDIANTILES",
+          "proposed": "ACADEMIA HANSEONG · SERVICIO DE ATENCIÓN AL ALUMNADO"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/details.json",
+      "key": "photos/p_sj_s2/gen/text",
+      "source": "Dear Choi Sehyun,\nWe are delighted to offer you a place with a full scholarship…",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Cher Choi Sehyun,\nNous avons le plaisir de vous proposer une place avec une bourse complète…",
+          "proposed": "Cher Choi Sehyun,\nNous avons le plaisir de vous proposer une place avec une bourse complète…"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Estimado Choi Sehyun:\nNos complace ofrecerle una plaza con beca completa…",
+          "proposed": "Estimado Choi Sehyun:\nNos complace ofrecerle una plaza con beca completa…"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/details.json",
+      "key": "photos/p_sj_s2/gen/title",
+      "source": "Letter of admission",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Lettre d'admission",
+          "proposed": "Lettre d'admission"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Carta de admisión",
+          "proposed": "Carta de admisión"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/details.json",
+      "key": "photos/p_sj_s2/gen/hand",
+      "source": "hyung look!!!",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "hyung regarde !!!",
+          "proposed": "hyung regarde !!!"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "hyung mira!!!",
+          "proposed": "hyung mira!!!"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/details.json",
+      "key": "photos/p_sj_s2/gen/head",
+      "source": "HANSEONG ACADEMY",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "LYCÉE HANSEONG",
+          "proposed": "LYCÉE HANSEONG"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "ACADEMIA HANSEONG",
+          "proposed": "ACADEMIA HANSEONG"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/details.json",
+      "key": "photos/p_nj_letter/gen/text",
+      "source": "Namjoon,\n\nYou’re a better detective than I\never was. I know what you chose and\nwhat it cost you, and I’m sorry I\nput you there.\n\nI don’t regret what I did. I can’t\nstand beside you and pretend to\nbelieve in the thing that failed him.\nSo I’m going.\n\nNobody gave Sehyun justice. Not the\nschool, not the law, not me in time.\nI gave him the only kind I had left.\n\nForgive yourself before you forgive me.\n\n— Seokjin",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Namjoon,\n\nTu es un meilleur enquêteur que\nje ne l’ai jamais été. Je sais ce\nque tu as choisi et ce que ça t’a\ncoûté. Pardon de t’avoir mis dans\ncette situation.\n\nJe ne regrette pas ce que j’ai fait.\nJe ne peux pas rester à tes côtés\net faire semblant de croire encore\nen ce qui l’a laissé tomber.\nAlors je pars.\n\nPersonne n’a rendu justice à Sehyun.\nNi le lycée ni la loi. Moi non plus,\npas à temps. Je lui ai rendu la seule\njustice qu’il me restait.\n\nPardonne-toi avant de me pardonner.\n\n— Seokjin",
+          "proposed": "Namjoon,\n\nTu es un meilleur enquêteur que\nje ne l’ai jamais été. Je sais ce\nque tu as choisi et ce que ça t’a\ncoûté. Pardon de t’avoir mis dans\ncette situation.\n\nJe ne regrette pas ce que j’ai fait.\nJe ne peux pas rester à tes côtés\net faire semblant de croire encore\nen ce qui l’a laissé tomber.\nAlors je pars.\n\nPersonne n’a rendu justice à Sehyun.\nNi le lycée ni la loi. Moi non plus,\npas à temps. Je lui ai rendu la seule\njustice qu’il me restait.\n\nPardonne-toi avant de me pardonner.\n\n— Seokjin"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Namjoon,\n\nEres mejor investigador de lo que\nyo fui nunca. Sé qué elegiste y\nlo que te costó. Perdona por\nponerte en esa situación.\n\nNo me arrepiento de lo que hice.\nNo puedo seguir a tu lado fingiendo\nque creo en lo que le falló.\nPor eso me voy.\n\nNadie le hizo justicia a Sehyun.\nNi el colegio, ni la ley. Yo tampoco\nllegué a tiempo. Le di la única\njusticia que me quedaba.\n\nAntes de perdonarme, perdónate tú.\n\n— Seokjin",
+          "proposed": "Namjoon,\n\nEres mejor investigador de lo que\nyo fui nunca. Sé qué elegiste y\nlo que te costó. Perdona por\nponerte en esa situación.\n\nNo me arrepiento de lo que hice.\nNo puedo seguir a tu lado fingiendo\nque creo en lo que le falló.\nPor eso me voy.\n\nNadie le hizo justicia a Sehyun.\nNi el colegio, ni la ley. Yo tampoco\nllegué a tiempo. Le di la única\njusticia que me quedaba.\n\nAntes de perdonarme, perdónate tú.\n\n— Seokjin"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/details.json",
+      "key": "photos/p_nj_badge/gen/text",
+      "source": "I resign my position effective immediately, for personal reasons, and to pursue other opportunities.\n\nKim Seokjin\nBadge 4417",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Je démissionne de mes fonctions avec effet immédiat, pour raisons personnelles et afin de me consacrer à d’autres projets professionnels.\n\nKim Seokjin\nMatricule 4417",
+          "proposed": "Je démissionne de mes fonctions avec effet immédiat, pour raisons personnelles et afin de me consacrer à d’autres projets professionnels.\n\nKim Seokjin\nMatricule 4417"
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Spain professional resignation terminology.",
+          "existing": "Presento mi renuncia con efecto inmediato por motivos personales y para emprender nuevos proyectos profesionales.\n\nKim Seokjin\nPlaca 4417",
+          "proposed": "Presento mi dimisión con efecto inmediato por motivos personales y para emprender nuevos proyectos profesionales.\n\nKim Seokjin\nPlaca 4417"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/details.json",
+      "key": "photos/p_nj_badge/gen/title",
+      "source": "LETTER OF RESIGNATION",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "LETTRE DE DÉMISSION",
+          "proposed": "LETTRE DE DÉMISSION"
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Spain professional resignation terminology.",
+          "existing": "CARTA DE RENUNCIA",
+          "proposed": "CARTA DE DIMISIÓN"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/details.json",
+      "key": "photos/p_nj_badge/gen/stamp",
+      "source": "RECEIVED",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "REÇU",
+          "proposed": "REÇU"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "RECIBIDO",
+          "proposed": "RECIBIDO"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/details.json",
+      "key": "photos/p_nj_plaque/gen/text",
+      "source": "“Perseverance is the bridge between who we are and who we hope to be.”",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "La persévérance est le pont entre qui nous sommes et qui nous espérons être.",
+          "proposed": "La persévérance est le pont entre qui nous sommes et qui nous espérons être."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "«La perseverancia es el puente entre quienes somos y quienes aspiramos a ser».",
+          "proposed": "«La perseverancia es el puente entre quienes somos y quienes aspiramos a ser»."
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/details.json",
+      "key": "photos/p6_u1/gen/text",
+      "source": "SPOTTED\n\nsame designer bag since september and it's a shopping bag. minho do you need us to start a collection",
+      "locales": {
+        "fr": {
+          "status": "AUTHOR_REVIEW",
+          "reason": "Higher-priority French wording differs; preserve it pending author review.",
+          "existing": "APERÇU\n\nle même sac de luxe depuis septembre et c’est le sac du magasin. minho tu veux qu’on lance une cagnotte",
+          "proposed": "APERÇU\n\nle même sac de luxe depuis septembre et c’est le sac du magasin. minho tu veux qu’on lance une cagnotte",
+          "effectiveLegacy": "VU AU LYCÉE\n\nle même sac de marque depuis septembre alors que c'est un sac en papier. minho on lance une cagnotte ?"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "VISTO\n\ndesde septiembre con el mismo bolso de marca y resulta que es la bolsa de la tienda. minho hacemos una colecta o qué",
+          "proposed": "VISTO\n\ndesde septiembre con el mismo bolso de marca y resulta que es la bolsa de la tienda. minho hacemos una colecta o qué"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/details.json",
+      "key": "photos/p6_u2/gen/text",
+      "source": "IN OUR INBOX\n\nnari spent rehearsal telling everyone she should be first chair apparently. did you guys hear her solo",
+      "locales": {
+        "fr": {
+          "status": "AUTHOR_REVIEW",
+          "reason": "Higher-priority French wording differs; preserve it pending author review.",
+          "existing": "DANS NOS DM\n\napparemment nari a passé la répète à dire qu’elle méritait la place de premier violon. vous avez entendu son solo vous",
+          "proposed": "DANS NOS DM\n\napparemment nari a passé la répète à dire qu’elle méritait la place de premier violon. vous avez entendu son solo vous",
+          "effectiveLegacy": "DANS NOS DM\n\napparemment nari a passé la répète à dire qu'elle devrait être premier violon. vous avez entendu son solo ?"
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Native wording and matching displayed card / accessibility text.",
+          "existing": "NOS CUENTAN\n\nparece que nari se pasó el ensayo diciendo que debería ser primer violín. oyeron su solo?",
+          "proposed": "POR DM\n\ndicen que nari se pasó el ensayo diciendo que debería ser primer violín. habéis oído su solo?"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/details.json",
+      "key": "photos/p6_u3/gen/text",
+      "source": "ANONYMOUS TIP\n\nmingyu allegedly asked a junior to put his name on their project. apparently he hadn't even opened the slides",
+      "locales": {
+        "fr": {
+          "status": "AUTHOR_REVIEW",
+          "reason": "Higher-priority French wording differs; preserve it pending author review.",
+          "existing": "INFO ANONYME\n\nmingyu aurait demandé à un élève de la classe en dessous de mettre son nom sur son projet. apparemment il avait même pas ouvert le diapo",
+          "proposed": "INFO ANONYME\n\nmingyu aurait demandé à un élève de la classe en dessous de mettre son nom sur son projet. apparemment il avait même pas ouvert le diapo",
+          "effectiveLegacy": "MESSAGE ANONYME\n\nmingyu aurait demandé à un élève plus jeune d'ajouter son nom à leur exposé. apparemment il avait même pas ouvert les diapos"
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Native wording and matching displayed card / accessibility text.",
+          "existing": "DATO ANÓNIMO\n\ndicen que mingyu le pidió a alguien de un curso menor que le pusiera su nombre al proyecto. ni había abierto la presentación al parecer",
+          "proposed": "ANÓNIMO\n\ndicen que mingyu le pidió a alguien de un curso menos que pusiera su nombre en el proyecto. parece que ni abrió las diapositivas"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/details.json",
+      "key": "photos/p6_u4/gen/text",
+      "source": "WELCOME BACK\n\nseoyoung was apparently telling the first years where they were and weren't allowed to sit at orientation",
+      "locales": {
+        "fr": {
+          "status": "AUTHOR_REVIEW",
+          "reason": "Higher-priority French wording differs; preserve it pending author review.",
+          "existing": "BONNE RENTRÉE\n\napparemment à la journée d’accueil seoyoung disait aux secondes où ils avaient le droit de s’asseoir ou pas",
+          "proposed": "BONNE RENTRÉE\n\napparemment à la journée d’accueil seoyoung disait aux secondes où ils avaient le droit de s’asseoir ou pas",
+          "effectiveLegacy": "BONNE RENTRÉE\n\napparemment seoyoung disait aux nouveaux où ils avaient le droit de s'asseoir pendant l'intégration"
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Native wording and matching displayed card / accessibility text.",
+          "existing": "FELIZ REGRESO\n\ndicen que en la bienvenida seoyoung les iba diciendo a los de primero dónde podían sentarse y dónde no",
+          "proposed": "BIENVENIDOS\n\nparece que en la reunión de bienvenida seoyoung les iba diciendo a los de primero dónde podían sentarse y dónde no"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/details.json",
+      "key": "photos/p6_u5/gen/text",
+      "source": "HAPPY BIRTHDAY\n\nhappy birthday to the only student council member worth keeping around",
+      "locales": {
+        "fr": {
+          "status": "AUTHOR_REVIEW",
+          "reason": "Higher-priority French wording differs; preserve it pending author review.",
+          "existing": "JOYEUX ANNIV\n\njoyeux anniv à la seule personne du conseil des élèves qui mérite qu’on la garde",
+          "proposed": "JOYEUX ANNIV\n\njoyeux anniv à la seule personne du conseil des élèves qui mérite qu’on la garde",
+          "effectiveLegacy": "JOYEUX ANNIVERSAIRE\n\njoyeux anniversaire au seul membre du conseil des élèves qu'on a envie de garder"
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Native wording and matching displayed card / accessibility text.",
+          "existing": "FELIZ CUMPLE\n\nfeliz cumple a la única persona del consejo estudiantil que vale la pena conservar",
+          "proposed": "FELIZ CUMPLE\n\nfelicidades a la única persona del consejo estudiantil que merece seguir ahí"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/details.json",
+      "key": "photos/p6_u6/gen/text",
+      "source": "FUNDRAISER TEA\n\nsomeone said yuna was asking to be credited on every poster after showing up to one rehearsal",
+      "locales": {
+        "fr": {
+          "status": "AUTHOR_REVIEW",
+          "reason": "Higher-priority French wording differs; preserve it pending author review.",
+          "existing": "LES POTINS DU GALA\n\non nous dit que yuna aurait réclamé son nom sur toutes les affiches après être venue à UNE répète",
+          "proposed": "LES POTINS DU GALA\n\non nous dit que yuna aurait réclamé son nom sur toutes les affiches après être venue à UNE répète",
+          "effectiveLegacy": "LES GOSSIPS DE LA KERMESSE\n\nquelqu'un dit que yuna voulait son nom sur toutes les affiches après être venue à une seule répète"
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Native wording and matching displayed card / accessibility text.",
+          "existing": "CHISME DEL FESTIVAL BENÉFICO\n\nnos dicen que yuna pidió que pusieran su nombre en todos los carteles después de ir a un solo ensayo",
+          "proposed": "SALSEO DEL EVENTO\n\nnos dicen que yuna quería que pusieran su nombre en todos los carteles después de ir a un solo ensayo"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/details.json",
+      "key": "photos/p6_u7/gen/text",
+      "source": "SUBMISSION REJECTED\n\nsomeone sent us a tip accusing jaehyun of posting other people's photos. maybe check the credits before embarrassing yourself",
+      "locales": {
+        "fr": {
+          "status": "AUTHOR_REVIEW",
+          "reason": "Higher-priority French wording differs; preserve it pending author review.",
+          "existing": "ENVOI REFUSÉ\n\nquelqu’un nous a écrit pour accuser jaehyun de poster les photos des autres. vérifie les crédits avant de te taper la honte",
+          "proposed": "ENVOI REFUSÉ\n\nquelqu’un nous a écrit pour accuser jaehyun de poster les photos des autres. vérifie les crédits avant de te taper la honte",
+          "effectiveLegacy": "MESSAGE REFUSÉ\n\nquelqu'un nous a dit que jaehyun postait les photos des autres. vérifie les crédits avant de te ridiculiser"
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Native wording and matching displayed card / accessibility text.",
+          "existing": "RECHAZADO\n\nnos llegó un mensaje acusando a jaehyun de publicar fotos ajenas. mirad los créditos antes de hacer el ridículo",
+          "proposed": "ENVÍO RECHAZADO\n\nnos escribieron para acusar a jaehyun de publicar fotos ajenas. mira los créditos antes de hacer el ridículo"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/details.json",
+      "key": "photos/p6_u8/gen/text",
+      "source": "STUDIO B\n\nword is hoseok already knows who's getting front row before auditions even start. why bother showing up if you're not in the gc",
+      "locales": {
+        "fr": {
+          "status": "AUTHOR_REVIEW",
+          "reason": "Higher-priority French wording differs; preserve it pending author review.",
+          "existing": "STUDIO B\n\nil paraît que hoseok sait déjà qui sera au premier rang avant même les auditions. ça sert à quoi de venir si t’es pas dans le groupe",
+          "proposed": "STUDIO B\n\nil paraît que hoseok sait déjà qui sera au premier rang avant même les auditions. ça sert à quoi de venir si t’es pas dans le groupe",
+          "effectiveLegacy": "STUDIO B\n\napparemment hoseok sait déjà qui sera devant avant même les auditions. pourquoi se déplacer si t'es pas dans le gc"
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Native wording and matching displayed card / accessibility text.",
+          "existing": "ESTUDIO B\n\ndicen que antes de las audiciones hoseok ya sabe quién va en primera fila. para qué ir si no estás en el grupo",
+          "proposed": "ESTUDIO B\n\ndicen que hoseok ya sabe quién va en primera fila y todavía no han empezado las audiciones. si no estás en el grupo para qué vas a ir"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/details.json",
+      "key": "photos/p6_cl1/gen/text",
+      "source": "CLUB FAIR\n\nFriday 12 September\nMain hall · lunch\n\nsign up for everything",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "FORUM DES CLUBS\n\nVendredi 12 septembre\nHall principal · midi\n\ninscrivez-vous partout",
+          "proposed": "FORUM DES CLUBS\n\nVendredi 12 septembre\nHall principal · midi\n\ninscrivez-vous partout"
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Native wording and matching displayed card / accessibility text.",
+          "existing": "FERIA DE CLUBES\n\nViernes 12 de septiembre\nVestíbulo principal · almuerzo\n\napúntate a todo",
+          "proposed": "FERIA DE CLUBES\n\nViernes 12 de septiembre\nVestíbulo principal · hora de comer\n\napúntate a todo"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/details.json",
+      "key": "photos/p6_cl2/gen/text",
+      "source": "WINTER FUNDRAISER\n\nFriday 12 December\n17:00 · gym\n\nraffle · carols · bake sale",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "VENTE DE CHARITÉ D’HIVER\n\nVendredi 12 décembre\n17 h · gymnase\n\ntombola · chants · gâteaux",
+          "proposed": "VENTE DE CHARITÉ D’HIVER\n\nVendredi 12 décembre\n17 h · gymnase\n\ntombola · chants · gâteaux"
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Native wording and matching displayed card / accessibility text.",
+          "existing": "FESTIVAL BENÉFICO DE INVIERNO\n\nViernes 12 de diciembre\n17:00 · gimnasio\n\nrifa · villancicos · venta de dulces",
+          "proposed": "EVENTO BENÉFICO DE INVIERNO\n\nViernes 12 de diciembre\n17:00 · gimnasio\n\nrifa · villancicos · venta de pasteles"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/details.json",
+      "key": "photos/p6_bb1/gen/text",
+      "source": "FINAL\n\nHANSEONG 62\nSEONGHWA 58",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "FINAL\n\nHANSEONG 62\nSEONGHWA 58",
+          "proposed": "FINAL\n\nHANSEONG 62\nSEONGHWA 58"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "FINAL\n\nHANSEONG 62\nSEONGHWA 58",
+          "proposed": "FINAL\n\nHANSEONG 62\nSEONGHWA 58"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/details.json",
+      "key": "photos/p6_bb2/gen/text",
+      "source": "FINAL\n\nHANSEONG 54\nDAEWON 56",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "FINAL\n\nHANSEONG 54\nDAEWON 56",
+          "proposed": "FINAL\n\nHANSEONG 54\nDAEWON 56"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "FINAL\n\nHANSEONG 54\nDAEWON 56",
+          "proposed": "FINAL\n\nHANSEONG 54\nDAEWON 56"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/details.json",
+      "key": "photos/p6_lb1/gen/text",
+      "source": "OCTOBER READING CHALLENGE\n\nread 3 books\nwin a bookmark\n\nask at the desk",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "DÉFI LECTURE D’OCTOBRE\n\nlisez 3 livres\ngagnez un marque-page\n\ndemandez à l’accueil",
+          "proposed": "DÉFI LECTURE D’OCTOBRE\n\nlisez 3 livres\ngagnez un marque-page\n\ndemandez à l’accueil"
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Native wording and matching displayed card / accessibility text.",
+          "existing": "RETO DE LECTURA DE OCTUBRE\n\nlee 3 libros\ngana un separador\n\npregunta en el mostrador",
+          "proposed": "RETO DE LECTURA DE OCTUBRE\n\nlee 3 libros\ngana un marcapáginas\n\npregunta en el mostrador"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/details.json",
+      "key": "photos/p_unfiltered_extra_1/gen/text",
+      "source": "IN OUR INBOX\n\nsomeone told their entire table their dad bought them a new phone. turns out it belongs to their cousin 💀",
+      "locales": {
+        "fr": {
+          "status": "AUTHOR_REVIEW",
+          "reason": "Higher-priority French wording differs; preserve it pending author review.",
+          "existing": "DANS NOS DM\n\nquelqu’un a raconté à toute sa table que son père lui avait acheté un nouveau tél. en fait c’est celui de son cousin 💀",
+          "proposed": "DANS NOS DM\n\nquelqu’un a raconté à toute sa table que son père lui avait acheté un nouveau tél. en fait c’est celui de son cousin 💀",
+          "effectiveLegacy": "DANS NOS DM\n\nquelqu'un a raconté à toute sa table que son père lui avait acheté un nouveau téléphone. apparemment il est à son cousin 💀"
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Native wording and matching displayed card / accessibility text.",
+          "existing": "NOS CUENTAN\n\nalguien le dijo a toda su mesa que su padre le había comprado un teléfono nuevo. resulta que es de su primo 💀",
+          "proposed": "POR DM\n\nalguien le contó a toda la mesa que su padre le había comprado un móvil nuevo. resulta que es de su primo 💀"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/details.json",
+      "key": "photos/p_unfiltered_extra_2/gen/text",
+      "source": "ANONYMOUS SUBMISSION\n\nsaw someone take the free sandwiches from the club meeting and put three in their bag",
+      "locales": {
+        "fr": {
+          "status": "AUTHOR_REVIEW",
+          "reason": "Higher-priority French wording differs; preserve it pending author review.",
+          "existing": "ENVOI ANONYME\n\nj’ai vu quelqu’un prendre les sandwichs gratuits à la réunion du club et en mettre trois dans son sac",
+          "proposed": "ENVOI ANONYME\n\nj’ai vu quelqu’un prendre les sandwichs gratuits à la réunion du club et en mettre trois dans son sac",
+          "effectiveLegacy": "MESSAGE ANONYME\n\nj'ai vu quelqu'un prendre les sandwichs gratuits de la réunion du club et en mettre trois dans son sac"
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Native wording and matching displayed card / accessibility text.",
+          "existing": "ENVÍO ANÓNIMO\n\nvi a alguien llevarse los sándwiches gratis de la reunión del club y guardar tres en su mochila",
+          "proposed": "ANÓNIMO\n\nvi a alguien coger los sándwiches gratis de la reunión del club y meterse tres en su bolsa"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/details.json",
+      "key": "photos/p_unfiltered_extra_3/gen/text",
+      "source": "FRIDAY ROUNDUP\n\nsomeone spent the whole week bragging about a date and got left on read at the station",
+      "locales": {
+        "fr": {
+          "status": "AUTHOR_REVIEW",
+          "reason": "Higher-priority French wording differs; preserve it pending author review.",
+          "existing": "RÉCAP DU VENDREDI\n\nça se vante d’avoir un date toute la semaine et ça finit en vu à la gare",
+          "proposed": "RÉCAP DU VENDREDI\n\nça se vante d’avoir un date toute la semaine et ça finit en vu à la gare",
+          "effectiveLegacy": "LE BILAN DU VENDREDI\n\nquelqu'un a passé la semaine à se vanter d'un date pour finir laissé en vu à la gare"
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Native wording and matching displayed card / accessibility text.",
+          "existing": "RESUMEN DEL VIERNES\n\nalguien se pasó la semana presumiendo de su cita y lo dejaron en visto en la estación",
+          "proposed": "RESUMEN DEL VIERNES\n\ntoda la semana presumiendo de que tenía una cita para acabar en visto en la estación"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/details.json",
+      "key": "photos/p_unfiltered_extra_4/gen/text",
+      "source": "SUBMITTED\n\nmy lab partner put the wrong answer on every slide and still asked to present first",
+      "locales": {
+        "fr": {
+          "status": "AUTHOR_REVIEW",
+          "reason": "Higher-priority French wording differs; preserve it pending author review.",
+          "existing": "ON NOUS ÉCRIT\n\nmon binôme de tp a mis la mauvaise réponse sur toutes les diapos et il a quand même demandé à passer en premier",
+          "proposed": "ON NOUS ÉCRIT\n\nmon binôme de tp a mis la mauvaise réponse sur toutes les diapos et il a quand même demandé à passer en premier",
+          "effectiveLegacy": "REÇU EN DM\n\nmon binôme a mis la mauvaise réponse sur chaque diapo et a quand même demandé à présenter en premier"
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Native wording and matching displayed card / accessibility text.",
+          "existing": "NOS LLEGÓ ESTO\n\nmi compañero de laboratorio puso la respuesta equivocada en todas las diapositivas y encima pidió exponer primero",
+          "proposed": "NOS CUENTAN\n\nmi compañero de laboratorio puso la respuesta equivocada en todas las diapositivas y encima pidió exponer primero"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/details.json",
+      "key": "photos/p_unfiltered_extra_5/gen/text",
+      "source": "CLOSE FRIENDS LEAK\n\nyou can't post a crying selfie calling everyone fake and then ask the same people to go out on saturday",
+      "locales": {
+        "fr": {
+          "status": "AUTHOR_REVIEW",
+          "reason": "Higher-priority French wording differs; preserve it pending author review.",
+          "existing": "FUITE DES AMIS PROCHES\n\ntu peux pas poster un selfie en larmes en disant que tout le monde est faux et demander aux mêmes gens s’ils sortent samedi",
+          "proposed": "FUITE DES AMIS PROCHES\n\ntu peux pas poster un selfie en larmes en disant que tout le monde est faux et demander aux mêmes gens s’ils sortent samedi",
+          "effectiveLegacy": "FUITE CLOSE FRIENDS\n\ntu peux pas poster un selfie en pleurs en traitant tout le monde d'hypocrites puis proposer aux mêmes personnes de sortir samedi"
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Native wording and matching displayed card / accessibility text.",
+          "existing": "SE FILTRÓ DE MEJORES AMIGOS\n\nno puedes subir una selfie llorando y diciendo que todos son unos falsos y después preguntarles a los mismos si salen el sábado",
+          "proposed": "FILTRACIÓN DE MEJORES AMIGOS\n\nno puedes subir un selfi llorando diciendo que todos son unos falsos y después pedirles a los mismos que salgan contigo el sábado"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/details.json",
+      "key": "photos/p_unfiltered_extra_6/gen/text",
+      "source": "COUNCIL WATCH\n\nanother meeting where everyone took credit for the work except the people who actually stayed late",
+      "locales": {
+        "fr": {
+          "status": "AUTHOR_REVIEW",
+          "reason": "Higher-priority French wording differs; preserve it pending author review.",
+          "existing": "CÔTÉ CONSEIL\n\nencore une réunion où tout le monde s’attribue le mérite du boulot sauf ceux qui sont restés tard pour le faire",
+          "proposed": "CÔTÉ CONSEIL\n\nencore une réunion où tout le monde s’attribue le mérite du boulot sauf ceux qui sont restés tard pour le faire",
+          "effectiveLegacy": "SURVEILLANCE DU CONSEIL\n\nencore une réunion où tout le monde s'est attribué le mérite sauf ceux qui sont vraiment restés tard"
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Native wording and matching displayed card / accessibility text.",
+          "existing": "OJO AL CONSEJO\n\notra reunión donde todos se llevaron el mérito menos los que se quedaron hasta tarde haciendo el trabajo",
+          "proposed": "EN EL CONSEJO\n\notra reunión en la que todos se llevaron el mérito menos los que de verdad se quedaron hasta tarde"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/details.json",
+      "key": "photos/p_y_seating/gen/text",
+      "source": "Min Sangwook (CEO)\nMin Yoongi\nYoon Hyejin (CFO)\nPark Daesung\nLee Sora\nKang Minjae\nChoi Hyunwoo\nJeon Ara",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Min Sangwook (PDG)\nMin Yoongi\nYoon Hyejin (dir. financière)\nPark Daesung\nLee Sora\nKang Minjae\nChoi Hyunwoo\nJeon Ara",
+          "proposed": "Min Sangwook (PDG)\nMin Yoongi\nYoon Hyejin (dir. financière)\nPark Daesung\nLee Sora\nKang Minjae\nChoi Hyunwoo\nJeon Ara"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Min Sangwook (director general)\nMin Yoongi\nYoon Hyejin (directora financiera)\nPark Daesung\nLee Sora\nKang Minjae\nChoi Hyunwoo\nJeon Ara",
+          "proposed": "Min Sangwook (director general)\nMin Yoongi\nYoon Hyejin (directora financiera)\nPark Daesung\nLee Sora\nKang Minjae\nChoi Hyunwoo\nJeon Ara"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/details.json",
+      "key": "photos/p_y_seating/gen/title",
+      "source": "MIN CORPORATION · 10.02.2026 · TABLE 3",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "MIN CORPORATION · 10.02.2026 · TABLE 3",
+          "proposed": "MIN CORPORATION · 10.02.2026 · TABLE 3"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "MIN CORPORATION · 10.02.2026 · MESA 3",
+          "proposed": "MIN CORPORATION · 10.02.2026 · MESA 3"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/details.json",
+      "key": "photos/p_y_seating/gen/hand",
+      "source": "arr. 19:10 — dep. 00:38 (valet)",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "arr. 19 h 10 — dép. 00 h 38 (voiturier)",
+          "proposed": "arr. 19 h 10 — dép. 00 h 38 (voiturier)"
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Match table-plan and evidence terminology.",
+          "existing": "llegada 19:10 — salida 00:38 (servicio de estacionamiento)",
+          "proposed": "llegada 19:10 — salida 00:38 (servicio de aparcacoches)"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/details.json",
+      "key": "photos/p_jae_hoodie/gen/text",
+      "source": "Order confirmed ✓\n\nCouncil hoodie — black\nSize L\n\nPick up: council office",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Commande confirmée ✓\n\nSweat du conseil — noir\nTaille L\n\nRetrait : bureau du conseil",
+          "proposed": "Commande confirmée ✓\n\nSweat du conseil — noir\nTaille L\n\nRetrait : bureau du conseil"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Pedido confirmado ✓\n\nSudadera del consejo — negra\nTalla L\n\nRecoger en la oficina del consejo",
+          "proposed": "Pedido confirmado ✓\n\nSudadera del consejo — negra\nTalla L\n\nRecoger en la oficina del consejo"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/details.json",
+      "key": "photos/p_jae_storage/gen/text",
+      "source": "iPhone Storage\n\n231.4 GB of 256 GB used\n\nPhotos · 142 GB\nSystem Data · 41 GB\nMessages · 18 GB",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Stockage iPhone\n\n231,4 Go utilisés sur 256 Go\n\nPhotos · 142 Go\nDonnées système · 41 Go\nMessages · 18 Go",
+          "proposed": "Stockage iPhone\n\n231,4 Go utilisés sur 256 Go\n\nPhotos · 142 Go\nDonnées système · 41 Go\nMessages · 18 Go"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Almacenamiento del iPhone\n\n231,4 GB de 256 GB en uso\n\nFotos · 142 GB\nDatos del sistema · 41 GB\nMensajes · 18 GB",
+          "proposed": "Almacenamiento del iPhone\n\n231,4 GB de 256 GB en uso\n\nFotos · 142 GB\nDatos del sistema · 41 GB\nMensajes · 18 GB"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/details.json",
+      "key": "photos/p_mg_score/gen/text",
+      "source": "HOME 54\nGUEST 56",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "DOMICILE 54\nVISITEURS 56",
+          "proposed": "DOMICILE 54\nVISITEURS 56"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "LOCAL 54\nVISITANTE 56",
+          "proposed": "LOCAL 54\nVISITANTE 56"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/details.json",
+      "key": "photos/p_mg_card/gen/text",
+      "source": "you are the best coach\n(after coach yoon)\n🏀🏀🏀",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "tu es le meilleur coach\n(après coach yoon)\n🏀🏀🏀",
+          "proposed": "tu es le meilleur coach\n(après coach yoon)\n🏀🏀🏀"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "eres el mejor entrenador\n(después del entrenador yoon)\n🏀🏀🏀",
+          "proposed": "eres el mejor entrenador\n(después del entrenador yoon)\n🏀🏀🏀"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/details.json",
+      "key": "photos/p_mg_card/gen/title",
+      "source": "FOR COACH GYU",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "POUR COACH GYU",
+          "proposed": "POUR COACH GYU"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "PARA EL ENTRENADOR GYU",
+          "proposed": "PARA EL ENTRENADOR GYU"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/details.json",
+      "key": "photos/p_mg_card/gen/hand",
+      "source": "from Ara",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "de la part d’Ara",
+          "proposed": "de la part d’Ara"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "de Ara",
+          "proposed": "de Ara"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/details.json",
+      "key": "photos/p_jae_plan/gen/text",
+      "source": "fair (2) — raffle + stage\ncouncil (retake!!)\nbasketball (??)\ndance — TBC w/ hobi",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "forum (2) — tombola + scène\nconseil (à refaire !!)\nbasket (??)\ndanse — à confirmer avec hobi",
+          "proposed": "forum (2) — tombola + scène\nconseil (à refaire !!)\nbasket (??)\ndanse — à confirmer avec hobi"
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Spain basketball terminology.",
+          "existing": "feria (2) — rifa + escenario\nconsejo (repetir!!)\nbásquet (??)\nbaile — confirmar con hobi",
+          "proposed": "feria (2) — rifa + escenario\nconsejo (repetir!!)\nbaloncesto (??)\nbaile — confirmar con hobi"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/details.json",
+      "key": "photos/p_jae_plan/gen/title",
+      "source": "WINTER — p. 42",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "HIVER — p. 42",
+          "proposed": "HIVER — p. 42"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "INVIERNO — pág. 42",
+          "proposed": "INVIERNO — pág. 42"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/details.json",
+      "key": "photos/p_mg_drills/gen/text",
+      "source": "1. form shooting — 5 min\n2. red tape relay\n3. free throws — losers pick up the balls",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "1. gestuelle de tir — 5 min\n2. relais scotch rouge\n3. lancers francs — les perdants ramassent les ballons",
+          "proposed": "1. gestuelle de tir — 5 min\n2. relais scotch rouge\n3. lancers francs — les perdants ramassent les ballons"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "1. técnica de tiro — 5 min\n2. relevos con cinta roja\n3. tiros libres — los que pierdan recogen los balones",
+          "proposed": "1. técnica de tiro — 5 min\n2. relevos con cinta roja\n3. tiros libres — los que pierdan recogen los balones"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/details.json",
+      "key": "photos/p_mg_drills/gen/title",
+      "source": "SAT DRILLS",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "EXERCICES DU SAMEDI",
+          "proposed": "EXERCICES DU SAMEDI"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "EJERCICIOS DEL SÁBADO",
+          "proposed": "EJERCICIOS DEL SÁBADO"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/details.json",
+      "key": "photos/p_council/gen/board",
+      "source": "COUNCIL — AGENDA\n1. Welcome week\n2. Peer support (cont.)\n3. Winter gala",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "CONSEIL — ORDRE DU JOUR\n1. Semaine d’accueil\n2. Entraide entre élèves (suite)\n3. Gala d’hiver",
+          "proposed": "CONSEIL — ORDRE DU JOUR\n1. Semaine d’accueil\n2. Entraide entre élèves (suite)\n3. Gala d’hiver"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "CONSEJO — ORDEN DEL DÍA\n1. Semana de bienvenida\n2. Apoyo entre compañeros (cont.)\n3. Gala de invierno",
+          "proposed": "CONSEJO — ORDEN DEL DÍA\n1. Semana de bienvenida\n2. Apoyo entre compañeros (cont.)\n3. Gala de invierno"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/details.json",
+      "key": "photos/p_s_kaist/gen/board",
+      "source": "KAIST Summer Camp\nStructures 101\nσ = F / A",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Stage d’été du KAIST\nBases des structures\nσ = F / A",
+          "proposed": "Stage d’été du KAIST\nBases des structures\nσ = F / A"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Curso de verano del KAIST\nEstructuras básicas\nσ = F / A",
+          "proposed": "Curso de verano del KAIST\nEstructuras básicas\nσ = F / A"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/details.json",
+      "key": "photos/p_s_wall/gen/screen",
+      "source": "statics_v3.py\n> load test: 4.2 kg\n> PASS",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "statics_v3.py\n> test de charge : 4,2 kg\n> RÉUSSI",
+          "proposed": "statics_v3.py\n> test de charge : 4,2 kg\n> RÉUSSI"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "statics_v3.py\n> prueba de carga: 4,2 kg\n> APROBADA",
+          "proposed": "statics_v3.py\n> prueba de carga: 4,2 kg\n> APROBADA"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/details.json",
+      "key": "photos/p_j_y_shot1/gen/lines/0/x",
+      "source": "she's not waking up properly",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "elle se réveille pas vraiment",
+          "proposed": "elle se réveille pas vraiment"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "no se despierta bien",
+          "proposed": "no se despierta bien"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/details.json",
+      "key": "photos/p_j_y_shot1/gen/lines/1/x",
+      "source": "it's what i brought. it's mine",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "c’est moi qui l’ai apporté. c’est à moi",
+          "proposed": "c’est moi qui l’ai apporté. c’est à moi"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "es lo que traje yo. es mío",
+          "proposed": "es lo que traje yo. es mío"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/details.json",
+      "key": "photos/p_j_y_shot1/gen/lines/2/x",
+      "source": "if anyone asks i was never here tonight",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "si on vous demande j’étais pas là ce soir",
+          "proposed": "si on vous demande j’étais pas là ce soir"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "si preguntan yo no estuve aquí esta noche",
+          "proposed": "si preguntan yo no estuve aquí esta noche"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/details.json",
+      "key": "photos/p_t_film3/gen/titles/0",
+      "source": "Calculus II",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Calcul II",
+          "proposed": "Calcul II"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Cálculo II",
+          "proposed": "Cálculo II"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/details.json",
+      "key": "photos/p_t_film3/gen/titles/1",
+      "source": "Physics",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Physique",
+          "proposed": "Physique"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Física",
+          "proposed": "Física"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/details.json",
+      "key": "photos/p_t_film3/gen/titles/2",
+      "source": "Statics",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Statique",
+          "proposed": "Statique"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Estática",
+          "proposed": "Estática"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/details.json",
+      "key": "photos/p_t_film3/gen/titles/3",
+      "source": "Lit. Anthology",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Anthologie littéraire",
+          "proposed": "Anthologie littéraire"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Antología literaria",
+          "proposed": "Antología literaria"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/details.json",
+      "key": "photos/p_t_film3/gen/titles/4",
+      "source": "SAT Math",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Maths du SAT",
+          "proposed": "Maths du SAT"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Matemáticas del SAT",
+          "proposed": "Matemáticas del SAT"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/details.json",
+      "key": "photos/p_t_film3/gen/titles/5",
+      "source": "History",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Histoire",
+          "proposed": "Histoire"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Historia",
+          "proposed": "Historia"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/details.json",
+      "key": "photos/p_sj_cctv/gen/cam",
+      "source": "CAM 04  MAIN BLDG E-ENTR",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "CAM 04 BÂT. PRINCIPAL ENTRÉE EST",
+          "proposed": "CAM 04 BÂT. PRINCIPAL ENTRÉE EST"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "CÁM. 04 EDIF. PRINCIPAL ENTR. E",
+          "proposed": "CÁM. 04 EDIF. PRINCIPAL ENTR. E"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/details.json",
+      "key": "photos/p_news_roof/gen/cam",
+      "source": "CAM R2  ROOF (BACKUP SRV)",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "CAM R2 TOIT (SERVEUR DE SECOURS)",
+          "proposed": "CAM R2 TOIT (SERVEUR DE SECOURS)"
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Spain backup terminology in compact overlay.",
+          "existing": "CÁM. R2 AZOTEA (RESPALDO)",
+          "proposed": "CÁM. R2 AZOTEA (COPIA SEG.)"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/details.json",
+      "key": "photos/p_news_roof/gen/label",
+      "source": "released by the school board",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "rendues publiques par le conseil d’administration de l’école",
+          "proposed": "rendues publiques par le conseil d’administration de l’école"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "publicado por el consejo escolar",
+          "proposed": "publicado por el consejo escolar"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/details.json",
+      "key": "photos/p_s_unfilt_shot/gen/post/cap",
+      "source": "spotted: scholarship boy studying alone AGAIN. does he ever go home 😭  — mingyu.dunk LMAOOO · lee.jaehyun 🤡 · parkjimin.13 😂😂",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "repéré : le boursier qui révise ENCORE tout seul. il rentre jamais chez lui ou quoi 😭  — mingyu.dunk MDRRR · lee.jaehyun 🤡 · parkjimin.13 😂😂",
+          "proposed": "repéré : le boursier qui révise ENCORE tout seul. il rentre jamais chez lui ou quoi 😭  — mingyu.dunk MDRRR · lee.jaehyun 🤡 · parkjimin.13 😂😂"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "visto: el becado estudiando solo OTRA VEZ. nunca se va a su casa o qué 😭  — mingyu.dunk JAJAJA · lee.jaehyun 🤡 · parkjimin.13 😂😂",
+          "proposed": "visto: el becado estudiando solo OTRA VEZ. nunca se va a su casa o qué 😭  — mingyu.dunk JAJAJA · lee.jaehyun 🤡 · parkjimin.13 😂😂"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/details.json",
+      "key": "photos/p_s_unfilt_shot2/gen/post/cap",
+      "source": "the scholarship wing’s new fit 🧥 (it was new in 2019)  — parkjimin.13 liked this",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "la nouvelle tenue du dortoir des boursiers 🧥 (elle était neuve en 2019)  — aimé par parkjimin.13",
+          "proposed": "la nouvelle tenue du dortoir des boursiers 🧥 (elle était neuve en 2019)  — aimé par parkjimin.13"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "el look nuevo del ala de becados 🧥 (era nuevo en 2019)  — le gustó a parkjimin.13",
+          "proposed": "el look nuevo del ala de becados 🧥 (era nuevo en 2019)  — le gustó a parkjimin.13"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/details.json",
+      "key": "photos/p_cctv1/gen/label",
+      "source": "SUBJECT 1 · alone",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "INDIVIDU 1 · seul",
+          "proposed": "INDIVIDU 1 · seul"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "SUJETO 1 · solo",
+          "proposed": "SUJETO 1 · solo"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/details.json",
+      "key": "photos/p_cctv2/gen/label",
+      "source": "ENHANCED · probable IDs",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "IMAGE AMÉLIORÉE · identités probables",
+          "proposed": "IMAGE AMÉLIORÉE · identités probables"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "AMPLIACIÓN · identidades probables",
+          "proposed": "AMPLIACIÓN · identidades probables"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/details.json",
+      "key": "photos/p_cctv3/gen/label",
+      "source": "EXIT · three subjects",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "SORTIE · trois personnes",
+          "proposed": "SORTIE · trois personnes"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "SALIDA · tres personas",
+          "proposed": "SALIDA · tres personas"
+        }
+      }
+    }
+  ]
+}

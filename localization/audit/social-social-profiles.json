@@ -1,0 +1,808 @@
+{
+  "baseline": "d043fccea48fa754e1bbb868d3e81143517c832c",
+  "scope": "Contextual textual AI review; not human native-speaker certification. Effective French calculated from legacy map and exact-value guards on this snapshot.",
+  "fields": 42,
+  "languageValues": 84,
+  "changed": 4,
+  "protected": 4,
+  "rows": [
+    {
+      "key": "profiles/pf_jimin/bio",
+      "source": "Hanseong ’26 · Student Council President\n“belongs to all of us” 🤍",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Hanseong ’26 · président du conseil des élèves\n« à nous tous » 🤍",
+          "proposed": "Hanseong ’26 · président du conseil des élèves\n« à nous tous » 🤍",
+          "effective": "Hanseong ’26 · président du conseil des élèves\n« à nous tous » 🤍"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Hanseong ’26 · presidente del consejo estudiantil\n«de todos nosotros» 🤍",
+          "proposed": "Hanseong ’26 · presidente del consejo estudiantil\n«de todos nosotros» 🤍"
+        }
+      }
+    },
+    {
+      "key": "profiles/pf_hoseok/bio",
+      "source": "dance club · bad jokes · good friend",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "club de danse · blagues nulles · bon pote",
+          "proposed": "club de danse · blagues nulles · bon pote",
+          "effective": "club de danse · blagues nulles · bon pote"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "club de baile · chistes malos · buen amigo",
+          "proposed": "club de baile · chistes malos · buen amigo"
+        }
+      }
+    },
+    {
+      "key": "profiles/pf_jaehyun/bio",
+      "source": "fits & frames",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "sapes & photos",
+          "proposed": "sapes & photos",
+          "effective": "sapes & photos"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "outfits y fotos",
+          "proposed": "outfits y fotos"
+        }
+      }
+    },
+    {
+      "key": "profiles/pf_mingyu/bio",
+      "source": "#7 🏀",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "#7 🏀",
+          "proposed": "#7 🏀",
+          "effective": "#7 🏀"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "#7 🏀",
+          "proposed": "#7 🏀"
+        }
+      }
+    },
+    {
+      "key": "profiles/pf_seoyoung/bio",
+      "source": "hanseong '26 | council & dance",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "hanseong '26 | conseil & danse",
+          "proposed": "hanseong '26 | conseil & danse",
+          "effective": "hanseong '26 | conseil & danse"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "hanseong '26 | consejo y baile",
+          "proposed": "hanseong '26 | consejo y baile"
+        }
+      }
+    },
+    {
+      "key": "profiles/pf_unfiltered/bio",
+      "source": "hanseong’s biggest group chat 💋\nsend it before they delete it",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "le plus gros groupe de hanseong 💋\nenvoie avant que ça disparaisse",
+          "proposed": "le plus gros groupe de hanseong 💋\nenvoie avant que ça disparaisse",
+          "effective": "le plus gros groupe de hanseong 💋\nenvoie avant que ça disparaisse"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "el chat más grande de hanseong 💋\nmándalo antes de que lo borren",
+          "proposed": "el chat más grande de hanseong 💋\nmándalo antes de que lo borren"
+        }
+      }
+    },
+    {
+      "key": "profiles/pf_courier_g/bio",
+      "source": "News for the city.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "L'actualité de votre ville.",
+          "proposed": "L'actualité de votre ville.",
+          "effective": "L'actualité de votre ville."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "La actualidad de tu ciudad.",
+          "proposed": "La actualidad de tu ciudad."
+        }
+      }
+    },
+    {
+      "key": "profiles/pf_jimin_ch/bio",
+      "source": "if i wanted my dad to read it i'd put it on main",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "si je voulais que mon père lise ça je posterais sur mon main",
+          "proposed": "si je voulais que mon père lise ça je posterais sur mon main",
+          "effective": "si je voulais que mon père lise ça je posterais sur mon main"
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Contextual register, regional phrasing or evidence terminology adjustment.",
+          "existing": "si quisiera que mi padre leyera esto lo subiría a la main",
+          "proposed": "si quisiera que mi padre leyera esto lo subiría a mi cuenta principal"
+        }
+      }
+    },
+    {
+      "key": "profiles/pf_courier_ch/bio",
+      "source": "Breaking news from the city.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "L'actualité de la ville en direct.",
+          "proposed": "L'actualité de la ville en direct.",
+          "effective": "L'actualité de la ville en direct."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Las últimas noticias de la ciudad.",
+          "proposed": "Las últimas noticias de la ciudad."
+        }
+      }
+    },
+    {
+      "key": "profiles/pf_courier_ch/loc",
+      "source": "Seoul, Republic of Korea",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Séoul, République de Corée",
+          "proposed": "Séoul, République de Corée",
+          "effective": "Séoul, République de Corée"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Seúl, República de Corea",
+          "proposed": "Seúl, República de Corea"
+        }
+      }
+    },
+    {
+      "key": "profiles/pf_tae/bio",
+      "source": "🎞️",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "🎞️",
+          "proposed": "🎞️",
+          "effective": "🎞️"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "🎞️",
+          "proposed": "🎞️"
+        }
+      }
+    },
+    {
+      "key": "profiles/pf_jk/bio",
+      "source": "hanseong '27 | swim",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "hanseong '27 | natation",
+          "proposed": "hanseong '27 | natation",
+          "effective": "hanseong '27 | natation"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "hanseong '27 | natación",
+          "proposed": "hanseong '27 | natación"
+        }
+      }
+    },
+    {
+      "key": "profiles/pf_sehyun/bio",
+      "source": "hanseong / robotics 🏗️\nbridge record 4.2 kg",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "hanseong / robotique 🏗️\nrecord du pont 4,2 kg",
+          "proposed": "hanseong / robotique 🏗️\nrecord du pont 4,2 kg",
+          "effective": "hanseong / robotique 🏗️\nrecord du pont 4,2 kg"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "hanseong / robótica 🏗️\nrécord del puente 4,2 kg",
+          "proposed": "hanseong / robótica 🏗️\nrécord del puente 4,2 kg"
+        }
+      }
+    },
+    {
+      "key": "profiles/pf_dahye/bio",
+      "source": "robotics club 🤖 ask me about the little one",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "club robotique 🤖 demandez-moi des nouvelles du petit",
+          "proposed": "club robotique 🤖 demandez-moi des nouvelles du petit",
+          "effective": "club robotique 🤖 demandez-moi des nouvelles du petit"
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Contextual register, regional phrasing or evidence terminology adjustment.",
+          "existing": "club de robótica 🤖 pregúntenme por el pequeño",
+          "proposed": "club de robótica 🤖 preguntadme por el pequeño"
+        }
+      }
+    },
+    {
+      "key": "profiles/pf_i_nari/bio",
+      "source": "🎻 hanseong '27",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "🎻 hanseong '27",
+          "proposed": "🎻 hanseong '27",
+          "effective": "🎻 hanseong '27"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "🎻 hanseong '27",
+          "proposed": "🎻 hanseong '27"
+        }
+      }
+    },
+    {
+      "key": "profiles/pf_x_nari/bio",
+      "source": "2nd violin unfortunately",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "second violon malheureusement",
+          "proposed": "second violon malheureusement",
+          "effective": "second violon malheureusement"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "segundo violín por desgracia",
+          "proposed": "segundo violín por desgracia"
+        }
+      }
+    },
+    {
+      "key": "profiles/pf_i_yuna/bio",
+      "source": "studio b 🫶",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "studio b 🫶",
+          "proposed": "studio b 🫶",
+          "effective": "studio b 🫶"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "estudio b 🫶",
+          "proposed": "estudio b 🫶"
+        }
+      }
+    },
+    {
+      "key": "profiles/pf_x_yuna/bio",
+      "source": "if im not in studio b im asleep",
+      "locales": {
+        "fr": {
+          "status": "AUTHOR_REVIEW",
+          "reason": "Preserve higher-priority French wording; bundled proposal differs.",
+          "existing": "si jsuis pas au studio b c'est que je dors",
+          "proposed": "si jsuis pas au studio b c'est que je dors",
+          "effective": "si jsuis pas en studio b je dors"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "si no estoy en el estudio b es que estoy durmiendo",
+          "proposed": "si no estoy en el estudio b es que estoy durmiendo"
+        }
+      }
+    },
+    {
+      "key": "profiles/pf_i_sol/bio",
+      "source": "hanseong yearbook / film 📸",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "album de promo hanseong / argentique 📸",
+          "proposed": "album de promo hanseong / argentique 📸",
+          "effective": "album de promo hanseong / argentique 📸"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "anuario hanseong / fotografía analógica 📸",
+          "proposed": "anuario hanseong / fotografía analógica 📸"
+        }
+      }
+    },
+    {
+      "key": "profiles/pf_x_sol/bio",
+      "source": "portraits → dm me your class + name please",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "portraits → classe + nom en dm svp",
+          "proposed": "portraits → classe + nom en dm svp",
+          "effective": "portraits → classe + nom en dm svp"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "retratos → curso y nombre por dm pls",
+          "proposed": "retratos → curso y nombre por dm pls"
+        }
+      }
+    },
+    {
+      "key": "profiles/pf_i_eunji/bio",
+      "source": "Mom of three ❤️ Seoul",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Maman de trois enfants ❤️ Séoul",
+          "proposed": "Maman de trois enfants ❤️ Séoul",
+          "effective": "Maman de trois enfants ❤️ Séoul"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Mamá de tres ❤️ Seúl",
+          "proposed": "Mamá de tres ❤️ Seúl"
+        }
+      }
+    },
+    {
+      "key": "profiles/pf_x_eunji/bio",
+      "source": "Mother of three. Two at Hanseong. Seoul.",
+      "locales": {
+        "fr": {
+          "status": "AUTHOR_REVIEW",
+          "reason": "Preserve higher-priority French wording; bundled proposal differs.",
+          "existing": "Mère de trois enfants. Deux à Hanseong. Séoul.",
+          "proposed": "Mère de trois enfants. Deux à Hanseong. Séoul.",
+          "effective": "Maman de trois enfants. Deux à Hanseong. Séoul."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Madre de tres. Dos en Hanseong. Seúl.",
+          "proposed": "Madre de tres. Dos en Hanseong. Seúl."
+        }
+      }
+    },
+    {
+      "key": "profiles/pf_i_bora/bio",
+      "source": "Bora's 🍢 Across from Hanseong Academy\n7am–7pm | Closed Mondays",
+      "locales": {
+        "fr": {
+          "status": "AUTHOR_REVIEW",
+          "reason": "Preserve higher-priority French wording; bundled proposal differs.",
+          "existing": "Chez Bora 🍢 En face du lycée Hanseong\n7 h–19 h | Fermé le lundi",
+          "proposed": "Chez Bora 🍢 En face du lycée Hanseong\n7 h–19 h | Fermé le lundi",
+          "effective": "Chez Bora 🍢 En face du lycée Hanseong\n7h–19h | Fermé le lundi"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Bora's 🍢 Frente a la Academia Hanseong\n7:00–19:00 | Cerrado los lunes",
+          "proposed": "Bora's 🍢 Frente a la Academia Hanseong\n7:00–19:00 | Cerrado los lunes"
+        }
+      }
+    },
+    {
+      "key": "profiles/pf_i_school/bio",
+      "source": "Hanseong Academy 한성학원\nOfficial account · Seoul · Est. 1921",
+      "locales": {
+        "fr": {
+          "status": "AUTHOR_REVIEW",
+          "reason": "Preserve higher-priority French wording; bundled proposal differs.",
+          "existing": "Académie Hanseong 한성학원\nCompte officiel · Séoul · Depuis 1921",
+          "proposed": "Académie Hanseong 한성학원\nCompte officiel · Séoul · Depuis 1921",
+          "effective": "Lycée Hanseong 한성학원\nCompte officiel · Séoul · Depuis 1921"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Academia Hanseong 한성학원\nCuenta oficial · Seúl · Fundada en 1921",
+          "proposed": "Academia Hanseong 한성학원\nCuenta oficial · Seúl · Fundada en 1921"
+        }
+      }
+    },
+    {
+      "key": "profiles/pf_x_school/bio",
+      "source": "Official account of Hanseong Academy, Seoul. Notices from the school office.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Compte officiel de l'académie Hanseong, Séoul. Informations du secrétariat.",
+          "proposed": "Compte officiel de l'académie Hanseong, Séoul. Informations du secrétariat.",
+          "effective": "Compte officiel de l'académie Hanseong, Séoul. Informations du secrétariat."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Cuenta oficial de la Academia Hanseong, Seúl. Avisos de secretaría.",
+          "proposed": "Cuenta oficial de la Academia Hanseong, Seúl. Avisos de secretaría."
+        }
+      }
+    },
+    {
+      "key": "profiles/pf_x_school/loc",
+      "source": "Seoul",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Séoul",
+          "proposed": "Séoul",
+          "effective": "Séoul"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Seúl",
+          "proposed": "Seúl"
+        }
+      }
+    },
+    {
+      "key": "profiles/pf_i_council/bio",
+      "source": "Hanseong Student Council\nB14 at lunch · DMs open",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Conseil des élèves de Hanseong\nB14 à midi · DM ouverts",
+          "proposed": "Conseil des élèves de Hanseong\nB14 à midi · DM ouverts",
+          "effective": "Conseil des élèves de Hanseong\nB14 à midi · DM ouverts"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Consejo estudiantil de Hanseong\nB14 a la hora de comer · DM abiertos",
+          "proposed": "Consejo estudiantil de Hanseong\nB14 a la hora de comer · DM abiertos"
+        }
+      }
+    },
+    {
+      "key": "profiles/pf_x_council/bio",
+      "source": "Hanseong Academy Student Council 🗳️ Room B14 · open at lunch",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Conseil des élèves de Hanseong 🗳️ Salle B14 · ouvert à midi",
+          "proposed": "Conseil des élèves de Hanseong 🗳️ Salle B14 · ouvert à midi",
+          "effective": "Conseil des élèves de Hanseong 🗳️ Salle B14 · ouvert à midi"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Consejo estudiantil de la Academia Hanseong 🗳️ Aula B14 · abierto a la hora de comer",
+          "proposed": "Consejo estudiantil de la Academia Hanseong 🗳️ Aula B14 · abierto a la hora de comer"
+        }
+      }
+    },
+    {
+      "key": "profiles/pf_i_hoops/bio",
+      "source": "Hanseong Academy basketball 🏀 Practice Mon/Wed/Fri after the last bell",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Basket de Hanseong 🏀 Entraînements lun./mer./ven. après les cours",
+          "proposed": "Basket de Hanseong 🏀 Entraînements lun./mer./ven. après les cours",
+          "effective": "Basket de Hanseong 🏀 Entraînements lun./mer./ven. après les cours"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Baloncesto de la Academia Hanseong 🏀 Entrenamientos lun./mié./vie. al salir de clase",
+          "proposed": "Baloncesto de la Academia Hanseong 🏀 Entrenamientos lun./mié./vie. al salir de clase"
+        }
+      }
+    },
+    {
+      "key": "profiles/pf_x_hoops/bio",
+      "source": "Hanseong Academy basketball 🏀 Practice Mon/Wed/Fri after the last bell",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Basket de Hanseong 🏀 Entraînements lun./mer./ven. après les cours",
+          "proposed": "Basket de Hanseong 🏀 Entraînements lun./mer./ven. après les cours",
+          "effective": "Basket de Hanseong 🏀 Entraînements lun./mer./ven. après les cours"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Baloncesto de la Academia Hanseong 🏀 Entrenamientos lun./mié./vie. al salir de clase",
+          "proposed": "Baloncesto de la Academia Hanseong 🏀 Entrenamientos lun./mié./vie. al salir de clase"
+        }
+      }
+    },
+    {
+      "key": "profiles/pf_i_library/bio",
+      "source": "Hanseong Academy Library 📚 Mon–Fri 8am–10pm · Senior study on the 2nd floor",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Bibliothèque de Hanseong 📚 Lun.–ven. 8 h–22 h · Étude des terminales au 2e étage",
+          "proposed": "Bibliothèque de Hanseong 📚 Lun.–ven. 8 h–22 h · Étude des terminales au 2e étage",
+          "effective": "Bibliothèque de Hanseong 📚 Lun.–ven. 8 h–22 h · Étude des terminales au 2e étage"
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Contextual register, regional phrasing or evidence terminology adjustment.",
+          "existing": "Biblioteca de la Academia Hanseong 📚 Lun.–vie. 8:00–22:00 · Estudio de último curso en el segundo piso",
+          "proposed": "Biblioteca de la Academia Hanseong 📚 Lun.–vie. 8:00–22:00 · Estudio de último curso en la segunda planta"
+        }
+      }
+    },
+    {
+      "key": "profiles/pf_x_library/bio",
+      "source": "Hanseong Academy Library 📚 Opening hours, study sessions and lost property",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Bibliothèque de Hanseong 📚 Horaires, séances d'étude et objets trouvés",
+          "proposed": "Bibliothèque de Hanseong 📚 Horaires, séances d'étude et objets trouvés",
+          "effective": "Bibliothèque de Hanseong 📚 Horaires, séances d'étude et objets trouvés"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Biblioteca de la Academia Hanseong 📚 Horarios, sesiones de estudio y objetos perdidos",
+          "proposed": "Biblioteca de la Academia Hanseong 📚 Horarios, sesiones de estudio y objetos perdidos"
+        }
+      }
+    },
+    {
+      "key": "profiles/pf_x_reporter/bio",
+      "source": "Education reporter @SeoulCourier. Tips welcome, DMs open.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Journaliste éducation @SeoulCourier. Infos bienvenues, DM ouverts.",
+          "proposed": "Journaliste éducation @SeoulCourier. Infos bienvenues, DM ouverts.",
+          "effective": "Journaliste éducation @SeoulCourier. Infos bienvenues, DM ouverts."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Periodista de educación en @SeoulCourier. Se agradecen pistas, DM abiertos.",
+          "proposed": "Periodista de educación en @SeoulCourier. Se agradecen pistas, DM abiertos."
+        }
+      }
+    },
+    {
+      "key": "profiles/pf_x_reporter/loc",
+      "source": "Seoul",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Séoul",
+          "proposed": "Séoul",
+          "effective": "Séoul"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Seúl",
+          "proposed": "Seúl"
+        }
+      }
+    },
+    {
+      "key": "profiles/pf_x_gossip/bio",
+      "source": "send tips by dm ☕ different account from unfiltered. please",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "balancez vos infos en dm ☕ c'est PAS le même compte qu'unfiltered pitié",
+          "proposed": "balancez vos infos en dm ☕ c'est PAS le même compte qu'unfiltered pitié",
+          "effective": "balancez vos infos en dm ☕ c'est PAS le même compte qu'unfiltered pitié"
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Contextual register, regional phrasing or evidence terminology adjustment.",
+          "existing": "manden sus chismes por dm ☕ NO es la misma cuenta que unfiltered por favor",
+          "proposed": "mandad vuestros salseos por dm ☕ NO es la misma cuenta que unfiltered por favor"
+        }
+      }
+    },
+    {
+      "key": "profiles/pf_x_dahye/bio",
+      "source": "yes i tried turning it off and on again",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "oui j'ai essayé de l'éteindre et de le rallumer",
+          "proposed": "oui j'ai essayé de l'éteindre et de le rallumer",
+          "effective": "oui j'ai essayé de l'éteindre et de le rallumer"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "sí ya probé a apagarlo y encenderlo",
+          "proposed": "sí ya probé a apagarlo y encenderlo"
+        }
+      }
+    },
+    {
+      "key": "profiles/pf_x_minho/bio",
+      "source": "i draw people on the bus",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "je dessine des gens dans le bus",
+          "proposed": "je dessine des gens dans le bus",
+          "effective": "je dessine des gens dans le bus"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "dibujo gente en el bus",
+          "proposed": "dibujo gente en el bus"
+        }
+      }
+    },
+    {
+      "key": "profiles/pf_tae_ch/bio",
+      "source": "35mm / seoul",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "35mm / séoul",
+          "proposed": "35mm / séoul",
+          "effective": "35mm / séoul"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "35mm / seúl",
+          "proposed": "35mm / seúl"
+        }
+      }
+    },
+    {
+      "key": "profiles/pf_x_mingyu/bio",
+      "source": "🏀",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "🏀",
+          "proposed": "🏀",
+          "effective": "🏀"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "🏀",
+          "proposed": "🏀"
+        }
+      }
+    },
+    {
+      "key": "profiles/pf_x_seoyoung/bio",
+      "source": "council stuff goes to @HSCdesk please",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "pour les trucs du conseil c'est @HSCdesk stp",
+          "proposed": "pour les trucs du conseil c'est @HSCdesk stp",
+          "effective": "pour les trucs du conseil c'est @HSCdesk stp"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "para cosas del consejo escribid a @HSCdesk pls",
+          "proposed": "para cosas del consejo escribid a @HSCdesk pls"
+        }
+      }
+    },
+    {
+      "key": "profiles/pf_x_jaehyun/bio",
+      "source": "yearbook is @contactsheet pls i just take the pics",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "pour l'album c'est @contactsheet svp moi je prends juste les photos",
+          "proposed": "pour l'album c'est @contactsheet svp moi je prends juste les photos",
+          "effective": "pour l'album c'est @contactsheet svp moi je prends juste les photos"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "el anuario es @contactsheet pls yo solo hago las fotos",
+          "proposed": "el anuario es @contactsheet pls yo solo hago las fotos"
+        }
+      }
+    },
+    {
+      "key": "profiles/pf_x_hoseok/bio",
+      "source": "yuna if ur reading this im on my way",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "yuna si tu lis ça je suis en route",
+          "proposed": "yuna si tu lis ça je suis en route",
+          "effective": "yuna si tu lis ça je suis en route"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "yuna si estás leyendo esto ya voy",
+          "proposed": "yuna si estás leyendo esto ya voy"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,884 @@
+{
+  "baseline": "d043fccea48fa754e1bbb868d3e81143517c832c",
+  "scope": "Contextual textual AI review; not human native-speaker certification. Effective French calculated from legacy map and exact-value guards on this snapshot.",
+  "fields": 46,
+  "languageValues": 92,
+  "changed": 7,
+  "protected": 16,
+  "rows": [
+    {
+      "key": "posts/ch6_mg3/x",
+      "source": "park jimin went 3/10 and blamed the ball 😭 i got 8/10 with the SAME BALL",
+      "locales": {
+        "fr": {
+          "status": "AUTHOR_REVIEW",
+          "reason": "Preserve higher-priority French wording; bundled proposal differs.",
+          "existing": "park jimin a fait 3/10 et a accusé le ballon 😭 j'ai fait 8/10 avec LE MÊME BALLON",
+          "proposed": "park jimin a fait 3/10 et a accusé le ballon 😭 j'ai fait 8/10 avec LE MÊME BALLON",
+          "effective": "park jimin a fait 3/10 et a accusé le ballon 😭 j'ai fait 8/10 AVEC LE MÊME BALLON"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "park jimin metió 3 de 10 y le echó la culpa al balón 😭 yo metí 8 de 10 con EL MISMO BALÓN",
+          "proposed": "park jimin metió 3 de 10 y le echó la culpa al balón 😭 yo metí 8 de 10 con EL MISMO BALÓN"
+        }
+      }
+    },
+    {
+      "key": "posts/ch6_mg3/cmts/0/x",
+      "source": "he was shooting like that at lunch too",
+      "locales": {
+        "fr": {
+          "status": "AUTHOR_REVIEW",
+          "reason": "Preserve higher-priority French wording; bundled proposal differs.",
+          "existing": "il tirait pareil à midi",
+          "proposed": "il tirait pareil à midi",
+          "effective": "il tirait déjà comme ça à midi"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "tiraba igual a la hora de comer",
+          "proposed": "tiraba igual a la hora de comer"
+        }
+      }
+    },
+    {
+      "key": "posts/ch6_sy1/x",
+      "source": "First council meeting of the year. President Park would like a nap room. We haven't approved the agenda yet.",
+      "locales": {
+        "fr": {
+          "status": "AUTHOR_REVIEW",
+          "reason": "Preserve higher-priority French wording; bundled proposal differs.",
+          "existing": "Première réunion du conseil de l'année. Le président Park voudrait une salle de sieste. On n'a pas encore validé l'ordre du jour.",
+          "proposed": "Première réunion du conseil de l'année. Le président Park voudrait une salle de sieste. On n'a pas encore validé l'ordre du jour.",
+          "effective": "Première réunion du conseil de l'année. Le président Park aimerait une salle de sieste. On n'a même pas encore validé l'ordre du jour."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Primera reunión del consejo del año. El presidente Park quiere una sala para la siesta. Todavía no hemos aprobado el orden del día.",
+          "proposed": "Primera reunión del consejo del año. El presidente Park quiere una sala para la siesta. Todavía no hemos aprobado el orden del día."
+        }
+      }
+    },
+    {
+      "key": "posts/ch6_sy2/x",
+      "source": "Minutes sent. If you're about to reply all please sleep on it.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Compte rendu envoyé. Si vous comptez répondre à tous, dormez dessus d'abord.",
+          "proposed": "Compte rendu envoyé. Si vous comptez répondre à tous, dormez dessus d'abord.",
+          "effective": "Compte rendu envoyé. Si vous comptez répondre à tous, dormez dessus d'abord."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Acta enviada. Si estáis a punto de darle a responder a todos, consultadlo antes con la almohada.",
+          "proposed": "Acta enviada. Si estáis a punto de darle a responder a todos, consultadlo antes con la almohada."
+        }
+      }
+    },
+    {
+      "key": "posts/ch6_yn1/x",
+      "source": "3 weeks till showcase and we still don't have the second half. hobi if i see ONE more tiktok",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "3 semaines avant le spectacle et on a toujours pas la deuxième moitié. hobi si je vois ENCORE un tiktok",
+          "proposed": "3 semaines avant le spectacle et on a toujours pas la deuxième moitié. hobi si je vois ENCORE un tiktok",
+          "effective": "3 semaines avant le spectacle et on a toujours pas la deuxième moitié. hobi si je vois ENCORE un tiktok"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "3 semanas para el espectáculo y todavía no tenemos la segunda mitad. hobi como vea UN tiktok más",
+          "proposed": "3 semanas para el espectáculo y todavía no tenemos la segunda mitad. hobi como vea UN tiktok más"
+        }
+      }
+    },
+    {
+      "key": "posts/ch6_yn2/x",
+      "source": "SHOWCASE DONEEEE. apparently the turn hobi did on stage is part of the choreo now",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "SPECTACLE TERMINÉÉÉÉ. apparemment le tour que hobi a fait sur scène fait partie de la choré maintenant",
+          "proposed": "SPECTACLE TERMINÉÉÉÉ. apparemment le tour que hobi a fait sur scène fait partie de la choré maintenant",
+          "effective": "SPECTACLE TERMINÉÉÉÉ. apparemment le tour que hobi a fait sur scène fait partie de la choré maintenant"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "ESPECTÁCULO TERMINADOOOO. al parecer el giro que hizo hobi en el escenario ahora forma parte de la coreo",
+          "proposed": "ESPECTÁCULO TERMINADOOOO. al parecer el giro que hizo hobi en el escenario ahora forma parte de la coreo"
+        }
+      }
+    },
+    {
+      "key": "posts/ch6_yn2/cmts/0/x",
+      "source": "I SAVED IT DIDNT I",
+      "locales": {
+        "fr": {
+          "status": "AUTHOR_REVIEW",
+          "reason": "Preserve higher-priority French wording; bundled proposal differs.",
+          "existing": "J'AI SAUVÉ LE TRUC NON",
+          "proposed": "J'AI SAUVÉ LE TRUC NON",
+          "effective": "J'AI RATTRAPÉ LE TRUC NON"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "PERO LO SALVÉ O NO",
+          "proposed": "PERO LO SALVÉ O NO"
+        }
+      }
+    },
+    {
+      "key": "posts/ch6_yn3/x",
+      "source": "studio B speaker gave up halfway through. finished the run to hobi yelling counts at us",
+      "locales": {
+        "fr": {
+          "status": "AUTHOR_REVIEW",
+          "reason": "Preserve higher-priority French wording; bundled proposal differs.",
+          "existing": "l'enceinte du studio B a rendu l'âme à la moitié. on a fini la choré avec hobi qui nous criait les temps",
+          "proposed": "l'enceinte du studio B a rendu l'âme à la moitié. on a fini la choré avec hobi qui nous criait les temps",
+          "effective": "l'enceinte du studio B a lâché en plein passage. on a fini avec hobi qui nous criait les temps"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "el altavoz del estudio B murió a mitad. terminamos la coreo con hobi gritándonos los tiempos",
+          "proposed": "el altavoz del estudio B murió a mitad. terminamos la coreo con hobi gritándonos los tiempos"
+        }
+      }
+    },
+    {
+      "key": "posts/ch6_nr1/x",
+      "source": "i started packing up when he said one last time and he made us play it six more times with my coat on",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "j'ai commencé à ranger quand il a dit une dernière fois et il nous a fait rejouer six fois avec mon manteau sur le dos",
+          "proposed": "j'ai commencé à ranger quand il a dit une dernière fois et il nous a fait rejouer six fois avec mon manteau sur le dos",
+          "effective": "j'ai commencé à ranger quand il a dit une dernière fois et il nous a fait rejouer six fois avec mon manteau sur le dos"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "empecé a guardar todo cuando dijo una última vez y nos hizo tocar otras seis veces con el abrigo puesto",
+          "proposed": "empecé a guardar todo cuando dijo una última vez y nos hizo tocar otras seis veces con el abrigo puesto"
+        }
+      }
+    },
+    {
+      "key": "posts/ch6_nr2/x",
+      "source": "stood in the cold for 40 mins for a rice cooker i don't even have room for and i still think they read my number wrong",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "40 min debout dans le froid pour un cuiseur à riz que j'ai même pas la place de mettre chez moi et je suis toujours persuadée qu'ils se sont trompés en lisant mon numéro",
+          "proposed": "40 min debout dans le froid pour un cuiseur à riz que j'ai même pas la place de mettre chez moi et je suis toujours persuadée qu'ils se sont trompés en lisant mon numéro",
+          "effective": "40 min debout dans le froid pour un cuiseur à riz que j'ai même pas la place de mettre chez moi et je suis toujours persuadée qu'ils se sont trompés en lisant mon numéro"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "40 min de pie en el frío por una arrocera para la que ni tengo sitio y sigo pensando que leyeron mal mi número",
+          "proposed": "40 min de pie en el frío por una arrocera para la que ni tengo sitio y sigo pensando que leyeron mal mi número"
+        }
+      }
+    },
+    {
+      "key": "posts/ch6_nr3/x",
+      "source": "muted the violin gc for an hour. 81 messages. still on bar 6",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "j'ai mis le groupe de violon en silencieux une heure. 81 messages. toujours à la mesure 6",
+          "proposed": "j'ai mis le groupe de violon en silencieux une heure. 81 messages. toujours à la mesure 6",
+          "effective": "j'ai mis le groupe de violon en silencieux une heure. 81 messages. toujours à la mesure 6"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "silencié el grupo de violín una hora. 81 mensajes. siguen en el compás 6",
+          "proposed": "silencié el grupo de violín una hora. 81 mensajes. siguen en el compás 6"
+        }
+      }
+    },
+    {
+      "key": "posts/ch6_sl1/x",
+      "source": "yearbook portraits from monday!! please take your lanyard off before you sit down. i can't photoshop them all out again",
+      "locales": {
+        "fr": {
+          "status": "AUTHOR_REVIEW",
+          "reason": "Preserve higher-priority French wording; bundled proposal differs.",
+          "existing": "portraits pour l'album à partir de lundi !! enlevez vos tours de cou avant de vous asseoir svp je peux pas encore tous les virer sur photoshop",
+          "proposed": "portraits pour l'album à partir de lundi !! enlevez vos tours de cou avant de vous asseoir svp je peux pas encore tous les virer sur photoshop",
+          "effective": "portraits pour l'album de promo dès lundi !! retirez vos tours de cou avant de vous asseoir svp. je peux pas encore tous les effacer sur photoshop"
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Contextual register, regional phrasing or evidence terminology adjustment.",
+          "existing": "retratos del anuario a partir del lunes!! quítense las cintas del cuello antes de sentarse porfa no puedo volver a borrarlas todas con photoshop",
+          "proposed": "retratos del anuario a partir del lunes!! quitaos las cintas del cuello antes de sentaros porfa no puedo volver a borrarlas todas con photoshop"
+        }
+      }
+    },
+    {
+      "key": "posts/ch6_sl2/x",
+      "source": "got my fundraiser film back. one of the two rolls is just bus windows. tae what have you done to me",
+      "locales": {
+        "fr": {
+          "status": "AUTHOR_REVIEW",
+          "reason": "Preserve higher-priority French wording; bundled proposal differs.",
+          "existing": "j'ai récupéré mes pellicules de la collecte. sur les deux y en a une entière avec des fenêtres de bus. tae qu'est-ce que tu m'as fait",
+          "proposed": "j'ai récupéré mes pellicules de la collecte. sur les deux y en a une entière avec des fenêtres de bus. tae qu'est-ce que tu m'as fait",
+          "effective": "j'ai récupéré mes pellicules de la kermesse. sur les deux il y en a une entière avec que des vitres de bus. tae qu'est-ce que tu m'as fait"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "ya tengo los carretes de la recaudación. uno de los dos son solo ventanas de bus. tae qué me has hecho",
+          "proposed": "ya tengo los carretes de la recaudación. uno de los dos son solo ventanas de bus. tae qué me has hecho"
+        }
+      }
+    },
+    {
+      "key": "posts/ch6_sl2/cmts/0/x",
+      "source": "can i see",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "je peux voir",
+          "proposed": "je peux voir",
+          "effective": "je peux voir"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "puedo ver",
+          "proposed": "puedo ver"
+        }
+      }
+    },
+    {
+      "key": "posts/ch6_sl3/x",
+      "source": "if someone asks you not to post their picture just don't post it? it's really that simple",
+      "locales": {
+        "fr": {
+          "status": "AUTHOR_REVIEW",
+          "reason": "Preserve higher-priority French wording; bundled proposal differs.",
+          "existing": "si qqn te demande de pas poster sa photo bah la poste pas ? c'est aussi simple que ça",
+          "proposed": "si qqn te demande de pas poster sa photo bah la poste pas ? c'est aussi simple que ça",
+          "effective": "si quelqu'un te demande de pas poster sa photo bah la poste pas ? c'est aussi simple que ça"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "si alguien te pide que no subas su foto pues no la subas? así de fácil",
+          "proposed": "si alguien te pide que no subas su foto pues no la subas? así de fácil"
+        }
+      }
+    },
+    {
+      "key": "posts/ch6_tc1/x",
+      "source": "35 pictures of windows and the one time i got a person in frame it was my thumb",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "35 photos de fenêtres et la seule fois où j'ai eu une personne dans le cadre c'était mon pouce",
+          "proposed": "35 photos de fenêtres et la seule fois où j'ai eu une personne dans le cadre c'était mon pouce",
+          "effective": "35 photos de fenêtres et la seule fois où j'ai eu une personne dans le cadre c'était mon pouce"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "35 fotos de ventanas y la única vez que salió alguien en el encuadre era mi pulgar",
+          "proposed": "35 fotos de ventanas y la única vez que salió alguien en el encuadre era mi pulgar"
+        }
+      }
+    },
+    {
+      "key": "posts/ch6_tc2/x",
+      "source": "whoever sits by the library window at 4 can we swap for like 5 mins",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "à la personne assise près de la fenêtre de la biblio à 16h on peut échanger genre 5 min",
+          "proposed": "à la personne assise près de la fenêtre de la biblio à 16h on peut échanger genre 5 min",
+          "effective": "à la personne assise près de la fenêtre de la biblio à 16h on peut échanger genre 5 min"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "a quien se sienta junto a la ventana de la biblioteca a las 4 podemos cambiar de sitio 5 min",
+          "proposed": "a quien se sienta junto a la ventana de la biblioteca a las 4 podemos cambiar de sitio 5 min"
+        }
+      }
+    },
+    {
+      "key": "posts/ch6_yg1/x",
+      "source": "graduated four months ago and i still check what time the gates close",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "ça fait quatre mois que j'ai quitté le lycée et je vérifie toujours à quelle heure le portail ferme",
+          "proposed": "ça fait quatre mois que j'ai quitté le lycée et je vérifie toujours à quelle heure le portail ferme",
+          "effective": "ça fait quatre mois que j'ai quitté le lycée et je vérifie toujours à quelle heure le portail ferme"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "me gradué hace cuatro meses y sigo mirando a qué hora cierran las puertas",
+          "proposed": "me gradué hace cuatro meses y sigo mirando a qué hora cierran las puertas"
+        }
+      }
+    },
+    {
+      "key": "posts/ch6_mh1/x",
+      "source": "robotics club as frogs. look for dahye lol",
+      "locales": {
+        "fr": {
+          "status": "AUTHOR_REVIEW",
+          "reason": "Preserve higher-priority French wording; bundled proposal differs.",
+          "existing": "le club robotique en grenouilles. cherchez dahye mdr",
+          "proposed": "le club robotique en grenouilles. cherchez dahye mdr",
+          "effective": "le club de robotique en grenouilles. cherchez dahye mdr"
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Contextual register, regional phrasing or evidence terminology adjustment.",
+          "existing": "el club de robótica en versión ranas. busquen a dahye jajaja",
+          "proposed": "el club de robótica en versión ranas. buscad a dahye jajaja"
+        }
+      }
+    },
+    {
+      "key": "posts/ch6_mh1/cmts/0/x",
+      "source": "why am i frowning",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "pq je fais la gueule",
+          "proposed": "pq je fais la gueule",
+          "effective": "pq je fais la gueule"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "por qué tengo cara de enfadada",
+          "proposed": "por qué tengo cara de enfadada"
+        }
+      }
+    },
+    {
+      "key": "posts/ch6_dh1/x",
+      "source": "spent the whole tutoring session on fractions and at the end he goes WAIT IS THIS FRACTIONS",
+      "locales": {
+        "fr": {
+          "status": "AUTHOR_REVIEW",
+          "reason": "Preserve higher-priority French wording; bundled proposal differs.",
+          "existing": "toute la séance de soutien sur les fractions et à la fin il me sort ATT C'EST ÇA LES FRACTIONS",
+          "proposed": "toute la séance de soutien sur les fractions et à la fin il me sort ATT C'EST ÇA LES FRACTIONS",
+          "effective": "j'ai passé toute la séance de soutien sur les fractions et à la fin il me sort ATT C'EST DES FRACTIONS"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "toda la clase de apoyo con fracciones y al final me dice ESPERA ESTO SON FRACCIONES",
+          "proposed": "toda la clase de apoyo con fracciones y al final me dice ESPERA ESTO SON FRACCIONES"
+        }
+      }
+    },
+    {
+      "key": "posts/ch6_ej1/x",
+      "source": "Our school bus is running about 20 minutes late again because of the snow. At least I have two hot chocolates ready in the car ☕",
+      "locales": {
+        "fr": {
+          "status": "AUTHOR_REVIEW",
+          "reason": "Preserve higher-priority French wording; bundled proposal differs.",
+          "existing": "Notre bus scolaire a encore une vingtaine de minutes de retard à cause de la neige. Au moins, j'ai deux chocolats chauds prêts dans la voiture ☕",
+          "proposed": "Notre bus scolaire a encore une vingtaine de minutes de retard à cause de la neige. Au moins, j'ai deux chocolats chauds prêts dans la voiture ☕",
+          "effective": "Notre bus scolaire a encore une vingtaine de minutes de retard à cause de la neige. Au moins j'ai deux chocolats chauds prêts dans la voiture ☕"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Nuestro autobús escolar lleva otros 20 minutos de retraso por la nieve. Al menos tengo dos chocolates calientes listos en el coche ☕",
+          "proposed": "Nuestro autobús escolar lleva otros 20 minutos de retraso por la nieve. Al menos tengo dos chocolates calientes listos en el coche ☕"
+        }
+      }
+    },
+    {
+      "key": "posts/ch6_cl1/x",
+      "source": "Club fair this Friday in the main hall! Sign-up sheets for every club, snacks while they last 🍪",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Forum des clubs ce vendredi dans le hall principal ! Fiches d'inscription pour chaque club et de quoi grignoter jusqu'à épuisement des stocks 🍪",
+          "proposed": "Forum des clubs ce vendredi dans le hall principal ! Fiches d'inscription pour chaque club et de quoi grignoter jusqu'à épuisement des stocks 🍪",
+          "effective": "Forum des clubs ce vendredi dans le hall principal ! Fiches d'inscription pour chaque club et de quoi grignoter jusqu'à épuisement des stocks 🍪"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "¡Feria de clubes este viernes en el vestíbulo principal! Hojas de inscripción para todos los clubes y algo para picar hasta que se acabe 🍪",
+          "proposed": "¡Feria de clubes este viernes en el vestíbulo principal! Hojas de inscripción para todos los clubes y algo para picar hasta que se acabe 🍪"
+        }
+      }
+    },
+    {
+      "key": "posts/ch6_cl2/x",
+      "source": "Winter fundraiser: Friday 12 December. Raffle tickets on sale at lunch in B14 🎟️",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Collecte d'hiver : vendredi 12 décembre. Tickets de tombola en vente à midi en salle B14 🎟️",
+          "proposed": "Collecte d'hiver : vendredi 12 décembre. Tickets de tombola en vente à midi en salle B14 🎟️",
+          "effective": "Collecte d'hiver : vendredi 12 décembre. Tickets de tombola en vente à midi en salle B14 🎟️"
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Contextual register, regional phrasing or evidence terminology adjustment.",
+          "existing": "Recaudación de invierno: viernes 12 de diciembre. Boletos del sorteo a la venta a la hora de comer en B14 🎟️",
+          "proposed": "Recaudación de invierno: viernes 12 de diciembre. Papeletas del sorteo a la venta a la hora de comer en B14 🎟️"
+        }
+      }
+    },
+    {
+      "key": "posts/ch6_cl3/x",
+      "source": "Reminder: the lost & found box in B14 will be donated on 27 February. Come and claim your things!",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Rappel : les objets trouvés en salle B14 seront donnés le 27 février. Venez récupérer vos affaires !",
+          "proposed": "Rappel : les objets trouvés en salle B14 seront donnés le 27 février. Venez récupérer vos affaires !",
+          "effective": "Rappel : les objets trouvés en salle B14 seront donnés le 27 février. Venez récupérer vos affaires !"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Recordatorio: los objetos perdidos del aula B14 se donarán el 27 de febrero. ¡Venid a recoger vuestras cosas!",
+          "proposed": "Recordatorio: los objetos perdidos del aula B14 se donarán el 27 de febrero. ¡Venid a recoger vuestras cosas!"
+        }
+      }
+    },
+    {
+      "key": "posts/ch6_bb1/x",
+      "source": "FINAL | Hanseong 62–58 Seonghwa 🏀 MVP: Kim Mingyu. Thanks to everyone who came out to support us!",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "SCORE FINAL | Hanseong 62–58 Seonghwa 🏀 MVP : Kim Mingyu. Merci à tous ceux qui sont venus nous soutenir !",
+          "proposed": "SCORE FINAL | Hanseong 62–58 Seonghwa 🏀 MVP : Kim Mingyu. Merci à tous ceux qui sont venus nous soutenir !",
+          "effective": "SCORE FINAL | Hanseong 62–58 Seonghwa 🏀 MVP : Kim Mingyu. Merci à tous ceux qui sont venus nous soutenir !"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "RESULTADO FINAL | Hanseong 62–58 Seonghwa 🏀 MVP: Kim Mingyu. ¡Gracias a todos los que vinieron a apoyarnos!",
+          "proposed": "RESULTADO FINAL | Hanseong 62–58 Seonghwa 🏀 MVP: Kim Mingyu. ¡Gracias a todos los que vinieron a apoyarnos!"
+        }
+      }
+    },
+    {
+      "key": "posts/ch6_bb1/cmts/0/x",
+      "source": "love u guys",
+      "locales": {
+        "fr": {
+          "status": "AUTHOR_REVIEW",
+          "reason": "Preserve higher-priority French wording; bundled proposal differs.",
+          "existing": "je vous aime",
+          "proposed": "je vous aime",
+          "effective": "jvous aime"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "os quiero",
+          "proposed": "os quiero"
+        }
+      }
+    },
+    {
+      "key": "posts/ch6_bb2/x",
+      "source": "FINAL | Hanseong 54–56 Daewon. Next game: 27 February, home vs Daewon.",
+      "locales": {
+        "fr": {
+          "status": "AUTHOR_REVIEW",
+          "reason": "Preserve higher-priority French wording; bundled proposal differs.",
+          "existing": "SCORE FINAL | Hanseong 54–56 Daewon. Prochain match : 27 février, à domicile contre Daewon.",
+          "proposed": "SCORE FINAL | Hanseong 54–56 Daewon. Prochain match : 27 février, à domicile contre Daewon.",
+          "effective": "SCORE FINAL | Hanseong 54–56 Daewon. Prochain match : le 27 février, à domicile contre Daewon."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "RESULTADO FINAL | Hanseong 54–56 Daewon. Próximo partido: 27 de febrero, en casa contra Daewon.",
+          "proposed": "RESULTADO FINAL | Hanseong 54–56 Daewon. Próximo partido: 27 de febrero, en casa contra Daewon."
+        }
+      }
+    },
+    {
+      "key": "posts/ch6_bb3/x",
+      "source": "Practice moves to 6pm next week. Bring water. Coach means it.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "L'entraînement passe à 18 h la semaine prochaine. Prenez de l'eau. Le coach ne plaisante pas.",
+          "proposed": "L'entraînement passe à 18 h la semaine prochaine. Prenez de l'eau. Le coach ne plaisante pas.",
+          "effective": "L'entraînement passe à 18 h la semaine prochaine. Prenez de l'eau. Le coach ne plaisante pas."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "La semana que viene el entrenamiento pasa a las 18:00. Traed agua. El entrenador va en serio.",
+          "proposed": "La semana que viene el entrenamiento pasa a las 18:00. Traed agua. El entrenador va en serio."
+        }
+      }
+    },
+    {
+      "key": "posts/ch6_lb1/x",
+      "source": "October reading challenge starts today 📚 Read three books, win a very nice bookmark.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Le défi lecture d'octobre commence aujourd'hui 📚 Trois livres lus, un très joli marque-page à la clé.",
+          "proposed": "Le défi lecture d'octobre commence aujourd'hui 📚 Trois livres lus, un très joli marque-page à la clé.",
+          "effective": "Le défi lecture d'octobre commence aujourd'hui 📚 Trois livres lus, un très joli marque-page à la clé."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Hoy empieza el reto de lectura de octubre 📚 Leed tres libros y llevaos un marcapáginas muy bonito.",
+          "proposed": "Hoy empieza el reto de lectura de octubre 📚 Leed tres libros y llevaos un marcapáginas muy bonito."
+        }
+      }
+    },
+    {
+      "key": "posts/ch6_lb2/x",
+      "source": "Exam season: the library is open until 11pm Monday to Thursday. Please keep the 3rd floor quiet.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Période d'examens : la bibliothèque reste ouverte jusqu'à 23 h du lundi au jeudi. Merci de respecter le silence au 3e étage.",
+          "proposed": "Période d'examens : la bibliothèque reste ouverte jusqu'à 23 h du lundi au jeudi. Merci de respecter le silence au 3e étage.",
+          "effective": "Période d'examens : la bibliothèque reste ouverte jusqu'à 23 h du lundi au jeudi. Merci de respecter le silence au 3e étage."
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Contextual register, regional phrasing or evidence terminology adjustment.",
+          "existing": "Temporada de exámenes: la biblioteca abre hasta las 23:00 de lunes a jueves. Por favor, mantengan el silencio en el tercer piso.",
+          "proposed": "Temporada de exámenes: la biblioteca abre hasta las 23:00 de lunes a jueves. Por favor, mantened el silencio en la tercera planta."
+        }
+      }
+    },
+    {
+      "key": "posts/ch6_lb3/x",
+      "source": "A very kind visitor left a box of hotteok on our returns trolley with a note saying 'for whoever needs it'. Thank you 😊",
+      "locales": {
+        "fr": {
+          "status": "AUTHOR_REVIEW",
+          "reason": "Preserve higher-priority French wording; bundled proposal differs.",
+          "existing": "Une personne très attentionnée a laissé une boîte de hotteok sur notre chariot de retours avec un petit mot : « pour qui en a besoin ». Merci 😊",
+          "proposed": "Une personne très attentionnée a laissé une boîte de hotteok sur notre chariot de retours avec un petit mot : « pour qui en a besoin ». Merci 😊",
+          "effective": "Un visiteur très gentil a laissé une boîte de hotteok sur notre chariot de retours avec un mot : « pour qui en a besoin ». Merci 😊"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Una persona muy amable dejó una caja de hotteok en nuestro carrito de devoluciones con una nota que decía «para quien lo necesite». Gracias 😊",
+          "proposed": "Una persona muy amable dejó una caja de hotteok en nuestro carrito de devoluciones con una nota que decía «para quien lo necesite». Gracias 😊"
+        }
+      }
+    },
+    {
+      "key": "posts/ch6_sc1/x",
+      "source": "Welcome back! First bell at 08:40 today. Please check the timetable for your new classroom.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Bonne rentrée ! Première sonnerie à 8 h 40 aujourd'hui. Consultez votre emploi du temps pour connaître votre nouvelle salle.",
+          "proposed": "Bonne rentrée ! Première sonnerie à 8 h 40 aujourd'hui. Consultez votre emploi du temps pour connaître votre nouvelle salle.",
+          "effective": "Bonne rentrée ! Première sonnerie à 8 h 40 aujourd'hui. Consultez votre emploi du temps pour connaître votre nouvelle salle."
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Contextual register, regional phrasing or evidence terminology adjustment.",
+          "existing": "¡Bienvenidos de nuevo! El primer timbre sonará hoy a las 8:40. Consulten el horario para saber cuál es su nueva aula.",
+          "proposed": "¡Bienvenidos de nuevo! El primer timbre sonará hoy a las 8:40. Consultad el horario para saber cuál es vuestra nueva aula."
+        }
+      }
+    },
+    {
+      "key": "posts/ch6_sc2/x",
+      "source": "Our Winter Fundraiser is tonight from 17:00 in the gym. Families welcome.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Notre collecte d'hiver a lieu ce soir à partir de 17 h au gymnase. Les familles sont les bienvenues.",
+          "proposed": "Notre collecte d'hiver a lieu ce soir à partir de 17 h au gymnase. Les familles sont les bienvenues.",
+          "effective": "Notre collecte d'hiver a lieu ce soir à partir de 17 h au gymnase. Les familles sont les bienvenues."
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Contextual register, regional phrasing or evidence terminology adjustment.",
+          "existing": "Nuestra recaudación de invierno se celebra esta tarde desde las 17:00 en el gimnasio. Las familias son bienvenidas.",
+          "proposed": "Nuestro recaudación de invierno se celebra esta tarde desde las 17:00 en el gimnasio. Las familias son bienvenidas."
+        }
+      }
+    },
+    {
+      "key": "posts/ch6_sc3/x",
+      "source": "Mock exam results are available from homeroom teachers. Well done to all students.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Les résultats des examens blancs sont disponibles auprès de vos professeurs principaux. Bravo à tous les élèves.",
+          "proposed": "Les résultats des examens blancs sont disponibles auprès de vos professeurs principaux. Bravo à tous les élèves.",
+          "effective": "Les résultats des examens blancs sont disponibles auprès de vos professeurs principaux. Bravo à tous les élèves."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Los resultados de los simulacros de examen están disponibles a través de sus tutores. Enhorabuena a todo el alumnado.",
+          "proposed": "Los resultados de los simulacros de examen están disponibles a través de sus tutores. Enhorabuena a todo el alumnado."
+        }
+      }
+    },
+    {
+      "key": "posts/ch6_cr1/x",
+      "source": "Seoul’s first heavy snow of the year arrived overnight, with up to 8 cm in northern districts. Expect delays on bus routes this morning. ❄️",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Les premières fortes chutes de neige de l'année à Séoul sont tombées dans la nuit, avec jusqu'à 8 cm dans les quartiers nord. Des retards sont à prévoir sur les lignes de bus ce matin. ❄️",
+          "proposed": "Les premières fortes chutes de neige de l'année à Séoul sont tombées dans la nuit, avec jusqu'à 8 cm dans les quartiers nord. Des retards sont à prévoir sur les lignes de bus ce matin. ❄️",
+          "effective": "Les premières fortes chutes de neige de l'année à Séoul sont tombées dans la nuit, avec jusqu'à 8 cm dans les quartiers nord. Des retards sont à prévoir sur les lignes de bus ce matin. ❄️"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Las primeras nevadas intensas del año en Seúl llegaron durante la noche, con hasta 8 cm en los distritos del norte. Se esperan retrasos en las líneas de autobús esta mañana. ❄️",
+          "proposed": "Las primeras nevadas intensas del año en Seúl llegaron durante la noche, con hasta 8 cm en los distritos del norte. Se esperan retrasos en las líneas de autobús esta mañana. ❄️"
+        }
+      }
+    },
+    {
+      "key": "posts/ch6_cr2/x",
+      "source": "Mayor Park Geunhee presented the City Youth Awards at City Hall tonight. Full list of winners on our site.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Le maire Park Geunhee a remis les prix municipaux de la jeunesse ce soir à l'hôtel de ville. Liste complète des lauréats sur notre site.",
+          "proposed": "Le maire Park Geunhee a remis les prix municipaux de la jeunesse ce soir à l'hôtel de ville. Liste complète des lauréats sur notre site.",
+          "effective": "Le maire Park Geunhee a remis les prix municipaux de la jeunesse ce soir à l'hôtel de ville. Liste complète des lauréats sur notre site."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "El alcalde Park Geunhee entregó esta noche los premios municipales de la juventud en el Ayuntamiento. Lista completa de premiados en nuestra web.",
+          "proposed": "El alcalde Park Geunhee entregó esta noche los premios municipales de la juventud en el Ayuntamiento. Lista completa de premiados en nuestra web."
+        }
+      }
+    },
+    {
+      "key": "posts/p_jm_duck/x",
+      "source": "my brother put his bus money in a claw machine and now i'm on the bus with him and two ducks",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "mon frère a mis l'argent de son bus dans une machine à pince et maintenant je suis dans le bus avec lui et deux canards",
+          "proposed": "mon frère a mis l'argent de son bus dans une machine à pince et maintenant je suis dans le bus avec lui et deux canards",
+          "effective": "mon frère a mis l'argent de son bus dans une machine à pince et maintenant je suis dans le bus avec lui et deux canards"
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Contextual register, regional phrasing or evidence terminology adjustment.",
+          "existing": "mi hermano se gastó lo del bus en una máquina de garra y ahora estoy en el bus con él y dos patos",
+          "proposed": "mi hermano se gastó lo del bus en una máquina de gancho y ahora estoy en el bus con él y dos patos"
+        }
+      }
+    },
+    {
+      "key": "posts/p_h_counts/x",
+      "source": "if the video of 12 kids doing my voice ends up under my audition reel i'm transferring",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "si la vidéo des 12 gosses qui imitent ma voix finit sous ma vidéo d'audition je change de lycée",
+          "proposed": "si la vidéo des 12 gosses qui imitent ma voix finit sous ma vidéo d'audition je change de lycée",
+          "effective": "si la vidéo des 12 gosses qui imitent ma voix finit sous ma vidéo d'audition je change de lycée"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "si el vídeo de 12 niños imitando mi voz acaba debajo de mi vídeo de audición me cambio de colegio",
+          "proposed": "si el vídeo de 12 niños imitando mi voz acaba debajo de mi vídeo de audición me cambio de colegio"
+        }
+      }
+    },
+    {
+      "key": "posts/p_h_counts_r/x",
+      "source": "EIGHT and a WHAT now",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "HUIT et QUOI là",
+          "proposed": "HUIT et QUOI là",
+          "effective": "HUIT et QUOI là"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "OCHO y QUÉ dices",
+          "proposed": "OCHO y QUÉ dices"
+        }
+      }
+    },
+    {
+      "key": "posts/p_t_grain/x",
+      "source": "whoever said just scan it yourself i hope u like dust",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "à la personne qui m'a dit de scanner moi-même j'espère que t'aimes la poussière",
+          "proposed": "à la personne qui m'a dit de scanner moi-même j'espère que t'aimes la poussière",
+          "effective": "à la personne qui m'a dit de scanner moi-même j'espère que t'aimes la poussière"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "a quien me dijo que lo escaneara yo espero que te guste el polvo",
+          "proposed": "a quien me dijo que lo escaneara yo espero que te guste el polvo"
+        }
+      }
+    },
+    {
+      "key": "posts/p_yo_cable/x",
+      "source": "anyone want a left earbud. choice of five",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "qqn veut un écouteur gauche. cinq au choix",
+          "proposed": "qqn veut un écouteur gauche. cinq au choix",
+          "effective": "qqn veut un écouteur gauche. cinq au choix"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "alguien quiere un auricular izquierdo. cinco para elegir",
+          "proposed": "alguien quiere un auricular izquierdo. cinco para elegir"
+        }
+      }
+    },
+    {
+      "key": "posts/p_mg_red/x",
+      "source": "the smallest kid at practice just told me i need to work on my free throws 😭",
+      "locales": {
+        "fr": {
+          "status": "AUTHOR_REVIEW",
+          "reason": "Preserve higher-priority French wording; bundled proposal differs.",
+          "existing": "le plus petit des gamins à l'entraînement vient de me dire que je devais bosser mes lancers francs 😭",
+          "proposed": "le plus petit des gamins à l'entraînement vient de me dire que je devais bosser mes lancers francs 😭",
+          "effective": "le plus petit à l'entraînement vient de me dire que je devrais bosser mes lancers francs 😭"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "el más pequeño del entrenamiento me acaba de decir que tengo que practicar mis tiros libres 😭",
+          "proposed": "el más pequeño del entrenamiento me acaba de decir que tengo que practicar mis tiros libres 😭"
+        }
+      }
+    },
+    {
+      "key": "posts/p_mg_red_r/x",
+      "source": "how much does he charge",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "il prend combien de l'heure",
+          "proposed": "il prend combien de l'heure",
+          "effective": "il prend combien de l'heure"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "cuánto cobra",
+          "proposed": "cuánto cobra"
+        }
+      }
+    },
+    {
+      "key": "posts/p_sol_crop/x",
+      "source": "whoever sent me a screenshot of a screenshot of a yearbook pic PLEASE send the original file",
+      "locales": {
+        "fr": {
+          "status": "AUTHOR_REVIEW",
+          "reason": "Preserve higher-priority French wording; bundled proposal differs.",
+          "existing": "à la personne qui m'a envoyé une capture d'une capture d'une photo de l'album SVP envoie le fichier original",
+          "proposed": "à la personne qui m'a envoyé une capture d'une capture d'une photo de l'album SVP envoie le fichier original",
+          "effective": "la personne qui m'a envoyé une capture d'une capture d'une photo du yearbook SVP envoyez le fichier original"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "a quien me mandó una captura de una captura de una foto del anuario POR FAVOR manda el archivo original",
+          "proposed": "a quien me mandó una captura de una captura de una foto del anuario POR FAVOR manda el archivo original"
+        }
+      }
+    },
+    {
+      "key": "posts/p_sh_demo/x",
+      "source": "HE DID A FULL LAP. taking the shoes off before he does another one",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "IL A FAIT UN TOUR COMPLET. je retire les chaussures avant qu'il en refasse un",
+          "proposed": "IL A FAIT UN TOUR COMPLET. je retire les chaussures avant qu'il en refasse un",
+          "effective": "IL A FAIT UN TOUR COMPLET. je retire les chaussures avant qu'il en refasse un"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "DIO UNA VUELTA ENTERA. me quito los zapatos antes de que dé otra",
+          "proposed": "DIO UNA VUELTA ENTERA. me quito los zapatos antes de que dé otra"
+        }
+      }
+    }
+  ]
+}

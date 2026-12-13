@@ -28,7 +28,7 @@
       },
       "steps/0/qs/0/q": {
         "source": "Who can account for you after basketball practice?",
-        "es": "¿Quién puede confirmar dónde estabas después del entrenamiento de básquet?",
+        "es": "¿Quién puede confirmar dónde estabas después del entrenamiento de baloncesto?",
         "fr": "Qui peut confirmer où tu étais après l’entraînement ?"
       },
       "steps/0/qs/0/a/0/x": {
@@ -43,7 +43,7 @@
       },
       "steps/0/qs/1/a/0/x": {
         "source": "I took it. He was sitting on his own. I sent it to the guys because I thought they'd find it funny. I didn't think Jae was gonna post it.",
-        "es": "La saqué yo. Estaba sentado solo. Se la mandé a los chicos porque pensé que les iba a dar risa. No pensé que Jae la fuera a subir.",
+        "es": "La hice yo. Estaba sentado solo. Se la mandé a los chicos porque pensé que les haría gracia. No pensé que Jae la fuera a subir.",
         "fr": "Je l'ai prise. Il était assis tout seul. Je l'ai envoyée aux gars parce que je pensais qu'ils trouveraient ça drôle. Je pensais pas que Jae allait la poster."
       },
       "steps/0/qs/2/q": {
@@ -53,7 +53,7 @@
       },
       "steps/0/qs/2/a/0/x": {
         "source": "I knew him from calc. He used to correct Mr Lee. I don't think I ever asked him anything that wasn't about school.",
-        "es": "Lo conocía de cálculo. Corregía al profesor Lee. Creo que nunca le pregunté nada que no fuera del colegio.",
+        "es": "Lo conocía de mates. Solía corregir al profesor Lee. Creo que nunca le pregunté nada que no fuera del colegio.",
         "fr": "Je le connaissais des maths. Il corrigeait souvent monsieur Lee. Je crois pas lui avoir déjà posé une question qui concernait pas les cours."
       },
       "steps/1/claim/0/x": {
@@ -63,7 +63,7 @@
       },
       "steps/1/claim/1/x": {
         "source": "At Jimin's. We watched a movie. Pizza. I left at twelve.",
-        "es": "Con Jimin, en su casa. Vimos una película. Comimos pizza. Me fui a las doce.",
+        "es": "En casa de Jimin. Vimos una peli. Pizza. Me fui a las doce.",
         "fr": "Chez Jimin. On a regardé un film. Pizza. Je suis parti à minuit."
       },
       "steps/1/ok/0/x": {
@@ -148,7 +148,7 @@
       },
       "steps/1/challenge/rounds/0/2/label": {
         "source": "You told me pizza and a movie. Now you're saying you went to the building?",
-        "es": "Me dijiste que comieron pizza y vieron una película. ¿Ahora dices que fueron al edificio?",
+        "es": "Me dijiste que comisteis pizza y visteis una película. ¿Ahora dices que fuisteis al edificio?",
         "fr": "Tu m’as parlé d’une pizza et d’un film. Et là, tu me dis que tu es allé dans le bâtiment ?"
       },
       "steps/1/challenge/rounds/0/2/lines/0/x": {
@@ -233,7 +233,7 @@
       },
       "addenda/0/q": {
         "source": "The kids you coach on Saturdays. Were any of them at the court that Tuesday?",
-        "es": "Los chicos que entrenas los sábados. ¿Alguno estaba en la cancha ese martes?",
+        "es": "Los niños que entrenas los sábados. ¿Alguno estaba en la pista ese martes?",
         "fr": "Les enfants que tu entraînes le samedi étaient au gymnase ce mardi-là ?"
       },
       "addenda/0/lines/0/x": {
@@ -259,7 +259,7 @@
       "addenda/1/lines/2/x": {
         "source": "Scouts are coming next month. Coach picks who starts. I'm meant to tell him what we did and ask him to put me in the starting five?",
         "es": "El mes que viene vienen a vernos los cazatalentos. El entrenador elige a los titulares. ¿Se supone que le cuento lo que hicimos y después le pido que me ponga en el quinteto inicial?",
-        "fr": "Les recruteurs viennent le mois prochain. C’est le coach qui choisit qui commence. Je suis censé lui raconter ce qu’on a fait et lui demander de me mettre dans le cinq de départ ?"
+        "fr": "Les recruteurs viennent le mois prochain. C'est le coach qui choisit les titulaires. Je suis censé lui raconter ce qu'on a fait et lui demander de me mettre dans le cinq majeur ?"
       },
       "addenda/1/lines/3/x": {
         "source": "Was your roommate with you all night?",
@@ -268,7 +268,7 @@
       },
       "addenda/1/lines/4/x": {
         "source": "He was there when I got back. He went out for food at some point. I was on my headset. I couldn't tell you when he left.",
-        "es": "Estaba cuando volví. En algún momento salió a comprar comida. Yo tenía los audífonos puestos. No sabría decirle cuándo salió.",
+        "es": "Estaba cuando volví. En algún momento salió a comprar comida. Yo tenía los cascos puestos. No sabría decirle cuándo salió.",
         "fr": "Il était là quand je suis rentré. À un moment il est sorti s’acheter à manger. J’avais mon casque. Je sais pas à quelle heure il est parti."
       }
     }

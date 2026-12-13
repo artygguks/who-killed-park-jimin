@@ -1,0 +1,2272 @@
+{
+  "baseline": "d043fccea48fa754e1bbb868d3e81143517c832c",
+  "scope": "All messages in localization/review/conversations-sehyun-05.json; AI textual review, not human native-speaker certification",
+  "conversations": 8,
+  "fields": 119,
+  "languageValues": 238,
+  "changed": 10,
+  "protected": 22,
+  "rows": [
+    {
+      "key": "convs/c_s_mom/msgs/@n1/x",
+      "source": "First day of school!! Eat before you leave. You worked so hard for this ❤️",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "Premier jour de lycée !! Mange avant de partir. Tu as tellement travaillé pour en arriver là ❤️",
+          "proposed": "Premier jour de lycée !! Mange avant de partir. Tu as tellement travaillé pour en arriver là ❤️",
+          "effective": "Premier jour de lycée !! Mange avant de partir. Tu as tellement travaillé pour en arriver là ❤️"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "¡¡Primer día de clase!! Come algo antes de salir. Te has esforzado muchísimo para llegar aquí ❤️",
+          "proposed": "¡¡Primer día de clase!! Come algo antes de salir. Te has esforzado muchísimo para llegar aquí ❤️"
+        }
+      }
+    },
+    {
+      "key": "convs/c_s_mom/msgs/@n2/x",
+      "source": "mom i got lost finding my classroom TWICE",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "maman je me suis perdu DEUX FOIS en cherchant ma salle",
+          "proposed": "maman je me suis perdu DEUX FOIS en cherchant ma salle",
+          "effective": "maman je me suis perdu DEUX FOIS en cherchant ma salle"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "mamá me perdí DOS VECES buscando mi aula",
+          "proposed": "mamá me perdí DOS VECES buscando mi aula"
+        }
+      }
+    },
+    {
+      "key": "convs/c_s_mom/msgs/@n3/x",
+      "source": "Ask a teacher if you're lost. Take a picture for Mom when you get there ❤️",
+      "locales": {
+        "fr": {
+          "status": "REWRITE",
+          "reason": "Natural time clause; do not invent a selfie.",
+          "existing": "Demande à un professeur si tu es perdu. Prends une photo pour maman quand tu y es ❤️",
+          "proposed": "Demande à un professeur si tu es perdu. Prends une photo pour maman quand tu arrives ❤️",
+          "effective": "Demande à un professeur si tu es perdu. Prends une photo pour maman quand tu arrives ❤️"
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Natural time clause; do not invent a selfie.",
+          "existing": "Pregúntale a un profesor si te pierdes. Hazte una foto para mamá cuando llegues ❤️",
+          "proposed": "Pregúntale a un profesor si te pierdes. Haz una foto para mamá cuando llegues ❤️"
+        }
+      }
+    },
+    {
+      "key": "convs/c_s_mom/msgs/@n4/x",
+      "source": "I'm taking Saturdays at the restaurant too. If you need me, text me and I'll ring you on my break.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "Je vais aussi travailler le samedi au restaurant. Si tu as besoin de moi, envoie-moi un message et je t'appellerai pendant ma pause.",
+          "proposed": "Je vais aussi travailler le samedi au restaurant. Si tu as besoin de moi, envoie-moi un message et je t'appellerai pendant ma pause.",
+          "effective": "Je vais aussi travailler le samedi au restaurant. Si tu as besoin de moi, envoie-moi un message et je t'appellerai pendant ma pause."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "También voy a trabajar los sábados en el restaurante. Si me necesitas, escríbeme y te llamo en mi descanso.",
+          "proposed": "También voy a trabajar los sábados en el restaurante. Si me necesitas, escríbeme y te llamo en mi descanso."
+        }
+      }
+    },
+    {
+      "key": "convs/c_s_mom/msgs/@n5/x",
+      "source": "mom you already work two jobs",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "maman t'as déjà deux boulots",
+          "proposed": "maman t'as déjà deux boulots",
+          "effective": "maman t'as déjà deux boulots"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "mamá ya tienes dos trabajos",
+          "proposed": "mamá ya tienes dos trabajos"
+        }
+      }
+    },
+    {
+      "key": "convs/c_s_mom/msgs/@n6/x",
+      "source": "They let me sit down between services. Did you eat?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "Ils me laissent m'asseoir entre les services. Tu as mangé ?",
+          "proposed": "Ils me laissent m'asseoir entre les services. Tu as mangé ?",
+          "effective": "Ils me laissent m'asseoir entre les services. Tu as mangé ?"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "Me dejan sentarme entre servicios. ¿Has comido?",
+          "proposed": "Me dejan sentarme entre servicios. ¿Has comido?"
+        }
+      }
+    },
+    {
+      "key": "convs/c_s_mom/msgs/@n7/x",
+      "source": "You didn't come home last weekend. Are you busy at school?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "Tu n'es pas rentré le week-end dernier. Tu as beaucoup de travail au lycée ?",
+          "proposed": "Tu n'es pas rentré le week-end dernier. Tu as beaucoup de travail au lycée ?",
+          "effective": "Tu n'es pas rentré le week-end dernier. Tu as beaucoup de travail au lycée ?"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "No viniste a casa el fin de semana pasado. ¿Tienes mucho lío en el colegio?",
+          "proposed": "No viniste a casa el fin de semana pasado. ¿Tienes mucho lío en el colegio?"
+        }
+      }
+    },
+    {
+      "key": "convs/c_s_mom/msgs/@n8/x",
+      "source": "exams. sorry",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "les exams. désolé",
+          "proposed": "les exams. désolé",
+          "effective": "les exams. désolé"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "exámenes. perdón",
+          "proposed": "exámenes. perdón"
+        }
+      }
+    },
+    {
+      "key": "convs/c_s_mom/msgs/@n9/x",
+      "source": "It's okay. Are they giving you hot meals there?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "Ce n'est pas grave. On vous donne des repas chauds là-bas ?",
+          "proposed": "Ce n'est pas grave. On vous donne des repas chauds là-bas ?",
+          "effective": "Ce n'est pas grave. On vous donne des repas chauds là-bas ?"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "No pasa nada. ¿Allí os dan comida caliente?",
+          "proposed": "No pasa nada. ¿Allí os dan comida caliente?"
+        }
+      }
+    },
+    {
+      "key": "convs/c_s_mom/msgs/@n10/x",
+      "source": "Sehyun-ah, is something wrong? You sounded upset earlier.",
+      "locales": {
+        "fr": {
+          "status": "AUTHOR_REVIEW",
+          "reason": "Preserve higher-priority French wording; bundled proposal differs.",
+          "existing": "Sehyun-ah, quelque chose ne va pas ? Tu avais l'air contrarié tout à l'heure.",
+          "proposed": "Sehyun-ah, quelque chose ne va pas ? Tu avais l'air contrarié tout à l'heure.",
+          "effective": "Sehyun-ah, il y a quelque chose qui ne va pas ? Tu avais l'air contrarié tout à l'heure."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "Sehyun-ah, ¿pasa algo? Antes parecías triste.",
+          "proposed": "Sehyun-ah, ¿pasa algo? Antes parecías triste."
+        }
+      }
+    },
+    {
+      "key": "convs/c_s_mom/msgs/@n11/x",
+      "source": "just tired mom",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "juste fatigué maman",
+          "proposed": "juste fatigué maman",
+          "effective": "juste fatigué maman"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "solo estoy cansado mamá",
+          "proposed": "solo estoy cansado mamá"
+        }
+      }
+    },
+    {
+      "key": "convs/c_s_mom/msgs/@n12/x",
+      "source": "I put some money on your card. For FOOD, okay? You have enough books.",
+      "locales": {
+        "fr": {
+          "status": "AUTHOR_REVIEW",
+          "reason": "Preserve higher-priority French wording; bundled proposal differs.",
+          "existing": "J'ai mis un peu d'argent sur ta carte. Pour MANGER, d'accord ? Tu as assez de livres.",
+          "proposed": "J'ai mis un peu d'argent sur ta carte. Pour MANGER, d'accord ? Tu as assez de livres.",
+          "effective": "J'ai mis de l'argent sur ta carte. Pour MANGER, d'accord ? Tu as assez de livres."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "Te he puesto dinero en la tarjeta. Para COMER, ¿vale? Libros ya tienes de sobra.",
+          "proposed": "Te he puesto dinero en la tarjeta. Para COMER, ¿vale? Libros ya tienes de sobra."
+        }
+      }
+    },
+    {
+      "key": "convs/c_s_mom/msgs/@n13/x",
+      "source": "thank you ❤️",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "merci ❤️",
+          "proposed": "merci ❤️",
+          "effective": "merci ❤️"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "gracias ❤️",
+          "proposed": "gracias ❤️"
+        }
+      }
+    },
+    {
+      "key": "convs/c_s_mom/msgs/@lastmom/x",
+      "source": "Sehyun-ah, did you eat dinner? Mom is on the late shift, call tomorrow ❤️",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "Sehyun-ah, tu as dîné ? Maman fait la fermeture, appelle demain ❤️",
+          "proposed": "Sehyun-ah, tu as dîné ? Maman fait la fermeture, appelle demain ❤️",
+          "effective": "Sehyun-ah, tu as dîné ? Maman fait la fermeture, appelle demain ❤️"
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Late shift without inventing overnight work.",
+          "existing": "Sehyun-ah, ¿has cenado? Mamá tiene turno de noche, llama mañana ❤️",
+          "proposed": "Sehyun-ah, ¿has cenado? Mamá tiene el turno de tarde, llama mañana ❤️"
+        }
+      }
+    },
+    {
+      "key": "convs/c_s_hyung/msgs/@got1/x",
+      "source": "hyung. HYUNG",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "hyung. HYUNG",
+          "proposed": "hyung. HYUNG",
+          "effective": "hyung. HYUNG"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "hyung. HYUNG",
+          "proposed": "hyung. HYUNG"
+        }
+      }
+    },
+    {
+      "key": "convs/c_s_hyung/msgs/@gotin/x",
+      "source": "I GOT IN. full scholarship",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "JE SUIS PRIS. bourse complète",
+          "proposed": "JE SUIS PRIS. bourse complète",
+          "effective": "JE SUIS PRIS. bourse complète"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "ME HAN COGIDO. beca completa",
+          "proposed": "ME HAN COGIDO. beca completa"
+        }
+      }
+    },
+    {
+      "key": "convs/c_s_hyung/msgs/@n3/x",
+      "source": "I knew it!! I'm proud of you, Sehyun-ah.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "Je le savais !! Je suis fier de toi, Sehyun-ah.",
+          "proposed": "Je le savais !! Je suis fier de toi, Sehyun-ah.",
+          "effective": "Je le savais !! Je suis fier de toi, Sehyun-ah."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "¡¡Lo sabía!! Estoy orgulloso de ti, Sehyun-ah.",
+          "proposed": "¡¡Lo sabía!! Estoy orgulloso de ti, Sehyun-ah."
+        }
+      }
+    },
+    {
+      "key": "convs/c_s_hyung/msgs/@n4/x",
+      "source": "mom cried on the bus lol",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "maman a pleuré dans le bus mdr",
+          "proposed": "maman a pleuré dans le bus mdr",
+          "effective": "maman a pleuré dans le bus mdr"
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Light affectionate laughter.",
+          "existing": "mamá ha llorado en el bus jajaja",
+          "proposed": "mamá se ha puesto a llorar en el bus jaja"
+        }
+      }
+    },
+    {
+      "key": "convs/c_s_hyung/msgs/@n5/x",
+      "source": "I'm taking you both out on Saturday. Pick wherever you want.",
+      "locales": {
+        "fr": {
+          "status": "AUTHOR_REVIEW",
+          "reason": "Preserve higher-priority French wording; bundled proposal differs.",
+          "existing": "Je vous invite tous les deux samedi. Choisis où tu veux aller.",
+          "proposed": "Je vous invite tous les deux samedi. Choisis où tu veux aller.",
+          "effective": "Je vous invite tous les deux samedi. Choisis où tu veux."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "El sábado os invito a los dos. Elige tú el sitio.",
+          "proposed": "El sábado os invito a los dos. Elige tú el sitio."
+        }
+      }
+    },
+    {
+      "key": "convs/c_s_hyung/msgs/@n6/x",
+      "source": "sushi",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "sushis",
+          "proposed": "sushis",
+          "effective": "sushis"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "sushi",
+          "proposed": "sushi"
+        }
+      }
+    },
+    {
+      "key": "convs/c_s_hyung/msgs/@n7/x",
+      "source": "the expensive kind",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "les chers",
+          "proposed": "les chers",
+          "effective": "les chers"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "del caro",
+          "proposed": "del caro"
+        }
+      }
+    },
+    {
+      "key": "convs/c_s_hyung/msgs/@n8/x",
+      "source": "The expensive kind.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "Les chers.",
+          "proposed": "Les chers.",
+          "effective": "Les chers."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "Del caro.",
+          "proposed": "Del caro."
+        }
+      }
+    },
+    {
+      "key": "convs/c_s_hyung/msgs/@n9/x",
+      "source": "first day done. why does everyone here look like they're in a drama",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "premier jour terminé. pourquoi tout le monde ici a l'air de sortir d'un drama",
+          "proposed": "premier jour terminé. pourquoi tout le monde ici a l'air de sortir d'un drama",
+          "effective": "premier jour terminé. pourquoi tout le monde ici a l'air de sortir d'un drama"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "primer día superado. por qué aquí todos parecen sacados de un drama",
+          "proposed": "primer día superado. por qué aquí todos parecen sacados de un drama"
+        }
+      }
+    },
+    {
+      "key": "convs/c_s_hyung/msgs/@n10/x",
+      "source": "Send me the photo Mom made you take. She's trying to set it as her wallpaper.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "Envoie-moi la photo que maman t'a fait prendre. Elle essaie de la mettre en fond d'écran.",
+          "proposed": "Envoie-moi la photo que maman t'a fait prendre. Elle essaie de la mettre en fond d'écran.",
+          "effective": "Envoie-moi la photo que maman t'a fait prendre. Elle essaie de la mettre en fond d'écran."
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Avoid implying coercion or a selfie.",
+          "existing": "Mándame la foto que mamá te obligó a hacerte. Quiere ponérsela de fondo de pantalla.",
+          "proposed": "Mándame la foto que mamá te hizo sacar. Está intentando ponérsela de fondo de pantalla."
+        }
+      }
+    },
+    {
+      "key": "convs/c_s_hyung/msgs/@n12/x",
+      "source": "olympiad regional 1st!!!",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "1er aux olympiades régionales !!!",
+          "proposed": "1er aux olympiades régionales !!!",
+          "effective": "1er aux olympiades régionales !!!"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "primer puesto en la olimpiada regional!!!",
+          "proposed": "primer puesto en la olimpiada regional!!!"
+        }
+      }
+    },
+    {
+      "key": "convs/c_s_hyung/msgs/@mybrother/x",
+      "source": "That's my brother. 🏆",
+      "locales": {
+        "fr": {
+          "status": "REWRITE",
+          "reason": "Natural pride.",
+          "existing": "C'est bien mon frère. 🏆",
+          "proposed": "Ça, c'est mon frère. 🏆",
+          "effective": "Ça, c'est mon frère. 🏆"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "Ese es mi hermano. 🏆",
+          "proposed": "Ese es mi hermano. 🏆"
+        }
+      }
+    },
+    {
+      "key": "convs/c_s_hyung/msgs/@n14/x",
+      "source": "hyung random question do people at work know you're my brother",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "hyung question random est-ce qu'au boulot les gens savent que t'es mon frère",
+          "proposed": "hyung question random est-ce qu'au boulot les gens savent que t'es mon frère",
+          "effective": "hyung question random est-ce qu'au boulot les gens savent que t'es mon frère"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "hyung pregunta random en el trabajo saben que eres mi hermano",
+          "proposed": "hyung pregunta random en el trabajo saben que eres mi hermano"
+        }
+      }
+    },
+    {
+      "key": "convs/c_s_hyung/msgs/@n15/x",
+      "source": "Not really. I don't talk about family at work. Why?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "Pas vraiment. Je ne parle pas de ma famille au travail. Pourquoi ?",
+          "proposed": "Pas vraiment. Je ne parle pas de ma famille au travail. Pourquoi ?",
+          "effective": "Pas vraiment. Je ne parle pas de ma famille au travail. Pourquoi ?"
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Restrained older brother.",
+          "existing": "No mucho. No hablo de la familia en el trabajo. ¿Por qué?",
+          "proposed": "La verdad es que no. No hablo de mi familia en el trabajo. ¿Por qué?"
+        }
+      }
+    },
+    {
+      "key": "convs/c_s_hyung/msgs/@n16/x",
+      "source": "oh okay just wondering",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "ah ok pour savoir",
+          "proposed": "ah ok pour savoir",
+          "effective": "ah ok pour savoir"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "ah ok por curiosidad",
+          "proposed": "ah ok por curiosidad"
+        }
+      }
+    },
+    {
+      "key": "convs/c_s_hyung/msgs/@n17/x",
+      "source": "if someone posts a photo of you without asking is that illegal",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "si quelqu'un poste une photo de toi sans demander c'est illégal ?",
+          "proposed": "si quelqu'un poste une photo de toi sans demander c'est illégal ?",
+          "effective": "si quelqu'un poste une photo de toi sans demander c'est illégal ?"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "si alguien sube una foto tuya sin permiso es ilegal?",
+          "proposed": "si alguien sube una foto tuya sin permiso es ilegal?"
+        }
+      }
+    },
+    {
+      "key": "convs/c_s_hyung/msgs/@n18/x",
+      "source": "Depends. Who posted what?",
+      "locales": {
+        "fr": {
+          "status": "AUTHOR_REVIEW",
+          "reason": "Preserve higher-priority French wording; bundled proposal differs.",
+          "existing": "Ça dépend. Qui a publié quoi ?",
+          "proposed": "Ça dépend. Qui a publié quoi ?",
+          "effective": "Ça dépend. Qui a posté quoi ?"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "Depende. ¿Quién ha subido qué?",
+          "proposed": "Depende. ¿Quién ha subido qué?"
+        }
+      }
+    },
+    {
+      "key": "convs/c_s_hyung/msgs/@n19/x",
+      "source": "no one. just something we were arguing about in class",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "personne. un truc dont on débattait en cours",
+          "proposed": "personne. un truc dont on débattait en cours",
+          "effective": "personne. un truc dont on débattait en cours"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "nadie. una cosa que estábamos debatiendo en clase",
+          "proposed": "nadie. una cosa que estábamos debatiendo en clase"
+        }
+      }
+    },
+    {
+      "key": "convs/c_s_hyung/msgs/@n20/x",
+      "source": "Sehyun.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "Sehyun.",
+          "proposed": "Sehyun.",
+          "effective": "Sehyun."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "Sehyun.",
+          "proposed": "Sehyun."
+        }
+      }
+    },
+    {
+      "key": "convs/c_s_hyung/msgs/@n21/x",
+      "source": "hyung it's fine i swear",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "hyung ça va je te jure",
+          "proposed": "hyung ça va je te jure",
+          "effective": "hyung ça va je te jure"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "hyung no pasa nada te lo juro",
+          "proposed": "hyung no pasa nada te lo juro"
+        }
+      }
+    },
+    {
+      "key": "convs/c_s_hyung/msgs/@n22/x",
+      "source": "Mom says you haven't been home. Everything alright?",
+      "locales": {
+        "fr": {
+          "status": "AUTHOR_REVIEW",
+          "reason": "Preserve higher-priority French wording; bundled proposal differs.",
+          "existing": "Maman dit que tu n'es pas rentré à la maison. Tout va bien ?",
+          "proposed": "Maman dit que tu n'es pas rentré à la maison. Tout va bien ?",
+          "effective": "Maman dit que tu n'es pas rentré. Tout va bien ?"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "Mamá dice que no has ido a casa. ¿Todo bien?",
+          "proposed": "Mamá dice que no has ido a casa. ¿Todo bien?"
+        }
+      }
+    },
+    {
+      "key": "convs/c_s_hyung/msgs/@n23/x",
+      "source": "exams",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "les exams",
+          "proposed": "les exams",
+          "effective": "les exams"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "exámenes",
+          "proposed": "exámenes"
+        }
+      }
+    },
+    {
+      "key": "convs/c_s_hyung/msgs/@transfer/x",
+      "source": "i asked to transfer",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "j'ai demandé à changer d'établissement",
+          "proposed": "j'ai demandé à changer d'établissement",
+          "effective": "j'ai demandé à changer d'établissement"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "he pedido el traslado",
+          "proposed": "he pedido el traslado"
+        }
+      }
+    },
+    {
+      "key": "convs/c_s_hyung/msgs/@n25/x",
+      "source": "What happened?",
+      "locales": {
+        "fr": {
+          "status": "AUTHOR_REVIEW",
+          "reason": "Preserve higher-priority French wording; bundled proposal differs.",
+          "existing": "Qu'est-ce qui s'est passé ?",
+          "proposed": "Qu'est-ce qui s'est passé ?",
+          "effective": "Il s'est passé quoi ?"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "¿Qué pasó?",
+          "proposed": "¿Qué pasó?"
+        }
+      }
+    },
+    {
+      "key": "convs/c_s_hyung/msgs/@n26/x",
+      "source": "can we talk on the phone",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "on peut s'appeler ?",
+          "proposed": "on peut s'appeler ?",
+          "effective": "on peut s'appeler ?"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "podemos hablar por teléfono?",
+          "proposed": "podemos hablar por teléfono?"
+        }
+      }
+    },
+    {
+      "key": "convs/c_s_hyung/msgs/@denied/x",
+      "source": "they said no. mid-semester. i have to wait until the end of the year",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "ils ont dit non. en milieu de semestre. faut que j'attende la fin de l'année",
+          "proposed": "ils ont dit non. en milieu de semestre. faut que j'attende la fin de l'année",
+          "effective": "ils ont dit non. en milieu de semestre. faut que j'attende la fin de l'année"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "me han dicho que no. a mitad de semestre no. tengo que esperar a final de curso",
+          "proposed": "me han dicho que no. a mitad de semestre no. tengo que esperar a final de curso"
+        }
+      }
+    },
+    {
+      "key": "convs/c_s_hyung/msgs/@n28/x",
+      "source": "I'm going to ring the school.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "Je vais appeler le lycée.",
+          "proposed": "Je vais appeler le lycée.",
+          "effective": "Je vais appeler le lycée."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "Voy a llamar al colegio.",
+          "proposed": "Voy a llamar al colegio."
+        }
+      }
+    },
+    {
+      "key": "convs/c_s_hyung/msgs/@dont/x",
+      "source": "please don't. it'll make it worse",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "stp fais pas ça. ça va empirer",
+          "proposed": "stp fais pas ça. ça va empirer",
+          "effective": "stp fais pas ça. ça va empirer"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "por favor no lo hagas. va a ser peor",
+          "proposed": "por favor no lo hagas. va a ser peor"
+        }
+      }
+    },
+    {
+      "key": "convs/c_s_hyung/msgs/@n30/x",
+      "source": "hyung are u still up",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "hyung t'es encore debout ?",
+          "proposed": "hyung t'es encore debout ?",
+          "effective": "hyung t'es encore debout ?"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "hyung sigues despierto",
+          "proposed": "hyung sigues despierto"
+        }
+      }
+    },
+    {
+      "key": "convs/c_s_hyung/msgs/@n31/x",
+      "source": "Calling.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "Je t'appelle.",
+          "proposed": "Je t'appelle.",
+          "effective": "Je t'appelle."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "Te llamo.",
+          "proposed": "Te llamo."
+        }
+      }
+    },
+    {
+      "key": "convs/c_s_hyung/msgs/@3days/x",
+      "source": "sorry about tonight. i'm ok. 3 days right?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "désolé pour ce soir. ça va. 3 jours hein ?",
+          "proposed": "désolé pour ce soir. ça va. 3 jours hein ?",
+          "effective": "désolé pour ce soir. ça va. 3 jours hein ?"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "perdón por lo de esta noche. estoy bien. 3 días verdad?",
+          "proposed": "perdón por lo de esta noche. estoy bien. 3 días verdad?"
+        }
+      }
+    },
+    {
+      "key": "convs/c_s_hyung/msgs/@promise/x",
+      "source": "3 days. This case wraps Friday and I'm coming Saturday. We'll go to the principal together. I promise.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "3 jours. Je boucle cette affaire vendredi et je viens samedi. On ira voir le proviseur ensemble. Je te le promets.",
+          "proposed": "3 jours. Je boucle cette affaire vendredi et je viens samedi. On ira voir le proviseur ensemble. Je te le promets.",
+          "effective": "3 jours. Je boucle cette affaire vendredi et je viens samedi. On ira voir le proviseur ensemble. Je te le promets."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "3 días. Este caso se cierra el viernes y el sábado voy. Iremos juntos a ver al director. Te lo prometo.",
+          "proposed": "3 días. Este caso se cierra el viernes y el sábado voy. Iremos juntos a ver al director. Te lo prometo."
+        }
+      }
+    },
+    {
+      "key": "convs/c_s_hyung/msgs/@n34/x",
+      "source": "ok 🙂",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "ok 🙂",
+          "proposed": "ok 🙂",
+          "effective": "ok 🙂"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "ok 🙂",
+          "proposed": "ok 🙂"
+        }
+      }
+    },
+    {
+      "key": "convs/c_s_hyung/msgs/@n35/x",
+      "source": "good luck with the case ❤️",
+      "locales": {
+        "fr": {
+          "status": "AUTHOR_REVIEW",
+          "reason": "Preserve higher-priority French wording; bundled proposal differs.",
+          "existing": "bon courage pour ton affaire ❤️",
+          "proposed": "bon courage pour ton affaire ❤️",
+          "effective": "bon courage pour l'enquête ❤️"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "suerte con el caso ❤️",
+          "proposed": "suerte con el caso ❤️"
+        }
+      }
+    },
+    {
+      "key": "convs/c_s_hyung/msgs/@sunday/x",
+      "source": "The case ran over. Sunday instead? I'm sorry.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "L'affaire prend plus de temps que prévu. Dimanche plutôt ? Je suis désolé.",
+          "proposed": "L'affaire prend plus de temps que prévu. Dimanche plutôt ? Je suis désolé.",
+          "effective": "L'affaire prend plus de temps que prévu. Dimanche plutôt ? Je suis désolé."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "El caso se ha alargado. ¿Mejor el domingo? Lo siento.",
+          "proposed": "El caso se ha alargado. ¿Mejor el domingo? Lo siento."
+        }
+      }
+    },
+    {
+      "key": "convs/c_s_hyung/msgs/@lasthyung/x",
+      "source": "hyung",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "hyung",
+          "proposed": "hyung",
+          "effective": "hyung"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "hyung",
+          "proposed": "hyung"
+        }
+      }
+    },
+    {
+      "key": "convs/c_s_hyung/msgs/@n38/x",
+      "source": "Sehyun-ah call me",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "Sehyun-ah appelle-moi",
+          "proposed": "Sehyun-ah appelle-moi",
+          "effective": "Sehyun-ah appelle-moi"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "Sehyun-ah llámame",
+          "proposed": "Sehyun-ah llámame"
+        }
+      }
+    },
+    {
+      "key": "convs/c_s_hyung/msgs/@n39/x",
+      "source": "Please",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "S'il te plaît",
+          "proposed": "S'il te plaît",
+          "effective": "S'il te plaît"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "Por favor",
+          "proposed": "Por favor"
+        }
+      }
+    },
+    {
+      "key": "convs/c_s_hyung/msgs/@n40/x",
+      "source": "Answer the phone",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "Réponds",
+          "proposed": "Réponds",
+          "effective": "Réponds"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "Coge el teléfono",
+          "proposed": "Coge el teléfono"
+        }
+      }
+    },
+    {
+      "key": "convs/c_s_hyung/msgs/@n41/x",
+      "source": "Happy birthday.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "Joyeux anniversaire.",
+          "proposed": "Joyeux anniversaire.",
+          "effective": "Joyeux anniversaire."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "Feliz cumpleaños.",
+          "proposed": "Feliz cumpleaños."
+        }
+      }
+    },
+    {
+      "key": "convs/c_s_hyung/msgs/@done/x",
+      "source": "It's done.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "C'est fait.",
+          "proposed": "C'est fait.",
+          "effective": "C'est fait."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "Ya está.",
+          "proposed": "Ya está."
+        }
+      }
+    },
+    {
+      "key": "convs/c_s_hyung/msgs/@n43/x",
+      "source": "A year.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "Un an.",
+          "proposed": "Un an.",
+          "effective": "Un an."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "Un año.",
+          "proposed": "Un año."
+        }
+      }
+    },
+    {
+      "key": "convs/c_s_minho/msgs/@n1/x",
+      "source": "sehyun. 1am. turn the lamp off please",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "sehyun. 1h du mat. éteins la lampe stp",
+          "proposed": "sehyun. 1h du mat. éteins la lampe stp",
+          "effective": "sehyun. 1h du mat. éteins la lampe stp"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "sehyun. la 1 de la mañana. apaga la lámpara porfa",
+          "proposed": "sehyun. la 1 de la mañana. apaga la lámpara porfa"
+        }
+      }
+    },
+    {
+      "key": "convs/c_s_minho/msgs/@n2/x",
+      "source": "SORRY SORRY nearly done",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "DÉSOLÉ DÉSOLÉ j'ai presque fini",
+          "proposed": "DÉSOLÉ DÉSOLÉ j'ai presque fini",
+          "effective": "DÉSOLÉ DÉSOLÉ j'ai presque fini"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "PERDÓN PERDÓN ya casi está",
+          "proposed": "PERDÓN PERDÓN ya casi está"
+        }
+      }
+    },
+    {
+      "key": "convs/c_s_minho/msgs/@toast1/x",
+      "source": "which setting did you use on the toaster",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "t'as mis le grille-pain sur combien",
+          "proposed": "t'as mis le grille-pain sur combien",
+          "effective": "t'as mis le grille-pain sur combien"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "en qué número has puesto la tostadora",
+          "proposed": "en qué número has puesto la tostadora"
+        }
+      }
+    },
+    {
+      "key": "convs/c_s_minho/msgs/@toast2/x",
+      "source": "why",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "pq",
+          "proposed": "pq",
+          "effective": "pq"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "por",
+          "proposed": "por"
+        }
+      }
+    },
+    {
+      "key": "convs/c_s_minho/msgs/@toast3/x",
+      "source": "ITS BLACK. like completely black",
+      "locales": {
+        "fr": {
+          "status": "AUTHOR_REVIEW",
+          "reason": "Preserve higher-priority French wording; bundled proposal differs.",
+          "existing": "C'EST NOIR. genre complètement noir",
+          "proposed": "C'EST NOIR. genre complètement noir",
+          "effective": "IL EST NOIR. genre complètement noir"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "ESTÁ NEGRA. o sea negra del todo",
+          "proposed": "ESTÁ NEGRA. o sea negra del todo"
+        }
+      }
+    },
+    {
+      "key": "convs/c_s_minho/msgs/@toast4/x",
+      "source": "seven. the numbers are minutes apparently",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "sept. apparemment les chiffres c'est les minutes",
+          "proposed": "sept. apparemment les chiffres c'est les minutes",
+          "effective": "sept. apparemment les chiffres c'est les minutes"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "siete. por lo visto los números son minutos",
+          "proposed": "siete. por lo visto los números son minutos"
+        }
+      }
+    },
+    {
+      "key": "convs/c_s_minho/msgs/@toast5/x",
+      "source": "and they gave YOU the maths prize",
+      "locales": {
+        "fr": {
+          "status": "AUTHOR_REVIEW",
+          "reason": "Preserve higher-priority French wording; bundled proposal differs.",
+          "existing": "et dire que c'est TOI qui as eu le prix de maths",
+          "proposed": "et dire que c'est TOI qui as eu le prix de maths",
+          "effective": "et ils ont donné le prix de maths à TOI"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "y el premio de mates te lo dieron A TI",
+          "proposed": "y el premio de mates te lo dieron A TI"
+        }
+      }
+    },
+    {
+      "key": "convs/c_s_minho/msgs/@n3/x",
+      "source": "hey your bed was empty when i got up. where were u",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "hey ton lit était vide quand je me suis levé. t'étais où",
+          "proposed": "hey ton lit était vide quand je me suis levé. t'étais où",
+          "effective": "hey ton lit était vide quand je me suis levé. t'étais où"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "oye tu cama estaba vacía cuando me levanté. dónde estabas",
+          "proposed": "oye tu cama estaba vacía cuando me levanté. dónde estabas"
+        }
+      }
+    },
+    {
+      "key": "convs/c_s_minho/msgs/@n4/x",
+      "source": "library. fell asleep there",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "à la biblio. je me suis endormi là-bas",
+          "proposed": "à la biblio. je me suis endormi là-bas",
+          "effective": "à la biblio. je me suis endormi là-bas"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "en la biblioteca. me quedé dormido allí",
+          "proposed": "en la biblioteca. me quedé dormido allí"
+        }
+      }
+    },
+    {
+      "key": "convs/c_s_minho/msgs/@n5/x",
+      "source": "your charger is here btw",
+      "locales": {
+        "fr": {
+          "status": "AUTHOR_REVIEW",
+          "reason": "Preserve higher-priority French wording; bundled proposal differs.",
+          "existing": "au fait ton chargeur est ici",
+          "proposed": "au fait ton chargeur est ici",
+          "effective": "ton chargeur est là au fait"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "por cierto tu cargador está aquí",
+          "proposed": "por cierto tu cargador está aquí"
+        }
+      }
+    },
+    {
+      "key": "convs/c_s_minho/msgs/@n6/x",
+      "source": "hey you're still awake? want me to put the lamp on",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "hey t'es encore réveillé ? tu veux que j'allume la lampe",
+          "proposed": "hey t'es encore réveillé ? tu veux que j'allume la lampe",
+          "effective": "hey t'es encore réveillé ? tu veux que j'allume la lampe"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "oye sigues despierto? quieres que encienda la lámpara",
+          "proposed": "oye sigues despierto? quieres que encienda la lámpara"
+        }
+      }
+    },
+    {
+      "key": "convs/c_s_minho/msgs/@n7/x",
+      "source": "sorry i'll go downstairs",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "désolé je descends",
+          "proposed": "désolé je descends",
+          "effective": "désolé je descends"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "perdón me bajo",
+          "proposed": "perdón me bajo"
+        }
+      }
+    },
+    {
+      "key": "convs/c_s_minho/msgs/@n8/x",
+      "source": "no dude stay here. i can keep you company",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "non mec reste là. je peux te tenir compagnie",
+          "proposed": "non mec reste là. je peux te tenir compagnie",
+          "effective": "non mec reste là. je peux te tenir compagnie"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "que no tío quédate aquí. te hago compañía",
+          "proposed": "que no tío quédate aquí. te hago compañía"
+        }
+      }
+    },
+    {
+      "key": "convs/c_s_dahye/msgs/@n1/x",
+      "source": "sehyun can u come to robotics like now",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "sehyun tu peux venir en robotique genre maintenant",
+          "proposed": "sehyun tu peux venir en robotique genre maintenant",
+          "effective": "sehyun tu peux venir en robotique genre maintenant"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "sehyun puedes venir al club de robótica tipo ya",
+          "proposed": "sehyun puedes venir al club de robótica tipo ya"
+        }
+      }
+    },
+    {
+      "key": "convs/c_s_dahye/msgs/@n2/x",
+      "source": "what happened",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "il s'est passé quoi",
+          "proposed": "il s'est passé quoi",
+          "effective": "il s'est passé quoi"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "qué pasó",
+          "proposed": "qué pasó"
+        }
+      }
+    },
+    {
+      "key": "convs/c_s_dahye/msgs/@n3/x",
+      "source": "the arm fell off the robot and i cant get it back on",
+      "locales": {
+        "fr": {
+          "status": "AUTHOR_REVIEW",
+          "reason": "Preserve higher-priority French wording; bundled proposal differs.",
+          "existing": "le bras du robot s'est détaché et j'arrive pas à le remettre",
+          "proposed": "le bras du robot s'est détaché et j'arrive pas à le remettre",
+          "effective": "le bras du robot est tombé et j'arrive pas à le remettre"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "al robot se le ha caído el brazo y no consigo volver a ponérselo",
+          "proposed": "al robot se le ha caído el brazo y no consigo volver a ponérselo"
+        }
+      }
+    },
+    {
+      "key": "convs/c_s_dahye/msgs/@n4/x",
+      "source": "on my way 😭",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "j'arrive 😭",
+          "proposed": "j'arrive 😭",
+          "effective": "j'arrive 😭"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "ya voy 😭",
+          "proposed": "ya voy 😭"
+        }
+      }
+    },
+    {
+      "key": "convs/c_s_dahye/msgs/@n5/x",
+      "source": "KAIST summer camp accepted me 😭😭",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "le stage d'été de KAIST m'a pris 😭😭",
+          "proposed": "le stage d'été de KAIST m'a pris 😭😭",
+          "effective": "le stage d'été de KAIST m'a pris 😭😭"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "me han cogido en el campamento de verano de KAIST 😭😭",
+          "proposed": "me han cogido en el campamento de verano de KAIST 😭😭"
+        }
+      }
+    },
+    {
+      "key": "convs/c_s_dahye/msgs/@n6/x",
+      "source": "SEHYUNNNNN CONGRATS OMG",
+      "locales": {
+        "fr": {
+          "status": "AUTHOR_REVIEW",
+          "reason": "Preserve higher-priority French wording; bundled proposal differs.",
+          "existing": "SEHYUNNNNN BRAVO OMG",
+          "proposed": "SEHYUNNNNN BRAVO OMG",
+          "effective": "SEHYUNNNNN FÉLICITATIONS OMG"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "SEHYUNNNNN ENHORABUENA DIOS",
+          "proposed": "SEHYUNNNNN ENHORABUENA DIOS"
+        }
+      }
+    },
+    {
+      "key": "convs/c_s_dahye/msgs/@n7/x",
+      "source": "im actually going 😭",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "je vais vraiment y aller 😭",
+          "proposed": "je vais vraiment y aller 😭",
+          "effective": "je vais vraiment y aller 😭"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "de verdad voy a ir 😭",
+          "proposed": "de verdad voy a ir 😭"
+        }
+      }
+    },
+    {
+      "key": "convs/c_s_dahye/msgs/@n8/x",
+      "source": "SEND ME PICS WHEN YOU GET THERE",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "ENVOIE-MOI DES PHOTOS QUAND T'Y ES",
+          "proposed": "ENVOIE-MOI DES PHOTOS QUAND T'Y ES",
+          "effective": "ENVOIE-MOI DES PHOTOS QUAND T'Y ES"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "MÁNDAME FOTOS CUANDO LLEGUES",
+          "proposed": "MÁNDAME FOTOS CUANDO LLEGUES"
+        }
+      }
+    },
+    {
+      "key": "convs/c_s_dahye/msgs/@ed_room/x",
+      "source": "i meant pics of YOU at camp",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "je voulais des photos de TOI au stage",
+          "proposed": "je voulais des photos de TOI au stage",
+          "effective": "je voulais des photos de TOI au stage"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "me refería a fotos TUYAS en el campamento",
+          "proposed": "me refería a fotos TUYAS en el campamento"
+        }
+      }
+    },
+    {
+      "key": "convs/c_s_dahye/msgs/@ed_room2/x",
+      "source": "my hand counts right",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "ma main ça compte non",
+          "proposed": "ma main ça compte non",
+          "effective": "ma main ça compte non"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "mi mano cuenta no",
+          "proposed": "mi mano cuenta no"
+        }
+      }
+    },
+    {
+      "key": "convs/c_s_dahye/msgs/@ed_room3/x",
+      "source": "ur mother asked me to send her one to put up at work. am i supposed to print your hand",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "ta mère m'a demandé de lui en envoyer une pour l'afficher au boulot. je suis censée imprimer ta main ?",
+          "proposed": "ta mère m'a demandé de lui en envoyer une pour l'afficher au boulot. je suis censée imprimer ta main ?",
+          "effective": "ta mère m'a demandé de lui en envoyer une pour l'afficher au boulot. je suis censée imprimer ta main ?"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "tu madre me ha pedido una para ponerla en el trabajo. qué hago imprimo tu mano?",
+          "proposed": "tu madre me ha pedido una para ponerla en el trabajo. qué hago imprimo tu mano?"
+        }
+      }
+    },
+    {
+      "key": "convs/c_s_dahye/msgs/@ed_room4/x",
+      "source": "wait i'll ask someone",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "att je vais demander à quelqu'un",
+          "proposed": "att je vais demander à quelqu'un",
+          "effective": "att je vais demander à quelqu'un"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "espera le pregunto a alguien",
+          "proposed": "espera le pregunto a alguien"
+        }
+      }
+    },
+    {
+      "key": "convs/c_s_dahye/msgs/@n9/x",
+      "source": "hey don't go on unfiltered rn",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "hey va pas sur unfiltered là",
+          "proposed": "hey va pas sur unfiltered là",
+          "effective": "hey va pas sur unfiltered là"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "oye no entres en unfiltered ahora",
+          "proposed": "oye no entres en unfiltered ahora"
+        }
+      }
+    },
+    {
+      "key": "convs/c_s_dahye/msgs/@n10/x",
+      "source": "too late",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "trop tard",
+          "proposed": "trop tard",
+          "effective": "trop tard"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "demasiado tarde",
+          "proposed": "demasiado tarde"
+        }
+      }
+    },
+    {
+      "key": "convs/c_s_dahye/msgs/@n11/x",
+      "source": "i'm reporting it",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "je signale",
+          "proposed": "je signale",
+          "effective": "je signale"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "lo voy a denunciar",
+          "proposed": "lo voy a denunciar"
+        }
+      }
+    },
+    {
+      "key": "convs/c_s_dahye/msgs/@n12/x",
+      "source": "don't. please. it'll get worse",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "non stp. ça va empirer",
+          "proposed": "non stp. ça va empirer",
+          "effective": "non stp. ça va empirer"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "no. por favor. va a ser peor",
+          "proposed": "no. por favor. va a ser peor"
+        }
+      }
+    },
+    {
+      "key": "convs/c_s_dahye/msgs/@robot1/x",
+      "source": "your robot is following my shoe",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "ton robot suit ma chaussure",
+          "proposed": "ton robot suit ma chaussure",
+          "effective": "ton robot suit ma chaussure"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "tu robot está siguiendo mi zapato",
+          "proposed": "tu robot está siguiendo mi zapato"
+        }
+      }
+    },
+    {
+      "key": "convs/c_s_dahye/msgs/@robot2/x",
+      "source": "it's the black stripe on your shoe 😭 it thinks it's the track",
+      "locales": {
+        "fr": {
+          "status": "AUTHOR_REVIEW",
+          "reason": "Preserve higher-priority French wording; bundled proposal differs.",
+          "existing": "c'est la bande noire sur ta chaussure 😭 il croit que c'est le parcours",
+          "proposed": "c'est la bande noire sur ta chaussure 😭 il croit que c'est le parcours",
+          "effective": "c'est la bande noire sur ta chaussure 😭 il croit que c'est la piste"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "es la raya negra de tu zapato 😭 cree que es la pista",
+          "proposed": "es la raya negra de tu zapato 😭 cree que es la pista"
+        }
+      }
+    },
+    {
+      "key": "convs/c_s_dahye/msgs/@robot3/x",
+      "source": "he followed me into the girls bathroom",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "il m'a suivie jusque dans les toilettes des filles",
+          "proposed": "il m'a suivie jusque dans les toilettes des filles",
+          "effective": "il m'a suivie jusque dans les toilettes des filles"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "me siguió hasta el baño de chicas",
+          "proposed": "me siguió hasta el baño de chicas"
+        }
+      }
+    },
+    {
+      "key": "convs/c_s_dahye/msgs/@robot4/x",
+      "source": "PLEASE BRING IT BACK",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "RAMÈNE-LE STP",
+          "proposed": "RAMÈNE-LE STP",
+          "effective": "RAMÈNE-LE STP"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "TRÁEMELO PORFA",
+          "proposed": "TRÁEMELO PORFA"
+        }
+      }
+    },
+    {
+      "key": "convs/c_s_dahye/msgs/@robot5/x",
+      "source": "i need it for the funding demo",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "j'en ai besoin pour la démo du financement",
+          "proposed": "j'en ai besoin pour la démo du financement",
+          "effective": "j'en ai besoin pour la démo du financement"
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Clarify funding demo purpose.",
+          "existing": "lo necesito para la demo de la financiación",
+          "proposed": "lo necesito para la demo para conseguir financiación"
+        }
+      }
+    },
+    {
+      "key": "convs/c_s_dahye/msgs/@robot6/x",
+      "source": "come get him yourself",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "viens le chercher toi-même",
+          "proposed": "viens le chercher toi-même",
+          "effective": "viens le chercher toi-même"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "ven a buscarlo tú",
+          "proposed": "ven a buscarlo tú"
+        }
+      }
+    },
+    {
+      "key": "convs/c_s_dahye/msgs/@n13/x",
+      "source": "saved you a seat. where'd you go",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "je t'ai gardé une place. t'es passé où",
+          "proposed": "je t'ai gardé une place. t'es passé où",
+          "effective": "je t'ai gardé une place. t'es passé où"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "te he guardado sitio. dónde te has metido",
+          "proposed": "te he guardado sitio. dónde te has metido"
+        }
+      }
+    },
+    {
+      "key": "convs/c_s_dahye/msgs/@n14/x",
+      "source": "ate already",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "j'ai déjà mangé",
+          "proposed": "j'ai déjà mangé",
+          "effective": "j'ai déjà mangé"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "ya he comido",
+          "proposed": "ya he comido"
+        }
+      }
+    },
+    {
+      "key": "convs/c_s_dahye/msgs/@n15/x",
+      "source": "i know you didn't. i was there the whole break",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "je sais que c'est pas vrai. j'étais là toute la pause",
+          "proposed": "je sais que c'est pas vrai. j'étais là toute la pause",
+          "effective": "je sais que c'est pas vrai. j'étais là toute la pause"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "sé que no. he estado ahí todo el recreo",
+          "proposed": "sé que no. he estado ahí todo el recreo"
+        }
+      }
+    },
+    {
+      "key": "convs/c_s_dahye/msgs/@n16/x",
+      "source": "where are u? i'll come",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "t'es où ? je viens",
+          "proposed": "t'es où ? je viens",
+          "effective": "t'es où ? je viens"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "dónde estás? voy para allá",
+          "proposed": "dónde estás? voy para allá"
+        }
+      }
+    },
+    {
+      "key": "convs/c_s_dahye/msgs/@n17/x",
+      "source": "are you coming to the club tomorrow?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "tu viens au club demain ?",
+          "proposed": "tu viens au club demain ?",
+          "effective": "tu viens au club demain ?"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "vienes al club mañana?",
+          "proposed": "vienes al club mañana?"
+        }
+      }
+    },
+    {
+      "key": "convs/c_s_dahye/msgs/@n18/x",
+      "source": "sehyun?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "sehyun?",
+          "proposed": "sehyun?",
+          "effective": "sehyun?"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "sehyun?",
+          "proposed": "sehyun?"
+        }
+      }
+    },
+    {
+      "key": "convs/c_s_dahye/msgs/@oneword/x",
+      "source": "please just text me back. even one word",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "réponds-moi stp. même juste un mot",
+          "proposed": "réponds-moi stp. même juste un mot",
+          "effective": "réponds-moi stp. même juste un mot"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "por favor contéstame. aunque sea una palabra",
+          "proposed": "por favor contéstame. aunque sea una palabra"
+        }
+      }
+    },
+    {
+      "key": "convs/c_s_schol/msgs/@n1/x",
+      "source": "GUYS free refills of kimchi jjigae on tuesdays ur welcome",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "LES GARS le kimchi jjigae est à volonté le mardi de rien",
+          "proposed": "LES GARS le kimchi jjigae est à volonté le mardi de rien",
+          "effective": "LES GARS le kimchi jjigae est à volonté le mardi de rien"
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Natural group announcement.",
+          "existing": "GENTE los martes se puede repetir de kimchi jjigae gratis de nada",
+          "proposed": "GENTE los martes podéis repetir kimchi jjigae gratis de nada"
+        }
+      }
+    },
+    {
+      "key": "convs/c_s_schol/msgs/@n2/x",
+      "source": "also do not sit near the middle table",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "et évitez la table du milieu",
+          "proposed": "et évitez la table du milieu",
+          "effective": "et évitez la table du milieu"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "y no os sentéis cerca de la mesa del centro",
+          "proposed": "y no os sentéis cerca de la mesa del centro"
+        }
+      }
+    },
+    {
+      "key": "convs/c_s_schol/msgs/@n3/x",
+      "source": "library 3F after 9 btw. nobody comes",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "au fait bibli 3e étage après 21h. y a personne",
+          "proposed": "au fait bibli 3e étage après 21h. y a personne",
+          "effective": "au fait bibli 3e étage après 21h. y a personne"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "por cierto biblio tercera planta después de las 9. no va nadie",
+          "proposed": "por cierto biblio tercera planta después de las 9. no va nadie"
+        }
+      }
+    },
+    {
+      "key": "convs/c_s_schol/msgs/@n4/x",
+      "source": "noted 🫡",
+      "locales": {
+        "fr": {
+          "status": "AUTHOR_REVIEW",
+          "reason": "Preserve higher-priority French wording; bundled proposal differs.",
+          "existing": "c'est noté 🫡",
+          "proposed": "c'est noté 🫡",
+          "effective": "noté 🫡"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "anotado 🫡",
+          "proposed": "anotado 🫡"
+        }
+      }
+    },
+    {
+      "key": "convs/c_s_schol/msgs/@n5/x",
+      "source": "did everyone see unfiltered",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "vous avez tous vu unfiltered",
+          "proposed": "vous avez tous vu unfiltered",
+          "effective": "vous avez tous vu unfiltered"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "habéis visto todos unfiltered",
+          "proposed": "habéis visto todos unfiltered"
+        }
+      }
+    },
+    {
+      "key": "convs/c_s_schol/msgs/@n6/x",
+      "source": "ignore it. they want a reaction",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "ignorez ça. ils cherchent à nous faire réagir",
+          "proposed": "ignorez ça. ils cherchent à nous faire réagir",
+          "effective": "ignorez ça. ils cherchent à nous faire réagir"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "ignoradlo. buscan que reaccionemos",
+          "proposed": "ignoradlo. buscan que reaccionemos"
+        }
+      }
+    },
+    {
+      "key": "convs/c_s_schol/msgs/@n7/x",
+      "source": "it's fine. it's just a photo",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "ça va. c'est juste une photo",
+          "proposed": "ça va. c'est juste une photo",
+          "effective": "ça va. c'est juste une photo"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "no pasa nada. es solo una foto",
+          "proposed": "no pasa nada. es solo una foto"
+        }
+      }
+    },
+    {
+      "key": "convs/c_s_anon/msgs/@n1/x",
+      "source": "saw ur little unfiltered debut 🙂",
+      "locales": {
+        "fr": {
+          "status": "AUTHOR_REVIEW",
+          "reason": "Preserve higher-priority French wording; bundled proposal differs.",
+          "existing": "j'ai vu tes petits débuts sur unfiltered 🙂",
+          "proposed": "j'ai vu tes petits débuts sur unfiltered 🙂",
+          "effective": "vu tes débuts sur unfiltered 🙂"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "vi tu debut en unfiltered 🙂",
+          "proposed": "vi tu debut en unfiltered 🙂"
+        }
+      }
+    },
+    {
+      "key": "convs/c_s_anon/msgs/@n2/x",
+      "source": "imagine someone actually deserving that scholarship and they picked you",
+      "locales": {
+        "fr": {
+          "status": "AUTHOR_REVIEW",
+          "reason": "Preserve higher-priority French wording; bundled proposal differs.",
+          "existing": "imagine quelqu'un méritait vraiment cette bourse et ils t'ont choisi toi",
+          "proposed": "imagine quelqu'un méritait vraiment cette bourse et ils t'ont choisi toi",
+          "effective": "imagine quelqu'un qui méritait vraiment cette bourse et ils t'ont choisi toi"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "imagínate que alguien de verdad merecía esa beca y te eligieron a ti",
+          "proposed": "imagínate que alguien de verdad merecía esa beca y te eligieron a ti"
+        }
+      }
+    },
+    {
+      "key": "convs/c_s_anon/msgs/@n3/x",
+      "source": "take a hint",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "tu captes pas ?",
+          "proposed": "tu captes pas ?",
+          "effective": "tu captes pas ?"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "pilla la indirecta",
+          "proposed": "pilla la indirecta"
+        }
+      }
+    },
+    {
+      "key": "convs/c_s_anon/msgs/@n4/x",
+      "source": "nice one in calc today lol",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "bien joué en maths aujourd'hui mdr",
+          "proposed": "bien joué en maths aujourd'hui mdr",
+          "effective": "bien joué en maths aujourd'hui mdr"
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Consistent student subject shorthand and dry laugh.",
+          "existing": "buena esa en cálculo hoy jajaja",
+          "proposed": "bien lo de mates hoy jaja"
+        }
+      }
+    },
+    {
+      "key": "convs/c_i_pencil/msgs/@n1/x",
+      "source": "SEHYUN THE LIBRARY POSTED THE FROG 😭",
+      "locales": {
+        "fr": {
+          "status": "AUTHOR_REVIEW",
+          "reason": "Preserve higher-priority French wording; bundled proposal differs.",
+          "existing": "SEHYUN LA BIBLIO A POSTÉ LA GRENOUILLE 😭",
+          "proposed": "SEHYUN LA BIBLIO A POSTÉ LA GRENOUILLE 😭",
+          "effective": "SEHYUN LA BIBLIOTHÈQUE A POSTÉ LA GRENOUILLE 😭"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "SEHYUN LA BIBLIOTECA PUBLICÓ LA RANA 😭",
+          "proposed": "SEHYUN LA BIBLIOTECA PUBLICÓ LA RANA 😭"
+        }
+      }
+    },
+    {
+      "key": "convs/c_i_pencil/msgs/@n2/x",
+      "source": "THAT WAS MY LOAD DIAGRAM",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "C'ÉTAIT MON SCHÉMA DE CHARGES",
+          "proposed": "C'ÉTAIT MON SCHÉMA DE CHARGES",
+          "effective": "C'ÉTAIT MON SCHÉMA DE CHARGES"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "ERA MI DIAGRAMA DE CARGAS",
+          "proposed": "ERA MI DIAGRAMA DE CARGAS"
+        }
+      }
+    },
+    {
+      "key": "convs/c_i_pencil/msgs/@n3/x",
+      "source": "why does it have a face then",
+      "locales": {
+        "fr": {
+          "status": "AUTHOR_REVIEW",
+          "reason": "Preserve higher-priority French wording; bundled proposal differs.",
+          "existing": "pq il a une tête alors",
+          "proposed": "pq il a une tête alors",
+          "effective": "alors pq il a une tête"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "por qué tiene cara entonces",
+          "proposed": "por qué tiene cara entonces"
+        }
+      }
+    },
+    {
+      "key": "convs/c_i_pencil/msgs/@n4/x",
+      "source": "i drew the eyes lol",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "j'ai dessiné les yeux mdr",
+          "proposed": "j'ai dessiné les yeux mdr",
+          "effective": "j'ai dessiné les yeux mdr"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "yo le dibujé los ojos jajaja",
+          "proposed": "yo le dibujé los ojos jajaja"
+        }
+      }
+    },
+    {
+      "key": "convs/c_i_pencil/msgs/@n5/x",
+      "source": "both of you are banned from touching my notebook",
+      "locales": {
+        "fr": {
+          "status": "AUTHOR_REVIEW",
+          "reason": "Preserve higher-priority French wording; bundled proposal differs.",
+          "existing": "vous avez plus le droit de toucher à mon cahier ni l'un ni l'autre",
+          "proposed": "vous avez plus le droit de toucher à mon cahier ni l'un ni l'autre",
+          "effective": "interdiction à vous deux de toucher à mon cahier"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "os prohíbo a los dos tocar mi cuaderno",
+          "proposed": "os prohíbo a los dos tocar mi cuaderno"
+        }
+      }
+    },
+    {
+      "key": "convs/c_sms_bluepaper/msgs/@n1/x",
+      "source": "Hello Ms Seo, sorry to bother you. The office took my transfer form but they won't give me a stamped copy.",
+      "locales": {
+        "fr": {
+          "status": "AUTHOR_REVIEW",
+          "reason": "Preserve higher-priority French wording; bundled proposal differs.",
+          "existing": "Bonjour Mme Seo, désolé de vous déranger. L'administration a pris ma demande de changement de lycée mais refuse de me donner une copie tamponnée.",
+          "proposed": "Bonjour Mme Seo, désolé de vous déranger. L'administration a pris ma demande de changement de lycée mais refuse de me donner une copie tamponnée.",
+          "effective": "Bonjour Mme Seo, désolé de vous déranger. Le secrétariat a pris mon formulaire de transfert mais ne veut pas me donner d'exemplaire tamponné."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "Hola, señora Seo, perdone que la moleste. En secretaría se han quedado con mi solicitud de traslado pero no me quieren dar una copia sellada.",
+          "proposed": "Hola, señora Seo, perdone que la moleste. En secretaría se han quedado con mi solicitud de traslado pero no me quieren dar una copia sellada."
+        }
+      }
+    },
+    {
+      "key": "convs/c_sms_bluepaper/msgs/@copies/x",
+      "source": "Bring both copies to the desk at lunch tomorrow. I’ll date-stamp yours and sign it",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "Apporte les deux exemplaires à l'accueil demain midi. Je daterai et signerai le tien",
+          "proposed": "Apporte les deux exemplaires à l'accueil demain midi. Je daterai et signerai le tien",
+          "effective": "Apporte les deux exemplaires à l'accueil demain midi. Je daterai et signerai le tien"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "Trae las dos copias al mostrador mañana a la hora de comer. Pondré el sello con la fecha y firmaré la tuya",
+          "proposed": "Trae las dos copias al mostrador mañana a la hora de comer. Pondré el sello con la fecha y firmaré la tuya"
+        }
+      }
+    },
+    {
+      "key": "convs/c_sms_bluepaper/msgs/@n3/x",
+      "source": "Thank you so much",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "Merci beaucoup",
+          "proposed": "Merci beaucoup",
+          "effective": "Merci beaucoup"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "Muchas gracias",
+          "proposed": "Muchas gracias"
+        }
+      }
+    },
+    {
+      "key": "convs/c_sms_bluepaper/msgs/@n4/x",
+      "source": "Thank you again. I'll keep it in the envelope.",
+      "locales": {
+        "fr": {
+          "status": "AUTHOR_REVIEW",
+          "reason": "Preserve higher-priority French wording; bundled proposal differs.",
+          "existing": "Merci encore. Je la garderai dans l'enveloppe.",
+          "proposed": "Merci encore. Je la garderai dans l'enveloppe.",
+          "effective": "Merci encore. Je vais le garder dans l'enveloppe."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "Gracias de nuevo. La guardaré en el sobre.",
+          "proposed": "Gracias de nuevo. La guardaré en el sobre."
+        }
+      }
+    },
+    {
+      "key": "convs/c_sms_bluepaper/msgs/@n5/x",
+      "source": "Keep it somewhere safe. You're welcome to eat lunch here any day, Sehyun.",
+      "locales": {
+        "fr": {
+          "status": "AUTHOR_REVIEW",
+          "reason": "Preserve higher-priority French wording; bundled proposal differs.",
+          "existing": "Garde-la en lieu sûr. Tu peux venir déjeuner ici quand tu veux, Sehyun.",
+          "proposed": "Garde-la en lieu sûr. Tu peux venir déjeuner ici quand tu veux, Sehyun.",
+          "effective": "Range-le en lieu sûr. Tu peux venir déjeuner ici quand tu veux, Sehyun."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
+          "existing": "Guárdala en un sitio seguro. Puedes venir a comer aquí cualquier día, Sehyun.",
+          "proposed": "Guárdala en un sitio seguro. Puedes venir a comer aquí cualquier día, Sehyun."
+        }
+      }
+    }
+  ]
+}

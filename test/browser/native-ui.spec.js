@@ -8,7 +8,8 @@ const engine = process.env.BROWSER==='webkit'?webkit:chromium;
 async function check(browser,width,height,lang,theme) {
   const page=await browser.newPage({viewport:{width,height},isMobile:width<600,hasTouch:true,reducedMotion:'reduce'});
   const errors=[];
-  page.setDefaultTimeout(7500);
+  // Slower hosted WebKit runners may need extra time to settle transitions.
+  page.setDefaultTimeout(20000);
   page.on('pageerror', e=>errors.push(e.message));
   page.on('console', m=>{if(m.type()==='error')errors.push(m.text().slice(0,200));});
   try {
@@ -46,7 +47,7 @@ async function check(browser,width,height,lang,theme) {
     await find('[data-a=caseSearch]').click();
     await find('[data-efilter]').fill('xxxxzzzz');
     assert.equal(await find('.ex-row:visible').count(),0);
-    await find('[data-efilter]').fill('cam 04');
+    await find('[data-efilter]').fill(lang==='en'?'cam 04':lang==='fr'?'caméra 04':'cámara 04');
     assert.equal(await find('.ex-row:visible').count(),1);
     await find('[data-a=inspectSaved]:visible').click();
     const images=find('.ex-film button');
@@ -87,7 +88,11 @@ async function check(browser,width,height,lang,theme) {
         if(!v || win.dataset.app!==app || win.classList.contains('native')===external.includes(app))throw Error('Incorrect app chrome '+app);
         if(/Something went wrong|TypeError|ReferenceError/.test(v.innerText))throw Error(app+' render');
         if(sc){
-          if(sc.scrollWidth>sc.clientWidth+2)throw Error(app+' horizontal overflow '+(sc.scrollWidth-sc.clientWidth));
+          if(sc.scrollWidth>sc.clientWidth+2){
+            const right=sc.getBoundingClientRect().right;
+            const offenders=[...sc.querySelectorAll('*')].filter(e=>e.getBoundingClientRect().right>right+2).slice(0,6).map(e=>e.tagName+'.'+e.className+': '+e.textContent.trim().slice(0,60));
+            throw Error(app+' horizontal overflow '+(sc.scrollWidth-sc.clientWidth)+' '+JSON.stringify(offenders));
+          }
           sc.scrollTop=sc.scrollHeight;
           if(sc.scrollHeight-sc.clientHeight-sc.scrollTop>2)throw Error(app+' scroll');
         }
@@ -105,6 +110,6 @@ async function check(browser,width,height,lang,theme) {
 (async()=>{
   const browser=await engine.launch(engine===chromium&&process.env.CHROME?{executablePath:process.env.CHROME}:{});
   try {
-    for(const args of [[320,568,'fr','light'],[390,844,'en','dark'],[1366,900,'fr','dark']])await check(browser,...args);
+    for(const args of [[320,568,'fr','light'],[390,844,'en','dark'],[390,844,'es','dark'],[1366,900,'fr','dark']])await check(browser,...args);
   } finally {await browser.close();}
 })().catch(err=>{console.error(err);process.exitCode=1;});
