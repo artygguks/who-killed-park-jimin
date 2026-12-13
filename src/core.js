@@ -52,7 +52,7 @@
   NS.freshState = function () {
     var M = (NS.ST && NS.ST.meta.main) || {};
     return {
-      v: 2, started: false, warned: false, introDone: false,
+      v: 2, sequenceRevision: 2, started: false, warned: false, introDone: false,
       clock: { t: M.caseStart || '2026-02-11T14:14', at: Date.now() },
       flags: {}, fired: {}, pending: [], replyDrafts: {},
       dev: {}, active: M.startDevice || 'jimin', screen: 'lock',
@@ -105,6 +105,8 @@
   }
   function normalizeSave(s) {
     if (!isMap(s) || s.v !== 2) throw new Error('Save code is from another version.');
+    var legacySequence = !s.sequenceRevision;
+    var legacyDelivery = (s.sequenceRevision || 0) < 2;
     var fresh = NS.freshState();
     defaultsInto(s, fresh, ['flags', 'fired', 'pending', 'dev', 'threads', 'clock', 'reqDone', 'chosen', 'iv', 'saved']);
     defaultsInto(s.clock, fresh.clock, ['t', 'at']);
@@ -152,6 +154,32 @@
           typeof m.from === 'string' && m.from.length > 0;
       });
     });
+    // Older saves used phase-only unlocks. Preserve any chosen or completed
+    // leads; do not make a returning investigator repeat a report or a choice.
+    if (legacySequence) {
+      var f = s.flags, choice = s.chosen.dl_leads;
+      if (choice === 0 || f['c:dl_leads:0']) f.lead_photo_open = 1;
+      if (choice === 1 || f['c:dl_leads:1']) f.lead_yoongi_open = 1;
+      if (f['req:r_photo'] || s.reqDone.r_photo) {
+        f.lead_photo_open = 1; f.lead_photo_reported = 1; f.lead_yoongi_open = 1;
+      }
+      if (f['req:r_yoongi'] || s.reqDone.r_yoongi) {
+        f.lead_yoongi_open = 1; f.lead_yoongi_reported = 1; f.lead_photo_open = 1;
+      }
+      if (f.lead_photo_reported && f.lead_yoongi_reported) f.secondary_recordings_open = 1;
+      if (f['phase:6']) { f.footage_delivered = 1; f.access_log_delivered = 1; }
+      if (f['ev:e_y_alibi']) f.yoongi_alibi_delivered = 1;
+    }
+    if (legacyDelivery) {
+      var lf=s.flags;
+      if (lf['req:r_alibi']) lf.alibi_reported=1;
+      if (lf.fullext) lf.extraction_docs_delivered=1;
+      if (lf['req:r_jae_night']) { lf.jae_doors_delivered=1; lf.jae_ahn_delivered=1; }
+      if (lf.askwhich || lf['view:d_nj_official'] || lf['view:d_nj_conf'] || s.ending ||
+          (lf['ev:e_confront'] && s.clock.t >= '2026-03-13T23:00' &&
+           !s.pending.some(function(p){return p.a.notify?.app==='mail' && p.src==='e_confront';}))) lf.final_reports_delivered=1;
+      s.sequenceRevision=2;
+    }
     // Preserve bookmarks when their display ordering is damaged or missing.
     s.savedOrder = Array.from(new Set(s.savedOrder.filter(function (k) { return typeof k === 'string' && Object.prototype.hasOwnProperty.call(s.saved, k); }).concat(Object.keys(s.saved))));
     return s;
@@ -279,6 +307,71 @@
     return true;
   };
   NS.unflag = function (f) { delete NS.S.flags[f]; NS.save(); };
+
+  /* ---------- story progress (independent of phase and theory gates) ---------- */
+  // Count actual case work, using permanent discovery flags already present in saves.
+  // Optional side leads, browsing, duplicate bookmarks and preview access earn no
+  // points. The same proof group is credited once regardless of which exhibit
+  // establishes it. Completing a lead also credits its groups in older saves.
+  NS.storyProgress = function () {
+    var S = NS.S;
+    if (!S) return 0;
+    if (NS.has('epilogueDone')) return 100;
+    var earned = 0, total = 0;
+    function point(done, weight) {
+      weight = weight || 1;
+      total += weight;
+      if (done) earned += weight;
+    }
+    function discovered(key) {
+      var split = key.indexOf(':'), type = key.slice(0, split), id = key.slice(split + 1);
+      if (type === 'audio') return NS.has('heard:' + id);
+      return NS.has('seen:' + key) || NS.has('saved:' + key) ||
+        (type !== 'm' && type !== 't' && NS.has('view:' + id));
+    }
+    // Main investigation phones (the work phone and optional witness backups
+    // are not prerequisites for finishing the case).
+    ['jimin', 'hoseok', 'taehyung', 'sehyun', 'seokjin'].forEach(function (id) {
+      point(NS.has('in:' + id));
+    });
+    // The core path is shared by the authored and projected reader stories.
+    // Side requests may enrich the mystery but are not completion requirements.
+    ['r_last', 'r_photo', 'r_yoongi', 'r_alibi', 'r_sehyun', 'r_inst',
+      'r_social', 'r_contra', 'r_family', 'r_night'].forEach(function (id) {
+      var lead = NS.rec('requests', id);
+      if (!lead) return;
+      var done = !!S.reqDone[id] || NS.has('req:' + id);
+      (lead.groups || []).forEach(function (group) {
+        point(done || (group.any || []).some(discovered));
+      });
+      if (lead.proofPairs && lead.proofPairs.length) {
+        point(done || lead.proofPairs.some(function (pair) { return pair.every(discovered); }));
+      }
+      point(done, ['r_photo','r_social','r_family'].includes(id) ? 2 : 3);
+    });
+    ['a_int_jk', 'a_int_yoongi', 'a_int_tae', 'a_int_kang', 'a_int_hoseok',
+      'a_tae_conf', 'a_sj_vm_s', 'a_sj_parking', 'a_int_jaehyun', 'a_int_mingyu'].forEach(function (id) {
+      point(NS.has('heard:' + id));
+    });
+    ['d_file2025', 'd_cctv_2025', 'd_access_log', 'd_tae_conf', 'd_registry',
+      'd_parking', 'd_guard2', 'd_nj_official', 'd_nj_conf'].forEach(function (id) {
+      point(NS.has('view:' + id) || discovered('docs:' + id));
+    });
+    NS.list('interviews', function (iv) { return !iv.optional; }).forEach(function (iv) {
+      var done = NS.has('iv:' + iv.id);
+      (iv.steps || []).filter(function (step) { return step.type === 'press'; }).forEach(function (step) {
+        point(done || (step.accept || []).some(function (key) {
+          return !!(S.evidenceUsed && S.evidenceUsed[key] && S.evidenceUsed[key]['iv:' + iv.id + ':' + step.id]);
+        }));
+      });
+      point(done, 3);
+    });
+    point(NS.has('deduced') || S.deduction.done, 2);
+    point(!!S.ending || NS.has('ending:canon') || NS.has('ending:alt'));
+    point(false); // The last point belongs exclusively to the completed epilogue.
+    // Currently 100 weighted points; normalize if the authored groups change.
+    return Math.min(99, Math.floor(100 * earned / Math.max(1, total)));
+  };
 
   /* ---------- visibility helpers ---------- */
   NS.mainDev = function () { return (NS.M && NS.M.startDevice) || 'jimin'; };
@@ -746,7 +839,7 @@
             if (f('view:' + r.id)) changed = true;
             if (t === 'audio' && f('heard:' + r.id)) changed = true;
             if (t === 'notes' && r.lock && f('solved:' + r.id)) changed = true;
-            if (t === 'mails') (r.att || []).forEach(function (a) { var p2 = String(a).split(':'); var tb = { d: 'docs', p: 'photos', a: 'audio' }[p2[0]]; if (!tb || !NS.rec(tb, p2[1])) return; if (f('view:' + p2[1])) changed = true; keysAvail[tb + ':' + p2[1]] = 1; if (f('saved:' + tb + ':' + p2[1])) changed = true; seen[tb + '/' + p2[1]] = 1; });
+            if (t === 'mails') (r.att || []).forEach(function (a) { var p2 = String(a).split(':'); var tb = { d: 'docs', p: 'photos', a: 'audio' }[p2[0]]; if (!tb || !NS.rec(tb, p2[1]) || !NS.visible(NS.rec(tb,p2[1]), r.device)) return; if (f('view:' + p2[1])) changed = true; keysAvail[tb + ':' + p2[1]] = 1; if (f('saved:' + tb + ':' + p2[1])) changed = true; seen[tb + '/' + p2[1]] = 1; });
             var k = t + ':' + r.id; keysAvail[k] = 1;
             if (f('saved:' + k)) changed = true;
           });
@@ -775,6 +868,7 @@
           if (S.chosen[d.id] !== undefined || !okR(d.req)) return;
           var idx = 0;
           (d.opts || []).forEach(function (o, i) { if (opts.path === 'alt' ? o.alt : o.canon) idx = i; });
+          if (d.id === 'dl_leads' && opts.firstLead === 'yoongi') idx = 1;
           var o = (d.opts || [])[idx]; if (!o || !NS.okReal(o.req)) return;
           S.chosen[d.id] = idx; f('c:' + d.id); f('c:' + d.id + ':' + idx); if (o.flag) [].concat(o.flag).forEach(f);
           changed = true; log.push('Choice ' + d.id + ' → ' + (o.label || idx)); applyActs(o.then);

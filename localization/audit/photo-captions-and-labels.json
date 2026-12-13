@@ -2688,19 +2688,19 @@
     {
       "path": "localization/narrative/photo.json",
       "key": "photos/p_sj_cctv/cap",
-      "source": "cam 04 · 15/02 22:57",
+      "source": "cam 01 · 15/02 22:57",
       "locales": {
         "fr": {
           "status": "PASS",
           "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
-          "existing": "Caméra 04 · 15/02 à 22 h 57",
-          "proposed": "Caméra 04 · 15/02 à 22 h 57"
+          "existing": "Caméra 01 · 15/02 à 22 h 57",
+          "proposed": "Caméra 01 · 15/02 à 22 h 57"
         },
         "es": {
           "status": "PASS",
           "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
-          "existing": "cámara 04 · 15/02 22:57",
-          "proposed": "cámara 04 · 15/02 22:57"
+          "existing": "cámara 01 · 15/02 22:57",
+          "proposed": "cámara 01 · 15/02 22:57"
         }
       }
     },
@@ -2916,57 +2916,57 @@
     {
       "path": "localization/narrative/photo.json",
       "key": "photos/p_cctv1/cap",
-      "source": "cam 04 · 22:52",
+      "source": "cam 01 · 22:52",
       "locales": {
         "fr": {
           "status": "PASS",
           "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
-          "existing": "Caméra 04 · 22 h 52",
-          "proposed": "Caméra 04 · 22 h 52"
+          "existing": "Caméra 01 · 22 h 52",
+          "proposed": "Caméra 01 · 22 h 52"
         },
         "es": {
           "status": "PASS",
           "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
-          "existing": "cámara 04 · 22:52",
-          "proposed": "cámara 04 · 22:52"
+          "existing": "cámara 01 · 22:52",
+          "proposed": "cámara 01 · 22:52"
         }
       }
     },
     {
       "path": "localization/narrative/photo.json",
       "key": "photos/p_cctv2/cap",
-      "source": "cam 04 · 22:57 (enhanced)",
+      "source": "cam 01 · 22:57 (enhanced)",
       "locales": {
         "fr": {
           "status": "PASS",
           "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
-          "existing": "caméra 04 · 22 h 57 (image améliorée)",
-          "proposed": "caméra 04 · 22 h 57 (image améliorée)"
+          "existing": "caméra 01 · 22 h 57 (image améliorée)",
+          "proposed": "caméra 01 · 22 h 57 (image améliorée)"
         },
         "es": {
           "status": "PASS",
           "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
-          "existing": "cámara 04 · 22:57 (imagen mejorada)",
-          "proposed": "cámara 04 · 22:57 (imagen mejorada)"
+          "existing": "cámara 01 · 22:57 (imagen mejorada)",
+          "proposed": "cámara 01 · 22:57 (imagen mejorada)"
         }
       }
     },
     {
       "path": "localization/narrative/photo.json",
       "key": "photos/p_cctv3/cap",
-      "source": "cam 04 · 23:15",
+      "source": "cam 01 · 23:15",
       "locales": {
         "fr": {
           "status": "PASS",
           "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
-          "existing": "Caméra 04 · 23 h 15",
-          "proposed": "Caméra 04 · 23 h 15"
+          "existing": "Caméra 01 · 23 h 15",
+          "proposed": "Caméra 01 · 23 h 15"
         },
         "es": {
           "status": "PASS",
           "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
-          "existing": "cámara 04 · 23:15",
-          "proposed": "cámara 04 · 23:15"
+          "existing": "cámara 01 · 23:15",
+          "proposed": "cámara 01 · 23:15"
         }
       }
     },

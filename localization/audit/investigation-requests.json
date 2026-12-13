@@ -1395,20 +1395,20 @@
     },
     {
       "key": "requests/r_social/success/3/x",
-      "source": "They've found a backup. Camera 04, east entrance.",
+      "source": "They've found a backup. Camera 01, east entrance.",
       "locales": {
         "fr": {
           "status": "PASS",
           "reason": "Read in context; no specific issue identified in this AI pass.",
-          "existing": "Ils ont retrouvé une sauvegarde. Caméra 04, entrée est.",
-          "proposed": "Ils ont retrouvé une sauvegarde. Caméra 04, entrée est.",
-          "effective": "Ils ont retrouvé une sauvegarde. Caméra 04, entrée est."
+          "existing": "Ils ont retrouvé une sauvegarde. Caméra 01, entrée est.",
+          "proposed": "Ils ont retrouvé une sauvegarde. Caméra 01, entrée est.",
+          "effective": "Ils ont retrouvé une sauvegarde. Caméra 01, entrée est."
         },
         "es": {
           "status": "REWRITE",
           "reason": "Contextual register, regional phrasing or evidence terminology adjustment.",
-          "existing": "Encontraron una copia. Cámara 04, entrada este.",
-          "proposed": "Han encontrado una copia de seguridad. Cámara 04, entrada este."
+          "existing": "Encontraron una copia. Cámara 01, entrada este.",
+          "proposed": "Han encontrado una copia de seguridad. Cámara 01, entrada este."
         }
       }
     },

@@ -7,7 +7,6 @@ for row in rows:
 project = "const fs=require('node:fs'), project=require('./src/reader-release'); process.stdout.write(JSON.stringify(project(JSON.parse(fs.readFileSync(0,'utf8')))));"
 story = json.loads(subprocess.run(['node', '-e', project], input=json.dumps(story), text=True, capture_output=True, check=True).stdout)
 # Source-level guards on opening a lead or submitting a stale attachment screen.
-replace("var q = NS.rec('requests', r.id); if (!q) return view(h.nav({ back: '' }) + NS.h.empty('Request unavailable'));","var q = NS.rec('requests', r.id); if (!q || (!NS.S.reqDone[q.id] && !NS.okReal(q.req))) return view(h.nav({ back: '' }) + NS.h.empty('Request unavailable'));")
 assert s.count("var keys = NS.S.savedOrder.slice().reverse();")==4
 s=s.replace("var keys = NS.S.savedOrder.slice().reverse();","var keys = NS.S.savedOrder.slice().reverse().filter(k=>!k.startsWith('audio:')||NS.has('heard:'+k.slice(6)));")
 replace("return NS.evidenceInfo(k); }); }\n  function pickRows","return NS.evidenceInfo(k)&&(!k.startsWith('audio:')||NS.has('heard:'+k.slice(6))); }); }\n  function pickRows")

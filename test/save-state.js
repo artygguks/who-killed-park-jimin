@@ -25,6 +25,20 @@ assert.equal(N.S.settings.language,'fr');assert.equal(N.S.saved['m:test:1'].note
 // Older v2 save with absent newer fields and app-specific state.
 store.set(key,JSON.stringify({v:2,flags:{'in:jimin':1},dev:{jimin:{auth:true,app:'messages'}},active:'jimin',settings:{language:'fr'},liveHistoryV2:{'m:test:1':'queued'},redditAlertSeen:true}));
 assert.equal(N.load(),true);assert.equal(N.S.flags['in:jimin'],1);assert.equal(N.S.dev.jimin.auth,true);assert.equal(N.S.dev.jimin.app,'messages');assert.ok(N.S.dev.jimin.nav);assert.ok(Array.isArray(N.S.pending));assert.equal(N.S.settings.language,'fr');assert.equal(N.S.settings.haptics,true);assert.equal(N.S.liveHistoryV2['m:test:1'],'queued');assert.equal(N.S.redditAlertSeen,true);
+// A save made before staged release keeps the chosen route and accepted reports.
+{
+  const prev=JSON.parse(store.get(key));
+  const old=JSON.parse(JSON.stringify(N.S));delete old.sequenceRevision;
+  old.chosen.dl_leads=1;old.flags['c:dl_leads:1']=1;
+  store.set(key,JSON.stringify(old));assert(N.load());assert(N.S.flags.lead_yoongi_open);
+  assert(!N.S.flags.lead_photo_open);assert.equal(N.S.sequenceRevision,2);
+  old.flags['req:r_yoongi']=1;old.reqDone.r_yoongi=1;
+  store.set(key,JSON.stringify(old));assert(N.load());assert(N.S.flags.lead_yoongi_reported&&N.S.flags.lead_photo_open);
+  old.flags['req:r_photo']=1;old.reqDone.r_photo=1;old.flags['phase:6']=1;old.flags['ev:e_y_alibi']=1;
+  store.set(key,JSON.stringify(old));assert(N.load());
+  for(const f of ['lead_photo_reported','secondary_recordings_open','footage_delivered','access_log_delivered','yoongi_alibi_delivered'])assert(N.S.flags[f],f);
+  store.set(key,JSON.stringify(prev));assert(N.load());
+}
 // A broken app stack or preferences must not reset a valid case.
 assert.deepEqual(Object.keys(N.S.theories), [], 'older saves start with an empty theory notebook');
 N.S.theories={first:{suspect:'A witness',reason:'The dates do not match.'},second:{suspect:23,reason:'Keep this line.'},third:null};

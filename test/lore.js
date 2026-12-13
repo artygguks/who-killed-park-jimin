@@ -34,10 +34,10 @@ assert.ok(lead.req.includes('in:jaehyun') && lead.req.some(r => /seen:m:c_lx_squ
 for (const g of lead.groups) for (const k of g.any) { const [, c, id] = k.split(':'); assert.ok(msg(c, id), 'missing ' + k); }
 for (const id of ['c_lx_squad']) assert.equal(JSON.stringify(B.convs[id].req.slice(0, 5)), JSON.stringify(['ev:e_witness_phones', 'req:r_social', 'view:d_cctv_2025', 'iv:iv_jaehyun', 'iv:iv_mingyu']));
 assert.ok(B.convs.c_lx_squad.msgs.every(m => m.t <= B.devices.jaehyun.now && m.t <= B.devices.mingyu.now));
-for (const d of ['lx_d_doors', 'lx_d_ahn']) assert.equal(B.docs[d].req, 'req:r_jae_night');
+for (const d of ['lx_d_doors', 'lx_d_ahn']) assert.ok(B.docs[d].req.includes('req:r_jae_night') && B.docs[d].req.includes(d==='lx_d_doors'?'jae_doors_delivered':'jae_ahn_delivered'));
 assert.ok(B.notes.lx_n_jh_ahn.lock.pw.every(p => doors.includes(p)), 'note password is in the door log');
 const counsel = B.interviews.iv_jaehyun.addenda.find(a => a.id === 'lx_counsel');
-assert.equal(counsel.req, 'req:r_jae_night');
+assert.ok(counsel.req.includes('req:r_jae_night')&&counsel.req.includes('view:lx_d_doors')&&counsel.req.includes('view:lx_d_ahn'));
 assert.ok(B.interviews.iv_jaehyun.addenda.find(a => a.id === 'lx_calls').sources[1].every(k => !B.convs.c_jimin_jaehyun.msgs.find(m => 'm:c_jimin_jaehyun:' + m.id === k).del), 'early supplement uses messages visible on Jimin’s phone');
 ok('Jaehyun gates: optional lead after his phone and a discovery; explanation only after the lead');
 

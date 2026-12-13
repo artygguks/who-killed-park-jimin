@@ -98,11 +98,11 @@
   ]
 };
   const firstRecord = {
-    iv_hoseok: ['in:hoseok', 'heard:a_int_hoseok'], iv_jaehyun: ['in:hoseok', 'heard:a_int_jk'],
+    iv_hoseok: ['in:hoseok', 'heard:a_int_hoseok'], iv_jaehyun: ['in:hoseok', 'heard:a_int_jaehyun'],
     iv_yoongi: ['in:hoseok', 'heard:a_int_yoongi'], iv_taehyung: ['heard:a_int_tae', 'req:r_photo'],
-    iv_mingyu: ['in:sehyun', 'view:d_cctv_2025', 'heard:a_int_jk']
+    iv_mingyu: ['in:sehyun', 'view:d_cctv_2025', 'heard:a_int_mingyu']
   };
-  const hints = { h_last:'r_last', h_photo:'r_photo', h_alibi:'r_alibi', h_sehyun:'r_sehyun', h_inst:'r_inst',
+  const hints = { h_last:'r_last', h_photo:'r_photo', h_yoongi:'r_yoongi', h_alibi:'r_alibi', h_sehyun:'r_sehyun', h_inst:'r_inst',
     h_social:'r_social', h_contra:'r_contra', h_family:'r_family', h_night:'r_night' };
   function add(record, requirements) {
     if (record && requirements.length) record.req = [...new Set([].concat(record.req || [], requirements))];

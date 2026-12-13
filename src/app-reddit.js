@@ -66,7 +66,12 @@
     about: ['About', 'À propos'],
   };
   const t = pair => text(...pair);
-  const number = value => new Intl.NumberFormat(NS.language(), { notation: 'compact' }).format(value);
+  const numberFormats = new Map();
+  const number = value => {
+    const lang = NS.language();
+    if (!numberFormats.has(lang)) numberFormats.set(lang, new Intl.NumberFormat(lang, { notation: 'compact' }));
+    return numberFormats.get(lang).format(value);
+  };
   function time(row) {
     const date = NS.pd(row.t), caseDate = NS.pd(NS.caseNow());
     if (!date || !caseDate) return '';
@@ -293,6 +298,16 @@
     const post = NS.rec('rposts', parent);
     return visible(post) && [post, ...visibleReplies(post)].some(row => !row.removed && row.cites?.includes(key));
   }
+  // Scroll only the inner Reddit list. scrollIntoView can also scroll the
+  // simulated phone and the outer iOS browser viewport.
+  const jumpedRoutes = new WeakSet();
+  function jumpWithin(view, target, center) {
+    const scroll = view.querySelector('.rd-scroll');
+    if (!scroll || !target || !scroll.contains(target)) return;
+    const area = scroll.getBoundingClientRect(), item = target.getBoundingClientRect();
+    const offset = center ? Math.max(0, (scroll.clientHeight - item.height) / 2) : 0;
+    scroll.scrollTop += item.top - area.top - offset;
+  }
   NS.apps.reddit = {
     render(route, context) {
       if (context.devId !== PHONE) return page('Reddit', NS.h.empty(text('Unavailable', 'Indisponible')), route);
@@ -353,9 +368,15 @@
             }
           }
           row.classList.add('rd-comment-hit');
-          row.scrollIntoView({ block: 'center' });
+          if (!jumpedRoutes.has(route)) {
+            jumpWithin(view, row, true);
+            jumpedRoutes.add(route);
+          }
         }
-      } else if (route.toComments) view.querySelector('[data-rd-thread]')?.scrollIntoView({ block: 'start' });
+      } else if (route.toComments && !jumpedRoutes.has(route)) {
+        jumpWithin(view, view.querySelector('[data-rd-thread]'), false);
+        jumpedRoutes.add(route);
+      }
     },
     act: {
       rdTab(el) { if (Object.hasOwn(labels, el.dataset.id)) showTab(el.dataset.id); },
@@ -407,12 +428,20 @@
       rdOffline() { ui.toast(text('This recovered copy cannot post or reply.', 'Cette copie récupérée ne permet pas de publier ni de répondre.')); },
       rdVote(el) {
         const key = el.dataset.k, vote = Number(el.dataset.vote);
-        if (!NS.itemInfo(key) || ![1, -1].includes(vote)) return;
+        const info = NS.itemInfo(key);
+        if (!info || ![1, -1].includes(vote)) return;
         NS.S.redditVotes ||= {};
         if (NS.S.redditVotes[key] === vote) delete NS.S.redditVotes[key];
         else NS.S.redditVotes[key] = vote;
+        const current = NS.S.redditVotes[key] || 0;
+        const score = el.closest('.rd-score');
+        if (score) {
+          score.querySelectorAll('[data-vote]').forEach(button => {
+            button.setAttribute('aria-pressed', String(Number(button.dataset.vote) === current));
+          });
+          score.querySelector('b').textContent = number((info.rec.score ?? 0) + current);
+        }
         NS.save(true);
-        ui.rerender();
       },
       rdMenu(el) {
         const key = el.dataset.k, item = NS.itemInfo(key);

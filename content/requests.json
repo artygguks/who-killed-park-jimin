@@ -25,12 +25,9 @@
         "any": [
           "m:c_jh:lib",
           "m:c_jh:here",
-          "m:c_jh:sleep",
-          "m:c_jh:sayingyou",
           "cal:ev_h_lib",
           "cal:ev_speaker",
-          "m:c_sms_warmup:library",
-          "docs:d_iv_hoseok"
+          "m:c_sms_warmup:library"
         ]
       }
     ],
@@ -58,8 +55,7 @@
       },
       {
         "d": 1,
-        "clock": "2026-02-13T23:10",
-        "phase": 2
+        "clock": "2026-02-13T23:10"
       },
       {
         "d": 2,
@@ -69,25 +65,25 @@
       {
         "d": 4,
         "msg": "namjoon",
-        "doc": [
-          "d_stmt_tae",
-          "d_stmt_jk",
-          "d_stmt_hoseok",
-          "d_stmt_yoongi"
-        ],
-        "x": "The four interview summaries are in Case Files. Wait till you hear what they each thought of him."
+        "x": "I’ve put Jungkook’s and Yoongi’s interviews on your work phone. Their summaries will be in Case Files once you’ve reviewed them."
       },
       {
         "d": 5,
         "msg": "namjoon",
-        "x": "Listen to the recordings on your work phone before we decide which leads to prioritise."
+        "x": "Start with those two recordings. Then we’ll decide which lead to follow first.",
+        "phase": 2
       }
     ],
     "id": "r_last"
   },
   "r_photo": {
     "order": 2,
-    "req": "phase:2",
+    "req": [
+      "phase:2",
+      "lead_photo_open",
+      "heard:a_int_jk",
+      "in:hoseok"
+    ],
     "title": "The cafeteria photo",
     "ask": "Jungkook says someone photographed him eating alone on 27 January and posted it with a cruel caption.",
     "brief": "On **27 January** Jeon Jungkook was photographed eating alone and the photo was posted with the caption “even charity has limits”. It came down about twenty minutes later.\n\nShow **who posted it**, **who wrote the caption**, and **who made them take it down**.",
@@ -112,7 +108,6 @@
         "any": [
           "m:c_center:down",
           "m:c_tk:tookdown",
-          "docs:d_stmt_jk",
           "m:c_sms_contactsheet:take_down"
         ]
       }
@@ -163,14 +158,20 @@
       {
         "d": 2,
         "device": "taehyung",
-        "x": "Kim Taehyung’s iPhone has been added to the case. No passcode given."
+        "x": "Kim Taehyung’s iPhone has been added to the case. No passcode given.",
+        "flag": "lead_photo_reported"
       }
     ],
     "id": "r_photo"
   },
   "r_yoongi": {
     "order": 3,
-    "req": "phase:2",
+    "req": [
+      "phase:2",
+      "lead_yoongi_open",
+      "heard:a_int_yoongi",
+      "in:hoseok"
+    ],
     "title": "Min Yoongi’s part",
     "ask": "What Yoongi supplied to Jimin, and what they discussed on 7 February.",
     "brief": "Yoongi says he knew Jimin “from parties” and that what people brought wasn’t his business. Find **what he supplied** and **their exchange on 7 February**.",
@@ -179,9 +180,6 @@
         "label": "What he supplied to Jimin",
         "any": [
           "m:c_yoongi:favors",
-          "m:c_yoongi:lucky",
-          "m:c_yoongi:decisions",
-          "docs:d_iv_yoongi",
           "photos:p_j_y_shot1"
         ]
       },
@@ -189,8 +187,7 @@
         "label": "Their exchange on 7 February",
         "any": [
           "m:c_yoongi:wait",
-          "m:c_yoongi:dont",
-          "calls:k_j5"
+          "m:c_yoongi:dont"
         ]
       }
     ],
@@ -208,14 +205,20 @@
       {
         "d": 3,
         "msg": "namjoon",
-        "x": "I'll request the seating plan from Min Corporation. They may take a while to respond."
+        "x": "I'll request the seating plan from Min Corporation. They may take a while to respond.",
+        "flag": "lead_yoongi_reported"
       }
     ],
     "id": "r_yoongi"
   },
   "r_alibi": {
     "order": 4,
-    "req": "in:taehyung",
+    "req": [
+      "in:taehyung",
+      "lead_photo_reported",
+      "lead_yoongi_reported",
+      "heard:a_int_tae"
+    ],
     "title": "The night of February 10",
     "ask": "Taehyung hated him and doesn’t hide it. Where were he and Jungkook between nine and ten?",
     "brief": "Taehyung is the most openly hostile witness. Show **what he was doing between 9 and 10 p.m.** on the 10th, and **where Jungkook was**.",
@@ -257,7 +260,8 @@
       {
         "d": 3,
         "msg": "namjoon",
-        "x": "Check the earlier interviews as well."
+        "x": "Check the earlier interviews as well.",
+        "flag": "alibi_reported"
       }
     ],
     "id": "r_alibi"
@@ -266,7 +270,9 @@
     "order": 5,
     "req": [
       "req:r_photo",
-      "read:c_jt|view:d_stmt_jk|view:n_tae_letter|search:sehyun|heard:a_int_jk"
+      "read:c_jt|view:d_stmt_jk|view:n_tae_letter|search:sehyun|heard:a_int_jk",
+      "req:r_alibi",
+      "alibi_reported"
     ],
     "title": "Choi Sehyun",
     "ask": "A name keeps coming up. Find out what happened to him, and what links him to Jimin.",
@@ -290,8 +296,7 @@
           "m:c_center:respectful",
           "m:c_center:ambulances",
           "posts:ch_j3",
-          "notes:n_j_eco",
-          "docs:d_iv_mingyu"
+          "notes:n_j_eco"
         ]
       }
     ],
@@ -408,14 +413,17 @@
       {
         "d": 1,
         "clock": "2026-02-18T15:10",
-        "phase": 5
+        "flag": "file2025_requested"
       }
     ],
     "id": "r_inst"
   },
   "r_social": {
     "order": 7,
-    "req": "ev:e_nj_file",
+    "req": [
+      "ev:e_nj_file",
+      "phase:5"
+    ],
     "title": "What the 2025 file missed",
     "ask": "What evidence of bullying was missing from the 2025 file, and what was Jimin's involvement?",
     "brief": "The 2025 file never mentions bullying. Show **the bullying it missed**, and **Jimin’s part in it**.",
@@ -460,14 +468,14 @@
       },
       {
         "d": 1,
-        "clock": "2026-02-21T02:58",
-        "phase": 6
+        "clock": "2026-02-21T02:58"
       },
       {
         "d": 7,
         "msg": "namjoon",
         "img": "p_cctv2",
-        "x": "They've found a backup. Camera 04, east entrance."
+        "x": "They've found a backup. Camera 01, east entrance.",
+        "phase": 6
       },
       {
         "d": 3,
@@ -478,7 +486,8 @@
         "d": 3,
         "msg": "namjoon",
         "doc": "d_cctv_2025",
-        "x": "I've attached the footage analysis. Check it against the statements."
+        "x": "I've attached the footage analysis. Check it against the statements.",
+        "flag": "footage_delivered"
       },
       {
         "d": 5,
@@ -489,7 +498,8 @@
         "d": 2,
         "msg": "namjoon",
         "doc": "d_access_log",
-        "x": "Access log."
+        "x": "Access log.",
+        "flag": "access_log_delivered"
       },
       {
         "d": 7,
@@ -536,14 +546,14 @@
     "success": [
       {
         "d": 1,
-        "clock": "2026-03-03T17:40",
-        "phase": 7
+        "clock": "2026-03-03T17:40"
       },
       {
         "d": 4,
         "msg": "namjoon",
         "doc": "d_tae_conf",
-        "x": "Taehyung walked into the station on his own today and gave a statement. It’s in Case Files, with the recording."
+        "x": "Taehyung walked into the station on his own today and gave a statement. It’s in Case Files, with the recording.",
+        "phase": 7
       },
       {
         "d": 6,
@@ -618,11 +628,7 @@
         "label": "Sehyun’s side",
         "any": [
           "calls:k_s_0212",
-          "calls:k_s_0215",
-          "calls:k_s_0104",
-          "notes:n_s_3days",
           "cal:ev_s_hyung",
-          "contacts:k_s_hyung",
           "mails:ml_s_schol"
         ]
       },
@@ -630,21 +636,9 @@
         "label": "The other end",
         "any": [
           "calls:k_sj_0212",
-          "calls:k_sj_0215",
-          "calls:k_sj_0104",
-          "m:c_s_hyung:3days",
-          "m:c_s_hyung:promise",
-          "m:c_s_hyung:gotin",
-          "m:c_s_hyung:got1",
-          "m:c_s_hyung:lasthyung",
-          "m:c_s_hyung:mybrother",
-          "m:c_s_hyung:transfer",
-          "m:c_s_hyung:done",
-          "audio:a_sj_vm_s",
-          "contacts:k_sj_s",
-          "contacts:k_sj_mom",
           "cal:ev_sj_visit",
-          "mails:ml_sjw_hr"
+          "mails:ml_sjw_hr",
+          "contacts:k_sj_mom"
         ]
       }
     ],
@@ -654,8 +648,7 @@
         "clock": "2026-03-04T00:40"
       },
       {
-        "d": 0,
-        "flag": "registry_out"
+        "d": 0
       },
       {
         "d": 2,
@@ -672,7 +665,8 @@
             }
           },
           "kind": "device"
-        }
+        },
+        "flag": "registry_out"
       },
       {
         "d": 3,
@@ -689,7 +683,26 @@
         "x": "Namjoon."
       }
     ],
-    "id": "r_family"
+    "id": "r_family",
+    "proofPairs": [
+      [
+        "calls:k_s_0212",
+        "calls:k_sj_0212"
+      ],
+      [
+        "cal:ev_s_hyung",
+        "cal:ev_sj_visit"
+      ],
+      [
+        "mails:ml_s_schol",
+        "mails:ml_sjw_hr"
+      ],
+      [
+        "mails:ml_s_schol",
+        "contacts:k_sj_mom"
+      ]
+    ],
+    "pairFeedback": "Those records do not connect the same person on both sides. Match the calls, the visit plans, or the shared family contact."
   },
   "r_night": {
     "order": 10,
@@ -729,7 +742,11 @@
   },
   "r_photo_date": {
     "order": 11,
-    "req": "in:taehyung",
+    "req": [
+      "in:taehyung",
+      "lead_photo_reported",
+      "lead_yoongi_reported"
+    ],
     "title": "The date on the car photo",
     "ask": "Does the picture circulating outside school belong to February?",
     "brief": "The photo is being shared on X as if it were taken on **10 February**. Find a message identifying a detail in the image and the dated original.",
@@ -882,13 +899,15 @@
         "d": 6,
         "msg": "namjoon",
         "doc": "lx_d_doors",
-        "x": "Only the admin wing has readers. Someone used Ms Ahn’s code to get into the counselling corridor at 21:11 and out at 21:34. She was home in Bundang."
+        "x": "Only the admin wing has readers. Someone used Ms Ahn’s code to get into the counselling corridor at 21:11 and out at 21:34. She was home in Bundang.",
+        "flag": "jae_doors_delivered"
       },
       {
         "d": 5,
         "msg": "namjoon",
         "doc": "lx_d_ahn",
-        "x": "She told Kang the next morning that someone had been in her office. He asked her to keep it to herself while we were there."
+        "x": "She told Kang the next morning that someone had been in her office. He asked her to keep it to herself while we were there.",
+        "flag": "jae_ahn_delivered"
       },
       {
         "d": 6,

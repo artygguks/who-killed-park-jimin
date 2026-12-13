@@ -125,8 +125,13 @@ console.log('PASS: '+n+' spoiler checks.');
   assert.ok(!N.visible(chat,'jaehyun'));
   assert.equal(N.itemInfo('m:c_jaehyun_mingyu:wm32'),null);
   N.S.clock={t:'2026-02-13T23:10',at:Date.now()};
-  N.S.flags['req:r_last']=1;
-  for (const id of ids) assert.ok(N.visible(rec('audio','a_int_'+id),'seokjin_work'));
+  N.S.flags['req:r_last']=1;N.S.flags['phase:2']=1;
+  for (const id of ids) assert.ok(!N.visible(rec('audio','a_int_'+id),'seokjin_work'));
+  N.S.flags.lead_photo_open=1;
+  assert.ok(N.visible(rec('audio','a_int_jaehyun'),'seokjin_work'));
+  assert.ok(!N.visible(rec('audio','a_int_mingyu'),'seokjin_work'));
+  N.S.flags['req:r_social']=1;N.S.flags['phase:6']=1;
+  assert.ok(N.visible(rec('audio','a_int_mingyu'),'seokjin_work'));
   N.S.clock={t:'2026-02-21T02:58',at:Date.now()};
   for (const missing of gate) {
     fresh(Object.fromEntries(gate.filter(x=>x!==missing).map(x=>[x,1])));
@@ -146,7 +151,7 @@ console.log('PASS: '+n+' spoiler checks.');
     assert.ok(chat.msgs.every(m=>m.t<=N.dev(id).now));
   }
   for(const table of ['requests','interviews','deduction','endings']) {
-    assert.ok(!/a_int_jaehyun|a_int_mingyu|c_jaehyun_mingyu|e_witness_phones|dev:jaehyun|dev:mingyu/.test(JSON.stringify(table==='requests'?Object.values(N.BASE.requests).filter(r=>!r.optional):N.BASE[table],(field,value)=>field==='addenda'?undefined:value)),table+' must not depend on supplemental witnesses');
+    assert.ok(!/c_jaehyun_mingyu|e_witness_phones|dev:jaehyun|dev:mingyu/.test(JSON.stringify(table==='requests'?Object.values(N.BASE.requests).filter(r=>!r.optional):N.BASE[table],(field,value)=>field==='addenda'?undefined:value)),table+' must not depend on optional witness phone backups');
   }
-  ok('Optional witness recordings, private chat gates and unchanged required progression');
+  ok('Staged witness recordings, optional phone backups and complete progression');
 }

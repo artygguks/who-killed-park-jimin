@@ -17,7 +17,7 @@ const find=key=>{const [t,id,sub]=key.split(':');return t==='m'?ST.convs[id]?.ms
 const r=ST.requests.r_y_motive; assert.ok(r,'r_y_motive missing');
 for(const x of Object.values(ST.requests)) assert.ok(!JSON.stringify(x.req||'').includes('r_y_motive'),x.id+' must not require the optional Yoongi lead');
 assert.ok(!JSON.stringify(ST.interviews.iv_yoongi.req).includes('y_'),'follow-up must not need the new evidence');
-assert.deepEqual(ST.events.e_y_alibi.when,['req:r_yoongi','req:r_social']);
+assert.deepEqual(ST.events.e_y_alibi.when,['req:r_yoongi','req:r_social','phase:6']);
 // 2. Every source exists, and the blackmail predates the death.
 for(const g of r.groups) for(const k of g.any) assert.ok(find(k),'missing '+k);
 for(const a of ST.interviews.iv_yoongi.addenda) for(const k of a.sources.flat()) assert.ok(find(k),a.id+' missing '+k);
@@ -40,6 +40,8 @@ assert.equal(lines.length,2);
 NS.S=NS.freshState(); NS.S.flags['heard:a_int_yoongi']=1;
 assert.deepEqual(lines.map(l=>NS.ok(l.req)),[true,false]);
 NS.S.flags['ev:e_y_alibi']=1;
+assert.deepEqual(lines.map(l=>NS.ok(l.req)),[true,false]);
+NS.S.flags['view:d_yoongi_alibi']=1;
 assert.deepEqual(lines.map(l=>NS.ok(l.req)),[false,true]);
 // 5. French for every new line the player can read.
 const strings=[r.title,r.ask,r.brief,...r.groups.map(g=>g.label),...r.success.map(s=>s.x),...ST.events.e_y_alibi.do.map(s=>s.x),
