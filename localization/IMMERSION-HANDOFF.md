@@ -1,0 +1,50 @@
+# Native FR / ES immersion follow-up — #145 / #162
+
+Baseline: `d043fccea48fa754e1bbb868d3e81143517c832c` (Claude's verified trilingual release). This is a **partial independent editorial pass**, not a certificate that all 9,242 adaptations are natural. The original source and media are unchanged. French uses metropolitan usage, Spanish uses Spain usage. Author-owned and current field-specific Writer edits retain priority.
+
+## Contextual decisions
+
+| Record(s) | Language | Decision and reason |
+|---|---|---|
+| c_jh/n8 | FR | Restore the more spontaneous prior legacy wording about getting the study room; retire Claude's now-unnecessary display correction. |
+| c_jh/n13 | FR, ES | Replace literal English `snapped at you` with natural apologies for how the speaker addressed the other at lunch; retain the bad mood and level of profanity. |
+| c_jihyun/extra_n6 | ES | Remove mechanical intensifier in the sibling's affectionate line. |
+| c_yoongi/y_sep3, y_dec5 | ES | Dry `jaja` rather than enthusiastic `jajaja` during dismissive or tense replies. |
+| c_center/n34, down | FR, ES | Distinguish amused group-chat reaction from the rapid response about removing a post. |
+| c_x_bus/n1 | ES | Use platform-native RT shorthand in the excited reaction. |
+| c_jimin_jaehyun/n15, n29 | ES | Nervous `jaja` versus longer playful laughter; preserve emotional contrast. |
+| c_tk/freethrow5 | ES | Natural concise encouragement with mild laughter. |
+| c_s_hyung/n4, c_s_anon/n4 | ES | Family aside and anonymous teasing are not equally exuberant laughter. |
+| ch_j2/x, ch_y1/x, ch6_mh1/x | ES | Familiar plural address in social posts, without replacing formal ustedes in institutional copy. |
+| ch_j3/x | FR, ES | Rewrite English-derived syntax in sarcastic tweet; preserve accusation of performative closeness. |
+| po6_u1/x | FR, ES | Align FR bundle with existing natural legacy wording; adapt the handles joke in ES. |
+| rp_bamboo_board/comments/bamboo_relief_push | FR | More natural phrasing in bundled proposal. An inline legacy value exists; see author review below. |
+| w_bamboo/body, rp_bamboo_board/title, rp_bamboo_board/body | ES | Adapt anonymous speech and keep the quoted wording identical in the Reddit references. Avoid assigning the anonymous poster a gender. |
+| devices/sehyun/lock/1/x | ES | Late shift rather than an assumed overnight shift. |
+| d_parking/body, d_yoongi_alibi/body, ml_sjw_hr/body, ml_sj_contractor/body, w_gate/body, w_courier_tip/body, rp_footage_report/comments/footage_who | ES | Consistent parking, valet and backup terminology without altering facts, numbers or quotations. |
+| a_sjw_memo42/lines/2/x, a_sj_parking/place, events/e_fullext/do/3/notify/x, events/e_epi1/do/2/x, events/e_y_alibi/do/0/x, interviews/iv_yoongi/addenda/4/q, photos/p_sj_lot/place, photos/p_y_seating/gen/hand, photos/p_y_seating/alt | ES | Same technical terms in related evidence, captions, subtitles and dialogue. |
+| photos/p_y_seating/alt | FR | Remove repetitive photo description. |
+| Photos album field Recents (21 records in narrative/photo.json) | FR | Récents, not Appels récents. Canonical album keys unchanged. |
+| w_hanseong_stmt25, w_courier_jimin, w_courier_cams, w_hanseong_parents | FR / ES as applicable | In-context press and institutional register. Preserve quoted phrases and uncertainty. |
+| UI / board, People, feeds, recording place, transcript case number | FR / ES | Resolve strings before composition or inside protected presentation nodes; preserve identifiers. Correct tutorial ordenador. |
+
+The exact before/after texts are in the PR diff. For all other fields the status is **not independently reviewed in this follow-up**, not PASS. Prior Claude/Astra coverage and tests remain separately recorded in #145.
+
+## Author review / protected legacy wording
+
+- `rp_bamboo_board/comments/bamboo_relief_push`: the inline French value takes precedence over the new bundled proposal; retain it pending provenance/author approval. Proposed wording is in the catalog.
+- `c_sj_mom/mittens3`: Claude formalized a mother's text by restoring *ne*. Review the existing original and whether the family's writing pattern supports it; do not overwrite author-owned wording.
+- `c_jh/n21`, `c_jimin_jaehyun/n29`, `c_s_anon/n4`, `c_tk/n12`: French legacy laughter is preserved; do not randomize or overwrite it simply to increase variety.
+- Some native French author edits are not attributable from a field snapshot alone. The higher-priority Writer and exact-value guards stay intact. The current repository snapshot has no field-specific localizedEdits; future Writer changes are still supported.
+
+## Voice notes (provisional, from inspected exchanges)
+
+Use laughter for its social function: mild/nervous, ironic, excited, affectionate, or dismissive. Do not equate every English LOL with the same French/Spanish expression. Family chats can be intimate but not necessarily slang-heavy. The center-table group can use short loud reactions and abrupt messages. Private teasing and defensive messages should not be equally emphatic. Professional exchanges and institutional notices keep a professional register. These are contextual observations, not a complete character-by-character style guide.
+
+## Validation / remaining scope
+
+- First CI failure was an isolated harness without NS.field; production source now includes a compatibility fallback. Normal Checks passed at 2e1778c before the subsequent editorial edits.
+- New assertions in test/trilingual.js cover catalog photo labels, case numbers, feed label, recording location and People hint. The strict suite and rendered mobile smoke tests still need confirmation at the final head.
+- Review all remaining long-form Safari fields, police documents, photo descriptions, complete conversations and conditional branches independently. Complete the author-level ledger and individual character communication profiles. Verify all repeated quotations and effective runtime text, not just bundled source.
+- The four older browser specs from Claude's handoff still require triage. No physical iPhone test.
+- Do not merge until the final checks and required teammate review are satisfied. Then sync existing private Writer hosting and verify Pages and exports. No production changes were made by this branch at this checkpoint.
