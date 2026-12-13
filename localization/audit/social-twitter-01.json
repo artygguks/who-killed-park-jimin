@@ -388,20 +388,20 @@
     },
     {
       "key": "posts/ch_c1_yuna/x",
-      "source": "@iseulreports can you blur the two behind the tape please i can tell who they are from the thumbnail",
+      "source": "@moon_iseul can you blur the two behind the tape please i can tell who they are from the thumbnail",
       "locales": {
         "fr": {
           "status": "PASS",
           "reason": "Read in context; no specific issue identified in this AI pass.",
-          "existing": "@iseulreports vous pouvez flouter les deux personnes derrière le ruban svp je les reconnais rien qu'à la miniature",
-          "proposed": "@iseulreports vous pouvez flouter les deux personnes derrière le ruban svp je les reconnais rien qu'à la miniature",
-          "effective": "@iseulreports vous pouvez flouter les deux personnes derrière le ruban svp je les reconnais rien qu'à la miniature"
+          "existing": "@moon_iseul vous pouvez flouter les deux personnes derrière le ruban svp je les reconnais rien qu'à la miniature",
+          "proposed": "@moon_iseul vous pouvez flouter les deux personnes derrière le ruban svp je les reconnais rien qu'à la miniature",
+          "effective": "@moon_iseul vous pouvez flouter les deux personnes derrière le ruban svp je les reconnais rien qu'à la miniature"
         },
         "es": {
           "status": "PASS",
           "reason": "Read in context; no specific issue identified in this AI pass.",
-          "existing": "@iseulreports puede difuminar a los dos que están detrás de la cinta porfa se les reconoce hasta en la miniatura",
-          "proposed": "@iseulreports puede difuminar a los dos que están detrás de la cinta porfa se les reconoce hasta en la miniatura"
+          "existing": "@moon_iseul puede difuminar a los dos que están detrás de la cinta porfa se les reconoce hasta en la miniatura",
+          "proposed": "@moon_iseul puede difuminar a los dos que están detrás de la cinta porfa se les reconoce hasta en la miniatura"
         }
       }
     },
@@ -749,20 +749,20 @@
     },
     {
       "key": "posts/ch_leak_rep/x",
-      "source": "@minho_draws Our article is text only at the top and the video doesn’t autoplay. You won’t see it unless you choose to.",
+      "source": "@minh0_lee Our article is text only at the top and the video doesn’t autoplay. You won’t see it unless you choose to.",
       "locales": {
         "fr": {
           "status": "PASS",
           "reason": "Read in context; no specific issue identified in this AI pass.",
-          "existing": "@minho_draws Notre article commence par le texte et la vidéo ne se lance pas automatiquement. Vous ne la verrez que si vous le souhaitez.",
-          "proposed": "@minho_draws Notre article commence par le texte et la vidéo ne se lance pas automatiquement. Vous ne la verrez que si vous le souhaitez.",
-          "effective": "@minho_draws Notre article commence par le texte et la vidéo ne se lance pas automatiquement. Vous ne la verrez que si vous le souhaitez."
+          "existing": "@minh0_lee Notre article commence par le texte et la vidéo ne se lance pas automatiquement. Vous ne la verrez que si vous le souhaitez.",
+          "proposed": "@minh0_lee Notre article commence par le texte et la vidéo ne se lance pas automatiquement. Vous ne la verrez que si vous le souhaitez.",
+          "effective": "@minh0_lee Notre article commence par le texte et la vidéo ne se lance pas automatiquement. Vous ne la verrez que si vous le souhaitez."
         },
         "es": {
           "status": "PASS",
           "reason": "Read in context; no specific issue identified in this AI pass.",
-          "existing": "@minho_draws Nuestro artículo empieza con el texto y el vídeo no se reproduce automáticamente. Solo lo verás si decides hacerlo.",
-          "proposed": "@minho_draws Nuestro artículo empieza con el texto y el vídeo no se reproduce automáticamente. Solo lo verás si decides hacerlo."
+          "existing": "@minh0_lee Nuestro artículo empieza con el texto y el vídeo no se reproduce automáticamente. Solo lo verás si decides hacerlo.",
+          "proposed": "@minh0_lee Nuestro artículo empieza con el texto y el vídeo no se reproduce automáticamente. Solo lo verás si decides hacerlo."
         }
       }
     }

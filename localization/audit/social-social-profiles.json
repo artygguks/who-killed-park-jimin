@@ -749,39 +749,39 @@
     },
     {
       "key": "profiles/pf_x_seoyoung/bio",
-      "source": "council stuff goes to @HSCdesk please",
+      "source": "council stuff goes to @hs_council please",
       "locales": {
         "fr": {
           "status": "PASS",
           "reason": "Read in context; no specific issue identified in this AI pass.",
-          "existing": "pour les trucs du conseil c'est @HSCdesk stp",
-          "proposed": "pour les trucs du conseil c'est @HSCdesk stp",
-          "effective": "pour les trucs du conseil c'est @HSCdesk stp"
+          "existing": "pour les trucs du conseil c'est @hs_council stp",
+          "proposed": "pour les trucs du conseil c'est @hs_council stp",
+          "effective": "pour les trucs du conseil c'est @hs_council stp"
         },
         "es": {
           "status": "PASS",
           "reason": "Read in context; no specific issue identified in this AI pass.",
-          "existing": "para cosas del consejo escribid a @HSCdesk pls",
-          "proposed": "para cosas del consejo escribid a @HSCdesk pls"
+          "existing": "para cosas del consejo escribid a @hs_council pls",
+          "proposed": "para cosas del consejo escribid a @hs_council pls"
         }
       }
     },
     {
       "key": "profiles/pf_x_jaehyun/bio",
-      "source": "yearbook is @contactsheet pls i just take the pics",
+      "source": "yearbook is @solfilm_ pls i just take the pics",
       "locales": {
         "fr": {
           "status": "PASS",
           "reason": "Read in context; no specific issue identified in this AI pass.",
-          "existing": "pour l'album c'est @contactsheet svp moi je prends juste les photos",
-          "proposed": "pour l'album c'est @contactsheet svp moi je prends juste les photos",
-          "effective": "pour l'album c'est @contactsheet svp moi je prends juste les photos"
+          "existing": "pour l'album c'est @solfilm_ svp moi je prends juste les photos",
+          "proposed": "pour l'album c'est @solfilm_ svp moi je prends juste les photos",
+          "effective": "pour l'album c'est @solfilm_ svp moi je prends juste les photos"
         },
         "es": {
           "status": "PASS",
           "reason": "Read in context; no specific issue identified in this AI pass.",
-          "existing": "el anuario es @contactsheet pls yo solo hago las fotos",
-          "proposed": "el anuario es @contactsheet pls yo solo hago las fotos"
+          "existing": "el anuario es @solfilm_ pls yo solo hago las fotos",
+          "proposed": "el anuario es @solfilm_ pls yo solo hago las fotos"
         }
       }
     },

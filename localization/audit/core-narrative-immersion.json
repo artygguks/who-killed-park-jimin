@@ -4700,17 +4700,17 @@
     {
       "path": "localization/narrative/details.json",
       "key": "photos/p_hidden_sehyun/meta/extra/0/1",
-      "source": "Instagram DM → lee.jaehyun, 21:31",
+      "source": "Instagram DM → jae_hyunn, 21:31",
       "locales": {
         "fr": {
           "status": "PASS_BUNDLED",
-          "existing": "MP Instagram → lee.jaehyun, 21 h 31",
-          "proposed": "MP Instagram → lee.jaehyun, 21 h 31"
+          "existing": "MP Instagram → jae_hyunn, 21 h 31",
+          "proposed": "MP Instagram → jae_hyunn, 21 h 31"
         },
         "es": {
           "status": "PASS_BUNDLED",
-          "existing": "Mensaje de Instagram → lee.jaehyun, 21:31",
-          "proposed": "Mensaje de Instagram → lee.jaehyun, 21:31"
+          "existing": "Mensaje de Instagram → jae_hyunn, 21:31",
+          "proposed": "Mensaje de Instagram → jae_hyunn, 21:31"
         }
       }
     },
@@ -8134,17 +8134,17 @@
     {
       "path": "localization/narrative/people.json",
       "key": "devices/jimin/lock/2/x",
-      "source": "lee.jaehyun and 211 others liked your post.",
+      "source": "jae_hyunn and 211 others liked your post.",
       "locales": {
         "fr": {
           "status": "EDITED_BUNDLED",
           "existing": "Lee.jaehyun et 211 autres ont aimé votre poste.",
-          "proposed": "lee.jaehyun et 211 autres personnes ont aimé ta publication."
+          "proposed": "jae_hyunn et 211 autres personnes ont aimé ta publication."
         },
         "es": {
           "status": "PASS_BUNDLED",
-          "existing": "A lee.jaehyun y a 211 personas más les gustó tu publicación.",
-          "proposed": "A lee.jaehyun y a 211 personas más les gustó tu publicación."
+          "existing": "A jae_hyunn y a 211 personas más les gustó tu publicación.",
+          "proposed": "A jae_hyunn y a 211 personas más les gustó tu publicación."
         }
       }
     },

@@ -1,7 +1,7 @@
 {
   "rp_first_reports": {
     "id": "rp_first_reports",
-    "by": "paperclock",
+    "by": "Brief_Fig_4821",
     "t": "2026-02-11T11:09",
     "title": "Courier: Park Jimin found dead at Hanseong Academy",
     "body": "Linking the Courier's first article here because the version going around in my group chat is cropped. A student was found in the courtyard a little after 5am today (11 Feb). Police haven't ruled anything out.\n\nPlease put updates in the comments with a link, not another screenshot. I'll try to keep the timeline current.",
@@ -18,7 +18,7 @@
     "comments": [
       {
         "id": "courier_quote",
-        "by": "sourceorblank",
+        "by": "justhere2read",
         "t": "2026-02-11T11:19",
         "body": "Did anybody else spend five minutes looking for the police statement? It's half a sentence in para 2. The rest is the school.",
         "fr": {
@@ -33,7 +33,7 @@
       {
         "id": "courier_pin",
         "parent": "courier_quote",
-        "by": "secondcupmod",
+        "by": "mapo_mod",
         "t": "2026-02-11T11:25",
         "body": "Mod note: no students’ accounts, no photos from group chats. If the article changes, link the update. — mods",
         "fr": {
@@ -46,7 +46,7 @@
       },
       {
         "id": "first_council",
-        "by": "latecommuter",
+        "by": "sleepysoju",
         "t": "2026-02-11T14:32",
         "body": "oh good they've got a bunch of cameras pointed at the kids coming out. that'll help",
         "fr": {
@@ -58,7 +58,7 @@
       },
       {
         "id": "first_gangnam",
-        "by": "stationexitfive",
+        "by": "seoulite_84",
         "t": "2026-02-11T14:51",
         "body": "My sister did the Hanseong interviews twice. My parents still bring up how much the prep cost and she didn't even get in. I'm surprised this hasn't made national news yet.",
         "fr": {
@@ -70,7 +70,7 @@
       },
       {
         "id": "first_follow",
-        "by": "tinysidetab",
+        "by": "Odd-Piano-6813",
         "t": "2026-02-11T15:40",
         "body": "following, thanks for keeping track of this",
         "fr": {
@@ -82,7 +82,7 @@
       },
       {
         "id": "first_timeline",
-        "by": "paperclock",
+        "by": "Brief_Fig_4821",
         "t": "2026-02-11T16:05",
         "body": "Timeline so far (Seoul time):\n- Wed 11 Feb, shortly after 05:00: found by staff (school, via Courier)\n- 11:02: Courier report\n- 13:00: principal’s statement\n- 14:10: Courier update, students told to stay in residence halls\nI’ll add sources as they come.",
         "fr": {
@@ -98,7 +98,7 @@
       {
         "id": "first_privilege",
         "parent": "first_council",
-        "by": "platformsoft",
+        "by": "jiyunish",
         "t": "2026-02-11T14:37",
         "body": "I mean, as a parent I would WANT them to keep reporters away from my kid. That's not evidence of a cover up.",
         "fr": {
@@ -111,7 +111,7 @@
       {
         "id": "first_privilege_r",
         "parent": "first_privilege",
-        "by": "latecommuter",
+        "by": "sleepysoju",
         "t": "2026-02-11T14:42",
         "body": "yeah i mean get them away from the kids. would still like to hear from someone who doesn't work for hanseong",
         "fr": {
@@ -124,7 +124,7 @@
       {
         "id": "first_privilege_r2",
         "parent": "first_privilege_r",
-        "by": "sourceorblank",
+        "by": "justhere2read",
         "t": "2026-02-11T14:49",
         "body": "Same. Where are people getting the cover-up thing from though? Did I miss an update?",
         "fr": {
@@ -137,7 +137,7 @@
       {
         "id": "first_privilege_r3",
         "parent": "first_privilege_r2",
-        "by": "receiptfolder",
+        "by": "throwaway_02819",
         "t": "2026-02-11T15:07",
         "body": "by that logic we might as well shut the sub until the police release their report",
         "fr": {
@@ -151,7 +151,7 @@
   },
   "rp_school_statement": {
     "id": "rp_school_statement",
-    "by": "stationexitfive",
+    "by": "seoulite_84",
     "t": "2026-02-11T13:06",
     "title": "The principal’s statement is up",
     "body": "Read the principal's statement and honestly it rubbed me the wrong way. Most of it is about cooperating with police and respecting the family's privacy. There's the line about counselling in Hall A, but these kids have to walk past that courtyard every morning.\n\nDoes anyone here have experience with boarding schools? Is this how they normally handle something like this?",
@@ -168,7 +168,7 @@
     "comments": [
       {
         "id": "school_tone",
-        "by": "latecommuter",
+        "by": "sleepysoju",
         "t": "2026-02-11T13:12",
         "body": "sorry if this is dumb but is 'cooperating fully' an actual legal term or just PR speak",
         "fr": {
@@ -183,7 +183,7 @@
       {
         "id": "statement_limits",
         "parent": "school_tone",
-        "by": "sourceorblank",
+        "by": "justhere2read",
         "t": "2026-02-11T13:18",
         "body": "PR speak. You can say you're cooperating fully regardless of what records you've actually handed over.",
         "fr": {
@@ -197,7 +197,7 @@
       },
       {
         "id": "statement_removed",
-        "by": "hangangjogger",
+        "by": "mangoice00",
         "t": "2026-02-11T13:27",
         "body": "[Removed by moderators]",
         "fr": {
@@ -211,7 +211,7 @@
       {
         "id": "statement_mod",
         "parent": "statement_removed",
-        "by": "secondcupmod",
+        "by": "mapo_mod",
         "t": "2026-02-11T13:29",
         "body": "Removed under rule 2. Please stop posting a student’s name, however sure you are. — mods",
         "fr": {
@@ -224,7 +224,7 @@
       },
       {
         "id": "statement_everything",
-        "by": "greywindowbus",
+        "by": "dontmindme_321",
         "t": "2026-02-11T14:40",
         "body": "“He had everything to live for.” Is that a normal thing to put in a school announcement? It sounds odd to me in English.",
         "fr": {
@@ -238,7 +238,7 @@
       },
       {
         "id": "statement_everything_r",
-        "by": "sourceorblank",
+        "by": "justhere2read",
         "t": "2026-02-11T14:58",
         "body": "It's pretty standard. I doubt Kang even wrote it himself.",
         "fr": {
@@ -252,7 +252,7 @@
       {
         "id": "school_everything_push",
         "parent": "statement_everything_r",
-        "by": "greywindowbus",
+        "by": "dontmindme_321",
         "t": "2026-02-11T15:08",
         "body": "Fair. It just bothered me. How would they know what was going on in his life after half a day?",
         "fr": {
@@ -265,7 +265,7 @@
       {
         "id": "school_everything_parent",
         "parent": "school_everything_push",
-        "by": "platformsoft",
+        "by": "jiyunish",
         "t": "2026-02-11T15:26",
         "body": "I think they're trying to address the kids who knew him, not a Reddit thread.",
         "fr": {
@@ -278,7 +278,7 @@
       {
         "id": "school_everything_reply",
         "parent": "school_everything_parent",
-        "by": "rooftopreceipt",
+        "by": "sundayinbusan",
         "t": "2026-02-11T15:39",
         "body": "They put it on the front page of the school website lol. Who do you think they expected to read it?",
         "fr": {
@@ -292,7 +292,7 @@
   },
   "rp_camera_gap": {
     "id": "rp_camera_gap",
-    "by": "rooftopreceipt",
+    "by": "sundayinbusan",
     "t": "2026-02-12T09:39",
     "title": "The roof cameras were “broken” for nine days and nobody fixed them. This was not an accident.",
     "body": "Feb 1 they call someone. Feb 16 is the first time anybody can come out. Seriously? For what we pay in fees I'd expect the guy to be standing there the next morning.\n\nAnd they found room in that email to tell us what to say to the press but somehow forgot to mention the cameras.",
@@ -309,7 +309,7 @@
     "comments": [
       {
         "id": "camera_whole_school",
-        "by": "latecommuter",
+        "by": "sleepysoju",
         "t": "2026-02-12T09:48",
         "body": "wait so the WHOLE campus had no cameras for two weeks??",
         "fr": {
@@ -324,7 +324,7 @@
       {
         "id": "camera_scope",
         "parent": "camera_whole_school",
-        "by": "paperclock",
+        "by": "Brief_Fig_4821",
         "t": "2026-02-12T12:06",
         "body": "No. The Courier corrected that at 11:40. Only the main building’s roof-access cameras. The school says the gates and the residence halls were working.",
         "fr": {
@@ -340,7 +340,7 @@
       {
         "id": "camera_retract",
         "parent": "camera_scope",
-        "by": "latecommuter",
+        "by": "sleepysoju",
         "t": "2026-02-12T12:19",
         "body": "well shit. sent my sister the wrong version. thanks for the correction",
         "fr": {
@@ -354,7 +354,7 @@
       },
       {
         "id": "camera_timeline",
-        "by": "sourceorblank",
+        "by": "justhere2read",
         "t": "2026-02-12T12:27",
         "body": "The 1st is when they reported it. The 16th is the appointment. Where does it say the school turned down an earlier one?",
         "fr": {
@@ -368,7 +368,7 @@
       },
       {
         "id": "camera_agree",
-        "by": "latecommuter",
+        "by": "sleepysoju",
         "t": "2026-02-12T10:02",
         "body": "my mum would've been on the phone every day until they came lol",
         "fr": {
@@ -380,7 +380,7 @@
       },
       {
         "id": "camera_local",
-        "by": "stationexitfive",
+        "by": "seoulite_84",
         "t": "2026-02-12T10:20",
         "body": "I live in Gangnam. With the amount this school charges I'd have expected them to get someone out sooner too tbh.",
         "fr": {
@@ -392,7 +392,7 @@
       },
       {
         "id": "camera_whom",
-        "by": "rooftopreceipt",
+        "by": "sundayinbusan",
         "t": "2026-02-12T12:40",
         "body": "Where does it say they even ASKED for an earlier one? You're taking the school's word for the whole thing anyway.",
         "fr": {
@@ -405,7 +405,7 @@
       },
       {
         "id": "camera_convinced",
-        "by": "platformsoft",
+        "by": "jiyunish",
         "t": "2026-02-12T13:15",
         "body": "I thought OP was reaching until I checked my email. They went into detail about which door to use to pick up our children. Nothing about the cameras.",
         "fr": {
@@ -417,7 +417,7 @@
       },
       {
         "id": "camera_homepage",
-        "by": "tinysidetab",
+        "by": "Odd-Piano-6813",
         "t": "2026-02-13T08:51",
         "body": "Did anyone actually read the school site? They put up a notice on Feb 3 with both dates. If they were covering up the fault why would they advertise it?",
         "fr": {
@@ -431,7 +431,7 @@
       },
       {
         "id": "camera_papertrail",
-        "by": "rooftopreceipt",
+        "by": "sundayinbusan",
         "t": "2026-02-13T09:20",
         "body": "paper trail. happens all the time",
         "fr": {
@@ -444,7 +444,7 @@
       },
       {
         "id": "camera_anyone",
-        "by": "sourceorblank",
+        "by": "justhere2read",
         "t": "2026-02-13T09:41",
         "body": "I found it by googling the school and “repairs”. You didn't even need a school login.",
         "fr": {
@@ -457,7 +457,7 @@
       },
       {
         "id": "camera_revisit",
-        "by": "paperclock",
+        "by": "Brief_Fig_4821",
         "t": "2026-03-16T09:02",
         "body": "Coming back to this thread after today’s report. The camera that mattered turned out to be a 2025 roof camera, the one the school said wasn’t working the night Choi Sehyun died. This thread was about the 2026 fault. Different year, different claim. Leaving this here for anyone who saved the original post.",
         "fr": {
@@ -473,7 +473,7 @@
       {
         "id": "camera_contract",
         "parent": "camera_whom",
-        "by": "tinysidetab",
+        "by": "Odd-Piano-6813",
         "t": "2026-02-12T12:53",
         "body": "Genuine question, if they put up the email from the contractor tomorrow would you believe it?",
         "fr": {
@@ -486,7 +486,7 @@
       {
         "id": "camera_contract_r",
         "parent": "camera_contract",
-        "by": "rooftopreceipt",
+        "by": "sundayinbusan",
         "t": "2026-02-12T13:03",
         "body": "Depends. Did anyone reply asking if the guy could come sooner? I'd love to see that email.",
         "fr": {
@@ -499,7 +499,7 @@
       {
         "id": "camera_contract_r2",
         "parent": "camera_contract_r",
-        "by": "sourceorblank",
+        "by": "justhere2read",
         "t": "2026-02-12T13:11",
         "body": "Your title literally says “This was not an accident.” How did we get from there to chasing up a repair guy?",
         "fr": {
@@ -512,7 +512,7 @@
       {
         "id": "camera_contract_r3",
         "parent": "camera_contract_r2",
-        "by": "rooftopreceipt",
+        "by": "sundayinbusan",
         "t": "2026-02-12T13:28",
         "body": "well i can't edit a title can i. still think there's more to it",
         "fr": {
@@ -525,7 +525,7 @@
       {
         "id": "camera_notice_push",
         "parent": "camera_papertrail",
-        "by": "platformsoft",
+        "by": "jiyunish",
         "t": "2026-02-13T10:01",
         "body": "Genuinely curious what you'd be saying if someone had checked on the 3rd and the notice WASN'T there.",
         "fr": {
@@ -541,7 +541,7 @@
       {
         "id": "camera_notice_push_r",
         "parent": "camera_notice_push",
-        "by": "rooftopreceipt",
+        "by": "sundayinbusan",
         "t": "2026-02-13T10:18",
         "body": "That I'd like them to fix the damn cameras. Same as now.",
         "fr": {
@@ -556,7 +556,7 @@
   },
   "rp_resignation": {
     "id": "rp_resignation",
-    "by": "stationexitfive",
+    "by": "seoulite_84",
     "t": "2026-03-18T10:03",
     "title": "Mayor Park has resigned",
     "body": "Mayor Park is stepping down immediately. Short statement at City Hall, no questions. He named Choi Sehyun.",
@@ -577,7 +577,7 @@
     "comments": [
       {
         "id": "resign_questions",
-        "by": "rooftopreceipt",
+        "by": "sundayinbusan",
         "t": "2026-03-18T10:04",
         "body": "20 cameras and not a single question answered. amazing",
         "fr": {
@@ -596,7 +596,7 @@
       {
         "id": "resign_reply",
         "parent": "resign_questions",
-        "by": "paperclock",
+        "by": "Brief_Fig_4821",
         "t": "2026-03-18T10:13",
         "body": "Added to the timeline. Still no answers about Jimin's death.",
         "fr": {
@@ -614,7 +614,7 @@
       },
       {
         "id": "resign_name",
-        "by": "platformsoft",
+        "by": "jiyunish",
         "t": "2026-03-18T10:40",
         "body": "When he said Sehyun's name I had to go back and play it again. I was so sure he'd just say “the student”.",
         "fr": {
@@ -630,7 +630,7 @@
       },
       {
         "id": "resign_unease",
-        "by": "rooftopreceipt",
+        "by": "sundayinbusan",
         "t": "2026-03-18T11:02",
         "body": "And the police case on his son? Still nothing. Footage on Monday, resignation on Wednesday, and not one word from the police since February.",
         "fr": {
@@ -647,7 +647,7 @@
       {
         "id": "resign_accountability",
         "parent": "resign_unease",
-        "by": "platformsoft",
+        "by": "jiyunish",
         "t": "2026-03-18T11:19",
         "body": "He took zero questions. I'd have liked to hear someone ask him about his son too.",
         "fr": {
@@ -661,7 +661,7 @@
   },
   "rp_arrest": {
     "id": "rp_arrest",
-    "by": "paperclock",
+    "by": "Brief_Fig_4821",
     "t": "2026-03-14T09:35",
     "title": "Courier: the detective who led the investigation has been charged",
     "body": "Courier: Kim Seokjin, 33, the detective who led the original investigation, has been charged with murder. Police say he was the older half-brother of Choi Sehyun.\n\nLinking it so people read the article and not just the headline.",
@@ -679,7 +679,7 @@
     "comments": [
       {
         "id": "arrest_caution",
-        "by": "secondcupmod",
+        "by": "mapo_mod",
         "t": "2026-03-14T09:38",
         "body": "Reminder: no doxxing. We'll lock the thread if people start posting personal accounts or looking for relatives. Discuss the article, please.",
         "fr": {
@@ -695,7 +695,7 @@
       },
       {
         "id": "arrest_reread",
-        "by": "latecommuter",
+        "by": "sleepysoju",
         "t": "2026-03-14T09:43",
         "body": "went back to my old comments and genuinely want to delete half of them. i was so fucking certain",
         "fr": {
@@ -711,7 +711,7 @@
       },
       {
         "id": "arrest_nobody",
-        "by": "platformsoft",
+        "by": "jiyunish",
         "t": "2026-03-14T09:58",
         "body": "Someone screenshotted that February thread before the mods got to it. My daughter just showed it to me. The students' names are still on there.",
         "fr": {
@@ -723,7 +723,7 @@
       },
       {
         "id": "arrest_right_wrong",
-        "by": "rooftopreceipt",
+        "by": "sundayinbusan",
         "t": "2026-03-14T10:20",
         "body": "Well. I was right that it wasn't an accident and spectacularly wrong about who.",
         "fr": {
@@ -735,7 +735,7 @@
       },
       {
         "id": "arrest_notice",
-        "by": "tinysidetab",
+        "by": "Odd-Piano-6813",
         "t": "2026-03-14T10:44",
         "body": "the school put the camera fault on its own website on 3 february. anyone could read it. i keep thinking about that.",
         "fr": {
@@ -749,7 +749,7 @@
       },
       {
         "id": "arrest_justice",
-        "by": "stationexitfive",
+        "by": "seoulite_84",
         "t": "2026-03-14T11:30",
         "body": "The mayor’s office called it “justice for our son.” Read the second paragraph again and tell me that’s simple.",
         "fr": {
@@ -764,7 +764,7 @@
       {
         "id": "arrest_rethink",
         "parent": "arrest_right_wrong",
-        "by": "sourceorblank",
+        "by": "justhere2read",
         "t": "2026-03-14T10:38",
         "body": "You were naming kids last month. Can you at least go back and take those comments down? Also, charged. We haven't had a trial yet.",
         "fr": {
@@ -778,7 +778,7 @@
   },
   "rp_footage_report": {
     "id": "rp_footage_report",
-    "by": "paperclock",
+    "by": "Brief_Fig_4821",
     "t": "2026-03-16T08:18",
     "title": "The footage is from February 2025. Different case.",
     "body": "Getting a lot of messages about this. The tip went to the school board. The Courier says the video shows three students around Choi Sehyun on the roof for nearly fifteen minutes. Sources named Park Jimin as one of them.\n\nIf you have the thread from February bookmarked, I've added the link there too.",
@@ -796,7 +796,7 @@
     "comments": [
       {
         "id": "footage_dates",
-        "by": "latecommuter",
+        "by": "sleepysoju",
         "t": "2026-03-16T08:19",
         "body": "oh fuck it was the 2025 footage. i was thinking of this year's cameras",
         "fr": {
@@ -810,7 +810,7 @@
       },
       {
         "id": "footage_source",
-        "by": "sourceorblank",
+        "by": "justhere2read",
         "t": "2026-03-16T08:20",
         "body": "The board received the footage, not this subreddit. Nobody here can verify what the full video shows.",
         "fr": {
@@ -825,7 +825,7 @@
       },
       {
         "id": "footage_mod",
-        "by": "secondcupmod",
+        "by": "mapo_mod",
         "t": "2026-03-16T08:24",
         "body": "Please stop asking for the video. No requests for copies or guesses about the identities of the other students. We're removing those comments.",
         "fr": {
@@ -838,7 +838,7 @@
       },
       {
         "id": "footage_mirror",
-        "by": "platformsoft",
+        "by": "jiyunish",
         "t": "2026-03-16T09:30",
         "body": "Imagine being in that school reading this a year later. Everyone online got to close the tab and move on. The students had to go back to class.",
         "fr": {
@@ -850,7 +850,7 @@
       },
       {
         "id": "footage_closed",
-        "by": "stationexitfive",
+        "by": "seoulite_84",
         "t": "2026-03-16T09:48",
         "body": "They closed his case in THREE DAYS. I keep coming back to that.",
         "fr": {
@@ -864,7 +864,7 @@
       },
       {
         "id": "footage_who",
-        "by": "receiptfolder",
+        "by": "throwaway_02819",
         "t": "2026-03-16T10:05",
         "body": "So who sent the tip? Someone knew about a backup server “few knew existed.”",
         "fr": {
@@ -878,7 +878,7 @@
       },
       {
         "id": "footage_who_r",
-        "by": "sourceorblank",
+        "by": "justhere2read",
         "t": "2026-03-16T10:20",
         "body": "If they named them in the article it wouldn't be much of an anonymous tip.",
         "fr": {
@@ -892,7 +892,7 @@
       {
         "id": "footage_accountability",
         "parent": "footage_closed",
-        "by": "rooftopreceipt",
+        "by": "sundayinbusan",
         "t": "2026-03-16T10:02",
         "body": "Three days. People kept saying we had to wait for the authorities because they knew better than us. That argument doesn't sit right with me anymore.",
         "fr": {
@@ -905,7 +905,7 @@
       {
         "id": "footage_accountability_r",
         "parent": "footage_accountability",
-        "by": "sourceorblank",
+        "by": "justhere2read",
         "t": "2026-03-16T10:29",
         "body": "I was one of those people. I thought three days was a typo when I read it this morning.",
         "fr": {
@@ -919,7 +919,7 @@
   },
   "rp_school_review": {
     "id": "rp_school_review",
-    "by": "stationexitfive",
+    "by": "seoulite_84",
     "t": "2026-03-19T09:10",
     "title": "Hanseong announces an independent review",
     "body": "New statement from the board. They're announcing an independent review of their anti-bullying policy, a counsellor specifically for scholarship students and a memorial assembly for Sehyun on Monday.\n\nSaving the original here in case the wording changes later.",
@@ -937,7 +937,7 @@
     "comments": [
       {
         "id": "review_followup",
-        "by": "receiptfolder",
+        "by": "throwaway_02819",
         "t": "2026-03-19T09:33",
         "body": "I work in a school. What I want to know is if the kids can go directly to the new counsellor or if they have to ask their homeroom teacher first. Huge difference in practice.",
         "fr": {
@@ -951,7 +951,7 @@
       },
       {
         "id": "review_dates",
-        "by": "tinysidetab",
+        "by": "Odd-Piano-6813",
         "t": "2026-03-19T09:52",
         "body": "Monday’s the memorial, for anyone adding dates to the timeline. The statement doesn’t give a date for the review findings.",
         "fr": {
@@ -966,7 +966,7 @@
       {
         "id": "review_skeptic",
         "parent": "review_followup",
-        "by": "rooftopreceipt",
+        "by": "sundayinbusan",
         "t": "2026-03-19T10:05",
         "body": "Who is actually conducting the review? I don't see any names in the statement.",
         "fr": {
@@ -979,7 +979,7 @@
       {
         "id": "review_skeptic_r",
         "parent": "review_skeptic",
-        "by": "platformsoft",
+        "by": "jiyunish",
         "t": "2026-03-19T10:32",
         "body": "I give it a week before somebody spots a kid going into that office and the whole class knows who's on a scholarship.",
         "fr": {
@@ -993,7 +993,7 @@
   },
   "rp_memorial_plaque": {
     "id": "rp_memorial_plaque",
-    "by": "tinysidetab",
+    "by": "Odd-Piano-6813",
     "t": "2026-09-14T09:21",
     "title": "His name is on the wall now",
     "body": "Six months on. A bronze plaque for Choi Sehyun in the main hall, a forty-page anti-bullying policy, a counsellor for scholarship students. The Courier also says the police case on Park Jimin was closed in March. No signs of foul play.",
@@ -1011,7 +1011,7 @@
     "comments": [
       {
         "id": "plaque_closure",
-        "by": "paperclock",
+        "by": "Brief_Fig_4821",
         "t": "2026-09-14T09:37",
         "body": "March. I've had the case down as open on the timeline for six months. Sorry, fixing it now.",
         "fr": {
@@ -1025,7 +1025,7 @@
       },
       {
         "id": "plaque_pause",
-        "by": "latecommuter",
+        "by": "sleepysoju",
         "t": "2026-09-14T09:52",
         "body": "i know it's just a plaque but i can't stop thinking about his mom seeing his name there",
         "fr": {
@@ -1039,7 +1039,7 @@
       },
       {
         "id": "plaque_accident",
-        "by": "latecommuter",
+        "by": "sleepysoju",
         "t": "2026-09-14T10:02",
         "body": "so that's it?? case closed and we just move on??",
         "fr": {
@@ -1051,7 +1051,7 @@
       },
       {
         "id": "plaque_accident_r",
-        "by": "sourceorblank",
+        "by": "justhere2read",
         "t": "2026-09-14T10:15",
         "body": "That's the first I've seen of it too. Did anyone here actually see a closure announcement in March?",
         "fr": {
@@ -1066,7 +1066,7 @@
       },
       {
         "id": "plaque_convenient",
-        "by": "rooftopreceipt",
+        "by": "sundayinbusan",
         "t": "2026-09-14T10:31",
         "body": "Closed in March. The same month the footage came out and the mayor resigned. Convenient.",
         "fr": {
@@ -1079,7 +1079,7 @@
       },
       {
         "id": "plaque_counsellor",
-        "by": "greywindowbus",
+        "by": "dontmindme_321",
         "t": "2026-09-14T11:10",
         "body": "“The first adult here who actually notices.” I hope this is true for the next one.",
         "fr": {
@@ -1094,7 +1094,7 @@
       {
         "id": "plaque_closure_push",
         "parent": "plaque_convenient",
-        "by": "platformsoft",
+        "by": "jiyunish",
         "t": "2026-09-14T11:15",
         "body": "I've been checking this sub every few weeks since February and somehow I found out in an article about a plaque.",
         "fr": {
@@ -1108,7 +1108,7 @@
   },
   "rp_october_trial": {
     "id": "rp_october_trial",
-    "by": "receiptfolder",
+    "by": "throwaway_02819",
     "t": "2026-09-14T09:15",
     "title": "The trial is due to open in October",
     "body": "Kim Seokjin’s trial opens in October. Hanseong has put up a plaque for Choi Sehyun and declined to comment. Mr. Park, who resigned as mayor in March, is expected to attend every day.",
@@ -1126,7 +1126,7 @@
     "comments": [
       {
         "id": "trial_mod",
-        "by": "secondcupmod",
+        "by": "mapo_mod",
         "t": "2026-09-14T09:24",
         "body": "A reminder before this thread gets out of hand: a trial date isn't a conviction. No reposting February's suspect lists.",
         "fr": {
@@ -1141,7 +1141,7 @@
       },
       {
         "id": "trial_timeline",
-        "by": "stationexitfive",
+        "by": "seoulite_84",
         "t": "2026-09-14T09:45",
         "body": "Does anyone have the actual date in October? All I can find is “next month”.",
         "fr": {
@@ -1155,7 +1155,7 @@
       },
       {
         "id": "trial_divided",
-        "by": "stationexitfive",
+        "by": "seoulite_84",
         "t": "2026-09-14T10:05",
         "body": "This has become a whole argument in my family. My uncle thinks the detective should never go to trial and my aunt has basically stopped talking to him.",
         "fr": {
@@ -1169,7 +1169,7 @@
       },
       {
         "id": "trial_both",
-        "by": "platformsoft",
+        "by": "jiyunish",
         "t": "2026-09-14T10:40",
         "body": "Two boys from the same school, a year apart, and a plaque for only one of them. I don’t know what I expected.",
         "fr": {
@@ -1182,7 +1182,7 @@
       {
         "id": "trial_both_push",
         "parent": "trial_both",
-        "by": "greywindowbus",
+        "by": "dontmindme_321",
         "t": "2026-09-14T11:02",
         "body": "Why does it have to be one or the other? Putting up a plaque for Sehyun doesn't mean Jimin's death doesn't matter.",
         "fr": {
@@ -1196,7 +1196,7 @@
   },
   "rp_hall_a_update": {
     "id": "rp_hall_a_update",
-    "by": "platformsoft",
+    "by": "jiyunish",
     "t": "2026-02-11T15:02",
     "title": "The afternoon update mentions Hall A",
     "body": "Missed this earlier, thought I'd post it in case anyone else did. Courier updated at 14:10. They're saying students have been told to stay in their residence halls and counselling is in Hall A. The school statement also mentions Hall A. Both links are above.",
@@ -1214,7 +1214,7 @@
     "comments": [
       {
         "id": "hall_a_query",
-        "by": "greywindowbus",
+        "by": "dontmindme_321",
         "t": "2026-02-11T15:11",
         "body": "Sorry, English isn't my first language. Does that include the students who don't live at the school?",
         "fr": {
@@ -1229,7 +1229,7 @@
       {
         "id": "hall_a_scope",
         "parent": "hall_a_query",
-        "by": "platformsoft",
+        "by": "jiyunish",
         "t": "2026-02-11T15:18",
         "body": "Not clear from the article unfortunately. The counselling is for everyone according to the school.",
         "fr": {
@@ -1245,7 +1245,7 @@
       {
         "id": "hall_a_lockdown",
         "parent": "hall_a_scope",
-        "by": "latecommuter",
+        "by": "sleepysoju",
         "t": "2026-02-11T15:26",
         "body": "i was a boarder at another school. being told to stay in your room when something awful happens feels like being punished for it",
         "fr": {
@@ -1258,7 +1258,7 @@
       {
         "id": "hall_a_lockdown_r",
         "parent": "hall_a_lockdown",
-        "by": "stationexitfive",
+        "by": "seoulite_84",
         "t": "2026-02-11T15:41",
         "body": "To be fair, would you want them going home through that crowd of reporters? We have no idea what's going on inside.",
         "fr": {
@@ -1271,7 +1271,7 @@
       {
         "id": "hall_a_lockdown_r2",
         "parent": "hall_a_lockdown_r",
-        "by": "greywindowbus",
+        "by": "dontmindme_321",
         "t": "2026-02-11T16:02",
         "body": "I was thinking about the kids who have to share a room. Where do you go if you want to cry on your own?",
         "fr": {
@@ -1285,7 +1285,7 @@
   },
   "rp_family_letter": {
     "id": "rp_family_letter",
-    "by": "latecommuter",
+    "by": "sleepysoju",
     "t": "2026-02-11T20:03",
     "title": "The school’s letter to parents says “tragic accident.” Did the police already decide?",
     "body": "Just saw the email sent to parents. They actually use the words “a tragic accident.” Did I miss an update from the police somewhere??",
@@ -1302,7 +1302,7 @@
     "comments": [
       {
         "id": "family_letter_scope",
-        "by": "sourceorblank",
+        "by": "justhere2read",
         "t": "2026-02-11T20:16",
         "body": "Read the whole sentence. The school is “treating this as a tragic accident while the police complete their enquiries.” That’s the school’s word. The only police line anywhere is still “haven’t ruled anything out.”",
         "fr": {
@@ -1318,7 +1318,7 @@
       {
         "id": "family_letter_retraction",
         "parent": "family_letter_scope",
-        "by": "latecommuter",
+        "by": "sleepysoju",
         "t": "2026-02-11T20:22",
         "body": "ah ok i missed that bit. corrected it in the gc",
         "fr": {
@@ -1330,7 +1330,7 @@
       },
       {
         "id": "family_letter_gap",
-        "by": "tinysidetab",
+        "by": "Odd-Piano-6813",
         "t": "2026-02-11T20:40",
         "body": "small thing: the letter covers classes, counsellors, pickup, the press. nothing about how he got where he was found.",
         "fr": {
@@ -1345,7 +1345,7 @@
       {
         "id": "family_letter_defend",
         "parent": "family_letter_scope",
-        "by": "stationexitfive",
+        "by": "seoulite_84",
         "t": "2026-02-11T20:31",
         "body": "Parent here. I'd be scanning that email to find out where my child is and when I can pick them up. I wouldn't expect it to contain the police report.",
         "fr": {
@@ -1358,7 +1358,7 @@
       {
         "id": "family_letter_push",
         "parent": "family_letter_defend",
-        "by": "rooftopreceipt",
+        "by": "sundayinbusan",
         "t": "2026-02-11T20:46",
         "body": "Then say a student died and give the pickup arrangements. Why choose the word accident at all?",
         "fr": {
@@ -1371,7 +1371,7 @@
       {
         "id": "family_letter_push2",
         "parent": "family_letter_push",
-        "by": "platformsoft",
+        "by": "jiyunish",
         "t": "2026-02-11T21:03",
         "body": "Honestly I read that email twice and didn't pick up on it until somebody in the parents' chat underlined it in red.",
         "fr": {
@@ -1385,7 +1385,7 @@
   },
   "rp_photo_correction": {
     "id": "rp_photo_correction",
-    "by": "secondcupmod",
+    "by": "mapo_mod",
     "t": "2026-02-12T12:24",
     "title": "Please link to the corrected Courier article",
     "body": "The Courier replaced its first photo because two students unconnected to the story could be identified. If you have the old screenshot, don’t post it. The corrected link is fine. — mods",
@@ -1404,7 +1404,7 @@
     "comments": [
       {
         "id": "photo_guess",
-        "by": "greywindowbus",
+        "by": "dontmindme_321",
         "t": "2026-02-12T12:38",
         "body": "Ohhh. I assumed they'd photographed the wrong spot the first time. Thanks, didn't even know about the corrections page.",
         "fr": {
@@ -1419,7 +1419,7 @@
       {
         "id": "photo_scope",
         "parent": "photo_guess",
-        "by": "paperclock",
+        "by": "Brief_Fig_4821",
         "t": "2026-02-12T12:51",
         "body": "The correction doesn’t say there was a mistake about the location. I’ve updated the link in my timeline.",
         "fr": {
@@ -1434,7 +1434,7 @@
       {
         "id": "photo_privacy",
         "parent": "photo_scope",
-        "by": "receiptfolder",
+        "by": "throwaway_02819",
         "t": "2026-02-12T13:07",
         "body": "Would've been nice to have a little note on the actual article too. People are still sharing the first screenshot.",
         "fr": {
@@ -1447,7 +1447,7 @@
       {
         "id": "photo_privacy_r",
         "parent": "photo_privacy",
-        "by": "paperclock",
+        "by": "Brief_Fig_4821",
         "t": "2026-02-12T13:20",
         "body": "Yep. I had to search their site for “corrections” to find it.",
         "fr": {
@@ -1462,7 +1462,7 @@
   },
   "rp_facilities_notice": {
     "id": "rp_facilities_notice",
-    "by": "rooftopreceipt",
+    "by": "sundayinbusan",
     "t": "2026-02-13T08:24",
     "title": "Found the maintenance notice quoted in the article",
     "body": "The Courier quotes a school notice. Here it is. It’s dated 3 February and says the fault was reported on the 1st. I had those dates mixed up in my post yesterday, so: primary source.",
@@ -1480,7 +1480,7 @@
     "comments": [
       {
         "id": "facilities_door",
-        "by": "greywindowbus",
+        "by": "dontmindme_321",
         "t": "2026-02-13T08:42",
         "body": "Does 'closed to students at all times' mean locked? Or just that they're not allowed up there?",
         "fr": {
@@ -1495,7 +1495,7 @@
       {
         "id": "facilities_policy",
         "parent": "facilities_door",
-        "by": "stationexitfive",
+        "by": "seoulite_84",
         "t": "2026-02-13T09:05",
         "body": "It doesn't say. A restricted area isn't necessarily a locked one.",
         "fr": {
@@ -1509,7 +1509,7 @@
       },
       {
         "id": "facilities_keys",
-        "by": "receiptfolder",
+        "by": "throwaway_02819",
         "t": "2026-02-13T10:30",
         "body": "I’ve followed a lot of these cases. Closed at all times = locked. Locked = someone with a key went up with him. Staff, security, cleaners, contractors. That narrows it a LOT, and it’s why the school is so quiet.",
         "fr": {
@@ -1521,7 +1521,7 @@
       },
       {
         "id": "facilities_brick",
-        "by": "stationexitfive",
+        "by": "seoulite_84",
         "t": "2026-02-13T10:52",
         "body": "My old school had a NO ENTRY sign on a door that didn't even close properly.",
         "fr": {
@@ -1534,7 +1534,7 @@
       },
       {
         "id": "facilities_assume",
-        "by": "sourceorblank",
+        "by": "justhere2read",
         "t": "2026-02-13T11:05",
         "body": "You've turned a school notice into a list of suspects in three sentences. It doesn't even say the door was locked.",
         "fr": {
@@ -1548,7 +1548,7 @@
       {
         "id": "facilities_keys_back",
         "parent": "facilities_assume",
-        "by": "receiptfolder",
+        "by": "throwaway_02819",
         "t": "2026-02-13T11:19",
         "body": "Ok “locked” was me assuming. If kids can get up there whenever they want I've got a different problem with the school.",
         "fr": {
@@ -1561,7 +1561,7 @@
       {
         "id": "facilities_keys_back2",
         "parent": "facilities_keys_back",
-        "by": "sourceorblank",
+        "by": "justhere2read",
         "t": "2026-02-13T11:31",
         "body": "Can you edit the first comment? People are already repeating the key thing further down.",
         "fr": {
@@ -1574,7 +1574,7 @@
       {
         "id": "facilities_keys_back3",
         "parent": "facilities_keys_back2",
-        "by": "receiptfolder",
+        "by": "throwaway_02819",
         "t": "2026-02-13T11:48",
         "body": "Can't on mobile for some reason. Correction for anyone scrolling past, I don't know if it was locked. Nobody's reported that.",
         "fr": {
@@ -1588,7 +1588,7 @@
   },
   "rp_weekend_sources": {
     "id": "rp_weekend_sources",
-    "by": "paperclock",
+    "by": "Brief_Fig_4821",
     "t": "2026-02-15T11:46",
     "title": "Weekend reading thread for anyone catching up",
     "body": "Here are the first report (11 Feb), the school’s letter (11 Feb, evening) and the paper’s corrections (12 Feb). Old screenshots keep turning up without dates. If you add something, please say where it was originally published.",
@@ -1607,7 +1607,7 @@
     "comments": [
       {
         "id": "weekend_date_question",
-        "by": "platformsoft",
+        "by": "jiyunish",
         "t": "2026-02-15T12:03",
         "body": "Sorry, bit confused about the dates. He was found on the 11th but died on the 10th?",
         "fr": {
@@ -1622,7 +1622,7 @@
       {
         "id": "weekend_date_scope",
         "parent": "weekend_date_question",
-        "by": "paperclock",
+        "by": "Brief_Fig_4821",
         "t": "2026-02-15T12:10",
         "body": "The Courier dates when he was found. The school’s letter says he died the previous night. I’ve written both down with their sources.",
         "fr": {
@@ -1638,7 +1638,7 @@
       {
         "id": "weekend_lurk",
         "parent": "weekend_date_scope",
-        "by": "latecommuter",
+        "by": "sleepysoju",
         "t": "2026-02-15T12:19",
         "body": "bookmarking this. my gc is a disaster rn",
         "fr": {
@@ -1650,7 +1650,7 @@
       },
       {
         "id": "weekend_politics",
-        "by": "rooftopreceipt",
+        "by": "sundayinbusan",
         "t": "2026-02-15T12:23",
         "body": "Did anyone ever answer the budget thread? It went quiet but nobody actually answered it.",
         "fr": {
@@ -1665,7 +1665,7 @@
       {
         "id": "weekend_politics_source",
         "parent": "weekend_politics",
-        "by": "sourceorblank",
+        "by": "justhere2read",
         "t": "2026-02-15T12:31",
         "body": "A budget hearing on the same day isn't a connection. Has anyone found anything beyond the date?",
         "fr": {
@@ -1680,7 +1680,7 @@
       {
         "id": "weekend_speculation",
         "parent": "weekend_politics_source",
-        "by": "rooftopreceipt",
+        "by": "sundayinbusan",
         "t": "2026-02-15T12:45",
         "body": "I posted the article. Twice. What other link do you want?",
         "fr": {
@@ -1693,7 +1693,7 @@
       {
         "id": "weekend_speculation_r",
         "parent": "weekend_speculation",
-        "by": "sourceorblank",
+        "by": "justhere2read",
         "t": "2026-02-15T13:02",
         "body": "I've read it. The part I'm asking about is where you got from a budget hearing to a dead kid.",
         "fr": {
@@ -1708,7 +1708,7 @@
   },
   "rp_bamboo_board": {
     "id": "rp_bamboo_board",
-    "by": "latecommuter",
+    "by": "sleepysoju",
     "t": "2026-02-12T08:05",
     "title": "Hanseong’s anonymous student board, the morning he was found: “is anyone else just… relieved”",
     "body": "Hanseong has a Bamboo Forest (anonymous confession board). Post #1184 is from the 11th: “is anyone else just… relieved. i’m not proud of it.”\n\nThe very next post: “delete this before someone screenshots it.”\n\nStudents know something. You don’t write that about an accident.",
@@ -1725,7 +1725,7 @@
     "comments": [
       {
         "id": "bamboo_pattern",
-        "by": "receiptfolder",
+        "by": "throwaway_02819",
         "t": "2026-02-12T08:31",
         "body": "The fact somebody asked them to delete it straight away is what stands out to me.",
         "fr": {
@@ -1737,7 +1737,7 @@
       },
       {
         "id": "bamboo_not_confession",
-        "by": "sourceorblank",
+        "by": "justhere2read",
         "t": "2026-02-12T08:44",
         "body": "#1184 doesn't even say who they're talking about. Am I missing a page?",
         "fr": {
@@ -1749,7 +1749,7 @@
       },
       {
         "id": "bamboo_kind",
-        "by": "greywindowbus",
+        "by": "dontmindme_321",
         "t": "2026-02-12T09:10",
         "body": "Has anybody actually scrolled down? There’s a kid on there looking for an umbrella. People post whatever comes into their heads.",
         "fr": {
@@ -1761,7 +1761,7 @@
       },
       {
         "id": "bamboo_0861",
-        "by": "tinysidetab",
+        "by": "Odd-Piano-6813",
         "t": "2026-02-12T09:26",
         "body": "scroll down. #0861 is dated 17 Feb 2025: “he asked for help. he asked the school to let him leave. they said wait. ask them why.” that’s a year ago. who’s “he”?",
         "fr": {
@@ -1777,7 +1777,7 @@
       },
       {
         "id": "bamboo_0861_dismiss",
-        "by": "latecommuter",
+        "by": "sleepysoju",
         "t": "2026-02-12T09:31",
         "body": "probably unrelated, that’s last year",
         "fr": {
@@ -1791,7 +1791,7 @@
       },
       {
         "id": "bamboo_0602",
-        "by": "platformsoft",
+        "by": "jiyunish",
         "t": "2026-02-12T09:58",
         "body": "There’s also #0602 from October 2024: “the account posting photos of scholarship students needs to stop. we know who runs it.” Grim to read in one go.",
         "fr": {
@@ -1806,7 +1806,7 @@
       },
       {
         "id": "bamboo_bamboo",
-        "by": "stationexitfive",
+        "by": "seoulite_84",
         "t": "2026-02-12T10:14",
         "body": "For anyone unfamiliar with Bamboo Forest pages in Korea, they're anonymous campus confession boards. You get everything on there from stupid jokes to actual complaints. Take it with a huge grain of salt.",
         "fr": {
@@ -1818,7 +1818,7 @@
       },
       {
         "id": "bamboo_named",
-        "by": "hangangjogger",
+        "by": "mangoice00",
         "t": "2026-02-12T10:30",
         "body": "[removed]",
         "fr": {
@@ -1831,7 +1831,7 @@
       },
       {
         "id": "bamboo_named_mod",
-        "by": "secondcupmod",
+        "by": "mapo_mod",
         "t": "2026-02-12T10:33",
         "body": "Removed a comment guessing which student wrote #1184. Rule 2. Doesn’t matter how obvious you think it is. — mods",
         "fr": {
@@ -1845,7 +1845,7 @@
       },
       {
         "id": "bamboo_reread",
-        "by": "latecommuter",
+        "by": "sleepysoju",
         "t": "2026-03-16T10:12",
         "body": "i was so sure #1184 meant a student did it. reading it again after the footage story it sounds like someone who knew about last year. not the same thing at all",
         "fr": {
@@ -1858,7 +1858,7 @@
       },
       {
         "id": "bamboo_0861_again",
-        "by": "greywindowbus",
+        "by": "dontmindme_321",
         "t": "2026-03-16T10:40",
         "body": "I come back to #0861. I still don’t know if it is about him. But the date is two days after he died.",
         "fr": {
@@ -1873,7 +1873,7 @@
       {
         "id": "bamboo_relief_push",
         "parent": "bamboo_not_confession",
-        "by": "receiptfolder",
+        "by": "throwaway_02819",
         "t": "2026-02-12T08:53",
         "body": "I didn't call it a confession. Two posts right after each other make me wonder if someone was scared of being recognised.",
         "fr": {
@@ -1886,7 +1886,7 @@
       {
         "id": "bamboo_relief_push2",
         "parent": "bamboo_relief_push",
-        "by": "sourceorblank",
+        "by": "justhere2read",
         "t": "2026-02-12T09:05",
         "body": "Or scared of the screenshot ending up in a newspaper. The post never says what the writer is relieved about.",
         "fr": {
@@ -1899,7 +1899,7 @@
       {
         "id": "bamboo_relief_push3",
         "parent": "bamboo_relief_push2",
-        "by": "receiptfolder",
+        "by": "throwaway_02819",
         "t": "2026-02-12T09:17",
         "body": "Yeah ok. I still want to know how fast the second one went up though.",
         "fr": {
@@ -1912,7 +1912,7 @@
       {
         "id": "bamboo_relief_push4",
         "parent": "bamboo_relief_push3",
-        "by": "greywindowbus",
+        "by": "dontmindme_321",
         "t": "2026-02-12T09:38",
         "body": "I looked. It only shows the day, unless there's a way to see the time on desktop?",
         "fr": {
@@ -1925,7 +1925,7 @@
       {
         "id": "bamboo_archive_push",
         "parent": "bamboo_0861_dismiss",
-        "by": "tinysidetab",
+        "by": "Odd-Piano-6813",
         "t": "2026-02-12T09:43",
         "body": "Maybe unrelated. I'd still want to know whether the school actually addressed those complaints. Old posts don't become meaningless just because they're old.",
         "fr": {
@@ -1941,7 +1941,7 @@
       {
         "id": "bamboo_archive_push2",
         "parent": "bamboo_archive_push",
-        "by": "latecommuter",
+        "by": "sleepysoju",
         "t": "2026-02-12T10:01",
         "body": "i meant unrelated to this death, not that i don't care. we don't even know who that post is talking about",
         "fr": {
@@ -1956,7 +1956,7 @@
   },
   "rp_politics": {
     "id": "rp_politics",
-    "by": "receiptfolder",
+    "by": "throwaway_02819",
     "t": "2026-02-13T21:40",
     "title": "Nobody is talking about the budget hearings. His father was in a public fight over money that same week.",
     "body": "Courier, 9 Feb: Mayor Park’s 2026 budget is in its second week of hearings. The big item is 120 new scholarship places at private academies. The opposition is asking who picks the schools and who checks on the students.\n\n“Hearings continue on Tuesday.”\n\nTuesday is the 10th. His son died that night.\n\nI’m not saying who. I’m saying follow the money, like you would in any other case.",
@@ -1973,7 +1973,7 @@
     "comments": [
       {
         "id": "politics_tuesday",
-        "by": "latecommuter",
+        "by": "sleepysoju",
         "t": "2026-02-13T21:52",
         "body": "hold on that was the SAME tuesday?? how did i miss that",
         "fr": {
@@ -1985,7 +1985,7 @@
       },
       {
         "id": "politics_schedule",
-        "by": "paperclock",
+        "by": "Brief_Fig_4821",
         "t": "2026-02-13T22:05",
         "body": "Added the hearing to the timeline under background. There's no documented connection with Jimin's death.",
         "fr": {
@@ -2000,7 +2000,7 @@
       },
       {
         "id": "politics_council",
-        "by": "stationexitfive",
+        "by": "seoulite_84",
         "t": "2026-02-13T22:20",
         "body": "Seoul resident here. The budget hearings were all over the political accounts anyway. That doesn't mean anything happened because of them.",
         "fr": {
@@ -2012,7 +2012,7 @@
       },
       {
         "id": "politics_removed",
-        "by": "latecommuter",
+        "by": "sleepysoju",
         "t": "2026-02-13T22:24",
         "body": "[removed]",
         "fr": {
@@ -2025,7 +2025,7 @@
       },
       {
         "id": "politics_removed_mod",
-        "by": "secondcupmod",
+        "by": "mapo_mod",
         "t": "2026-02-13T22:26",
         "body": "Removed. Accusing a named councillor of a crime without a source isn’t allowed here either. — mods",
         "fr": {
@@ -2039,7 +2039,7 @@
       },
       {
         "id": "politics_scholarships",
-        "by": "greywindowbus",
+        "by": "dontmindme_321",
         "t": "2026-02-13T22:48",
         "body": "Wait, is this the same scholarship as the one the kids on that anonymous board are talking about? I thought those were funded by the school.",
         "fr": {
@@ -2051,7 +2051,7 @@
       },
       {
         "id": "politics_motive",
-        "by": "receiptfolder",
+        "by": "throwaway_02819",
         "t": "2026-02-13T23:02",
         "body": "They're proposing 120 NEW places. I'd start by looking at which schools are in the running.",
         "fr": {
@@ -2064,7 +2064,7 @@
       },
       {
         "id": "politics_welcome",
-        "by": "platformsoft",
+        "by": "jiyunish",
         "t": "2026-02-14T00:15",
         "body": "“A place is not the same as a welcome.” That line from the education committee chair is the thing I keep thinking about. Not as a motive. Just true.",
         "fr": {
@@ -2078,7 +2078,7 @@
       },
       {
         "id": "politics_wrong_canon",
-        "by": "receiptfolder",
+        "by": "throwaway_02819",
         "t": "2026-03-18T11:20",
         "body": "EDIT after the resignation: I was way off with the budget theory. He named Choi Sehyun. Leaving this up.",
         "fr": {
@@ -2096,7 +2096,7 @@
       },
       {
         "id": "politics_wrong_alt",
-        "by": "receiptfolder",
+        "by": "throwaway_02819",
         "t": "2026-03-14T11:05",
         "body": "EDIT: a detective has been charged. Not anyone I was speculating about. I was wrong.",
         "fr": {
@@ -2112,7 +2112,7 @@
       {
         "id": "politics_money_push",
         "parent": "politics_motive",
-        "by": "platformsoft",
+        "by": "jiyunish",
         "t": "2026-02-13T23:19",
         "body": "Even if Hanseong gets all 120 places, how does hurting the mayor's son change the vote? I keep asking and nobody answers.",
         "fr": {
@@ -2125,7 +2125,7 @@
       {
         "id": "politics_money_push2",
         "parent": "politics_money_push",
-        "by": "receiptfolder",
+        "by": "throwaway_02819",
         "t": "2026-02-13T23:35",
         "body": "I don't know. Do you have a list of the schools or not?",
         "fr": {
@@ -2138,7 +2138,7 @@
       {
         "id": "politics_money_push3",
         "parent": "politics_money_push2",
-        "by": "paperclock",
+        "by": "Brief_Fig_4821",
         "t": "2026-02-13T23:49",
         "body": "There's no list in the article. The opposition are asking how the schools will be chosen. I've put it under background for now.",
         "fr": {
@@ -2152,7 +2152,7 @@
   },
   "rp_2025_student": {
     "id": "rp_2025_student",
-    "by": "tinysidetab",
+    "by": "Odd-Piano-6813",
     "t": "2026-02-12T23:05",
     "req": [
       "search:sehyun|search:choi sehyun|search:hanseong 2025|search:scholarship student death|search:hanseong fall|search:student died 2025|search:2025 hanseong",
@@ -2173,7 +2173,7 @@
     "comments": [
       {
         "id": "y2025_building",
-        "by": "sourceorblank",
+        "by": "justhere2read",
         "t": "2026-02-12T23:20",
         "body": "Important distinction: it says 'a fall from a building'. No building name. No mention of a roof. Please don't fill in the blanks yourself.",
         "fr": {
@@ -2187,7 +2187,7 @@
       },
       {
         "id": "y2025_pattern",
-        "by": "latecommuter",
+        "by": "sleepysoju",
         "t": "2026-02-12T23:31",
         "body": "how many people at that school knew about the first kid and just went on with their lives",
         "fr": {
@@ -2199,7 +2199,7 @@
       },
       {
         "id": "y2025_bamboo",
-        "by": "platformsoft",
+        "by": "jiyunish",
         "t": "2026-02-13T00:02",
         "body": "Do we think #0861 on Bamboo is about him? It's dated the same week.",
         "fr": {
@@ -2213,7 +2213,7 @@
       },
       {
         "id": "y2025_bamboo_r",
-        "by": "paperclock",
+        "by": "Brief_Fig_4821",
         "t": "2026-02-13T00:15",
         "body": "Maybe. I've linked it in the timeline but marked the connection unconfirmed.",
         "fr": {
@@ -2226,7 +2226,7 @@
       },
       {
         "id": "y2025_statement",
-        "by": "stationexitfive",
+        "by": "seoulite_84",
         "t": "2026-02-13T00:40",
         "body": "The principal’s 2025 statement is still in the web archive. It talks about “academic pressure,” more counselling, a review. Same principal as now. Schools here close these things fast, and “no suspicious circumstances” is the standard line.",
         "fr": {
@@ -2241,7 +2241,7 @@
       },
       {
         "id": "y2025_anniversary",
-        "by": "platformsoft",
+        "by": "jiyunish",
         "t": "2026-02-15T23:31",
         "body": "A year ago today. Whatever happened this week, someone should remember him too.",
         "fr": {
@@ -2254,7 +2254,7 @@
       {
         "id": "y2025_pattern_push",
         "parent": "y2025_pattern",
-        "by": "stationexitfive",
+        "by": "seoulite_84",
         "t": "2026-02-12T23:44",
         "body": "I sent both headlines to my wife an hour ago. Now she's asking where it says they fell from the same building and I can't find it anywhere.",
         "fr": {
@@ -2269,7 +2269,7 @@
       {
         "id": "y2025_pattern_push2",
         "parent": "y2025_pattern_push",
-        "by": "latecommuter",
+        "by": "sleepysoju",
         "t": "2026-02-12T23:57",
         "body": "yeah but if you were a parent and saw that old article wouldn't you want to know what the school actually changed since then",
         "fr": {
@@ -2282,7 +2282,7 @@
       {
         "id": "y2025_pattern_push3",
         "parent": "y2025_pattern_push2",
-        "by": "stationexitfive",
+        "by": "seoulite_84",
         "t": "2026-02-13T00:09",
         "body": "I'm a parent. That's why I was looking. I'd like to know what they did with that counselling review they announced.",
         "fr": {
@@ -2296,7 +2296,7 @@
   },
   "rp_noticeboard": {
     "id": "rp_noticeboard",
-    "by": "latecommuter",
+    "by": "sleepysoju",
     "t": "2026-02-12T13:20",
     "title": "Has anyone actually been to Hall A today?",
     "body": "day students, did they let you in? the letter says 9 to 5 but i don't live on campus and we're off today. i'm an hour away by bus and i really don't want to go for nothing",
@@ -2313,7 +2313,7 @@
     "comments": [
       {
         "id": "bus",
-        "by": "paperclock",
+        "by": "Brief_Fig_4821",
         "t": "2026-02-12T13:38",
         "body": "The email address is in the letter. Could you update the post if they get back to you?",
         "fr": {
@@ -2324,7 +2324,7 @@
       {
         "id": "wait",
         "parent": "bus",
-        "by": "latecommuter",
+        "by": "sleepysoju",
         "t": "2026-02-12T18:12",
         "body": "emailed. got the auto reply. my mum’s going to ring when she finishes work",
         "fr": {
@@ -2334,7 +2334,7 @@
       },
       {
         "id": "privacy",
-        "by": "paperclock",
+        "by": "Brief_Fig_4821",
         "t": "2026-02-12T19:02",
         "body": "Guys please stop sending me a photo of the queue, it's OP who needs to know if they can get in.",
         "fr": {
