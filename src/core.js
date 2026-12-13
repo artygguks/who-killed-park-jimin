@@ -52,7 +52,7 @@
   NS.freshState = function () {
     var M = (NS.ST && NS.ST.meta.main) || {};
     return {
-      v: 2, sequenceRevision: 1, started: false, warned: false, introDone: false,
+      v: 2, sequenceRevision: 2, started: false, warned: false, introDone: false,
       clock: { t: M.caseStart || '2026-02-11T14:14', at: Date.now() },
       flags: {}, fired: {}, pending: [], replyDrafts: {},
       dev: {}, active: M.startDevice || 'jimin', screen: 'lock',
@@ -106,6 +106,7 @@
   function normalizeSave(s) {
     if (!isMap(s) || s.v !== 2) throw new Error('Save code is from another version.');
     var legacySequence = !s.sequenceRevision;
+    var legacyDelivery = (s.sequenceRevision || 0) < 2;
     var fresh = NS.freshState();
     defaultsInto(s, fresh, ['flags', 'fired', 'pending', 'dev', 'threads', 'clock', 'reqDone', 'chosen', 'iv', 'saved']);
     defaultsInto(s.clock, fresh.clock, ['t', 'at']);
@@ -168,6 +169,15 @@
       if (f.lead_photo_reported && f.lead_yoongi_reported) f.secondary_recordings_open = 1;
       if (f['phase:6']) { f.footage_delivered = 1; f.access_log_delivered = 1; }
       if (f['ev:e_y_alibi']) f.yoongi_alibi_delivered = 1;
+    }
+    if (legacyDelivery) {
+      var lf=s.flags;
+      if (lf.fullext) lf.extraction_docs_delivered=1;
+      if (lf['req:r_jae_night']) { lf.jae_doors_delivered=1; lf.jae_ahn_delivered=1; }
+      if (lf.askwhich || lf['view:d_nj_official'] || lf['view:d_nj_conf'] || s.ending ||
+          (lf['ev:e_confront'] && s.clock.t >= '2026-03-13T23:00' &&
+           !s.pending.some(function(p){return p.a.notify?.app==='mail' && p.src==='e_confront';}))) lf.final_reports_delivered=1;
+      s.sequenceRevision=2;
     }
     // Preserve bookmarks when their display ordering is damaged or missing.
     s.savedOrder = Array.from(new Set(s.savedOrder.filter(function (k) { return typeof k === 'string' && Object.prototype.hasOwnProperty.call(s.saved, k); }).concat(Object.keys(s.saved))));
@@ -828,7 +838,7 @@
             if (f('view:' + r.id)) changed = true;
             if (t === 'audio' && f('heard:' + r.id)) changed = true;
             if (t === 'notes' && r.lock && f('solved:' + r.id)) changed = true;
-            if (t === 'mails') (r.att || []).forEach(function (a) { var p2 = String(a).split(':'); var tb = { d: 'docs', p: 'photos', a: 'audio' }[p2[0]]; if (!tb || !NS.rec(tb, p2[1])) return; if (f('view:' + p2[1])) changed = true; keysAvail[tb + ':' + p2[1]] = 1; if (f('saved:' + tb + ':' + p2[1])) changed = true; seen[tb + '/' + p2[1]] = 1; });
+            if (t === 'mails') (r.att || []).forEach(function (a) { var p2 = String(a).split(':'); var tb = { d: 'docs', p: 'photos', a: 'audio' }[p2[0]]; if (!tb || !NS.rec(tb, p2[1]) || !NS.visible(NS.rec(tb,p2[1]), r.device)) return; if (f('view:' + p2[1])) changed = true; keysAvail[tb + ':' + p2[1]] = 1; if (f('saved:' + tb + ':' + p2[1])) changed = true; seen[tb + '/' + p2[1]] = 1; });
             var k = t + ':' + r.id; keysAvail[k] = 1;
             if (f('saved:' + k)) changed = true;
           });
