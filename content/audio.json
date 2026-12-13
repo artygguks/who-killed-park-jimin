@@ -829,7 +829,8 @@
       "req:r_last",
       "lead_photo_reported",
       "lead_yoongi_reported",
-      "req:r_photo"
+      "req:r_photo",
+      "secondary_recordings_open"
     ]
   },
   "a_int_jk": {
@@ -1223,7 +1224,8 @@
     "req": [
       "req:r_last",
       "lead_photo_reported",
-      "lead_yoongi_reported"
+      "lead_yoongi_reported",
+      "secondary_recordings_open"
     ]
   },
   "a_sj_vm_s": {
