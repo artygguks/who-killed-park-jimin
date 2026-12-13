@@ -174,7 +174,8 @@
             }
           },
           "kind": "device"
-        }
+        },
+        "flag": "extraction_docs_delivered"
       },
       {
         "d": 14,
@@ -231,7 +232,8 @@
               "id": "ml_sjw_reports"
             }
           }
-        }
+        },
+        "flag": "final_reports_delivered"
       },
       {
         "d": 3,
@@ -246,7 +248,8 @@
     "when": [
       "ev:e_confront",
       "view:d_nj_official",
-      "view:d_nj_conf"
+      "view:d_nj_conf",
+      "final_reports_delivered"
     ],
     "do": [
       {
