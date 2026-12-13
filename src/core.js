@@ -52,7 +52,7 @@
   NS.freshState = function () {
     var M = (NS.ST && NS.ST.meta.main) || {};
     return {
-      v: 2, started: false, warned: false, introDone: false,
+      v: 2, sequenceRevision: 1, started: false, warned: false, introDone: false,
       clock: { t: M.caseStart || '2026-02-11T14:14', at: Date.now() },
       flags: {}, fired: {}, pending: [], replyDrafts: {},
       dev: {}, active: M.startDevice || 'jimin', screen: 'lock',
@@ -105,6 +105,7 @@
   }
   function normalizeSave(s) {
     if (!isMap(s) || s.v !== 2) throw new Error('Save code is from another version.');
+    var legacySequence = !s.sequenceRevision;
     var fresh = NS.freshState();
     defaultsInto(s, fresh, ['flags', 'fired', 'pending', 'dev', 'threads', 'clock', 'reqDone', 'chosen', 'iv', 'saved']);
     defaultsInto(s.clock, fresh.clock, ['t', 'at']);
@@ -152,6 +153,22 @@
           typeof m.from === 'string' && m.from.length > 0;
       });
     });
+    // Older saves used phase-only unlocks. Preserve any chosen or completed
+    // leads; do not make a returning investigator repeat a report or a choice.
+    if (legacySequence) {
+      var f = s.flags, choice = s.chosen.dl_leads;
+      if (choice === 0 || f['c:dl_leads:0']) f.lead_photo_open = 1;
+      if (choice === 1 || f['c:dl_leads:1']) f.lead_yoongi_open = 1;
+      if (f['req:r_photo'] || s.reqDone.r_photo) {
+        f.lead_photo_open = 1; f.lead_photo_reported = 1; f.lead_yoongi_open = 1;
+      }
+      if (f['req:r_yoongi'] || s.reqDone.r_yoongi) {
+        f.lead_yoongi_open = 1; f.lead_yoongi_reported = 1; f.lead_photo_open = 1;
+      }
+      if (f.lead_photo_reported && f.lead_yoongi_reported) f.secondary_recordings_open = 1;
+      if (f['phase:6']) { f.footage_delivered = 1; f.access_log_delivered = 1; }
+      if (f['ev:e_y_alibi']) f.yoongi_alibi_delivered = 1;
+    }
     // Preserve bookmarks when their display ordering is damaged or missing.
     s.savedOrder = Array.from(new Set(s.savedOrder.filter(function (k) { return typeof k === 'string' && Object.prototype.hasOwnProperty.call(s.saved, k); }).concat(Object.keys(s.saved))));
     return s;
@@ -319,10 +336,10 @@
       if (lead.proofPairs && lead.proofPairs.length) {
         point(done || lead.proofPairs.some(function (pair) { return pair.every(discovered); }));
       }
-      point(done, 3);
+      point(done, id === 'r_photo' || id === 'r_social' ? 2 : 3);
     });
     ['a_int_jk', 'a_int_yoongi', 'a_int_tae', 'a_int_kang', 'a_int_hoseok',
-      'a_tae_conf', 'a_sj_vm_s', 'a_sj_parking'].forEach(function (id) {
+      'a_tae_conf', 'a_sj_vm_s', 'a_sj_parking', 'a_int_jaehyun', 'a_int_mingyu'].forEach(function (id) {
       point(NS.has('heard:' + id));
     });
     ['d_file2025', 'd_cctv_2025', 'd_access_log', 'd_tae_conf', 'd_registry',
@@ -840,6 +857,7 @@
           if (S.chosen[d.id] !== undefined || !okR(d.req)) return;
           var idx = 0;
           (d.opts || []).forEach(function (o, i) { if (opts.path === 'alt' ? o.alt : o.canon) idx = i; });
+          if (d.id === 'dl_leads' && opts.firstLead === 'yoongi') idx = 1;
           var o = (d.opts || [])[idx]; if (!o || !NS.okReal(o.req)) return;
           S.chosen[d.id] = idx; f('c:' + d.id); f('c:' + d.id + ':' + idx); if (o.flag) [].concat(o.flag).forEach(f);
           changed = true; log.push('Choice ' + d.id + ' → ' + (o.label || idx)); applyActs(o.then);

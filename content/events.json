@@ -80,7 +80,7 @@
   },
   "e_nj_file": {
     "order": 5,
-    "when": "phase:5",
+    "when": "file2025_requested|phase:5",
     "do": [
       {
         "d": 16,
@@ -89,7 +89,8 @@
       {
         "d": 1,
         "msg": "namjoon",
-        "x": "I've pulled the 2025 file. Check your inbox."
+        "x": "I've pulled the 2025 file. Check your inbox.",
+        "phase": 5
       },
       {
         "d": 3,
@@ -619,7 +620,10 @@
     "when": [
       "req:r_last",
       "heard:a_int_jk",
-      "heard:a_int_yoongi"
+      "heard:a_int_yoongi",
+      "!req:r_photo",
+      "!req:r_yoongi",
+      "!c:dl_leads"
     ],
     "do": [
       {
@@ -637,7 +641,8 @@
     "order": 20,
     "when": [
       "req:r_yoongi",
-      "req:r_social"
+      "req:r_social",
+      "phase:6"
     ],
     "id": "e_y_alibi",
     "do": [
@@ -650,12 +655,64 @@
         "d": 4,
         "x": "Table three, beside his father. There’s a photo of him with his phone out at 21:33. Same minute as that first text to Jimin.",
         "doc": "d_yoongi_alibi",
-        "msg": "namjoon"
+        "msg": "namjoon",
+        "flag": "yoongi_alibi_delivered"
       },
       {
         "d": 3,
         "x": "No sign of him leaving through the lobby before half past midnight. We can put him at the dinner and still pursue the supply issue.",
         "msg": "namjoon"
+      }
+    ]
+  },
+  "e_next_yoongi": {
+    "id": "e_next_yoongi",
+    "order": 21,
+    "when": [
+      "lead_photo_reported",
+      "!lead_yoongi_open",
+      "!req:r_yoongi"
+    ],
+    "do": [
+      {
+        "d": 2,
+        "msg": "namjoon",
+        "x": "Good. Let’s pick up Yoongi’s lead now. Check his messages against what he told us.",
+        "flag": "lead_yoongi_open"
+      }
+    ]
+  },
+  "e_next_photo": {
+    "id": "e_next_photo",
+    "order": 21,
+    "when": [
+      "lead_yoongi_reported",
+      "!lead_photo_open",
+      "!req:r_photo"
+    ],
+    "do": [
+      {
+        "d": 2,
+        "msg": "namjoon",
+        "x": "Now the photo. I’ve added Jaehyun’s first interview to your recordings. Review it before you question him again.",
+        "flag": "lead_photo_open"
+      }
+    ]
+  },
+  "e_secondary_recordings": {
+    "id": "e_secondary_recordings",
+    "order": 21,
+    "when": [
+      "lead_photo_reported",
+      "lead_yoongi_reported",
+      "!secondary_recordings_open"
+    ],
+    "do": [
+      {
+        "d": 2,
+        "msg": "namjoon",
+        "x": "We’ve got both leads on file. I’ve added Hoseok’s and Taehyung’s interviews. Go over their accounts before we move on.",
+        "flag": "secondary_recordings_open"
       }
     ]
   }

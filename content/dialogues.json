@@ -126,7 +126,11 @@
   "dl_leads": {
     "order": 1,
     "thread": "namjoon",
-    "req": "ask_leads",
+    "req": [
+      "ask_leads",
+      "!req:r_photo",
+      "!req:r_yoongi"
+    ],
     "head": "Choose what he says",
     "opts": [
       {
@@ -142,7 +146,8 @@
           {
             "d": 4,
             "msg": "namjoon",
-            "x": "If you want to question any of them again, the follow-up room is yours. It’s in the Evidence app under Interviews."
+            "x": "I’ve opened the photo lead. Jaehyun’s first interview is on your work phone. Review it before you question him again.",
+            "flag": "lead_photo_open"
           }
         ]
       },
@@ -157,7 +162,8 @@
           {
             "d": 4,
             "msg": "namjoon",
-            "x": "If you want to question any of them again, the follow-up room is yours. It’s in the Evidence app under Interviews."
+            "x": "I’ve opened Yoongi’s lead. You can question him again in the Evidence app if you need to.",
+            "flag": "lead_yoongi_open"
           }
         ]
       }

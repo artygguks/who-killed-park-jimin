@@ -46,7 +46,9 @@ for(const [id,rec] of Object.entries(story.audio)){
     turns+=rec.lines.length;
   } else if(rec.kind==='interview') {
     assert.ok(['a_int_jaehyun','a_int_mingyu'].includes(id),id+' unapproved supplemental interview');
-    assert.equal(rec.req,'req:r_last');
+    const required=[].concat(rec.req).map(c=>c.split('|')[0]);
+    assert.ok(required.includes('req:r_last'));
+    assert.ok(required.includes(id==='a_int_jaehyun'?'lead_photo_open':'phase:6'),id+' must wait for its investigation stage');
     assert.ok(!rec.src,id+' must remain silent');
   }
 }

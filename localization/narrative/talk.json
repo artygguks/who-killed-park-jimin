@@ -106,9 +106,9 @@
         "fr": "D’accord. Jungkook tremblait quand il en parlait."
       },
       "opts/0/then/1/x": {
-        "source": "If you want to question any of them again, the follow-up room is yours. It’s in the Evidence app under Interviews.",
-        "es": "Si quieres volver a interrogarlos, tienes la sala a tu disposición. Entra en Pruebas y abre Entrevistas.",
-        "fr": "Si tu veux les réentendre, la salle est libre. Va dans Preuves, rubrique Auditions."
+        "source": "I’ve opened the photo lead. Jaehyun’s first interview is on your work phone. Review it before you question him again.",
+        "fr": "J’ai ouvert la piste de la photo. La première audition de Jaehyun est sur ton téléphone pro. Écoute-la avant de le réentendre.",
+        "es": "He abierto la pista de la foto. Tienes la primera entrevista de Jaehyun en el móvil del trabajo. Revísala antes de volver a interrogarlo."
       },
       "opts/1/label": {
         "source": "Start with Yoongi. Follow the money.",
@@ -121,9 +121,9 @@
         "fr": "D'accord. Mais c'est la photo qui me tracasse le plus."
       },
       "opts/1/then/1/x": {
-        "source": "If you want to question any of them again, the follow-up room is yours. It’s in the Evidence app under Interviews.",
-        "es": "Si quieres volver a interrogarlos, tienes la sala a tu disposición. Entra en Pruebas y abre Entrevistas.",
-        "fr": "Si tu veux les réentendre, la salle est libre. Va dans Preuves, rubrique Auditions."
+        "source": "I’ve opened Yoongi’s lead. You can question him again in the Evidence app if you need to.",
+        "fr": "J’ai ouvert la piste Yoongi. Tu peux le réentendre dans Preuves si besoin.",
+        "es": "He abierto la pista de Yoongi. Si lo necesitas, puedes volver a interrogarlo desde Pruebas."
       }
     },
     "dl_sehyun": {
@@ -616,6 +616,27 @@
         "es": "Nada indica que saliera por el vestíbulo antes de las doce y media. Podemos confirmar que estuvo en la cena y seguir investigando el origen de la droga.",
         "fr": "Rien n’indique qu’il soit sorti par le hall avant minuit et demi. On peut confirmer sa présence au dîner et continuer à chercher qui a fourni la drogue."
       }
+    },
+    "e_next_yoongi": {
+      "do/0/x": {
+        "source": "Good. Let’s pick up Yoongi’s lead now. Check his messages against what he told us.",
+        "fr": "Bien. On reprend la piste Yoongi. Compare ses messages à ce qu’il nous a dit.",
+        "es": "Bien. Sigamos ahora con la pista de Yoongi. Contrasta sus mensajes con lo que nos contó."
+      }
+    },
+    "e_next_photo": {
+      "do/0/x": {
+        "source": "Now the photo. I’ve added Jaehyun’s first interview to your recordings. Review it before you question him again.",
+        "fr": "Maintenant, la photo. J’ai ajouté la première audition de Jaehyun à tes enregistrements. Écoute-la avant de le réentendre.",
+        "es": "Ahora, la foto. He añadido la primera entrevista de Jaehyun a tus grabaciones. Revísala antes de volver a interrogarlo."
+      }
+    },
+    "e_secondary_recordings": {
+      "do/0/x": {
+        "source": "We’ve got both leads on file. I’ve added Hoseok’s and Taehyung’s interviews. Go over their accounts before we move on.",
+        "fr": "Les deux pistes sont au dossier. J’ai ajouté les auditions de Hoseok et Taehyung. Reprends leurs versions avant qu’on continue.",
+        "es": "Ya tenemos las dos pistas en el expediente. He añadido las entrevistas de Hoseok y Taehyung. Repasa sus declaraciones antes de seguir."
+      }
     }
   },
   "requests": {
@@ -671,14 +692,14 @@
         "fr": "La sauvegarde partielle de Jung Hoseok a été versée au dossier."
       },
       "success/6/x": {
-        "source": "The four interview summaries are in Case Files. Wait till you hear what they each thought of him.",
-        "es": "Los cuatro resúmenes de las entrevistas están en el Expediente. Ya verás lo que pensaba de él cada uno.",
-        "fr": "J’ai mis les quatre comptes rendus dans le dossier. Tu verras ce que chacun pensait de lui."
+        "source": "I’ve put Jungkook’s and Yoongi’s interviews on your work phone. Their summaries will be in Case Files once you’ve reviewed them.",
+        "fr": "J’ai mis les auditions de Jungkook et Yoongi sur ton téléphone pro. Tu trouveras leurs comptes rendus dans le dossier après les avoir écoutées.",
+        "es": "He subido las entrevistas de Jungkook y Yoongi al móvil del trabajo. Sus resúmenes aparecerán en el expediente cuando las hayas revisado."
       },
       "success/7/x": {
-        "source": "Listen to the recordings on your work phone before we decide which leads to prioritise.",
-        "es": "Escucha las grabaciones del teléfono del trabajo antes de decidir qué pistas seguimos primero.",
-        "fr": "Écoute les enregistrements sur ton téléphone professionnel avant qu'on décide quelles pistes privilégier."
+        "source": "Start with those two recordings. Then we’ll decide which lead to follow first.",
+        "fr": "Commence par ces deux enregistrements. Ensuite, on décidera quelle piste suivre en premier.",
+        "es": "Empieza por esas dos grabaciones. Luego decidimos qué pista seguir primero."
       }
     },
     "r_photo": {

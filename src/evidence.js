@@ -417,15 +417,21 @@
   /* ---------- requests ---------- */
   function requestsView() {
     var open = NS.requestsVisible();
+    var opening = '';
+    if (NS.has('req:r_last') && !NS.has('lead_photo_open') && !NS.has('lead_yoongi_open')) {
+      if (!NS.has('phase:2')) opening = copy('Finish your exchange with Namjoon. He will send the next instructions.', 'Termine ton échange avec Namjoon. Il te donnera la suite.', 'Termina de hablar con Namjoon. Te dará las siguientes instrucciones.');
+      else if (!NS.has('heard:a_int_jk') || !NS.has('heard:a_int_yoongi')) opening = copy('Review Jungkook’s and Yoongi’s recordings on your work phone first.', 'Écoute d’abord les auditions de Jungkook et Yoongi sur ton téléphone pro.', 'Revisa primero las grabaciones de Jungkook y Yoongi en el móvil del trabajo.');
+      else opening = copy('Open Messages and choose your first lead with Namjoon.', 'Ouvre Messages et choisis avec Namjoon la première piste à suivre.', 'Abre Mensajes y elige con Namjoon qué pista seguir primero.');
+    }
     var done = NS.list('requests', function (q) { return NS.S.reqDone[q.id]; }).sort(function (a, b) { return NS.S.reqDone[b.id] - NS.S.reqDone[a.id]; });
     var card = function (q, isDone) { return '<button class="req' + (isDone ? ' done' : '') + '" data-a="req" data-id="' + esc(q.id) + '"><span class="rby">' + esc(isDone ? 'Closed' : 'Open lead') + '</span><b>' + esc(q.title) + '</b><p>' + esc(q.ask || '') + '</p>' + (!isDone && q.groups ? '<span class="rg">' + q.groups.map(function (g) { return '<span>' + esc(g.label) + '</span>'; }).join('') + '</span>' : '') + '</button>'; };
     var html = h.nav({ back: 'Evidence', title: 'Leads' }) + '<div class="scroll evi">' + big('Leads', 'What you need to prove next. Attach saved evidence that covers every point. The story moves when you can show it.') +
-      (open.length ? open.map(function (q) { return card(q); }).join('') : NS.h.empty('No open leads', NS.has('in:jimin') && !NS.has('ask_start') && !NS.has('req:r_last') ? 'Open Messages and send Namjoon an update using one of the proposed replies. He’ll give you the first lead.' : 'Keep reading his phone. New leads open as the case develops.')) +
+      (open.length ? open.map(function (q) { return card(q); }).join('') : NS.h.empty('No open leads', opening || (NS.has('in:jimin') && !NS.has('ask_start') && !NS.has('req:r_last') ? 'Open Messages and send Namjoon an update using one of the proposed replies. He’ll give you the first lead.' : 'Keep reading his phone. New leads open as the case develops.'))) +
       (done.length ? '<div class="gh">Closed</div>' + done.map(function (q) { return card(q, true); }).join('') : '') + '</div>';
     return view(html, { grouped: true });
   }
   function requestView(r) {
-    var q = NS.rec('requests', r.id); if (!q) return view(h.nav({ back: '' }) + NS.h.empty('Request unavailable'));
+    var q = NS.rec('requests', r.id); if (!q || (!NS.S.reqDone[q.id] && !NS.okReal(q.req))) return view(h.nav({ back: '' }) + NS.h.empty('Request unavailable'));
     var isDone = !!NS.S.reqDone[q.id];
     var fb = (NS.S.reqFb || {})[q.id];
     var html = h.nav({ back: 'Leads', title: q.title }) + '<div class="scroll evi">' + big(q.title, isDone ? 'Closed' : 'Open lead') +

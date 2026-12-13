@@ -542,5 +542,39 @@
       "fr": "Correspondance",
       "es": "Correspondencia"
     }
+  },
+  "d_stmt_jaehyun": {
+    "org": {
+      "source": "Metropolitan Police · Major Crimes",
+      "fr": "Police métropolitaine · Brigade criminelle",
+      "es": "Policía Metropolitana · Delitos graves"
+    },
+    "folder": {
+      "source": "Interview summaries",
+      "fr": "Synthèses d'audition",
+      "es": "Resúmenes de entrevistas"
+    },
+    "kind": {
+      "source": "Summary",
+      "fr": "Synthèse",
+      "es": "Resumen"
+    }
+  },
+  "d_stmt_mingyu": {
+    "org": {
+      "source": "Metropolitan Police · Major Crimes",
+      "fr": "Police métropolitaine · Brigade criminelle",
+      "es": "Policía Metropolitana · Delitos graves"
+    },
+    "folder": {
+      "source": "Interview summaries",
+      "fr": "Synthèses d'audition",
+      "es": "Resúmenes de entrevistas"
+    },
+    "kind": {
+      "source": "Summary",
+      "fr": "Synthèse",
+      "es": "Resumen"
+    }
   }
 }
