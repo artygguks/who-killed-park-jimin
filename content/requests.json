@@ -58,8 +58,7 @@
       },
       {
         "d": 1,
-        "clock": "2026-02-13T23:10",
-        "phase": 2
+        "clock": "2026-02-13T23:10"
       },
       {
         "d": 2,
@@ -69,25 +68,24 @@
       {
         "d": 4,
         "msg": "namjoon",
-        "doc": [
-          "d_stmt_tae",
-          "d_stmt_jk",
-          "d_stmt_hoseok",
-          "d_stmt_yoongi"
-        ],
-        "x": "The four interview summaries are in Case Files. Wait till you hear what they each thought of him."
+        "x": "I’ve put Jungkook’s and Yoongi’s interviews on your work phone. Their summaries will be in Case Files once you’ve reviewed them."
       },
       {
         "d": 5,
         "msg": "namjoon",
-        "x": "Listen to the recordings on your work phone before we decide which leads to prioritise."
+        "x": "Start with those two recordings. Then we’ll decide which lead to follow first.",
+        "phase": 2
       }
     ],
     "id": "r_last"
   },
   "r_photo": {
     "order": 2,
-    "req": "phase:2",
+    "req": [
+      "phase:2",
+      "lead_photo_open",
+      "heard:a_int_jk"
+    ],
     "title": "The cafeteria photo",
     "ask": "Jungkook says someone photographed him eating alone on 27 January and posted it with a cruel caption.",
     "brief": "On **27 January** Jeon Jungkook was photographed eating alone and the photo was posted with the caption “even charity has limits”. It came down about twenty minutes later.\n\nShow **who posted it**, **who wrote the caption**, and **who made them take it down**.",
@@ -163,14 +161,22 @@
       {
         "d": 2,
         "device": "taehyung",
-        "x": "Kim Taehyung’s iPhone has been added to the case. No passcode given."
+        "x": "Kim Taehyung’s iPhone has been added to the case. No passcode given.",
+        "flag": [
+          "lead_photo_reported",
+          "lead_yoongi_open"
+        ]
       }
     ],
     "id": "r_photo"
   },
   "r_yoongi": {
     "order": 3,
-    "req": "phase:2",
+    "req": [
+      "phase:2",
+      "lead_yoongi_open",
+      "heard:a_int_yoongi"
+    ],
     "title": "Min Yoongi’s part",
     "ask": "What Yoongi supplied to Jimin, and what they discussed on 7 February.",
     "brief": "Yoongi says he knew Jimin “from parties” and that what people brought wasn’t his business. Find **what he supplied** and **their exchange on 7 February**.",
@@ -208,14 +214,23 @@
       {
         "d": 3,
         "msg": "namjoon",
-        "x": "I'll request the seating plan from Min Corporation. They may take a while to respond."
+        "x": "I'll request the seating plan from Min Corporation. They may take a while to respond.",
+        "flag": [
+          "lead_yoongi_reported",
+          "lead_photo_open"
+        ]
       }
     ],
     "id": "r_yoongi"
   },
   "r_alibi": {
     "order": 4,
-    "req": "in:taehyung",
+    "req": [
+      "in:taehyung",
+      "lead_photo_reported",
+      "lead_yoongi_reported",
+      "heard:a_int_tae"
+    ],
     "title": "The night of February 10",
     "ask": "Taehyung hated him and doesn’t hide it. Where were he and Jungkook between nine and ten?",
     "brief": "Taehyung is the most openly hostile witness. Show **what he was doing between 9 and 10 p.m.** on the 10th, and **where Jungkook was**.",
@@ -266,7 +281,8 @@
     "order": 5,
     "req": [
       "req:r_photo",
-      "read:c_jt|view:d_stmt_jk|view:n_tae_letter|search:sehyun|heard:a_int_jk"
+      "read:c_jt|view:d_stmt_jk|view:n_tae_letter|search:sehyun|heard:a_int_jk",
+      "req:r_alibi"
     ],
     "title": "Choi Sehyun",
     "ask": "A name keeps coming up. Find out what happened to him, and what links him to Jimin.",
@@ -408,14 +424,17 @@
       {
         "d": 1,
         "clock": "2026-02-18T15:10",
-        "phase": 5
+        "flag": "file2025_requested"
       }
     ],
     "id": "r_inst"
   },
   "r_social": {
     "order": 7,
-    "req": "ev:e_nj_file",
+    "req": [
+      "ev:e_nj_file",
+      "phase:5"
+    ],
     "title": "What the 2025 file missed",
     "ask": "What evidence of bullying was missing from the 2025 file, and what was Jimin's involvement?",
     "brief": "The 2025 file never mentions bullying. Show **the bullying it missed**, and **Jimin’s part in it**.",
@@ -460,14 +479,14 @@
       },
       {
         "d": 1,
-        "clock": "2026-02-21T02:58",
-        "phase": 6
+        "clock": "2026-02-21T02:58"
       },
       {
         "d": 7,
         "msg": "namjoon",
         "img": "p_cctv2",
-        "x": "They've found a backup. Camera 04, east entrance."
+        "x": "They've found a backup. Camera 04, east entrance.",
+        "phase": 6
       },
       {
         "d": 3,
@@ -536,14 +555,14 @@
     "success": [
       {
         "d": 1,
-        "clock": "2026-03-03T17:40",
-        "phase": 7
+        "clock": "2026-03-03T17:40"
       },
       {
         "d": 4,
         "msg": "namjoon",
         "doc": "d_tae_conf",
-        "x": "Taehyung walked into the station on his own today and gave a statement. It’s in Case Files, with the recording."
+        "x": "Taehyung walked into the station on his own today and gave a statement. It’s in Case Files, with the recording.",
+        "phase": 7
       },
       {
         "d": 6,
@@ -654,8 +673,7 @@
         "clock": "2026-03-04T00:40"
       },
       {
-        "d": 0,
-        "flag": "registry_out"
+        "d": 0
       },
       {
         "d": 2,
@@ -672,7 +690,8 @@
             }
           },
           "kind": "device"
-        }
+        },
+        "flag": "registry_out"
       },
       {
         "d": 3,
@@ -729,7 +748,11 @@
   },
   "r_photo_date": {
     "order": 11,
-    "req": "in:taehyung",
+    "req": [
+      "in:taehyung",
+      "lead_photo_reported",
+      "lead_yoongi_reported"
+    ],
     "title": "The date on the car photo",
     "ask": "Does the picture circulating outside school belong to February?",
     "brief": "The photo is being shared on X as if it were taken on **10 February**. Find a message identifying a detail in the image and the dated original.",
