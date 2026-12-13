@@ -1054,17 +1054,17 @@
     "gen": {
       "s": "cctv",
       "ts": "2025-02-15 22:57:14",
-      "cam": "CAM 04  MAIN BLDG E-ENTR",
+      "cam": "CAM 01 - EAST ENTRANCE",
       "figs": 3
     },
-    "cap": "cam 04 · 15/02 22:57",
+    "cap": "cam 01 · 15/02 22:57",
     "place": "",
     "albums": [
       "S."
     ],
     "alt": "Grainy CCTV still: three figures entering the Main Building, timestamp 2025-02-15 22:57:14.",
     "id": "p_sj_cctv",
-    "src": "media/plate-east-2257-129c29ea.webp"
+    "src": "media/writer-cctv-three-arrive-1990a01625e7.png"
   },
   "p_nj_wall": {
     "device": "namjoon",
@@ -1161,10 +1161,10 @@
       "figs": 1,
       "label": "SUBJECT 1 · alone"
     },
-    "cap": "cam 04 · 22:52",
+    "cap": "cam 01 · 22:52",
     "alt": "CCTV still, 22:52: a single figure entering the Main Building.",
     "id": "p_cctv1",
-    "src": "media/plate-east-2252-6b58ba44.webp",
+    "src": "media/writer-cctv-sehyun-arrives-fa70f0f7624a.png",
     "req": [
       "phase:6",
       "footage_delivered"
@@ -1184,10 +1184,10 @@
       ],
       "label": "ENHANCED · probable IDs"
     },
-    "cap": "cam 04 · 22:57 (enhanced)",
+    "cap": "cam 01 · 22:57 (enhanced)",
     "alt": "CCTV still, 22:57: three figures entering, boxed and labelled with probable initials.",
     "id": "p_cctv2",
-    "src": "media/plate-east-analysis-b4047aa0.webp",
+    "src": "media/writer-cctv-identification-copy-eecc8b173e9b.png",
     "req": [
       "phase:6",
       "footage_delivered"
@@ -1202,10 +1202,10 @@
       "figs": 3,
       "label": "EXIT · three subjects"
     },
-    "cap": "cam 04 · 23:15",
+    "cap": "cam 01 · 23:15",
     "alt": "CCTV still, 23:15: three figures leaving.",
     "id": "p_cctv3",
-    "src": "media/plate-east-2315-0219884e.webp",
+    "src": "media/writer-cctv-three-leave-97beaeb84fe2.png",
     "req": [
       "phase:6",
       "footage_delivered"
@@ -1245,14 +1245,14 @@
     "gen": {
       "s": "cctv",
       "ts": "2025-02-15 23:04:09",
-      "cam": "CAM R2  ROOF (BACKUP SRV)",
+      "cam": "CAM 02 - ROOFTOP",
       "figs": 4,
       "label": "released by the school board"
     },
     "cap": "A still from the roof camera footage, released Monday",
     "alt": "Grainy roof-camera still: four figures near a wall at night.",
     "id": "p_news_roof",
-    "src": "media/plate-roof-r2-5f2d6999.webp"
+    "src": "media/writer-cctv-rooftop-009d44cf7bd1.png"
   },
   "p_real_jimin": {
     "device": "world",

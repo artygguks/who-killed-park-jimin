@@ -484,12 +484,12 @@
     {
       "path": "localization/narrative/clues.json",
       "key": "timeline/tl_s1/x",
-      "source": "Choi Sehyun enters the Main Building alone (cam 04).",
+      "source": "Choi Sehyun enters the Main Building alone (cam 01).",
       "locales": {
         "fr": {
           "status": "PASS_BUNDLED",
-          "existing": "Choi Sehyun entre seul dans le bâtiment principal (caméra 04).",
-          "proposed": "Choi Sehyun entre seul dans le bâtiment principal (caméra 04)."
+          "existing": "Choi Sehyun entre seul dans le bâtiment principal (caméra 01).",
+          "proposed": "Choi Sehyun entre seul dans le bâtiment principal (caméra 01)."
         },
         "es": {
           "status": "PASS_BUNDLED",
@@ -2677,12 +2677,12 @@
     {
       "path": "localization/narrative/clues.json",
       "key": "poi/poi_mingyu/rel",
-      "source": "In Jimin’s circle · cam 04, 15 Feb 2025",
+      "source": "In Jimin’s circle · cam 01, 15 Feb 2025",
       "locales": {
         "fr": {
           "status": "PASS_BUNDLED",
-          "existing": "Cercle de Jimin · caméra 04, 15 février 2025",
-          "proposed": "Cercle de Jimin · caméra 04, 15 février 2025"
+          "existing": "Cercle de Jimin · caméra 01, 15 février 2025",
+          "proposed": "Cercle de Jimin · caméra 01, 15 février 2025"
         },
         "es": {
           "status": "PASS_BUNDLED",
@@ -2796,12 +2796,12 @@
     {
       "path": "localization/narrative/clues.json",
       "key": "poi/poi_jaehyun/rel",
-      "source": "Runs “hanseong.unfiltered” · cam 04, 15 Feb 2025",
+      "source": "Runs “hanseong.unfiltered” · cam 01, 15 Feb 2025",
       "locales": {
         "fr": {
           "status": "PASS_BUNDLED",
-          "existing": "Gère le compte hanseong.unfiltered · caméra 04, 15 février 2025",
-          "proposed": "Gère le compte hanseong.unfiltered · caméra 04, 15 février 2025"
+          "existing": "Gère le compte hanseong.unfiltered · caméra 01, 15 février 2025",
+          "proposed": "Gère le compte hanseong.unfiltered · caméra 01, 15 février 2025"
         },
         "es": {
           "status": "PASS_BUNDLED",
