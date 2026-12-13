@@ -142,7 +142,8 @@
           {
             "d": 4,
             "msg": "namjoon",
-            "x": "If you want to question any of them again, the follow-up room is yours. It’s in the Evidence app under Interviews."
+            "x": "I’ve opened the photo lead. You can question Jaehyun again in the Evidence app if you need to.",
+            "flag": "lead_photo_open"
           }
         ]
       },
@@ -157,7 +158,8 @@
           {
             "d": 4,
             "msg": "namjoon",
-            "x": "If you want to question any of them again, the follow-up room is yours. It’s in the Evidence app under Interviews."
+            "x": "I’ve opened Yoongi’s lead. You can question him again in the Evidence app if you need to.",
+            "flag": "lead_yoongi_open"
           }
         ]
       }
