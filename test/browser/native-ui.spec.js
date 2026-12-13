@@ -46,7 +46,7 @@ async function check(browser,width,height,lang,theme) {
     await find('[data-a=caseSearch]').click();
     await find('[data-efilter]').fill('xxxxzzzz');
     assert.equal(await find('.ex-row:visible').count(),0);
-    await find('[data-efilter]').fill('cam 04');
+    await find('[data-efilter]').fill(lang==='en'?'cam 04':lang==='fr'?'caméra 04':'cámara 04');
     assert.equal(await find('.ex-row:visible').count(),1);
     await find('[data-a=inspectSaved]:visible').click();
     const images=find('.ex-film button');
@@ -105,6 +105,6 @@ async function check(browser,width,height,lang,theme) {
 (async()=>{
   const browser=await engine.launch(engine===chromium&&process.env.CHROME?{executablePath:process.env.CHROME}:{});
   try {
-    for(const args of [[320,568,'fr','light'],[390,844,'en','dark'],[1366,900,'fr','dark']])await check(browser,...args);
+    for(const args of [[320,568,'fr','light'],[390,844,'en','dark'],[390,844,'es','dark'],[1366,900,'fr','dark']])await check(browser,...args);
   } finally {await browser.close();}
 })().catch(err=>{console.error(err);process.exitCode=1;});
