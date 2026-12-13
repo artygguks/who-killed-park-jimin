@@ -172,6 +172,7 @@
     }
     if (legacyDelivery) {
       var lf=s.flags;
+      if (lf['req:r_alibi']) lf.alibi_reported=1;
       if (lf.fullext) lf.extraction_docs_delivered=1;
       if (lf['req:r_jae_night']) { lf.jae_doors_delivered=1; lf.jae_ahn_delivered=1; }
       if (lf.askwhich || lf['view:d_nj_official'] || lf['view:d_nj_conf'] || s.ending ||
@@ -346,7 +347,7 @@
       if (lead.proofPairs && lead.proofPairs.length) {
         point(done || lead.proofPairs.some(function (pair) { return pair.every(discovered); }));
       }
-      point(done, id === 'r_photo' || id === 'r_social' ? 2 : 3);
+      point(done, ['r_photo','r_social','r_family'].includes(id) ? 2 : 3);
     });
     ['a_int_jk', 'a_int_yoongi', 'a_int_tae', 'a_int_kang', 'a_int_hoseok',
       'a_tae_conf', 'a_sj_vm_s', 'a_sj_parking', 'a_int_jaehyun', 'a_int_mingyu'].forEach(function (id) {
