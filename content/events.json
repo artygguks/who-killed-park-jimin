@@ -659,5 +659,56 @@
         "msg": "namjoon"
       }
     ]
+  },
+  "e_next_yoongi": {
+    "id": "e_next_yoongi",
+    "order": 21,
+    "when": [
+      "lead_photo_reported",
+      "!lead_yoongi_open",
+      "!req:r_yoongi"
+    ],
+    "do": [
+      {
+        "d": 2,
+        "msg": "namjoon",
+        "x": "Good. Let’s pick up Yoongi’s lead now. Check his messages against what he told us.",
+        "flag": "lead_yoongi_open"
+      }
+    ]
+  },
+  "e_next_photo": {
+    "id": "e_next_photo",
+    "order": 21,
+    "when": [
+      "lead_yoongi_reported",
+      "!lead_photo_open",
+      "!req:r_photo"
+    ],
+    "do": [
+      {
+        "d": 2,
+        "msg": "namjoon",
+        "x": "Now the photo. I’ve added Jaehyun’s first interview to your recordings. Review it before you question him again.",
+        "flag": "lead_photo_open"
+      }
+    ]
+  },
+  "e_secondary_recordings": {
+    "id": "e_secondary_recordings",
+    "order": 21,
+    "when": [
+      "lead_photo_reported",
+      "lead_yoongi_reported",
+      "!secondary_recordings_open"
+    ],
+    "do": [
+      {
+        "d": 2,
+        "msg": "namjoon",
+        "x": "We’ve got both leads on file. I’ve added Hoseok’s and Taehyung’s interviews. Go over their accounts before we move on.",
+        "flag": "secondary_recordings_open"
+      }
+    ]
   }
 }
