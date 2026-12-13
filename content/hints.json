@@ -222,5 +222,51 @@
       "Check Jimin’s messages with Yoongi. Compare the party arrangements with what he told the detectives.",
       "Find the party favors exchange and the messages on 7 February about restocking."
     ]
+  },
+  "h_first_recordings": {
+    "id": "h_first_recordings",
+    "order": 2.5,
+    "req": [
+      "req:r_last",
+      "phase:2",
+      "!ask_leads",
+      "!c:dl_leads",
+      "!req:r_photo",
+      "!req:r_yoongi"
+    ],
+    "until": [
+      "heard:a_int_jk",
+      "heard:a_int_yoongi"
+    ],
+    "steps": [
+      "Open Voice Memos on Seokjin’s work phone. Review both Jungkook’s and Yoongi’s interviews before choosing a lead."
+    ]
+  },
+  "h_choose_lead": {
+    "id": "h_choose_lead",
+    "order": 2.6,
+    "req": [
+      "ask_leads",
+      "!c:dl_leads",
+      "!req:r_photo",
+      "!req:r_yoongi"
+    ],
+    "until": "c:dl_leads",
+    "steps": [
+      "Return to Messages and answer Namjoon. Your choice determines which lead opens first."
+    ]
+  },
+  "h_followup_recordings": {
+    "id": "h_followup_recordings",
+    "order": 4.1,
+    "req": [
+      "secondary_recordings_open",
+      "!req:r_alibi",
+      "!heard:a_int_tae"
+    ],
+    "until": "heard:a_int_tae",
+    "steps": [
+      "Review Taehyung’s interview on the work phone before submitting his alibi. Hoseok’s interview is also available now."
+    ]
   }
 }
