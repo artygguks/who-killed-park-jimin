@@ -434,3 +434,15 @@
 .rd-post .rd-action span,.rd-post .rd-score b { font-weight:650; }
 .rd-post .rd-action[aria-pressed=true] { background:#ff4500;color:#fff; }
 .rd-view .rd-sort [aria-pressed=true]::after { background:#ff4500; }
+
+/* Keep Reddit's chrome outside its single native scrolling surface. */
+.rd-view > .nav { position: relative; flex: 0 0 101px; }
+.rd-view > .rd-scroll {
+  flex: 1 1 0;
+  min-height: 0;
+  padding: 0;
+  scroll-padding-top: 0;
+  overscroll-behavior: contain;
+  touch-action: pan-y;
+}
+.rd-view > :is(.rd-tabs, .rd-composer) { flex-shrink: 0; }
