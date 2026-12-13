@@ -1,0 +1,1482 @@
+{
+  "baseline": "d043fccea48fa754e1bbb868d3e81143517c832c",
+  "scope": "32 document title/body records only; not full story or document metadata",
+  "reviewer": "ChatGPT",
+  "fields": 64,
+  "languageValues": 128,
+  "changed": 33,
+  "rows": [
+    {
+      "path": "localization/review/documents-01.json",
+      "key": "docs/d_inc_report/title",
+      "platform": "Case Files",
+      "record": "d_inc_report",
+      "source": "Incident report",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Rapport d'intervention",
+          "proposed": "Rapport d'intervention"
+        },
+        "es": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Informe de intervención",
+          "proposed": "Informe de intervención"
+        }
+      }
+    },
+    {
+      "path": "localization/review/documents-01.json",
+      "key": "docs/d_inc_report/body",
+      "platform": "Case Files",
+      "record": "d_inc_report",
+      "source": "**Date/time reported:** Wednesday 11 February 2026, 05:22\n**Reported by:** Choi Byungho, night security, Hanseong Academy\n**Location:** Main courtyard, Hanseong Academy\n**Deceased:** Park Jimin, male, 17, student\n\n**Circumstances.** Body discovered by security during 05:00 rounds. Lead investigator (Det. Kim S.) on scene 05:47. Assisting: Det. Kim N.\n\n**Scene.** Deceased supine in the main courtyard below the east edge of the Main Building (6 storeys). School uniform intact, blazer buttoned. No visible signs of struggle.\n\n**Roof.** Access door at 6F maintenance stairwell found **unlocked**. A pair of dark sneakers placed side by side at the east wall. No note located.\n\n**Cameras.** Roof-access cameras out of service since approx. 1 February (school facilities notice). No footage.\n\n**Initial assessment.** Fall from height. Manner to be determined.",
+      "locales": {
+        "fr": {
+          "status": "REGISTER",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Use a report-style expression for the absent written note.",
+          "existing": "**Date et heure du signalement :** mercredi 11 février 2026, 5 h 22\n**Signalement effectué par :** Choi Byungho, agent de sécurité de nuit, académie Hanseong\n**Lieu :** cour principale, académie Hanseong\n**Personne décédée :** Park Jimin, de sexe masculin, 17 ans, élève\n\n**Circonstances.** Corps découvert par l'agent de sécurité lors de sa ronde de 5 h. Arrivée de l'enquêteur responsable (insp. Kim S.) sur les lieux à 5 h 47. En appui : insp. Kim N.\n\n**Constatations sur les lieux.** Corps en décubitus dorsal dans la cour principale, à l'aplomb du bord est du bâtiment principal (6 étages). Uniforme intact, veste boutonnée. Aucune trace visible de lutte.\n\n**Toit.** Porte d'accès par l'escalier de service du 6e étage retrouvée **déverrouillée**. Une paire de baskets foncées disposées côte à côte près du muret est. Aucun mot retrouvé.\n\n**Vidéosurveillance.** Caméras de l'accès au toit hors service depuis le 1er février environ (avis du service technique du lycée). Aucun enregistrement.\n\n**Évaluation initiale.** Chute de hauteur. Circonstances à déterminer.",
+          "proposed": "**Date et heure du signalement :** mercredi 11 février 2026, 5 h 22\n**Signalement effectué par :** Choi Byungho, agent de sécurité de nuit, académie Hanseong\n**Lieu :** cour principale, académie Hanseong\n**Personne décédée :** Park Jimin, de sexe masculin, 17 ans, élève\n\n**Circonstances.** Corps découvert par l'agent de sécurité lors de sa ronde de 5 h. Arrivée de l'enquêteur responsable (insp. Kim S.) sur les lieux à 5 h 47. En appui : insp. Kim N.\n\n**Constatations sur les lieux.** Corps en décubitus dorsal dans la cour principale, à l'aplomb du bord est du bâtiment principal (6 étages). Uniforme intact, veste boutonnée. Aucune trace visible de lutte.\n\n**Toit.** Porte d'accès par l'escalier de service du 6e étage retrouvée **déverrouillée**. Une paire de baskets foncées disposées côte à côte près du muret est. Aucune note retrouvée.\n\n**Vidéosurveillance.** Caméras de l'accès au toit hors service depuis le 1er février environ (avis du service technique du lycée). Aucun enregistrement.\n\n**Évaluation initiale.** Chute de hauteur. Circonstances à déterminer."
+        },
+        "es": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "**Fecha y hora del aviso:** miércoles 11 de febrero de 2026, 05:22\n**Aviso de:** Choi Byungho, vigilante nocturno, Academia Hanseong\n**Lugar:** patio principal, Academia Hanseong\n**Fallecido:** Park Jimin, varón, 17 años, alumno\n\n**Circunstancias.** El vigilante encontró el cuerpo durante la ronda de las 05:00. El investigador responsable (insp. Kim S.) llegó al lugar a las 05:47. En apoyo: insp. Kim N.\n\n**Inspección ocular.** Cuerpo en decúbito supino en el patio principal, bajo el borde este del edificio principal (6 plantas). Uniforme intacto, chaqueta abotonada. Sin indicios visibles de forcejeo.\n\n**Azotea.** Puerta de acceso por la escalera de mantenimiento de la sexta planta hallada **sin cerrar con llave**. Un par de zapatillas oscuras colocadas juntas junto al muro este. No se encontró ninguna nota.\n\n**Cámaras.** Cámaras del acceso a la azotea fuera de servicio desde aproximadamente el 1 de febrero (aviso de mantenimiento del colegio). No hay grabaciones.\n\n**Valoración inicial.** Caída desde altura. Circunstancias por determinar.",
+          "proposed": "**Fecha y hora del aviso:** miércoles 11 de febrero de 2026, 05:22\n**Aviso de:** Choi Byungho, vigilante nocturno, Academia Hanseong\n**Lugar:** patio principal, Academia Hanseong\n**Fallecido:** Park Jimin, varón, 17 años, alumno\n\n**Circunstancias.** El vigilante encontró el cuerpo durante la ronda de las 05:00. El investigador responsable (insp. Kim S.) llegó al lugar a las 05:47. En apoyo: insp. Kim N.\n\n**Inspección ocular.** Cuerpo en decúbito supino en el patio principal, bajo el borde este del edificio principal (6 plantas). Uniforme intacto, chaqueta abotonada. Sin indicios visibles de forcejeo.\n\n**Azotea.** Puerta de acceso por la escalera de mantenimiento de la sexta planta hallada **sin cerrar con llave**. Un par de zapatillas oscuras colocadas juntas junto al muro este. No se encontró ninguna nota.\n\n**Cámaras.** Cámaras del acceso a la azotea fuera de servicio desde aproximadamente el 1 de febrero (aviso de mantenimiento del colegio). No hay grabaciones.\n\n**Valoración inicial.** Caída desde altura. Circunstancias por determinar."
+        }
+      }
+    },
+    {
+      "path": "localization/review/documents-01.json",
+      "key": "docs/d_autopsy/title",
+      "platform": "Case Files",
+      "record": "d_autopsy",
+      "source": "Preliminary post-mortem summary",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Synthèse préliminaire d'autopsie",
+          "proposed": "Synthèse préliminaire d'autopsie"
+        },
+        "es": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Resumen preliminar de autopsia",
+          "proposed": "Resumen preliminar de autopsia"
+        }
+      }
+    },
+    {
+      "path": "localization/review/documents-01.json",
+      "key": "docs/d_autopsy/body",
+      "platform": "Case Files",
+      "record": "d_autopsy",
+      "source": "**Cause of death:** blunt force injuries consistent with a fall from height (approx. 18 m).\n\n**Estimated time of death:** 10 February, between 21:00 and 22:30.\n\n**Toxicology (prelim):** negative for alcohol and common drugs.\n\n**Defensive injuries:** none observed.\n\n**Note:** the settled pattern of the body is not fully consistent with the final position of the upper limbs as found. **Repositioning of the arms within the first hour after death cannot be excluded.**\n\nFull report to follow.",
+      "locales": {
+        "fr": {
+          "status": "REGISTER",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Replace awkward medical collocation with standard descriptive trauma wording.",
+          "existing": "**Cause du décès :** lésions traumatiques contondantes compatibles avec une chute de hauteur (environ 18 m).\n\n**Heure estimée du décès :** 10 février, entre 21 h et 22 h 30.\n\n**Toxicologie (résultats préliminaires) :** absence d'alcool et de substances psychoactives courantes.\n\n**Lésions de défense :** aucune observée.\n\n**Observation :** la répartition des lividités cadavériques ne concorde pas entièrement avec la position finale des membres supérieurs lors de la découverte du corps. **Un déplacement des bras au cours de la première heure suivant le décès ne peut être exclu.**\n\nRapport complet à suivre.",
+          "proposed": "**Cause du décès :** lésions traumatiques par choc contondant compatibles avec une chute de hauteur (environ 18 m).\n\n**Heure estimée du décès :** 10 février, entre 21 h et 22 h 30.\n\n**Toxicologie (résultats préliminaires) :** absence d'alcool et de substances psychoactives courantes.\n\n**Lésions de défense :** aucune observée.\n\n**Observation :** la répartition des lividités cadavériques ne concorde pas entièrement avec la position finale des membres supérieurs lors de la découverte du corps. **Un déplacement des bras au cours de la première heure suivant le décès ne peut être exclu.**\n\nRapport complet à suivre."
+        },
+        "es": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "**Causa de la muerte:** lesiones traumáticas por impacto contundente compatibles con una caída desde altura (aprox. 18 m).\n\n**Hora estimada de la muerte:** 10 de febrero, entre las 21:00 y las 22:30.\n\n**Toxicología (preliminar):** resultado negativo para alcohol y drogas habituales.\n\n**Lesiones defensivas:** no se observan.\n\n**Observación:** la distribución de las livideces cadavéricas no concuerda plenamente con la posición final de las extremidades superiores en el momento del hallazgo. **No se puede descartar que los brazos se recolocaran durante la primera hora posterior a la muerte.**\n\nPendiente de informe completo.",
+          "proposed": "**Causa de la muerte:** lesiones traumáticas por impacto contundente compatibles con una caída desde altura (aprox. 18 m).\n\n**Hora estimada de la muerte:** 10 de febrero, entre las 21:00 y las 22:30.\n\n**Toxicología (preliminar):** resultado negativo para alcohol y drogas habituales.\n\n**Lesiones defensivas:** no se observan.\n\n**Observación:** la distribución de las livideces cadavéricas no concuerda plenamente con la posición final de las extremidades superiores en el momento del hallazgo. **No se puede descartar que los brazos se recolocaran durante la primera hora posterior a la muerte.**\n\nPendiente de informe completo."
+        }
+      }
+    },
+    {
+      "path": "localization/review/documents-01.json",
+      "key": "docs/d_summary_sj/title",
+      "platform": "Case Files",
+      "record": "d_summary_sj",
+      "source": "Case summary (interim)",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Synthèse provisoire de l'enquête",
+          "proposed": "Synthèse provisoire de l'enquête"
+        },
+        "es": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Resumen provisional del caso",
+          "proposed": "Resumen provisional del caso"
+        }
+      }
+    },
+    {
+      "path": "localization/review/documents-01.json",
+      "key": "docs/d_summary_sj/body",
+      "platform": "Case Files",
+      "record": "d_summary_sj",
+      "source": "Scene consistent with a self-inflicted fall from the Main Building roof. **No signs of disturbance at the scene.** Shoes placed at the edge are consistent with deliberate preparation.\n\nNo witnesses. Cameras out of service. No note.\n\nThe deceased had no known stressors, but interviews describe a complex social position and strained friendships.\n\nRecommendation: proceed on the basis of suicide pending remaining interviews and the full post-mortem.\n\n— Det. Kim Seokjin",
+      "locales": {
+        "fr": {
+          "status": "REGISTER",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Use natural forensic wording for the assessment of the scene and missing note.",
+          "existing": "Les constatations sont compatibles avec une chute volontaire depuis le toit du bâtiment principal. **Aucune trace de perturbation des lieux.** Les chaussures disposées près du bord sont compatibles avec un acte préparé.\n\nAucun témoin. Caméras hors service. Aucun mot.\n\nAucun facteur de stress connu chez le défunt, mais les auditions font état d'une situation sociale complexe et de tensions dans ses relations amicales.\n\nPréconisation : retenir à ce stade l'hypothèse du suicide, dans l'attente des dernières auditions et du rapport d'autopsie complet.\n\n— Inspecteur Kim Seokjin",
+          "proposed": "Les constatations sont compatibles avec une chute volontaire depuis le toit du bâtiment principal. **Aucun indice de modification des lieux.** Les chaussures disposées près du bord sont compatibles avec un acte préparé.\n\nAucun témoin. Caméras hors service. Aucune note retrouvée.\n\nAucun facteur de stress connu chez le défunt, mais les auditions font état d'une situation sociale complexe et de tensions dans ses relations amicales.\n\nPréconisation : retenir à ce stade l'hypothèse du suicide, dans l'attente des dernières auditions et du rapport d'autopsie complet.\n\n— Inspecteur Kim Seokjin"
+        },
+        "es": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "La escena es compatible con una caída provocada por el propio fallecido desde la azotea del edificio principal. **Sin indicios de alteración de la escena.** Las zapatillas colocadas junto al borde son compatibles con una preparación deliberada.\n\nSin testigos. Cámaras fuera de servicio. No hay nota.\n\nNo se conocen factores de estrés del fallecido, aunque las entrevistas describen una situación social compleja y relaciones de amistad tensas.\n\nRecomendación: mantener la hipótesis de suicidio a la espera de las entrevistas pendientes y del informe completo de autopsia.\n\n— Inspector Kim Seokjin",
+          "proposed": "La escena es compatible con una caída provocada por el propio fallecido desde la azotea del edificio principal. **Sin indicios de alteración de la escena.** Las zapatillas colocadas junto al borde son compatibles con una preparación deliberada.\n\nSin testigos. Cámaras fuera de servicio. No hay nota.\n\nNo se conocen factores de estrés del fallecido, aunque las entrevistas describen una situación social compleja y relaciones de amistad tensas.\n\nRecomendación: mantener la hipótesis de suicidio a la espera de las entrevistas pendientes y del informe completo de autopsia.\n\n— Inspector Kim Seokjin"
+        }
+      }
+    },
+    {
+      "path": "localization/review/documents-01.json",
+      "key": "docs/d_stmt_librarian/title",
+      "platform": "Case Files",
+      "record": "d_stmt_librarian",
+      "source": "Statement — Seo Yuri (librarian)",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Déposition — Seo Yuri (bibliothécaire)",
+          "proposed": "Déposition — Seo Yuri (bibliothécaire)"
+        },
+        "es": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Declaración — Seo Yuri (bibliotecaria)",
+          "proposed": "Declaración — Seo Yuri (bibliotecaria)"
+        }
+      }
+    },
+    {
+      "path": "localization/review/documents-01.json",
+      "key": "docs/d_stmt_librarian/body",
+      "platform": "Case Files",
+      "record": "d_stmt_librarian",
+      "source": "**Q:** Was Park Jimin in the library on the evening of 10 February?\n**A:** Yes. He came most Tuesdays and Thursdays and sat on the second floor.\n\n**Q:** When did he leave?\n**A:** I don’t know. I didn’t see him go. We close at ten, and students don’t sign out. The gate only counts people coming in.\n\n**Q:** Did anyone come looking for him?\n**A:** Jung Hoseok, a little after nine. He asked if Jimin was upstairs. I said I thought so. He came back down a few minutes later and left.\n\n**Q:** Anything unusual?\n**A:** No. A quiet night.",
+      "locales": {
+        "fr": {
+          "status": "REWRITE",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Use spontaneous spoken syntax in the answer.",
+          "existing": "**Q :** Park Jimin était-il à la bibliothèque le soir du 10 février ?\n**R :** Oui. Il venait presque tous les mardis et jeudis et s'installait au deuxième étage.\n\n**Q :** À quelle heure est-il parti ?\n**R :** Je ne sais pas. Je ne l'ai pas vu sortir. Nous fermons à 22 h et les élèves ne signent pas de registre de sortie. Le portique compte uniquement les entrées.\n\n**Q :** Quelqu'un est-il venu le chercher ?\n**R :** Jung Hoseok, un peu après 21 h. Il m'a demandé si Jimin était à l'étage. Je lui ai dit que je le pensais. Il est redescendu quelques minutes plus tard et il est parti.\n\n**Q :** Quelque chose d'inhabituel ?\n**R :** Non. Une soirée calme.",
+          "proposed": "**Q :** Park Jimin était-il à la bibliothèque le soir du 10 février ?\n**R :** Oui. Il venait presque tous les mardis et jeudis et s'installait au deuxième étage.\n\n**Q :** À quelle heure est-il parti ?\n**R :** Je ne sais pas. Je ne l'ai pas vu sortir. Nous fermons à 22 h et les élèves ne signent pas de registre de sortie. Le portique compte uniquement les entrées.\n\n**Q :** Quelqu'un est-il venu le chercher ?\n**R :** Jung Hoseok, un peu après 21 h. Il m'a demandé si Jimin était à l'étage. Je lui ai répondu que je pensais que oui. Il est redescendu quelques minutes plus tard et il est parti.\n\n**Q :** Quelque chose d'inhabituel ?\n**R :** Non. Une soirée calme."
+        },
+        "es": {
+          "status": "REGION",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Use Spain floor terminology consistently with the library notice.",
+          "existing": "**P:** ¿Estaba Park Jimin en la biblioteca la noche del 10 de febrero?\n**R:** Sí. Venía casi todos los martes y jueves y se sentaba en el segundo piso.\n\n**P:** ¿Cuándo se marchó?\n**R:** No lo sé. No lo vi salir. Cerramos a las diez y los alumnos no registran su salida. El torno solo cuenta a los que entran.\n\n**P:** ¿Vino alguien a buscarlo?\n**R:** Jung Hoseok, poco después de las nueve. Preguntó si Jimin estaba arriba. Le dije que creía que sí. Bajó unos minutos después y se marchó.\n\n**P:** ¿Algo fuera de lo normal?\n**R:** No. Una noche tranquila.",
+          "proposed": "**P:** ¿Estaba Park Jimin en la biblioteca la noche del 10 de febrero?\n**R:** Sí. Venía casi todos los martes y jueves y se sentaba en la segunda planta.\n\n**P:** ¿Cuándo se marchó?\n**R:** No lo sé. No lo vi salir. Cerramos a las diez y los alumnos no registran su salida. El torno solo cuenta a los que entran.\n\n**P:** ¿Vino alguien a buscarlo?\n**R:** Jung Hoseok, poco después de las nueve. Preguntó si Jimin estaba arriba. Le dije que creía que sí. Bajó unos minutos después y se marchó.\n\n**P:** ¿Algo fuera de lo normal?\n**R:** No. Una noche tranquila."
+        }
+      }
+    },
+    {
+      "path": "localization/review/documents-01.json",
+      "key": "docs/d_guard1/title",
+      "platform": "Case Files",
+      "record": "d_guard1",
+      "source": "Statement — Choi Byungho (night security)",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Déposition — Choi Byungho (sécurité de nuit)",
+          "proposed": "Déposition — Choi Byungho (sécurité de nuit)"
+        },
+        "es": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Declaración — Choi Byungho (vigilante nocturno)",
+          "proposed": "Declaración — Choi Byungho (vigilante nocturno)"
+        }
+      }
+    },
+    {
+      "path": "localization/review/documents-01.json",
+      "key": "docs/d_guard1/body",
+      "platform": "Case Files",
+      "record": "d_guard1",
+      "source": "**Q:** You were on duty on 10 February?\n**A:** From 20:00, at the Main Building desk.\n\n**Q:** Anything unusual that night?\n**A:** No. Teachers, a couple of visitors. Nothing unusual.\n\n**Q:** Did you see Park Jimin?\n**A:** I don’t think so.\n\n**Q:** Your rounds?\n**A:** 05:00. I found him at about 05:20 and called it in.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "**Q :** Vous étiez de service le 10 février ?\n**R :** À partir de 20 h, au poste du bâtiment principal.\n\n**Q :** Quelque chose d'inhabituel ce soir-là ?\n**R :** Non. Des professeurs, quelques visiteurs. Rien d'inhabituel.\n\n**Q :** Avez-vous vu Park Jimin ?\n**R :** Je ne crois pas.\n\n**Q :** Et votre ronde ?\n**R :** À 5 h. Je l'ai trouvé vers 5 h 20 et j'ai donné l'alerte.",
+          "proposed": "**Q :** Vous étiez de service le 10 février ?\n**R :** À partir de 20 h, au poste du bâtiment principal.\n\n**Q :** Quelque chose d'inhabituel ce soir-là ?\n**R :** Non. Des professeurs, quelques visiteurs. Rien d'inhabituel.\n\n**Q :** Avez-vous vu Park Jimin ?\n**R :** Je ne crois pas.\n\n**Q :** Et votre ronde ?\n**R :** À 5 h. Je l'ai trouvé vers 5 h 20 et j'ai donné l'alerte."
+        },
+        "es": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "**P:** ¿Estaba de servicio el 10 de febrero?\n**R:** Desde las 20:00, en el puesto del edificio principal.\n\n**P:** ¿Algo fuera de lo normal aquella noche?\n**R:** No. Profesores, un par de visitantes. Nada raro.\n\n**P:** ¿Vio a Park Jimin?\n**R:** Creo que no.\n\n**P:** ¿Su ronda?\n**R:** A las 05:00. Lo encontré hacia las 05:20 y di aviso.",
+          "proposed": "**P:** ¿Estaba de servicio el 10 de febrero?\n**R:** Desde las 20:00, en el puesto del edificio principal.\n\n**P:** ¿Algo fuera de lo normal aquella noche?\n**R:** No. Profesores, un par de visitantes. Nada raro.\n\n**P:** ¿Vio a Park Jimin?\n**R:** Creo que no.\n\n**P:** ¿Su ronda?\n**R:** A las 05:00. Lo encontré hacia las 05:20 y di aviso."
+        }
+      }
+    },
+    {
+      "path": "localization/review/documents-01.json",
+      "key": "docs/d_file2025/title",
+      "platform": "Case Files",
+      "record": "d_file2025",
+      "source": "Case file CSH-2025-0215 (closed)",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Dossier CSH-2025-0215 (classé)",
+          "proposed": "Dossier CSH-2025-0215 (classé)"
+        },
+        "es": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Expediente CSH-2025-0215 (cerrado)",
+          "proposed": "Expediente CSH-2025-0215 (cerrado)"
+        }
+      }
+    },
+    {
+      "path": "localization/review/documents-01.json",
+      "key": "docs/d_file2025/body",
+      "platform": "Case Files",
+      "record": "d_file2025",
+      "source": "**Deceased:** Choi Sehyun, male, 17, student (scholarship)\n**Date:** Saturday 15 February 2025\n**Reported:** 23:47 · **Estimated time of death:** 23:23\n**Location:** Main courtyard, Hanseong Academy\n**Investigating officer:** Det. Park Insoo · countersigned on return from leave: Det. Kim Namjoon\n\n**Scene.** Shoes found on the roof, placed side by side. No signs of struggle. No witnesses. No note.\n\n**Statements**\n- **Mr. Han (chemistry):** quiet, excellent grades, kept to himself. “These students face enormous pressure.”\n- **Lee Minho (roommate):** “He seemed fine. Maybe stressed about exams.”\n- **Principal Kang:** “A devastating loss… academic pressure affects all students regardless of background.”\n\n**Device.** Mobile phone imaged 16 Feb 2025 and archived. *Not examined: no indication of relevance.*\n\n**Conclusion.** Suicide. Academic pressure. Case closed 18 February 2025.\n\n*(Three days. No student interviews. No social media review. No footage requested.)*",
+      "locales": {
+        "fr": {
+          "status": "CONTINUITY",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Synchronize the school statement quotation; use report-style wording for the absent note.",
+          "existing": "**Personne décédée :** Choi Sehyun, de sexe masculin, 17 ans, élève boursier\n**Date :** samedi 15 février 2025\n**Signalement :** 23 h 47 · **Heure estimée du décès :** 23 h 23\n**Lieu :** cour principale, académie Hanseong\n**Enquêteur :** inspecteur Park Insoo · contresigné au retour de congé par l'inspecteur Kim Namjoon\n\n**Constatations.** Chaussures retrouvées sur le toit, disposées côte à côte. Aucune trace de lutte. Aucun témoin. Aucun mot.\n\n**Déclarations**\n- **M. Han (chimie) :** discret, excellents résultats, solitaire. « Ces élèves subissent une pression énorme. »\n- **Lee Minho (camarade de chambre) :** « Il avait l'air d'aller bien. Peut-être stressé par les examens. »\n- **Proviseur Kang :** « Une perte dévastatrice… la pression scolaire touche tous les élèves, quel que soit leur milieu. »\n\n**Téléphone.** Copie forensique du téléphone réalisée le 16 février 2025 et archivée. *Non examinée : aucun élément indiquant sa pertinence.*\n\n**Conclusion.** Suicide. Pression scolaire. Dossier classé le 18 février 2025.\n\n*(Trois jours. Aucune audition d'élève. Aucun examen des réseaux sociaux. Aucune demande d'images de vidéosurveillance.)*",
+          "proposed": "**Personne décédée :** Choi Sehyun, de sexe masculin, 17 ans, élève boursier\n**Date :** samedi 15 février 2025\n**Signalement :** 23 h 47 · **Heure estimée du décès :** 23 h 23\n**Lieu :** cour principale, académie Hanseong\n**Enquêteur :** inspecteur Park Insoo · contresigné au retour de congé par l'inspecteur Kim Namjoon\n\n**Constatations.** Chaussures retrouvées sur le toit, disposées côte à côte. Aucune trace de lutte. Aucun témoin. Aucune note retrouvée.\n\n**Déclarations**\n- **M. Han (chimie) :** discret, excellents résultats, solitaire. « Ces élèves subissent une pression énorme. »\n- **Lee Minho (camarade de chambre) :** « Il avait l'air d'aller bien. Peut-être stressé par les examens. »\n- **Proviseur Kang :** « Un drame qui touche toute notre communauté scolaire… la pression scolaire touche tous les élèves, quel que soit leur milieu d'origine. »\n\n**Téléphone.** Copie forensique du téléphone réalisée le 16 février 2025 et archivée. *Non examinée : aucun élément indiquant sa pertinence.*\n\n**Conclusion.** Suicide. Pression scolaire. Dossier classé le 18 février 2025.\n\n*(Trois jours. Aucune audition d'élève. Aucun examen des réseaux sociaux. Aucune demande d'images de vidéosurveillance.)*"
+        },
+        "es": {
+          "status": "CONTINUITY",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Synchronize the school statement quotation and avoid assuming that leave means vacation.",
+          "existing": "**Fallecido:** Choi Sehyun, varón, 17 años, alumno becado\n**Fecha:** sábado 15 de febrero de 2025\n**Aviso:** 23:47 · **Hora estimada de la muerte:** 23:23\n**Lugar:** patio principal, Academia Hanseong\n**Investigador:** inspector Park Insoo · contrafirmado al regreso de vacaciones por el inspector Kim Namjoon\n\n**Inspección ocular.** Zapatillas halladas en la azotea, colocadas juntas. Sin indicios de forcejeo. Sin testigos. Sin nota.\n\n**Declaraciones**\n- **Sr. Han (química):** callado, notas excelentes, reservado. «Estos alumnos están sometidos a una presión enorme».\n- **Lee Minho (compañero de habitación):** «Parecía estar bien. Quizá agobiado por los exámenes».\n- **Director Kang:** «Una pérdida devastadora… La presión académica afecta a todos los alumnos, independientemente de su origen».\n\n**Dispositivo.** Imagen forense del teléfono realizada el 16 feb. de 2025 y archivada. *No examinada: sin indicios de relevancia.*\n\n**Conclusión.** Suicidio. Presión académica. Caso cerrado el 18 de febrero de 2025.\n\n*(Tres días. Ninguna entrevista a alumnos. Ningún examen de redes sociales. No se solicitaron grabaciones.)*",
+          "proposed": "**Fallecido:** Choi Sehyun, varón, 17 años, alumno becado\n**Fecha:** sábado 15 de febrero de 2025\n**Aviso:** 23:47 · **Hora estimada de la muerte:** 23:23\n**Lugar:** patio principal, Academia Hanseong\n**Investigador:** inspector Park Insoo · refrendado por el inspector Kim Namjoon a su regreso de permiso\n\n**Inspección ocular.** Zapatillas halladas en la azotea, colocadas juntas. Sin indicios de forcejeo. Sin testigos. Sin nota.\n\n**Declaraciones**\n- **Sr. Han (química):** callado, notas excelentes, reservado. «Estos alumnos están sometidos a una presión enorme».\n- **Lee Minho (compañero de habitación):** «Parecía estar bien. Quizá agobiado por los exámenes».\n- **Director Kang:** «Su pérdida supone un duro golpe para toda nuestra comunidad educativa… La presión académica afecta a todos los alumnos, independientemente de su origen».\n\n**Dispositivo.** Imagen forense del teléfono realizada el 16 feb. de 2025 y archivada. *No examinada: sin indicios de relevancia.*\n\n**Conclusión.** Suicidio. Presión académica. Caso cerrado el 18 de febrero de 2025.\n\n*(Tres días. Ninguna entrevista a alumnos. Ningún examen de redes sociales. No se solicitaron grabaciones.)*"
+        }
+      }
+    },
+    {
+      "path": "localization/review/documents-01.json",
+      "key": "docs/d_nj_official/title",
+      "platform": "Case Files",
+      "record": "d_nj_official",
+      "source": "Final report — 2026-HS-0211 (official)",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Rapport final — 2026-HS-0211 (officiel)",
+          "proposed": "Rapport final — 2026-HS-0211 (officiel)"
+        },
+        "es": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Informe final — 2026-HS-0211 (oficial)",
+          "proposed": "Informe final — 2026-HS-0211 (oficial)"
+        }
+      }
+    },
+    {
+      "path": "localization/review/documents-01.json",
+      "key": "docs/d_nj_official/body",
+      "platform": "Case Files",
+      "record": "d_nj_official",
+      "source": "**Subject:** Park Jimin, 17\n**Investigating officers:** Det. Kim Seokjin (lead), Det. Kim Namjoon\n\n**Findings.** The deceased fell from the roof of the Main Building, Hanseong Academy, on the evening of 10 February 2026. Evidence at the scene is consistent with a self-inflicted fall. Toxicology negative. No defensive injuries. No witnesses. Roof cameras out of service.\n\nInterviews describe a student under significant social and family pressure.\n\n**Conclusion.** Suicide. **No signs of foul play.**\n\n**Recommendation.** Case closed. Hanseong Academy to review student wellbeing provision.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "**Personne concernée :** Park Jimin, 17 ans\n**Enquêteurs :** inspecteur Kim Seokjin (responsable), inspecteur Kim Namjoon\n\n**Constatations.** Le défunt a chuté du toit du bâtiment principal de l'académie Hanseong dans la soirée du 10 février 2026. Les éléments constatés sur les lieux sont compatibles avec une chute volontaire. Toxicologie négative. Aucune lésion de défense. Aucun témoin. Caméras du toit hors service.\n\nLes auditions décrivent un élève soumis à une forte pression sociale et familiale.\n\n**Conclusion.** Suicide. **Aucun indice d'intervention d'un tiers.**\n\n**Préconisation.** Classement du dossier. Réévaluation par l'académie Hanseong des dispositifs d'accompagnement des élèves.",
+          "proposed": "**Personne concernée :** Park Jimin, 17 ans\n**Enquêteurs :** inspecteur Kim Seokjin (responsable), inspecteur Kim Namjoon\n\n**Constatations.** Le défunt a chuté du toit du bâtiment principal de l'académie Hanseong dans la soirée du 10 février 2026. Les éléments constatés sur les lieux sont compatibles avec une chute volontaire. Toxicologie négative. Aucune lésion de défense. Aucun témoin. Caméras du toit hors service.\n\nLes auditions décrivent un élève soumis à une forte pression sociale et familiale.\n\n**Conclusion.** Suicide. **Aucun indice d'intervention d'un tiers.**\n\n**Préconisation.** Classement du dossier. Réévaluation par l'académie Hanseong des dispositifs d'accompagnement des élèves."
+        },
+        "es": {
+          "status": "MEANING",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Identify the subject as deceased, rather than as the person being investigated.",
+          "existing": "**Persona investigada:** Park Jimin, 17 años\n**Investigadores:** inspector Kim Seokjin (responsable), inspector Kim Namjoon\n\n**Hallazgos.** El fallecido cayó desde la azotea del edificio principal de la Academia Hanseong la noche del 10 de febrero de 2026. Los indicios de la escena son compatibles con una caída provocada por el propio fallecido. Toxicología negativa. Sin lesiones defensivas. Sin testigos. Cámaras de la azotea fuera de servicio.\n\nLas entrevistas describen a un alumno sometido a una considerable presión social y familiar.\n\n**Conclusión.** Suicidio. **Sin indicios de intervención de terceros.**\n\n**Recomendación.** Cierre del caso. La Academia Hanseong deberá revisar sus medidas de apoyo al alumnado.",
+          "proposed": "**Persona fallecida:** Park Jimin, 17 años\n**Investigadores:** inspector Kim Seokjin (responsable), inspector Kim Namjoon\n\n**Hallazgos.** El fallecido cayó desde la azotea del edificio principal de la Academia Hanseong la noche del 10 de febrero de 2026. Los indicios de la escena son compatibles con una caída provocada por el propio fallecido. Toxicología negativa. Sin lesiones defensivas. Sin testigos. Cámaras de la azotea fuera de servicio.\n\nLas entrevistas describen a un alumno sometido a una considerable presión social y familiar.\n\n**Conclusión.** Suicidio. **Sin indicios de intervención de terceros.**\n\n**Recomendación.** Cierre del caso. La Academia Hanseong deberá revisar sus medidas de apoyo al alumnado."
+        }
+      }
+    },
+    {
+      "path": "localization/review/documents-01.json",
+      "key": "docs/d_nj_conf/title",
+      "platform": "Case Files",
+      "record": "d_nj_conf",
+      "source": "Final report — 2026-HS-0211 (confidential)",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Rapport final — 2026-HS-0211 (confidentiel)",
+          "proposed": "Rapport final — 2026-HS-0211 (confidentiel)"
+        },
+        "es": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Informe final — 2026-HS-0211 (confidencial)",
+          "proposed": "Informe final — 2026-HS-0211 (confidencial)"
+        }
+      }
+    },
+    {
+      "path": "localization/review/documents-01.json",
+      "key": "docs/d_nj_conf/body",
+      "platform": "Case Files",
+      "record": "d_nj_conf",
+      "source": "**Finding.** The evidence supports the conclusion that Park Jimin was killed by **Det. Kim Seokjin** on the evening of 10 February 2026, and that the scene was staged to resemble suicide.\n\n**Relationship.** Kim Seokjin is the older half-brother of Choi Sehyun (d. 15 Feb 2025). Family registry confirms the same mother, Kim Mira. Not disclosed to the department.\n\n**Motive.** The entrance camera records three people entering together and leaving eighteen minutes later. Taehyung identifies Jimin among them. Mingyu places himself and Jimin in the building. They left eight minutes before Sehyun’s estimated fall. What happened upstairs remains unverified at the date of this report. Private messages document sustained harassment. Seokjin collected records and asked the department to reopen the case in November 2025. It declined.\n\n**Opportunity.** Vehicle 12가 3456 in the east visitor lot 19:41–21:47. Guard saw a detective badge with a student around 21:08 and reported it to Det. Kim S., who left it out of the statement. Deleted voice memo recorded in the same lot at 19:46. The deceased’s unsent draft at 21:09 describes being taken to the roof by a detective.\n\n**Staging.** Shoes placed at the edge. Post-mortem note on arm repositioning omitted from the interim summary.\n\n**After.** 11 Feb 03:10, two hours before the body was found, a message to the deceased brother’s number: “It’s done.”\n\n**Recommendation.** Arrest and charge.",
+      "locales": {
+        "fr": {
+          "status": "MEANING",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Clarify that the badge is carried by an unidentified person; align location terminology.",
+          "existing": "**Constatation.** Les éléments recueillis étayent la conclusion selon laquelle Park Jimin a été tué par **l'inspecteur Kim Seokjin** dans la soirée du 10 février 2026, et les lieux ont été mis en scène pour faire croire à un suicide.\n\n**Lien de parenté.** Kim Seokjin est le demi-frère aîné de Choi Sehyun (décédé le 15 fév. 2025). Le registre familial confirme qu'ils ont la même mère, Kim Mira. Ce lien n'a pas été déclaré au service.\n\n**Mobile.** La caméra de l'entrée enregistre trois personnes qui entrent ensemble et ressortent dix-huit minutes plus tard. Taehyung identifie Jimin parmi elles. Mingyu confirme sa présence et celle de Jimin dans le bâtiment. Ils en sont ressortis huit minutes avant l'heure estimée de la chute de Sehyun. Les faits survenus à l'étage restent à établir à la date du présent rapport. Les messages privés attestent d'un harcèlement prolongé. Seokjin a réuni des pièces et demandé la réouverture de l'affaire en novembre 2025. Le service a refusé.\n\n**Possibilité matérielle.** Véhicule 12가 3456 présent sur le parking visiteurs est de 19 h 41 à 21 h 47. L'agent de sécurité a aperçu un badge de police en compagnie d'un élève vers 21 h 08 et en a informé l'inspecteur Kim S., qui a omis cet élément de la déposition. Mémo vocal supprimé, enregistré sur le même parking à 19 h 46. Un brouillon non envoyé du défunt, à 21 h 09, indique qu'un inspecteur l'emmène sur le toit.\n\n**Mise en scène.** Chaussures disposées près du bord. Observation de l'autopsie concernant le déplacement des bras omise de la synthèse provisoire.\n\n**Après les faits.** 11 fév., 3 h 10, deux heures avant la découverte du corps : message envoyé au numéro de son frère décédé : « C'est fait. »\n\n**Préconisation.** Interpellation et poursuites.",
+          "proposed": "**Constatation.** Les éléments recueillis étayent la conclusion selon laquelle Park Jimin a été tué par **l'inspecteur Kim Seokjin** dans la soirée du 10 février 2026, et les lieux ont été mis en scène pour faire croire à un suicide.\n\n**Lien de parenté.** Kim Seokjin est le demi-frère aîné de Choi Sehyun (décédé le 15 fév. 2025). Le registre familial confirme qu'ils ont la même mère, Kim Mira. Ce lien n'a pas été déclaré au service.\n\n**Mobile.** La caméra de l'entrée enregistre trois personnes qui entrent ensemble et ressortent dix-huit minutes plus tard. Taehyung identifie Jimin parmi elles. Mingyu confirme sa présence et celle de Jimin dans le bâtiment. Ils en sont ressortis huit minutes avant l'heure estimée de la chute de Sehyun. Les faits survenus à l'étage restent à établir à la date du présent rapport. Les messages privés attestent d'un harcèlement prolongé. Seokjin a réuni des pièces et demandé la réouverture de l'affaire en novembre 2025. Le service a refusé.\n\n**Possibilité matérielle.** Véhicule 12가 3456 présent sur le parking visiteurs, secteur est de 19 h 41 à 21 h 47. L'agent de sécurité a aperçu une personne portant un badge de police, accompagnée d'un élève vers 21 h 08 et en a informé l'inspecteur Kim S., qui a omis cet élément de la déposition. Mémo vocal supprimé, enregistré sur le même parking à 19 h 46. Un brouillon non envoyé du défunt, à 21 h 09, indique qu'un inspecteur l'emmène sur le toit.\n\n**Mise en scène.** Chaussures disposées près du bord. Observation de l'autopsie concernant le déplacement des bras omise de la synthèse provisoire.\n\n**Après les faits.** 11 fév., 3 h 10, deux heures avant la découverte du corps : message envoyé au numéro de son frère décédé : « C'est fait. »\n\n**Préconisation.** Interpellation et poursuites."
+        },
+        "es": {
+          "status": "MEANING",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Clarify the observed person without naming them; align parking terminology.",
+          "existing": "**Hallazgo.** Las pruebas respaldan la conclusión de que Park Jimin fue asesinado por **el inspector Kim Seokjin** la noche del 10 de febrero de 2026 y de que se manipuló la escena para simular un suicidio.\n\n**Parentesco.** Kim Seokjin es el medio hermano mayor de Choi Sehyun (fallecido el 15 feb. de 2025). El registro familiar confirma que ambos tienen la misma madre, Kim Mira. Este parentesco no se comunicó al departamento.\n\n**Móvil.** La cámara de entrada registra a tres personas que entran juntas y salen dieciocho minutos después. Taehyung identifica a Jimin entre ellas. Mingyu confirma que él y Jimin estaban en el edificio. Salieron ocho minutos antes de la hora estimada de la caída de Sehyun. Lo ocurrido arriba sigue sin verificarse en la fecha del presente informe. Los mensajes privados documentan un acoso prolongado. Seokjin reunió documentación y solicitó al departamento la reapertura del caso en noviembre de 2025. La solicitud fue denegada.\n\n**Oportunidad.** Vehículo 12가 3456 en el aparcamiento este de visitantes de 19:41 a 21:47. El vigilante vio una placa de policía junto a un alumno hacia las 21:08 y se lo comunicó al insp. Kim S., quien omitió ese dato de la declaración. Nota de voz eliminada, grabada en ese mismo aparcamiento a las 19:46. El borrador sin enviar del fallecido, de las 21:09, indica que un inspector lo llevaba a la azotea.\n\n**Manipulación de la escena.** Zapatillas colocadas junto al borde. Se omitió del resumen provisional la observación de autopsia sobre la recolocación de los brazos.\n\n**Hechos posteriores.** 11 feb., 03:10, dos horas antes del hallazgo del cuerpo: mensaje enviado al número de su hermano fallecido: «Ya está».\n\n**Recomendación.** Detención y formulación de cargos.",
+          "proposed": "**Hallazgo.** Las pruebas respaldan la conclusión de que Park Jimin fue asesinado por **el inspector Kim Seokjin** la noche del 10 de febrero de 2026 y de que se manipuló la escena para simular un suicidio.\n\n**Parentesco.** Kim Seokjin es el medio hermano mayor de Choi Sehyun (fallecido el 15 feb. de 2025). El registro familiar confirma que ambos tienen la misma madre, Kim Mira. Este parentesco no se comunicó al departamento.\n\n**Móvil.** La cámara de entrada registra a tres personas que entran juntas y salen dieciocho minutos después. Taehyung identifica a Jimin entre ellas. Mingyu confirma que él y Jimin estaban en el edificio. Salieron ocho minutos antes de la hora estimada de la caída de Sehyun. Lo ocurrido arriba sigue sin verificarse en la fecha del presente informe. Los mensajes privados documentan un acoso prolongado. Seokjin reunió documentación y solicitó al departamento la reapertura del caso en noviembre de 2025. La solicitud fue denegada.\n\n**Oportunidad.** Vehículo 12가 3456 en el aparcamiento de visitantes de la zona este de 19:41 a 21:47. El vigilante vio a alguien con una placa de policía junto a un alumno hacia las 21:08 y se lo comunicó al insp. Kim S., quien omitió ese dato de la declaración. Nota de voz eliminada, grabada en ese mismo aparcamiento a las 19:46. El borrador sin enviar del fallecido, de las 21:09, indica que un inspector lo llevaba a la azotea.\n\n**Manipulación de la escena.** Zapatillas colocadas junto al borde. Se omitió del resumen provisional la observación de autopsia sobre la recolocación de los brazos.\n\n**Hechos posteriores.** 11 feb., 03:10, dos horas antes del hallazgo del cuerpo: mensaje enviado al número de su hermano fallecido: «Ya está».\n\n**Recomendación.** Detención y formulación de cargos."
+        }
+      }
+    },
+    {
+      "path": "localization/review/documents-02.json",
+      "key": "docs/d_nj_timeline/title",
+      "platform": "Case Files",
+      "record": "d_nj_timeline",
+      "source": "Reconstruction — 10 February 2026",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Reconstitution — 10 février 2026",
+          "proposed": "Reconstitution — 10 février 2026"
+        },
+        "es": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Reconstrucción — 10 de febrero de 2026",
+          "proposed": "Reconstrucción — 10 de febrero de 2026"
+        }
+      }
+    },
+    {
+      "path": "localization/review/documents-02.json",
+      "key": "docs/d_nj_timeline/body",
+      "platform": "Case Files",
+      "record": "d_nj_timeline",
+      "source": "| Time | Event | Source |\n|---|---|---|\n| 19:41 | Seokjin’s car enters the east visitor lot | parking log |\n| 19:46 | Voice memo: “I’m just going to talk to him.” | personal phone (deleted) |\n| 20:47 | Jimin to Hoseok: library till 9 | messages |\n| 20:58 | Jimin posts from the library | Instagram |\n| ~21:05 | Jimin leaves the library | inferred (Hoseok 21:12) |\n| 21:08 | Guard sees a detective badge with a student | guard re-interview |\n| 21:09 | Jimin’s unsent draft: “some detective… roof” | keyboard cache |\n| 21:12 | Hoseok at the library: “where r u” | messages |\n| ~21:20 | Fall (ToD window 21:00–22:30) | post-mortem |\n| 21:47 | Seokjin’s car leaves | parking log |\n| 03:10 | “It’s done.” to Sehyun’s number | personal phone |\n| 05:20 | Body found | guard |\n| 05:47 | Seokjin “arrives” | incident report |",
+      "locales": {
+        "fr": {
+          "status": "CONTINUITY",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Match the report’s description of the observed person and parking area.",
+          "existing": "| Heure | Événement | Source |\n|---|---|---|\n| 19 h 41 | Le véhicule de Seokjin entre sur le parking visiteurs est | registre du parking |\n| 19 h 46 | Mémo vocal : « Je vais juste lui parler. » | téléphone personnel (supprimé) |\n| 20 h 47 | Jimin à Hoseok : bibliothèque jusqu'à 21 h | messages |\n| 20 h 58 | Jimin publie depuis la bibliothèque | Instagram |\n| ~21 h 05 | Jimin quitte la bibliothèque | déduction (Hoseok, 21 h 12) |\n| 21 h 08 | L'agent de sécurité aperçoit un badge de police en compagnie d'un élève | nouvelle audition de l'agent |\n| 21 h 09 | Brouillon non envoyé de Jimin : « un inspecteur… toit » | cache du clavier |\n| 21 h 12 | Hoseok à la bibliothèque : « t'es où » | messages |\n| ~21 h 20 | Chute (décès estimé entre 21 h et 22 h 30) | autopsie |\n| 21 h 47 | Le véhicule de Seokjin quitte le parking | registre du parking |\n| 3 h 10 | « C'est fait. » au numéro de Sehyun | téléphone personnel |\n| 5 h 20 | Découverte du corps | agent de sécurité |\n| 5 h 47 | Seokjin « arrive » | rapport d'intervention |",
+          "proposed": "| Heure | Événement | Source |\n|---|---|---|\n| 19 h 41 | Le véhicule de Seokjin entre sur le parking visiteurs, secteur est | registre du parking |\n| 19 h 46 | Mémo vocal : « Je vais juste lui parler. » | téléphone personnel (supprimé) |\n| 20 h 47 | Jimin à Hoseok : bibliothèque jusqu'à 21 h | messages |\n| 20 h 58 | Jimin publie depuis la bibliothèque | Instagram |\n| ~21 h 05 | Jimin quitte la bibliothèque | déduction (Hoseok, 21 h 12) |\n| 21 h 08 | L'agent de sécurité aperçoit une personne portant un badge de police, accompagnée d'un élève | nouvelle audition de l'agent |\n| 21 h 09 | Brouillon non envoyé de Jimin : « un inspecteur… toit » | cache du clavier |\n| 21 h 12 | Hoseok à la bibliothèque : « t'es où » | messages |\n| ~21 h 20 | Chute (décès estimé entre 21 h et 22 h 30) | autopsie |\n| 21 h 47 | Le véhicule de Seokjin quitte le parking | registre du parking |\n| 3 h 10 | « C'est fait. » au numéro de Sehyun | téléphone personnel |\n| 5 h 20 | Découverte du corps | agent de sécurité |\n| 5 h 47 | Seokjin « arrive » | rapport d'intervention |"
+        },
+        "es": {
+          "status": "CONTINUITY",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Match the report’s description and Spain parking terminology.",
+          "existing": "| Hora | Suceso | Fuente |\n|---|---|---|\n| 19:41 | El coche de Seokjin entra en el aparcamiento este de visitantes | registro del aparcamiento |\n| 19:46 | Nota de voz: «Solo voy a hablar con él». | teléfono personal (eliminada) |\n| 20:47 | Jimin a Hoseok: biblioteca hasta las 9 | mensajes |\n| 20:58 | Jimin publica desde la biblioteca | Instagram |\n| ~21:05 | Jimin sale de la biblioteca | inferencia (Hoseok, 21:12) |\n| 21:08 | El vigilante ve una placa de policía junto a un alumno | segunda entrevista al vigilante |\n| 21:09 | Borrador sin enviar de Jimin: «un inspector… azotea» | caché del teclado |\n| 21:12 | Hoseok en la biblioteca: «dónde estás» | mensajes |\n| ~21:20 | Caída (muerte estimada entre 21:00 y 22:30) | autopsia |\n| 21:47 | El coche de Seokjin sale del aparcamiento | registro del aparcamiento |\n| 03:10 | «Ya está» al número de Sehyun | teléfono personal |\n| 05:20 | Hallazgo del cuerpo | vigilante |\n| 05:47 | Seokjin «llega» | informe de intervención |",
+          "proposed": "| Hora | Suceso | Fuente |\n|---|---|---|\n| 19:41 | El coche de Seokjin entra en el aparcamiento de visitantes de la zona este | registro del aparcamiento |\n| 19:46 | Nota de voz: «Solo voy a hablar con él». | teléfono personal (eliminada) |\n| 20:47 | Jimin a Hoseok: biblioteca hasta las 9 | mensajes |\n| 20:58 | Jimin publica desde la biblioteca | Instagram |\n| ~21:05 | Jimin sale de la biblioteca | inferencia (Hoseok, 21:12) |\n| 21:08 | El vigilante ve a alguien con una placa de policía junto a un alumno | segunda entrevista al vigilante |\n| 21:09 | Borrador sin enviar de Jimin: «un inspector… azotea» | caché del teclado |\n| 21:12 | Hoseok en la biblioteca: «dónde estás» | mensajes |\n| ~21:20 | Caída (muerte estimada entre 21:00 y 22:30) | autopsia |\n| 21:47 | El coche de Seokjin sale del aparcamiento | registro del aparcamiento |\n| 03:10 | «Ya está» al número de Sehyun | teléfono personal |\n| 05:20 | Hallazgo del cuerpo | vigilante |\n| 05:47 | Seokjin «llega» | informe de intervención |"
+        }
+      }
+    },
+    {
+      "path": "localization/review/documents-02.json",
+      "key": "docs/d_stmt_tae/title",
+      "platform": "Case Files",
+      "record": "d_stmt_tae",
+      "source": "Interview summary — Kim Taehyung",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Synthèse d'audition — Kim Taehyung",
+          "proposed": "Synthèse d'audition — Kim Taehyung"
+        },
+        "es": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Resumen de entrevista — Kim Taehyung",
+          "proposed": "Resumen de entrevista — Kim Taehyung"
+        }
+      }
+    },
+    {
+      "path": "localization/review/documents-02.json",
+      "key": "docs/d_stmt_tae/body",
+      "platform": "Case Files",
+      "record": "d_stmt_tae",
+      "source": "**Kim Taehyung, 17.** Former close friend of the deceased. Says they stopped speaking last year and doesn’t know why everyone still calls him Jimin’s friend.\n\n- Said: **“He got what he deserved.”**\n- Says that at fourteen Jimin could humiliate someone in front of a teacher and be thanked for being nice. At lunch he would ask a student, in front of everyone, whether they had enough money to eat.\n- Admits he sat at that table and laughed, most of the time. Won’t offer “some heroic version” of himself.\n- Asked whether he knows what happened on Tuesday: “I wasn’t there on Tuesday.”\n\n*Assessment:* hostile to the deceased. Withholding. Worth following.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "**Kim Taehyung, 17 ans.** Ancien ami proche du défunt. Dit qu'ils ont cessé de se parler l'année dernière et ne comprend pas pourquoi tout le monde continue à le présenter comme un ami de Jimin.\n\n- Déclare : **« Il a eu ce qu'il méritait. »**\n- Selon lui, à quatorze ans, Jimin pouvait humilier quelqu'un devant un professeur et se faire remercier pour sa gentillesse. À la cantine, il demandait devant tout le monde à un élève s'il avait assez d'argent pour manger.\n- Reconnaît avoir été assis à cette table et avoir ri la plupart du temps. Refuse de donner « une version héroïque » de lui-même.\n- Interrogé sur les faits de mardi : « J'étais pas là mardi. »\n\n*Appréciation :* hostile au défunt. Retient des informations. À approfondir.",
+          "proposed": "**Kim Taehyung, 17 ans.** Ancien ami proche du défunt. Dit qu'ils ont cessé de se parler l'année dernière et ne comprend pas pourquoi tout le monde continue à le présenter comme un ami de Jimin.\n\n- Déclare : **« Il a eu ce qu'il méritait. »**\n- Selon lui, à quatorze ans, Jimin pouvait humilier quelqu'un devant un professeur et se faire remercier pour sa gentillesse. À la cantine, il demandait devant tout le monde à un élève s'il avait assez d'argent pour manger.\n- Reconnaît avoir été assis à cette table et avoir ri la plupart du temps. Refuse de donner « une version héroïque » de lui-même.\n- Interrogé sur les faits de mardi : « J'étais pas là mardi. »\n\n*Appréciation :* hostile au défunt. Retient des informations. À approfondir."
+        },
+        "es": {
+          "status": "REWRITE",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Natural phrasing for being thanked after belittling someone.",
+          "existing": "**Kim Taehyung, 17 años.** Antiguo amigo cercano del fallecido. Afirma que dejaron de hablar el año pasado y no entiende por qué todos siguen llamándolo amigo de Jimin.\n\n- Declara: **«Tuvo lo que se merecía».**\n- Afirma que, con catorce años, Jimin podía humillar a alguien delante de un profesor y recibir agradecimientos por ser amable. En el comedor preguntaba a un alumno, delante de todos, si tenía dinero suficiente para comer.\n- Admite que se sentaba en aquella mesa y se reía la mayoría de las veces. Se niega a ofrecer «una versión heroica» de sí mismo.\n- Preguntado por lo ocurrido el martes: «Yo no estaba allí el martes».\n\n*Valoración:* hostil hacia el fallecido. Se reserva información. Conviene profundizar.",
+          "proposed": "**Kim Taehyung, 17 años.** Antiguo amigo cercano del fallecido. Afirma que dejaron de hablar el año pasado y no entiende por qué todos siguen llamándolo amigo de Jimin.\n\n- Declara: **«Tuvo lo que se merecía».**\n- Afirma que, con catorce años, Jimin podía humillar a alguien delante de un profesor y que encima le dieran las gracias por ser amable. En el comedor preguntaba a un alumno, delante de todos, si tenía dinero suficiente para comer.\n- Admite que se sentaba en aquella mesa y se reía la mayoría de las veces. Se niega a ofrecer «una versión heroica» de sí mismo.\n- Preguntado por lo ocurrido el martes: «Yo no estaba allí el martes».\n\n*Valoración:* hostil hacia el fallecido. Se reserva información. Conviene profundizar."
+        }
+      }
+    },
+    {
+      "path": "localization/review/documents-02.json",
+      "key": "docs/d_stmt_jk/title",
+      "platform": "Case Files",
+      "record": "d_stmt_jk",
+      "source": "Interview summary — Jeon Jungkook",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Synthèse d'audition — Jeon Jungkook",
+          "proposed": "Synthèse d'audition — Jeon Jungkook"
+        },
+        "es": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Resumen de entrevista — Jeon Jungkook",
+          "proposed": "Resumen de entrevista — Jeon Jungkook"
+        }
+      }
+    },
+    {
+      "path": "localization/review/documents-02.json",
+      "key": "docs/d_stmt_jk/body",
+      "platform": "Case Files",
+      "record": "d_stmt_jk",
+      "source": "**Jeon Jungkook, 16.** Scholarship student, six months at Hanseong. Lives in Building C.\n\n- On 27 January he saw a phone raised at the centre table. Later he saw a picture of his tray and the empty chair on the unfiltered account. The caption ended in “even charity has limits”. About 200 likes before it disappeared.\n- Taehyung texted him. The post was gone when he looked again. Jungkook could name people at the table. He could not identify who typed the caption or removed the post.\n- When Jungkook arrived at school, Taehyung warned him about the group. Jungkook learned about Choi Sehyun from other students in Building C. They never met.\n- He noticed he could eat lunch again without scanning the room. He asked whether the detective would write that down.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "**Jeon Jungkook, 16 ans.** Élève boursier, scolarisé à Hanseong depuis six mois. Réside au bâtiment C.\n\n- Le 27 janvier, il a vu un téléphone levé à la table centrale. Il a ensuite vu une photo de son plateau et de la chaise vide sur le compte unfiltered. La légende se terminait par « même la charité a ses limites ». La publication avait recueilli environ 200 mentions J’aime avant d’être supprimée.\n- Taehyung lui a envoyé un message. La publication avait disparu lorsqu'il a regardé de nouveau. Jungkook a pu nommer les personnes à table, mais pas identifier l'auteur de la légende ni la personne qui a supprimé la publication.\n- À son arrivée au lycée, Taehyung l'a mis en garde contre le groupe. Jungkook a entendu parler de Choi Sehyun par d'autres élèves du bâtiment C. Ils ne se sont jamais rencontrés.\n- Il a remarqué qu'il pouvait de nouveau déjeuner sans surveiller toute la salle. Il a demandé si l'inspecteur allait noter ce détail.",
+          "proposed": "**Jeon Jungkook, 16 ans.** Élève boursier, scolarisé à Hanseong depuis six mois. Réside au bâtiment C.\n\n- Le 27 janvier, il a vu un téléphone levé à la table centrale. Il a ensuite vu une photo de son plateau et de la chaise vide sur le compte unfiltered. La légende se terminait par « même la charité a ses limites ». La publication avait recueilli environ 200 mentions J’aime avant d’être supprimée.\n- Taehyung lui a envoyé un message. La publication avait disparu lorsqu'il a regardé de nouveau. Jungkook a pu nommer les personnes à table, mais pas identifier l'auteur de la légende ni la personne qui a supprimé la publication.\n- À son arrivée au lycée, Taehyung l'a mis en garde contre le groupe. Jungkook a entendu parler de Choi Sehyun par d'autres élèves du bâtiment C. Ils ne se sont jamais rencontrés.\n- Il a remarqué qu'il pouvait de nouveau déjeuner sans surveiller toute la salle. Il a demandé si l'inspecteur allait noter ce détail."
+        },
+        "es": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "**Jeon Jungkook, 16 años.** Alumno becado, lleva seis meses en Hanseong. Reside en el edificio C.\n\n- El 27 de enero vio que levantaban un teléfono en la mesa central. Después vio una foto de su bandeja y de la silla vacía en la cuenta unfiltered. El texto terminaba con «hasta la caridad tiene sus límites». Unos 200 me gusta antes de que desapareciera.\n- Taehyung le escribió. La publicación ya no estaba cuando volvió a mirar. Jungkook pudo identificar a quienes estaban en la mesa, pero no a quien escribió el texto ni a quien eliminó la publicación.\n- Cuando llegó al colegio, Taehyung le advirtió sobre el grupo. Jungkook supo de Choi Sehyun por otros alumnos del edificio C. Nunca se conocieron.\n- Se dio cuenta de que podía volver a comer sin vigilar toda la sala. Preguntó si el inspector iba a dejar constancia de eso.",
+          "proposed": "**Jeon Jungkook, 16 años.** Alumno becado, lleva seis meses en Hanseong. Reside en el edificio C.\n\n- El 27 de enero vio que levantaban un teléfono en la mesa central. Después vio una foto de su bandeja y de la silla vacía en la cuenta unfiltered. El texto terminaba con «hasta la caridad tiene sus límites». Unos 200 me gusta antes de que desapareciera.\n- Taehyung le escribió. La publicación ya no estaba cuando volvió a mirar. Jungkook pudo identificar a quienes estaban en la mesa, pero no a quien escribió el texto ni a quien eliminó la publicación.\n- Cuando llegó al colegio, Taehyung le advirtió sobre el grupo. Jungkook supo de Choi Sehyun por otros alumnos del edificio C. Nunca se conocieron.\n- Se dio cuenta de que podía volver a comer sin vigilar toda la sala. Preguntó si el inspector iba a dejar constancia de eso."
+        }
+      }
+    },
+    {
+      "path": "localization/review/documents-02.json",
+      "key": "docs/d_stmt_hoseok/title",
+      "platform": "Case Files",
+      "record": "d_stmt_hoseok",
+      "source": "Interview summary — Jung Hoseok",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Synthèse d'audition — Jung Hoseok",
+          "proposed": "Synthèse d'audition — Jung Hoseok"
+        },
+        "es": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Resumen de entrevista — Jung Hoseok",
+          "proposed": "Resumen de entrevista — Jung Hoseok"
+        }
+      }
+    },
+    {
+      "path": "localization/review/documents-02.json",
+      "key": "docs/d_stmt_hoseok/body",
+      "platform": "Case Files",
+      "record": "d_stmt_hoseok",
+      "source": "**Jung Hoseok, 17.** Best friend of the deceased since age 12.\n\n- At twelve, some boys had him against the courtyard wall. Jimin got them to leave him alone, then sat with him at lunch and never asked why it had happened. Hoseok was grateful for that.\n- Shut down questions about students who were afraid of Jimin: **“He was always good to me.”**\n- On 10 Feb: went to the library a little after 21:00 because Jimin told him to come by. Their usual place upstairs was empty. Kept texting. At 22:48 he knocked on Jimin’s door and texted that he was outside. No answer. Went to bed with his ringer on.\n\n*Assessment:* grieving, credible on movements, leaving things out about the friendship.",
+      "locales": {
+        "fr": {
+          "status": "REGISTER",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Use idiomatic report prose and a natural account of the childhood incident.",
+          "existing": "**Jung Hoseok, 17 ans.** Meilleur ami du défunt depuis l'âge de douze ans.\n\n- À douze ans, des garçons l'avaient acculé contre le mur de la cour. Jimin est intervenu pour qu'ils le laissent tranquille, puis s'est assis avec lui à midi sans jamais lui demander pourquoi c'était arrivé. Hoseok lui en était reconnaissant.\n- Refuse d'aborder les questions concernant les élèves qui avaient peur de Jimin : **« Avec moi, il a toujours été gentil. »**\n- Le 10 février : Hoseok s’est rendu à la bibliothèque un peu après 21 h, à la demande de Jimin. Leur place habituelle à l'étage était vide. A continué à lui écrire. À 22 h 48, a frappé à la porte de Jimin et lui a envoyé un message pour signaler sa présence. Aucune réponse. S'est couché en laissant la sonnerie de son téléphone activée.\n\n*Appréciation :* endeuillé, crédible quant à ses déplacements, incomplet sur leur amitié.",
+          "proposed": "**Jung Hoseok, 17 ans.** Meilleur ami du défunt depuis l'âge de douze ans.\n\n- À douze ans, des garçons l'avaient acculé contre le mur de la cour. Jimin est intervenu pour qu'ils le laissent tranquille, puis s'est assis avec lui à midi sans jamais lui demander pourquoi ça lui était arrivé. Hoseok lui en était reconnaissant.\n- Refuse d'aborder les questions concernant les élèves qui avaient peur de Jimin : **« Avec moi, il a toujours été gentil. »**\n- Le 10 février : Hoseok s’est rendu à la bibliothèque un peu après 21 h, à la demande de Jimin. Leur place habituelle à l'étage était vide. A continué à lui écrire. À 22 h 48, a frappé à la porte de Jimin et lui a envoyé un message pour signaler sa présence. Aucune réponse. S'est couché en laissant la sonnerie de son téléphone activée.\n\n*Appréciation :* endeuillé, crédible quant à ses déplacements, omet certains éléments de leur amitié."
+        },
+        "es": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "**Jung Hoseok, 17 años.** Mejor amigo del fallecido desde los doce años.\n\n- A los doce años, unos chicos lo tenían acorralado contra el muro del patio. Jimin hizo que lo dejaran en paz y después se sentó con él a comer, sin preguntarle nunca por qué había ocurrido. Hoseok se lo agradecía.\n- Corta las preguntas sobre los alumnos que tenían miedo de Jimin: **«Conmigo siempre se portó bien».**\n- El 10 de febrero: fue a la biblioteca poco después de las 21:00 porque Jimin le dijo que se pasara. Su sitio habitual de arriba estaba vacío. Siguió escribiéndole. A las 22:48 llamó a la puerta de Jimin y le escribió que estaba fuera. No obtuvo respuesta. Se acostó dejando activado el sonido del teléfono.\n\n*Valoración:* en duelo, creíble respecto a sus movimientos, omite aspectos de la amistad.",
+          "proposed": "**Jung Hoseok, 17 años.** Mejor amigo del fallecido desde los doce años.\n\n- A los doce años, unos chicos lo tenían acorralado contra el muro del patio. Jimin hizo que lo dejaran en paz y después se sentó con él a comer, sin preguntarle nunca por qué había ocurrido. Hoseok se lo agradecía.\n- Corta las preguntas sobre los alumnos que tenían miedo de Jimin: **«Conmigo siempre se portó bien».**\n- El 10 de febrero: fue a la biblioteca poco después de las 21:00 porque Jimin le dijo que se pasara. Su sitio habitual de arriba estaba vacío. Siguió escribiéndole. A las 22:48 llamó a la puerta de Jimin y le escribió que estaba fuera. No obtuvo respuesta. Se acostó dejando activado el sonido del teléfono.\n\n*Valoración:* en duelo, creíble respecto a sus movimientos, omite aspectos de la amistad."
+        }
+      }
+    },
+    {
+      "path": "localization/review/documents-02.json",
+      "key": "docs/d_stmt_yoongi/title",
+      "platform": "Case Files",
+      "record": "d_stmt_yoongi",
+      "source": "Interview summary — Min Yoongi",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Synthèse d'audition — Min Yoongi",
+          "proposed": "Synthèse d'audition — Min Yoongi"
+        },
+        "es": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Resumen de entrevista — Min Yoongi",
+          "proposed": "Resumen de entrevista — Min Yoongi"
+        }
+      }
+    },
+    {
+      "path": "localization/review/documents-02.json",
+      "key": "docs/d_stmt_yoongi/body",
+      "platform": "Case Files",
+      "record": "d_stmt_yoongi",
+      "source": "**Min Yoongi, 19.** Graduated 2025. Son of Min Corporation CEO Min Sangwook.\n\n- Says he and Jimin were barely in touch after he graduated and that he knew him “from parties”. Jimin had his number saved under a single letter.\n- Asked whether he brought things to the sea house parties: “What people brought isn’t my business.”\n- Last saw him Saturday 7 Feb, when he turned down another party on the 20th. Says there was no contact after that: “I didn’t hear from him and I didn’t message him.”\n- Says there was nothing between them we should hear from him first.\n- Would not guess at Jimin’s state of mind: “From what I knew of him, I wouldn’t have expected it.”\n- Claims an alibi for 10 Feb: his father’s company dinner in Gangnam, 19:00 until after midnight. Volunteered that he “didn’t drive anywhere”. Asked whether police would have to call his father.\n\n*Assessment:* guarded; plays down the relationship. Check what he says about contact against Park Jimin’s phone.",
+      "locales": {
+        "fr": {
+          "status": "REGISTER",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Express the follow-up check in natural investigator language.",
+          "existing": "**Min Yoongi, 19 ans.** Diplômé en 2025. Fils de Min Sangwook, PDG de Min Corporation.\n\n- Déclare avoir eu très peu de contacts avec Jimin après avoir quitté le lycée et l'avoir connu « en soirée ». Jimin avait enregistré son numéro sous une seule lettre.\n- Interrogé sur ce qu'il apportait aux soirées de la maison au bord de la mer : « Ce que les gens apportaient, ça me regarde pas. »\n- Dit l'avoir vu pour la dernière fois le samedi 7 février, lorsqu'il a décliné une nouvelle invitation pour le 20. Nie tout contact ultérieur : « J'ai pas eu de nouvelles de lui et je lui ai pas écrit. »\n- Dit qu'il n'y a rien entre eux dont il devrait nous parler avant qu'on l'apprenne ailleurs.\n- Refuse de spéculer sur l'état d'esprit de Jimin : « De ce que je connaissais de lui, je m'y serais pas attendu. »\n- Invoque un alibi pour le 10 février : dîner d'entreprise de son père à Gangnam, de 19 h à après minuit. Précise spontanément qu'il « n'a conduit nulle part ». Demande si la police devra appeler son père.\n\n*Appréciation :* sur la défensive, minimise leurs liens. Confronter ses déclarations sur leurs contacts au téléphone de Park Jimin.",
+          "proposed": "**Min Yoongi, 19 ans.** Diplômé en 2025. Fils de Min Sangwook, PDG de Min Corporation.\n\n- Déclare avoir eu très peu de contacts avec Jimin après avoir quitté le lycée et l'avoir connu « en soirée ». Jimin avait enregistré son numéro sous une seule lettre.\n- Interrogé sur ce qu'il apportait aux soirées de la maison au bord de la mer : « Ce que les gens apportaient, ça me regarde pas. »\n- Dit l'avoir vu pour la dernière fois le samedi 7 février, lorsqu'il a décliné une nouvelle invitation pour le 20. Nie tout contact ultérieur : « J'ai pas eu de nouvelles de lui et je lui ai pas écrit. »\n- Dit qu'il n'y a rien entre eux dont il devrait nous parler avant qu'on l'apprenne ailleurs.\n- Refuse de spéculer sur l'état d'esprit de Jimin : « De ce que je connaissais de lui, je m'y serais pas attendu. »\n- Invoque un alibi pour le 10 février : dîner d'entreprise de son père à Gangnam, de 19 h à après minuit. Précise spontanément qu'il « n'a conduit nulle part ». Demande si la police devra appeler son père.\n\n*Appréciation :* sur la défensive, minimise leurs liens. Vérifier ses déclarations sur leurs échanges à l'aide du téléphone de Park Jimin."
+        },
+        "es": {
+          "status": "REWRITE",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Replace literal English construction with a natural statement about what should be disclosed.",
+          "existing": "**Min Yoongi, 19 años.** Se graduó en 2025. Hijo de Min Sangwook, director ejecutivo de Min Corporation.\n\n- Afirma que apenas tuvo contacto con Jimin después de graduarse y que lo conocía «de las fiestas». Jimin tenía su número guardado con una sola letra.\n- Preguntado por si llevaba cosas a las fiestas de la casa junto al mar: «Lo que llevara la gente no es asunto mío».\n- Afirma haberlo visto por última vez el sábado 7 de febrero, cuando rechazó otra invitación para el día 20. Niega todo contacto posterior: «No supe nada de él y no le escribí».\n- Dice que entre ellos no hubo nada que debamos conocer primero por su boca.\n- No quiere especular sobre el estado de ánimo de Jimin: «Por lo que sabía de él, no me lo habría esperado».\n- Alega una coartada para el 10 de febrero: cena de empresa de su padre en Gangnam, desde las 19:00 hasta pasada la medianoche. Añade espontáneamente que «no condujo a ningún sitio». Pregunta si la policía tendrá que llamar a su padre.\n\n*Valoración:* reservado; resta importancia a la relación. Contrastar su versión sobre los contactos con el teléfono de Park Jimin.",
+          "proposed": "**Min Yoongi, 19 años.** Se graduó en 2025. Hijo de Min Sangwook, director ejecutivo de Min Corporation.\n\n- Afirma que apenas tuvo contacto con Jimin después de graduarse y que lo conocía «de las fiestas». Jimin tenía su número guardado con una sola letra.\n- Preguntado por si llevaba cosas a las fiestas de la casa junto al mar: «Lo que llevara la gente no es asunto mío».\n- Afirma haberlo visto por última vez el sábado 7 de febrero, cuando rechazó otra invitación para el día 20. Niega todo contacto posterior: «No supe nada de él y no le escribí».\n- Dice que no hay nada sobre su relación que debamos saber por él antes de enterarnos por otra persona.\n- No quiere especular sobre el estado de ánimo de Jimin: «Por lo que sabía de él, no me lo habría esperado».\n- Alega una coartada para el 10 de febrero: cena de empresa de su padre en Gangnam, desde las 19:00 hasta pasada la medianoche. Añade espontáneamente que «no condujo a ningún sitio». Pregunta si la policía tendrá que llamar a su padre.\n\n*Valoración:* reservado; resta importancia a la relación. Contrastar su versión sobre los contactos con el teléfono de Park Jimin."
+        }
+      }
+    },
+    {
+      "path": "localization/review/documents-02.json",
+      "key": "docs/d_access_log/title",
+      "platform": "Case Files",
+      "record": "d_access_log",
+      "source": "Archive access log — CSH-2025-0215 device image",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Journal d'accès aux archives — copie du téléphone CSH-2025-0215",
+          "proposed": "Journal d'accès aux archives — copie du téléphone CSH-2025-0215"
+        },
+        "es": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Registro de acceso al archivo — imagen del dispositivo CSH-2025-0215",
+          "proposed": "Registro de acceso al archivo — imagen del dispositivo CSH-2025-0215"
+        }
+      }
+    },
+    {
+      "path": "localization/review/documents-02.json",
+      "key": "docs/d_access_log/body",
+      "platform": "Case Files",
+      "record": "d_access_log",
+      "source": "| Date | Action | By |\n|---|---|---|\n| 16 Feb 2025 | Device imaged and archived | Det. Park Insoo |\n| — | *no access for 12 months* | — |\n| 15 Feb 2026, 21:52 | Released to case 2026-HS-0211 | authorised by Det. Kim Seokjin |\n\n**Records requests, Hanseong Academy student services (Choi Sehyun):**\n\n| Date | Requested by |\n|---|---|\n| 19 Feb 2026 | Det. Kim Namjoon (first request on record) |\n\n*Before 15 February 2026, no police record anywhere contained Choi Sehyun’s transfer request.*",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "| Date | Action | Auteur |\n|---|---|---|\n| 16 fév. 2025 | Copie forensique du téléphone réalisée et archivée | Inspecteur Park Insoo |\n| — | *aucun accès pendant 12 mois* | — |\n| 15 fév. 2026, 21 h 52 | Mise à disposition pour le dossier 2026-HS-0211 | autorisation de l'inspecteur Kim Seokjin |\n\n**Demandes de pièces auprès du service de la vie scolaire de Hanseong (Choi Sehyun) :**\n\n| Date | Demandeur |\n|---|---|\n| 19 fév. 2026 | Inspecteur Kim Namjoon (première demande enregistrée) |\n\n*Avant le 15 février 2026, aucun dossier de police ne contenait la demande de changement d'établissement de Choi Sehyun.*",
+          "proposed": "| Date | Action | Auteur |\n|---|---|---|\n| 16 fév. 2025 | Copie forensique du téléphone réalisée et archivée | Inspecteur Park Insoo |\n| — | *aucun accès pendant 12 mois* | — |\n| 15 fév. 2026, 21 h 52 | Mise à disposition pour le dossier 2026-HS-0211 | autorisation de l'inspecteur Kim Seokjin |\n\n**Demandes de pièces auprès du service de la vie scolaire de Hanseong (Choi Sehyun) :**\n\n| Date | Demandeur |\n|---|---|\n| 19 fév. 2026 | Inspecteur Kim Namjoon (première demande enregistrée) |\n\n*Avant le 15 février 2026, aucun dossier de police ne contenait la demande de changement d'établissement de Choi Sehyun.*"
+        },
+        "es": {
+          "status": "REGISTER",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Use a noun phrase appropriate to an authorization log.",
+          "existing": "| Fecha | Acción | Responsable |\n|---|---|---|\n| 16 feb. 2025 | Imagen forense del dispositivo realizada y archivada | Inspector Park Insoo |\n| — | *sin acceso durante 12 meses* | — |\n| 15 feb. 2026, 21:52 | Puesta a disposición del caso 2026-HS-0211 | autorizado por el inspector Kim Seokjin |\n\n**Solicitudes de documentación al servicio de atención al alumnado de Hanseong (Choi Sehyun):**\n\n| Fecha | Solicitante |\n|---|---|\n| 19 feb. 2026 | Inspector Kim Namjoon (primera solicitud registrada) |\n\n*Antes del 15 de febrero de 2026, ningún expediente policial contenía la solicitud de traslado de Choi Sehyun.*",
+          "proposed": "| Fecha | Acción | Responsable |\n|---|---|---|\n| 16 feb. 2025 | Imagen forense del dispositivo realizada y archivada | Inspector Park Insoo |\n| — | *sin acceso durante 12 meses* | — |\n| 15 feb. 2026, 21:52 | Puesta a disposición del caso 2026-HS-0211 | autorización del inspector Kim Seokjin |\n\n**Solicitudes de documentación al servicio de atención al alumnado de Hanseong (Choi Sehyun):**\n\n| Fecha | Solicitante |\n|---|---|\n| 19 feb. 2026 | Inspector Kim Namjoon (primera solicitud registrada) |\n\n*Antes del 15 de febrero de 2026, ningún expediente policial contenía la solicitud de traslado de Choi Sehyun.*"
+        }
+      }
+    },
+    {
+      "path": "localization/review/documents-02.json",
+      "key": "docs/d_cctv_2025/title",
+      "platform": "Case Files",
+      "record": "d_cctv_2025",
+      "source": "Footage analysis — 15 Feb 2025, cam 04",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Analyse des images — 15 fév. 2025, caméra 04",
+          "proposed": "Analyse des images — 15 fév. 2025, caméra 04"
+        },
+        "es": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Análisis de grabaciones — 15 feb. 2025, cámara 04",
+          "proposed": "Análisis de grabaciones — 15 feb. 2025, cámara 04"
+        }
+      }
+    },
+    {
+      "path": "localization/review/documents-02.json",
+      "key": "docs/d_cctv_2025/body",
+      "platform": "Case Files",
+      "record": "d_cctv_2025",
+      "source": "Archived from the school’s camera 04 (Main Building, east entrance). Recovered from a deep backup on the contractor’s side, at the request of Det. Kim N.\n\n| Time | Event |\n|---|---|\n| 22:52 | One figure enters alone (consistent with Choi Sehyun) |\n| 22:57 | Three figures enter |\n| 23:15 | The three leave, laughing |\n| 23:23 | Estimated time of the fall (not in frame) |\n\n**Enhanced identification (probable):** Kim Mingyu (tall, broad), Lee Jaehyun (styled hair), **Park Jimin** (partially obscured).\n\nEighteen minutes. Eight minutes after they left, he fell.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Images archivées de la caméra 04 du lycée (bâtiment principal, entrée est). Récupérées dans une sauvegarde ancienne chez le prestataire, à la demande de l'inspecteur Kim N.\n\n| Heure | Événement |\n|---|---|\n| 22 h 52 | Une personne entre seule (correspond au profil de Choi Sehyun) |\n| 22 h 57 | Trois personnes entrent |\n| 23 h 15 | Les trois ressortent en riant |\n| 23 h 23 | Heure estimée de la chute (hors champ) |\n\n**Identification après amélioration des images (probable) :** Kim Mingyu (grand, carrure large), Lee Jaehyun (cheveux coiffés), **Park Jimin** (partiellement masqué).\n\nDix-huit minutes. Il est tombé huit minutes après leur départ.",
+          "proposed": "Images archivées de la caméra 04 du lycée (bâtiment principal, entrée est). Récupérées dans une sauvegarde ancienne chez le prestataire, à la demande de l'inspecteur Kim N.\n\n| Heure | Événement |\n|---|---|\n| 22 h 52 | Une personne entre seule (correspond au profil de Choi Sehyun) |\n| 22 h 57 | Trois personnes entrent |\n| 23 h 15 | Les trois ressortent en riant |\n| 23 h 23 | Heure estimée de la chute (hors champ) |\n\n**Identification après amélioration des images (probable) :** Kim Mingyu (grand, carrure large), Lee Jaehyun (cheveux coiffés), **Park Jimin** (partiellement masqué).\n\nDix-huit minutes. Il est tombé huit minutes après leur départ."
+        },
+        "es": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Grabación archivada de la cámara 04 del colegio (edificio principal, entrada este). Recuperada de una copia de seguridad antigua del contratista a petición del inspector Kim N.\n\n| Hora | Suceso |\n|---|---|\n| 22:52 | Una persona entra sola (compatible con Choi Sehyun) |\n| 22:57 | Entran tres personas |\n| 23:15 | Salen las tres, riendo |\n| 23:23 | Hora estimada de la caída (fuera de plano) |\n\n**Identificación tras mejorar las imágenes (probable):** Kim Mingyu (alto, de complexión ancha), Lee Jaehyun (pelo peinado), **Park Jimin** (parcialmente oculto).\n\nDieciocho minutos. Cayó ocho minutos después de que se marcharan.",
+          "proposed": "Grabación archivada de la cámara 04 del colegio (edificio principal, entrada este). Recuperada de una copia de seguridad antigua del contratista a petición del inspector Kim N.\n\n| Hora | Suceso |\n|---|---|\n| 22:52 | Una persona entra sola (compatible con Choi Sehyun) |\n| 22:57 | Entran tres personas |\n| 23:15 | Salen las tres, riendo |\n| 23:23 | Hora estimada de la caída (fuera de plano) |\n\n**Identificación tras mejorar las imágenes (probable):** Kim Mingyu (alto, de complexión ancha), Lee Jaehyun (pelo peinado), **Park Jimin** (parcialmente oculto).\n\nDieciocho minutos. Cayó ocho minutos después de que se marcharan."
+        }
+      }
+    },
+    {
+      "path": "localization/review/documents-02.json",
+      "key": "docs/d_tae_conf/title",
+      "platform": "Case Files",
+      "record": "d_tae_conf",
+      "source": "Statement — Kim Taehyung (voluntary)",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Déposition — Kim Taehyung (spontanée)",
+          "proposed": "Déposition — Kim Taehyung (spontanée)"
+        },
+        "es": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Declaración — Kim Taehyung (voluntaria)",
+          "proposed": "Declaración — Kim Taehyung (voluntaria)"
+        }
+      }
+    },
+    {
+      "path": "localization/review/documents-02.json",
+      "key": "docs/d_tae_conf/body",
+      "platform": "Case Files",
+      "record": "d_tae_conf",
+      "source": "Kim Taehyung came to the station on his own.\n\n- Heard Jimin say “someone should teach him his place” in the library (18 Jan 2025).\n- Saw the tray incident (25 Jan) and the bathroom (1 Feb) and did nothing.\n- On 15 Feb 2025, around 22:55, saw **Jimin, Mingyu and Jaehyun** walk into the Main Building from his window. Heard sirens about forty minutes later.\n- **Did not see what happened on the roof.** His account of the roof is something he has imagined, and he says so.\n- Asked whether the person who killed Jimin, if someone did, would be arrested.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Kim Taehyung s'est présenté de lui-même au commissariat.\n\n- A entendu Jimin dire qu'il fallait « que quelqu'un le remette à sa place » à la bibliothèque (18 janvier 2025).\n- A assisté à l'incident du plateau (25 janv.) et à celui des toilettes (1er fév.) sans intervenir.\n- Le 15 fév. 2025, vers 22 h 55, a vu depuis sa fenêtre **Jimin, Mingyu et Jaehyun** entrer dans le bâtiment principal. A entendu des sirènes environ quarante minutes plus tard.\n- **N'a pas vu ce qui s'est passé sur le toit.** Sa version des faits sur le toit relève de ce qu'il a imaginé, ce qu'il reconnaît.\n- A demandé si la personne qui avait tué Jimin, dans l'hypothèse où il aurait été tué, serait arrêtée.",
+          "proposed": "Kim Taehyung s'est présenté de lui-même au commissariat.\n\n- A entendu Jimin dire qu'il fallait « que quelqu'un le remette à sa place » à la bibliothèque (18 janvier 2025).\n- A assisté à l'incident du plateau (25 janv.) et à celui des toilettes (1er fév.) sans intervenir.\n- Le 15 fév. 2025, vers 22 h 55, a vu depuis sa fenêtre **Jimin, Mingyu et Jaehyun** entrer dans le bâtiment principal. A entendu des sirènes environ quarante minutes plus tard.\n- **N'a pas vu ce qui s'est passé sur le toit.** Sa version des faits sur le toit relève de ce qu'il a imaginé, ce qu'il reconnaît.\n- A demandé si la personne qui avait tué Jimin, dans l'hypothèse où il aurait été tué, serait arrêtée."
+        },
+        "es": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Kim Taehyung acudió por iniciativa propia a comisaría.\n\n- Oyó a Jimin decir que «alguien tenía que enseñarle cuál era su sitio» en la biblioteca (18 ene. 2025).\n- Presenció el incidente de la bandeja (25 ene.) y el del baño (1 feb.) sin intervenir.\n- El 15 feb. de 2025, hacia las 22:55, vio desde su ventana a **Jimin, Mingyu y Jaehyun** entrar en el edificio principal. Oyó sirenas unos cuarenta minutos después.\n- **No vio lo que ocurrió en la azotea.** Su relato de lo sucedido allí se basa en lo que ha imaginado, como él mismo reconoce.\n- Preguntó si detendrían a quien mató a Jimin, en caso de que alguien lo hubiera matado.",
+          "proposed": "Kim Taehyung acudió por iniciativa propia a comisaría.\n\n- Oyó a Jimin decir que «alguien tenía que enseñarle cuál era su sitio» en la biblioteca (18 ene. 2025).\n- Presenció el incidente de la bandeja (25 ene.) y el del baño (1 feb.) sin intervenir.\n- El 15 feb. de 2025, hacia las 22:55, vio desde su ventana a **Jimin, Mingyu y Jaehyun** entrar en el edificio principal. Oyó sirenas unos cuarenta minutos después.\n- **No vio lo que ocurrió en la azotea.** Su relato de lo sucedido allí se basa en lo que ha imaginado, como él mismo reconoce.\n- Preguntó si detendrían a quien mató a Jimin, en caso de que alguien lo hubiera matado."
+        }
+      }
+    },
+    {
+      "path": "localization/review/documents-02.json",
+      "key": "docs/d_registry/title",
+      "platform": "Case Files",
+      "record": "d_registry",
+      "source": "Family relation certificate (extract)",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Certificat de liens familiaux (extrait)",
+          "proposed": "Certificat de liens familiaux (extrait)"
+        },
+        "es": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Certificado de relaciones familiares (extracto)",
+          "proposed": "Certificado de relaciones familiares (extracto)"
+        }
+      }
+    },
+    {
+      "path": "localization/review/documents-02.json",
+      "key": "docs/d_registry/body",
+      "platform": "Case Files",
+      "record": "d_registry",
+      "source": "**Kim Mira** (b. 1966)\n\n| Child | Born | Father | Notes |\n|---|---|---|---|\n| **Kim Seokjin** | 4 Dec 1992 | Kim Taewoo (div. 1998) | — |\n| **Choi Sehyun** | 15 Aug 2007 | Choi Donghyun (d. 2019) | Planned to take his mother’s surname (Kim); change never completed |\n\nSame mother. Different fathers. **Half-brothers.**",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "**Kim Mira** (née en 1966)\n\n| Enfant | Date de naissance | Père | Observations |\n|---|---|---|---|\n| **Kim Seokjin** | 4 déc. 1992 | Kim Taewoo (divorce en 1998) | — |\n| **Choi Sehyun** | 15 août 2007 | Choi Donghyun (déc. 2019) | Envisageait de prendre le nom de sa mère (Kim) ; changement jamais effectué |\n\nMême mère. Pères différents. **Demi-frères.**",
+          "proposed": "**Kim Mira** (née en 1966)\n\n| Enfant | Date de naissance | Père | Observations |\n|---|---|---|---|\n| **Kim Seokjin** | 4 déc. 1992 | Kim Taewoo (divorce en 1998) | — |\n| **Choi Sehyun** | 15 août 2007 | Choi Donghyun (déc. 2019) | Envisageait de prendre le nom de sa mère (Kim) ; changement jamais effectué |\n\nMême mère. Pères différents. **Demi-frères.**"
+        },
+        "es": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "**Kim Mira** (nacida en 1966)\n\n| Hijo | Fecha de nacimiento | Padre | Observaciones |\n|---|---|---|---|\n| **Kim Seokjin** | 4 dic. 1992 | Kim Taewoo (divorcio en 1998) | — |\n| **Choi Sehyun** | 15 ago. 2007 | Choi Donghyun (fallecido en 2019) | Tenía previsto adoptar el apellido materno (Kim); cambio nunca formalizado |\n\nMisma madre. Distintos padres. **Medios hermanos.**",
+          "proposed": "**Kim Mira** (nacida en 1966)\n\n| Hijo | Fecha de nacimiento | Padre | Observaciones |\n|---|---|---|---|\n| **Kim Seokjin** | 4 dic. 1992 | Kim Taewoo (divorcio en 1998) | — |\n| **Choi Sehyun** | 15 ago. 2007 | Choi Donghyun (fallecido en 2019) | Tenía previsto adoptar el apellido materno (Kim); cambio nunca formalizado |\n\nMisma madre. Distintos padres. **Medios hermanos.**"
+        }
+      }
+    },
+    {
+      "path": "localization/review/documents-02.json",
+      "key": "docs/d_guard2/title",
+      "platform": "Case Files",
+      "record": "d_guard2",
+      "source": "Re-interview — Choi Byungho (night security)",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Nouvelle audition — Choi Byungho (sécurité de nuit)",
+          "proposed": "Nouvelle audition — Choi Byungho (sécurité de nuit)"
+        },
+        "es": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Segunda entrevista — Choi Byungho (vigilante nocturno)",
+          "proposed": "Segunda entrevista — Choi Byungho (vigilante nocturno)"
+        }
+      }
+    },
+    {
+      "path": "localization/review/documents-02.json",
+      "key": "docs/d_guard2/body",
+      "platform": "Case Files",
+      "record": "d_guard2",
+      "source": "**Q:** In February you told us “a couple of visitors”. Who?\n**A:** Around nine, a man showed me a police badge. He said he had follow-up questions about an old case and the student was with him. Polite boy. I looked at the badge, not the face.\n\n**Q:** Did you tell anyone?\n**A:** I told the detective who took my statement that morning. He said it would have been one of their team, and not to worry about it.\n\n**Q:** Which detective?\n**A:** The older one. Kim.\n\n*(This is not in the 11 February statement.)*",
+      "locales": {
+        "fr": {
+          "status": "REGISTER",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Split the witness's answer into natural spoken sentences without changing facts.",
+          "existing": "**Q :** En février, vous avez mentionné « quelques visiteurs ». Qui ?\n**R :** Vers 21 h, un homme m'a présenté un badge de police. Il m'a dit qu'il avait des questions complémentaires sur une ancienne affaire et l'élève était avec lui. Un garçon poli. J'ai regardé le badge, pas son visage.\n\n**Q :** En avez-vous parlé à quelqu'un ?\n**R :** À l'inspecteur qui a recueilli ma déposition ce matin-là. Il m'a dit que ça devait être quelqu'un de son équipe et de ne pas m'en inquiéter.\n\n**Q :** Quel inspecteur ?\n**R :** Le plus âgé. Kim.\n\n*(Cet élément ne figure pas dans la déposition du 11 février.)*",
+          "proposed": "**Q :** En février, vous avez mentionné « quelques visiteurs ». Qui ?\n**R :** Vers 21 h, un homme m'a présenté un badge de police. Il m'a dit qu'il avait d'autres questions à poser au sujet d'une ancienne affaire. L'élève était avec lui. Un garçon poli. J'ai regardé le badge, pas son visage.\n\n**Q :** En avez-vous parlé à quelqu'un ?\n**R :** À l'inspecteur qui a recueilli ma déposition ce matin-là. Il m'a dit que ça devait être quelqu'un de son équipe et de ne pas m'en inquiéter.\n\n**Q :** Quel inspecteur ?\n**R :** Le plus âgé. Kim.\n\n*(Cet élément ne figure pas dans la déposition du 11 février.)*"
+        },
+        "es": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "**P:** En febrero nos habló de «un par de visitantes». ¿Quiénes?\n**R:** Sobre las nueve, un hombre me enseñó una placa de policía. Dijo que tenía unas preguntas adicionales sobre un caso antiguo y el alumno iba con él. Un chico educado. Me fijé en la placa, no en la cara.\n\n**P:** ¿Se lo contó a alguien?\n**R:** Al inspector que me tomó declaración aquella mañana. Me dijo que sería alguien de su equipo y que no me preocupara.\n\n**P:** ¿Qué inspector?\n**R:** El mayor. Kim.\n\n*(Esto no figura en la declaración del 11 de febrero.)*",
+          "proposed": "**P:** En febrero nos habló de «un par de visitantes». ¿Quiénes?\n**R:** Sobre las nueve, un hombre me enseñó una placa de policía. Dijo que tenía unas preguntas adicionales sobre un caso antiguo y el alumno iba con él. Un chico educado. Me fijé en la placa, no en la cara.\n\n**P:** ¿Se lo contó a alguien?\n**R:** Al inspector que me tomó declaración aquella mañana. Me dijo que sería alguien de su equipo y que no me preocupara.\n\n**P:** ¿Qué inspector?\n**R:** El mayor. Kim.\n\n*(Esto no figura en la declaración del 11 de febrero.)*"
+        }
+      }
+    },
+    {
+      "path": "localization/review/documents-02.json",
+      "key": "docs/d_parking/title",
+      "platform": "Case Files",
+      "record": "d_parking",
+      "source": "East visitor lot — plate log, 10 Feb 2026",
+      "locales": {
+        "fr": {
+          "status": "CONTINUITY",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Use the same parking-sector label as the timeline and body.",
+          "existing": "Parking visiteurs est — relevé des plaques, 10 fév. 2026",
+          "proposed": "Parking visiteurs, secteur est — relevé des plaques, 10 fév. 2026"
+        },
+        "es": {
+          "status": "REGION",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Use Spain aparcamiento terminology and match the document body.",
+          "existing": "Estacionamiento este de visitantes — registro de matrículas, 10 feb. 2026",
+          "proposed": "Aparcamiento de visitantes de la zona este — registro de matrículas, 10 feb. 2026"
+        }
+      }
+    },
+    {
+      "path": "localization/review/documents-02.json",
+      "key": "docs/d_parking/body",
+      "platform": "Case Files",
+      "record": "d_parking",
+      "source": "Plate-recognition camera, east visitor lot (not connected to the Main Building system).\n\n| Plate | In | Out |\n|---|---|---|\n| 34나 8812 (staff) | 07:58 | 18:30 |\n| 51다 0021 (delivery) | 16:10 | 16:24 |\n| **12가 3456** | **19:41** | **21:47** |\n| 22라 9090 (staff) | 20:02 | 22:15 |\n\n*12가 3456 is registered to Kim Seokjin (personnel record, on-duty parking).*",
+      "locales": {
+        "fr": {
+          "status": "CONTINUITY",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Match title and timeline location terminology.",
+          "existing": "Caméra de lecture des plaques, parking visiteurs est (indépendante du système du bâtiment principal).\n\n| Plaque | Entrée | Sortie |\n|---|---|---|\n| 34나 8812 (personnel) | 7 h 58 | 18 h 30 |\n| 51다 0021 (livraison) | 16 h 10 | 16 h 24 |\n| **12가 3456** | **19 h 41** | **21 h 47** |\n| 22라 9090 (personnel) | 20 h 02 | 22 h 15 |\n\n*Le véhicule 12가 3456 est immatriculé au nom de Kim Seokjin (dossier du personnel, stationnement de service).*",
+          "proposed": "Caméra de lecture des plaques, parking visiteurs, secteur est (indépendante du système du bâtiment principal).\n\n| Plaque | Entrée | Sortie |\n|---|---|---|\n| 34나 8812 (personnel) | 7 h 58 | 18 h 30 |\n| 51다 0021 (livraison) | 16 h 10 | 16 h 24 |\n| **12가 3456** | **19 h 41** | **21 h 47** |\n| 22라 9090 (personnel) | 20 h 02 | 22 h 15 |\n\n*Le véhicule 12가 3456 est immatriculé au nom de Kim Seokjin (dossier du personnel, stationnement de service).*"
+        },
+        "es": {
+          "status": "REGION",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Use Spain parking terminology while preserving the original table.",
+          "existing": "Cámara de reconocimiento de matrículas, estacionamiento este de visitantes (no conectada al sistema del edificio principal).\n\n| Matrícula | Entrada | Salida |\n|---|---|---|\n| 34나 8812 (personal) | 07:58 | 18:30 |\n| 51다 0021 (reparto) | 16:10 | 16:24 |\n| **12가 3456** | **19:41** | **21:47** |\n| 22라 9090 (personal) | 20:02 | 22:15 |\n\n*El vehículo 12가 3456 está registrado a nombre de Kim Seokjin (expediente de personal, estacionamiento de servicio).*",
+          "proposed": "Cámara de reconocimiento de matrículas, aparcamiento de visitantes de la zona este (no conectada al sistema del edificio principal).\n\n| Matrícula | Entrada | Salida |\n|---|---|---|\n| 34나 8812 (personal) | 07:58 | 18:30 |\n| 51다 0021 (reparto) | 16:10 | 16:24 |\n| **12가 3456** | **19:41** | **21:47** |\n| 22라 9090 (personal) | 20:02 | 22:15 |\n\n*El vehículo 12가 3456 está registrado a nombre de Kim Seokjin (expediente de personal, aparcamiento del personal).*"
+        }
+      }
+    },
+    {
+      "path": "localization/review/documents-02.json",
+      "key": "docs/d_fullext/title",
+      "platform": "Case Files",
+      "record": "d_fullext",
+      "source": "Lab note — full extraction, Park Jimin’s iPhone",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Note du laboratoire — extraction complète de l'iPhone de Park Jimin",
+          "proposed": "Note du laboratoire — extraction complète de l'iPhone de Park Jimin"
+        },
+        "es": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Nota del laboratorio — extracción completa del iPhone de Park Jimin",
+          "proposed": "Nota del laboratorio — extracción completa del iPhone de Park Jimin"
+        }
+      }
+    },
+    {
+      "path": "localization/review/documents-02.json",
+      "key": "docs/d_fullext/body",
+      "platform": "Case Files",
+      "record": "d_fullext",
+      "source": "Full physical extraction completed at the request of Det. Kim N.\n\nRecovered:\n- an **unsent draft** in the conversation with Jung Hoseok (keyboard cache, typed 10 Feb 21:09)\n- messages deleted on this device from 15 Feb 2025 in the group “center table 🍽”\n- deleted messages from 16 Feb 2025 in the conversation with Kim Taehyung\n- one photo from Recently Deleted (27 Jan 2026)\n\nThe working copy has been updated.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Extraction physique complète réalisée à la demande de l'inspecteur Kim N.\n\nÉléments récupérés :\n- un **brouillon non envoyé** dans la conversation avec Jung Hoseok (cache du clavier, saisi le 10 fév. à 21 h 09)\n- des messages du 15 fév. 2025 supprimés sur cet appareil dans le groupe « center table 🍽 »\n- des messages supprimés du 16 fév. 2025 dans la conversation avec Kim Taehyung\n- une photo du dossier Supprimées récemment (27 janv. 2026)\n\nLa copie de travail a été mise à jour.",
+          "proposed": "Extraction physique complète réalisée à la demande de l'inspecteur Kim N.\n\nÉléments récupérés :\n- un **brouillon non envoyé** dans la conversation avec Jung Hoseok (cache du clavier, saisi le 10 fév. à 21 h 09)\n- des messages du 15 fév. 2025 supprimés sur cet appareil dans le groupe « center table 🍽 »\n- des messages supprimés du 16 fév. 2025 dans la conversation avec Kim Taehyung\n- une photo du dossier Supprimées récemment (27 janv. 2026)\n\nLa copie de travail a été mise à jour."
+        },
+        "es": {
+          "status": "UI",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Use the exact localized Photos album label.",
+          "existing": "Extracción física completa realizada a petición del inspector Kim N.\n\nElementos recuperados:\n- un **borrador sin enviar** en la conversación con Jung Hoseok (caché del teclado, escrito el 10 feb. a las 21:09)\n- mensajes del 15 feb. de 2025 eliminados en este dispositivo del grupo «center table 🍽»\n- mensajes eliminados del 16 feb. de 2025 en la conversación con Kim Taehyung\n- una foto de Eliminado recientemente (27 ene. 2026)\n\nSe ha actualizado la copia de trabajo.",
+          "proposed": "Extracción física completa realizada a petición del inspector Kim N.\n\nElementos recuperados:\n- un **borrador sin enviar** en la conversación con Jung Hoseok (caché del teclado, escrito el 10 feb. a las 21:09)\n- mensajes del 15 feb. de 2025 eliminados en este dispositivo del grupo «center table 🍽»\n- mensajes eliminados del 16 feb. de 2025 en la conversación con Kim Taehyung\n- una foto del álbum Eliminadas recientemente (27 ene. 2026)\n\nSe ha actualizado la copia de trabajo."
+        }
+      }
+    },
+    {
+      "path": "localization/review/documents-03.json",
+      "key": "docs/d_closure/title",
+      "platform": "Case Files",
+      "record": "d_closure",
+      "source": "Case closure notice — 2026-HS-0211",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Avis de classement — 2026-HS-0211",
+          "proposed": "Avis de classement — 2026-HS-0211"
+        },
+        "es": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Notificación de cierre — 2026-HS-0211",
+          "proposed": "Notificación de cierre — 2026-HS-0211"
+        }
+      }
+    },
+    {
+      "path": "localization/review/documents-03.json",
+      "key": "docs/d_closure/body",
+      "platform": "Case Files",
+      "record": "d_closure",
+      "source": "**Case 2026-HS-0211 · Park Jimin**\n\nStatus: **closed**.\nManner of death: suicide.\nFindings: **no signs of foul play.**\n\nSigned: Det. Kim Namjoon\nCountersigned: Chief Supt. Oh Taesik",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "**Dossier 2026-HS-0211 · Park Jimin**\n\nStatut : **classé**.\nCirconstances du décès : suicide.\nConstatations : **aucun indice d'intervention d'un tiers.**\n\nSignature : inspecteur Kim Namjoon\nContresigné par : commissaire Oh Taesik",
+          "proposed": "**Dossier 2026-HS-0211 · Park Jimin**\n\nStatut : **classé**.\nCirconstances du décès : suicide.\nConstatations : **aucun indice d'intervention d'un tiers.**\n\nSignature : inspecteur Kim Namjoon\nContresigné par : commissaire Oh Taesik"
+        },
+        "es": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "**Expediente 2026-HS-0211 · Park Jimin**\n\nEstado: **cerrado**.\nCircunstancias de la muerte: suicidio.\nHallazgos: **sin indicios de intervención de terceros.**\n\nFirma: inspector Kim Namjoon\nVisto bueno: comisario Oh Taesik",
+          "proposed": "**Expediente 2026-HS-0211 · Park Jimin**\n\nEstado: **cerrado**.\nCircunstancias de la muerte: suicidio.\nHallazgos: **sin indicios de intervención de terceros.**\n\nFirma: inspector Kim Namjoon\nVisto bueno: comisario Oh Taesik"
+        }
+      }
+    },
+    {
+      "path": "localization/review/documents-03.json",
+      "key": "docs/d_arrest/title",
+      "platform": "Case Files",
+      "record": "d_arrest",
+      "source": "Charge sheet — Kim Seokjin",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Acte de mise en accusation — Kim Seokjin",
+          "proposed": "Acte de mise en accusation — Kim Seokjin"
+        },
+        "es": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Escrito de acusación — Kim Seokjin",
+          "proposed": "Escrito de acusación — Kim Seokjin"
+        }
+      }
+    },
+    {
+      "path": "localization/review/documents-03.json",
+      "key": "docs/d_arrest/body",
+      "platform": "Case Files",
+      "record": "d_arrest",
+      "source": "**Accused:** Kim Seokjin, 33, detective (suspended)\n**Charge:** murder of Park Jimin, 17, on 10 February 2026\n**Related:** obstruction; concealment of a family relationship to a related case (CSH-2025-0215)\n\nArresting officer: Det. Kim Namjoon.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "**Mis en cause :** Kim Seokjin, 33 ans, inspecteur (suspendu)\n**Chef d'accusation :** meurtre de Park Jimin, 17 ans, le 10 février 2026\n**Faits connexes :** entrave à l'enquête ; dissimulation d'un lien de parenté dans une affaire connexe (CSH-2025-0215)\n\nAgent ayant procédé à l'interpellation : inspecteur Kim Namjoon.",
+          "proposed": "**Mis en cause :** Kim Seokjin, 33 ans, inspecteur (suspendu)\n**Chef d'accusation :** meurtre de Park Jimin, 17 ans, le 10 février 2026\n**Faits connexes :** entrave à l'enquête ; dissimulation d'un lien de parenté dans une affaire connexe (CSH-2025-0215)\n\nAgent ayant procédé à l'interpellation : inspecteur Kim Namjoon."
+        },
+        "es": {
+          "status": "REGISTER",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Specify obstruction context without substituting a Spanish statutory offense.",
+          "existing": "**Acusado:** Kim Seokjin, 33 años, inspector (suspendido)\n**Cargo:** asesinato de Park Jimin, de 17 años, el 10 de febrero de 2026\n**Cargos relacionados:** obstrucción; ocultación de un vínculo familiar en un caso relacionado (CSH-2025-0215)\n\nAgente que practicó la detención: inspector Kim Namjoon.",
+          "proposed": "**Acusado:** Kim Seokjin, 33 años, inspector (suspendido)\n**Cargo:** asesinato de Park Jimin, de 17 años, el 10 de febrero de 2026\n**Cargos relacionados:** obstrucción a la investigación; ocultación de un vínculo familiar en un caso relacionado (CSH-2025-0215)\n\nAgente que practicó la detención: inspector Kim Namjoon."
+        }
+      }
+    },
+    {
+      "path": "localization/review/documents-03.json",
+      "key": "docs/d_iv_hoseok/title",
+      "platform": "Case Files",
+      "record": "d_iv_hoseok",
+      "source": "Follow-up — Jung Hoseok",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Complément d'audition — Jung Hoseok",
+          "proposed": "Complément d'audition — Jung Hoseok"
+        },
+        "es": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Entrevista complementaria — Jung Hoseok",
+          "proposed": "Entrevista complementaria — Jung Hoseok"
+        }
+      }
+    },
+    {
+      "path": "localization/review/documents-03.json",
+      "key": "docs/d_iv_hoseok/body",
+      "platform": "Case Files",
+      "record": "d_iv_hoseok",
+      "source": "**Statement.** Jung describes repeated incidents in which Park belittled him in front of other students and apologised later in private. He considers Park a friend.\n\n**Follow-up.** The 20:47 message confirms an arrangement to meet. Jung found the table empty. No departure time can be established from his account.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "**Déclaration.** Jung décrit plusieurs incidents au cours desquels Park le rabaissait devant d'autres élèves avant de s'excuser en privé. Il considère Park comme un ami.\n\n**Vérifications.** Le message de 20 h 47 confirme un rendez-vous. Jung a trouvé la table vide. Sa déclaration ne permet pas d'établir l'heure du départ.",
+          "proposed": "**Déclaration.** Jung décrit plusieurs incidents au cours desquels Park le rabaissait devant d'autres élèves avant de s'excuser en privé. Il considère Park comme un ami.\n\n**Vérifications.** Le message de 20 h 47 confirme un rendez-vous. Jung a trouvé la table vide. Sa déclaration ne permet pas d'établir l'heure du départ."
+        },
+        "es": {
+          "status": "MEANING",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Preserve the belittling nuance rather than escalating the allegation.",
+          "existing": "**Declaración.** Jung describe varios incidentes en los que Park lo humillaba delante de otros alumnos y después se disculpaba en privado. Considera a Park un amigo.\n\n**Comprobaciones.** El mensaje de las 20:47 confirma que habían quedado. Jung encontró la mesa vacía. Su declaración no permite determinar la hora de salida.",
+          "proposed": "**Declaración.** Jung relata varios episodios en los que Park lo menospreciaba delante de otros alumnos y después se disculpaba en privado. Considera a Park un amigo.\n\n**Comprobaciones.** El mensaje de las 20:47 confirma que habían quedado. Jung encontró la mesa vacía. Su declaración no permite determinar la hora de salida."
+        }
+      }
+    },
+    {
+      "path": "localization/review/documents-03.json",
+      "key": "docs/d_iv_jaehyun/title",
+      "platform": "Case Files",
+      "record": "d_iv_jaehyun",
+      "source": "Follow-up — Lee Jaehyun",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Complément d'audition — Lee Jaehyun",
+          "proposed": "Complément d'audition — Lee Jaehyun"
+        },
+        "es": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Entrevista complementaria — Lee Jaehyun",
+          "proposed": "Entrevista complementaria — Lee Jaehyun"
+        }
+      }
+    },
+    {
+      "path": "localization/review/documents-03.json",
+      "key": "docs/d_iv_jaehyun/body",
+      "platform": "Case Files",
+      "record": "d_iv_jaehyun",
+      "source": "**Statement.** Interview conducted in the presence of Lee’s father. Lee acknowledges posting the photograph on 27 January. He attributes the caption to Park Jimin.\n\n**Follow-up.** Compare the wording with the group messages. Verify separately who played with Lee on 10 February and for how long.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "**Déclaration.** Audition réalisée en présence du père de Lee. Lee reconnaît avoir publié la photographie le 27 janvier. Il attribue la légende à Park Jimin.\n\n**Vérifications.** Comparer la formulation avec les messages du groupe. Vérifier séparément qui a joué avec Lee le 10 février et pendant combien de temps.",
+          "proposed": "**Déclaration.** Audition réalisée en présence du père de Lee. Lee reconnaît avoir publié la photographie le 27 janvier. Il attribue la légende à Park Jimin.\n\n**Vérifications.** Comparer la formulation avec les messages du groupe. Vérifier séparément qui a joué avec Lee le 10 février et pendant combien de temps."
+        },
+        "es": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "**Declaración.** Entrevista realizada en presencia del padre de Lee. Lee reconoce haber publicado la fotografía el 27 de enero. Atribuye el texto a Park Jimin.\n\n**Comprobaciones.** Comparar la redacción con los mensajes del grupo. Verificar por separado quién jugó con Lee el 10 de febrero y durante cuánto tiempo.",
+          "proposed": "**Declaración.** Entrevista realizada en presencia del padre de Lee. Lee reconoce haber publicado la fotografía el 27 de enero. Atribuye el texto a Park Jimin.\n\n**Comprobaciones.** Comparar la redacción con los mensajes del grupo. Verificar por separado quién jugó con Lee el 10 de febrero y durante cuánto tiempo."
+        }
+      }
+    },
+    {
+      "path": "localization/review/documents-03.json",
+      "key": "docs/d_iv_yoongi/title",
+      "platform": "Case Files",
+      "record": "d_iv_yoongi",
+      "source": "Follow-up — Min Yoongi",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Complément d'audition — Min Yoongi",
+          "proposed": "Complément d'audition — Min Yoongi"
+        },
+        "es": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Entrevista complementaria — Min Yoongi",
+          "proposed": "Entrevista complementaria — Min Yoongi"
+        }
+      }
+    },
+    {
+      "path": "localization/review/documents-03.json",
+      "key": "docs/d_iv_yoongi/body",
+      "platform": "Case Files",
+      "record": "d_iv_yoongi",
+      "source": "**Statement.** Yoongi describes a student becoming unwell at the July 2024 party. He attributes the decision to send her home to Jimin.\n\n**Corroboration.** Contemporary messages contain a request for medical help. They do not establish the student’s diagnosis or identify everyone present when she left.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "**Déclaration.** Yoongi décrit le malaise d'une élève lors de la soirée de juillet 2024. Il attribue à Jimin la décision de la renvoyer chez elle.\n\n**Éléments concordants.** Les messages de l'époque font état d'une demande d'assistance médicale. Ils ne permettent ni d'établir le diagnostic de l'élève ni d'identifier toutes les personnes présentes à son départ.",
+          "proposed": "**Déclaration.** Yoongi décrit le malaise d'une élève lors de la soirée de juillet 2024. Il attribue à Jimin la décision de la renvoyer chez elle.\n\n**Éléments concordants.** Les messages de l'époque font état d'une demande d'assistance médicale. Ils ne permettent ni d'établir le diagnostic de l'élève ni d'identifier toutes les personnes présentes à son départ."
+        },
+        "es": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "**Declaración.** Yoongi relata que una alumna se encontró mal durante la fiesta de julio de 2024. Atribuye a Jimin la decisión de mandarla a casa.\n\n**Corroboración.** Los mensajes de aquella noche recogen una petición de asistencia médica. No permiten establecer el diagnóstico de la alumna ni identificar a todos los presentes cuando se marchó.",
+          "proposed": "**Declaración.** Yoongi relata que una alumna se encontró mal durante la fiesta de julio de 2024. Atribuye a Jimin la decisión de mandarla a casa.\n\n**Corroboración.** Los mensajes de aquella noche recogen una petición de asistencia médica. No permiten establecer el diagnóstico de la alumna ni identificar a todos los presentes cuando se marchó."
+        }
+      }
+    },
+    {
+      "path": "localization/review/documents-03.json",
+      "key": "docs/d_iv_taehyung/title",
+      "platform": "Case Files",
+      "record": "d_iv_taehyung",
+      "source": "Follow-up — Kim Taehyung",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Complément d'audition — Kim Taehyung",
+          "proposed": "Complément d'audition — Kim Taehyung"
+        },
+        "es": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Entrevista complementaria — Kim Taehyung",
+          "proposed": "Entrevista complementaria — Kim Taehyung"
+        }
+      }
+    },
+    {
+      "path": "localization/review/documents-03.json",
+      "key": "docs/d_iv_taehyung/body",
+      "platform": "Case Files",
+      "record": "d_iv_taehyung",
+      "source": "**Clarification.** Taehyung says he was in his room and exchanging calculus problems with Jungkook. He describes his earlier omission as an attempt to keep the younger student out of the inquiry.\n\n**Record.** The exchange is timestamped. A room location is Taehyung’s account and needs its own support.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "**Précision.** Taehyung dit qu'il était dans sa chambre et échangeait des exercices de maths avec Jungkook. Il explique son omission initiale par sa volonté de tenir le plus jeune à l'écart de l'enquête.\n\n**Éléments matériels.** L'échange est horodaté. Sa présence dans sa chambre relève de sa déclaration et doit être confirmée séparément.",
+          "proposed": "**Précision.** Taehyung dit qu'il était dans sa chambre et échangeait des exercices de maths avec Jungkook. Il explique son omission initiale par sa volonté de tenir le plus jeune à l'écart de l'enquête.\n\n**Éléments matériels.** L'échange est horodaté. Sa présence dans sa chambre relève de sa déclaration et doit être confirmée séparément."
+        },
+        "es": {
+          "status": "REGISTER",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Describe message timestamps in natural forensic language.",
+          "existing": "**Aclaración.** Taehyung afirma que estaba en su habitación intercambiando ejercicios de cálculo con Jungkook. Explica que omitió ese dato antes para mantener al alumno más joven al margen de la investigación.\n\n**Registro.** El intercambio tiene marcas de tiempo. Su presencia en la habitación es una afirmación de Taehyung y requiere corroboración independiente.",
+          "proposed": "**Aclaración.** Taehyung afirma que estaba en su habitación intercambiando ejercicios de cálculo con Jungkook. Explica que omitió ese dato antes para mantener al alumno más joven al margen de la investigación.\n\n**Registro.** Constan las horas de envío de los mensajes. Su presencia en la habitación es una afirmación de Taehyung y requiere corroboración independiente."
+        }
+      }
+    },
+    {
+      "path": "localization/review/documents-03.json",
+      "key": "docs/d_iv_mingyu/title",
+      "platform": "Case Files",
+      "record": "d_iv_mingyu",
+      "source": "Follow-up — Kim Mingyu",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Complément d'audition — Kim Mingyu",
+          "proposed": "Complément d'audition — Kim Mingyu"
+        },
+        "es": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Entrevista complementaria — Kim Mingyu",
+          "proposed": "Entrevista complementaria — Kim Mingyu"
+        }
+      }
+    },
+    {
+      "path": "localization/review/documents-03.json",
+      "key": "docs/d_iv_mingyu/body",
+      "platform": "Case Files",
+      "record": "d_iv_mingyu",
+      "source": "**Admission.** Mingyu places himself, Jimin and Jaehyun inside the Main Building on 15 February 2025. He first described an evening watching a film.\n\n**Unverified.** He says he stayed on the stairs. The entrance camera covers the doorway. It cannot settle where each person went inside.",
+      "locales": {
+        "fr": {
+          "status": "REGISTER",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Use a natural heading for the admission of presence.",
+          "existing": "**Reconnaissance.** Mingyu confirme sa présence ainsi que celle de Jimin et Jaehyun dans le bâtiment principal le 15 février 2025. Il avait initialement dit avoir passé la soirée à regarder un film.\n\n**Non vérifié.** Il affirme être resté dans l'escalier. La caméra de l'entrée couvre uniquement le passage de la porte. Elle ne permet pas de déterminer où chacun s'est rendu dans le bâtiment.",
+          "proposed": "**Présence reconnue.** Mingyu confirme sa présence ainsi que celle de Jimin et Jaehyun dans le bâtiment principal le 15 février 2025. Il avait initialement dit avoir passé la soirée à regarder un film.\n\n**Non vérifié.** Il affirme être resté dans l'escalier. La caméra de l'entrée couvre uniquement le passage de la porte. Elle ne permet pas de déterminer où chacun s'est rendu dans le bâtiment."
+        },
+        "es": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "**Admisión.** Mingyu confirma que él, Jimin y Jaehyun estuvieron dentro del edificio principal el 15 de febrero de 2025. En un primer momento había descrito una noche viendo una película.\n\n**Sin verificar.** Afirma que se quedó en las escaleras. La cámara de entrada cubre el paso por la puerta. No permite determinar adónde fue cada uno dentro del edificio.",
+          "proposed": "**Admisión.** Mingyu confirma que él, Jimin y Jaehyun estuvieron dentro del edificio principal el 15 de febrero de 2025. En un primer momento había descrito una noche viendo una película.\n\n**Sin verificar.** Afirma que se quedó en las escaleras. La cámara de entrada cubre el paso por la puerta. No permite determinar adónde fue cada uno dentro del edificio."
+        }
+      }
+    },
+    {
+      "path": "localization/review/documents-03.json",
+      "key": "docs/d_iv_jungkook/title",
+      "platform": "Case Files",
+      "record": "d_iv_jungkook",
+      "source": "Follow-up — Jeon Jungkook",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Complément d'audition — Jeon Jungkook",
+          "proposed": "Complément d'audition — Jeon Jungkook"
+        },
+        "es": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Entrevista complementaria — Jeon Jungkook",
+          "proposed": "Entrevista complementaria — Jeon Jungkook"
+        }
+      }
+    },
+    {
+      "path": "localization/review/documents-03.json",
+      "key": "docs/d_iv_jungkook/body",
+      "platform": "Case Files",
+      "record": "d_iv_jungkook",
+      "source": "**Direct observation.** Jungkook saw the post on his phone and later found it unavailable at the same link.\n\n**Reported to him.** Taehyung told him he intervened. Jungkook did not hear the call or identify who answered.",
+      "locales": {
+        "fr": {
+          "status": "MEANING",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Clarify that the witness did not identify who answered the call.",
+          "existing": "**Constatation directe.** Jungkook a vu la publication sur son téléphone, puis constaté qu'elle n'était plus accessible à la même adresse.\n\n**Propos rapportés.** Taehyung lui a dit être intervenu. Jungkook n'a pas entendu l'appel et n'a pas identifié son interlocuteur.",
+          "proposed": "**Constatation directe.** Jungkook a vu la publication sur son téléphone, puis constaté qu'elle n'était plus accessible à la même adresse.\n\n**Propos rapportés.** Taehyung lui a dit être intervenu. Jungkook n'a pas entendu l'appel et n'a pas identifié la personne qui a décroché."
+        },
+        "es": {
+          "status": "REGISTER",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Distinguish information received from firsthand observation.",
+          "existing": "**Observación directa.** Jungkook vio la publicación en su teléfono y después comprobó que ya no estaba disponible en el mismo enlace.\n\n**Información transmitida.** Taehyung le dijo que había intervenido. Jungkook no oyó la llamada ni identificó a quien respondió.",
+          "proposed": "**Observación directa.** Jungkook vio la publicación en su teléfono y después comprobó que ya no estaba disponible en el mismo enlace.\n\n**Información recibida.** Taehyung le dijo que había intervenido. Jungkook no oyó la llamada ni identificó a quien respondió."
+        }
+      }
+    },
+    {
+      "path": "localization/review/documents-03.json",
+      "key": "docs/d_iv_kang/title",
+      "platform": "Case Files",
+      "record": "d_iv_kang",
+      "source": "Follow-up — Kang Minho",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Complément d'audition — Kang Minho",
+          "proposed": "Complément d'audition — Kang Minho"
+        },
+        "es": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Entrevista complementaria — Kang Minho",
+          "proposed": "Entrevista complementaria — Kang Minho"
+        }
+      }
+    },
+    {
+      "path": "localization/review/documents-03.json",
+      "key": "docs/d_iv_kang/body",
+      "platform": "Case Files",
+      "record": "d_iv_kang",
+      "source": "**Documentary record.** The school issued a written response to the transfer request.\n\n**Statement.** Kang cannot identify anyone who met the family or give a meeting date. Whether someone met them remains an open question.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "**Pièce écrite.** Le lycée a répondu par écrit à la demande de changement d'établissement.\n\n**Déclaration.** Kang n'est pas en mesure d'identifier la personne qui aurait rencontré la famille ni de donner une date de rendez-vous. L'existence d'un tel entretien reste à établir.",
+          "proposed": "**Pièce écrite.** Le lycée a répondu par écrit à la demande de changement d'établissement.\n\n**Déclaration.** Kang n'est pas en mesure d'identifier la personne qui aurait rencontré la famille ni de donner une date de rendez-vous. L'existence d'un tel entretien reste à établir."
+        },
+        "es": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "**Registro documental.** El colegio respondió por escrito a la solicitud de traslado.\n\n**Declaración.** Kang no puede identificar a nadie que se reuniera con la familia ni dar una fecha de reunión. Sigue sin aclararse si alguien se reunió con ellos.",
+          "proposed": "**Registro documental.** El colegio respondió por escrito a la solicitud de traslado.\n\n**Declaración.** Kang no puede identificar a nadie que se reuniera con la familia ni dar una fecha de reunión. Sigue sin aclararse si alguien se reunió con ellos."
+        }
+      }
+    },
+    {
+      "path": "localization/review/documents-03.json",
+      "key": "docs/d_yoongi_alibi/title",
+      "platform": "Case Files",
+      "record": "d_yoongi_alibi",
+      "source": "Min Corporation dinner — confirmation of attendance",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Dîner Min Corporation — confirmation de présence",
+          "proposed": "Dîner Min Corporation — confirmation de présence"
+        },
+        "es": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Cena de Min Corporation — confirmación de asistencia",
+          "proposed": "Cena de Min Corporation — confirmación de asistencia"
+        }
+      }
+    },
+    {
+      "path": "localization/review/documents-03.json",
+      "key": "docs/d_yoongi_alibi/body",
+      "platform": "Case Files",
+      "record": "d_yoongi_alibi",
+      "source": "**Min Corporation — annual dinner, 10 Feb 2026, Gangnam.** Supplied through the company’s lawyers on request.\n\n| Source | What it shows |\n|---|---|\n| Seating plan, table 3 | Min Yoongi beside his father, Min Sangwook |\n| Event photographer, 214 frames | Yoongi at table 3 in frames from 19:12 to 00:21; phone in hand at 21:33 |\n| Hotel valet log | Car requested 00:31, brought round 00:38 |\n| Lobby camera (hotel) | No exit by Yoongi between 19:10 and 00:36 |\n**Note (Det. Kim N.).** The first message to Park Jimin was sent at 21:33. The photographer places Min in the dining room that minute. The lobby footage and the sequence of photographs support his account of remaining at the hotel.",
+      "locales": {
+        "fr": {
+          "status": "REGISTER",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Remove repetitive table-plan terminology.",
+          "existing": "**Min Corporation — dîner annuel, 10 fév. 2026, Gangnam.** Éléments transmis à notre demande par les avocats de l'entreprise.\n\n| Source | Constatations |\n|---|---|\n| Plan de table, table 3 | Min Yoongi à côté de son père, Min Sangwook |\n| Photographe de l'événement, 214 clichés | Yoongi à la table 3 sur des photos prises entre 19 h 12 et 0 h 21 ; téléphone à la main à 21 h 33 |\n| Registre du voiturier de l'hôtel | Véhicule demandé à 0 h 31, mis à disposition à 0 h 38 |\n| Caméra du hall de l'hôtel | Aucune sortie de Yoongi entre 19 h 10 et 0 h 36 |\n**Observation (insp. Kim N.).** Le premier message à Park Jimin a été envoyé à 21 h 33. Le photographe situe Min dans la salle de réception à cette même minute. Les images du hall et la succession des photographies corroborent sa déclaration selon laquelle il est resté à l'hôtel.",
+          "proposed": "**Min Corporation — dîner annuel, 10 fév. 2026, Gangnam.** Éléments transmis à notre demande par les avocats de l'entreprise.\n\n| Source | Constatations |\n|---|---|\n| Plan de la table n° 3 | Min Yoongi à côté de son père, Min Sangwook |\n| Photographe de l'événement, 214 clichés | Yoongi à la table 3 sur des photos prises entre 19 h 12 et 0 h 21 ; téléphone à la main à 21 h 33 |\n| Registre du voiturier de l'hôtel | Véhicule demandé à 0 h 31, mis à disposition à 0 h 38 |\n| Caméra du hall de l'hôtel | Aucune sortie de Yoongi entre 19 h 10 et 0 h 36 |\n**Observation (insp. Kim N.).** Le premier message à Park Jimin a été envoyé à 21 h 33. Le photographe situe Min dans la salle de réception à cette même minute. Les images du hall et la succession des photographies corroborent sa déclaration selon laquelle il est resté à l'hôtel."
+        },
+        "es": {
+          "status": "REGION",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Use Spain valet terminology and natural descriptions of photographic evidence and the seating plan.",
+          "existing": "**Min Corporation — cena anual, 10 feb. 2026, Gangnam.** Documentación facilitada por los abogados de la empresa a petición nuestra.\n\n| Fuente | Hallazgos |\n|---|---|\n| Plano de mesas, mesa 3 | Min Yoongi junto a su padre, Min Sangwook |\n| Fotógrafo del evento, 214 imágenes | Yoongi en la mesa 3 en fotografías de 19:12 a 00:21; teléfono en la mano a las 21:33 |\n| Registro del servicio de estacionamiento del hotel | Vehículo solicitado a las 00:31, entregado a las 00:38 |\n| Cámara del vestíbulo del hotel | No se registra ninguna salida de Yoongi entre las 19:10 y las 00:36 |\n**Observación (insp. Kim N.).** El primer mensaje a Park Jimin se envió a las 21:33. El fotógrafo sitúa a Min en el comedor en ese mismo minuto. Las imágenes del vestíbulo y la secuencia de fotografías respaldan su declaración de que permaneció en el hotel.",
+          "proposed": "**Min Corporation — cena anual, 10 feb. 2026, Gangnam.** Documentación facilitada por los abogados de la empresa a petición nuestra.\n\n| Fuente | Hallazgos |\n|---|---|\n| Plano de la mesa n.º 3 | Min Yoongi junto a su padre, Min Sangwook |\n| Fotógrafo del evento, 214 imágenes | Yoongi en la mesa 3 en fotografías de 19:12 a 00:21; teléfono en la mano a las 21:33 |\n| Registro del servicio de aparcacoches del hotel | Vehículo solicitado a las 00:31, entregado a las 00:38 |\n| Cámara del vestíbulo del hotel | No se registra ninguna salida de Yoongi entre las 19:10 y las 00:36 |\n**Observación (insp. Kim N.).** El primer mensaje a Park Jimin se envió a las 21:33. Las fotografías sitúan a Min en el salón del evento en ese mismo minuto. Las imágenes del vestíbulo y la secuencia de fotografías respaldan su declaración de que permaneció en el hotel."
+        }
+      }
+    },
+    {
+      "path": "localization/review/documents-03.json",
+      "key": "docs/lx_d_doors/title",
+      "platform": "Case Files",
+      "record": "lx_d_doors",
+      "source": "Access control export — admin wing, 10 Feb 2026",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Extraction du contrôle d'accès — aile administrative, 10 fév. 2026",
+          "proposed": "Extraction du contrôle d'accès — aile administrative, 10 fév. 2026"
+        },
+        "es": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Exportación del control de acceso — ala administrativa, 10 feb. 2026",
+          "proposed": "Exportación del control de acceso — ala administrativa, 10 feb. 2026"
+        }
+      }
+    },
+    {
+      "path": "localization/review/documents-03.json",
+      "key": "docs/lx_d_doors/body",
+      "platform": "Case Files",
+      "record": "lx_d_doors",
+      "source": "**Admin wing · card and code readers · Tuesday 10 February 2026, 18:00–24:00.** Exported on 11 February at 08:55 at Ms Ahn’s request. Forwarded by the principal’s office on 21 February.\n\n| Time | Door | Credential | Event |\n|---|---|---|---|\n| 18:42 | Main entrance (courtyard side) | Staff 2210 · Kang M. | Exit |\n| 19:05 | Main entrance (courtyard side) | Cleaning contractor | Entry |\n| 19:51 | Main entrance (courtyard side) | Cleaning contractor | Exit · night mode set |\n| 21:11 | Rear door, counselling corridor | Code 4471 · Ahn J. | Entry |\n| 21:34 | Rear door, counselling corridor | Code 4471 · Ahn J. | Exit |\n\n*Facilities note.* Readers are fitted to the admin wing only. Teaching buildings, including the Main Building, are not logged. The rear door opens onto the staff car park path to the residence halls and cannot be seen from the main courtyard. Ms Ahn states she was at home in Bundang on the evening of 10 February.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "**Aile administrative · lecteurs de badges et de codes · mardi 10 février 2026, 18 h–24 h.** Extraction réalisée le 11 février à 8 h 55 à la demande de Mme Ahn. Transmise par le bureau du proviseur le 21 février.\n\n| Heure | Porte | Identifiant | Événement |\n|---|---|---|---|\n| 18 h 42 | Entrée principale (côté cour) | Personnel 2210 · Kang M. | Sortie |\n| 19 h 05 | Entrée principale (côté cour) | Prestataire de nettoyage | Entrée |\n| 19 h 51 | Entrée principale (côté cour) | Prestataire de nettoyage | Sortie · mode nuit activé |\n| 21 h 11 | Porte arrière, couloir du service psychologique | Code 4471 · Ahn J. | Entrée |\n| 21 h 34 | Porte arrière, couloir du service psychologique | Code 4471 · Ahn J. | Sortie |\n\n*Note du service technique.* Seule l'aile administrative est équipée de lecteurs. Les bâtiments d'enseignement, dont le bâtiment principal, ne font l'objet d'aucun relevé. La porte arrière donne sur le chemin du parking du personnel vers les résidences et n'est pas visible depuis la cour principale. Mme Ahn déclare avoir été chez elle à Bundang le soir du 10 février.",
+          "proposed": "**Aile administrative · lecteurs de badges et de codes · mardi 10 février 2026, 18 h–24 h.** Extraction réalisée le 11 février à 8 h 55 à la demande de Mme Ahn. Transmise par le bureau du proviseur le 21 février.\n\n| Heure | Porte | Identifiant | Événement |\n|---|---|---|---|\n| 18 h 42 | Entrée principale (côté cour) | Personnel 2210 · Kang M. | Sortie |\n| 19 h 05 | Entrée principale (côté cour) | Prestataire de nettoyage | Entrée |\n| 19 h 51 | Entrée principale (côté cour) | Prestataire de nettoyage | Sortie · mode nuit activé |\n| 21 h 11 | Porte arrière, couloir du service psychologique | Code 4471 · Ahn J. | Entrée |\n| 21 h 34 | Porte arrière, couloir du service psychologique | Code 4471 · Ahn J. | Sortie |\n\n*Note du service technique.* Seule l'aile administrative est équipée de lecteurs. Les bâtiments d'enseignement, dont le bâtiment principal, ne font l'objet d'aucun relevé. La porte arrière donne sur le chemin du parking du personnel vers les résidences et n'est pas visible depuis la cour principale. Mme Ahn déclare avoir été chez elle à Bundang le soir du 10 février."
+        },
+        "es": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "**Ala administrativa · lectores de tarjetas y códigos · martes 10 de febrero de 2026, 18:00–24:00.** Exportación realizada el 11 de febrero a las 08:55 a petición de la Sra. Ahn. Remitida por la dirección el 21 de febrero.\n\n| Hora | Puerta | Credencial | Evento |\n|---|---|---|---|\n| 18:42 | Entrada principal (lado del patio) | Personal 2210 · Kang M. | Salida |\n| 19:05 | Entrada principal (lado del patio) | Empresa de limpieza | Entrada |\n| 19:51 | Entrada principal (lado del patio) | Empresa de limpieza | Salida · modo nocturno activado |\n| 21:11 | Puerta trasera, pasillo de orientación | Código 4471 · Ahn J. | Entrada |\n| 21:34 | Puerta trasera, pasillo de orientación | Código 4471 · Ahn J. | Salida |\n\n*Nota de mantenimiento.* Los lectores están instalados únicamente en el ala administrativa. No se registran los accesos a los edificios docentes, incluido el edificio principal. La puerta trasera da al camino que une el aparcamiento del personal con las residencias y no se ve desde el patio principal. La Sra. Ahn afirma que estaba en su casa de Bundang la noche del 10 de febrero.",
+          "proposed": "**Ala administrativa · lectores de tarjetas y códigos · martes 10 de febrero de 2026, 18:00–24:00.** Exportación realizada el 11 de febrero a las 08:55 a petición de la Sra. Ahn. Remitida por la dirección el 21 de febrero.\n\n| Hora | Puerta | Credencial | Evento |\n|---|---|---|---|\n| 18:42 | Entrada principal (lado del patio) | Personal 2210 · Kang M. | Salida |\n| 19:05 | Entrada principal (lado del patio) | Empresa de limpieza | Entrada |\n| 19:51 | Entrada principal (lado del patio) | Empresa de limpieza | Salida · modo nocturno activado |\n| 21:11 | Puerta trasera, pasillo de orientación | Código 4471 · Ahn J. | Entrada |\n| 21:34 | Puerta trasera, pasillo de orientación | Código 4471 · Ahn J. | Salida |\n\n*Nota de mantenimiento.* Los lectores están instalados únicamente en el ala administrativa. No se registran los accesos a los edificios docentes, incluido el edificio principal. La puerta trasera da al camino que une el aparcamiento del personal con las residencias y no se ve desde el patio principal. La Sra. Ahn afirma que estaba en su casa de Bundang la noche del 10 de febrero."
+        }
+      }
+    },
+    {
+      "path": "localization/review/documents-03.json",
+      "key": "docs/lx_d_ahn/title",
+      "platform": "Case Files",
+      "record": "lx_d_ahn",
+      "source": "Counselling office — report and reply, 11 Feb 2026",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Service d'accompagnement psychologique — signalement et réponse, 11 fév. 2026",
+          "proposed": "Service d'accompagnement psychologique — signalement et réponse, 11 fév. 2026"
+        },
+        "es": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Servicio de orientación — aviso y respuesta, 11 feb. 2026",
+          "proposed": "Servicio de orientación — aviso y respuesta, 11 feb. 2026"
+        }
+      }
+    },
+    {
+      "path": "localization/review/documents-03.json",
+      "key": "docs/lx_d_ahn/body",
+      "platform": "Case Files",
+      "record": "lx_d_ahn",
+      "source": "**From:** Ahn Jiwon, School counsellor · **To:** Principal Kang Minho · 11 Feb 2026, 08:10\n\nMy office was opened last night. My appointment book had been taken out of the drawer and left on the desk, and the cabinet with student files was unlocked. As far as I can tell nothing is missing. I have not given my code to anyone. Could facilities check the door log?\n\n**From:** Kang Minho · **To:** Ahn Jiwon · 11 Feb 2026, 08:31\n\nThank you, Ms Ahn. Given this morning’s news, please keep this between us for now. The police will be with us all day and I don’t want it confused with what has happened. I have asked facilities to export the log.\n\n*Forwarded by the principal’s office on 21 February at the request of Det. Kim N.*",
+      "locales": {
+        "fr": {
+          "status": "REGISTER",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Use idiomatic professional email phrasing.",
+          "existing": "**De :** Ahn Jiwon, psychologue scolaire · **À :** Kang Minho, proviseur · 11 fév. 2026, 8 h 10\n\nQuelqu'un est entré dans mon bureau hier soir. Mon agenda de rendez-vous avait été sorti du tiroir et laissé sur le bureau, et l'armoire contenant les dossiers des élèves était déverrouillée. À première vue, rien ne manque. Je n'ai communiqué mon code à personne. Le service technique pourrait-il vérifier le registre d'accès ?\n\n**De :** Kang Minho · **À :** Ahn Jiwon · 11 fév. 2026, 8 h 31\n\nMerci, Mme Ahn. Compte tenu des nouvelles de ce matin, veuillez garder cela entre nous pour le moment. La police sera présente toute la journée et je ne voudrais pas qu'on fasse l'amalgame avec ce qui s'est passé. J'ai demandé au service technique d'extraire le registre.\n\n*Transmis par le bureau du proviseur le 21 février à la demande de l'inspecteur Kim N.*",
+          "proposed": "**De :** Ahn Jiwon, psychologue scolaire · **À :** Kang Minho, proviseur · 11 fév. 2026, 8 h 10\n\nQuelqu'un est entré dans mon bureau hier soir. Mon agenda de rendez-vous avait été sorti du tiroir et laissé sur le bureau, et l'armoire contenant les dossiers des élèves était déverrouillée. À première vue, rien ne manque. Je n'ai communiqué mon code à personne. Le service technique pourrait-il vérifier le registre d'accès ?\n\n**De :** Kang Minho · **À :** Ahn Jiwon · 11 fév. 2026, 8 h 31\n\nMerci, Mme Ahn. Compte tenu des événements de ce matin, veuillez garder cela entre nous pour le moment. La police sera présente toute la journée et je ne voudrais pas qu'on fasse l'amalgame avec ce qui s'est passé. J'ai demandé au service technique d'extraire le registre.\n\n*Transmis par le bureau du proviseur le 21 février à la demande de l'inspecteur Kim N.*"
+        },
+        "es": {
+          "status": "REGISTER",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Use natural professional and technical service terminology.",
+          "existing": "**De:** Ahn Jiwon, orientadora escolar · **Para:** Kang Minho, director · 11 feb. 2026, 08:10\n\nAnoche alguien abrió mi despacho. Habían sacado mi agenda de citas del cajón y la habían dejado sobre la mesa, y el armario con los expedientes de los alumnos estaba sin cerrar con llave. Por lo que he podido comprobar, no falta nada. No le he dado mi código a nadie. ¿Podría mantenimiento revisar el registro de acceso?\n\n**De:** Kang Minho · **Para:** Ahn Jiwon · 11 feb. 2026, 08:31\n\nGracias, Sra. Ahn. Dadas las noticias de esta mañana, le ruego que de momento quede entre nosotros. La policía estará aquí todo el día y no quiero que esto se confunda con lo ocurrido. He pedido a mantenimiento que exporte el registro.\n\n*Remitido por la dirección el 21 de febrero a petición del inspector Kim N.*",
+          "proposed": "**De:** Ahn Jiwon, orientadora escolar · **Para:** Kang Minho, director · 11 feb. 2026, 08:10\n\nAnoche alguien abrió mi despacho. Habían sacado mi agenda de citas del cajón y la habían dejado sobre la mesa, y el armario con los expedientes de los alumnos estaba sin cerrar con llave. Por lo que he podido comprobar, no falta nada. No le he dado mi código a nadie. ¿Podría el servicio de mantenimiento revisar el registro de acceso?\n\n**De:** Kang Minho · **Para:** Ahn Jiwon · 11 feb. 2026, 08:31\n\nGracias, Sra. Ahn. Dadas las noticias de esta mañana, le ruego que de momento quede entre nosotros. La policía estará aquí todo el día y no quiero que esto se confunda con lo ocurrido. He pedido al servicio de mantenimiento que extraiga el registro.\n\n*Remitido por la dirección el 21 de febrero a petición del inspector Kim N.*"
+        }
+      }
+    }
+  ]
+}
