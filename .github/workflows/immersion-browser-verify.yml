@@ -1,0 +1,64 @@
+# Temporary verification branch; do not merge this workflow into production.
+name: Native immersion browser verification
+on:
+  push:
+    branches: [chatgpt/native-immersion-checkpoint4-verify]
+permissions:
+  contents: read
+jobs:
+  browser:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        browser: [chromium, webkit]
+    env:
+      BROWSER: ${{ matrix.browser }}
+      BASE_URL: http://127.0.0.1:8765/
+      WRITER_URL: http://127.0.0.1:13050/
+      MOBILE: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Strict build
+        run: WKPJ_STRICT_LOCALIZATION=1 bash scripts/check.sh
+      - name: Install Playwright
+        run: |
+          mkdir -p /tmp/pw && cd /tmp/pw
+          npm init -y >/dev/null
+          npm i playwright@1.63.0
+          npx playwright install --with-deps "$BROWSER"
+          echo "PLAYWRIGHT=/tmp/pw/node_modules/playwright" >> "$GITHUB_ENV"
+      - name: Serve public and private builds locally
+        run: |
+          (cd _site && python3 -m http.server 8765 >/tmp/reader-server.log 2>&1 &)
+          (cd writer-preview && python3 -m http.server 13050 >/tmp/writer-server.log 2>&1 &)
+          sleep 2
+          curl -fsS -o /dev/null "$BASE_URL"
+          curl -fsS -o /dev/null "$WRITER_URL"
+      - name: Six localized investigation routes
+        run: node test/browser/trilingual.spec.js
+      - name: Localized search and saved preferences
+        if: success() || failure()
+        run: node test/browser/trilingual-search.spec.js
+      - name: Writer localized edit, reload and offline Reader export
+        if: success() || failure()
+        run: node test/browser/trilingual-writer.spec.js
+      - name: Bamboo Forest quotes, publication gate and dates
+        if: success() || failure()
+        run: node test/browser/bamboo-localization.spec.js
+      - name: Native app layout and search
+        if: success() || failure()
+        run: node test/browser/native-ui.spec.js
+      - name: Two-tab save and restart protection
+        if: success() || failure()
+        run: node test/browser/stale-tab-save.spec.js
+      - name: Writer app editor and undo
+        if: success() || failure()
+        run: node test/browser/app-editor.spec.js
+      - name: Photo library and carousel
+        if: success() || failure()
+        run: node test/browser/photo-library.spec.js
