@@ -28,7 +28,8 @@ for(const lang of ['en','fr','es']){
   const variants=new Map();
   for(const [key,[source,fr,es,review]] of Object.entries(entries)){
     const {row,field,inline}=N.catalog.locate(key);
-    const expected=lang==='fr'?(inline??review?.[1]??N.M.frenchEdits?.[source]??fr):lang==='es'?es:source;
+    const legacy=inline??N.M.frenchEdits?.[source];
+    const expected=lang==='fr'?((review&&review[0]===legacy?review[1]:legacy)??fr):lang==='es'?es:source;
     assert.equal(N.catalog.entries().get(key).stale.length,0,key);
     assert.ok(expected.trim(),key);
     assert.doesNotMatch(expected,/\uFFFD|\[object Object\]|\b(?:Kim|Kang) Sehyun\b/i,key);
