@@ -152,7 +152,7 @@
     var subject = NS.char(iv.who).name || iv.title;
     var status = busy ? 'Transcribing…' : s.paused ? 'Recording paused' : s.done ? 'Interview ended' : 'Awaiting your next question';
     var html = h.nav({ back: 'Interviews', title: 'Transcript', always: true, right: '' }) +
-      '<div class="iv-meta"><div class="iv-kicker"><span>METROPOLITAN POLICE</span><span data-verbatim>' + esc(NS.field(NS.M,'caseNo') || '') + '</span></div>' +
+      '<div class="iv-meta"><div class="iv-kicker"><span>METROPOLITAN POLICE</span><span data-verbatim>' + esc((NS.field?NS.field(NS.M,'caseNo'):NS.tr(NS.M.caseNo || '')) || '') + '</span></div>' +
       '<h2 data-verbatim>' + esc(subject) + '</h2><p>' + esc(iv.sub || '') + '</p><div class="iv-metadata"><span>Follow-up interview</span><span>Interviewer: Det. Kim Seokjin</span></div></div>' +
       '<div class="scroll iv-scroll"><div class="ivtranscript"><div class="iv-paper-head"><span>INTERVIEW TRANSCRIPT</span><span>Q / A</span></div>' +
       s.log.map(transcriptLine).join('') + (NS.ivPacingMarkup ? NS.ivPacingMarkup(s, iv) : '') + '</div></div>' +
@@ -279,7 +279,7 @@
   };
 
   /* =================== evidence board =================== */
-  function bt(en, fr) { return NS.copy?NS.copy(en,fr):NS.language() === 'fr' ? fr : en; }
+  function bt(en, fr, es) { return NS.copy?NS.copy(en,fr,es):NS.language() === 'fr' ? fr : en; }
   function automaticPins() { return NS.list('board', function (b) { return b.type === 'pin' && NS.okReal(b.req); }); }
   function knownPeople() {
     var seen = new Set(automaticPins().map(p=>p.char));
@@ -453,7 +453,7 @@
     }).join('');
     var library='<div class="bdhead"><b>'+esc(bt('Saved evidence','Pièces enregistrées'))+'</b><button class="bd-action" data-a="bdLibrary">'+esc(bt('Browse all','Tout afficher'))+' · '+keys.length+'</button></div><p class="bdtip">'+esc(bt('Tap a card to inspect it. Browse all to search every exhibit.','Touchez une carte pour la consulter. Recherchez toutes les pièces via Tout afficher.'))+'</p>'+(tray?'<div class="tray">'+tray+'</div>':'<p class="bdtip">'+esc(bt('Save evidence from the phones to add it here.','Enregistrez des pièces depuis les téléphones.'))+'</p>');
     var tabs='<div class="bd-tabs" role="group" aria-label="'+esc(bt('Board sections','Sections du tableau'))+'">'+['people','timeline'].map(m=>'<button data-a="bdTab" data-mode="'+m+'" aria-pressed="'+(boardMode===m)+'" class="'+(boardMode===m?'active':'')+'">'+esc(m==='people'?bt('Connections','Connexions'):bt('Timeline','Chronologie'))+'</button>').join('')+'</div>';
-    var people='<div class="bdhead"><b>'+esc(bt('People','Personnes'))+'</b><span>'+nL+' '+esc(NS.copy('verified',nL===1?'lien vérifié':'liens vérifiés',nL===1?'vínculo verificado':'vínculos verificados'))+'</span></div><p class="bdtip">'+esc(boardSel?NS.char(boardSel).name+' · '+bt('Select a second person.','Choisissez une deuxième personne.'):bt('Tap two portraits to connect them. Add anyone you have encountered.','Touchez deux portraits pour les relier. Ajoutez les personnes rencontrées.'))+'</p>'+cork+'<button class="bd-add" data-a="bdAdd">'+esc(bt('+ Add / manage people','+ Ajouter / gérer les personnes'))+'</button>'+(made2?'<div class="bdlinks">'+made2+'</div>':'')+(theories?'<div class="bdlinks">'+theories+'</div>':'')+library;
+    var people='<div class="bdhead"><b>'+esc(bt('People','Personnes'))+'</b><span>'+nL+' '+esc(bt('verified',nL===1?'lien vérifié':'liens vérifiés',nL===1?'vínculo verificado':'vínculos verificados'))+'</span></div><p class="bdtip">'+esc(boardSel?NS.char(boardSel).name+' · '+bt('Select a second person.','Choisissez une deuxième personne.'):bt('Tap two portraits to connect them. Add anyone you have encountered.','Touchez deux portraits pour les relier. Ajoutez les personnes rencontrées.'))+'</p>'+cork+'<button class="bd-add" data-a="bdAdd">'+esc(bt('+ Add / manage people','+ Ajouter / gérer les personnes'))+'</button>'+(made2?'<div class="bdlinks">'+made2+'</div>':'')+(theories?'<div class="bdlinks">'+theories+'</div>':'')+library;
     var timeline=library+'<div class="bdhead"><b>'+esc(bt('The night of 10 February','La nuit du 10 février'))+'</b><span>'+nS+' / '+Ss.length+' '+esc(NS.tr('pinned'))+'</span></div><p class="bdtip">'+esc(bt('Tap a time to choose evidence, or tap a saved card and choose a time.','Touchez une heure pour choisir une pièce, ou une carte puis une heure.'))+'</p><div class="tline">'+line+'</div>';
     var html=h.nav({back:'Evidence',title:'Board'})+'<div class="scroll evi board bd-workspace">'+big('Evidence board',bt('Build your own theories and reconstruct the night.','Construisez vos hypothèses et reconstituez la nuit.'))+tabs+(boardMode==='people'?people:timeline)+'</div>';
     return view(html, { grouped: true, cls: 'evi bdv' });
