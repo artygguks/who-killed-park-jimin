@@ -638,7 +638,8 @@
     "order": 20,
     "when": [
       "req:r_yoongi",
-      "req:r_social"
+      "req:r_social",
+      "phase:6"
     ],
     "id": "e_y_alibi",
     "do": [
@@ -651,7 +652,8 @@
         "d": 4,
         "x": "Table three, beside his father. There’s a photo of him with his phone out at 21:33. Same minute as that first text to Jimin.",
         "doc": "d_yoongi_alibi",
-        "msg": "namjoon"
+        "msg": "namjoon",
+        "flag": "yoongi_alibi_delivered"
       },
       {
         "d": 3,
