@@ -84,7 +84,8 @@
     "req": [
       "phase:2",
       "lead_photo_open",
-      "heard:a_int_jk"
+      "heard:a_int_jk",
+      "in:hoseok"
     ],
     "title": "The cafeteria photo",
     "ask": "Jungkook says someone photographed him eating alone on 27 January and posted it with a cruel caption.",
@@ -172,7 +173,8 @@
     "req": [
       "phase:2",
       "lead_yoongi_open",
-      "heard:a_int_yoongi"
+      "heard:a_int_yoongi",
+      "in:hoseok"
     ],
     "title": "Min Yoongi’s part",
     "ask": "What Yoongi supplied to Jimin, and what they discussed on 7 February.",
@@ -491,7 +493,8 @@
         "d": 3,
         "msg": "namjoon",
         "doc": "d_cctv_2025",
-        "x": "I've attached the footage analysis. Check it against the statements."
+        "x": "I've attached the footage analysis. Check it against the statements.",
+        "flag": "footage_delivered"
       },
       {
         "d": 5,
@@ -502,7 +505,8 @@
         "d": 2,
         "msg": "namjoon",
         "doc": "d_access_log",
-        "x": "Access log."
+        "x": "Access log.",
+        "flag": "access_log_delivered"
       },
       {
         "d": 7,
