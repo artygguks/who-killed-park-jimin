@@ -17,6 +17,40 @@ for(const path of ["canon","alt"]){
  }
  for(const d of N.list("devices"))assert(r.flags["in:"+d.id],"Unreachable phone "+d.id);
 }
+// Progress follows discoveries, not phase numbers, and works from old save flags.
+N.S=N.freshState();
+assert.equal(N.storyProgress(),0);
+N.S.phase=1;N.S.flags["phase:1"]=1;
+assert.equal(N.storyProgress(),0,"phase alone earns nothing");
+N.S.flags["in:jimin"]=1;
+assert.equal(N.storyProgress(),1,"opening Jimin's phone is only one point");
+N.S.flags["seen:posts:po_j_lib"]=1;
+assert.equal(N.storyProgress(),2);
+N.S.flags["saved:posts:po_j_lib"]=1;
+assert.equal(N.storyProgress(),2,"saving a previously seen clue must not add another point");
+N.S.flags["view:p_lib"]=1;
+assert.equal(N.storyProgress(),2,"alternative exhibit in the same group");
+N.S.flags["seen:m:c_jh:here"]=1;
+assert.equal(N.storyProgress(),3);
+N.S.flags["view:unrelated"]=1;N.S.flags["phase:9"]=1;
+assert.equal(N.storyProgress(),3,"unrelated views and later phase markers do not add points");
+N.S.reqDone.r_last=1;
+assert.equal(N.storyProgress(),6,"accepted report earns completion credit");
+N.S.flags["view:a_int_jk"]=1;
+assert.equal(N.storyProgress(),6,"opening a recording is not reviewing it");
+N.S.flags["heard:a_int_jk"]=1;
+assert.equal(N.storyProgress(),7);
+N.S.flags["req:r_jae_night"]=1;N.S.flags["iv:iv_kang"]=1;
+assert.equal(N.storyProgress(),7,"optional side tasks do not inflate main story completion");
+for(const path of ["canon","alt"]){
+  const solved=N.solve({path});
+  N.S=N.freshState();N.S.flags={...solved.flags};
+  delete N.S.flags.epilogueDone;
+  assert.equal(N.storyProgress(),99,"complete case before epilogue: "+path);
+  N.S.flags.epilogueDone=1;
+  assert.equal(N.storyProgress(),100,"both endings can reach 100%");
+}
+console.log("PASS: granular progress, duplicate/optional exclusion, both endings and legacy flags.");
 // Negative test: phase access alone cannot reveal recording-dependent leads or summaries.
 N.S=N.freshState();Object.assign(N.S.flags,{"phase:2":1,"in:hoseok":1,"req:r_last":1});
 assert(!N.okReal(N.rec("requests","r_photo").req));assert(!N.okReal(N.rec("requests","r_yoongi").req));

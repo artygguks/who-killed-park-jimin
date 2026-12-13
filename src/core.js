@@ -280,6 +280,71 @@
   };
   NS.unflag = function (f) { delete NS.S.flags[f]; NS.save(); };
 
+  /* ---------- story progress (independent of phase and theory gates) ---------- */
+  // Count actual case work, using permanent discovery flags already present in saves.
+  // Optional side leads, browsing, duplicate bookmarks and preview access earn no
+  // points. The same proof group is credited once regardless of which exhibit
+  // establishes it. Completing a lead also credits its groups in older saves.
+  NS.storyProgress = function () {
+    var S = NS.S;
+    if (!S) return 0;
+    if (NS.has('epilogueDone')) return 100;
+    var earned = 0, total = 0;
+    function point(done, weight) {
+      weight = weight || 1;
+      total += weight;
+      if (done) earned += weight;
+    }
+    function discovered(key) {
+      var split = key.indexOf(':'), type = key.slice(0, split), id = key.slice(split + 1);
+      if (type === 'audio') return NS.has('heard:' + id);
+      return NS.has('seen:' + key) || NS.has('saved:' + key) ||
+        (type !== 'm' && type !== 't' && NS.has('view:' + id));
+    }
+    // Main investigation phones (the work phone and optional witness backups
+    // are not prerequisites for finishing the case).
+    ['jimin', 'hoseok', 'taehyung', 'sehyun', 'seokjin'].forEach(function (id) {
+      point(NS.has('in:' + id));
+    });
+    // The core path is shared by the authored and projected reader stories.
+    // Side requests may enrich the mystery but are not completion requirements.
+    ['r_last', 'r_photo', 'r_yoongi', 'r_alibi', 'r_sehyun', 'r_inst',
+      'r_social', 'r_contra', 'r_family', 'r_night'].forEach(function (id) {
+      var lead = NS.rec('requests', id);
+      if (!lead) return;
+      var done = !!S.reqDone[id] || NS.has('req:' + id);
+      (lead.groups || []).forEach(function (group) {
+        point(done || (group.any || []).some(discovered));
+      });
+      if (lead.proofPairs && lead.proofPairs.length) {
+        point(done || lead.proofPairs.some(function (pair) { return pair.every(discovered); }));
+      }
+      point(done, 3);
+    });
+    ['a_int_jk', 'a_int_yoongi', 'a_int_tae', 'a_int_kang', 'a_int_hoseok',
+      'a_tae_conf', 'a_sj_vm_s', 'a_sj_parking'].forEach(function (id) {
+      point(NS.has('heard:' + id));
+    });
+    ['d_file2025', 'd_cctv_2025', 'd_access_log', 'd_tae_conf', 'd_registry',
+      'd_parking', 'd_guard2', 'd_nj_official', 'd_nj_conf'].forEach(function (id) {
+      point(NS.has('view:' + id) || discovered('docs:' + id));
+    });
+    NS.list('interviews', function (iv) { return !iv.optional; }).forEach(function (iv) {
+      var done = NS.has('iv:' + iv.id);
+      (iv.steps || []).filter(function (step) { return step.type === 'press'; }).forEach(function (step) {
+        point(done || (step.accept || []).some(function (key) {
+          return !!(S.evidenceUsed && S.evidenceUsed[key] && S.evidenceUsed[key]['iv:' + iv.id + ':' + step.id]);
+        }));
+      });
+      point(done, 3);
+    });
+    point(NS.has('deduced') || S.deduction.done, 2);
+    point(!!S.ending || NS.has('ending:canon') || NS.has('ending:alt'));
+    point(false); // The last point belongs exclusively to the completed epilogue.
+    // Currently 100 weighted points; normalize if the authored groups change.
+    return Math.min(99, Math.floor(100 * earned / Math.max(1, total)));
+  };
+
   /* ---------- visibility helpers ---------- */
   NS.mainDev = function () { return (NS.M && NS.M.startDevice) || 'jimin'; };
   /* the phone in your hand lives in case time: nothing on it is visible before it happened */
