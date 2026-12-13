@@ -461,7 +461,7 @@
     Object.keys(NS.S.poiAdded).forEach(function (c) { if (board.indexOf(c) < 0) board.push(c); });
     var inv = recs.filter(function (p) { return p.section === 'inv'; });
     var html = h.nav({ back: 'Evidence', title: 'People', right: h.icbtn(NS.ic.plus, 'poiAdd', '', 'Flag a person') }) + '<div class="scroll evi">' + big('Persons of interest', 'Your board. Set your own suspicion level and keep notes on each person.') +
-      (board.length ? board.map(function (c) { var p = recs.filter(function (x) { return x.char === c; })[0]; return poiCard(p, c); }).join('') : NS.h.empty('No one yet', 'People appear here as the case brings them in. You can also flag anyone with +.')) +
+      (board.length ? board.map(function (c) { var p = recs.filter(function (x) { return x.char === c; })[0]; return poiCard(p, c); }).join('') : NS.h.empty(NS.copy('No one yet','Personne pour le moment','Todavía no hay nadie'), NS.copy('People appear here as the case brings them in. You can also flag anyone with +.','Les personnes apparaissent ici au fil de l’enquête. Tu peux aussi en ajouter avec le bouton +.','Las personas irán apareciendo aquí a medida que avances. También puedes añadirlas con el botón +.'))) +
       '<div class="gh" style="margin-top:12px">Assigned investigators</div>' + inv.filter(function (p) { return !NS.S.poiAdded[p.char]; }).map(function (p) { return poiCard(p, p.char); }).join('') + '</div>';
     return view(html, { grouped: true });
   }
