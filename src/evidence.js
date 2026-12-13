@@ -276,7 +276,8 @@
     { id: 'second', at: 30, label: 'A second look' },
     { id: 'third', at: 60, label: 'Weighing the evidence' }
   ];
-  function storyProgress() {
+  // Keep the original phase-based theory notebook unlocks; the displayed percentage is independent.
+  function theoryProgress() {
     if (NS.has('epilogueDone')) return 100;
     if (NS.S.ending) return 95;
     // Phase flags are permanent, including in saves with an older phase cursor.
@@ -289,7 +290,7 @@
     return checkpoints.filter(function (checkpoint) { return checkpoint.at <= percent; });
   }
   function progressCard(M) {
-    var percent = storyProgress(), reached = reachedCheckpoints(percent), latest = reached[reached.length - 1];
+    var percent = NS.storyProgress(), reached = reachedCheckpoints(theoryProgress()), latest = reached[reached.length - 1];
     var entry = NS.S.theories[latest.id];
     var number = new Intl.NumberFormat(NS.language ? NS.language() : 'en', { style: 'percent' }).format(percent / 100);
     // Reuse the public report only once it is available on the work phone.
@@ -306,7 +307,7 @@
       '</strong><small>' + esc(latest.label) + '</small></span>' + NS.ic.chev + '</button></section>';
   }
   function theoriesView(r) {
-    var reached = reachedCheckpoints(storyProgress());
+    var reached = reachedCheckpoints(theoryProgress());
     var selected = reached.find(function (checkpoint) { return checkpoint.id === r.id; }) || reached[reached.length - 1];
     var entry = NS.S.theories[selected.id] || {};
     var picker = reached.length === 1 ? '<h2>' + esc(selected.label) + '</h2>' :
