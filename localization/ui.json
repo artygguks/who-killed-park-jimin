@@ -57,7 +57,7 @@
     "Reload latest save": "Cargar la última partida",
     "Keep this tab open": "Mantener abierta esta pestaña",
     "Save your first clue": "Guarda tu primera pista",
-    "Press and hold the practice message until its menu opens. On a computer, you can also right-click. Choose Save to Evidence.": "Mantén pulsado el mensaje de práctica hasta que se abra el menú. En una computadora también puedes hacer clic derecho. Elige Guardar en Pruebas.",
+    "Press and hold the practice message until its menu opens. On a computer, you can also right-click. Choose Save to Evidence.": "Mantén pulsado el mensaje de práctica hasta que se abra el menú. En un ordenador también puedes hacer clic derecho. Elige Guardar en Pruebas.",
     "I left your ticket under the blue mug": "Te dejé la entrada debajo de la taza azul",
     "Practice item saved": "Mensaje de práctica guardado",
     "Practice message": "Mensaje de práctica",
@@ -1128,7 +1128,10 @@
     "Bora’s Snack Bar": "Cafetería de Bora",
     "[Audio message]": "[Mensaje de voz]",
     "[Attachment]": "[Archivo adjunto]",
-    "[Photo]": "[Foto]"
+    "[Photo]": "[Foto]",
+    "Admin office": "Administración",
+    "verified": "verificados",
+    "Last loaded": "Última actualización"
   },
   "fr": {
     "Unverified Information": "Informations non vérifiées",
@@ -1558,6 +1561,8 @@
     "Outgoing call": "Appel sortant",
     "This note is locked.": "Cette note est verrouillée.",
     "Recovered devices": "Appareils récupérés",
-    "[Photo]": "[Photo]"
+    "[Photo]": "[Photo]",
+    "Admin office": "Bureau administratif",
+    "Last loaded": "Dernier chargement"
   }
 }
