@@ -39,6 +39,12 @@ for(const lang of ['en','fr','es']){
     variants.get(source).add(expected);
   }
   for(const [source,choices] of variants)if(choices.size>1)assert.equal(N.catalog.dictionary(lang)[source],undefined,source);
+  // Identical English reaction, two deliberately distinct conversational tones.
+  const dry=N.catalog.locate('convs/c_yoongi/msgs/@y_sep3/x');
+  const group=N.catalog.locate('convs/c_center/msgs/@n34/x');
+  assert.equal(N.field(dry.row,dry.field),lang==='fr'?'mdr':lang==='es'?'jaja':'lol');
+  assert.equal(N.field(group.row,group.field),lang==='fr'?'mdrrr':lang==='es'?'jajaja':'lol');
+  if(lang!=='en')assert.equal(N.catalog.dictionary(lang).lol,undefined);
   const album=N.catalog.locate('photos/p_mg_score/albums/0');
   assert.equal(N.field(album.row,album.field),lang==='fr'?'Récents':lang==='es'?'Recientes':'Recents');
   assert.equal(N.field(N.M,'caseNo'),lang==='fr'?'AFFAIRE 2026-HS-0211':lang==='es'?'CASO 2026-HS-0211':'CASE 2026-HS-0211');
