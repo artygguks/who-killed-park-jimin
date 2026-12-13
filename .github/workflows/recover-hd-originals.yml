@@ -12,13 +12,13 @@ jobs:
       - name: Fetch and verify previously credited photographic originals
         run: |
           command -v ffmpeg >/dev/null || (sudo apt-get update && sudo apt-get install -y ffmpeg)
-          python3 scripts/recover-hd-originals.py
+          python3 scripts/recover-hd-originals-batch2.py
       - name: Build and verify the Reader and private Writer
         run: bash scripts/check.sh
       - name: Save only the verified assets and updated references on this branch
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -- content/*.json media/roll-hd-*.webp docs/canon/HD-ORIGINALS-BATCH1.json
-          git commit -m "Restore verified high-resolution photographic originals"
+          git add -- content/*.json media/roll-hd-*.webp docs/canon/HD-ORIGINALS-BATCH2.json
+          git commit -m "Restore second batch of verified high-resolution photographic originals"
           git push origin HEAD:refs/heads/chatgpt/hd-originals-batch1
