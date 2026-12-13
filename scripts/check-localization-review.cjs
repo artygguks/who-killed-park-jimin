@@ -12,6 +12,14 @@ const files = fs.readdirSync(path.join(root,dir)).filter(p=>/^conversations-.*\.
 const expected = new Map(), reviewed = new Set(), errors = [], collisions = [], overrides = [];
 const decisions=read('localization/french-review.json'),resolved=new Set(),corrections=[];
 const dictionaries = {fr:new Map(),es:new Map()};
+// Explicitly reviewed differences for identical English text. The keyed runtime
+// must preserve both values; test/trilingual.js verifies per-record lookup and
+// that ambiguous English strings never enter the fallback dictionary.
+const contextual = [
+  {lang:'fr',source:'lol',first:'c_yoongi/y_sep3',firstText:'mdr',second:'c_center/n34',secondText:'mdrrr'},
+  {lang:'es',source:'lol',first:'c_yoongi/y_sep3',firstText:'jaja',second:'c_center/n34',secondText:'jajaja'}
+];
+const acceptedCollisions=[];
 for(const [cid,c] of Object.entries(convs)) for(const m of c.msgs||[]) {
   if(typeof m.x==='string' && m.x.trim()) expected.set(cid+'/'+m.id,m.x);
 }
@@ -24,7 +32,11 @@ for(const f of files) for(const [cid,rows] of Object.entries(read(dir+'/'+f))) {
     for(const lang of ['fr','es']) {
       if(typeof r[lang]!=='string'||!r[lang].trim()) {errors.push('Missing '+lang+': '+key);continue;}
       const old=dictionaries[lang].get(r.source);
-      if(old && old.text!==r[lang]) collisions.push({lang,first:old.key,second:key});
+      if(old && old.text!==r[lang]) {
+        const collision={lang,first:old.key,second:key};
+        const approved=contextual.some(c=>c.lang===lang&&c.source===r.source&&c.first===old.key&&c.second===key&&c.firstText===old.text&&c.secondText===r[lang]);
+        (approved?acceptedCollisions:collisions).push(collision);
+      }
       else dictionaries[lang].set(r.source,{key,text:r[lang]});
     }
     if(Object.hasOwn(meta.frenchEdits||{},r.source) && meta.frenchEdits[r.source]!==r.fr){
@@ -42,7 +54,7 @@ for(const f of files) for(const [cid,rows] of Object.entries(read(dir+'/'+f))) {
 }
 const missing=[...expected.keys()].filter(k=>!reviewed.has(k));
 console.log(JSON.stringify({totalTextMessages:expected.size,reviewedMessages:expected.size-missing.length,
-  missingMessages:missing.length,reviewFiles:files.length,sourceKeyCollisions:collisions,
+  missingMessages:missing.length,reviewFiles:files.length,sourceKeyCollisions:collisions, acceptedContextualCollisions:acceptedCollisions,
   reviewedOverrides:resolved.size,corrections,
   retiredDecisions:Object.keys(decisions).filter(k=>!resolved.has(k)),
   existingFrenchOverridesRequiringReview:overrides,errors},null,2));
