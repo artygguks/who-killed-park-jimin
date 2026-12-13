@@ -54,6 +54,18 @@ for(const lang of ['en','fr','es']){
   const rules=N.field(story.reddit.main,'rules');
   assert.ok(Array.isArray(rules)&&rules.length===3&&rules.every(s=>s.trim()));
   if(lang==='fr')assert.deepEqual([...rules],story.reddit.main.fr.rules);
+  // Accessibility text for text-only fictional graphics must match the text actually drawn.
+  const normalizeCard=s=>s.replace(/\s+/g,' ').trim();
+  const graphicIds=['p6_u1','p6_u2','p6_u3','p6_u4','p6_u5','p6_u6','p6_u7','p6_u8',
+    'p_unfiltered_extra_1','p_unfiltered_extra_2','p_unfiltered_extra_3','p_unfiltered_extra_4',
+    'p_unfiltered_extra_5','p_unfiltered_extra_6','p6_cl1','p6_cl2','p6_lb1'];
+  if(lang==='es'||lang==='fr'){
+    for(const id of graphicIds){
+      const graphic=N.catalog.locate('photos/'+id+'/gen/text');
+      const alt=N.catalog.locate('photos/'+id+'/alt');
+      assert.equal(normalizeCard(N.field(alt.row,alt.field)),normalizeCard(N.field(graphic.row,graphic.field)),lang+' '+id);
+    }
+  }
   if(lang==='es'){
     for(const [source,target] of Object.entries(ui.es)){
       assert.ok(source.trim()&&target.trim());
