@@ -126,7 +126,11 @@
   "dl_leads": {
     "order": 1,
     "thread": "namjoon",
-    "req": "ask_leads",
+    "req": [
+      "ask_leads",
+      "!req:r_photo",
+      "!req:r_yoongi"
+    ],
     "head": "Choose what he says",
     "opts": [
       {
