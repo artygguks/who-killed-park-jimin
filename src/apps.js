@@ -77,10 +77,12 @@
   function timedPages(line,end) {
     return window.NSCaptions.schedule(line.s,end,spokenLine(line.x));
   }
-  function savedPlaybackRate() {
+  P.playbackRates = Object.freeze([1,.85,.75,1.25,1.5,1.75,2]);
+  P.savedPlaybackRate = function() {
     var rate=Number(NS.S.settings.playbackRate);
-    return [1,.85,.75].includes(rate)?rate:1;
-  }
+    return P.playbackRates.includes(rate)?rate:1;
+  };
+  function savedPlaybackRate() { return P.savedPlaybackRate(); }
   function applyPlaybackRate(media,rate) {
     media.defaultPlaybackRate=rate;
     media.playbackRate=rate;
@@ -105,8 +107,8 @@
       '<button data-a="pFwd" aria-label="'+esc(NS.tr('Forward 15 seconds'))+'">'+NS.ic.fwd15+'</button></div>'+
       '<label class="memo-speed">'+esc(NS.tr('Playback speed'))+
       '<select aria-label="'+esc(NS.tr('Playback speed'))+'">'+
-      [1,.85,.75].map(rate=>'<option value="'+rate+'"'+(savedPlaybackRate()===rate?' selected':'')+'>'+
-        (NS.language()==='en'?rate:String(rate).replace('.',','))+'×</option>').join('')+'</select></label>'+
+      P.playbackRates.map(rate=>'<option value="'+rate+'"'+(savedPlaybackRate()===rate?' selected':'')+'>'+
+        (NS.language()==='en'?(rate===1.5?'1.50':String(rate)):(rate===1.5?'1,50':String(rate).replace('.',',')))+'×</option>').join('')+'</select></label>'+
       '<button class="memo-unmute" data-a="pUnmute" hidden>'+esc(NS.tr('Turn sound on'))+'</button>'+
       '<div class="memo-status" role="status"></div><div class="memo-recovery" hidden>'+
       (url?'<a href="'+esc(url)+'" target="_blank" rel="noopener">'+esc(NS.tr('Open the audio file'))+'</a>':'')+'</div>'+

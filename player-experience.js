@@ -28,7 +28,7 @@
     const pages=lines.map((l,i)=>window.NSCaptions.schedule(l.s,lines[i+1]?.s??duration,spoken(l)));
     const who=root.querySelector(".who"),sub=root.querySelector(".sx"),tx=root.querySelectorAll(".tx [data-i]");
     let lastCue=-2,lastPage=-2;
-    const rate=()=>[1,.85,.75].includes(Number(NS.S.settings.playbackRate))?Number(NS.S.settings.playbackRate):1;
+    const rate=()=>P.savedPlaybackRate();
     root._pos=0;root._duration=()=>duration;
     // Keep the decorative waveform even when the case file has no recorded waveform.
     if(!(a.waveform||[]).length)bars.forEach((b,i)=>b.style.height=(12+((i*37+i*i*11)%72))+"%");
