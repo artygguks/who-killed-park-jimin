@@ -56,6 +56,7 @@ for(const lang of ['en','fr','es']){
     assert.equal(N.tr('View all 12 comments'),'Ver los 12 comentarios');
     assert.equal(N.tr('Search saved evidence'),'Buscar pruebas guardadas');
     assert.equal(N.tr('Settings'),'Ajustes');
+    assert.equal(N.tr('People appear here as the case brings them in. You can also flag anyone with +.'),'Las personas irán apareciendo aquí a medida que avances. También puedes añadirlas con el botón +.');
     assert.equal(N.canonicalQuery(' ¿CÁMARAS de seguridad? '),'CCTV');
     assert.equal(N.canonicalQuery('BÉCAS…'),'scholarship');
   }
