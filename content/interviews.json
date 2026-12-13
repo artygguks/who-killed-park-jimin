@@ -857,7 +857,11 @@
       },
       {
         "id": "lx_counsel",
-        "req": "req:r_jae_night",
+        "req": [
+          "req:r_jae_night",
+          "view:lx_d_doors",
+          "view:lx_d_ahn"
+        ],
         "sources": [
           [
             "docs:lx_d_doors"
