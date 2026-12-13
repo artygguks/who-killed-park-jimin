@@ -740,8 +740,8 @@
     ],
     "id": "a_int_kang",
     "req": [
-      "req:r_last",
-      "in:sehyun"
+      "req:r_last|heard:a_int_kang",
+      "in:sehyun|heard:a_int_kang"
     ]
   },
   "a_int_tae": {
@@ -826,11 +826,11 @@
     ],
     "id": "a_int_tae",
     "req": [
-      "req:r_last",
-      "lead_photo_reported",
-      "lead_yoongi_reported",
-      "req:r_photo",
-      "secondary_recordings_open"
+      "req:r_last|heard:a_int_tae",
+      "lead_photo_reported|heard:a_int_tae",
+      "lead_yoongi_reported|heard:a_int_tae",
+      "req:r_photo|heard:a_int_tae",
+      "secondary_recordings_open|heard:a_int_tae"
     ]
   },
   "a_int_jk": {
@@ -1222,10 +1222,10 @@
     ],
     "id": "a_int_hoseok",
     "req": [
-      "req:r_last",
-      "lead_photo_reported",
-      "lead_yoongi_reported",
-      "secondary_recordings_open"
+      "req:r_last|heard:a_int_hoseok",
+      "lead_photo_reported|heard:a_int_hoseok",
+      "lead_yoongi_reported|heard:a_int_hoseok",
+      "secondary_recordings_open|heard:a_int_hoseok"
     ]
   },
   "a_sj_vm_s": {
@@ -2194,9 +2194,9 @@
     "place": "Hanseong · Conference room 2F",
     "dur": 114,
     "req": [
-      "req:r_last",
-      "phase:2",
-      "lead_photo_open"
+      "req:r_last|heard:a_int_jaehyun",
+      "phase:2|heard:a_int_jaehyun",
+      "lead_photo_open|heard:a_int_jaehyun"
     ],
     "lines": [
       {
@@ -2296,9 +2296,9 @@
     "place": "Hanseong · Conference room 2F",
     "dur": 123,
     "req": [
-      "req:r_last",
-      "phase:6",
-      "req:r_social"
+      "req:r_last|heard:a_int_mingyu",
+      "phase:6|heard:a_int_mingyu",
+      "req:r_social|heard:a_int_mingyu"
     ],
     "lines": [
       {
