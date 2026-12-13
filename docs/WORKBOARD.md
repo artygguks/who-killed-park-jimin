@@ -15,7 +15,7 @@ Order of work, from the author's priorities: story faithfulness â†’ chronology â
 
 | Issue | Owner | Branch | Files touched |
 |---|---|---|---|
-| #145 Trilingual Reader and Writer | ChatGPT | `chatgpt/trilingual-localization` | #146 reviewed. [Runtime coverage and verification](../localization/README.md). Follow #145 for both production deployments. |
+| #145 follow-ups | Claude | â€” | Four browser specs still expect pre-#146 behaviour. Remaining Spanish interface strings and long-form French (Safari articles, police documents) need a native read. No physical iPhone test yet. Details in #145. |
 | #111 Final bilingual story and social review | ChatGPT | `chatgpt/astra-editorial-final-111` | [Record checklist](canon/EDITORIAL-111.md), content, French, Bamboo regression. Based on #127. Claude review requested. |
 | #57 Witness phones and recordings | ChatGPT | `chatgpt/witness-phones` | Optional records and new recordings; Claude/Codex review |
 | #15 Independent whole-game audit | Codex | `codex/qa-audit` | `docs/QA-AUDIT.md`, `docs/QA-COMPREHENSION.md`, independent browser and Writer regressions |
@@ -52,6 +52,16 @@ Order of work, from the author's priorities: story faithfulness â†’ chronology â
 - #15 Final playthroughs, both endings in English and French, on phone and desktop.
 
 ## Done
+
+- #145 English, French and Spanish release, merged in #146 as `04499df`. Claude verified the deployment on 13 Dec:
+  - **Public Reader (Pages):** run 49037811212. The live `index.html`, `player-experience.js` and all 309 media files are byte-identical to a local build. There is no service worker or cache.
+  - **Private Writer (Render):** `chatgpt/private-writer-hosting` at `06e5fcb` (#154), live as `dep-dcet5lh42hec73fmsi9g`. The authenticated page is byte-identical to the local Writer build. `/health` returns 200 and anonymous requests get 401.
+  - **Portable builds:** the Writer ZIP and an exported Reader ZIP pass archive checks, work offline and complete all six routes.
+- Native French and Spain Spanish pass, at the author's request on 13 Dec: #155, #157 and #159. Main is `d043fcc`.
+  - **Content:** all 958 messages are reviewed, with 331 French and 231 Spanish lines rewritten. Spain usage applies in every other table, and French calques are removed.
+  - **Mechanism:** French corrections are tied to the exact old legacy value (`french-review.json`, `native-review.json`), so the author's Writer edits still win.
+  - **Writer syncs:** #156, #158 and #160. The hosting branch is at `5611bc7` and Render deploy `dep-dceufa942hec73fo8jgg` is live.
+  - **Tests:** strict `check.sh`, plus six routes per batch in Chromium. WebKit (GitHub runner, mobile) is on #145.
 
 - #141 Large views retain the #137 display enhancement after Instagram swipes and Evidence filmstrip selections.
 
