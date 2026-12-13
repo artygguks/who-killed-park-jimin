@@ -80,7 +80,7 @@
   },
   "e_nj_file": {
     "order": 5,
-    "when": "phase:5",
+    "when": "file2025_requested|phase:5",
     "do": [
       {
         "d": 16,
@@ -89,7 +89,8 @@
       {
         "d": 1,
         "msg": "namjoon",
-        "x": "I've pulled the 2025 file. Check your inbox."
+        "x": "I've pulled the 2025 file. Check your inbox.",
+        "phase": 5
       },
       {
         "d": 3,
