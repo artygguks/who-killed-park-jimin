@@ -247,9 +247,9 @@
         },
         "es": {
           "status": "REWRITE",
-          "reason": "Contextual spoken register, formal address, clue precision or natural phrasing.",
+          "reason": "Retain the source's ambiguous location rather than specifying a bedroom.",
           "existing": "Con Jimin, en su casa. Vimos una película. Comimos pizza. Me fui a las doce.",
-          "proposed": "En el cuarto de Jimin. Vimos una peli. Pizza. Me fui a las doce."
+          "proposed": "En casa de Jimin. Vimos una peli. Pizza. Me fui a las doce."
         }
       }
     },
