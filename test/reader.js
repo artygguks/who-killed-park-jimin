@@ -50,6 +50,26 @@ assert.ok(Object.values(story.convs).some(c=>c.app==='chirp' && c.devices.includ
 const IG=Object.values(story.posts).filter(p=>p.by==='pf_jimin' && !p.archived && !p.story).sort((a,b)=>b.t.localeCompare(a.t));
 assert.deepEqual([IG[0].id,IG[0].t],['po_j_lib','2026-02-10T20:58']);
 assert.ok(IG.filter(p=>p.t.startsWith('2026')).length>=4);
+
+// Historical timestamps must stay anchored to the record, even when the social
+// feed itself is cached at a moment before the phone was seized.
+const lastPost=story.posts.po_j_lib, jiminPhone=story.devices.jimin;
+assert.equal(jiminPhone.socialNow,'2026-02-10T21:06');
+assert.equal(NS.archivedDevice('jimin'),true);
+assert.equal(NS.archivedDevice('sehyun'),true);
+assert.equal(NS.archivedDevice('seokjin_work'),false);
+for (const lang of ['en','fr']) {
+  NS.setLanguage(lang);
+  const date = NS.archiveDate(lastPost.t,false);
+  assert.match(date,/2026/);
+  assert.equal(NS.rel(lastPost.t,jiminPhone.socialNow,'jimin'),date);
+  assert.equal(NS.rel(lastPost.t,'2026-09-14T22:00','jimin'),date);
+  assert.ok(NS.chatStamp(lastPost.t,jiminPhone.socialNow,'jimin').includes(NS.archiveDate(lastPost.t,true)));
+  assert.match(NS.archiveDate('2025-02-15T22:40',true),/2025/);
+}
+NS.setLanguage('en');
+assert.equal(NS.rel('2026-02-11T13:00','2026-02-11T14:14','seokjin_work'),'1:00 PM');
+
 for (const p of Object.values(story.posts)) {
   assert.equal(story.profiles[p.by].app,p.app,p.id);
   for(const c of p.cmts||[])assert.equal(story.profiles[c.by].app,p.app,p.id+' reply');

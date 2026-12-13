@@ -102,8 +102,18 @@ NS.dayDiff = function (a, b) {
 NS.longDate = function (t) { var d = NS.pd(t); if (!d) return ''; return DAYS[d.getUTCDay()] + ', ' + MONTHS[d.getUTCMonth()] + ' ' + d.getUTCDate(); };
 NS.fullDate = function (t) { var d = NS.pd(t); if (!d) return ''; return MONTHS[d.getUTCMonth()] + ' ' + d.getUTCDate() + ', ' + d.getUTCFullYear(); };
 NS.shortDate = function (t) { var d = NS.pd(t); if (!d) return ''; return (d.getUTCMonth() + 1) + '/' + d.getUTCDate() + '/' + String(d.getUTCFullYear()).slice(2); };
+/* Recovered phone data uses its original KST wall-clock date, not the cached
+   app clock or the reader's real time. Keep the compact relative UI on live phones. */
+NS.archivedDevice = function (id) { var d = NS.dev(id); return !!(d.now && !d.live); };
+NS.archiveDate = function (t, withTime) {
+  var d = NS.pd(t); if (!d) return '';
+  var lang = NS.language ? NS.language() : 'en';
+  var date = new Intl.DateTimeFormat(lang, {timeZone:'UTC', year:'numeric', month:'short', day:'numeric'}).format(d);
+  return withTime ? date + ' · ' + new Intl.DateTimeFormat(lang, {timeZone:'UTC', hour:'numeric', minute:'2-digit'}).format(d) : date;
+};
 /* iOS-style relative label used in lists: time today, Yesterday, weekday this week, else date */
-NS.rel = function (t, now) {
+NS.rel = function (t, now, devId) {
+  if (devId && NS.archivedDevice(devId)) return NS.archiveDate(t, false);
   var dd = NS.dayDiff(t, now);
   if (dd <= 0) return NS.hm(t);
   if (dd === 1) return 'Yesterday';
@@ -112,7 +122,8 @@ NS.rel = function (t, now) {
   return NS.shortDate(t);
 };
 /* Separator label inside chats: "Today 9:41 PM", "Yesterday 9:41 PM", "Tue, Feb 10 at 9:41 PM" */
-NS.chatStamp = function (t, now) {
+NS.chatStamp = function (t, now, devId) {
+  if (devId && NS.archivedDevice(devId)) return '<span data-verbatim>' + NS.archiveDate(t, true) + '</span>';
   var dd = NS.dayDiff(t, now), d = NS.pd(t);
   if (dd <= 0) return '<b>Today</b> ' + NS.hm(t);
   if (dd === 1) return '<b>Yesterday</b> ' + NS.hm(t);

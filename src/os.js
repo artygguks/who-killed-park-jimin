@@ -216,7 +216,7 @@
   function ntHtml(n, extra) {
     var app = n.app || 'messages';
     var icon = app === 'evidence' || app === 'news' ? (app === 'news' ? '<svg viewBox="0 0 60 60" class="ai-svg"><rect width="60" height="60" fill="#e8343a"/><text x="30" y="40" text-anchor="middle" font-size="28" font-weight="800" fill="#fff" font-family="Georgia">C</text></svg>' : NS.appIconSvg('evidence')) : NS.appIconSvg(app);
-    var when = n.live ? 'now' : NS.rel(n.t, NS.devNow());
+    var when = n.live ? 'now' : NS.rel(n.t, NS.devNow(), NS.S.active);
     if (n.live && n.at) { var mins = Math.floor((Date.now() - n.at) / 60000); when = mins < 1 ? 'now' : mins < 60 ? mins + 'm ago' : Math.floor(mins / 60) + 'h ago'; }
     var avatar = n.from ? '<span style="position:absolute;right:-3px;bottom:-3px">' + '</span>' : '';
     return '<button class="nt ' + (extra || '') + (n.count > 1 ? ' stack' : '') + '" data-a="notifGo" data-n="' + esc(n.id || '') + '">' +

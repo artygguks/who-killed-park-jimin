@@ -413,7 +413,7 @@
         var m = lastMsg(x, devId), un = isUnread(x, devId), title2 = NS.convTitle(x, devId);
         var other = (x.members || []).filter(function (m2) { return m2 !== c.dev.owner; });
         return '<button class="row" data-a="conv" data-id="' + esc(x.id) + '" data-q="' + esc(NS.norm(title2 + ' ' + NS.tr(title2) + ' ' + msgsFor(x, devId).map(function(y){return (y.x || '')+' '+NS.field(y,'x');}).join(' '))) + '">' + (un ? '<span class="udot"></span>' : '<span style="width:6px"></span>') + (x.group ? h.avGroup(other, 52, x) : h.av(other[0], 52)) +
-          '<span class="rb"><span class="rh"><span class="rt">' + esc(title2) + '</span><span>' + esc(m ? NS.rel(m.t, c.now) : '') + NS.ic.chev + '</span></span><span class="rs">' + esc(m && m.f === c.dev.owner ? (x.group ? NS.tr('You') + ': ' : '') : (x.group && m ? NS.contactName(devId, m.f).split(' ')[0] + ': ' : '')) + esc(msgPreview(m)) + '</span></span></button>';
+          '<span class="rb"><span class="rh"><span class="rt">' + esc(title2) + '</span><span>' + esc(m ? NS.rel(m.t, c.now, devId) : '') + NS.ic.chev + '</span></span><span class="rs">' + esc(m && m.f === c.dev.owner ? (x.group ? NS.tr('You') + ': ' : '') : (x.group && m ? NS.contactName(devId, m.f).split(' ')[0] + ': ' : '')) + esc(msgPreview(m)) + '</span></span></button>';
       }).join('') : h.empty(folder ? 'Nothing here' : 'No Messages')) + (!folder ? withheldFor(devId).map(function (x) { return '<button class="row" data-a="withheld"><span style="width:6px"></span><span class="av" style="width:52px;height:52px;background:var(--fill)">' + NS.ic.lock + '</span><span class="rb"><span class="rh"><span class="rt" style="color:var(--label2)">Restricted contact</span><span>' + NS.ic.lock + '</span></span><span class="rs">Encrypted conversation · waiting for lab release.</span></span></button>'; }).join('') : '') + '</div>' +
       (!folder && (arch || del) ? '<div class="grp" style="margin-top:12px">' + (arch ? rowBtn({ a: 'folder', data: ' data-id="archived"', lead: iconSq(NS.ic.inbox, '#8e8e93'), title: 'Archived', val: String(arch) }) : '') + (del ? rowBtn({ a: 'folder', data: ' data-id="deleted"', lead: iconSq(NS.ic.trash, '#ff9500'), title: 'Recently Deleted', val: String(del) }) : '') + '</div>' : '') +
       '</div>';
@@ -453,8 +453,8 @@
     var out = [], prevT = null, prevF = null;
     ms.forEach(function (m, i) {
       if (m.f === 'sys') { out.push('<div class="sys">' + esc(m.x) + '</div>'); prevF = null; return; }
-      var gap = !prevT || (NS.pd(m.t) - NS.pd(prevT)) > 3600e3;
-      if (gap) out.push('<div class="stamp">' + NS.chatStamp(m.t, c.now) + '</div>');
+      var gap = !prevT || m.t.slice(0, 10) !== prevT.slice(0, 10) || (NS.pd(m.t) - NS.pd(prevT)) > 3600e3;
+      if (gap) out.push('<div class="stamp">' + NS.chatStamp(m.t, c.now, devId) + '</div>');
       var next = ms[i + 1];
       var last = !next || next.f !== m.f || next.f === 'sys' || (NS.pd(next.t) - NS.pd(m.t)) > 3600e3;
       var me = m.f === owner;
@@ -467,7 +467,7 @@
       var tb = m.tb && m.tb.length ? '<span class="tapback">' + m.tb.map(function (t) { return esc(t[1]); }).join('') + '</span>' : '';
       out.push('<div class="mrow' + (me ? ' me' : '') + (sms ? ' sms' : '') + (last ? ' last' : '') + (prevF !== m.f && !gap ? ' gap' : '') + (tb ? ' hastb' : '') + '" id="m_' + esc(m.id) + '">' + (me ? '' : h.av(m.f, 30)) +
         '<div class="bub ' + bi.cls + (recovered ? ' deleted' : '') + h.savedMark(key) + '"' + h.lp(key) + '>' + rq + bi.html + tb + '</div></div>');
-      if (recovered) out.push('<div class="recovered-tag">Recovered · deleted on this device' + (m.delAt ? ' ' + esc(NS.rel(m.delAt, c.now)) : '') + '</div>');
+      if (recovered) out.push('<div class="recovered-tag">Recovered · deleted on this device' + (m.delAt ? ' ' + esc(NS.rel(m.delAt, c.now, devId)) : '') + '</div>');
       if (me && !next && !conv.group) { var rc = conv.receipt && (NS.catalog?NS.field(conv.receipt,devId):conv.receipt[devId]); out.push('<div class="receipt">' + (rc ? '<b>' + esc(rc.split(' ')[0]) + '</b> ' + esc(rc.split(' ').slice(1).join(' ')) : '<b>Delivered</b>') + '</div>'); }
       prevT = m.t; prevF = m.f;
     });
@@ -522,14 +522,14 @@
         var calls = items('calls', devId).sort(byTd);
         body = big('Recents') + '<div class="grp">' + (calls.length ? calls.map(function (k) {
           var nm = NS.tr(NS.contactName(devId, k.who));
-          return '<button class="row" data-a="call" data-id="' + esc(k.id) + '"' + h.lp('calls:' + k.id) + '>' + h.av(k.who,38) + '<span class="rb"><span class="rt" style="' + (k.dir === 'missed' ? 'color:var(--red)' : '') + '">' + esc(nm) + (k.count > 1 ? ' (' + k.count + ')' : '') + '</span><span class="rs">' + (k.dir === 'out' ? '↗︎ ' : '') + esc(k.kind ? NS.field(k,'kind') : NS.tr(k.dir === 'missed' ? 'Missed' : 'mobile')) + '</span></span><span class="rv">' + esc(NS.rel(k.t, c.now)) + ' ' + NS.ic.info.replace('width="22"', 'width="20"').replace('height="22"', 'height="20"') + '</span></button>';
+          return '<button class="row" data-a="call" data-id="' + esc(k.id) + '"' + h.lp('calls:' + k.id) + '>' + h.av(k.who,38) + '<span class="rb"><span class="rt" style="' + (k.dir === 'missed' ? 'color:var(--red)' : '') + '">' + esc(nm) + (k.count > 1 ? ' (' + k.count + ')' : '') + '</span><span class="rs">' + (k.dir === 'out' ? '↗︎ ' : '') + esc(k.kind ? NS.field(k,'kind') : NS.tr(k.dir === 'missed' ? 'Missed' : 'mobile')) + '</span></span><span class="rv">' + esc(NS.rel(k.t, c.now, devId)) + ' ' + NS.ic.info.replace('width="22"', 'width="20"').replace('height="22"', 'height="20"') + '</span></button>';
         }).join('') : h.empty('No Recents')) + '</div>';
       } else if (tab === 'contacts') {
         var cs = items('contacts', devId).sort(function (a, b) { return (a.name || '').localeCompare(b.name || ''); });
         body = big('Contacts') + '<div class="searchf">' + NS.ic.search + '<input placeholder="Search" data-cfilter="1"></div><div class="grp">' + (cs.length ? cs.map(function (k) { return '<button class="row" data-a="contact" data-id="' + esc(k.id) + '" data-q="' + esc(searchIndex([k.name])) + '"' + h.lp('contacts:' + k.id) + '>' + h.av(k.char || k.name, 36, '', k) + '<span class="rb"><span class="rt">' + esc(k.name) + '</span></span></button>'; }).join('') : h.empty('No Contacts')) + '</div>';
       } else {
         var vms = items('audio', devId, function (a) { return a.kind === 'voicemail'; }).sort(byTd);
-        body = big('Voicemail') + '<div class="grp">' + (vms.length ? vms.map(function (a) { return '<button class="row" data-a="vm" data-id="' + esc(a.id) + '"' + h.lp('audio:' + a.id) + '>' + h.av(a.who,38) + '<span class="rb"><span class="rt">' + esc(NS.contactName(devId, a.who) || a.title) + '</span><span class="rs">' + esc((a.lines && a.lines[0] ? a.lines[0].x : '')) + '</span></span><span class="rv">' + esc(NS.rel(a.t, c.now)) + NS.ic.chev + '</span></button>'; }).join('') : h.empty('No Voicemail')) + '</div>';
+        body = big('Voicemail') + '<div class="grp">' + (vms.length ? vms.map(function (a) { return '<button class="row" data-a="vm" data-id="' + esc(a.id) + '"' + h.lp('audio:' + a.id) + '>' + h.av(a.who,38) + '<span class="rb"><span class="rt">' + esc(NS.contactName(devId, a.who) || a.title) + '</span><span class="rs">' + esc((a.lines && a.lines[0] ? a.lines[0].x : '')) + '</span></span><span class="rv">' + esc(NS.rel(a.t, c.now, devId)) + NS.ic.chev + '</span></button>'; }).join('') : h.empty('No Voicemail')) + '</div>';
       }
       var tb = '<div class="tabbar glass">' + [['recents', 'Recents', NS.ic.clock], ['contacts', 'Contacts', NS.ic.person], ['vm', 'Voicemail', NS.ic.wave]].map(function (t) { return '<button class="' + (tab === t[0] ? 'on' : '') + '" data-a="tab" data-t="' + t[0] + '">' + t[2] + t[1] + '</button>'; }).join('') + '</div>';
       return view(h.nav({ title: tab === 'recents' ? 'Recents' : tab === 'contacts' ? 'Contacts' : 'Voicemail' }) + '<div class="scroll">' + body + '</div>' + tb);
@@ -720,7 +720,7 @@
         var list = ns.filter(function (n) { return r.id === 'All' ? !n.deleted : r.id === 'Recently Deleted' ? n.deleted : (n.folder || 'Notes') === r.id && !n.deleted; });
         list.sort(function (a, b) { if (!!a.pinned !== !!b.pinned) return a.pinned ? -1 : 1; return (b.t || '') > (a.t || '') ? 1 : -1; });
         return view(h.nav({ back: 'Folders', title: r.id }) + '<div class="scroll">' + big(r.id) + '<div class="searchf">' + NS.ic.search + '<input placeholder="Search" data-nfilter="1"></div><div class="grp">' +
-          (list.length ? list.map(function (n) { return '<button class="row" data-a="note" data-id="' + esc(n.id) + '" data-q="' + esc(searchIndex([n.title, n.lock ? '' : n.body])) + '"' + (n.lock && !noteOpen(n) ? '' : h.lp('notes:' + n.id)) + '><span class="rb"><span class="rt" style="font-weight:600">' + (n.pinned ? '<span aria-hidden="true">📌</span> ' : '') + esc(NS.catalog?NS.field(n,'title'):n.title) + '</span><span class="rs"><span>' + esc(NS.rel(n.t, c.now)) + '</span>  <span>' + esc(n.lock ? 'Locked' : NS.tr(n.body || '').replace(/[#*\[\]=]/g, '').split('\n').filter(Boolean)[0] || 'No additional text') + '</span></span></span>' + (n.lock ? '<span class="rv">' + NS.ic.lock + '</span>' : '') + '</button>'; }).join('') : h.empty('No Notes')) + '</div></div>', { grouped: true });
+          (list.length ? list.map(function (n) { return '<button class="row" data-a="note" data-id="' + esc(n.id) + '" data-q="' + esc(searchIndex([n.title, n.lock ? '' : n.body])) + '"' + (n.lock && !noteOpen(n) ? '' : h.lp('notes:' + n.id)) + '><span class="rb"><span class="rt" style="font-weight:600">' + (n.pinned ? '<span aria-hidden="true">📌</span> ' : '') + esc(NS.catalog?NS.field(n,'title'):n.title) + '</span><span class="rs"><span>' + esc(NS.rel(n.t, c.now, devId)) + '</span>  <span>' + esc(n.lock ? 'Locked' : NS.tr(n.body || '').replace(/[#*\[\]=]/g, '').split('\n').filter(Boolean)[0] || 'No additional text') + '</span></span></span>' + (n.lock ? '<span class="rv">' + NS.ic.lock + '</span>' : '') + '</button>'; }).join('') : h.empty('No Notes')) + '</div></div>', { grouped: true });
       }
       var folders = {}; ns.forEach(function (n) { if (!n.deleted) folders[n.folder || 'Notes'] = (folders[n.folder || 'Notes'] || 0) + 1; });
       var del = ns.filter(function (n) { return n.deleted; }).length;
@@ -782,7 +782,7 @@
         var nm = (BOXES.filter(function (b) { return b[0] === r.id; })[0] || [0, r.id])[1];
         return view(h.nav({ back: 'Mailboxes', title: nm }) + '<div class="scroll">' + big(nm) + '<div class="searchf">' + NS.ic.search + '<input placeholder="Search" data-mfilter="1"></div><div class="grp clist">' + (list.length ? list.map(function (m) {
           var un = m.unread && !c.D.seen['mail:' + m.id];
-          return '<button class="row" data-a="mail" data-id="' + esc(m.id) + '" data-q="' + esc(searchIndex([m.fromName, m.from, m.subj, m.body], 3000)) + '"' + h.lp('mails:' + m.id) + ' style="--sepx:28px">' + (un ? '<span class="udot"></span>' : '<span style="width:6px"></span>') + '<span class="rb"><span class="rh"><span class="rt">' + esc(r.id === 'sent' ? NS.tr('To:') + ' ' + NS.tr(m.toName || m.to) : (m.fromName || m.from)) + '</span><span>' + esc(NS.rel(m.t, c.now)) + NS.ic.chev + '</span></span><span class="rt" style="font-size:15px;font-weight:400">' + esc(m.subj) + '</span><span class="rs">' + esc(NS.excerpt(m.body,140)) + '</span></span></button>';
+          return '<button class="row" data-a="mail" data-id="' + esc(m.id) + '" data-q="' + esc(searchIndex([m.fromName, m.from, m.subj, m.body], 3000)) + '"' + h.lp('mails:' + m.id) + ' style="--sepx:28px">' + (un ? '<span class="udot"></span>' : '<span style="width:6px"></span>') + '<span class="rb"><span class="rh"><span class="rt">' + esc(r.id === 'sent' ? NS.tr('To:') + ' ' + NS.tr(m.toName || m.to) : (m.fromName || m.from)) + '</span><span>' + esc(NS.rel(m.t, c.now, devId)) + NS.ic.chev + '</span></span><span class="rt" style="font-size:15px;font-weight:400">' + esc(m.subj) + '</span><span class="rs">' + esc(NS.excerpt(m.body,140)) + '</span></span></button>';
         }).join('') : h.empty('No Mail')) + '</div></div>');
       }
       return view(h.nav({ title: 'Mailboxes' }) + '<div class="scroll">' + big('Mailboxes') + '<div class="grp">' + BOXES.filter(function (b) { return b[0] === 'inbox' || ms.some(function (m) { return (m.box || 'inbox') === b[0]; }); }).map(function (b) {
@@ -1008,8 +1008,8 @@
   }
 
   /* ======================== Social: Instagram (glimpse) & X (chirp) ======================== */
-  /* A phone only knows what its apps had loaded the last time someone opened them.
-     socialNow is that moment for each extraction; Messages keeps its own clock. */
+  /* socialNow is a visibility cutoff for cached content, not the display clock.
+     Recovered posts, comments and messages display original calendar dates. */
   NS.socialNow = function (devId) { var d = NS.dev(devId); return (d && d.socialNow) || NS.devNow(devId); };
   function sNow(devId) { return NS.socialNow(devId); }
   function myProfile(app, devId) { var ow = NS.dev(devId).owner; return NS.list('profiles', function (p) { return p.app === app && p.char === ow; })[0]; }
@@ -1138,7 +1138,8 @@
   function fmtD(t, o) { var d = NS.pd(t); return d ? new Intl.DateTimeFormat(lang2(), Object.assign({ timeZone: 'UTC' }, o)).format(d) : ''; }
   function secsBetween(t, now) { var a = NS.pd(t), b = NS.pd(now); return a && b ? (b - a) / 1000 : 0; }
   /* 5m · 3h · 2d · 1w, as in comment threads */
-  function agoShort(t, now) {
+  function agoShort(t, now, devId) {
+    if (devId && NS.archivedDevice(devId)) return NS.archiveDate(t, true);
     var s = Math.max(0, secsBetween(t, now));
     if (s < 60) return NS.copy('now','à l’instant','ahora');
     if (s < 3600) return Math.floor(s / 60) + (NS.copy('m',' min',' min'));
@@ -1148,13 +1149,15 @@
   }
   function sameYear(t, now) { var a = NS.pd(t), b = NS.pd(now); return a && b && a.getUTCFullYear() === b.getUTCFullYear(); }
   /* X rows: 3h, then "Feb 10", then "Feb 10, 2025" */
-  function xWhen(t, now) {
+  function xWhen(t, now, devId) {
+    if (devId && NS.archivedDevice(devId)) return NS.archiveDate(t, false);
     var s = secsBetween(t, now);
     if (s >= 0 && s < 86400) return agoShort(t, now);
     return fmtD(t, sameYear(t, now) ? { month: 'short', day: 'numeric' } : { month: 'short', day: 'numeric', year: 'numeric' });
   }
   /* Instagram posts: "2 days ago", then "February 10", then "February 10, 2025" */
-  function igWhen(t, now) {
+  function igWhen(t, now, devId) {
+    if (devId && NS.archivedDevice(devId)) return NS.archiveDate(t, false);
     var s = secsBetween(t, now);
     if (s >= 0 && s < 604800) {
       var rtf = new Intl.RelativeTimeFormat(lang2(), { numeric: 'always' });
@@ -1215,10 +1218,10 @@
       '<div class="pact"><span class="ia">' + SI.heart + cnt(p.likes) + '</span><button class="ia" data-a="glOpen" data-id="' + esc(p.id) + '" aria-label="Comments">' + SI.comment + cnt(cmts.length) + '</button><span class="ia">' + SI.repost + '</span><span class="ia">' + SI.send + '</span><span class="sp"></span><span class="ia' + (saved ? ' saved' : '') + '">' + (saved ? SI.bookmarkOn : SI.bookmark) + '</span></div>' +
       (p.x ? '<div class="cap"><button class="cap-name" data-a="prof" data-id="' + by + '">' + esc(profName(p.by)) + '</button> ' + richText(NS.catalog?NS.field(p,'x'):p.x, 'glimpse') + '</div>' : '') +
       (cmts.length && !full ? '<button class="when" data-a="glOpen" data-id="' + esc(p.id) + '">' + (cmts.length === 1 ? 'View 1 comment' : 'View all ' + cmts.length + ' comments') + '</button>' : '') +
-      '<div class="ptime"><time datetime="' + esc(p.t) + '">' + vb(igWhen(p.t, now) + (full ? ' · ' + clock(p.t) : '')) + '</time></div>' +
+      '<div class="ptime"><time datetime="' + esc(p.t) + '">' + vb(igWhen(p.t, now, devId) + (full ? ' · ' + clock(p.t) : '')) + '</time></div>' +
       (p.deleted ? '<div class="rec">RECOVERED · DELETED BY ACCOUNT</div>' : p.archived ? '<div class="rec" style="color:var(--label2)">ARCHIVED · ONLY VISIBLE TO OWNER</div>' : '') +
       (full ? '<section class="igc"><div class="igc-grab"></div><h3>Comments</h3>' + (cmts.length ? cmts.map(function (cm) {
-        return '<div class="igcm"><button aria-label="' + esc(profName(cm.by)) + '" data-a="prof" data-id="' + esc(cm.by) + '">' + profAv(cm.by, 32) + '</button><div class="cmt-b"><div class="cmt-h"><button class="cmt-name" data-a="prof" data-id="' + esc(cm.by) + '">' + esc(profName(cm.by)) + '</button><span class="cmt-t">' + (cm.t ? vb(agoShort(cm.t, now)) : '') + '</span></div><div class="cmt-x">' + richText(NS.catalog?NS.field(cm,'x'):cm.x, 'glimpse') + '</div><div class="cmt-f"><span>Reply</span>' + (cm.likes ? '<span>' + cm.likes + ' likes</span>' : '') + '</div></div><span class="cmt-l">' + sz(SI.heart, 14) + '</span></div>';
+        return '<div class="igcm"><button aria-label="' + esc(profName(cm.by)) + '" data-a="prof" data-id="' + esc(cm.by) + '">' + profAv(cm.by, 32) + '</button><div class="cmt-b"><div class="cmt-h"><button class="cmt-name" data-a="prof" data-id="' + esc(cm.by) + '">' + esc(profName(cm.by)) + '</button><span class="cmt-t">' + (cm.t ? vb(agoShort(cm.t, now, devId)) : '') + '</span></div><div class="cmt-x">' + richText(NS.catalog?NS.field(cm,'x'):cm.x, 'glimpse') + '</div><div class="cmt-f"><span>Reply</span>' + (cm.likes ? '<span>' + cm.likes + ' likes</span>' : '') + '</div></div><span class="cmt-l">' + sz(SI.heart, 14) + '</span></div>';
       }).join('') : '<div class="igc-none"><b>No comments yet</b><span>Start the conversation.</span></div>') + '</section>' : '') +
       '</article>';
   }
@@ -1239,7 +1242,7 @@
     var week = items.filter(function (x) { return secsBetween(x.t, now) < 604800; }), older = items.filter(function (x) { return secsBetween(x.t, now) >= 604800; });
     function row(x) {
       var img = (x.post.imgs || [])[0];
-      return '<button class="ig-act" data-a="glOpen" data-id="' + esc(x.post.id) + '">' + profAv(x.by, 44) + '<span class="ig-act-x"><b>' + esc(profName(x.by)) + '</b> ' + (x.kind === 'c' ? 'commented:' : 'mentioned you:') + ' <span data-verbatim>' + esc(NS.excerpt(NS.tr(x.x), 70)) + '</span> <small>' + vb(agoShort(x.t, now)) + '</small></span>' + (img ? '<span class="ig-act-img" style="background-image:url(\'' + h.photoUrl(img) + '\')"></span>' : '') + '</button>';
+      return '<button class="ig-act" data-a="glOpen" data-id="' + esc(x.post.id) + '">' + profAv(x.by, 44) + '<span class="ig-act-x"><b>' + esc(profName(x.by)) + '</b> ' + (x.kind === 'c' ? 'commented:' : 'mentioned you:') + ' <span data-verbatim>' + esc(NS.excerpt(NS.tr(x.x), 70)) + '</span> <small>' + vb(agoShort(x.t, now, devId)) + '</small></span>' + (img ? '<span class="ig-act-img" style="background-image:url(\'' + h.photoUrl(img) + '\')"></span>' : '') + '</button>';
     }
     return view(socNav({ back: true, title: 'Notifications' }) + '<div class="scroll ig">' + (week.length ? '<h4 class="ig-sec">This week</h4>' + week.map(row).join('') : '') + (older.length ? '<h4 class="ig-sec">Earlier</h4>' + older.map(row).join('') : '') + (items.length ? '' : h.empty('No activity yet', 'When people comment on or mention your posts, you’ll see it here.')) + '</div>' + igBar(curTab('glimpse'), devId), { cls: 'igv' });
   }
@@ -1350,9 +1353,9 @@
       var who = m && m.f === c.dev.owner ? 'You: ' : (x.group && m ? socialName(app, m.f).split(' ')[0] + ': ' : '');
       var av = x.group ? h.avGroup(other, ig ? 56 : 48, x) : (op ? profAv(op.id, ig ? 56 : 48) : h.av(other[0], ig ? 56 : 48));
       if (ig) return '<button class="row dmrow' + (unread ? ' unread' : '') + '" data-a="dm" data-id="' + esc(x.id) + '">' + av +
-        '<span class="rb"><span class="rh"><span class="rt">' + esc(title) + '</span></span><span class="rs"><span class="dm-prev">' + esc(who + msgPreview(m)) + '</span><span class="dm-t"> · ' + (m ? vb(agoShort(m.t, now)) : '') + '</span></span></span>' + (unread ? '<i class="dmdot"></i>' : '<span class="dm-cam">' + SI.camera + '</span>') + '</button>';
+        '<span class="rb"><span class="rh"><span class="rt">' + esc(title) + '</span></span><span class="rs"><span class="dm-prev">' + esc(who + msgPreview(m)) + '</span><span class="dm-t"> · ' + (m ? vb(agoShort(m.t, now, devId)) : '') + '</span></span></span>' + (unread ? '<i class="dmdot"></i>' : '<span class="dm-cam">' + SI.camera + '</span>') + '</button>';
       return '<button class="row dmrow' + (unread ? ' unread' : '') + '" data-a="dm" data-id="' + esc(x.id) + '">' + av +
-        '<span class="rb"><span class="rh"><span class="rt">' + esc(title) + (op ? ' <small>@' + esc(op.handle) + '</small>' : '') + '<small class="dm-d"> · ' + (m ? vb(xWhen(m.t, now)) : '') + '</small></span></span><span class="rs">' + esc(who + msgPreview(m)) + '</span></span>' + (unread ? '<i class="dmdot"></i>' : '') + '</button>';
+        '<span class="rb"><span class="rh"><span class="rt">' + esc(title) + (op ? ' <small>@' + esc(op.handle) + '</small>' : '') + '<small class="dm-d"> · ' + (m ? vb(xWhen(m.t, now, devId)) : '') + '</small></span></span><span class="rs">' + esc(who + msgPreview(m)) + '</span></span>' + (unread ? '<i class="dmdot"></i>' : '') + '</button>';
     }).join('');
     if (!ig) return view(socNav({ left: me ? '<span class="sn-lead"><button class="xn-me" data-a="chProf" data-id="' + esc(me.id) + '" aria-label="Profile">' + profAv(me.id, 32) + '</button></span>' : '<span></span>', titleHtml: '<b>Messages</b>', right: icb(SI.gear, 'ro', 'Settings', ' data-block="settings"') + icb(SI.compose, 'ro', 'New message', ' data-block="compose"') }) +
       '<div class="scroll chirp xdms"><div class="searchf x-pill">' + NS.ic.search + '<span>Search Direct Messages</span></div><div class="grp clist dmlist">' + (rows || h.empty('Welcome to your inbox!', 'Messages you send and receive on X will show up here.')) + '</div></div>' + chTabs('dms', devId), { cls: 'xv' });
@@ -1370,8 +1373,8 @@
     var out = [], prevT = null, prevF = null;
     ms.forEach(function (m, i) {
       if (m.f === 'sys') { out.push('<div class="sys">' + esc(m.x) + '</div>'); prevF = null; return; }
-      var gap = !prevT || (NS.pd(m.t) - NS.pd(prevT)) > 3600e3;
-      if (gap) out.push('<div class="stamp">' + NS.chatStamp(m.t, now) + '</div>');
+      var gap = !prevT || m.t.slice(0, 10) !== prevT.slice(0, 10) || (NS.pd(m.t) - NS.pd(prevT)) > 3600e3;
+      if (gap) out.push('<div class="stamp">' + NS.chatStamp(m.t, now, devId) + '</div>');
       var next = ms[i + 1];
       var last = !next || next.f !== m.f || next.f === 'sys' || (NS.pd(next.t) - NS.pd(m.t)) > 3600e3;
       var me = m.f === owner;
@@ -1417,7 +1420,7 @@
     ui._darkTop = true; ui.renderStatus();
     function draw() {
       var slide = slides[i], s = slide.story; NS.viewed('posts', s.id);
-      w.innerHTML = '<div class="sbars">' + slides.map(function (x, j) { return '<i class="' + (j < i ? 'done' : '') + '"><b' + (j === i ? ' class="cur"' : '') + '></b></i>'; }).join('') + '</div><div class="shd">' + profAv(pid, 32) + '<span data-verbatim>' + esc(profName(pid)) + '</span><span style="opacity:.6;font-weight:400;margin-left:6px">' + vb(agoShort(s.t, NS.socialNow(devId))) + '</span><span style="flex:1"></span><button data-sv="1" style="padding:6px">' + (NS.isSaved('posts:' + s.id) ? NS.ic.bookmarkFill : NS.ic.bookmark) + '</button><button data-x="1" style="padding:6px">' + NS.ic.close + '</button></div><div class="simg" data-story-id="' + esc(s.id) + '" data-story-index="' + slide.index + '" style="background-image:url(\'' + (slide.photo ? h.photoUrl(slide.photo) : '') + '\')"' + h.lp('posts:' + s.id) + '>' + (s.x ? '<div class="stext">' + esc(s.x) + '</div>' : '') + '</div>';
+      w.innerHTML = '<div class="sbars">' + slides.map(function (x, j) { return '<i class="' + (j < i ? 'done' : '') + '"><b' + (j === i ? ' class="cur"' : '') + '></b></i>'; }).join('') + '</div><div class="shd">' + profAv(pid, 32) + '<span data-verbatim>' + esc(profName(pid)) + '</span><span style="opacity:.6;font-weight:400;margin-left:6px">' + vb(agoShort(s.t, NS.socialNow(devId), devId)) + '</span><span style="flex:1"></span><button data-sv="1" style="padding:6px">' + (NS.isSaved('posts:' + s.id) ? NS.ic.bookmarkFill : NS.ic.bookmark) + '</button><button data-x="1" style="padding:6px">' + NS.ic.close + '</button></div><div class="simg" data-story-id="' + esc(s.id) + '" data-story-index="' + slide.index + '" style="background-image:url(\'' + (slide.photo ? h.photoUrl(slide.photo) : '') + '\')"' + h.lp('posts:' + s.id) + '>' + (s.x ? '<div class="stext">' + esc(s.x) + '</div>' : '') + '</div>';
       NS.detailBackground?.(w.querySelector('.simg'),slide.photo && h.photoUrl(slide.photo));
       t0 = Date.now();
     }
@@ -1452,7 +1455,7 @@
     var reply = parent ? '<span class="tw-re">Replying to <span class="mention" data-a="chProf" data-id="' + esc(parent.by) + '">@' + esc(profName(parent.by)) + '</span></span>' : '';
     var text = p.x ? '<span class="tx2" style="display:block">' + richText(NS.catalog?NS.field(p,'x'):p.x, 'chirp') + '</span>' : '';
     var media = (p.imgs || []).length ? '<img loading="lazy" src="' + h.photoUrl(p.imgs[0]) + '" alt="' + esc((NS.rec('photos', p.imgs[0]) || {}).alt || '') + '" data-a="openPhoto" data-id="' + esc(p.imgs[0]) + '">' : '';
-    var quote = q ? (q.gone ? '<span class="quote gone">This post is unavailable.</span>' : '<span class="quote" data-a="chOpen" data-id="' + esc(q.id) + '"><span class="qh">' + profAv(q.by, 20) + '<b>' + esc((NS.rec('profiles', q.by) || {}).name || '') + '</b>' + badge(NS.rec('profiles', q.by)) + ' <span data-verbatim>@' + esc(profName(q.by)) + ' · ' + esc(xWhen(q.t, now)) + '</span></span><span class="qx">' + esc(NS.excerpt(q.x, 180)) + '</span>' + ((q.imgs || []).length ? '<img loading="lazy" src="' + h.photoUrl(q.imgs[0]) + '" alt="">' : '') + '</span>') : '';
+    var quote = q ? (q.gone ? '<span class="quote gone">This post is unavailable.</span>' : '<span class="quote" data-a="chOpen" data-id="' + esc(q.id) + '"><span class="qh">' + profAv(q.by, 20) + '<b>' + esc((NS.rec('profiles', q.by) || {}).name || '') + '</b>' + badge(NS.rec('profiles', q.by)) + ' <span data-verbatim>@' + esc(profName(q.by)) + ' · ' + esc(xWhen(q.t, now, devId)) + '</span></span><span class="qx">' + esc(NS.excerpt(q.x, 180)) + '</span>' + ((q.imgs || []).length ? '<img loading="lazy" src="' + h.photoUrl(q.imgs[0]) + '" alt="">' : '') + '</span>') : '';
     var acts = '<span class="ta"><span>' + sz(SI.comment, 18) + cnt(nReplies) + '</span><span>' + sz(SI.repost, 18) + cnt(p.reposts) + '</span><span>' + sz(SI.heart, 18) + cnt(p.likes) + '</span>' + (opts.isComment ? '' : '<span>' + SI.views + cnt(xViews(p)) + '</span>') + '<span class="ta-r"><span' + (saved ? ' class="saved"' : '') + '>' + sz(saved ? SI.bookmarkOn : SI.bookmark, 18) + '</span><span>' + SI.share + '</span></span></span>';
     var gone = p.deleted ? '<span class="tw-rec">RECOVERED · DELETED BY ACCOUNT</span>' : '';
     if (opts.focus) {
@@ -1462,7 +1465,7 @@
     }
     return '<div class="tw"' + (opts.isComment ? '' : ' data-a="chOpen" data-id="' + esc(p.id) + '"' + h.lp(key)) + ' role="article">' +
       '<button class="tw-av" data-a="chProf" data-id="' + esc(p.by) + '" aria-label="' + esc(pr.name || '') + '">' + profAv(p.by, 40) + '</button>' +
-      '<span class="tb"><span class="th">' + name + handle + '<span class="tw-dot">·</span><span class="tw-t">' + vb(xWhen(p.t, now)) + '</span><button class="tw-more" data-a="ro" aria-label="More">' + SI.dots + '</button></span>' +
+      '<span class="tb"><span class="th">' + name + handle + '<span class="tw-dot">·</span><span class="tw-t">' + vb(xWhen(p.t, now, devId)) + '</span><button class="tw-more" data-a="ro" aria-label="More">' + SI.dots + '</button></span>' +
       reply + text + media + quote + linkCard(p) + acts + gone + '</span></div>';
   }
   function linkCard(p) {
