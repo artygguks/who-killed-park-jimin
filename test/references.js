@@ -59,6 +59,18 @@ module.exports = function checkReferences(story, ROOT) {
     if (!fs.existsSync(path.join(ROOT, mediaPath))) errs.push('missing media file ' + mediaPath);
   }
   if (errs.length) throw new Error('Broken references\n' + errs.join('\n'));
+  // Handles are display data: keep stable profile and evidence IDs intact.
+  const handlesByApp = new Set();
+  for (const p of Object.values(story.profiles)) {
+    const format = p.app === 'chirp' ? /^[A-Za-z0-9_]{5,15}$/ : /^[A-Za-z0-9_](?:[A-Za-z0-9_.]{0,28}[A-Za-z0-9_])?$/;
+    if (!format.test(p.handle) || p.handle.includes('..')) throw new Error('Invalid social handle '+p.id+': '+p.handle);
+    const key=p.app+':'+p.handle.toLowerCase();
+    if (handlesByApp.has(key)) throw new Error('Duplicate social handle '+key);
+    handlesByApp.add(key);
+  }
+  for(const p of Object.values(story.rposts || {})) {
+    for(const row of [p,...(p.comments || [])]) if(!/^[A-Za-z0-9_-]{3,20}$/.test(row.by)) throw new Error('Invalid Reddit username '+row.id);
+  }
   for (const post of Object.values(story.posts)) {
     if (story.profiles[post.by]?.app !== post.app) throw new Error('Unknown or wrong-app author '+ post.id);
     for (const comment of post.cmts||[]) {

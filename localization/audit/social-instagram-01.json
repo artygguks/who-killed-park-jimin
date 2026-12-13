@@ -920,20 +920,20 @@
     },
     {
       "key": "posts/po_shelf/cmts/0/x",
-      "source": "@sehyun.builds come collect your son",
+      "source": "@cshyun_ come collect your son",
       "locales": {
         "fr": {
           "status": "PASS",
           "reason": "Read in context; no specific issue identified in this AI pass.",
-          "existing": "@sehyun.builds viens récupérer ton fils",
-          "proposed": "@sehyun.builds viens récupérer ton fils",
-          "effective": "@sehyun.builds viens récupérer ton fils"
+          "existing": "@cshyun_ viens récupérer ton fils",
+          "proposed": "@cshyun_ viens récupérer ton fils",
+          "effective": "@cshyun_ viens récupérer ton fils"
         },
         "es": {
           "status": "PASS",
           "reason": "Read in context; no specific issue identified in this AI pass.",
-          "existing": "@sehyun.builds ven a recoger a tu hijo",
-          "proposed": "@sehyun.builds ven a recoger a tu hijo"
+          "existing": "@cshyun_ ven a recoger a tu hijo",
+          "proposed": "@cshyun_ ven a recoger a tu hijo"
         }
       }
     },

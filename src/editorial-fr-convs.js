@@ -323,7 +323,7 @@ window.NS_EDITORIAL_FR_CONVS = {
   "tell them the truth. i'll be outside": "dis-leur la vérité. je serai dehors",
   "someone in my hall sent me this": "quelqu'un de ma résidence m'a envoyé ça",
   "they’re saying it was by the west gym that night": "ils disent que c'était près du gymnase ouest ce soir-là",
-  "an account called hallwayreceipt. on x": "un compte qui s'appelle hallwayreceipt. sur x",
+  "an account called hsanon_26. on x": "un compte qui s'appelle hsanon_26. sur x",
   "don’t send it on. people are already arguing about it under the post": "le partage pas. les gens s'embrouillent déjà sous le post",
   "why the hell did i tell them that": "mais pq je leur ai dit ça putain",
   "the part about wishing he'd disappear?": "le truc où tu disais que t'aimerais qu'il disparaisse ?",

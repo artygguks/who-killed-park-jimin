@@ -389,19 +389,19 @@
     {
       "path": "localization/narrative/photo.json",
       "key": "photos/p_s_unfilt_shot/alt",
-      "source": "Screenshot of a post by hanseong.unfiltered: a boy studying alone in the library. Comments: mingyu.dunk “LMAOOO”, lee.jaehyun “🤡”, parkjimin.13 “😂😂”.",
+      "source": "Screenshot of a post by hanseong.unfiltered: a boy studying alone in the library. Comments: m1ngyu.k “LMAOOO”, jae_hyunn “🤡”, parkjimin.13 “😂😂”.",
       "locales": {
         "fr": {
           "status": "PASS",
           "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
-          "existing": "Capture d’un post de hanseong.unfiltered. Un garçon révise seul à la bibliothèque. En commentaires, mingyu.dunk a écrit « MDRRR », lee.jaehyun « 🤡 » et parkjimin.13 « 😂😂 ».",
-          "proposed": "Capture d’un post de hanseong.unfiltered. Un garçon révise seul à la bibliothèque. En commentaires, mingyu.dunk a écrit « MDRRR », lee.jaehyun « 🤡 » et parkjimin.13 « 😂😂 »."
+          "existing": "Capture d’un post de hanseong.unfiltered. Un garçon révise seul à la bibliothèque. En commentaires, m1ngyu.k a écrit « MDRRR », jae_hyunn « 🤡 » et parkjimin.13 « 😂😂 ».",
+          "proposed": "Capture d’un post de hanseong.unfiltered. Un garçon révise seul à la bibliothèque. En commentaires, m1ngyu.k a écrit « MDRRR », jae_hyunn « 🤡 » et parkjimin.13 « 😂😂 »."
         },
         "es": {
           "status": "PASS",
           "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
-          "existing": "Captura de una publicación de hanseong.unfiltered. Un chico estudia solo en la biblioteca. Comentarios de mingyu.dunk «JAJAJA», lee.jaehyun «🤡» y parkjimin.13 «😂😂».",
-          "proposed": "Captura de una publicación de hanseong.unfiltered. Un chico estudia solo en la biblioteca. Comentarios de mingyu.dunk «JAJAJA», lee.jaehyun «🤡» y parkjimin.13 «😂😂»."
+          "existing": "Captura de una publicación de hanseong.unfiltered. Un chico estudia solo en la biblioteca. Comentarios de m1ngyu.k «JAJAJA», jae_hyunn «🤡» y parkjimin.13 «😂😂».",
+          "proposed": "Captura de una publicación de hanseong.unfiltered. Un chico estudia solo en la biblioteca. Comentarios de m1ngyu.k «JAJAJA», jae_hyunn «🤡» y parkjimin.13 «😂😂»."
         }
       }
     },

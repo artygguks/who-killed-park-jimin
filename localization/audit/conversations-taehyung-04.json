@@ -1092,20 +1092,20 @@
     },
     {
       "key": "convs/c_tk/msgs/@car4/x",
-      "source": "an account called hallwayreceipt. on x",
+      "source": "an account called hsanon_26. on x",
       "locales": {
         "fr": {
           "status": "PASS",
           "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
-          "existing": "un compte qui s'appelle hallwayreceipt. sur x",
-          "proposed": "un compte qui s'appelle hallwayreceipt. sur x",
-          "effective": "un compte qui s'appelle hallwayreceipt. sur x"
+          "existing": "un compte qui s'appelle hsanon_26. sur x",
+          "proposed": "un compte qui s'appelle hsanon_26. sur x",
+          "effective": "un compte qui s'appelle hsanon_26. sur x"
         },
         "es": {
           "status": "PASS",
           "reason": "Read in conversational sequence; no specific issue identified in this AI pass.",
-          "existing": "una cuenta que se llama hallwayreceipt. en x",
-          "proposed": "una cuenta que se llama hallwayreceipt. en x"
+          "existing": "una cuenta que se llama hsanon_26. en x",
+          "proposed": "una cuenta que se llama hsanon_26. en x"
         }
       }
     },
