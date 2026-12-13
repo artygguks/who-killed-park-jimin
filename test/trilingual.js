@@ -39,6 +39,12 @@ for(const lang of ['en','fr','es']){
     variants.get(source).add(expected);
   }
   for(const [source,choices] of variants)if(choices.size>1)assert.equal(N.catalog.dictionary(lang)[source],undefined,source);
+  const album=N.catalog.locate('photos/p_mg_score/albums/0');
+  assert.equal(N.field(album.row,album.field),lang==='fr'?'Récents':lang==='es'?'Recientes':'Recents');
+  assert.equal(N.field(N.M,'caseNo'),lang==='fr'?'AFFAIRE 2026-HS-0211':lang==='es'?'CASO 2026-HS-0211':'CASE 2026-HS-0211');
+  assert.equal(N.copy('Last loaded','Dernier chargement','Última actualización'),lang==='fr'?'Dernier chargement':lang==='es'?'Última actualización':'Last loaded');
+  const location=N.catalog.locate('audio/a_int_hoseok/place');
+  assert.equal(N.field(location.row,location.field),lang==='fr'?'Hanseong · Bureau administratif':lang==='es'?'Hanseong · Administración':'Hanseong · Admin office');
   const rules=N.field(story.reddit.main,'rules');
   assert.ok(Array.isArray(rules)&&rules.length===3&&rules.every(s=>s.trim()));
   if(lang==='fr')assert.deepEqual([...rules],story.reddit.main.fr.rules);
