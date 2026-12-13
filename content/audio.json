@@ -738,7 +738,11 @@
         "x": "The facilities office. I’ll have them send you the request as it was filed."
       }
     ],
-    "id": "a_int_kang"
+    "id": "a_int_kang",
+    "req": [
+      "req:r_last",
+      "in:sehyun"
+    ]
   },
   "a_int_tae": {
     "device": "seokjin_work",
@@ -820,7 +824,13 @@
         "x": "You asked what I thought of him. I answered. I wasn't there on Tuesday."
       }
     ],
-    "id": "a_int_tae"
+    "id": "a_int_tae",
+    "req": [
+      "req:r_last",
+      "lead_photo_reported",
+      "lead_yoongi_reported",
+      "req:r_photo"
+    ]
   },
   "a_int_jk": {
     "device": "seokjin_work",
@@ -947,7 +957,11 @@
         "x": "You can tell me how it felt, Jungkook. I’ll write down what you actually said."
       }
     ],
-    "id": "a_int_jk"
+    "id": "a_int_jk",
+    "req": [
+      "req:r_last",
+      "phase:2"
+    ]
   },
   "a_int_yoongi": {
     "device": "seokjin_work",
@@ -959,7 +973,7 @@
     "dur": 192.2,
     "lines": [
       {
-        "s": 0.0,
+        "s": 0,
         "who": "namjoon",
         "x": "When did you graduate, Yoongi?"
       },
@@ -1069,7 +1083,7 @@
         "x": "Where were you on Tuesday night, the tenth?"
       },
       {
-        "s": 145.0,
+        "s": 145,
         "who": "yoongi",
         "x": "Gangnam. My father’s company dinner. I sat there from seven till after midnight. Ask the people at my table."
       },
@@ -1109,7 +1123,11 @@
         "x": "Then go through the secretary. Please."
       }
     ],
-    "id": "a_int_yoongi"
+    "id": "a_int_yoongi",
+    "req": [
+      "req:r_last",
+      "phase:2"
+    ]
   },
   "a_int_hoseok": {
     "device": "seokjin_work",
@@ -1201,7 +1219,12 @@
         "x": "No. I left my ringer on. That's the stupid thing. I thought he'd wake me up with a call."
       }
     ],
-    "id": "a_int_hoseok"
+    "id": "a_int_hoseok",
+    "req": [
+      "req:r_last",
+      "lead_photo_reported",
+      "lead_yoongi_reported"
+    ]
   },
   "a_sj_vm_s": {
     "device": "seokjin",
@@ -2168,7 +2191,11 @@
     "t": "2026-02-13T12:05",
     "place": "Hanseong · Conference room 2F",
     "dur": 114,
-    "req": "req:r_last",
+    "req": [
+      "req:r_last",
+      "phase:2",
+      "lead_photo_open"
+    ],
     "lines": [
       {
         "s": 0,
@@ -2266,7 +2293,11 @@
     "t": "2026-02-13T13:10",
     "place": "Hanseong · Conference room 2F",
     "dur": 123,
-    "req": "req:r_last",
+    "req": [
+      "req:r_last",
+      "phase:6",
+      "req:r_social"
+    ],
     "lines": [
       {
         "s": 0,
