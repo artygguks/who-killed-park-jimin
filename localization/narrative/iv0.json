@@ -33,12 +33,12 @@
       },
       "steps/0/qs/0/a/0/x": {
         "source": "His chair was empty. I checked the time on my phone because I thought, shit, I’m late. Nine twelve.",
-        "es": "Su silla estaba vacía. Miré la hora en el teléfono porque pensé «mierda, llego tarde». Las nueve y doce.",
+        "es": "Su silla estaba vacía. Miré la hora en el móvil porque pensé «mierda, llego tarde». Las nueve y doce.",
         "fr": "Sa chaise était vide. J’ai regardé l’heure sur mon portable, je me suis dit merde, je suis en retard. Il était 21 h 12."
       },
       "steps/0/qs/0/a/1/x": {
         "source": "I thought he was making me wait. I let him. Then I went over to his room around quarter to eleven and knocked.",
-        "es": "Pensé que me estaba haciendo esperar a propósito. Y esperé. Luego, como a las once menos cuarto, fui a su habitación y toqué la puerta.",
+        "es": "Pensé que me estaba haciendo esperar a propósito. Y esperé. Luego, como a las once menos cuarto, fui a su habitación y llamé a la puerta.",
         "fr": "Je me suis dit qu’il me faisait poireauter exprès. Alors j’ai attendu. Vers onze heures moins le quart je suis allé frapper à sa porte."
       },
       "steps/0/qs/1/q": {
@@ -74,7 +74,7 @@
       "steps/1/ok/0/x": {
         "source": "Sometimes he'd stop looking at me altogether. He'd talk to everyone at the table except me.",
         "es": "A veces ni me miraba. Les hablaba a todos los de la mesa menos a mí.",
-        "fr": "Parfois il arrêtait carrément de me regarder. Il parlait à tous les gens à table sauf moi."
+        "fr": "Parfois il arrêtait carrément de me regarder. Il parlait à tout le monde à table sauf à moi."
       },
       "steps/1/ok/1/x": {
         "source": "I'd be checking my phone all day. Then he'd send me a picture of his food or something and act like nothing had happened.",
@@ -113,8 +113,8 @@
       },
       "steps/1/help/1": {
         "source": "Jimin's phone, Messages, “center table”, 27 January: Hoseok says the photo was “a bit much”. Save Jimin's answer.",
-        "es": "En Mensajes del teléfono de Jimin, abre «mesa del centro» y ve al 27 de enero. Hoseok pregunta «igual nos pasamos un poco?». Guarda la respuesta de Jimin.",
-        "fr": "Dans les messages de Jimin, ouvre « table du milieu » au 27 janvier. Hoseok demande « on est peut-être allés un peu loin ? ». Enregistre la réponse de Jimin."
+        "es": "En Mensajes del teléfono de Jimin, abre «mesa del centro» y ve al 27 de enero. Hoseok pregunta «igual nos hemos pasado un poco?». Guarda la respuesta de Jimin.",
+        "fr": "Dans les messages de Jimin, ouvre « table du milieu » au 27 janvier. Hoseok demande « on a peut-être un peu abusé non ? ». Enregistre la réponse de Jimin."
       },
       "steps/1/challenge/denial/0/x": {
         "source": "Wait. Where did you get that?",
@@ -158,7 +158,7 @@
       },
       "steps/1/challenge/rounds/0/2/lines/0/x": {
         "source": "Don't fucking say it like that.",
-        "es": "No lo diga así, mierda.",
+        "es": "No lo diga así, joder.",
         "fr": "Dites pas ça comme ça, putain."
       },
       "steps/1/challenge/rounds/0/2/lines/1/x": {
@@ -253,7 +253,7 @@
       },
       "addenda/0/lines/0/x": {
         "source": "Yuna. She sent me a video. You can hear all twelve of them doing my voice. Usually I'd find that funny.",
-        "es": "Yuna. Me mandó un video. Se oye a los doce imitando mi voz. Otro día me habría dado risa.",
+        "es": "Yuna. Me mandó un vídeo. Se oye a los doce imitando mi voz. En otro momento me habría hecho gracia.",
         "fr": "Yuna. Elle m’a envoyé une vidéo. On les entend tous les douze imiter ma voix. D’habitude ça me fait rire."
       },
       "addenda/1/q": {
@@ -268,7 +268,7 @@
       },
       "addenda/1/lines/1/x": {
         "source": "What did you do between leaving the library and knocking on his door?",
-        "es": "¿Qué hiciste desde que saliste de la biblioteca hasta que tocaste a su puerta?",
+        "es": "¿Qué hiciste entre que saliste de la biblioteca y llamaste a su puerta?",
         "fr": "Entre le moment où tu as quitté la bibliothèque et celui où tu as frappé à sa porte, tu as fait quoi ?"
       },
       "addenda/1/lines/2/x": {
