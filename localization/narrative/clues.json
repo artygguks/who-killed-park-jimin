@@ -94,7 +94,7 @@
     "sl_1941": {
       "label": {
         "source": "A car enters the east visitor lot",
-        "es": "Un auto entra en el estacionamiento este de visitantes",
+        "es": "Un coche entra en el aparcamiento este de visitantes",
         "fr": "Une voiture entre sur le parking visiteurs est"
       }
     },
@@ -150,7 +150,7 @@
     "sl_2147": {
       "label": {
         "source": "The same car leaves",
-        "es": "El mismo auto sale",
+        "es": "El mismo coche sale",
         "fr": "La même voiture repart"
       }
     },
@@ -271,7 +271,7 @@
     "tl_car_in": {
       "x": {
         "source": "Car 12가 3456 (Kim Seokjin) enters the east visitor lot.",
-        "es": "El auto 12가 3456 (Kim Seokjin) entra en el estacionamiento este de visitantes.",
+        "es": "El coche 12가 3456 (Kim Seokjin) entra en el aparcamiento este de visitantes.",
         "fr": "La voiture 12가 3456, enregistrée au nom de Kim Seokjin, entre au parking visiteurs est."
       }
     },
@@ -306,7 +306,7 @@
     "tl_draft": {
       "x": {
         "source": "Jimin starts typing to Hoseok: “some detective just stopped me… roof”. Never sent.",
-        "es": "Jimin empieza a escribirle a Hoseok «un detective acaba de pararme… azotea». No llega a enviarlo.",
+        "es": "Jimin empieza a escribirle a Hoseok «un inspector me acaba de parar… azotea». No llega a enviarlo.",
         "fr": "Jimin commence à écrire à Hoseok « y a un flic qui vient de m'arrêter… le toit ». Le message reste dans ses brouillons."
       }
     },
@@ -320,7 +320,7 @@
     "tl_car_out": {
       "x": {
         "source": "Car 12가 3456 leaves.",
-        "es": "Sale el auto 12가 3456.",
+        "es": "Sale el coche 12가 3456.",
         "fr": "La voiture 12가 3456 quitte le parking."
       }
     },
@@ -376,7 +376,7 @@
     "tl_y_dinner": {
       "x": {
         "source": "Dinner records place Yoongi at table three in Gangnam. His car is brought round at 00:38.",
-        "es": "Los registros de la cena sitúan a Yoongi en la mesa tres, en Gangnam. Le entregan el auto a las 00:38.",
+        "es": "Los registros de la cena sitúan a Yoongi en la mesa tres, en Gangnam. Le traen el coche a las 00:38.",
         "fr": "Les documents du dîner situent Yoongi à la table trois, à Gangnam. Sa voiture lui est ramenée à 00h38."
       }
     },
@@ -576,7 +576,7 @@
     "h_night": {
       "steps/0": {
         "source": "Where was his car that night? And what did Jimin start typing at 21:09?",
-        "es": "¿Dónde estaba su auto esa noche? ¿Qué empezó a escribir Jimin a las 21:09?",
+        "es": "¿Dónde estaba su coche esa noche? ¿Qué empezó a escribir Jimin a las 21:09?",
         "fr": "Où était sa voiture ce soir-là ? Qu’a commencé à écrire Jimin à 21 h 09 ?"
       },
       "steps/1": {
@@ -900,7 +900,7 @@
       },
       "lines/5/x": {
         "source": "The company’s photos show him at table three between 19:12 and 00:21, phone in hand at 21:33. The valet brought the car round at 00:38.",
-        "es": "Las fotos de la empresa lo muestran en la mesa tres entre las 19:12 y las 00:21, con el teléfono en la mano a las 21:33. Le entregaron el auto a las 00:38.",
+        "es": "Las fotos de la empresa lo muestran en la mesa tres entre las 19:12 y las 00:21, con el teléfono en la mano a las 21:33. Le trajeron el coche a las 00:38.",
         "fr": "Sur les photos de l’entreprise, il apparaît à la table trois entre 19 h 12 et 0 h 21, téléphone en main à 21 h 33. Le voiturier a ramené la voiture à 0 h 38."
       },
       "lines/6/k": {
@@ -1404,7 +1404,7 @@
       },
       "steps/7/items/2/x": {
         "source": "Kim Seokjin’s car was at Hanseong from 19:41 to 21:47 on 10 February.",
-        "es": "El auto de Kim Seokjin estuvo en Hanseong de 19:41 a 21:47 el 10 de febrero.",
+        "es": "El coche de Kim Seokjin estuvo en Hanseong de 19:41 a 21:47 el 10 de febrero.",
         "fr": "La voiture Kim Seokjin est à Hanseong de 19:41 à 21:47 le 10 février."
       },
       "steps/7/items/3/x": {
