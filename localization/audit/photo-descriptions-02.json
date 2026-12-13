@@ -1,0 +1,2603 @@
+{
+  "baseline": "d043fccea48fa754e1bbb868d3e81143517c832c",
+  "scope": "AI textual language audit only; repeated identical descriptions read once; not a visual audit of photographs, not native human certification",
+  "fields": 136,
+  "languageValues": 272,
+  "changed": 20,
+  "protected": 9,
+  "rows": [
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_ig_jh_night/alt",
+      "source": "A slightly blurry candid phone photo of Seoul at night, streetlights from the passenger seat.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Une photo de Séoul de nuit un peu floue, prise depuis le siège passager, avec les lampadaires.",
+          "proposed": "Une photo de Séoul de nuit un peu floue, prise depuis le siège passager, avec les lampadaires."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Foto algo movida de Seúl de noche, con las luces de la calle vistas desde el asiento del acompañante.",
+          "proposed": "Foto algo movida de Seúl de noche, con las luces de la calle vistas desde el asiento del acompañante."
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_ig_jh_mingyu/alt",
+      "source": "A casual candid photo of Mingyu or Jaehyun and Mingyu hanging out, black hair and everyday clothes.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Une photo prise sur le vif de Mingyu ou de Jaehyun et Mingyu ensemble, cheveux noirs et vêtements de tous les jours.",
+          "proposed": "Une photo prise sur le vif de Mingyu ou de Jaehyun et Mingyu ensemble, cheveux noirs et vêtements de tous les jours."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Foto espontánea de Mingyu o de Jaehyun y Mingyu juntos, con el pelo negro y ropa de diario.",
+          "proposed": "Foto espontánea de Mingyu o de Jaehyun y Mingyu juntos, con el pelo negro y ropa de diario."
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_ig_jh_cafe/alt",
+      "source": "Iced coffee, a notebook and keys on a cafe table, casual phone photo.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Un café glacé, un carnet et des clés sur une table de café, photo prise au téléphone.",
+          "proposed": "Un café glacé, un carnet et des clés sur une table de café, photo prise au téléphone."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Café con hielo, una libreta y llaves sobre una mesa de cafetería.",
+          "proposed": "Café con hielo, una libreta y llaves sobre una mesa de cafetería."
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_ig_jh_fit/alt",
+      "source": "A casual full-body outfit photo of Jaehyun with black hair in a hallway, elevator or outside.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Une photo de la tenue de Jaehyun en pied, cheveux noirs, dans un couloir, un ascenseur ou dehors.",
+          "proposed": "Une photo de la tenue de Jaehyun en pied, cheveux noirs, dans un couloir, un ascenseur ou dehors."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Foto de cuerpo entero de Jaehyun, de pelo negro, en un pasillo, un ascensor o en la calle.",
+          "proposed": "Foto de cuerpo entero de Jaehyun, de pelo negro, en un pasillo, un ascensor o en la calle."
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_ig_jh_selfie/alt",
+      "source": "A casual mirror selfie of Jaehyun with black hair in a stylish everyday outfit.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Un selfie de Jaehyun dans un miroir, cheveux noirs et tenue de tous les jours soignée.",
+          "proposed": "Un selfie de Jaehyun dans un miroir, cheveux noirs et tenue de tous les jours soignée."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Selfi de Jaehyun con el pelo negro y ropa de diario frente al espejo.",
+          "proposed": "Selfi de Jaehyun con el pelo negro y ropa de diario frente al espejo."
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_studio_mxiuuhqo3psz/alt",
+      "source": "Instagram photo",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Photo Instagram",
+          "proposed": "Photo Instagram"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Foto de Instagram",
+          "proposed": "Foto de Instagram"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_studio_mxiuuhqo71e3/alt",
+      "source": "Instagram photo",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Photo Instagram",
+          "proposed": "Photo Instagram"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Foto de Instagram",
+          "proposed": "Foto de Instagram"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_studio_mxiuuhqohm0m/alt",
+      "source": "Instagram photo",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Photo Instagram",
+          "proposed": "Photo Instagram"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Foto de Instagram",
+          "proposed": "Foto de Instagram"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_studio_mxiuuhqozu34/alt",
+      "source": "Instagram photo",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Photo Instagram",
+          "proposed": "Photo Instagram"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Foto de Instagram",
+          "proposed": "Foto de Instagram"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_studio_mxiuuhqoehwa/alt",
+      "source": "Instagram photo",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Photo Instagram",
+          "proposed": "Photo Instagram"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Foto de Instagram",
+          "proposed": "Foto de Instagram"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_studio_mxiuuhqoumrk/alt",
+      "source": "Instagram photo",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Photo Instagram",
+          "proposed": "Photo Instagram"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Foto de Instagram",
+          "proposed": "Foto de Instagram"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_studio_mxivhb917y45/alt",
+      "source": "Instagram photo",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Photo Instagram",
+          "proposed": "Photo Instagram"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Foto de Instagram",
+          "proposed": "Foto de Instagram"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_studio_mxivhb92b54l/alt",
+      "source": "Instagram photo",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Photo Instagram",
+          "proposed": "Photo Instagram"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Foto de Instagram",
+          "proposed": "Foto de Instagram"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_studio_mxivhb92dv3p/alt",
+      "source": "Instagram photo",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Photo Instagram",
+          "proposed": "Photo Instagram"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Foto de Instagram",
+          "proposed": "Foto de Instagram"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_studio_mxivhb92cuwj/alt",
+      "source": "Instagram photo",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Photo Instagram",
+          "proposed": "Photo Instagram"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Foto de Instagram",
+          "proposed": "Foto de Instagram"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_studio_mxivhb92oc8j/alt",
+      "source": "Instagram photo",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Photo Instagram",
+          "proposed": "Photo Instagram"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Foto de Instagram",
+          "proposed": "Foto de Instagram"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_studio_mxivhb9218al/alt",
+      "source": "Instagram photo",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Photo Instagram",
+          "proposed": "Photo Instagram"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Foto de Instagram",
+          "proposed": "Foto de Instagram"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_studio_mxivhb92458q/alt",
+      "source": "Instagram photo",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Photo Instagram",
+          "proposed": "Photo Instagram"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Foto de Instagram",
+          "proposed": "Foto de Instagram"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_studio_mxivhb92n6m4/alt",
+      "source": "Instagram photo",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Photo Instagram",
+          "proposed": "Photo Instagram"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Foto de Instagram",
+          "proposed": "Foto de Instagram"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_studio_mxivhb920bnf/alt",
+      "source": "Instagram photo",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Photo Instagram",
+          "proposed": "Photo Instagram"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Foto de Instagram",
+          "proposed": "Foto de Instagram"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_studio_mxivhb92b7mj/alt",
+      "source": "Instagram photo",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Photo Instagram",
+          "proposed": "Photo Instagram"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Foto de Instagram",
+          "proposed": "Foto de Instagram"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_studio_mxivhb92kfly/alt",
+      "source": "Instagram photo",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Photo Instagram",
+          "proposed": "Photo Instagram"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Foto de Instagram",
+          "proposed": "Foto de Instagram"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_studio_mxivhb92yjhp/alt",
+      "source": "Instagram photo",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Photo Instagram",
+          "proposed": "Photo Instagram"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Foto de Instagram",
+          "proposed": "Foto de Instagram"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_studio_mxivhb92n6dd/alt",
+      "source": "Instagram photo",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Photo Instagram",
+          "proposed": "Photo Instagram"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Foto de Instagram",
+          "proposed": "Foto de Instagram"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_studio_mxivhb92qqaq/alt",
+      "source": "Instagram photo",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Photo Instagram",
+          "proposed": "Photo Instagram"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Foto de Instagram",
+          "proposed": "Foto de Instagram"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_studio_mxivhb92ugk2/alt",
+      "source": "Instagram photo",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Photo Instagram",
+          "proposed": "Photo Instagram"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Foto de Instagram",
+          "proposed": "Foto de Instagram"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_studio_mxivhb92li41/alt",
+      "source": "Instagram photo",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Photo Instagram",
+          "proposed": "Photo Instagram"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Foto de Instagram",
+          "proposed": "Foto de Instagram"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_studio_mxivhb92k8f0/alt",
+      "source": "Instagram photo",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Photo Instagram",
+          "proposed": "Photo Instagram"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Foto de Instagram",
+          "proposed": "Foto de Instagram"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_studio_mxivhb92owr8/alt",
+      "source": "Instagram photo",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Photo Instagram",
+          "proposed": "Photo Instagram"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Foto de Instagram",
+          "proposed": "Foto de Instagram"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_studio_mxivhb927og5/alt",
+      "source": "Instagram photo",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Photo Instagram",
+          "proposed": "Photo Instagram"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Foto de Instagram",
+          "proposed": "Foto de Instagram"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_studio_mxivhb92vguq/alt",
+      "source": "Instagram photo",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Photo Instagram",
+          "proposed": "Photo Instagram"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Foto de Instagram",
+          "proposed": "Foto de Instagram"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_studio_mxj01utce8r7/alt",
+      "source": "Jimin and Hoseok on Hyeopjae beach at sunset, a casual holiday snapshot.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Jimin et Hoseok sur la plage de Hyeopjae au coucher du soleil, une photo de vacances prise sur le vif.",
+          "proposed": "Jimin et Hoseok sur la plage de Hyeopjae au coucher du soleil, une photo de vacances prise sur le vif."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Foto de vacaciones de Jimin y Hoseok en la playa de Hyeopjae al atardecer.",
+          "proposed": "Foto de vacaciones de Jimin y Hoseok en la playa de Hyeopjae al atardecer."
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_studio_mxj05cvlvd0u/alt",
+      "source": "Instagram photo",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Photo Instagram",
+          "proposed": "Photo Instagram"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Foto de Instagram",
+          "proposed": "Foto de Instagram"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_studio_mxj05cvlu2x1/alt",
+      "source": "Instagram photo",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Photo Instagram",
+          "proposed": "Photo Instagram"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Foto de Instagram",
+          "proposed": "Foto de Instagram"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_studio_mxj05cvldukh/alt",
+      "source": "Instagram photo",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Photo Instagram",
+          "proposed": "Photo Instagram"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Foto de Instagram",
+          "proposed": "Foto de Instagram"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_studio_mxj08ejdtc41/alt",
+      "source": "Instagram photo",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Photo Instagram",
+          "proposed": "Photo Instagram"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Foto de Instagram",
+          "proposed": "Foto de Instagram"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_studio_mxj0gn956p4v/alt",
+      "source": "Instagram photo",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Photo Instagram",
+          "proposed": "Photo Instagram"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Foto de Instagram",
+          "proposed": "Foto de Instagram"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_studio_mxj0gn95c5kp/alt",
+      "source": "Instagram photo",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Photo Instagram",
+          "proposed": "Photo Instagram"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Foto de Instagram",
+          "proposed": "Foto de Instagram"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_studio_mxj0gn95r0vm/alt",
+      "source": "Instagram photo",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Photo Instagram",
+          "proposed": "Photo Instagram"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Foto de Instagram",
+          "proposed": "Foto de Instagram"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_studio_mxj0gn95ft5b/alt",
+      "source": "Instagram photo",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Photo Instagram",
+          "proposed": "Photo Instagram"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Foto de Instagram",
+          "proposed": "Foto de Instagram"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_studio_mxj0gn95a4dw/alt",
+      "source": "Instagram photo",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Photo Instagram",
+          "proposed": "Photo Instagram"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Foto de Instagram",
+          "proposed": "Foto de Instagram"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_studio_mxj0j8t5ctk3/alt",
+      "source": "Instagram photo",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Photo Instagram",
+          "proposed": "Photo Instagram"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Foto de Instagram",
+          "proposed": "Foto de Instagram"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_studio_mxj0j8t5m7ft/alt",
+      "source": "Instagram photo",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Photo Instagram",
+          "proposed": "Photo Instagram"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Foto de Instagram",
+          "proposed": "Foto de Instagram"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_studio_mxj0j8t5swv1/alt",
+      "source": "Instagram photo",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Photo Instagram",
+          "proposed": "Photo Instagram"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Foto de Instagram",
+          "proposed": "Foto de Instagram"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_studio_mxj0pr6s0tp0/alt",
+      "source": "Instagram photo",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Photo Instagram",
+          "proposed": "Photo Instagram"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Foto de Instagram",
+          "proposed": "Foto de Instagram"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_studio_mxj0pr6sd2m6/alt",
+      "source": "Instagram photo",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Photo Instagram",
+          "proposed": "Photo Instagram"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Foto de Instagram",
+          "proposed": "Foto de Instagram"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_studio_mxj0pr6syf06/alt",
+      "source": "Instagram photo",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Photo Instagram",
+          "proposed": "Photo Instagram"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Foto de Instagram",
+          "proposed": "Foto de Instagram"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_studio_mxj0pr6s6vcd/alt",
+      "source": "Instagram photo",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Photo Instagram",
+          "proposed": "Photo Instagram"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Foto de Instagram",
+          "proposed": "Foto de Instagram"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_studio_mxj0pr6slh7y/alt",
+      "source": "Instagram photo",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Photo Instagram",
+          "proposed": "Photo Instagram"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Foto de Instagram",
+          "proposed": "Foto de Instagram"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_studio_mxj0qwjtytm1/alt",
+      "source": "Instagram photo",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Photo Instagram",
+          "proposed": "Photo Instagram"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Foto de Instagram",
+          "proposed": "Foto de Instagram"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_studio_mxj0qwjtdbx5/alt",
+      "source": "Instagram photo",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Photo Instagram",
+          "proposed": "Photo Instagram"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Foto de Instagram",
+          "proposed": "Foto de Instagram"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_studio_mxj0wcwjtzcj/alt",
+      "source": "Instagram photo",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Photo Instagram",
+          "proposed": "Photo Instagram"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Foto de Instagram",
+          "proposed": "Foto de Instagram"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_studio_mxj0wcwjyhpq/alt",
+      "source": "Instagram photo",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Photo Instagram",
+          "proposed": "Photo Instagram"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Foto de Instagram",
+          "proposed": "Foto de Instagram"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_studio_mxj0wcwjg8q2/alt",
+      "source": "Instagram photo",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Photo Instagram",
+          "proposed": "Photo Instagram"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Foto de Instagram",
+          "proposed": "Foto de Instagram"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_studio_mxj3y1fsrtdv/alt",
+      "source": "A strip of brown film extending from a yellow 35 mm canister.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Une bande de pellicule brune sort d’une cartouche jaune de 35 mm.",
+          "proposed": "Une bande de pellicule brune sort d’une cartouche jaune de 35 mm."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Tira de película marrón que sale de un cartucho amarillo de 35 mm.",
+          "proposed": "Tira de película marrón que sale de un cartucho amarillo de 35 mm."
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_studio_mxj45cmf2w0i/alt",
+      "source": "A casual mirror selfie of Jaehyun with black hair in a stylish everyday outfit.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Un selfie de Jaehyun dans un miroir, cheveux noirs et tenue de tous les jours soignée.",
+          "proposed": "Un selfie de Jaehyun dans un miroir, cheveux noirs et tenue de tous les jours soignée."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Selfi de Jaehyun con el pelo negro y ropa de diario frente al espejo.",
+          "proposed": "Selfi de Jaehyun con el pelo negro y ropa de diario frente al espejo."
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_studio_mxj45cmfigw0/alt",
+      "source": "Instagram photo",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Photo Instagram",
+          "proposed": "Photo Instagram"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Foto de Instagram",
+          "proposed": "Foto de Instagram"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_studio_mxj489rt4ki6/alt",
+      "source": "Instagram photo",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Photo Instagram",
+          "proposed": "Photo Instagram"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Foto de Instagram",
+          "proposed": "Foto de Instagram"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_studio_mxj489rtibbw/alt",
+      "source": "Instagram photo",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Photo Instagram",
+          "proposed": "Photo Instagram"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Foto de Instagram",
+          "proposed": "Foto de Instagram"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_studio_mxj49u7np3ol/alt",
+      "source": "Instagram photo",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Photo Instagram",
+          "proposed": "Photo Instagram"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Foto de Instagram",
+          "proposed": "Foto de Instagram"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_studio_mxj4aty128n3/alt",
+      "source": "Instagram photo",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Photo Instagram",
+          "proposed": "Photo Instagram"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Foto de Instagram",
+          "proposed": "Foto de Instagram"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_studio_mxj4dp7eeyug/alt",
+      "source": "Instagram photo",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Photo Instagram",
+          "proposed": "Photo Instagram"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Foto de Instagram",
+          "proposed": "Foto de Instagram"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_studio_mxj4dp7fok5l/alt",
+      "source": "Instagram photo",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Photo Instagram",
+          "proposed": "Photo Instagram"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Foto de Instagram",
+          "proposed": "Foto de Instagram"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_studio_mxj4j1j2apje/alt",
+      "source": "Instagram photo",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Photo Instagram",
+          "proposed": "Photo Instagram"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Foto de Instagram",
+          "proposed": "Foto de Instagram"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_studio_mxj4j1j3fnm2/alt",
+      "source": "Instagram photo",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Photo Instagram",
+          "proposed": "Photo Instagram"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Foto de Instagram",
+          "proposed": "Foto de Instagram"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_studio_mxj4j1j3rw0t/alt",
+      "source": "Instagram photo",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Photo Instagram",
+          "proposed": "Photo Instagram"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Foto de Instagram",
+          "proposed": "Foto de Instagram"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_studio_mxj4j1j31trh/alt",
+      "source": "Instagram photo",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Photo Instagram",
+          "proposed": "Photo Instagram"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Foto de Instagram",
+          "proposed": "Foto de Instagram"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_studio_mxj4j1j3szw9/alt",
+      "source": "Instagram photo",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Photo Instagram",
+          "proposed": "Photo Instagram"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Foto de Instagram",
+          "proposed": "Foto de Instagram"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_studio_mxj4j1j38ooi/alt",
+      "source": "Instagram photo",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Photo Instagram",
+          "proposed": "Photo Instagram"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Foto de Instagram",
+          "proposed": "Foto de Instagram"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_studio_mxj4m128z5i7/alt",
+      "source": "A slightly blurry candid phone photo of Seoul at night, streetlights from the passenger seat.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Une photo de Séoul de nuit un peu floue, prise depuis le siège passager, avec les lampadaires.",
+          "proposed": "Une photo de Séoul de nuit un peu floue, prise depuis le siège passager, avec les lampadaires."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Foto algo movida de Seúl de noche, con las luces de la calle vistas desde el asiento del acompañante.",
+          "proposed": "Foto algo movida de Seúl de noche, con las luces de la calle vistas desde el asiento del acompañante."
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_ta_preview_glasses/alt",
+      "source": "Casual mirror selfie in a beige beanie and round glasses.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Selfie dans le miroir avec un bonnet beige et des lunettes rondes.",
+          "proposed": "Selfie dans le miroir avec un bonnet beige et des lunettes rondes."
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Spain vocabulary and consistent descriptive terminology.",
+          "existing": "Selfi en el espejo con gorro beige y lentes redondos.",
+          "proposed": "Selfi en el espejo con gorro beige y gafas redondas."
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_ta_preview_drink/alt",
+      "source": "A casual cropped snapshot of a drink and phone at a table.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Photo recadrée d’une boisson et d’un téléphone sur une table.",
+          "proposed": "Photo recadrée d’une boisson et d’un téléphone sur une table."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Recorte de una foto de una bebida y un teléfono sobre una mesa.",
+          "proposed": "Recorte de una foto de una bebida y un teléfono sobre una mesa."
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_ta_preview_rain/alt",
+      "source": "Pedestrians carrying umbrellas in a narrow Seoul alley.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Des passants sous leurs parapluies dans une ruelle de Séoul.",
+          "proposed": "Des passants sous leurs parapluies dans une ruelle de Séoul."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Peatones con paraguas en un callejón de Seúl.",
+          "proposed": "Peatones con paraguas en un callejón de Seúl."
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_ta_preview_cafe/alt",
+      "source": "Iced coffee and a slice of cake beside bookshelves.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Café glacé et part de gâteau près des étagères de livres.",
+          "proposed": "Café glacé et part de gâteau près des étagères de livres."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Café con hielo y una porción de pastel junto a unas estanterías de libros.",
+          "proposed": "Café con hielo y una porción de pastel junto a unas estanterías de libros."
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_ta_preview_winter/alt",
+      "source": "Black-haired Taehyung wearing glasses and a scarf.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Taehyung, les cheveux noirs, avec des lunettes et une écharpe.",
+          "proposed": "Taehyung, les cheveux noirs, avec des lunettes et une écharpe."
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Spain vocabulary and consistent descriptive terminology.",
+          "existing": "Taehyung con el pelo negro, lentes y bufanda.",
+          "proposed": "Taehyung con el pelo negro, gafas y bufanda."
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_ta_preview_hall/alt",
+      "source": "Taehyung with glasses, eyes closed, leaning against a post.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Taehyung en lunettes, les yeux fermés, appuyé contre un poteau.",
+          "proposed": "Taehyung en lunettes, les yeux fermés, appuyé contre un poteau."
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Spain vocabulary and consistent descriptive terminology.",
+          "existing": "Taehyung con lentes, apoyado en un poste con los ojos cerrados.",
+          "proposed": "Taehyung con gafas, apoyado en un poste con los ojos cerrados."
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_ta_preview_read/alt",
+      "source": "A book and a drink near a rain-streaked window.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Un livre et une boisson près d’une vitre ruisselante de pluie.",
+          "proposed": "Un livre et une boisson près d’une vitre ruisselante de pluie."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Un libro y una bebida junto a una ventana cubierta de gotas de lluvia.",
+          "proposed": "Un libro y una bebida junto a una ventana cubierta de gotas de lluvia."
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_ta_preview_mirror/alt",
+      "source": "A messy-haired mirror selfie.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Selfie dans le miroir, les cheveux en bataille.",
+          "proposed": "Selfie dans le miroir, les cheveux en bataille."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Selfi en el espejo con el pelo revuelto.",
+          "proposed": "Selfi en el espejo con el pelo revuelto."
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_jk_candidate_food/alt",
+      "source": "A convenience-store lunch tray with rice, egg and side dishes.",
+      "locales": {
+        "fr": {
+          "status": "AUTHOR_REVIEW",
+          "reason": "Higher-priority French wording differs; preserve it pending author review.",
+          "existing": "Plateau-repas de supérette avec du riz, un œuf et des accompagnements.",
+          "proposed": "Plateau-repas de supérette avec du riz, un œuf et des accompagnements.",
+          "effectiveLegacy": "Un plateau-repas de supérette avec du riz, des œufs et des accompagnements."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Bandeja de comida de una tienda, con arroz, huevo y guarniciones.",
+          "proposed": "Bandeja de comida de una tienda, con arroz, huevo y guarniciones."
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_mg_candidate_court/alt",
+      "source": "Four pairs of basketball shoes around a ball on an outdoor court; faces out of frame.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Quatre paires de baskets autour d’un ballon sur un terrain extérieur. Visages hors cadre.",
+          "proposed": "Quatre paires de baskets autour d’un ballon sur un terrain extérieur. Visages hors cadre."
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Spain vocabulary and consistent descriptive terminology.",
+          "existing": "Cuatro pares de zapatillas alrededor de un balón en una cancha al aire libre. No se ven las caras.",
+          "proposed": "Cuatro pares de zapatillas alrededor de un balón en una pista al aire libre. No se ven las caras."
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_s_candidate_circuit/alt",
+      "source": "Breadboard, jumper wires, circuit components and laptops on a crowded worktable.",
+      "locales": {
+        "fr": {
+          "status": "AUTHOR_REVIEW",
+          "reason": "Higher-priority French wording differs; preserve it pending author review.",
+          "existing": "Plaque d’essai, fils, composants et ordinateurs portables sur une table encombrée.",
+          "proposed": "Plaque d’essai, fils, composants et ordinateurs portables sur une table encombrée.",
+          "effectiveLegacy": "Une plaque d'essai, des câbles, des composants électroniques et des ordinateurs sur un établi encombré."
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Spain vocabulary and consistent descriptive terminology.",
+          "existing": "Placa de pruebas, cables, componentes electrónicos y computadoras portátiles en una mesa de trabajo abarrotada.",
+          "proposed": "Placa de pruebas, cables, componentes electrónicos y ordenadores portátiles en una mesa de trabajo abarrotada."
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_feed_jk_self/alt",
+      "source": "A close-up casual selfie of Jungkook with dark hair.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Selfie de Jungkook aux cheveux foncés, en gros plan.",
+          "proposed": "Selfie de Jungkook aux cheveux foncés, en gros plan."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Selfi de cerca de Jungkook con el pelo oscuro.",
+          "proposed": "Selfi de cerca de Jungkook con el pelo oscuro."
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_feed_mg_night/alt",
+      "source": "Friends playing basketball at night, silhouetted against the court lights.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Des amis jouent au basket de nuit, à contre-jour sous les projecteurs.",
+          "proposed": "Des amis jouent au basket de nuit, à contre-jour sous les projecteurs."
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Spain vocabulary and consistent descriptive terminology.",
+          "existing": "Amigos jugando al básquet de noche, a contraluz bajo los focos de la cancha.",
+          "proposed": "Amigos jugando al baloncesto de noche, a contraluz bajo los focos de la pista."
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_feed_mg_shoes/alt",
+      "source": "Cropped photograph of basketball shoes and legs on a court.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Photo recadrée sur des jambes et des baskets sur le terrain.",
+          "proposed": "Photo recadrée sur des jambes et des baskets sur le terrain."
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Spain vocabulary and consistent descriptive terminology.",
+          "existing": "Recorte de unas piernas y zapatillas en la cancha de básquet.",
+          "proposed": "Recorte de unas piernas y zapatillas en la pista de baloncesto."
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_feed_jk_notes/alt",
+      "source": "Open study notebook with handwritten Korean notes.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Cahier ouvert avec des notes manuscrites en coréen.",
+          "proposed": "Cahier ouvert avec des notes manuscrites en coréen."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Cuaderno abierto con apuntes manuscritos en coreano.",
+          "proposed": "Cuaderno abierto con apuntes manuscritos en coreano."
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_feed_yuna_practice/alt",
+      "source": "Dance practice photographed from the side of a studio.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Répétition de danse photographiée depuis le côté du studio.",
+          "proposed": "Répétition de danse photographiée depuis le côté du studio."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Ensayo de danza fotografiado desde un lateral del estudio.",
+          "proposed": "Ensayo de danza fotografiado desde un lateral del estudio."
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_feed_nari_music/alt",
+      "source": "Sheet music and a violin during rehearsal, face out of frame.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Partition et violon pendant une répétition. Visage hors cadre.",
+          "proposed": "Partition et violon pendant une répétition. Visage hors cadre."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Partitura y violín durante un ensayo. La cara queda fuera del encuadre.",
+          "proposed": "Partitura y violín durante un ensayo. La cara queda fuera del encuadre."
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_feed_dahye_robot/alt",
+      "source": "A small electronics prototype with colored jumper wires on a workbench.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Petit prototype électronique avec des fils colorés sur un établi.",
+          "proposed": "Petit prototype électronique avec des fils colorés sur un établi."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Prototipo electrónico con cables de colores en un banco de trabajo.",
+          "proposed": "Prototipo electrónico con cables de colores en un banco de trabajo."
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_feed_sy_friends/alt",
+      "source": "Friends holding photo booth strips after an outing.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Des amis montrent leurs bandes de photos de photomaton après une sortie.",
+          "proposed": "Des amis montrent leurs bandes de photos de photomaton après une sortie."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Amigos con tiras de fotos de una cabina después de salir juntos.",
+          "proposed": "Amigos con tiras de fotos de una cabina después de salir juntos."
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_hoseok_jan24_tteokbokki/alt",
+      "source": "Instagram photo",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Photo Instagram",
+          "proposed": "Photo Instagram"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Foto de Instagram",
+          "proposed": "Foto de Instagram"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_unfiltered_extra_1/alt",
+      "source": "IN OUR INBOX  someone told their entire table their dad bought them a new phone. turns out it belongs to their cousin 💀",
+      "locales": {
+        "fr": {
+          "status": "AUTHOR_REVIEW",
+          "reason": "Higher-priority French wording differs; preserve it pending author review.",
+          "existing": "EN DM  quelqu’un a raconté à toute sa table que son père lui avait acheté un nouveau téléphone. c’est celui de son cousin 💀",
+          "proposed": "EN DM  quelqu’un a raconté à toute sa table que son père lui avait acheté un nouveau téléphone. c’est celui de son cousin 💀",
+          "effectiveLegacy": "DANS NOS DM  quelqu'un a raconté à toute sa table que son père lui avait acheté un nouveau téléphone. apparemment il est à son cousin 💀"
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Native wording and matching displayed card / accessibility text.",
+          "existing": "POR DM  alguien le contó a toda la mesa que su padre le había comprado un teléfono nuevo. resulta que es de su primo 💀",
+          "proposed": "POR DM  alguien le contó a toda la mesa que su padre le había comprado un móvil nuevo. resulta que es de su primo 💀"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_unfiltered_extra_2/alt",
+      "source": "ANONYMOUS SUBMISSION  saw someone take the free sandwiches from the club meeting and put three in their bag",
+      "locales": {
+        "fr": {
+          "status": "AUTHOR_REVIEW",
+          "reason": "Higher-priority French wording differs; preserve it pending author review.",
+          "existing": "ANONYME  j’ai vu quelqu’un prendre les sandwichs gratuits à la réunion du club et en mettre trois dans son sac",
+          "proposed": "ANONYME  j’ai vu quelqu’un prendre les sandwichs gratuits à la réunion du club et en mettre trois dans son sac",
+          "effectiveLegacy": "MESSAGE ANONYME  j'ai vu quelqu'un prendre les sandwichs gratuits de la réunion du club et en mettre trois dans son sac"
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Native wording and matching displayed card / accessibility text.",
+          "existing": "ANÓNIMO  vi a alguien llevarse los sándwiches gratis de la reunión del club y meterse tres en el bolso",
+          "proposed": "ANÓNIMO  vi a alguien coger los sándwiches gratis de la reunión del club y meterse tres en su bolsa"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_unfiltered_extra_3/alt",
+      "source": "FRIDAY ROUNDUP  someone spent the whole week bragging about a date and got left on read at the station",
+      "locales": {
+        "fr": {
+          "status": "AUTHOR_REVIEW",
+          "reason": "Higher-priority French wording differs; preserve it pending author review.",
+          "existing": "RÉCAP DU VENDREDI  une semaine à se vanter d’avoir un date pour finir en vu à la gare",
+          "proposed": "RÉCAP DU VENDREDI  une semaine à se vanter d’avoir un date pour finir en vu à la gare",
+          "effectiveLegacy": "LE BILAN DU VENDREDI  quelqu'un a passé la semaine à se vanter d'un date pour finir laissé en vu à la gare"
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Native wording and matching displayed card / accessibility text.",
+          "existing": "RESUMEN DEL VIERNES  una semana presumiendo de cita para que te dejen en visto en la estación",
+          "proposed": "RESUMEN DEL VIERNES  toda la semana presumiendo de que tenía una cita para acabar en visto en la estación"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_unfiltered_extra_4/alt",
+      "source": "SUBMITTED  my lab partner put the wrong answer on every slide and still asked to present first",
+      "locales": {
+        "fr": {
+          "status": "AUTHOR_REVIEW",
+          "reason": "Higher-priority French wording differs; preserve it pending author review.",
+          "existing": "ON NOUS ÉCRIT  mon binôme de tp a mis une réponse fausse sur chaque diapo et il a quand même demandé à passer en premier",
+          "proposed": "ON NOUS ÉCRIT  mon binôme de tp a mis une réponse fausse sur chaque diapo et il a quand même demandé à passer en premier",
+          "effectiveLegacy": "REÇU EN DM  mon binôme a mis la mauvaise réponse sur chaque diapo et a quand même demandé à présenter en premier"
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Native wording and matching displayed card / accessibility text.",
+          "existing": "NOS CUENTAN  mi compañero de laboratorio puso mal la respuesta en todas las diapositivas y todavía pidió exponer primero",
+          "proposed": "NOS CUENTAN  mi compañero de laboratorio puso la respuesta equivocada en todas las diapositivas y encima pidió exponer primero"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_unfiltered_extra_5/alt",
+      "source": "CLOSE FRIENDS LEAK  you can't post a crying selfie calling everyone fake and then ask the same people to go out on saturday",
+      "locales": {
+        "fr": {
+          "status": "AUTHOR_REVIEW",
+          "reason": "Higher-priority French wording differs; preserve it pending author review.",
+          "existing": "FUITE AMIS PROCHES  tu peux pas poster un selfie en pleurs en disant que tout le monde est faux et proposer aux mêmes gens de sortir samedi",
+          "proposed": "FUITE AMIS PROCHES  tu peux pas poster un selfie en pleurs en disant que tout le monde est faux et proposer aux mêmes gens de sortir samedi",
+          "effectiveLegacy": "FUITE CLOSE FRIENDS  tu peux pas poster un selfie en pleurs en traitant tout le monde d'hypocrites puis proposer aux mêmes personnes de sortir samedi"
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Native wording and matching displayed card / accessibility text.",
+          "existing": "FILTRADO DE MEJORES AMIGOS  no puedes subir una selfi llorando diciendo que todos son unos falsos y después pedirles a los mismos que salgan contigo el sábado",
+          "proposed": "FILTRACIÓN DE MEJORES AMIGOS  no puedes subir un selfi llorando diciendo que todos son unos falsos y después pedirles a los mismos que salgan contigo el sábado"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_unfiltered_extra_6/alt",
+      "source": "COUNCIL WATCH  another meeting where everyone took credit for the work except the people who actually stayed late",
+      "locales": {
+        "fr": {
+          "status": "AUTHOR_REVIEW",
+          "reason": "Higher-priority French wording differs; preserve it pending author review.",
+          "existing": "AU CONSEIL  encore une réunion où tout le monde s’attribue le boulot sauf ceux qui sont restés tard pour le faire",
+          "proposed": "AU CONSEIL  encore une réunion où tout le monde s’attribue le boulot sauf ceux qui sont restés tard pour le faire",
+          "effectiveLegacy": "SURVEILLANCE DU CONSEIL  encore une réunion où tout le monde s'est attribué le mérite sauf ceux qui sont vraiment restés tard"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "EN EL CONSEJO  otra reunión en la que todos se llevaron el mérito menos los que de verdad se quedaron hasta tarde",
+          "proposed": "EN EL CONSEJO  otra reunión en la que todos se llevaron el mérito menos los que de verdad se quedaron hasta tarde"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_sehyun_shared_dosirak/alt",
+      "source": "Opened homemade lunch containers spread across a table.",
+      "locales": {
+        "fr": {
+          "status": "AUTHOR_REVIEW",
+          "reason": "Higher-priority French wording differs; preserve it pending author review.",
+          "existing": "Des boîtes de plats faits maison ouvertes sur une table.",
+          "proposed": "Des boîtes de plats faits maison ouvertes sur une table.",
+          "effectiveLegacy": "Des boîtes de repas faits maison ouvertes sur une table."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Recipientes de comida casera abiertos sobre una mesa.",
+          "proposed": "Recipientes de comida casera abiertos sobre una mesa."
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_gallery_jimin_library_extra/alt",
+      "source": "Instagram photo",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Photo Instagram",
+          "proposed": "Photo Instagram"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Foto de Instagram",
+          "proposed": "Foto de Instagram"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_gallery_jimin_birthday_extra/alt",
+      "source": "Instagram photo",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Photo Instagram",
+          "proposed": "Photo Instagram"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Foto de Instagram",
+          "proposed": "Foto de Instagram"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_gallery_hoseok_tteok/alt",
+      "source": "Instagram photo",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Photo Instagram",
+          "proposed": "Photo Instagram"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Foto de Instagram",
+          "proposed": "Foto de Instagram"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_gallery_hoseok_food/alt",
+      "source": "Instagram photo",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Photo Instagram",
+          "proposed": "Photo Instagram"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Foto de Instagram",
+          "proposed": "Foto de Instagram"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_gallery_jaehyun_night/alt",
+      "source": "Instagram photo",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Photo Instagram",
+          "proposed": "Photo Instagram"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Foto de Instagram",
+          "proposed": "Foto de Instagram"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_gallery_jaehyun_window/alt",
+      "source": "Instagram photo",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Photo Instagram",
+          "proposed": "Photo Instagram"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Foto de Instagram",
+          "proposed": "Foto de Instagram"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_gallery_jaehyun_fit/alt",
+      "source": "Instagram photo",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Photo Instagram",
+          "proposed": "Photo Instagram"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Foto de Instagram",
+          "proposed": "Foto de Instagram"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_gallery_jaehyun_cafe/alt",
+      "source": "Instagram photo",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Photo Instagram",
+          "proposed": "Photo Instagram"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Foto de Instagram",
+          "proposed": "Foto de Instagram"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_j_y_shot1/alt",
+      "source": "Screenshot of Jimin’s chat with “Y.”, 19 July 2024. Three messages from Y., 23:41–23:44: “she's not waking up properly” · “it's what i brought. it's mine” · “if anyone asks i was never here tonight”.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Capture de la conversation de Jimin avec « Y. », 19 juillet 2024. Trois messages de Y., 23 h 41–23 h 44 : « elle se réveille pas vraiment » · « c'est ce que j'ai apporté. c'est à moi » · « si on demande j'étais jamais là ce soir ».",
+          "proposed": "Capture de la conversation de Jimin avec « Y. », 19 juillet 2024. Trois messages de Y., 23 h 41–23 h 44 : « elle se réveille pas vraiment » · « c'est ce que j'ai apporté. c'est à moi » · « si on demande j'étais jamais là ce soir »."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Captura del chat de Jimin con «Y.» del 19 de julio de 2024. Tres mensajes de Y. entre las 23:41 y las 23:44: «no termina de despertarse» · «es lo que traje yo. es mío» · «si preguntan yo no estuve aquí esta noche».",
+          "proposed": "Captura del chat de Jimin con «Y.» del 19 de julio de 2024. Tres mensajes de Y. entre las 23:41 y las 23:44: «no termina de despertarse» · «es lo que traje yo. es mío» · «si preguntan yo no estuve aquí esta noche»."
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_y_seating/alt",
+      "source": "Seating plan for table three at the Min Corporation dinner, 10 February 2026. Min Yoongi is seated next to his father. A handwritten note: “arr. 19:10 — dep. 00:38 (valet)”.",
+      "locales": {
+        "fr": {
+          "status": "REWRITE",
+          "reason": "Match table-plan and evidence terminology.",
+          "existing": "Plan de table de la table trois au dîner de Min Corporation, 10 février 2026. Min Yoongi est assis à côté de son père. Note manuscrite : « arr. 19 h 10 — dép. 0 h 38 (voiturier) ».",
+          "proposed": "Plan de la table n° 3 au dîner de Min Corporation, 10 février 2026. Min Yoongi est assis à côté de son père. Note manuscrite : « arr. 19 h 10 — dép. 0 h 38 (voiturier) »."
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Match table-plan and evidence terminology.",
+          "existing": "Plano de la mesa tres en la cena de Min Corporation del 10 de febrero de 2026. Min Yoongi está al lado de su padre. Nota manuscrita: «llegada 19:10 — salida 00:38 (servicio de estacionamiento)».",
+          "proposed": "Plano de la mesa n.º 3 en la cena de Min Corporation del 10 de febrero de 2026. Min Yoongi está al lado de su padre. Nota manuscrita: «llegada 19:10 — salida 00:38 (servicio de aparcacoches)»."
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_y_frame/alt",
+      "source": "Event photographer’s frame, 21:33, Min Corporation dinner in a Gangnam hotel ballroom. Table three, white cloth, place cards. Min Yoongi (black hair, dark suit, no tie) sits beside his father with his phone held low under the table edge, looking down at it. Other guests mid-conversation; a waiter blurred in the foreground. Warm ballroom light, slight motion blur.",
+      "locales": {
+        "fr": {
+          "status": "REWRITE",
+          "reason": "Natural forensic description and consistent table number.",
+          "existing": "Image du photographe de l’événement, 21 h 33, dîner de Min Corporation dans la salle de bal d’un hôtel de Gangnam. Table trois, nappe blanche, marque-places. Min Yoongi (cheveux noirs, costume sombre, sans cravate) est assis à côté de son père, le téléphone tenu bas sous le bord de la table, les yeux baissés dessus. Les autres convives discutent ; un serveur flou au premier plan. Lumière chaude, léger flou de bouger.",
+          "proposed": "Image du photographe de l’événement, 21 h 33, dîner de Min Corporation dans la salle de bal d’un hôtel de Gangnam. Table n° 3, nappe blanche, marque-places. Min Yoongi (cheveux noirs, costume sombre, sans cravate) est assis à côté de son père, le téléphone à la main sous le bord de la table. Il regarde son écran. Les autres convives discutent ; un serveur flou au premier plan. Lumière chaude, léger flou de bougé."
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Natural forensic description and consistent table number.",
+          "existing": "Foto de las 21:33 en la cena de Min Corporation en el salón de un hotel de Gangnam. Mesa tres, mantel blanco y tarjetas con nombres. Min Yoongi, de pelo negro, traje oscuro y sin corbata, está sentado junto a su padre. Mira el teléfono que sostiene bajo el borde de la mesa. Otros invitados conversan. Un camarero aparece desenfocado en primer plano. Luz cálida y ligero desenfoque de movimiento.",
+          "proposed": "Foto de las 21:33 en la cena de Min Corporation en el salón de un hotel de Gangnam. Mesa n.º 3, mantel blanco y tarjetas con nombres. Min Yoongi, de pelo negro, traje oscuro y sin corbata, está sentado junto a su padre. Mira el teléfono que sostiene bajo el borde de la mesa. Otros invitados conversan. Un camarero aparece desenfocado en primer plano. Luz cálida y ligero desenfoque de movimiento."
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_jae_fair/alt",
+      "source": "Three people under warm string lights at the winter fundraiser, turned away from the camera.",
+      "locales": {
+        "fr": {
+          "status": "REWRITE",
+          "reason": "Fundraiser rather than introducing a market.",
+          "existing": "Trois personnes sous des guirlandes au marché d’hiver, de dos.",
+          "proposed": "Trois personnes sous des guirlandes lumineuses à la collecte de fonds d’hiver, de dos."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Tres personas de espaldas bajo las luces cálidas del evento benéfico de invierno.",
+          "proposed": "Tres personas de espaldas bajo las luces cálidas del evento benéfico de invierno."
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_jae_window/alt",
+      "source": "Late sun through a classroom window.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Le soleil de fin d’après-midi par la fenêtre d’une salle de classe.",
+          "proposed": "Le soleil de fin d’après-midi par la fenêtre d’une salle de classe."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Luz de la tarde a través de la ventana de un aula.",
+          "proposed": "Luz de la tarde a través de la ventana de un aula."
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_jae_hoodie/alt",
+      "source": "A screenshot of a hoodie order confirmation.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Une capture d’écran de la confirmation d’une commande de sweat.",
+          "proposed": "Une capture d’écran de la confirmation d’une commande de sweat."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Captura de la confirmación de un pedido de una sudadera con capucha.",
+          "proposed": "Captura de la confirmación de un pedido de una sudadera con capucha."
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_jae_storage/alt",
+      "source": "A screenshot of an almost full phone storage screen.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Une capture de l’écran de stockage, presque plein.",
+          "proposed": "Une capture de l’écran de stockage, presque plein."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Captura de la pantalla de almacenamiento de un teléfono casi lleno.",
+          "proposed": "Captura de la pantalla de almacenamiento de un teléfono casi lleno."
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_jae_city/alt",
+      "source": "City lights at night from a high window.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Les lumières de la ville la nuit, depuis une fenêtre en hauteur.",
+          "proposed": "Les lumières de la ville la nuit, depuis une fenêtre en hauteur."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Luces de la ciudad de noche desde una ventana alta.",
+          "proposed": "Luces de la ciudad de noche desde una ventana alta."
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_mg_win/alt",
+      "source": "An empty gym after a game, the lights still on.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Un gymnase vide après un match, lumières encore allumées.",
+          "proposed": "Un gymnase vide après un match, lumières encore allumées."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Gimnasio vacío después de un partido, con las luces encendidas.",
+          "proposed": "Gimnasio vacío después de un partido, con las luces encendidas."
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_mg_score/alt",
+      "source": "A scoreboard: home 54, guest 56.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Un tableau d’affichage : domicile 54, visiteurs 56.",
+          "proposed": "Un tableau d’affichage : domicile 54, visiteurs 56."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Marcador. Local 54, visitante 56.",
+          "proposed": "Marcador. Local 54, visitante 56."
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_mg_tteok/alt",
+      "source": "A plate of tteokbokki.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Une assiette de tteokbokki.",
+          "proposed": "Une assiette de tteokbokki."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Un plato de tteokbokki.",
+          "proposed": "Un plato de tteokbokki."
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_mg_card/alt",
+      "source": "A child’s drawing for “Coach Gyu”.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Un dessin d’enfant pour « Coach Gyu ».",
+          "proposed": "Un dessin d’enfant pour « Coach Gyu »."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Dibujo de un niño para el «entrenador Gyu».",
+          "proposed": "Dibujo de un niño para el «entrenador Gyu»."
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_jae_plan/alt",
+      "source": "A hand-drawn plan for a yearbook page.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Le plan dessiné à la main d’une page de l’album de promo.",
+          "proposed": "Le plan dessiné à la main d’une page de l’album de promo."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Boceto a mano de una página del anuario.",
+          "proposed": "Boceto a mano de una página del anuario."
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_mg_drills/alt",
+      "source": "A drill sheet for the Saturday children’s session.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Une fiche d’exercices pour la séance des enfants du samedi.",
+          "proposed": "Une fiche d’exercices pour la séance des enfants du samedi."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Hoja de ejercicios para el entrenamiento infantil del sábado.",
+          "proposed": "Hoja de ejercicios para el entrenamiento infantil del sábado."
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_roll_school_door/alt",
+      "source": "Hanseong Academy",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Académie Hanseong",
+          "proposed": "Académie Hanseong"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Academia Hanseong",
+          "proposed": "Academia Hanseong"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_roll_river_memory/alt",
+      "source": "Han River",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Fleuve Han",
+          "proposed": "Fleuve Han"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Río Han",
+          "proposed": "Río Han"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_roll_sol_film/alt",
+      "source": "A roll of photographic film.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Une pellicule photo.",
+          "proposed": "Une pellicule photo."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Un rollo de película fotográfica.",
+          "proposed": "Un rollo de película fotográfica."
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_roll_bus_crossing/alt",
+      "source": "Han River",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Fleuve Han",
+          "proposed": "Fleuve Han"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Río Han",
+          "proposed": "Río Han"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_roll_last_cookies/alt",
+      "source": "Winter fundraiser",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Soirée caritative d’hiver",
+          "proposed": "Soirée caritative d’hiver"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Evento benéfico de invierno",
+          "proposed": "Evento benéfico de invierno"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_roll_kids_session/alt",
+      "source": "Basketball",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Basket",
+          "proposed": "Basket"
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Spain vocabulary and consistent descriptive terminology.",
+          "existing": "Básquet",
+          "proposed": "Baloncesto"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_roll_window_print/alt",
+      "source": "Seoul",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Séoul",
+          "proposed": "Séoul"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Seúl",
+          "proposed": "Seúl"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_roll_last_train/alt",
+      "source": "Seoul",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Séoul",
+          "proposed": "Séoul"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Seúl",
+          "proposed": "Seúl"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_roll_family_shop/alt",
+      "source": "Kimbap",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Kimbap",
+          "proposed": "Kimbap"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Kimbap",
+          "proposed": "Kimbap"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_roll_after_game/alt",
+      "source": "Basketball",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Basket",
+          "proposed": "Basket"
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Spain vocabulary and consistent descriptive terminology.",
+          "existing": "Básquet",
+          "proposed": "Baloncesto"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_roll_court_coffee/alt",
+      "source": "Iced coffee",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Café glacé",
+          "proposed": "Café glacé"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Café con hielo",
+          "proposed": "Café con hielo"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_roll_court_milk/alt",
+      "source": "Banana milk",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Lait à la banane",
+          "proposed": "Lait à la banane"
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Spain food vocabulary.",
+          "existing": "Leche de banana",
+          "proposed": "Leche con sabor a plátano"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_roll_river_roll/alt",
+      "source": "Kimbap",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Kimbap",
+          "proposed": "Kimbap"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Kimbap",
+          "proposed": "Kimbap"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_roll_after_practice/alt",
+      "source": "Studio B",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Studio B",
+          "proposed": "Studio B"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Estudio B",
+          "proposed": "Estudio B"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_roll_second_milk/alt",
+      "source": "Banana milk",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Lait à la banane",
+          "proposed": "Lait à la banane"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Leche de banana",
+          "proposed": "Leche de banana"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_roll_cleared_shelf/alt",
+      "source": "Books",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Livres",
+          "proposed": "Livres"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Libros",
+          "proposed": "Libros"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_roll_dorm_tin/alt",
+      "source": "Kimbap",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Kimbap",
+          "proposed": "Kimbap"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Kimbap",
+          "proposed": "Kimbap"
+        }
+      }
+    }
+  ]
+}
