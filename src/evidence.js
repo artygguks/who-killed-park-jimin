@@ -431,7 +431,7 @@
     return view(html, { grouped: true });
   }
   function requestView(r) {
-    var q = NS.rec('requests', r.id); if (!q) return view(h.nav({ back: '' }) + NS.h.empty('Request unavailable'));
+    var q = NS.rec('requests', r.id); if (!q || (!NS.S.reqDone[q.id] && !NS.okReal(q.req))) return view(h.nav({ back: '' }) + NS.h.empty('Request unavailable'));
     var isDone = !!NS.S.reqDone[q.id];
     var fb = (NS.S.reqFb || {})[q.id];
     var html = h.nav({ back: 'Leads', title: q.title }) + '<div class="scroll evi">' + big(q.title, isDone ? 'Closed' : 'Open lead') +
