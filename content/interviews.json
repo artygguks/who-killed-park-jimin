@@ -4,7 +4,13 @@
     "who": "hoseok",
     "title": "Follow-up · Jung Hoseok",
     "sub": "Interview room 2",
-    "req": "req:r_last",
+    "req": [
+      "req:r_last",
+      "lead_photo_reported",
+      "lead_yoongi_reported",
+      "in:hoseok",
+      "heard:a_int_hoseok"
+    ],
     "doc": "d_iv_hoseok",
     "intro": [
       {
@@ -334,7 +340,11 @@
     "who": "jaehyun",
     "title": "Follow-up · Lee Jaehyun",
     "sub": "Interview room 2 · father present",
-    "req": "phase:2",
+    "req": [
+      "phase:2",
+      "lead_photo_open",
+      "heard:a_int_jaehyun"
+    ],
     "doc": "d_iv_jaehyun",
     "intro": [
       {
@@ -916,7 +926,11 @@
     "who": "yoongi",
     "title": "Follow-up · Min Yoongi",
     "sub": "Interview room 1",
-    "req": "phase:2",
+    "req": [
+      "phase:2",
+      "lead_yoongi_open",
+      "heard:a_int_yoongi"
+    ],
     "doc": "d_iv_yoongi",
     "intro": [
       {
@@ -1350,7 +1364,12 @@
     "who": "taehyung",
     "title": "Follow-up · Kim Taehyung",
     "sub": "Interview room 2",
-    "req": "in:taehyung",
+    "req": [
+      "in:taehyung",
+      "lead_photo_reported",
+      "lead_yoongi_reported",
+      "heard:a_int_tae"
+    ],
     "doc": "d_iv_taehyung",
     "intro": [
       {
@@ -1627,7 +1646,11 @@
     "who": "mingyu",
     "title": "Follow-up · Kim Mingyu",
     "sub": "Interview room 1",
-    "req": "req:r_sehyun",
+    "req": [
+      "req:r_sehyun",
+      "phase:6",
+      "heard:a_int_mingyu"
+    ],
     "doc": "d_iv_mingyu",
     "intro": [
       {
