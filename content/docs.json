@@ -75,7 +75,10 @@
     "t": "2026-03-13T22:40",
     "kind": "Report",
     "body": "**Subject:** Park Jimin, 17\n**Investigating officers:** Det. Kim Seokjin (lead), Det. Kim Namjoon\n\n**Findings.** The deceased fell from the roof of the Main Building, Hanseong Academy, on the evening of 10 February 2026. Evidence at the scene is consistent with a self-inflicted fall. Toxicology negative. No defensive injuries. No witnesses. Roof cameras out of service.\n\nInterviews describe a student under significant social and family pressure.\n\n**Conclusion.** Suicide. **No signs of foul play.**\n\n**Recommendation.** Case closed. Hanseong Academy to review student wellbeing provision.",
-    "id": "d_nj_official"
+    "id": "d_nj_official",
+    "req": [
+      "final_reports_delivered"
+    ]
   },
   "d_nj_conf": {
     "device": "namjoon",
@@ -87,7 +90,10 @@
     "kind": "Report",
     "conf": "CONFIDENTIAL · DRAFT · DO NOT FILE WITHOUT AUTHORISATION",
     "body": "**Finding.** The evidence supports the conclusion that Park Jimin was killed by **Det. Kim Seokjin** on the evening of 10 February 2026, and that the scene was staged to resemble suicide.\n\n**Relationship.** Kim Seokjin is the older half-brother of Choi Sehyun (d. 15 Feb 2025). Family registry confirms the same mother, Kim Mira. Not disclosed to the department.\n\n**Motive.** The entrance camera records three people entering together and leaving eighteen minutes later. Taehyung identifies Jimin among them. Mingyu places himself and Jimin in the building. They left eight minutes before Sehyun’s estimated fall. What happened upstairs remains unverified at the date of this report. Private messages document sustained harassment. Seokjin collected records and asked the department to reopen the case in November 2025. It declined.\n\n**Opportunity.** Vehicle 12가 3456 in the east visitor lot 19:41–21:47. Guard saw a detective badge with a student around 21:08 and reported it to Det. Kim S., who left it out of the statement. Deleted voice memo recorded in the same lot at 19:46. The deceased’s unsent draft at 21:09 describes being taken to the roof by a detective.\n\n**Staging.** Shoes placed at the edge. Post-mortem note on arm repositioning omitted from the interim summary.\n\n**After.** 11 Feb 03:10, two hours before the body was found, a message to the deceased brother’s number: “It’s done.”\n\n**Recommendation.** Arrest and charge.",
-    "id": "d_nj_conf"
+    "id": "d_nj_conf",
+    "req": [
+      "final_reports_delivered"
+    ]
   },
   "d_nj_timeline": {
     "device": "namjoon",
@@ -233,7 +239,10 @@
     "folder": "Statements",
     "ref": "Taken by Det. Kim N.",
     "t": "2026-03-04T11:30",
-    "req": "fullext",
+    "req": [
+      "fullext",
+      "extraction_docs_delivered"
+    ],
     "kind": "Statement",
     "body": "**Q:** In February you told us “a couple of visitors”. Who?\n**A:** Around nine, a man showed me a police badge. He said he had follow-up questions about an old case and the student was with him. Polite boy. I looked at the badge, not the face.\n\n**Q:** Did you tell anyone?\n**A:** I told the detective who took my statement that morning. He said it would have been one of their team, and not to worry about it.\n\n**Q:** Which detective?\n**A:** The older one. Kim.\n\n*(This is not in the 11 February statement.)*",
     "id": "d_guard2"
@@ -245,7 +254,10 @@
     "folder": "Records",
     "ref": "Hanseong Facilities",
     "t": "2026-03-04T12:10",
-    "req": "fullext",
+    "req": [
+      "fullext",
+      "extraction_docs_delivered"
+    ],
     "kind": "Log",
     "body": "Plate-recognition camera, east visitor lot (not connected to the Main Building system).\n\n| Plate | In | Out |\n|---|---|---|\n| 34나 8812 (staff) | 07:58 | 18:30 |\n| 51다 0021 (delivery) | 16:10 | 16:24 |\n| **12가 3456** | **19:41** | **21:47** |\n| 22라 9090 (staff) | 20:02 | 22:15 |\n\n*12가 3456 is registered to Kim Seokjin (personnel record, on-duty parking).*",
     "id": "d_parking"
@@ -257,7 +269,10 @@
     "folder": "Records",
     "ref": "Evidence Lab",
     "t": "2026-03-04T13:00",
-    "req": "fullext",
+    "req": [
+      "fullext",
+      "extraction_docs_delivered"
+    ],
     "kind": "Lab note",
     "body": "Full physical extraction completed at the request of Det. Kim N.\n\nRecovered:\n- an **unsent draft** in the conversation with Jung Hoseok (keyboard cache, typed 10 Feb 21:09)\n- messages deleted on this device from 15 Feb 2025 in the group “center table 🍽”\n- deleted messages from 16 Feb 2025 in the conversation with Kim Taehyung\n- one photo from Recently Deleted (27 Jan 2026)\n\nThe working copy has been updated.",
     "id": "d_fullext"
@@ -411,7 +426,10 @@
     "title": "Access control export — admin wing, 10 Feb 2026",
     "ref": "Forwarded to Det. Kim N. on request",
     "t": "2026-02-11T08:55",
-    "req": "req:r_jae_night",
+    "req": [
+      "req:r_jae_night",
+      "jae_doors_delivered"
+    ],
     "body": "**Admin wing · card and code readers · Tuesday 10 February 2026, 18:00–24:00.** Exported on 11 February at 08:55 at Ms Ahn’s request. Forwarded by the principal’s office on 21 February.\n\n| Time | Door | Credential | Event |\n|---|---|---|---|\n| 18:42 | Main entrance (courtyard side) | Staff 2210 · Kang M. | Exit |\n| 19:05 | Main entrance (courtyard side) | Cleaning contractor | Entry |\n| 19:51 | Main entrance (courtyard side) | Cleaning contractor | Exit · night mode set |\n| 21:11 | Rear door, counselling corridor | Code 4471 · Ahn J. | Entry |\n| 21:34 | Rear door, counselling corridor | Code 4471 · Ahn J. | Exit |\n\n*Facilities note.* Readers are fitted to the admin wing only. Teaching buildings, including the Main Building, are not logged. The rear door opens onto the staff car park path to the residence halls and cannot be seen from the main courtyard. Ms Ahn states she was at home in Bundang on the evening of 10 February."
   },
   "lx_d_ahn": {
@@ -423,7 +441,10 @@
     "title": "Counselling office — report and reply, 11 Feb 2026",
     "ref": "Forwarded to Det. Kim N. on request",
     "t": "2026-02-11T08:31",
-    "req": "req:r_jae_night",
+    "req": [
+      "req:r_jae_night",
+      "jae_ahn_delivered"
+    ],
     "body": "**From:** Ahn Jiwon, School counsellor · **To:** Principal Kang Minho · 11 Feb 2026, 08:10\n\nMy office was opened last night. My appointment book had been taken out of the drawer and left on the desk, and the cabinet with student files was unlocked. As far as I can tell nothing is missing. I have not given my code to anyone. Could facilities check the door log?\n\n**From:** Kang Minho · **To:** Ahn Jiwon · 11 Feb 2026, 08:31\n\nThank you, Ms Ahn. Given this morning’s news, please keep this between us for now. The police will be with us all day and I don’t want it confused with what has happened. I have asked facilities to export the log.\n\n*Forwarded by the principal’s office on 21 February at the request of Det. Kim N.*"
   },
   "d_stmt_jaehyun": {
