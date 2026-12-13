@@ -1,0 +1,1359 @@
+{
+  "baseline": "d043fccea48fa754e1bbb868d3e81143517c832c",
+  "scope": "Contextual textual AI review of narrative/iv2.json; not native human certification",
+  "fields": 71,
+  "languageValues": 142,
+  "changed": 23,
+  "protected": 0,
+  "rows": [
+    {
+      "key": "interviews/iv_yoongi/title",
+      "source": "Follow-up · Min Yoongi",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Nouvelle audition · Min Yoongi",
+          "proposed": "Nouvelle audition · Min Yoongi",
+          "effective": "Nouvelle audition · Min Yoongi"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Segunda entrevista · Min Yoongi",
+          "proposed": "Segunda entrevista · Min Yoongi"
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_yoongi/sub",
+      "source": "Interview room 1",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Salle d’audition 1",
+          "proposed": "Salle d’audition 1",
+          "effective": "Salle d’audition 1"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Sala de entrevistas 1",
+          "proposed": "Sala de entrevistas 1"
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_yoongi/intro/0/x",
+      "source": "Min Yoongi. I want to go back to the party at the house by the sea.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Min Yoongi. J’aimerais revenir sur la soirée dans la maison en bord de mer.",
+          "proposed": "Min Yoongi. J’aimerais revenir sur la soirée dans la maison en bord de mer.",
+          "effective": "Min Yoongi. J’aimerais revenir sur la soirée dans la maison en bord de mer."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Min Yoongi. Quiero volver a la fiesta de la casa de la playa.",
+          "proposed": "Min Yoongi. Quiero volver a la fiesta de la casa de la playa."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_yoongi/intro/1/x",
+      "source": "Min Yoongi came back on his own. No lawyer. He says he doesn't need one.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Min Yoongi est revenu de lui-même. Sans avocat. Il dit qu’il n’en a pas besoin.",
+          "proposed": "Min Yoongi est revenu de lui-même. Sans avocat. Il dit qu’il n’en a pas besoin.",
+          "effective": "Min Yoongi est revenu de lui-même. Sans avocat. Il dit qu’il n’en a pas besoin."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Min Yoongi ha vuelto por su cuenta. Viene sin abogado. Dice que no le hace falta.",
+          "proposed": "Min Yoongi ha vuelto por su cuenta. Viene sin abogado. Dice que no le hace falta."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_yoongi/intro/2/x",
+      "source": "Again? I already told you where I was on Tuesday.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Encore ? Je vous ai déjà dit où j'étais mardi.",
+          "proposed": "Encore ? Je vous ai déjà dit où j'étais mardi.",
+          "effective": "Encore ? Je vous ai déjà dit où j'étais mardi."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "¿Otra vez? Ya le dije dónde estaba el martes.",
+          "proposed": "¿Otra vez? Ya le dije dónde estaba el martes."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_yoongi/steps/0/qs/0/q",
+      "source": "Why did he keep your number after you graduated?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Pourquoi a-t-il gardé votre numéro après votre départ du lycée ?",
+          "proposed": "Pourquoi a-t-il gardé votre numéro après votre départ du lycée ?",
+          "effective": "Pourquoi a-t-il gardé votre numéro après votre départ du lycée ?"
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Contextual spoken register, formal address, clue precision or natural phrasing.",
+          "existing": "¿Por qué conservó tu número cuando terminaste el colegio?",
+          "proposed": "¿Por qué conservó su número cuando terminó el colegio?"
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_yoongi/steps/0/qs/0/a/0/x",
+      "source": "He wanted something from me. We weren't friends.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Il avait besoin d'un truc que je pouvais lui fournir. On était pas amis.",
+          "proposed": "Il avait besoin d'un truc que je pouvais lui fournir. On était pas amis.",
+          "effective": "Il avait besoin d'un truc que je pouvais lui fournir. On était pas amis."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Quería algo de mí. No éramos amigos.",
+          "proposed": "Quería algo de mí. No éramos amigos."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_yoongi/steps/0/qs/1/q",
+      "source": "What did he do when you turned him down on the seventh?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Comment a-t-il réagi quand vous lui avez dit non le 7 ?",
+          "proposed": "Comment a-t-il réagi quand vous lui avez dit non le 7 ?",
+          "effective": "Comment a-t-il réagi quand vous lui avez dit non le 7 ?"
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Contextual spoken register, formal address, clue precision or natural phrasing.",
+          "existing": "¿Qué hizo cuando le dijiste que no el día siete?",
+          "proposed": "¿Qué hizo cuando le dijo que no el día siete?"
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_yoongi/steps/0/qs/1/a/0/x",
+      "source": "He asked when I'd have more. I told him not to wait. I thought that was pretty clear.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Il m’a demandé quand j’en aurais à nouveau. Je lui ai dit de pas attendre. Ça me paraissait assez clair.",
+          "proposed": "Il m’a demandé quand j’en aurais à nouveau. Je lui ai dit de pas attendre. Ça me paraissait assez clair.",
+          "effective": "Il m’a demandé quand j’en aurais à nouveau. Je lui ai dit de pas attendre. Ça me paraissait assez clair."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Me preguntó cuándo iba a tener más. Le dije que no me esperara. Creí que había quedado bastante claro.",
+          "proposed": "Me preguntó cuándo iba a tener más. Le dije que no me esperara. Creí que había quedado bastante claro."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_yoongi/steps/0/qs/2/q",
+      "source": "Why tell Hoseok someone killed him?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Pourquoi avoir dit à Hoseok que quelqu’un l’avait tué ?",
+          "proposed": "Pourquoi avoir dit à Hoseok que quelqu’un l’avait tué ?",
+          "effective": "Pourquoi avoir dit à Hoseok que quelqu’un l’avait tué ?"
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Contextual spoken register, formal address, clue precision or natural phrasing.",
+          "existing": "¿Por qué le dijiste a Hoseok que alguien lo había matado?",
+          "proposed": "¿Por qué le dijo a Hoseok que alguien lo había matado?"
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_yoongi/steps/0/qs/2/a/0/x",
+      "source": "He kept going on about being late. I knew he’d spend the rest of his life thinking he could’ve stopped him.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Il arrêtait pas de dire qu’il était en retard. Je savais qu’il allait passer sa vie à se dire qu’il aurait pu l’en empêcher.",
+          "proposed": "Il arrêtait pas de dire qu’il était en retard. Je savais qu’il allait passer sa vie à se dire qu’il aurait pu l’en empêcher.",
+          "effective": "Il arrêtait pas de dire qu’il était en retard. Je savais qu’il allait passer sa vie à se dire qu’il aurait pu l’en empêcher."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "No paraba de repetir que había llegado tarde. Sabía que se iba a pasar la vida pensando que podía haberlo evitado.",
+          "proposed": "No paraba de repetir que había llegado tarde. Sabía que se iba a pasar la vida pensando que podía haberlo evitado."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_yoongi/steps/0/qs/2/a/1/x",
+      "source": "I don't think Jimin jumped. That's what I told him.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Je pense pas que Jimin ait sauté. C’est ce que je lui ai dit.",
+          "proposed": "Je pense pas que Jimin ait sauté. C’est ce que je lui ai dit.",
+          "effective": "Je pense pas que Jimin ait sauté. C’est ce que je lui ai dit."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "No creo que Jimin haya saltado. Eso le dije.",
+          "proposed": "No creo que Jimin haya saltado. Eso le dije."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_yoongi/steps/1/claim/0/x",
+      "source": "Did anyone ever get hurt at those parties?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Quelqu’un a-t-il déjà été blessé à ces soirées ?",
+          "proposed": "Quelqu’un a-t-il déjà été blessé à ces soirées ?",
+          "effective": "Quelqu’un a-t-il déjà été blessé à ces soirées ?"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "¿Alguna vez le pasó algo a alguien en esas fiestas?",
+          "proposed": "¿Alguna vez le pasó algo a alguien en esas fiestas?"
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_yoongi/steps/1/claim/1/x",
+      "source": "No. Nobody got hurt. It was just a party.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Non. Personne s'est fait mal. C'était juste une soirée.",
+          "proposed": "Non. Personne s'est fait mal. C'était juste une soirée.",
+          "effective": "Non. Personne s'est fait mal. C'était juste une soirée."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "No. A nadie. Era una fiesta y ya.",
+          "proposed": "No. A nadie. Era una fiesta y ya."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_yoongi/steps/1/ok/0/x",
+      "source": "July. At the house. One of the sophomores. She was on the floor and she couldn't really talk.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "En juillet. À la maison. Une des élèves de seconde. Elle était par terre et elle arrivait pas vraiment à parler.",
+          "proposed": "En juillet. À la maison. Une des élèves de seconde. Elle était par terre et elle arrivait pas vraiment à parler.",
+          "effective": "En juillet. À la maison. Une des élèves de seconde. Elle était par terre et elle arrivait pas vraiment à parler."
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Contextual spoken register, formal address, clue precision or natural phrasing.",
+          "existing": "En julio. En la casa. Una chica del curso inferior. Estaba en el suelo y apenas podía hablar.",
+          "proposed": "En julio. En la casa. Una chica de primero. Estaba en el suelo y apenas podía hablar."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_yoongi/steps/1/ok/1/x",
+      "source": "Tae said we needed to take her to hospital. Jimin wouldn't. He sent her home in a car. I didn't even have her number to see if she was alright afterwards.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Tae a dit qu'il fallait l'emmener à l'hôpital. Jimin a refusé. Il l'a renvoyée chez elle en voiture. J'avais même pas son numéro pour savoir si elle allait bien après.",
+          "proposed": "Tae a dit qu'il fallait l'emmener à l'hôpital. Jimin a refusé. Il l'a renvoyée chez elle en voiture. J'avais même pas son numéro pour savoir si elle allait bien après.",
+          "effective": "Tae a dit qu'il fallait l'emmener à l'hôpital. Jimin a refusé. Il l'a renvoyée chez elle en voiture. J'avais même pas son numéro pour savoir si elle allait bien après."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Tae dijo que había que llevarla al hospital. Jimin no quiso. La mandó a casa en un coche. Yo ni siquiera tenía su número para preguntarle después si estaba bien.",
+          "proposed": "Tae dijo que había que llevarla al hospital. Jimin no quiso. La mandó a casa en un coche. Yo ni siquiera tenía su número para preguntarle después si estaba bien."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_yoongi/steps/1/ok/2/x",
+      "source": "I was the oldest there. I should've called someone. I know that.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "J'étais le plus vieux là-bas. J'aurais dû appeler quelqu'un. Je le sais.",
+          "proposed": "J'étais le plus vieux là-bas. J'aurais dû appeler quelqu'un. Je le sais.",
+          "effective": "J'étais le plus vieux là-bas. J'aurais dû appeler quelqu'un. Je le sais."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Yo era el mayor. Tendría que haber llamado a alguien. Ya lo sé.",
+          "proposed": "Yo era el mayor. Tendría que haber llamado a alguien. Ya lo sé."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_yoongi/steps/1/press/0/x",
+      "source": "Nobody?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Personne ?",
+          "proposed": "Personne ?",
+          "effective": "Personne ?"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "¿A nadie?",
+          "proposed": "¿A nadie?"
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_yoongi/steps/1/press/1/x",
+      "source": "That's what I said.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "C'est ce que j'ai dit.",
+          "proposed": "C'est ce que j'ai dit.",
+          "effective": "C'est ce que j'ai dit."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Eso dije.",
+          "proposed": "Eso dije."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_yoongi/steps/1/bad",
+      "source": "Yoongi glances at it. “That's not what you think it is.”",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Yoongi y jette un œil. « C’est pas ce que vous croyez. »",
+          "proposed": "Yoongi y jette un œil. « C’est pas ce que vous croyez. »",
+          "effective": "Yoongi y jette un œil. « C’est pas ce que vous croyez. »"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Yoongi le echa un vistazo. «No es lo que usted cree».",
+          "proposed": "Yoongi le echa un vistazo. «No es lo que usted cree»."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_yoongi/steps/1/skip/0/x",
+      "source": "Are we finished?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "On a terminé ?",
+          "proposed": "On a terminé ?",
+          "effective": "On a terminé ?"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "¿Terminamos?",
+          "proposed": "¿Terminamos?"
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_yoongi/steps/1/help/0",
+      "source": "Something happened at the sea house party in July 2024. Three different people texted about it the next morning.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Il s’est passé quelque chose à la soirée de la maison au bord de la mer en juillet 2024. Trois personnes en ont parlé par message le lendemain matin.",
+          "proposed": "Il s’est passé quelque chose à la soirée de la maison au bord de la mer en juillet 2024. Trois personnes en ont parlé par message le lendemain matin.",
+          "effective": "Il s’est passé quelque chose à la soirée de la maison au bord de la mer en juillet 2024. Trois personnes en ont parlé par message le lendemain matin."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Pasó algo en la fiesta de la casa de la playa en julio de 2024. A la mañana siguiente, tres personas distintas escribieron sobre el tema.",
+          "proposed": "Pasó algo en la fiesta de la casa de la playa en julio de 2024. A la mañana siguiente, tres personas distintas escribieron sobre el tema."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_yoongi/steps/1/help/1",
+      "source": "Jimin's phone, Messages, Min Yoongi, 20 July 2024: “the sophomore girl from last night. she ok?” Save it.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Dans les messages de Jimin, ouvre la conversation avec Min Yoongi au 20 juillet 2024. Enregistre « la fille de seconde d'hier soir. elle va bien ? ».",
+          "proposed": "Dans les messages de Jimin, ouvre la conversation avec Min Yoongi au 20 juillet 2024. Enregistre « la fille de seconde d'hier soir. elle va bien ? ».",
+          "effective": "Dans les messages de Jimin, ouvre la conversation avec Min Yoongi au 20 juillet 2024. Enregistre « la fille de seconde d'hier soir. elle va bien ? »."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "En el teléfono de Jimin, abre la conversación con Min Yoongi del 20 de julio de 2024. Guarda «la chica de primero de anoche. está bien?».",
+          "proposed": "En el teléfono de Jimin, abre la conversación con Min Yoongi del 20 de julio de 2024. Guarda «la chica de primero de anoche. está bien?»."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_yoongi/steps/1/challenge/denial/0/x",
+      "source": "You weren't there. People exaggerate when they're drunk.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Vous étiez pas là. Les gens exagèrent quand ils ont bu.",
+          "proposed": "Vous étiez pas là. Les gens exagèrent quand ils ont bu.",
+          "effective": "Vous étiez pas là. Les gens exagèrent quand ils ont bu."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Usted no estaba ahí. Cuando la gente bebe, exagera.",
+          "proposed": "Usted no estaba ahí. Cuando la gente bebe, exagera."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_yoongi/steps/1/challenge/denial/1/x",
+      "source": "She went home. That's all I'm saying.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Elle est rentrée chez elle. J’en dirai pas plus.",
+          "proposed": "Elle est rentrée chez elle. J’en dirai pas plus.",
+          "effective": "Elle est rentrée chez elle. J’en dirai pas plus."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Se fue a casa. Es todo lo que voy a decir.",
+          "proposed": "Se fue a casa. Es todo lo que voy a decir."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_yoongi/steps/1/challenge/rounds/0/0/label",
+      "source": "Was she able to leave on her own?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Elle était capable de partir toute seule ?",
+          "proposed": "Elle était capable de partir toute seule ?",
+          "effective": "Elle était capable de partir toute seule ?"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "¿Podía irse por su cuenta?",
+          "proposed": "¿Podía irse por su cuenta?"
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_yoongi/steps/1/challenge/rounds/0/0/lines/0/x",
+      "source": "...I don't remember exactly.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "...Je me rappelle pas exactement.",
+          "proposed": "...Je me rappelle pas exactement.",
+          "effective": "...Je me rappelle pas exactement."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "...No me acuerdo bien.",
+          "proposed": "...No me acuerdo bien."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_yoongi/steps/1/challenge/rounds/0/1/label",
+      "source": "If everything was fine, why were people asking for medical help?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Si tout allait bien, pourquoi des gens demandaient des secours ?",
+          "proposed": "Si tout allait bien, pourquoi des gens demandaient des secours ?",
+          "effective": "Si tout allait bien, pourquoi des gens demandaient des secours ?"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Si todo iba bien, ¿por qué pedían atención médica?",
+          "proposed": "Si todo iba bien, ¿por qué pedían atención médica?"
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_yoongi/steps/1/challenge/rounds/0/1/lines/0/x",
+      "source": "Taehyung panics. He always did.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Taehyung panique. Il a toujours été comme ça.",
+          "proposed": "Taehyung panique. Il a toujours été comme ça.",
+          "effective": "Taehyung panique. Il a toujours été comme ça."
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Contextual spoken register, formal address, clue precision or natural phrasing.",
+          "existing": "Taehyung se asusta enseguida. Siempre fue así.",
+          "proposed": "Taehyung se agobia enseguida. Siempre ha sido así."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_yoongi/steps/1/challenge/rounds/0/2/label",
+      "source": "You knew something was wrong. Don't insult my intelligence.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Vous saviez que quelque chose n’allait pas. Ne me prenez pas pour un idiot.",
+          "proposed": "Vous saviez que quelque chose n’allait pas. Ne me prenez pas pour un idiot.",
+          "effective": "Vous saviez que quelque chose n’allait pas. Ne me prenez pas pour un idiot."
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Contextual spoken register, formal address, clue precision or natural phrasing.",
+          "existing": "Sabías que algo iba mal. No me tomes por idiota.",
+          "proposed": "Sabía que algo iba mal. No me tome por idiota."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_yoongi/steps/1/challenge/rounds/0/2/lines/0/x",
+      "source": "Then write whatever the fuck you want. Why am I here?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Alors écrivez ce que vous voulez, putain. Je suis là pourquoi ?",
+          "proposed": "Alors écrivez ce que vous voulez, putain. Je suis là pourquoi ?",
+          "effective": "Alors écrivez ce que vous voulez, putain. Je suis là pourquoi ?"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Entonces escriba lo que le dé la gana. ¿Qué hago aquí?",
+          "proposed": "Entonces escriba lo que le dé la gana. ¿Qué hago aquí?"
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_yoongi/steps/1/challenge/rounds/0/3/label",
+      "source": "Wait for the witness to speak.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Laisser le témoin reprendre la parole.",
+          "proposed": "Laisser le témoin reprendre la parole.",
+          "effective": "Laisser le témoin reprendre la parole."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Esperar a que hable.",
+          "proposed": "Esperar a que hable."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_yoongi/steps/1/challenge/rounds/0/3/lines/0/x",
+      "source": "Who's actually going to see this recording?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Qui va écouter cet enregistrement exactement ?",
+          "proposed": "Qui va écouter cet enregistrement exactement ?",
+          "effective": "Qui va écouter cet enregistrement exactement ?"
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Contextual spoken register, formal address, clue precision or natural phrasing.",
+          "existing": "A ver, ¿quién va a ver esta grabación?",
+          "proposed": "A ver, ¿quién va a tener acceso a esta grabación?"
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_yoongi/steps/1/challenge/rounds/1/0/label",
+      "source": "No assumptions. What was she doing when you saw her?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Sans suppositions. Qu’est-ce qu’elle faisait quand vous l’avez vue ?",
+          "proposed": "Sans suppositions. Qu’est-ce qu’elle faisait quand vous l’avez vue ?",
+          "effective": "Sans suppositions. Qu’est-ce qu’elle faisait quand vous l’avez vue ?"
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Contextual spoken register, formal address, clue precision or natural phrasing.",
+          "existing": "Sin suposiciones. ¿Qué hacía cuando la viste?",
+          "proposed": "Sin suposiciones. ¿Qué hacía cuando la vio?"
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_yoongi/steps/1/challenge/rounds/1/0/lines/0/x",
+      "source": "She couldn't keep her eyes open. Okay?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Elle arrivait pas à garder les yeux ouverts. D’accord ?",
+          "proposed": "Elle arrivait pas à garder les yeux ouverts. D’accord ?",
+          "effective": "Elle arrivait pas à garder les yeux ouverts. D’accord ?"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "No podía mantener los ojos abiertos. ¿Contento?",
+          "proposed": "No podía mantener los ojos abiertos. ¿Contento?"
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_yoongi/steps/1/challenge/rounds/1/0/refusal/0/x",
+      "source": "Saw her where? I was in the kitchen for half of it. Ask me about a minute I was actually in the room.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Vue à quel moment ? J’ai passé la moitié de la soirée dans la cuisine. Demandez-moi quelque chose qui s’est passé devant moi.",
+          "proposed": "Vue à quel moment ? J’ai passé la moitié de la soirée dans la cuisine. Demandez-moi quelque chose qui s’est passé devant moi.",
+          "effective": "Vue à quel moment ? J’ai passé la moitié de la soirée dans la cuisine. Demandez-moi quelque chose qui s’est passé devant moi."
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Contextual spoken register, formal address, clue precision or natural phrasing.",
+          "existing": "¿Cuando la vi dónde? Me pasé media fiesta en la cocina. Pregúnteme por un momento en que sí estuviera ahí.",
+          "proposed": "¿Dónde se supone que la vi? Me pasé media fiesta en la cocina. Pregúnteme por un momento en que sí estuviera allí."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_yoongi/steps/1/challenge/rounds/1/1/label",
+      "source": "Someone made that decision. I need to know who.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Quelqu’un a pris cette décision. J’ai besoin de savoir qui.",
+          "proposed": "Quelqu’un a pris cette décision. J’ai besoin de savoir qui.",
+          "effective": "Quelqu’un a pris cette décision. J’ai besoin de savoir qui."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Alguien tomó esa decisión. Necesito saber quién.",
+          "proposed": "Alguien tomó esa decisión. Necesito saber quién."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_yoongi/steps/1/challenge/rounds/1/1/lines/0/x",
+      "source": "...Jimin. But I was there too.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "...Jimin. Mais j’étais là aussi.",
+          "proposed": "...Jimin. Mais j’étais là aussi.",
+          "effective": "...Jimin. Mais j’étais là aussi."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "...Jimin. Pero yo también estaba ahí.",
+          "proposed": "...Jimin. Pero yo también estaba ahí."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_yoongi/steps/1/challenge/rounds/1/2/label",
+      "source": "You were the oldest one there. Was it your call?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Vous étiez le plus âgé. C’est vous qui avez décidé ?",
+          "proposed": "Vous étiez le plus âgé. C’est vous qui avez décidé ?",
+          "effective": "Vous étiez le plus âgé. C’est vous qui avez décidé ?"
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Contextual spoken register, formal address, clue precision or natural phrasing.",
+          "existing": "Tú eras el mayor. ¿Lo decidiste tú?",
+          "proposed": "Usted era el mayor. ¿Lo decidió usted?"
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_yoongi/steps/1/challenge/rounds/1/2/lines/0/x",
+      "source": "How many different ways are you going to ask me that?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Vous allez me la poser de combien de façons différentes, cette question ?",
+          "proposed": "Vous allez me la poser de combien de façons différentes, cette question ?",
+          "effective": "Vous allez me la poser de combien de façons différentes, cette question ?"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "¿De cuántas maneras me va a preguntar lo mismo?",
+          "proposed": "¿De cuántas maneras me va a preguntar lo mismo?"
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_yoongi/steps/1/challenge/repair/0/x",
+      "source": "I'm trying to answer you. If you're gonna shout over me, what's the point?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "J’essaie de vous répondre. Si c’est pour me crier dessus, à quoi bon ?",
+          "proposed": "J’essaie de vous répondre. Si c’est pour me crier dessus, à quoi bon ?",
+          "effective": "J’essaie de vous répondre. Si c’est pour me crier dessus, à quoi bon ?"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Estoy intentando contestarle. Si va a gritar cada vez que hablo, ¿para qué?",
+          "proposed": "Estoy intentando contestarle. Si va a gritar cada vez que hablo, ¿para qué?"
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_yoongi/steps/1/challenge/wrong/0/x",
+      "source": "Different night. Different thing. Come on, detective.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Autre soir. Autre histoire. Allez, inspecteur.",
+          "proposed": "Autre soir. Autre histoire. Allez, inspecteur.",
+          "effective": "Autre soir. Autre histoire. Allez, inspecteur."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Otra noche. Otro tema. Por favor, inspector.",
+          "proposed": "Otra noche. Otro tema. Por favor, inspector."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_yoongi/steps/1/revisit",
+      "source": "I have another question about the girl in July.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "J’ai une autre question sur la fille de la soirée de juillet.",
+          "proposed": "J’ai une autre question sur la fille de la soirée de juillet.",
+          "effective": "J’ai une autre question sur la fille de la soirée de juillet."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Tengo otra pregunta sobre la chica de julio.",
+          "proposed": "Tengo otra pregunta sobre la chica de julio."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_yoongi/outro/0/x",
+      "source": "Write down that I came in on my own. Not that it'll matter.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Notez que je suis venu de moi-même. Pas que ça change grand-chose.",
+          "proposed": "Notez que je suis venu de moi-même. Pas que ça change grand-chose.",
+          "effective": "Notez que je suis venu de moi-même. Pas que ça change grand-chose."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Que conste que vine por mi cuenta. Aunque para lo que va a servir.",
+          "proposed": "Que conste que vine por mi cuenta. Aunque para lo que va a servir."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_yoongi/resumeLabel",
+      "source": "Do you want to put anything else on the record?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Vous voulez ajouter quelque chose au procès-verbal ?",
+          "proposed": "Vous voulez ajouter quelque chose au procès-verbal ?",
+          "effective": "Vous voulez ajouter quelque chose au procès-verbal ?"
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Contextual spoken register, formal address, clue precision or natural phrasing.",
+          "existing": "¿Quieres que conste algo más en tu declaración?",
+          "proposed": "¿Quiere que conste algo más en su declaración?"
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_yoongi/pauseNote",
+      "source": "Yoongi takes his jacket to the corridor. The recorder is off.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Yoongi sort dans le couloir avec sa veste. L’enregistreur est coupé.",
+          "proposed": "Yoongi sort dans le couloir avec sa veste. L’enregistreur est coupé.",
+          "effective": "Yoongi sort dans le couloir avec sa veste. L’enregistreur est coupé."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Yoongi toma su chaqueta y sale al pasillo. La grabadora está apagada.",
+          "proposed": "Yoongi toma su chaqueta y sale al pasillo. La grabadora está apagada."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_yoongi/resume/0/x",
+      "source": "Only if you write down who actually saw what.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Seulement si vous précisez qui a vu quoi.",
+          "proposed": "Seulement si vous précisez qui a vu quoi.",
+          "effective": "Seulement si vous précisez qui a vu quoi."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Solo si deja claro quién vio qué.",
+          "proposed": "Solo si deja claro quién vio qué."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_yoongi/addenda/0/q",
+      "source": "Do you still see Hoseok and Taehyung outside those parties?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Vous voyez encore Hoseok et Taehyung en dehors de ces soirées ?",
+          "proposed": "Vous voyez encore Hoseok et Taehyung en dehors de ces soirées ?",
+          "effective": "Vous voyez encore Hoseok et Taehyung en dehors de ces soirées ?"
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Contextual spoken register, formal address, clue precision or natural phrasing.",
+          "existing": "¿Sigues viendo a Hoseok y a Taehyung fuera de esas fiestas?",
+          "proposed": "¿Sigue viendo a Hoseok y a Taehyung fuera de esas fiestas?"
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_yoongi/addenda/0/lines/0/x",
+      "source": "Yeah. Hoseok still owes me a cable. Tae texted about a hum on the left channel. It was his phone. Why?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Ouais. Hoseok me doit toujours un câble. Tae m’a écrit pour un grésillement à gauche. C’était son téléphone. Pourquoi ?",
+          "proposed": "Ouais. Hoseok me doit toujours un câble. Tae m’a écrit pour un grésillement à gauche. C’était son téléphone. Pourquoi ?",
+          "effective": "Ouais. Hoseok me doit toujours un câble. Tae m’a écrit pour un grésillement à gauche. C’était son téléphone. Pourquoi ?"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Sí. Hoseok me debe un cable. Tae me escribió por un zumbido en el canal izquierdo. Era su teléfono. ¿Por qué?",
+          "proposed": "Sí. Hoseok me debe un cable. Tae me escribió por un zumbido en el canal izquierdo. Era su teléfono. ¿Por qué?"
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_yoongi/addenda/1/q",
+      "source": "You told us you sent nothing after Saturday. Whose four messages are these, then?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Vous nous avez dit que vous n’aviez plus rien envoyé après samedi. Alors ils sont de qui, ces quatre messages ?",
+          "proposed": "Vous nous avez dit que vous n’aviez plus rien envoyé après samedi. Alors ils sont de qui, ces quatre messages ?",
+          "effective": "Vous nous avez dit que vous n’aviez plus rien envoyé après samedi. Alors ils sont de qui, ces quatre messages ?"
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Contextual spoken register, formal address, clue precision or natural phrasing.",
+          "existing": "Dijiste que después del sábado no le mandaste nada. Entonces, ¿de quién son estos cuatro mensajes?",
+          "proposed": "Dijo que después del sábado no le mandó nada. Entonces, ¿de quién son estos cuatro mensajes?"
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_yoongi/addenda/1/lines/0/x",
+      "source": "...Yeah. I lied about that.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "… Ouais. J’ai menti là-dessus.",
+          "proposed": "… Ouais. J’ai menti là-dessus.",
+          "effective": "… Ouais. J’ai menti là-dessus."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "...Sí. En eso mentí.",
+          "proposed": "...Sí. En eso mentí."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_yoongi/addenda/1/lines/1/x",
+      "source": "I was at my father’s dinner. I sent those from the table. Ask anyone at table three.",
+      "locales": {
+        "fr": {
+          "status": "REWRITE",
+          "reason": "Contextual spoken register, formal address, clue precision or natural phrasing.",
+          "existing": "J’étais au dîner de mon père. Je les ai envoyés depuis la table. Demandez à n’importe qui à la table trois.",
+          "proposed": "J'étais au dîner de mon père. Je les ai envoyés depuis la table. Demandez à n'importe qui de la table n° 3.",
+          "effective": "J'étais au dîner de mon père. Je les ai envoyés depuis la table. Demandez à n'importe qui de la table n° 3."
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Contextual spoken register, formal address, clue precision or natural phrasing.",
+          "existing": "Estaba en la cena de mi padre. Los mandé desde la mesa. Pregúntele a cualquiera de la mesa tres.",
+          "proposed": "Estaba en la cena de mi padre. Los mandé desde la mesa. Pregúntele a cualquiera de la mesa n.º 3."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_yoongi/addenda/1/lines/2/x",
+      "source": "Why lie?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Pourquoi mentir ?",
+          "proposed": "Pourquoi mentir ?",
+          "effective": "Pourquoi mentir ?"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "¿Para qué mentir?",
+          "proposed": "¿Para qué mentir?"
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_yoongi/addenda/1/lines/3/x",
+      "source": "Read the first one back to me. How does that sound to you the night somebody dies?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Relisez-moi le premier. Ça vous fait quel effet, un message comme ça le soir où quelqu’un meurt ?",
+          "proposed": "Relisez-moi le premier. Ça vous fait quel effet, un message comme ça le soir où quelqu’un meurt ?",
+          "effective": "Relisez-moi le premier. Ça vous fait quel effet, un message comme ça le soir où quelqu’un meurt ?"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Léame el primero en voz alta. ¿Cómo le suena eso la noche en que muere alguien?",
+          "proposed": "Léame el primero en voz alta. ¿Cómo le suena eso la noche en que muere alguien?"
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_yoongi/addenda/1/lines/4/x",
+      "source": "And at 23:58, “answer me”. What did you want him to say?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Et à 23 h 58, « réponds-moi ». Qu’est-ce que vous vouliez qu’il vous dise ?",
+          "proposed": "Et à 23 h 58, « réponds-moi ». Qu’est-ce que vous vouliez qu’il vous dise ?",
+          "effective": "Et à 23 h 58, « réponds-moi ». Qu’est-ce que vous vouliez qu’il vous dise ?"
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Contextual spoken register, formal address, clue precision or natural phrasing.",
+          "existing": "Y a las 23:58, «contéstame». ¿Qué querías que te dijera?",
+          "proposed": "Y a las 23:58, «contéstame». ¿Qué quería que le dijera?"
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_yoongi/addenda/1/lines/5/x",
+      "source": "Anything. Even that stupid thumbs up he did. He'd usually answer in about ten seconds.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "N’importe quoi. Même son pouce à la con, là. D’habitude il mettait dix secondes à répondre.",
+          "proposed": "N’importe quoi. Même son pouce à la con, là. D’habitude il mettait dix secondes à répondre.",
+          "effective": "N’importe quoi. Même son pouce à la con, là. D’habitude il mettait dix secondes à répondre."
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Contextual spoken register, formal address, clue precision or natural phrasing.",
+          "existing": "Lo que fuera. Hasta ese pulgar arriba tan estúpido que mandaba. Normalmente tardaba unos diez segundos en contestar.",
+          "proposed": "Lo que fuera. Hasta ese puto emoji del pulgar que mandaba. Normalmente tardaba unos diez segundos en contestar."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_yoongi/addenda/1/lines/6/x",
+      "source": "I thought he'd sent them. I kept checking my dad’s face next to me.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "J’ai cru qu’il les avait envoyées. J’arrêtais pas de regarder la tête de mon père à table.",
+          "proposed": "J’ai cru qu’il les avait envoyées. J’arrêtais pas de regarder la tête de mon père à table.",
+          "effective": "J’ai cru qu’il les avait envoyées. J’arrêtais pas de regarder la tête de mon père à table."
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Restore the screenshot referent from the surrounding blackmail testimony.",
+          "existing": "Creí que las había mandado. Tenía a mi padre al lado y no dejaba de mirarle la cara.",
+          "proposed": "Creí que había enviado las capturas. Tenía a mi padre al lado y no dejaba de mirarle la cara."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_yoongi/addenda/2/q",
+      "source": "He kept your messages from the sea house. He sent you one on Sunday night.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Il a gardé vos messages de la maison au bord de la mer. Il vous en a envoyé un dimanche soir.",
+          "proposed": "Il a gardé vos messages de la maison au bord de la mer. Il vous en a envoyé un dimanche soir.",
+          "effective": "Il a gardé vos messages de la maison au bord de la mer. Il vous en a envoyé un dimanche soir."
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Contextual spoken register, formal address, clue precision or natural phrasing.",
+          "existing": "Guardó tus mensajes de la casa de la playa. El domingo por la noche te mandó uno.",
+          "proposed": "Guardó sus mensajes de la casa de la playa. El domingo por la noche le mandó uno."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_yoongi/addenda/2/lines/0/x",
+      "source": "He said he'd deleted them. The next morning. For a year and a half I thought they were gone.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Il m'a dit qu'il les avait effacés. Le lendemain matin. Pendant un an et demi je pensais qu'il les avait plus.",
+          "proposed": "Il m'a dit qu'il les avait effacés. Le lendemain matin. Pendant un an et demi je pensais qu'il les avait plus.",
+          "effective": "Il m'a dit qu'il les avait effacés. Le lendemain matin. Pendant un an et demi je pensais qu'il les avait plus."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Me dijo que los había borrado. A la mañana siguiente. Durante un año y medio pensé que ya no existían.",
+          "proposed": "Me dijo que los había borrado. A la mañana siguiente. Durante un año y medio pensé que ya no existían."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_yoongi/addenda/2/lines/1/x",
+      "source": "Then every time I tried to stop, he'd bring up July. On Sunday the picture came through. I could see my own name at the top.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Après, dès que j’essayais d’arrêter, il me ressortait juillet. Dimanche j’ai reçu la capture. Y avait mon nom tout en haut.",
+          "proposed": "Après, dès que j’essayais d’arrêter, il me ressortait juillet. Dimanche j’ai reçu la capture. Y avait mon nom tout en haut.",
+          "effective": "Après, dès que j’essayais d’arrêter, il me ressortait juillet. Dimanche j’ai reçu la capture. Y avait mon nom tout en haut."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Y cada vez que intentaba dejarlo, me sacaba lo de julio. El domingo me llegó la captura. Ahí arriba estaba mi nombre.",
+          "proposed": "Y cada vez que intentaba dejarlo, me sacaba lo de julio. El domingo me llegó la captura. Ahí arriba estaba mi nombre."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_yoongi/addenda/2/lines/2/x",
+      "source": "What did you think he’d do with them?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Qu’est-ce que vous pensiez qu’il allait en faire ?",
+          "proposed": "Qu’est-ce que vous pensiez qu’il allait en faire ?",
+          "effective": "Qu’est-ce que vous pensiez qu’il allait en faire ?"
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Contextual spoken register, formal address, clue precision or natural phrasing.",
+          "existing": "¿Qué creías que iba a hacer con las capturas?",
+          "proposed": "¿Qué creía que iba a hacer con las capturas?"
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_yoongi/addenda/2/lines/3/x",
+      "source": "Send them to my dad. Post them somewhere. I didn't know what the fuck he was going to do.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Les envoyer à mon père. Les poster quelque part. J'avais aucune putain d'idée de ce qu'il allait faire.",
+          "proposed": "Les envoyer à mon père. Les poster quelque part. J'avais aucune putain d'idée de ce qu'il allait faire.",
+          "effective": "Les envoyer à mon père. Les poster quelque part. J'avais aucune putain d'idée de ce qu'il allait faire."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Mandárselas a mi padre. Subirlas a alguna parte. Yo qué sé qué mierda pensaba hacer.",
+          "proposed": "Mandárselas a mi padre. Subirlas a alguna parte. Yo qué sé qué mierda pensaba hacer."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_yoongi/addenda/2/lines/4/x",
+      "source": "He told me his dad would sort it out if it got out. Then he asked me if mine would do the same. No. He wouldn't.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Il m'a dit que son père réglerait ça si ça sortait. Puis il m'a demandé si le mien ferait pareil. Non. Il le ferait pas.",
+          "proposed": "Il m'a dit que son père réglerait ça si ça sortait. Puis il m'a demandé si le mien ferait pareil. Non. Il le ferait pas.",
+          "effective": "Il m'a dit que son père réglerait ça si ça sortait. Puis il m'a demandé si le mien ferait pareil. Non. Il le ferait pas."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Me dijo que si salía a la luz, su padre lo arreglaría. Después me preguntó si el mío haría lo mismo. No. El mío no.",
+          "proposed": "Me dijo que si salía a la luz, su padre lo arreglaría. Después me preguntó si el mío haría lo mismo. No. El mío no."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_yoongi/addenda/3/q",
+      "source": "You asked Hoseok whether Jimin kept screenshots. You told Taehyung not to mention them to us.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Vous avez demandé à Hoseok si Jimin gardait des captures. Vous avez dit à Taehyung de ne pas nous en parler.",
+          "proposed": "Vous avez demandé à Hoseok si Jimin gardait des captures. Vous avez dit à Taehyung de ne pas nous en parler.",
+          "effective": "Vous avez demandé à Hoseok si Jimin gardait des captures. Vous avez dit à Taehyung de ne pas nous en parler."
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Contextual spoken register, formal address, clue precision or natural phrasing.",
+          "existing": "Le preguntaste a Hoseok si Jimin guardaba capturas. Le dijiste a Taehyung que no nos hablara de ellas.",
+          "proposed": "Le preguntó a Hoseok si Jimin guardaba capturas. Le dijo a Taehyung que no nos hablara de ellas."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_yoongi/addenda/3/lines/0/x",
+      "source": "Because I'm nineteen. I sold drugs to kids. One of them ended up on the floor and wouldn't wake up properly. That's what he had on me.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Parce que j'ai dix-neuf ans. J'ai vendu de la drogue à des gamins. Y en a une qui s'est retrouvée par terre et qui arrivait pas à se réveiller correctement. C'est ça qu'il avait sur moi.",
+          "proposed": "Parce que j'ai dix-neuf ans. J'ai vendu de la drogue à des gamins. Y en a une qui s'est retrouvée par terre et qui arrivait pas à se réveiller correctement. C'est ça qu'il avait sur moi.",
+          "effective": "Parce que j'ai dix-neuf ans. J'ai vendu de la drogue à des gamins. Y en a une qui s'est retrouvée par terre et qui arrivait pas à se réveiller correctement. C'est ça qu'il avait sur moi."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Porque tengo diecinueve años. Les vendí droga a menores. Una chica acabó en el suelo y apenas reaccionaba. Eso es lo que tenía contra mí.",
+          "proposed": "Porque tengo diecinueve años. Les vendí droga a menores. Una chica acabó en el suelo y apenas reaccionaba. Eso es lo que tenía contra mí."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_yoongi/addenda/3/lines/1/x",
+      "source": "I've got a place at university. You know who my dad is. If people see that shit, I'm fucked. My dad will be dragged into it too.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "J'ai une place à la fac. Vous savez qui est mon père. Si les gens voient cette merde, je suis foutu. Mon père sera mêlé à ça aussi.",
+          "proposed": "J'ai une place à la fac. Vous savez qui est mon père. Si les gens voient cette merde, je suis foutu. Mon père sera mêlé à ça aussi.",
+          "effective": "J'ai une place à la fac. Vous savez qui est mon père. Si les gens voient cette merde, je suis foutu. Mon père sera mêlé à ça aussi."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Ya tengo plaza en la universidad. Sabe quién es mi padre. Si la gente ve esa mierda, estoy jodido. Y a mi padre también lo van a meter en esto.",
+          "proposed": "Ya tengo plaza en la universidad. Sabe quién es mi padre. Si la gente ve esa mierda, estoy jodido. Y a mi padre también lo van a meter en esto."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_yoongi/addenda/3/lines/2/x",
+      "source": "If he sent them to your father, what would you lose?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Qu’est-ce que vous risquiez de perdre s’il envoyait les captures à votre père ?",
+          "proposed": "Qu’est-ce que vous risquiez de perdre s’il envoyait les captures à votre père ?",
+          "effective": "Qu’est-ce que vous risquiez de perdre s’il envoyait les captures à votre père ?"
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Contextual spoken register, formal address, clue precision or natural phrasing.",
+          "existing": "Si le mandaba las capturas a tu padre, ¿qué podías perder?",
+          "proposed": "Si le mandaba las capturas a su padre, ¿qué podía perder?"
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_yoongi/addenda/3/lines/3/x",
+      "source": "I wanted him to leave me alone. I didn't want him dead. Are you even going to put that bit in?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Je voulais qu'il me foute la paix. Je voulais pas qu'il meure. Vous allez écrire ça au moins ?",
+          "proposed": "Je voulais qu'il me foute la paix. Je voulais pas qu'il meure. Vous allez écrire ça au moins ?",
+          "effective": "Je voulais qu'il me foute la paix. Je voulais pas qu'il meure. Vous allez écrire ça au moins ?"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Quería que me dejara en paz. No quería que se muriera. ¿Esa parte sí la va a anotar?",
+          "proposed": "Quería que me dejara en paz. No quería que se muriera. ¿Esa parte sí la va a anotar?"
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_yoongi/addenda/4/q",
+      "source": "Min Corporation sent the photographer’s set and the valet log.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Min Corporation nous a transmis les clichés du photographe et le registre des voituriers.",
+          "proposed": "Min Corporation nous a transmis les clichés du photographe et le registre des voituriers.",
+          "effective": "Min Corporation nous a transmis les clichés du photographe et le registre des voituriers."
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Contextual spoken register, formal address, clue precision or natural phrasing.",
+          "existing": "Min Corporation nos envió las fotos del fotógrafo del evento y el registro del servicio de estacionamiento.",
+          "proposed": "Min Corporation nos envió las fotos del fotógrafo del evento y el registro del servicio de aparcacoches."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_yoongi/addenda/4/lines/0/x",
+      "source": "So now you know where I was.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Donc maintenant vous savez où j’étais.",
+          "proposed": "Donc maintenant vous savez où j’étais.",
+          "effective": "Donc maintenant vous savez où j’étais."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Entonces ya sabe dónde estaba yo.",
+          "proposed": "Entonces ya sabe dónde estaba yo."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_yoongi/addenda/4/lines/1/x",
+      "source": "Do you know where he was?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Et lui, vous savez où il était ?",
+          "proposed": "Et lui, vous savez où il était ?",
+          "effective": "Et lui, vous savez où il était ?"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "¿Sabe dónde estaba él?",
+          "proposed": "¿Sabe dónde estaba él?"
+        }
+      }
+    }
+  ]
+}

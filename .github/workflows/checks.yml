@@ -14,6 +14,9 @@ jobs:
         with:
           node-version: 20
       - name: Build and check
+        env:
+          # Editorial branches must validate every source snapshot; ordinary Writer publishing remains non-strict.
+          WKPJ_STRICT_LOCALIZATION: ${{ (startsWith(github.head_ref, 'chatgpt/native-immersion-') || startsWith(github.ref_name, 'chatgpt/native-immersion-')) && '1' || '0' }}
         run: bash scripts/check.sh
       - name: Keep the Writer out of the public site
         run: |

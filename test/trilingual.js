@@ -39,9 +39,44 @@ for(const lang of ['en','fr','es']){
     variants.get(source).add(expected);
   }
   for(const [source,choices] of variants)if(choices.size>1)assert.equal(N.catalog.dictionary(lang)[source],undefined,source);
+  // Identical English reaction, two deliberately distinct conversational tones.
+  const dry=N.catalog.locate('convs/c_yoongi/msgs/@y_sep3/x');
+  const group=N.catalog.locate('convs/c_center/msgs/@n34/x');
+  assert.equal(N.field(dry.row,dry.field),lang==='fr'?'mdr':lang==='es'?'jaja':'lol');
+  assert.equal(N.field(group.row,group.field),lang==='fr'?'mdrrr':lang==='es'?'jajaja':'lol');
+  if(lang!=='en')assert.equal(N.catalog.dictionary(lang).lol,undefined);
+  const album=N.catalog.locate('photos/p_mg_score/albums/0');
+  assert.equal(N.field(album.row,album.field),lang==='fr'?'Récents':lang==='es'?'Recientes':'Recents');
+  assert.equal(N.field(N.M,'caseNo'),lang==='fr'?'AFFAIRE 2026-HS-0211':lang==='es'?'CASO 2026-HS-0211':'CASE 2026-HS-0211');
+  assert.equal(N.copy('Last loaded','Dernier chargement','Última actualización'),lang==='fr'?'Dernier chargement':lang==='es'?'Última actualización':'Last loaded');
+  const location=N.catalog.locate('audio/a_int_hoseok/place');
+  assert.equal(N.field(location.row,location.field),lang==='fr'?'Hanseong · Bureau administratif':lang==='es'?'Hanseong · Administración':'Hanseong · Admin office');
+  const claim=N.catalog.locate('deduction/main/steps/7/items/0/x');
+  if(lang==='fr'){
+    assert.match(N.field(claim.row,claim.field),/cinq minutes après Choi Sehyun/);
+    assert.doesNotMatch(N.field(claim.row,claim.field),/cinq minutes après la mort/);
+  }
+  const msg=N.catalog.locate('convs/c_yoongi/msgs/@y_img2/x');
+  const timing=N.catalog.locate('timeline/tl_y_press/x');
+  assert.ok(N.field(timing.row,timing.field).includes(N.field(msg.row,msg.field)),lang+' timeline quote');
+  const speech=N.catalog.locate('audio/a_j_speech/lines/2/x');
+  const draft=N.catalog.locate('notes/n_j_speech/body');
+  if(lang==='es')assert.ok(N.field(draft.row,draft.field).includes(N.field(speech.row,speech.field)),lang+' speech draft');
   const rules=N.field(story.reddit.main,'rules');
   assert.ok(Array.isArray(rules)&&rules.length===3&&rules.every(s=>s.trim()));
   if(lang==='fr')assert.deepEqual([...rules],story.reddit.main.fr.rules);
+  // Accessibility text for text-only fictional graphics must match the text actually drawn.
+  const normalizeCard=s=>s.replace(/\s+/g,' ').trim();
+  const graphicIds=['p6_u1','p6_u2','p6_u3','p6_u4','p6_u5','p6_u6','p6_u7','p6_u8',
+    'p_unfiltered_extra_1','p_unfiltered_extra_2','p_unfiltered_extra_3','p_unfiltered_extra_4',
+    'p_unfiltered_extra_5','p_unfiltered_extra_6','p6_cl1','p6_cl2','p6_lb1'];
+  if(lang==='es'||lang==='fr'){
+    for(const id of graphicIds){
+      const graphic=N.catalog.locate('photos/'+id+'/gen/text');
+      const alt=N.catalog.locate('photos/'+id+'/alt');
+      assert.equal(normalizeCard(N.field(alt.row,alt.field)),normalizeCard(N.field(graphic.row,graphic.field)),lang+' '+id);
+    }
+  }
   if(lang==='es'){
     for(const [source,target] of Object.entries(ui.es)){
       assert.ok(source.trim()&&target.trim());
@@ -50,6 +85,7 @@ for(const lang of ['en','fr','es']){
     assert.equal(N.tr('View all 12 comments'),'Ver los 12 comentarios');
     assert.equal(N.tr('Search saved evidence'),'Buscar pruebas guardadas');
     assert.equal(N.tr('Settings'),'Ajustes');
+    assert.equal(N.tr('People appear here as the case brings them in. You can also flag anyone with +.'),'Las personas irán apareciendo aquí a medida que avances. También puedes añadirlas con el botón +.');
     assert.equal(N.canonicalQuery(' ¿CÁMARAS de seguridad? '),'CCTV');
     assert.equal(N.canonicalQuery('BÉCAS…'),'scholarship');
   }

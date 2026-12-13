@@ -83,13 +83,13 @@ const image = {
     await edit.click();
     await screen.click();
     const tracks = await page.evaluate(() => NS.rec('playlists', 'pl_j_practice').tracks);
-    await dialog.getByLabel('French — title', { exact: true }).fill('Titre français du test');
+    await dialog.getByLabel('Français — title', { exact: true }).fill('Titre français du test');
     await dialog.getByRole('button', { name: 'Move down ' + tracks[0].title + ' · ' + tracks[0].artist, exact: true }).click();
     await dialog.getByRole('button', { name: 'Hide ' + tracks[0].title + ' · ' + tracks[0].artist, exact: true }).click();
     await save();
     assert.deepEqual(await page.evaluate(() => {
       const draft = NS.DRAFT['playlists/pl_j_practice'];
-      return [draft.fr.title, draft.tracks[0].id, draft.tracks[1].id, draft.tracks[1].hiddenFromList,
+      return [NS.DRAFT['meta/main'].localizedEdits['playlists/pl_j_practice/title'].fr.value, draft.tracks[0].id, draft.tracks[1].id, draft.tracks[1].hiddenFromList,
         !!NS.itemInfo('playlists:pl_j_practice:' + draft.tracks[1].id)];
     }), ['Titre français du test', tracks[1].id, tracks[0].id, true, true]);
     await undo.click();
@@ -120,9 +120,9 @@ const image = {
     await dialog.locator('[data-save]').click();
     await dialog.getByText('Choose an existing parent outside this reply’s branch.').waitFor();
     await dialog.getByLabel('Parent comment ID', { exact: true }).fill('');
-    await dialog.getByLabel('French — Body', { exact: true }).fill('Réponse française du test.');
+    await dialog.getByLabel('Français — Body', { exact: true }).fill('Réponse française du test.');
     await save();
-    assert.equal(await page.evaluate(id => NS.DRAFT['rposts/rp_first_reports'].comments.find(row => row.id === id).fr.body, id),
+    assert.equal(await page.evaluate(id => NS.DRAFT['meta/main'].localizedEdits['rposts/rp_first_reports/comments/@'+id+'/body'].fr.value, id),
       'Réponse française du test.');
     await undo.click();
     assert.deepEqual(errors, []);

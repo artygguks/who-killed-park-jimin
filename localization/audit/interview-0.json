@@ -1,0 +1,1093 @@
+{
+  "baseline": "d043fccea48fa754e1bbb868d3e81143517c832c",
+  "scope": "Contextual textual AI review of narrative/iv0.json; not native human certification",
+  "fields": 57,
+  "languageValues": 114,
+  "changed": 8,
+  "protected": 0,
+  "rows": [
+    {
+      "key": "interviews/iv_hoseok/title",
+      "source": "Follow-up · Jung Hoseok",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Nouvelle audition · Jung Hoseok",
+          "proposed": "Nouvelle audition · Jung Hoseok",
+          "effective": "Nouvelle audition · Jung Hoseok"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Segunda entrevista · Jung Hoseok",
+          "proposed": "Segunda entrevista · Jung Hoseok"
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_hoseok/sub",
+      "source": "Interview room 2",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Salle d’audition 2",
+          "proposed": "Salle d’audition 2",
+          "effective": "Salle d’audition 2"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Sala de entrevistas 2",
+          "proposed": "Sala de entrevistas 2"
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_hoseok/intro/0/x",
+      "source": "Hoseok, can we go back to Tuesday night? You said you went upstairs.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Hoseok, on peut revenir à mardi soir ? Tu as dit que tu étais monté.",
+          "proposed": "Hoseok, on peut revenir à mardi soir ? Tu as dit que tu étais monté.",
+          "effective": "Hoseok, on peut revenir à mardi soir ? Tu as dit que tu étais monté."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Hoseok, volvamos al martes por la noche. Dijiste que subiste.",
+          "proposed": "Hoseok, volvamos al martes por la noche. Dijiste que subiste."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_hoseok/intro/1/x",
+      "source": "Jung Hoseok has agreed to talk again. Det. Kim Seokjin leads. You choose his questions.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Jung Hoseok a accepté de revenir. L’inspecteur Kim Seokjin mène l’audition. C’est toi qui choisis ses questions.",
+          "proposed": "Jung Hoseok a accepté de revenir. L’inspecteur Kim Seokjin mène l’audition. C’est toi qui choisis ses questions.",
+          "effective": "Jung Hoseok a accepté de revenir. L’inspecteur Kim Seokjin mène l’audition. C’est toi qui choisis ses questions."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Jung Hoseok ha aceptado volver a declarar. El inspector Kim Seokjin dirige la entrevista. Tú eliges las preguntas.",
+          "proposed": "Jung Hoseok ha aceptado volver a declarar. El inspector Kim Seokjin dirige la entrevista. Tú eliges las preguntas."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_hoseok/intro/2/x",
+      "source": "To the library? I told the other detective all this.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "À la bibliothèque ? Je l’ai déjà raconté à l’autre enquêteur.",
+          "proposed": "À la bibliothèque ? Je l’ai déjà raconté à l’autre enquêteur.",
+          "effective": "À la bibliothèque ? Je l’ai déjà raconté à l’autre enquêteur."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "¿A la biblioteca? Ya le conté todo esto al otro inspector.",
+          "proposed": "¿A la biblioteca? Ya le conté todo esto al otro inspector."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_hoseok/steps/0/qs/0/q",
+      "source": "What did you do when you got to the library?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Qu’est-ce que tu as fait en arrivant à la bibliothèque ?",
+          "proposed": "Qu’est-ce que tu as fait en arrivant à la bibliothèque ?",
+          "effective": "Qu’est-ce que tu as fait en arrivant à la bibliothèque ?"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "¿Qué hiciste al llegar a la biblioteca?",
+          "proposed": "¿Qué hiciste al llegar a la biblioteca?"
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_hoseok/steps/0/qs/0/a/0/x",
+      "source": "His chair was empty. I checked the time on my phone because I thought, shit, I’m late. Nine twelve.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Sa chaise était vide. J’ai regardé l’heure sur mon portable, je me suis dit merde, je suis en retard. Il était 21 h 12.",
+          "proposed": "Sa chaise était vide. J’ai regardé l’heure sur mon portable, je me suis dit merde, je suis en retard. Il était 21 h 12.",
+          "effective": "Sa chaise était vide. J’ai regardé l’heure sur mon portable, je me suis dit merde, je suis en retard. Il était 21 h 12."
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Contextual spoken register, formal address, clue precision or natural phrasing.",
+          "existing": "Su silla estaba vacía. Miré la hora en el teléfono porque pensé «mierda, llego tarde». Las nueve y doce.",
+          "proposed": "Su silla estaba vacía. Miré la hora en el móvil porque pensé «mierda, llego tarde». Las nueve y doce."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_hoseok/steps/0/qs/0/a/1/x",
+      "source": "I thought he was making me wait. I let him. Then I went over to his room around quarter to eleven and knocked.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Je me suis dit qu’il me faisait poireauter exprès. Alors j’ai attendu. Vers onze heures moins le quart je suis allé frapper à sa porte.",
+          "proposed": "Je me suis dit qu’il me faisait poireauter exprès. Alors j’ai attendu. Vers onze heures moins le quart je suis allé frapper à sa porte.",
+          "effective": "Je me suis dit qu’il me faisait poireauter exprès. Alors j’ai attendu. Vers onze heures moins le quart je suis allé frapper à sa porte."
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Contextual spoken register, formal address, clue precision or natural phrasing.",
+          "existing": "Pensé que me estaba haciendo esperar a propósito. Y esperé. Luego, como a las once menos cuarto, fui a su habitación y toqué la puerta.",
+          "proposed": "Pensé que me estaba haciendo esperar a propósito. Y esperé. Luego, como a las once menos cuarto, fui a su habitación y llamé a la puerta."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_hoseok/steps/0/qs/1/q",
+      "source": "Who else knew where he'd be?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Qui d’autre savait où il serait ?",
+          "proposed": "Qui d’autre savait où il serait ?",
+          "effective": "Qui d’autre savait où il serait ?"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "¿Quién más sabía dónde iba a estar?",
+          "proposed": "¿Quién más sabía dónde iba a estar?"
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_hoseok/steps/0/qs/1/a/0/x",
+      "source": "Pretty much everyone. He posted from there just before nine. Seoyoung was meant to get a folder off him too.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "À peu près tout le monde. Il a posté de là-bas juste avant 21h. Seoyoung devait aussi lui récupérer un dossier.",
+          "proposed": "À peu près tout le monde. Il a posté de là-bas juste avant 21h. Seoyoung devait aussi lui récupérer un dossier.",
+          "effective": "À peu près tout le monde. Il a posté de là-bas juste avant 21h. Seoyoung devait aussi lui récupérer un dossier."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Casi todo el mundo. Publicó algo desde ahí justo antes de las nueve. Seoyoung también tenía que pasar a recoger una carpeta.",
+          "proposed": "Casi todo el mundo. Publicó algo desde ahí justo antes de las nueve. Seoyoung también tenía que pasar a recoger una carpeta."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_hoseok/steps/0/qs/2/q",
+      "source": "What did you owe him?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Tu lui devais quoi, à Jimin ?",
+          "proposed": "Tu lui devais quoi, à Jimin ?",
+          "effective": "Tu lui devais quoi, à Jimin ?"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "¿Qué le debías?",
+          "proposed": "¿Qué le debías?"
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_hoseok/steps/0/qs/2/a/0/x",
+      "source": "I don't know. We were twelve when those boys were picking on me and he told them to fuck off. After that I just sat with him. It was easier.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Je sais pas. On avait douze ans quand ces gars s'en prenaient à moi et il les a envoyés chier. Après je m'asseyais avec lui. C'était plus simple.",
+          "proposed": "Je sais pas. On avait douze ans quand ces gars s'en prenaient à moi et il les a envoyés chier. Après je m'asseyais avec lui. C'était plus simple.",
+          "effective": "Je sais pas. On avait douze ans quand ces gars s'en prenaient à moi et il les a envoyés chier. Après je m'asseyais avec lui. C'était plus simple."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "No sé. Teníamos doce años. Unos chicos se metían conmigo y él los mandó a la mierda. Después de eso me sentaba con él y ya. Era más fácil.",
+          "proposed": "No sé. Teníamos doce años. Unos chicos se metían conmigo y él los mandó a la mierda. Después de eso me sentaba con él y ya. Era más fácil."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_hoseok/steps/1/claim/0/x",
+      "source": "Could you disagree with him in front of his friends?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Tu pouvais le contredire devant ses amis ?",
+          "proposed": "Tu pouvais le contredire devant ses amis ?",
+          "effective": "Tu pouvais le contredire devant ses amis ?"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "¿Podías llevarle la contraria delante de sus amigos?",
+          "proposed": "¿Podías llevarle la contraria delante de sus amigos?"
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_hoseok/steps/1/claim/1/x",
+      "source": "Yeah? He was my best friend. I could talk to him about anything.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Bah oui ? C'était mon meilleur ami. Je pouvais lui parler de tout.",
+          "proposed": "Bah oui ? C'était mon meilleur ami. Je pouvais lui parler de tout.",
+          "effective": "Bah oui ? C'était mon meilleur ami. Je pouvais lui parler de tout."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "¿Sí? Era mi mejor amigo. Le podía contar cualquier cosa.",
+          "proposed": "¿Sí? Era mi mejor amigo. Le podía contar cualquier cosa."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_hoseok/steps/1/ok/0/x",
+      "source": "Sometimes he'd stop looking at me altogether. He'd talk to everyone at the table except me.",
+      "locales": {
+        "fr": {
+          "status": "REWRITE",
+          "reason": "Contextual spoken register, formal address, clue precision or natural phrasing.",
+          "existing": "Parfois il arrêtait carrément de me regarder. Il parlait à tous les gens à table sauf moi.",
+          "proposed": "Parfois il arrêtait carrément de me regarder. Il parlait à tout le monde à table sauf à moi.",
+          "effective": "Parfois il arrêtait carrément de me regarder. Il parlait à tout le monde à table sauf à moi."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "A veces ni me miraba. Les hablaba a todos los de la mesa menos a mí.",
+          "proposed": "A veces ni me miraba. Les hablaba a todos los de la mesa menos a mí."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_hoseok/steps/1/ok/1/x",
+      "source": "I'd be checking my phone all day. Then he'd send me a picture of his food or something and act like nothing had happened.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Je passais la journée à regarder mon téléphone. Puis il m'envoyait une photo de son repas ou un truc comme ça et faisait comme si de rien n'était.",
+          "proposed": "Je passais la journée à regarder mon téléphone. Puis il m'envoyait une photo de son repas ou un truc comme ça et faisait comme si de rien n'était.",
+          "effective": "Je passais la journée à regarder mon téléphone. Puis il m'envoyait une photo de son repas ou un truc comme ça et faisait comme si de rien n'était."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Me pasaba el día mirando el teléfono. Y de pronto me mandaba una foto de lo que estaba comiendo o algo así, como si nada.",
+          "proposed": "Me pasaba el día mirando el teléfono. Y de pronto me mandaba una foto de lo que estaba comiendo o algo así, como si nada."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_hoseok/steps/1/ok/2/x",
+      "source": "If it got to bedtime and he still hadn’t answered, I’d send another one. Even if I’d already said sorry.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Si à l’heure de me coucher il avait toujours pas répondu, je renvoyais un message. Même si j’avais déjà demandé pardon.",
+          "proposed": "Si à l’heure de me coucher il avait toujours pas répondu, je renvoyais un message. Même si j’avais déjà demandé pardon.",
+          "effective": "Si à l’heure de me coucher il avait toujours pas répondu, je renvoyais un message. Même si j’avais déjà demandé pardon."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Si ya me iba a dormir y seguía sin contestar, le mandaba otro mensaje. Aunque ya le hubiera pedido perdón.",
+          "proposed": "Si ya me iba a dormir y seguía sin contestar, le mandaba otro mensaje. Aunque ya le hubiera pedido perdón."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_hoseok/steps/1/press/0/x",
+      "source": "Even at lunch that day?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Même ce jour-là à la cantine ?",
+          "proposed": "Même ce jour-là à la cantine ?",
+          "effective": "Même ce jour-là à la cantine ?"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "¿Incluso ese día en el comedor?",
+          "proposed": "¿Incluso ese día en el comedor?"
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_hoseok/steps/1/press/1/x",
+      "source": "Why do you keep asking me like I'm supposed to say something bad about him?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Pourquoi vous insistez comme si j’étais censé dire du mal de lui ?",
+          "proposed": "Pourquoi vous insistez comme si j’étais censé dire du mal de lui ?",
+          "effective": "Pourquoi vous insistez comme si j’étais censé dire du mal de lui ?"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "¿Por qué me sigue preguntando eso? Parece que quiere que diga algo malo de él.",
+          "proposed": "¿Por qué me sigue preguntando eso? Parece que quiere que diga algo malo de él."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_hoseok/steps/1/bad",
+      "source": "Hoseok looks at it and shakes his head. “That's not about me.”",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Hoseok regarde et secoue la tête. « Ça ne parle pas de moi. »",
+          "proposed": "Hoseok regarde et secoue la tête. « Ça ne parle pas de moi. »",
+          "effective": "Hoseok regarde et secoue la tête. « Ça ne parle pas de moi. »"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Hoseok mira la prueba y niega con la cabeza. «Eso no tiene nada que ver conmigo».",
+          "proposed": "Hoseok mira la prueba y niega con la cabeza. «Eso no tiene nada que ver conmigo»."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_hoseok/steps/1/skip/0/x",
+      "source": "Can I go now?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Je peux y aller maintenant ?",
+          "proposed": "Je peux y aller maintenant ?",
+          "effective": "Je peux y aller maintenant ?"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "¿Ya me puedo ir?",
+          "proposed": "¿Ya me puedo ir?"
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_hoseok/steps/1/help/0",
+      "source": "Look for a moment where Jimin shut Hoseok down in front of the others.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Cherche un moment où Jimin a remis Hoseok à sa place devant les autres.",
+          "proposed": "Cherche un moment où Jimin a remis Hoseok à sa place devant les autres.",
+          "effective": "Cherche un moment où Jimin a remis Hoseok à sa place devant les autres."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Busca algún momento en que Jimin haya hecho callar a Hoseok delante de los demás.",
+          "proposed": "Busca algún momento en que Jimin haya hecho callar a Hoseok delante de los demás."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_hoseok/steps/1/help/1",
+      "source": "Jimin's phone, Messages, “center table”, 27 January: Hoseok says the photo was “a bit much”. Save Jimin's answer.",
+      "locales": {
+        "fr": {
+          "status": "REWRITE",
+          "reason": "Contextual spoken register, formal address, clue precision or natural phrasing.",
+          "existing": "Dans les messages de Jimin, ouvre « table du milieu » au 27 janvier. Hoseok demande « on est peut-être allés un peu loin ? ». Enregistre la réponse de Jimin.",
+          "proposed": "Dans les messages de Jimin, ouvre « table du milieu » au 27 janvier. Hoseok demande « on a peut-être un peu abusé non ? ». Enregistre la réponse de Jimin.",
+          "effective": "Dans les messages de Jimin, ouvre « table du milieu » au 27 janvier. Hoseok demande « on a peut-être un peu abusé non ? ». Enregistre la réponse de Jimin."
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Contextual spoken register, formal address, clue precision or natural phrasing.",
+          "existing": "En Mensajes del teléfono de Jimin, abre «mesa del centro» y ve al 27 de enero. Hoseok pregunta «igual nos pasamos un poco?». Guarda la respuesta de Jimin.",
+          "proposed": "En Mensajes del teléfono de Jimin, abre «mesa del centro» y ve al 27 de enero. Hoseok pregunta «igual nos hemos pasado un poco?». Guarda la respuesta de Jimin."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_hoseok/steps/1/challenge/denial/0/x",
+      "source": "Wait. Where did you get that?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Attendez. Vous avez trouvé ça où ?",
+          "proposed": "Attendez. Vous avez trouvé ça où ?",
+          "effective": "Attendez. Vous avez trouvé ça où ?"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Un momento. ¿De dónde sacó eso?",
+          "proposed": "Un momento. ¿De dónde sacó eso?"
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_hoseok/steps/1/challenge/denial/1/x",
+      "source": "You're reading it wrong. That's just how we talked. He was kidding.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Vous comprenez mal. On se parlait comme ça. Il plaisantait.",
+          "proposed": "Vous comprenez mal. On se parlait comme ça. Il plaisantait.",
+          "effective": "Vous comprenez mal. On se parlait comme ça. Il plaisantait."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Lo está entendiendo mal. Así hablábamos nosotros. Era una broma.",
+          "proposed": "Lo está entendiendo mal. Así hablábamos nosotros. Era una broma."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_hoseok/steps/1/challenge/denial/2/x",
+      "source": "Hoseok rubs his thumb across the edge of his sleeve.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Hoseok frotte le bord de sa manche du pouce.",
+          "proposed": "Hoseok frotte le bord de sa manche du pouce.",
+          "effective": "Hoseok frotte le bord de sa manche du pouce."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Hoseok se frota el borde de la manga con el pulgar.",
+          "proposed": "Hoseok se frota el borde de la manga con el pulgar."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_hoseok/steps/1/challenge/rounds/0/0/label",
+      "source": "What happened the last time you disagreed with him at lunch?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "La dernière fois que tu l’as contredit à table, ça s’est passé comment ?",
+          "proposed": "La dernière fois que tu l’as contredit à table, ça s’est passé comment ?",
+          "effective": "La dernière fois que tu l’as contredit à table, ça s’est passé comment ?"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "¿Qué pasó la última vez que le llevaste la contraria en el comedor?",
+          "proposed": "¿Qué pasó la última vez que le llevaste la contraria en el comedor?"
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_hoseok/steps/1/challenge/rounds/0/0/lines/0/x",
+      "source": "...You make it sound like I was scared of him. I wasn't.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "...On dirait que vous dites que j’avais peur de lui. C’était pas le cas.",
+          "proposed": "...On dirait que vous dites que j’avais peur de lui. C’était pas le cas.",
+          "effective": "...On dirait que vous dites que j’avais peur de lui. C’était pas le cas."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "...Lo dice como si yo le tuviera miedo. No le tenía miedo.",
+          "proposed": "...Lo dice como si yo le tuviera miedo. No le tenía miedo."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_hoseok/steps/1/challenge/rounds/0/1/label",
+      "source": "What were you apologising for?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "De quoi tu t’excusais ?",
+          "proposed": "De quoi tu t’excusais ?",
+          "effective": "De quoi tu t’excusais ?"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "¿Por qué le pedías perdón?",
+          "proposed": "¿Por qué le pedías perdón?"
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_hoseok/steps/1/challenge/rounds/0/1/lines/0/x",
+      "source": "Because I didn't want to fight! Jesus. Friends fight all the time.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Parce que je voulais pas qu’on se dispute ! Putain. Ça arrive tout le temps entre potes.",
+          "proposed": "Parce que je voulais pas qu’on se dispute ! Putain. Ça arrive tout le temps entre potes.",
+          "effective": "Parce que je voulais pas qu’on se dispute ! Putain. Ça arrive tout le temps entre potes."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "¡Porque no quería pelearme con él! Por Dios. Los amigos se pelean todo el tiempo.",
+          "proposed": "¡Porque no quería pelearme con él! Por Dios. Los amigos se pelean todo el tiempo."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_hoseok/steps/1/challenge/rounds/0/2/label",
+      "source": "Who are you worried will read this, Hoseok? Jimin?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Qui pourrait lire ça, Hoseok ? C’est Jimin qui t’inquiète ?",
+          "proposed": "Qui pourrait lire ça, Hoseok ? C’est Jimin qui t’inquiète ?",
+          "effective": "Qui pourrait lire ça, Hoseok ? C’est Jimin qui t’inquiète ?"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "¿Quién te preocupa que lea esto, Hoseok? ¿Jimin?",
+          "proposed": "¿Quién te preocupa que lea esto, Hoseok? ¿Jimin?"
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_hoseok/steps/1/challenge/rounds/0/2/lines/0/x",
+      "source": "Don't fucking say it like that.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Dites pas ça comme ça, putain.",
+          "proposed": "Dites pas ça comme ça, putain.",
+          "effective": "Dites pas ça comme ça, putain."
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Contextual spoken register, formal address, clue precision or natural phrasing.",
+          "existing": "No lo diga así, mierda.",
+          "proposed": "No lo diga así, joder."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_hoseok/steps/1/challenge/rounds/0/2/lines/1/x",
+      "source": "He pulls his chair back from the table.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Il recule sa chaise.",
+          "proposed": "Il recule sa chaise.",
+          "effective": "Il recule sa chaise."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Aparta la silla de la mesa.",
+          "proposed": "Aparta la silla de la mesa."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_hoseok/steps/1/challenge/rounds/0/3/label",
+      "source": "Wait for the witness to speak.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Laisser le témoin reprendre la parole.",
+          "proposed": "Laisser le témoin reprendre la parole.",
+          "effective": "Laisser le témoin reprendre la parole."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Esperar a que hable.",
+          "proposed": "Esperar a que hable."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_hoseok/steps/1/challenge/rounds/0/3/lines/0/x",
+      "source": "I kept the good texts. Is that weird?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "J’ai gardé les messages gentils. C’est bizarre ?",
+          "proposed": "J’ai gardé les messages gentils. C’est bizarre ?",
+          "effective": "J’ai gardé les messages gentils. C’est bizarre ?"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Guardé los mensajes bonitos. ¿Es raro eso?",
+          "proposed": "Guardé los mensajes bonitos. ¿Es raro eso?"
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_hoseok/steps/1/challenge/rounds/1/0/label",
+      "source": "I know this is difficult. Start with what happened after lunch. We can take our time.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Je sais que c’est difficile. Commence par ce qui s’est passé après le déjeuner. On a le temps.",
+          "proposed": "Je sais que c’est difficile. Commence par ce qui s’est passé après le déjeuner. On a le temps.",
+          "effective": "Je sais que c’est difficile. Commence par ce qui s’est passé après le déjeuner. On a le temps."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Sé que te cuesta. Empieza por lo que pasó después de comer. Tenemos tiempo.",
+          "proposed": "Sé que te cuesta. Empieza por lo que pasó después de comer. Tenemos tiempo."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_hoseok/steps/1/challenge/rounds/1/0/lines/0/x",
+      "source": "...He'd always wait until we were alone.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "...Il attendait toujours qu’on soit seuls.",
+          "proposed": "...Il attendait toujours qu’on soit seuls.",
+          "effective": "...Il attendait toujours qu’on soit seuls."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "...Siempre esperaba a que estuviéramos solos.",
+          "proposed": "...Siempre esperaba a que estuviéramos solos."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_hoseok/steps/1/challenge/rounds/1/1/label",
+      "source": "Forget what the others thought. What happened between you two afterward?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Oublie ce que les autres en pensaient. Après, comment ça se passait entre vous deux ?",
+          "proposed": "Oublie ce que les autres en pensaient. Après, comment ça se passait entre vous deux ?",
+          "effective": "Oublie ce que les autres en pensaient. Après, comment ça se passait entre vous deux ?"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Olvídate de lo que pensaban los demás. ¿Qué pasó entre vosotros después?",
+          "proposed": "Olvídate de lo que pensaban los demás. ¿Qué pasó entre vosotros después?"
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_hoseok/steps/1/challenge/rounds/1/1/lines/0/x",
+      "source": "He'd get over it quicker if I said sorry first.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Ça passait plus vite si je m’excusais en premier.",
+          "proposed": "Ça passait plus vite si je m’excusais en premier.",
+          "effective": "Ça passait plus vite si je m’excusais en premier."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Se le pasaba antes si yo le pedía perdón primero.",
+          "proposed": "Se le pasaba antes si yo le pedía perdón primero."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_hoseok/steps/1/challenge/rounds/1/2/label",
+      "source": "I'm getting tired of hearing the same excuse.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "J’en ai assez d’entendre la même excuse.",
+          "proposed": "J’en ai assez d’entendre la même excuse.",
+          "effective": "J’en ai assez d’entendre la même excuse."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Ya me estoy cansando de oír la misma excusa.",
+          "proposed": "Ya me estoy cansando de oír la misma excusa."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_hoseok/steps/1/challenge/rounds/1/2/lines/0/x",
+      "source": "Then stop asking me! I don't know what you want from me!",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Alors arrêtez de me poser la question ! Je sais pas ce que vous me voulez !",
+          "proposed": "Alors arrêtez de me poser la question ! Je sais pas ce que vous me voulez !",
+          "effective": "Alors arrêtez de me poser la question ! Je sais pas ce que vous me voulez !"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "¡Pues deje de preguntar! ¡No sé qué quiere que le diga!",
+          "proposed": "¡Pues deje de preguntar! ¡No sé qué quiere que le diga!"
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_hoseok/steps/1/challenge/rounds/1/2/lines/1/x",
+      "source": "He falls silent. A different approach may help.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Il se tait. Une autre approche pourrait aider.",
+          "proposed": "Il se tait. Une autre approche pourrait aider.",
+          "effective": "Il se tait. Une autre approche pourrait aider."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Se queda callado. Quizá convenga cambiar de enfoque.",
+          "proposed": "Se queda callado. Quizá convenga cambiar de enfoque."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_hoseok/steps/1/challenge/repair/0/x",
+      "source": "Can you please just give me a second? I can't think when you talk to me like that.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Vous pouvez juste me laisser une seconde ? J’arrive pas à réfléchir quand vous me parlez comme ça.",
+          "proposed": "Vous pouvez juste me laisser une seconde ? J’arrive pas à réfléchir quand vous me parlez comme ça.",
+          "effective": "Vous pouvez juste me laisser une seconde ? J’arrive pas à réfléchir quand vous me parlez comme ça."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "¿Me da un segundo, por favor? Cuando me habla así no puedo pensar.",
+          "proposed": "¿Me da un segundo, por favor? Cuando me habla así no puedo pensar."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_hoseok/steps/1/challenge/wrong/0/x",
+      "source": "What does that have to do with me? You're asking about us, aren't you?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Ça a quoi à voir avec moi ? Vous me posez des questions sur nous, non ?",
+          "proposed": "Ça a quoi à voir avec moi ? Vous me posez des questions sur nous, non ?",
+          "effective": "Ça a quoi à voir avec moi ? Vous me posez des questions sur nous, non ?"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "¿Y eso qué tiene que ver conmigo? Me está preguntando por nosotros dos, ¿no?",
+          "proposed": "¿Y eso qué tiene que ver conmigo? Me está preguntando por nosotros dos, ¿no?"
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_hoseok/steps/1/revisit",
+      "source": "Can we go back to that lunch?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "On peut revenir sur ce déjeuner ?",
+          "proposed": "On peut revenir sur ce déjeuner ?",
+          "effective": "On peut revenir sur ce déjeuner ?"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "¿Volvemos a lo que pasó en el comedor?",
+          "proposed": "¿Volvemos a lo que pasó en el comedor?"
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_hoseok/outro/0/x",
+      "source": "If you find out what happened, will you tell me? Before it's on the news?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Si vous découvrez ce qui s’est passé, vous me le direz ? Avant que ce soit aux infos ?",
+          "proposed": "Si vous découvrez ce qui s’est passé, vous me le direz ? Avant que ce soit aux infos ?",
+          "effective": "Si vous découvrez ce qui s’est passé, vous me le direz ? Avant que ce soit aux infos ?"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Si averiguan qué pasó, ¿me lo va a contar? ¿Antes de que salga en las noticias?",
+          "proposed": "Si averiguan qué pasó, ¿me lo va a contar? ¿Antes de que salga en las noticias?"
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_hoseok/resumeLabel",
+      "source": "Could we start with what you remember about him?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "On peut reprendre par ce que tu te rappelles de lui ?",
+          "proposed": "On peut reprendre par ce que tu te rappelles de lui ?",
+          "effective": "On peut reprendre par ce que tu te rappelles de lui ?"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "¿Empezamos por lo que recuerdas de él?",
+          "proposed": "¿Empezamos por lo que recuerdas de él?"
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_hoseok/pauseNote",
+      "source": "Hoseok steps outside with the adult who accompanied him.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Hoseok sort avec l’adulte qui l’accompagne.",
+          "proposed": "Hoseok sort avec l’adulte qui l’accompagne.",
+          "effective": "Hoseok sort avec l’adulte qui l’accompagne."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Hoseok sale un momento con el adulto que lo acompaña.",
+          "proposed": "Hoseok sale un momento con el adulto que lo acompaña."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_hoseok/resume/0/x",
+      "source": "Yeah. I want to finish what I was saying.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Oui. J’aimerais finir ce que j’étais en train de dire.",
+          "proposed": "Oui. J’aimerais finir ce que j’étais en train de dire.",
+          "effective": "Oui. J’aimerais finir ce que j’étais en train de dire."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Sí. Quiero terminar lo que estaba diciendo.",
+          "proposed": "Sí. Quiero terminar lo que estaba diciendo."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_hoseok/addenda/0/q",
+      "source": "Who finished the rehearsal after you left?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Qui a pris la suite quand tu es parti de la répétition ?",
+          "proposed": "Qui a pris la suite quand tu es parti de la répétition ?",
+          "effective": "Qui a pris la suite quand tu es parti de la répétition ?"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "¿Quién se quedó a cargo del ensayo cuando te fuiste?",
+          "proposed": "¿Quién se quedó a cargo del ensayo cuando te fuiste?"
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_hoseok/addenda/0/lines/0/x",
+      "source": "Yuna. She sent me a video. You can hear all twelve of them doing my voice. Usually I'd find that funny.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Yuna. Elle m’a envoyé une vidéo. On les entend tous les douze imiter ma voix. D’habitude ça me fait rire.",
+          "proposed": "Yuna. Elle m’a envoyé une vidéo. On les entend tous les douze imiter ma voix. D’habitude ça me fait rire.",
+          "effective": "Yuna. Elle m’a envoyé une vidéo. On les entend tous les douze imiter ma voix. D’habitude ça me fait rire."
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Contextual spoken register, formal address, clue precision or natural phrasing.",
+          "existing": "Yuna. Me mandó un video. Se oye a los doce imitando mi voz. Otro día me habría dado risa.",
+          "proposed": "Yuna. Me mandó un vídeo. Se oye a los doce imitando mi voz. En otro momento me habría hecho gracia."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_hoseok/addenda/1/q",
+      "source": "What were you going to say to him when you got to the library?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Tu comptais lui dire quoi, à la bibliothèque ?",
+          "proposed": "Tu comptais lui dire quoi, à la bibliothèque ?",
+          "effective": "Tu comptais lui dire quoi, à la bibliothèque ?"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "¿Qué le ibas a decir cuando llegaras a la biblioteca?",
+          "proposed": "¿Qué le ibas a decir cuando llegaras a la biblioteca?"
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_hoseok/addenda/1/lines/0/x",
+      "source": "I had the email open. Nine in the morning, my name, the date. I was going to make him read it out loud. He kept telling me to move it.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "J’avais le mail sous les yeux. Neuf heures du matin, mon nom, la date. J’allais le lui faire lire à voix haute. Il arrêtait pas de me dire de décaler.",
+          "proposed": "J’avais le mail sous les yeux. Neuf heures du matin, mon nom, la date. J’allais le lui faire lire à voix haute. Il arrêtait pas de me dire de décaler.",
+          "effective": "J’avais le mail sous les yeux. Neuf heures du matin, mon nom, la date. J’allais le lui faire lire à voix haute. Il arrêtait pas de me dire de décaler."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Tenía abierto el correo. Las nueve de la mañana, mi nombre, la fecha. Iba a hacer que lo leyera en voz alta. No paraba de decirme que lo cambiara.",
+          "proposed": "Tenía abierto el correo. Las nueve de la mañana, mi nombre, la fecha. Iba a hacer que lo leyera en voz alta. No paraba de decirme que lo cambiara."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_hoseok/addenda/1/lines/1/x",
+      "source": "What did you do between leaving the library and knocking on his door?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Entre le moment où tu as quitté la bibliothèque et celui où tu as frappé à sa porte, tu as fait quoi ?",
+          "proposed": "Entre le moment où tu as quitté la bibliothèque et celui où tu as frappé à sa porte, tu as fait quoi ?",
+          "effective": "Entre le moment où tu as quitté la bibliothèque et celui où tu as frappé à sa porte, tu as fait quoi ?"
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Contextual spoken register, formal address, clue precision or natural phrasing.",
+          "existing": "¿Qué hiciste desde que saliste de la biblioteca hasta que tocaste a su puerta?",
+          "proposed": "¿Qué hiciste entre que saliste de la biblioteca y llamaste a su puerta?"
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_hoseok/addenda/1/lines/2/x",
+      "source": "Walked around campus. I kept practising how I was going to tell him to arrange his own fucking cars. I was still doing it outside his door.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "J’ai tourné dans le lycée. Je répétais comment j’allais lui dire de se démerder avec ses putains de voitures. Même devant sa porte, je répétais encore.",
+          "proposed": "J’ai tourné dans le lycée. Je répétais comment j’allais lui dire de se démerder avec ses putains de voitures. Même devant sa porte, je répétais encore.",
+          "effective": "J’ai tourné dans le lycée. Je répétais comment j’allais lui dire de se démerder avec ses putains de voitures. Même devant sa porte, je répétais encore."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Di vueltas por el campus. Iba ensayando cómo decirle que se encargara él de sus putos coches. Cuando llegué a su puerta seguía ensayando.",
+          "proposed": "Di vueltas por el campus. Iba ensayando cómo decirle que se encargara él de sus putos coches. Cuando llegué a su puerta seguía ensayando."
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_hoseok/addenda/1/lines/3/x",
+      "source": "Did anyone stay with you during that time?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Quelqu'un est resté avec toi pendant ce temps ?",
+          "proposed": "Quelqu'un est resté avec toi pendant ce temps ?",
+          "effective": "Quelqu'un est resté avec toi pendant ce temps ?"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "¿Estuvo alguien contigo en ese rato?",
+          "proposed": "¿Estuvo alguien contigo en ese rato?"
+        }
+      }
+    },
+    {
+      "key": "interviews/iv_hoseok/addenda/1/lines/4/x",
+      "source": "No. It was just me. Can you put down that I went looking for him, though?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Non. J’étais tout seul. Vous pouvez quand même écrire que je suis allé le chercher ?",
+          "proposed": "Non. J’étais tout seul. Vous pouvez quand même écrire que je suis allé le chercher ?",
+          "effective": "Non. J’étais tout seul. Vous pouvez quand même écrire que je suis allé le chercher ?"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "No. Estaba solo. Pero ¿puede dejar escrito que fui a buscarlo?",
+          "proposed": "No. Estaba solo. Pero ¿puede dejar escrito que fui a buscarlo?"
+        }
+      }
+    }
+  ]
+}

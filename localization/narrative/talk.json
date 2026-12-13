@@ -60,7 +60,7 @@
       },
       "opts/1/label": {
         "source": "Already on it. The library, I'd guess. He studied there most nights.",
-        "es": "Ya estoy en eso. Diría que en la biblioteca. Estudiaba allí casi todas las noches.",
+        "es": "Ya estoy con ello. Diría que en la biblioteca. Estudiaba allí casi todas las noches.",
         "fr": "J’ai déjà commencé. À la bibliothèque, je dirais. Il y travaillait presque tous les soirs."
       },
       "opts/1/then/0/x": {
@@ -75,7 +75,7 @@
       },
       "opts/1/then/2/x": {
         "source": "Right. Of course.",
-        "es": "Claro. Sí.",
+        "es": "Ah, claro.",
         "fr": "Ah oui. Bien sûr."
       },
       "opts/2/label": {
@@ -118,7 +118,7 @@
       "opts/1/then/0/x": {
         "source": "Fine. But the photo bothers me more.",
         "es": "Bien. Aunque a mí me preocupa más la foto.",
-        "fr": "D’accord. La photo me travaille davantage, moi."
+        "fr": "D'accord. Mais c'est la photo qui me tracasse le plus."
       },
       "opts/1/then/1/x": {
         "source": "If you want to question any of them again, the follow-up room is yours. It’s in the Evidence app under Interviews.",
@@ -208,7 +208,7 @@
       },
       "opts/0/label": {
         "source": "I got into Jimin’s phone.",
-        "es": "Ya pude entrar en el teléfono de Jimin.",
+        "es": "Ya he conseguido desbloquear el teléfono de Jimin.",
         "fr": "J’ai réussi à déverrouiller le téléphone de Jimin."
       },
       "opts/0/then/0/x": {
@@ -218,12 +218,12 @@
       },
       "opts/0/then/1/x": {
         "source": "I'm in interviews until five. Can you start with his last evening? Where he was and who he was in touch with.",
-        "es": "Tengo entrevistas hasta las cinco. ¿Puedes reconstruir su última noche? Dónde estuvo y con quién habló.",
+        "es": "Tengo entrevistas hasta las cinco. ¿Puedes reconstruir su última noche? Dónde estuvo y con quién estuvo en contacto.",
         "fr": "Je suis en audition jusqu’à cinq heures. Tu peux reprendre sa dernière soirée ? Où il était et avec qui il était en contact."
       },
       "opts/1/label": {
         "source": "I’ve started looking through Jimin’s phone.",
-        "es": "Ya empecé a revisar el teléfono de Jimin.",
+        "es": "Ya he empezado a revisar el teléfono de Jimin.",
         "fr": "J’ai commencé à fouiller le téléphone de Jimin."
       },
       "opts/1/then/0/x": {
@@ -233,7 +233,7 @@
       },
       "opts/1/then/1/x": {
         "source": "I'm in interviews until five. Can you start with his last evening? Where he was and who he was in touch with.",
-        "es": "Tengo entrevistas hasta las cinco. ¿Puedes reconstruir su última noche? Dónde estuvo y con quién habló.",
+        "es": "Tengo entrevistas hasta las cinco. ¿Puedes reconstruir su última noche? Dónde estuvo y con quién estuvo en contacto.",
         "fr": "Je suis en audition jusqu’à cinq heures. Tu peux reprendre sa dernière soirée ? Où il était et avec qui il était en contact."
       }
     }
@@ -259,14 +259,14 @@
     "e_h_in": {
       "do/0/x": {
         "source": "The backup includes his messages and a few other apps. Check his copy of the group chat against Jimin's.",
-        "es": "La copia incluye sus mensajes y algunas aplicaciones. Compara su versión del chat de grupo con la de Jimin.",
+        "es": "La copia de seguridad incluye sus mensajes y algunas aplicaciones. Compara su versión del chat de grupo con la de Jimin.",
         "fr": "On a ses messages et quelques applis. Compare sa copie de la conversation de groupe avec celle de Jimin."
       }
     },
     "e_t_in": {
       "do/0/x": {
         "source": "I’m in Taehyung’s phone.",
-        "es": "Estoy en el teléfono de Taehyung.",
+        "es": "Ya tengo acceso al teléfono de Taehyung.",
         "fr": "J’ai accès au téléphone de Taehyung."
       },
       "do/1/x": {
@@ -290,7 +290,7 @@
     "e_nj_file": {
       "do/1/x": {
         "source": "I've pulled the 2025 file. Check your inbox.",
-        "es": "Recuperé el expediente de 2025. Revisa tu correo.",
+        "es": "He recuperado el expediente de 2025. Mira tu correo.",
         "fr": "J’ai ressorti le dossier de 2025. Regarde tes mails."
       },
       "do/2/x": {
@@ -306,7 +306,7 @@
       "do/4/x": {
         "source": "I want to know what the school had on the bullying when I signed that. There’s nothing in our copy.",
         "es": "Quiero saber qué constaba en el colegio sobre el acoso cuando firmé. En nuestra copia no hay nada.",
-        "fr": "Je veux savoir ce que le lycée avait sur le harcèlement quand j’ai signé. Dans notre exemplaire, il y a rien."
+        "fr": "Je veux savoir ce que le lycée savait du harcèlement quand j'ai signé. Dans notre exemplaire, il y a rien."
       },
       "do/5/x": {
         "source": "Go home, Namjoon.",
@@ -317,7 +317,7 @@
     "e_sj_in": {
       "do/0/x": {
         "source": "Did the lab finish with my phone? I need it back.",
-        "es": "¿Ya terminaron en el laboratorio con mi teléfono? Necesito que me lo devuelvan.",
+        "es": "¿Ya han terminado en el laboratorio con mi teléfono? Necesito que me lo devuelvan.",
         "fr": "Le labo a fini avec mon téléphone ? J’en ai besoin."
       },
       "do/1/x": {
@@ -344,8 +344,8 @@
       },
       "do/3/notify/x": {
         "source": "Det. Kim Namjoon added 3 documents to Case Files: lab note, night guard re-interview, east visitor lot plate log.",
-        "es": "El inspector Kim Namjoon añadió tres documentos al expediente. Nota del laboratorio, segunda entrevista al vigilante nocturno y registro de matrículas del estacionamiento este de visitantes.",
-        "fr": "L’inspecteur Kim Namjoon a versé trois documents au dossier : note du labo, seconde audition du gardien de nuit et relevé des plaques du parking visiteurs est."
+        "es": "El inspector Kim Namjoon añadió tres documentos al expediente. Nota del laboratorio, segunda entrevista al vigilante nocturno y registro de matrículas del aparcamiento de visitantes de la zona este.",
+        "fr": "L'inspecteur Kim Namjoon a versé trois documents au dossier : note du labo, seconde audition du gardien de nuit et relevé des plaques du parking visiteurs, secteur est."
       },
       "do/4/x": {
         "source": "You re-interviewed the guard. Without me.",
@@ -361,7 +361,7 @@
     "e_confront": {
       "do/1/x": {
         "source": "I sat on a bench with Taehyung today. He asked me what I’m going to do.",
-        "es": "Hoy me senté un rato en un banco con Taehyung. Me preguntó qué voy a hacer.",
+        "es": "Hoy me he sentado un rato en un banco con Taehyung. Me ha preguntado qué voy a hacer.",
         "fr": "Je me suis assis sur un banc avec Taehyung aujourd’hui. Il m’a demandé ce que j’allais faire."
       },
       "do/2/x": {
@@ -386,7 +386,7 @@
       },
       "do/6/x": {
         "source": "I wrote two. Read both.",
-        "es": "Escribí dos. Lee los dos.",
+        "es": "He redactado dos. Lee los dos.",
         "fr": "J’en ai écrit deux. Lis les deux."
       }
     },
@@ -415,7 +415,7 @@
       },
       "do/2/x": {
         "source": "Did you see? Someone tipped off the school board about a backup server. They found footage from the roof last February. Remember how they said the camera was broken?",
-        "es": "¿Lo viste? Alguien le avisó al consejo del colegio de que había un servidor de respaldo. Encontraron imágenes de la azotea de febrero del año pasado. ¿Te acuerdas de que nos dijeron que la cámara no funcionaba?",
+        "es": "¿Lo has visto? Alguien avisó al consejo del colegio de que había un servidor de copias de seguridad. Han encontrado imágenes de la azotea de febrero del año pasado. ¿Te acuerdas de que nos dijeron que la cámara no funcionaba?",
         "fr": "Tu as vu ? Quelqu’un a parlé d’un serveur de sauvegarde au conseil d’administration du lycée. Ils ont retrouvé des images du toit de février dernier. Tu te souviens, ils disaient que la caméra était en panne ?"
       },
       "do/3/x": {
@@ -462,7 +462,7 @@
       },
       "do/3/sys": {
         "source": "This phone was found in his desk drawer that morning, next to a badge, a gun and a resignation letter.",
-        "es": "Esa mañana encontraron este teléfono en el cajón de su escritorio, junto a una placa, una pistola y una carta de renuncia.",
+        "es": "Esa mañana encontraron este teléfono en el cajón de su escritorio, junto a una placa, una pistola y una carta de dimisión.",
         "fr": "Ce téléphone a été retrouvé ce matin-là dans le tiroir de son bureau, à côté d’un insigne, d’une arme de service et d’une lettre de démission."
       },
       "do/5/notify/title": {
@@ -492,8 +492,8 @@
       },
       "do/9/x": {
         "source": "Det. Kim Namjoon’s phone is open. See the same month from the other side.",
-        "es": "Ya puedes acceder al teléfono del inspector Kim Namjoon. Vuelve a vivir ese mes desde el otro lado.",
-        "fr": "Le téléphone de l’inspecteur Kim Namjoon est accessible. Revis ce mois de l’autre côté."
+        "es": "Ya puedes acceder al teléfono del inspector Kim Namjoon. Redescubre ese mismo mes desde su punto de vista.",
+        "fr": "Le téléphone de l'inspecteur Kim Namjoon est accessible. Redécouvre ce même mois de son point de vue."
       }
     },
     "e_epiA1": {
@@ -544,8 +544,8 @@
       },
       "do/8/x": {
         "source": "Det. Kim Namjoon’s phone is open. See the same month from the other side.",
-        "es": "Ya puedes acceder al teléfono del inspector Kim Namjoon. Vuelve a vivir ese mes desde el otro lado.",
-        "fr": "Le téléphone de l’inspecteur Kim Namjoon est accessible. Revis ce mois de l’autre côté."
+        "es": "Ya puedes acceder al teléfono del inspector Kim Namjoon. Redescubre ese mismo mes desde su punto de vista.",
+        "fr": "Le téléphone de l'inspecteur Kim Namjoon est accessible. Redécouvre ce même mois de son point de vue."
       }
     },
     "e_doubt1": {
@@ -596,14 +596,14 @@
     "e_recordings_reviewed": {
       "do/0/x": {
         "source": "You’ve reviewed Jungkook’s and Yoongi’s interviews. Which lead do you want to follow first?",
-        "es": "Ya revisaste las entrevistas de Jungkook y Yoongi. ¿Por qué pista quieres empezar?",
+        "es": "Ya has revisado las entrevistas de Jungkook y Yoongi. ¿Por qué pista quieres empezar?",
         "fr": "Tu as consulté les auditions de Jungkook et Yoongi. Quelle piste veux-tu suivre en premier ?"
       }
     },
     "e_y_alibi": {
       "do/0/x": {
         "source": "Min Corporation has responded. We've got the seating plan, the event photos and the valet log.",
-        "es": "Min Corporation respondió. Tenemos el plano de las mesas, las fotos del evento y el registro del servicio de estacionamiento.",
+        "es": "Min Corporation ha respondido. Tenemos el plano de las mesas, las fotos del evento y el registro del servicio de aparcacoches.",
         "fr": "Min Corporation a répondu. On a le plan de table, les photos de la soirée et le registre des voituriers."
       },
       "do/1/x": {
@@ -672,7 +672,7 @@
       },
       "success/6/x": {
         "source": "The four interview summaries are in Case Files. Wait till you hear what they each thought of him.",
-        "es": "Los cuatro resúmenes de las entrevistas están en Archivos del caso. Ya verás lo que pensaba de él cada uno.",
+        "es": "Los cuatro resúmenes de las entrevistas están en el Expediente. Ya verás lo que pensaba de él cada uno.",
         "fr": "J’ai mis les quatre comptes rendus dans le dossier. Tu verras ce que chacun pensait de lui."
       },
       "success/7/x": {
@@ -694,7 +694,7 @@
       },
       "brief": {
         "source": "On **27 January** Jeon Jungkook was photographed eating alone and the photo was posted with the caption “even charity has limits”. It came down about twenty minutes later.\n\nShow **who posted it**, **who wrote the caption**, and **who made them take it down**.",
-        "es": "El **27 de enero** fotografiaron a Jeon Jungkook comiendo solo. Publicaron la foto con el texto «hasta la caridad tiene sus límites». Unos veinte minutos después la borraron.\n\nDemuestra **quién la publicó**, **quién escribió el texto** y **quién hizo que la borraran**.",
+        "es": "El **27 de enero** fotografiaron a Jeon Jungkook comiendo solo. Publicaron la foto con el texto «hasta la caridad tiene sus límites». Unos veinte minutos después la retiraron.\n\nDemuestra **quién la publicó**, **quién escribió el texto** y **quién consiguió que la retiraran**.",
         "fr": "Le **27 janvier**, quelqu’un a photographié Jeon Jungkook alors qu’il mangeait seul. La photo a été publiée avec cette légende : « même la charité a ses limites ». Elle a été retirée une vingtaine de minutes plus tard.\n\nÉtablis **qui a publié la photo**, **qui a écrit la légende** et **qui a exigé son retrait**."
       },
       "groups/0/label": {
@@ -709,12 +709,12 @@
       },
       "groups/2/label": {
         "source": "Who made them take it down",
-        "es": "Quién hizo que la borraran",
+        "es": "Quién consiguió que la retiraran",
         "fr": "Qui a obtenu son retrait"
       },
       "success/0/x": {
         "source": "Jaehyun posted it. Jimin wrote the caption. Taehyung made them take it down.",
-        "es": "Jaehyun la publicó. Jimin escribió el texto. Taehyung les hizo borrarla.",
+        "es": "Jaehyun la publicó. Jimin escribió el texto. Taehyung consiguió que la retiraran.",
         "fr": "Jaehyun a posté la photo. Jimin a écrit la légende. Taehyung leur a fait retirer le post"
       },
       "success/1/x": {
@@ -730,7 +730,7 @@
       "success/2/notify/x": {
         "source": "The lab has opened the Hidden album on Park Jimin’s iPhone.",
         "es": "El laboratorio desbloqueó el álbum Oculto del iPhone de Park Jimin.",
-        "fr": "Le labo a ouvert l'album Hidden sur l'iPhone de Park Jimin."
+        "fr": "Le labo a ouvert l'album Caché sur l'iPhone de Park Jimin."
       },
       "success/3/x": {
         "source": "He told us Jimin “got what he deserved.” He’s angry about something older than a photo. I asked him for his phone.",
@@ -739,7 +739,7 @@
       },
       "success/4/x": {
         "source": "He handed it over, but he wouldn’t say the passcode out loud. He said: “You’ll find it. It’s the day I stopped being his friend.”",
-        "es": "Me lo entregó, pero no quiso decir el código en voz alta. Me dijo «Lo van a encontrar. Es el día en que dejé de ser su amigo».",
+        "es": "Me lo entregó, pero no quiso decir el código en voz alta. Me dijo «Lo encontrará. Es el día en que dejé de ser su amigo».",
         "fr": "Il me l’a donné mais il a pas voulu dire le code à voix haute. Il m’a dit « Vous trouverez. C’est le jour où j’ai arrêté d’être son ami »"
       },
       "success/6/x": {
@@ -819,7 +819,7 @@
       "success/0/x": {
         "source": "Keycards agree. Taehyung badged into Hall B at 18:41 and didn’t come out until 07:12. Jungkook signed in at Building C at 20:58.",
         "es": "Los registros de acceso coinciden. Taehyung entró en la residencia B a las 18:41 y no salió hasta las 07:12. Jungkook registró su entrada al edificio C a las 20:58.",
-        "fr": "Les badges confirment. Taehyung est entré au hall B à 18 h 41. Il est ressorti à 7 h 12. Jungkook a signé au bâtiment C à 20 h 58"
+        "fr": "Les badges confirment. Taehyung est entré dans la résidence B à 18 h 41. Il en est ressorti à 7 h 12. Jungkook a signé le registre du bâtiment C à 20 h 58."
       },
       "success/1/x": {
         "source": "Then neither of them was on that roof.",
@@ -834,7 +834,7 @@
       "success/3/x": {
         "source": "Check the earlier interviews as well.",
         "es": "Revisa también las primeras entrevistas.",
-        "fr": "Revois aussi les premiers interrogatoires."
+        "fr": "Revois aussi les premières auditions."
       }
     },
     "r_sehyun": {
@@ -942,7 +942,7 @@
       },
       "success/1/x": {
         "source": "He died two weeks after the refusal. Kang's statement blamed academic pressure.",
-        "es": "Murió dos semanas después de que se lo negaran. En su declaración, Kang lo atribuyó a la presión académica.",
+        "es": "Murió dos semanas después de que se lo negaran. En su comunicado, Kang lo atribuyó a la presión académica.",
         "fr": "Il est mort deux semaines après le refus. Dans son communiqué, Kang a invoqué la pression scolaire."
       },
       "success/2/x": {
@@ -999,7 +999,7 @@
       },
       "success/3/x": {
         "source": "They've found a backup. Camera 04, east entrance.",
-        "es": "Encontraron una copia. Cámara 04, entrada este.",
+        "es": "Han encontrado una copia de seguridad. Cámara 04, entrada este.",
         "fr": "Ils ont retrouvé une sauvegarde. Caméra 04, entrée est."
       },
       "success/4/x": {
@@ -1066,8 +1066,8 @@
       },
       "success/1/x": {
         "source": "Taehyung walked into the station on his own today and gave a statement. It’s in Case Files, with the recording.",
-        "es": "Hoy Taehyung vino por su cuenta a la comisaría a declarar. Tienes la declaración en Archivos del caso, junto con la grabación.",
-        "fr": "Taehyung est venu de lui-même au commissariat aujourd’hui faire une déposition. Elle est dans Dossiers d’enquête avec l’enregistrement"
+        "es": "Hoy Taehyung ha venido por su cuenta a la comisaría a declarar. Tienes la declaración en el Expediente, junto con la grabación.",
+        "fr": "Taehyung est venu de lui-même au commissariat aujourd'hui faire une déposition. Elle est dans les Pièces du dossier, avec l'enregistrement."
       },
       "success/2/x": {
         "source": "And your scene photos from the first morning. The ones you took on your personal phone before the unit camera arrived.",
@@ -1149,7 +1149,7 @@
       "success/2/notify/x": {
         "source": "Family records for CSH-2025-0215 released at the request of Det. Kim Namjoon. A family relation certificate was added to Case Files.",
         "es": "A petición del inspector Kim Namjoon, se han facilitado los datos familiares del caso CSH-2025-0215. Se ha incorporado al expediente un certificado de parentesco.",
-        "fr": "Documents d’état civil liés à CSH-2025-0215 communiqués à la demande du Inspecteur Kim Namjoon. Un certificat de relations familiales a été ajouté aux dossiers d’enquête."
+        "fr": "Documents d'état civil liés à CSH-2025-0215 communiqués à la demande de l'inspecteur Kim Namjoon. Un certificat de liens familiaux a été ajouté aux pièces du dossier."
       },
       "success/4/x": {
         "source": "Why did you ask for Sehyun’s family records?",
@@ -1224,7 +1224,7 @@
     "r_duty_copy": {
       "title": {
         "source": "Two versions of a rota",
-        "es": "Dos versiones del turno de guardia",
+        "es": "Dos versiones del cuadrante de servicio",
         "fr": "Deux versions du planning"
       },
       "ask": {
@@ -1234,12 +1234,12 @@
       },
       "brief": {
         "source": "Compare the approved change to the duty rota with the messages about which version the duty desk was using.",
-        "es": "Compara el cambio de guardia aprobado con los mensajes sobre la versión que usaban en el puesto de guardia.",
+        "es": "Compara el cambio aprobado en el cuadrante de servicio con los mensajes sobre la versión que usaban en el puesto de guardia.",
         "fr": "Compare la modification approuvée du planning de service avec les messages concernant la version utilisée au poste de permanence."
       },
       "groups/0/label": {
         "source": "The approved change to the rota",
-        "es": "El cambio de guardia aprobado",
+        "es": "El cambio aprobado en el cuadrante",
         "fr": "La modification validée du planning"
       },
       "groups/1/label": {
@@ -1333,7 +1333,7 @@
       },
       "success/3/x": {
         "source": "Only the admin wing has readers. Someone used Ms Ahn’s code to get into the counselling corridor at 21:11 and out at 21:34. She was home in Bundang.",
-        "es": "Solo hay lectores en el ala administrativa. Alguien usó el código de la orientadora Ahn para entrar en el pasillo de orientación a las 21:11 y salir a las 21:34. Ella estaba en su casa en Bundang.",
+        "es": "Solo hay lectores en el ala administrativa. Alguien usó el código de la orientadora Ahn para entrar en el pasillo de su despacho a las 21:11 y salir a las 21:34. Ella estaba en su casa en Bundang.",
         "fr": "Seule l’aile administrative est équipée de lecteurs. Quelqu’un a utilisé le code de Mme Ahn pour accéder au couloir de son bureau à 21 h 11 et en ressortir à 21 h 34. Elle était chez elle à Bundang."
       },
       "success/4/x": {
@@ -1353,12 +1353,12 @@
       },
       "success/7/x": {
         "source": "Then we can leave him out of this.",
-        "es": "Entonces podemos descartarlo.",
+        "es": "Entonces podemos dejarlo al margen de esto.",
         "fr": "Alors on peut le laisser tranquille."
       },
       "success/8/x": {
         "source": "Ask him about the appointment book first. Ahn says she found it on her desk.",
-        "es": "Primero pregúntale por la agenda de citas. Ahn dice que la encontró sobre su escritorio.",
+        "es": "Primero pregúntale por la agenda de citas. Ahn dice que la encontró sobre su mesa.",
         "fr": "Interroge-le d’abord sur l’agenda. Mme Ahn dit qu’elle l’a retrouvé sur son bureau."
       }
     }

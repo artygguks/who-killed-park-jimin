@@ -1,0 +1,1131 @@
+{
+  "baseline": "d043fccea48fa754e1bbb868d3e81143517c832c",
+  "scope": "Contextual textual AI review; not human native-speaker certification. Effective French calculated from legacy map and exact-value guards on this snapshot.",
+  "fields": 59,
+  "languageValues": 118,
+  "changed": 11,
+  "protected": 17,
+  "rows": [
+    {
+      "key": "posts/po6_bb1/x",
+      "source": "What a game 🏀",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Quel match 🏀",
+          "proposed": "Quel match 🏀",
+          "effective": "Quel match 🏀"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Menudo partido 🏀",
+          "proposed": "Menudo partido 🏀"
+        }
+      }
+    },
+    {
+      "key": "posts/po6_bb1/cmts/0/x",
+      "source": "send me the one before this 🙏",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "envoie-moi celle d'avant 🙏",
+          "proposed": "envoie-moi celle d'avant 🙏",
+          "effective": "envoie-moi celle d'avant 🙏"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "mándame la de antes de esta 🙏",
+          "proposed": "mándame la de antes de esta 🙏"
+        }
+      }
+    },
+    {
+      "key": "posts/po6_bb2/x",
+      "source": "Rematch 27 February at home. Be loud.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Match retour le 27 février à domicile. On compte sur vous pour faire du bruit.",
+          "proposed": "Match retour le 27 février à domicile. On compte sur vous pour faire du bruit.",
+          "effective": "Match retour le 27 février à domicile. On compte sur vous pour faire du bruit."
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Contextual register, regional phrasing or evidence terminology adjustment.",
+          "existing": "Revancha el 27 de febrero en casa. Que se les oiga.",
+          "proposed": "Partido de vuelta el 27 de febrero en casa. Que se os oiga."
+        }
+      }
+    },
+    {
+      "key": "posts/po6_bb2/cmts/0/x",
+      "source": "we'll get them",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "on va les avoir",
+          "proposed": "on va les avoir",
+          "effective": "on va les avoir"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "les vamos a ganar",
+          "proposed": "les vamos a ganar"
+        }
+      }
+    },
+    {
+      "key": "posts/po6_lb1/x",
+      "source": "October reading challenge 📚 Read three books and collect a bookmark at the desk.",
+      "locales": {
+        "fr": {
+          "status": "AUTHOR_REVIEW",
+          "reason": "Preserve higher-priority French wording; bundled proposal differs.",
+          "existing": "Défi lecture d'octobre 📚 Lisez trois livres et venez récupérer un marque-page à l'accueil.",
+          "proposed": "Défi lecture d'octobre 📚 Lisez trois livres et venez récupérer un marque-page à l'accueil.",
+          "effective": "Défi lecture d'octobre 📚 Lisez trois livres et récupérez un marque-page à l'accueil."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Reto de lectura de octubre 📚 Leed tres libros y recoged un marcapáginas en el mostrador.",
+          "proposed": "Reto de lectura de octubre 📚 Leed tres libros y recoged un marcapáginas en el mostrador."
+        }
+      }
+    },
+    {
+      "key": "posts/po6_lb1/cmts/0/x",
+      "source": "is the bookmark the one with the cat",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "c'est celui avec le chat le marque-page",
+          "proposed": "c'est celui avec le chat le marque-page",
+          "effective": "c'est celui avec le chat le marque-page"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "el marcapáginas es el del gato",
+          "proposed": "el marcapáginas es el del gato"
+        }
+      }
+    },
+    {
+      "key": "posts/p_saturday_court/x",
+      "source": "saturday w the kids 🏀",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "samedi avec les petits 🏀",
+          "proposed": "samedi avec les petits 🏀",
+          "effective": "samedi avec les petits 🏀"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "sábado con los peques 🏀",
+          "proposed": "sábado con los peques 🏀"
+        }
+      }
+    },
+    {
+      "key": "posts/p_saturday_court/cmts/0/x",
+      "source": "best the little ones have shot all month",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "les petits ont jamais aussi bien tiré ce mois-ci",
+          "proposed": "les petits ont jamais aussi bien tiré ce mois-ci",
+          "effective": "les petits ont jamais aussi bien tiré ce mois-ci"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "los peques no habían tirado tan bien en todo el mes",
+          "proposed": "los peques no habían tirado tan bien en todo el mes"
+        }
+      }
+    },
+    {
+      "key": "posts/p_sunday_film/x",
+      "source": "keeping this one for the print table",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "je garde celle-là pour la table des tirages",
+          "proposed": "je garde celle-là pour la table des tirages",
+          "effective": "je garde celle-là pour la table des tirages"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "esta me la guardo para la mesa de fotos impresas",
+          "proposed": "esta me la guardo para la mesa de fotos impresas"
+        }
+      }
+    },
+    {
+      "key": "posts/p_sunday_film/cmts/0/x",
+      "source": "then please leave room for the prints on the table",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "alors laisse de la place pour les tirages sur la table stp",
+          "proposed": "alors laisse de la place pour les tirages sur la table stp",
+          "effective": "alors laisse de la place pour les tirages sur la table stp"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "pues deja espacio para las fotos en la mesa porfa",
+          "proposed": "pues deja espacio para las fotos en la mesa porfa"
+        }
+      }
+    },
+    {
+      "key": "posts/p_shared_lunch/x",
+      "source": "mom packed way too much AGAIN",
+      "locales": {
+        "fr": {
+          "status": "AUTHOR_REVIEW",
+          "reason": "Preserve higher-priority French wording; bundled proposal differs.",
+          "existing": "maman m'a ENCORE mis beaucoup trop à manger",
+          "proposed": "maman m'a ENCORE mis beaucoup trop à manger",
+          "effective": "maman en a ENCORE préparé trop"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "mamá me puso DEMASIADA comida OTRA VEZ",
+          "proposed": "mamá me puso DEMASIADA comida OTRA VEZ"
+        }
+      }
+    },
+    {
+      "key": "posts/p_shared_lunch/cmts/0/x",
+      "source": "SEHYUN I JUST LEFT",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "SEHYUN JE VIENS DE PARTIR",
+          "proposed": "SEHYUN JE VIENS DE PARTIR",
+          "effective": "SEHYUN JE VIENS DE PARTIR"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "SEHYUN ME ACABO DE IR",
+          "proposed": "SEHYUN ME ACABO DE IR"
+        }
+      }
+    },
+    {
+      "key": "posts/p_windows_print/x",
+      "source": "last few",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "les dernières",
+          "proposed": "les dernières",
+          "effective": "les dernières"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "las últimas",
+          "proposed": "las últimas"
+        }
+      }
+    },
+    {
+      "key": "posts/p_windows_print/cmts/0/x",
+      "source": "oh so THIS is what you stopped walking for",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "ah donc c'est pour ÇA que t'as arrêté de marcher",
+          "proposed": "ah donc c'est pour ÇA que t'as arrêté de marcher",
+          "effective": "ah donc c'est pour ÇA que t'as arrêté de marcher"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "ah conque por ESTO dejaste de caminar",
+          "proposed": "ah conque por ESTO dejaste de caminar"
+        }
+      }
+    },
+    {
+      "key": "posts/po_h_jeju/x",
+      "source": "bro took 200 pictures and somehow this is the only one i look decent in",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "le mec a pris 200 photos et je sais pas comment mais c'est la seule où je ressemble à quelque chose",
+          "proposed": "le mec a pris 200 photos et je sais pas comment mais c'est la seule où je ressemble à quelque chose",
+          "effective": "le mec a pris 200 photos et je sais pas comment mais c'est la seule où je ressemble à quelque chose"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "el tipo hizo 200 fotos y no sé cómo pero esta es la única en la que salgo decente",
+          "proposed": "el tipo hizo 200 fotos y no sé cómo pero esta es la única en la que salgo decente"
+        }
+      }
+    },
+    {
+      "key": "posts/po_h_river/x",
+      "source": "needed that",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "j'en avais besoin",
+          "proposed": "j'en avais besoin",
+          "effective": "j'en avais besoin"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "me hacía falta",
+          "proposed": "me hacía falta"
+        }
+      }
+    },
+    {
+      "key": "posts/po_h_studio/x",
+      "source": "basically paying rent here atp",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "à ce stade je paie presque un loyer ici",
+          "proposed": "à ce stade je paie presque un loyer ici",
+          "effective": "à ce stade je paie presque un loyer ici"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "a estas alturas casi pago alquiler aquí",
+          "proposed": "a estas alturas casi pago alquiler aquí"
+        }
+      }
+    },
+    {
+      "key": "posts/po_h_library_snacks/x",
+      "source": "feeding the academic weapon",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "faut bien nourrir le crack du lycée",
+          "proposed": "faut bien nourrir le crack du lycée",
+          "effective": "faut bien nourrir le crack du lycée"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "alimentando a la máquina de estudiar",
+          "proposed": "alimentando a la máquina de estudiar"
+        }
+      }
+    },
+    {
+      "key": "posts/po_jh_mingyu/x",
+      "source": "worst company best free food",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "pire compagnie meilleure bouffe gratos",
+          "proposed": "pire compagnie meilleure bouffe gratos",
+          "effective": "pire compagnie meilleure bouffe gratos"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "la peor compañía la mejor comida gratis",
+          "proposed": "la peor compañía la mejor comida gratis"
+        }
+      }
+    },
+    {
+      "key": "posts/po_jh_cafe/x",
+      "source": "this and complaining got me through the week",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "ça et me plaindre c'est ce qui m'a fait tenir la semaine",
+          "proposed": "ça et me plaindre c'est ce qui m'a fait tenir la semaine",
+          "effective": "ça et me plaindre c'est ce qui m'a fait tenir la semaine"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "esto y quejarme me salvaron la semana",
+          "proposed": "esto y quejarme me salvaron la semana"
+        }
+      }
+    },
+    {
+      "key": "posts/po_jh_fit/x",
+      "source": "sol said this looked expensive so now i have to live up to it",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "sol a dit que ça faisait cher du coup faut que je sois à la hauteur",
+          "proposed": "sol a dit que ça faisait cher du coup faut que je sois à la hauteur",
+          "effective": "sol a dit que ça faisait cher du coup faut que je sois à la hauteur"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "sol dijo que esto parecía caro así que ahora me toca estar a la altura",
+          "proposed": "sol dijo que esto parecía caro así que ahora me toca estar a la altura"
+        }
+      }
+    },
+    {
+      "key": "posts/po_jh_selfie/x",
+      "source": "rare instance of me being in front of the camera",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "rare apparition devant l'objectif",
+          "proposed": "rare apparition devant l'objectif",
+          "effective": "rare apparition devant l'objectif"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "rara aparición delante de la cámara",
+          "proposed": "rara aparición delante de la cámara"
+        }
+      }
+    },
+    {
+      "key": "posts/po_ta_winter_dump/x",
+      "source": "cold as hell",
+      "locales": {
+        "fr": {
+          "status": "AUTHOR_REVIEW",
+          "reason": "Preserve higher-priority French wording; bundled proposal differs.",
+          "existing": "ça caille de ouf",
+          "proposed": "ça caille de ouf",
+          "effective": "il fait un froid de malade"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "hace un frío de mierda",
+          "proposed": "hace un frío de mierda"
+        }
+      }
+    },
+    {
+      "key": "posts/po_ta_winter_dump/cmts/0/x",
+      "source": "I OFFERED YOU MY GLOVES",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "JE T'AI PROPOSÉ MES GANTS",
+          "proposed": "JE T'AI PROPOSÉ MES GANTS",
+          "effective": "JE T'AI PROPOSÉ MES GANTS"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "TE OFRECÍ MIS GUANTES",
+          "proposed": "TE OFRECÍ MIS GUANTES"
+        }
+      }
+    },
+    {
+      "key": "posts/po_ta_summer_dump/x",
+      "source": "been a minute",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "ça faisait un bail",
+          "proposed": "ça faisait un bail",
+          "effective": "ça faisait un bail"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "hacía tiempo",
+          "proposed": "hacía tiempo"
+        }
+      }
+    },
+    {
+      "key": "posts/po_jk_ordinary_nov/x",
+      "source": "5k won well spent",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "5 000 wons bien dépensés",
+          "proposed": "5 000 wons bien dépensés",
+          "effective": "5 000 wons bien dépensés"
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Contextual register, regional phrasing or evidence terminology adjustment.",
+          "existing": "5 mil wones bien gastados",
+          "proposed": "5.000 wones bien gastados"
+        }
+      }
+    },
+    {
+      "key": "posts/po_jk_jan_dump/x",
+      "source": "missed my train for this",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "j'ai raté mon train pour ça",
+          "proposed": "j'ai raté mon train pour ça",
+          "effective": "j'ai raté mon train pour ça"
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Contextual register, regional phrasing or evidence terminology adjustment.",
+          "existing": "perdí el tren por esto",
+          "proposed": "he perdido el tren por esto"
+        }
+      }
+    },
+    {
+      "key": "posts/po_s_march_walk/x",
+      "source": "finally got to help mum out today",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "j'ai enfin pu filer un coup de main à maman aujourd'hui",
+          "proposed": "j'ai enfin pu filer un coup de main à maman aujourd'hui",
+          "effective": "j'ai enfin pu filer un coup de main à maman aujourd'hui"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "por fin pude ayudar a mi madre hoy",
+          "proposed": "por fin pude ayudar a mi madre hoy"
+        }
+      }
+    },
+    {
+      "key": "posts/po_mg_after_game/x",
+      "source": "postgame",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "après le match",
+          "proposed": "après le match",
+          "effective": "après le match"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "postpartido",
+          "proposed": "postpartido"
+        }
+      }
+    },
+    {
+      "key": "posts/po_mg_after_game/cmts/0/x",
+      "source": "the milk was mine btw",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "le lait était à moi au fait",
+          "proposed": "le lait était à moi au fait",
+          "effective": "le lait était à moi au fait"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "por cierto la leche era mía",
+          "proposed": "por cierto la leche era mía"
+        }
+      }
+    },
+    {
+      "key": "posts/po_dh_break/x",
+      "source": "0 homework done",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "0 devoir fait",
+          "proposed": "0 devoir fait",
+          "effective": "0 devoir fait"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "0 deberes hechos",
+          "proposed": "0 deberes hechos"
+        }
+      }
+    },
+    {
+      "key": "posts/po_dh_break/cmts/0/x",
+      "source": "i did mine on the bus",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "j'ai fait les miens dans le bus",
+          "proposed": "j'ai fait les miens dans le bus",
+          "effective": "j'ai fait les miens dans le bus"
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Contextual register, regional phrasing or evidence terminology adjustment.",
+          "existing": "yo hice las mías en el bus",
+          "proposed": "yo hice los míos en el bus"
+        }
+      }
+    },
+    {
+      "key": "posts/po_yuna_afterpractice/x",
+      "source": "studio b againnn",
+      "locales": {
+        "fr": {
+          "status": "AUTHOR_REVIEW",
+          "reason": "Preserve higher-priority French wording; bundled proposal differs.",
+          "existing": "encore studio bbbb",
+          "proposed": "encore studio bbbb",
+          "effective": "encore studio b"
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Contextual register, regional phrasing or evidence terminology adjustment.",
+          "existing": "estudio b otra vez",
+          "proposed": "estudio b otra veeez"
+        }
+      }
+    },
+    {
+      "key": "posts/po_yuna_afterpractice/cmts/0/x",
+      "source": "I CANT MOVE",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "JE PEUX PLUS BOUGER",
+          "proposed": "JE PEUX PLUS BOUGER",
+          "effective": "JE PEUX PLUS BOUGER"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "NO ME PUEDO MOVER",
+          "proposed": "NO ME PUEDO MOVER"
+        }
+      }
+    },
+    {
+      "key": "posts/po_sy_weekend/x",
+      "source": "a day off finally",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "enfin un jour de repos",
+          "proposed": "enfin un jour de repos",
+          "effective": "enfin un jour de repos"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "por fin un día libre",
+          "proposed": "por fin un día libre"
+        }
+      }
+    },
+    {
+      "key": "posts/po_sy_weekend/cmts/0/x",
+      "source": "we talked about it on the bus 😭",
+      "locales": {
+        "fr": {
+          "status": "AUTHOR_REVIEW",
+          "reason": "Preserve higher-priority French wording; bundled proposal differs.",
+          "existing": "on en parlait dans le bus 😭",
+          "proposed": "on en parlait dans le bus 😭",
+          "effective": "on en a parlé dans le bus 😭"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "lo hablamos en el bus 😭",
+          "proposed": "lo hablamos en el bus 😭"
+        }
+      }
+    },
+    {
+      "key": "posts/po_mh_dorm/x",
+      "source": "mum sent food. cleared a shelf",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "maman a envoyé à manger. j'ai vidé une étagère",
+          "proposed": "maman a envoyé à manger. j'ai vidé une étagère",
+          "effective": "maman a envoyé à manger. j'ai vidé une étagère"
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Contextual register, regional phrasing or evidence terminology adjustment.",
+          "existing": "mamá mandó comida. hice espacio en un estante",
+          "proposed": "mamá ha mandado comida. he hecho hueco en una balda"
+        }
+      }
+    },
+    {
+      "key": "posts/po_unfiltered_extra_1/x",
+      "source": "does your cousin know he’s getting it back with a cracked screen",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "ton cousin sait qu'il va le récupérer avec l'écran fissuré",
+          "proposed": "ton cousin sait qu'il va le récupérer avec l'écran fissuré",
+          "effective": "ton cousin sait qu'il va le récupérer avec l'écran fissuré"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "tu primo sabe que se lo vas a devolver con la pantalla rota",
+          "proposed": "tu primo sabe que se lo vas a devolver con la pantalla rota"
+        }
+      }
+    },
+    {
+      "key": "posts/po_unfiltered_extra_1/cmts/0/x",
+      "source": "no way 😭",
+      "locales": {
+        "fr": {
+          "status": "AUTHOR_REVIEW",
+          "reason": "Preserve higher-priority French wording; bundled proposal differs.",
+          "existing": "mais nan 😭",
+          "proposed": "mais nan 😭",
+          "effective": "mais non 😭"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "no puede ser 😭",
+          "proposed": "no puede ser 😭"
+        }
+      }
+    },
+    {
+      "key": "posts/po_unfiltered_extra_1/cmts/1/x",
+      "source": "why do you even care",
+      "locales": {
+        "fr": {
+          "status": "AUTHOR_REVIEW",
+          "reason": "Preserve higher-priority French wording; bundled proposal differs.",
+          "existing": "en quoi ça vous regarde",
+          "proposed": "en quoi ça vous regarde",
+          "effective": "ça peut te faire quoi"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "y a vosotros qué os importa",
+          "proposed": "y a vosotros qué os importa"
+        }
+      }
+    },
+    {
+      "key": "posts/po_unfiltered_extra_1/cmts/2/x",
+      "source": "because they told twelve people babe",
+      "locales": {
+        "fr": {
+          "status": "AUTHOR_REVIEW",
+          "reason": "Preserve higher-priority French wording; bundled proposal differs.",
+          "existing": "parce qu'il en a parlé à douze personnes ma belle",
+          "proposed": "parce qu'il en a parlé à douze personnes ma belle",
+          "effective": "parce que la personne l'a raconté à douze personnes ma belle"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "porque se lo contó a doce personas cariño",
+          "proposed": "porque se lo contó a doce personas cariño"
+        }
+      }
+    },
+    {
+      "key": "posts/po_unfiltered_extra_2/x",
+      "source": "one for you and two for the other clubs you never show up to",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "un pour toi et deux pour les autres clubs où tu mets jamais les pieds",
+          "proposed": "un pour toi et deux pour les autres clubs où tu mets jamais les pieds",
+          "effective": "un pour toi et deux pour les autres clubs où tu mets jamais les pieds"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "uno para ti y dos para los otros clubes a los que nunca vas",
+          "proposed": "uno para ti y dos para los otros clubes a los que nunca vas"
+        }
+      }
+    },
+    {
+      "key": "posts/po_unfiltered_extra_2/cmts/0/x",
+      "source": "or maybe they were hungry??",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "ou alors la personne avait faim ??",
+          "proposed": "ou alors la personne avait faim ??",
+          "effective": "ou alors la personne avait faim ??"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "o igual tenía hambre??",
+          "proposed": "o igual tenía hambre??"
+        }
+      }
+    },
+    {
+      "key": "posts/po_unfiltered_extra_2/cmts/1/x",
+      "source": "then take one like everybody else",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "bah prends-en un comme tout le monde",
+          "proposed": "bah prends-en un comme tout le monde",
+          "effective": "bah prends-en un comme tout le monde"
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Contextual register, regional phrasing or evidence terminology adjustment.",
+          "existing": "pues agarra uno como todos",
+          "proposed": "pues coge uno como todo el mundo"
+        }
+      }
+    },
+    {
+      "key": "posts/po_unfiltered_extra_2/cmts/2/x",
+      "source": "you're actually weird for this",
+      "locales": {
+        "fr": {
+          "status": "AUTHOR_REVIEW",
+          "reason": "Preserve higher-priority French wording; bundled proposal differs.",
+          "existing": "vous êtes vraiment bizarres de poster ça",
+          "proposed": "vous êtes vraiment bizarres de poster ça",
+          "effective": "vous êtes vraiment bizarres"
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Contextual register, regional phrasing or evidence terminology adjustment.",
+          "existing": "qué raro de su parte publicar esto",
+          "proposed": "qué raritos sois por publicar esto"
+        }
+      }
+    },
+    {
+      "key": "posts/po_unfiltered_extra_3/x",
+      "source": "at least the subway showed up",
+      "locales": {
+        "fr": {
+          "status": "AUTHOR_REVIEW",
+          "reason": "Preserve higher-priority French wording; bundled proposal differs.",
+          "existing": "au moins le métro lui il est venu",
+          "proposed": "au moins le métro lui il est venu",
+          "effective": "au moins le métro est venu"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "al menos el metro sí llegó",
+          "proposed": "al menos el metro sí llegó"
+        }
+      }
+    },
+    {
+      "key": "posts/po_unfiltered_extra_3/cmts/0/x",
+      "source": "this is so unnecessary",
+      "locales": {
+        "fr": {
+          "status": "AUTHOR_REVIEW",
+          "reason": "Preserve higher-priority French wording; bundled proposal differs.",
+          "existing": "c'est vraiment gratuit comme remarque",
+          "proposed": "c'est vraiment gratuit comme remarque",
+          "effective": "c'est tellement gratuit"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "qué necesidad de poner esto",
+          "proposed": "qué necesidad de poner esto"
+        }
+      }
+    },
+    {
+      "key": "posts/po_unfiltered_extra_3/cmts/1/x",
+      "source": "the subway 😭",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "le métro 😭",
+          "proposed": "le métro 😭",
+          "effective": "le métro 😭"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "el metro 😭",
+          "proposed": "el metro 😭"
+        }
+      }
+    },
+    {
+      "key": "posts/po_unfiltered_extra_4/x",
+      "source": "volunteered to go first so nobody could google it in time",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "s'est porté volontaire pour passer en premier histoire que personne ait le temps de chercher sur google",
+          "proposed": "s'est porté volontaire pour passer en premier histoire que personne ait le temps de chercher sur google",
+          "effective": "s'est porté volontaire pour passer en premier histoire que personne ait le temps de chercher sur google"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "se ofreció a pasar primero para que nadie tuviera tiempo de buscarlo en google",
+          "proposed": "se ofreció a pasar primero para que nadie tuviera tiempo de buscarlo en google"
+        }
+      }
+    },
+    {
+      "key": "posts/po_unfiltered_extra_4/cmts/0/x",
+      "source": "just say it to their face next time",
+      "locales": {
+        "fr": {
+          "status": "AUTHOR_REVIEW",
+          "reason": "Preserve higher-priority French wording; bundled proposal differs.",
+          "existing": "dites-lui en face la prochaine fois",
+          "proposed": "dites-lui en face la prochaine fois",
+          "effective": "dis-lui en face la prochaine fois"
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Contextual register, regional phrasing or evidence terminology adjustment.",
+          "existing": "díganselo a la cara la próxima vez",
+          "proposed": "decídselo a la cara la próxima vez"
+        }
+      }
+    },
+    {
+      "key": "posts/po_unfiltered_extra_4/cmts/1/x",
+      "source": "where's the fun in that",
+      "locales": {
+        "fr": {
+          "status": "AUTHOR_REVIEW",
+          "reason": "Preserve higher-priority French wording; bundled proposal differs.",
+          "existing": "où est le plaisir là-dedans",
+          "proposed": "où est le plaisir là-dedans",
+          "effective": "c'est moins drôle"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "y dónde está la gracia de eso",
+          "proposed": "y dónde está la gracia de eso"
+        }
+      }
+    },
+    {
+      "key": "posts/po_unfiltered_extra_5/x",
+      "source": "do we need to see part 8 of this or can we go out now",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "on est obligés de regarder la partie 8 ou on peut sortir maintenant",
+          "proposed": "on est obligés de regarder la partie 8 ou on peut sortir maintenant",
+          "effective": "on est obligés de regarder la partie 8 ou on peut sortir maintenant"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "tenemos que ver la parte 8 o ya podemos salir",
+          "proposed": "tenemos que ver la parte 8 o ya podemos salir"
+        }
+      }
+    },
+    {
+      "key": "posts/po_unfiltered_extra_5/cmts/0/x",
+      "source": "maybe stop leaking people's stories",
+      "locales": {
+        "fr": {
+          "status": "AUTHOR_REVIEW",
+          "reason": "Preserve higher-priority French wording; bundled proposal differs.",
+          "existing": "arrêtez peut-être de leak les stories des gens",
+          "proposed": "arrêtez peut-être de leak les stories des gens",
+          "effective": "arrêtez peut-être de faire fuiter les stories des gens"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "igual dejad de filtrar stories ajenas",
+          "proposed": "igual dejad de filtrar stories ajenas"
+        }
+      }
+    },
+    {
+      "key": "posts/po_unfiltered_extra_5/cmts/1/x",
+      "source": "maybe stop inviting the wrong people",
+      "locales": {
+        "fr": {
+          "status": "AUTHOR_REVIEW",
+          "reason": "Preserve higher-priority French wording; bundled proposal differs.",
+          "existing": "invitez peut-être pas n'importe qui",
+          "proposed": "invitez peut-être pas n'importe qui",
+          "effective": "invite peut-être les bonnes personnes"
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Contextual register, regional phrasing or evidence terminology adjustment.",
+          "existing": "igual dejad de invitar a quien no deben",
+          "proposed": "igual dejad de invitar a quien no debéis"
+        }
+      }
+    },
+    {
+      "key": "posts/po_unfiltered_extra_5/cmts/2/x",
+      "source": "gross",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "dégueulasse",
+          "proposed": "dégueulasse",
+          "effective": "dégueulasse"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "qué asco",
+          "proposed": "qué asco"
+        }
+      }
+    },
+    {
+      "key": "posts/po_unfiltered_extra_6/x",
+      "source": "another round of applause for our president for staying till the end of his own meeting 🤍",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "on applaudit encore notre président qui est resté jusqu'à la fin de sa propre réunion 🤍",
+          "proposed": "on applaudit encore notre président qui est resté jusqu'à la fin de sa propre réunion 🤍",
+          "effective": "on applaudit encore notre président qui est resté jusqu'à la fin de sa propre réunion 🤍"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "otro aplauso para nuestro presidente por quedarse hasta el final de su propia reunión 🤍",
+          "proposed": "otro aplauso para nuestro presidente por quedarse hasta el final de su propia reunión 🤍"
+        }
+      }
+    },
+    {
+      "key": "posts/po_unfiltered_extra_6/cmts/0/x",
+      "source": "you weren't even there",
+      "locales": {
+        "fr": {
+          "status": "AUTHOR_REVIEW",
+          "reason": "Preserve higher-priority French wording; bundled proposal differs.",
+          "existing": "vous étiez même pas là",
+          "proposed": "vous étiez même pas là",
+          "effective": "t'étais même pas là"
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Contextual register, regional phrasing or evidence terminology adjustment.",
+          "existing": "ni siquiera estaban ahí",
+          "proposed": "si ni siquiera estabais ahí"
+        }
+      }
+    },
+    {
+      "key": "posts/po_unfiltered_extra_6/cmts/1/x",
+      "source": "and yet we know 🤍",
+      "locales": {
+        "fr": {
+          "status": "AUTHOR_REVIEW",
+          "reason": "Preserve higher-priority French wording; bundled proposal differs.",
+          "existing": "et pourtant on est au courant 🤍",
+          "proposed": "et pourtant on est au courant 🤍",
+          "effective": "et pourtant on sait 🤍"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "y aun así nos enteramos 🤍",
+          "proposed": "y aun así nos enteramos 🤍"
+        }
+      }
+    },
+    {
+      "key": "posts/po_unfiltered_extra_6/cmts/2/x",
+      "source": "here we go again",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "c'est reparti",
+          "proposed": "c'est reparti",
+          "effective": "c'est reparti"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "ya empezamos",
+          "proposed": "ya empezamos"
+        }
+      }
+    }
+  ]
+}

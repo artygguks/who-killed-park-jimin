@@ -57,7 +57,7 @@
     "Reload latest save": "Cargar la última partida",
     "Keep this tab open": "Mantener abierta esta pestaña",
     "Save your first clue": "Guarda tu primera pista",
-    "Press and hold the practice message until its menu opens. On a computer, you can also right-click. Choose Save to Evidence.": "Mantén pulsado el mensaje de práctica hasta que se abra el menú. En una computadora también puedes hacer clic derecho. Elige Guardar en Pruebas.",
+    "Press and hold the practice message until its menu opens. On a computer, you can also right-click. Choose Save to Evidence.": "Mantén pulsado el mensaje de práctica hasta que se abra el menú. En un ordenador también puedes hacer clic derecho. Elige Guardar en Pruebas.",
     "I left your ticket under the blue mug": "Te dejé la entrada debajo de la taza azul",
     "Practice item saved": "Mensaje de práctica guardado",
     "Practice message": "Mensaje de práctica",
@@ -1128,7 +1128,10 @@
     "Bora’s Snack Bar": "Cafetería de Bora",
     "[Audio message]": "[Mensaje de voz]",
     "[Attachment]": "[Archivo adjunto]",
-    "[Photo]": "[Foto]"
+    "[Photo]": "[Foto]",
+    "Admin office": "Administración",
+    "verified": "verificados",
+    "Last loaded": "Última actualización"
   },
   "fr": {
     "Unverified Information": "Informations non vérifiées",
@@ -1327,7 +1330,7 @@
     "Potentially useful later": "Potentiellement utile plus tard",
     "Not relevant to submissions": "Non pertinente pour les envois",
     "Used evidence": "Preuve utilisée",
-    "Evidence → Case Files": "Preuves → Dossiers d’enquête",
+    "Evidence → Case Files": "Preuves → Pièces du dossier",
     "Navigate the phones": "Naviguer entre les téléphones",
     "Use the back arrow to return to the previous screen. Tap or swipe up from the home indicator to leave an app.": "Utilise la flèche de retour pour revenir à l’écran précédent. Touche l’indicateur d’accueil ou balaie-le vers le haut pour quitter une app.",
     "In Evidence, open Forensic images to switch between phones already added to the case. You can revisit them whenever you need to.": "Dans Preuves, ouvre Copies des téléphones pour passer d’un téléphone versé au dossier à un autre. Tu peux y revenir à tout moment.",
@@ -1367,7 +1370,7 @@
     "No Recents": "Aucun appel récent",
     "No Contacts": "Aucun contact",
     "No Voicemail": "Aucun message vocal",
-    "Hidden album is locked": "Album masqué verrouillé",
+    "Hidden album is locked": "Album Caché verrouillé",
     "This album is protected on the device. The forensic copy can open it once the lab has the passcode.": "Cet album est protégé. Le labo pourra l’ouvrir sur la copie du téléphone une fois le code obtenu.",
     "· recovered by extraction": "· récupéré lors de l’extraction",
     "CAM 04  MAIN BLDG": "CAM 04  BÂT. PRINCIPAL",
@@ -1558,6 +1561,10 @@
     "Outgoing call": "Appel sortant",
     "This note is locked.": "Cette note est verrouillée.",
     "Recovered devices": "Appareils récupérés",
-    "[Photo]": "[Photo]"
+    "[Photo]": "[Photo]",
+    "Admin office": "Bureau administratif",
+    "Last loaded": "Dernier chargement",
+    "No one yet": "Personne pour le moment",
+    "People appear here as the case brings them in. You can also flag anyone with +.": "Les personnes apparaissent ici au fil de l’enquête. Tu peux aussi en ajouter avec le bouton +."
   }
 }

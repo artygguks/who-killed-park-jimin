@@ -1,0 +1,3867 @@
+{
+  "baseline": "d043fccea48fa754e1bbb868d3e81143517c832c",
+  "scope": "AI textual language audit only; repeated identical descriptions read once; not a visual audit of photographs, not native human certification",
+  "fields": 203,
+  "languageValues": 406,
+  "changed": 41,
+  "protected": 0,
+  "rows": [
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_wall_jeju/cap",
+      "source": "Jeju",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Jeju",
+          "proposed": "Jeju"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Jeju",
+          "proposed": "Jeju"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_wall_jeju/place",
+      "source": "Jeju, Hyeopjae",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Jeju, Hyeopjae",
+          "proposed": "Jeju, Hyeopjae"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Jeju, Hyeopjae",
+          "proposed": "Jeju, Hyeopjae"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_wall_jeju/albums/0",
+      "source": "Jeju 2023",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Jeju 2023",
+          "proposed": "Jeju 2023"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Jeju 2023",
+          "proposed": "Jeju 2023"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_jeju_sunset/cap",
+      "source": "Jeju sunset with hobi",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "coucher de soleil à jeju avec hobi",
+          "proposed": "coucher de soleil à jeju avec hobi"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "atardecer en jeju con hobi",
+          "proposed": "atardecer en jeju con hobi"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_jeju_sunset/place",
+      "source": "Jeju, Hyeopjae",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Jeju, Hyeopjae",
+          "proposed": "Jeju, Hyeopjae"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Jeju, Hyeopjae",
+          "proposed": "Jeju, Hyeopjae"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_jeju_sunset/albums/0",
+      "source": "Favorites",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Favoris",
+          "proposed": "Favoris"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Favoritos",
+          "proposed": "Favoritos"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_jeju_sunset/albums/1",
+      "source": "Jeju 2023",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Jeju 2023",
+          "proposed": "Jeju 2023"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Jeju 2023",
+          "proposed": "Jeju 2023"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_jeju_group/cap",
+      "source": "me + hobi",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "moi + hobi",
+          "proposed": "moi + hobi"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "yo + hobi",
+          "proposed": "yo + hobi"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_jeju_group/place",
+      "source": "Jeju, Hyeopjae",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Jeju, Hyeopjae",
+          "proposed": "Jeju, Hyeopjae"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Jeju, Hyeopjae",
+          "proposed": "Jeju, Hyeopjae"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_jeju_group/albums/0",
+      "source": "Jeju 2023",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Jeju 2023",
+          "proposed": "Jeju 2023"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Jeju 2023",
+          "proposed": "Jeju 2023"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_tae_2023/cap",
+      "source": "tae + me",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "tae + moi",
+          "proposed": "tae + moi"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "tae + yo",
+          "proposed": "tae + yo"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_tae_2023/place",
+      "source": "Seoul, Hannam-dong",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Séoul, Hannam-dong",
+          "proposed": "Séoul, Hannam-dong"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Seúl, Hannam-dong",
+          "proposed": "Seúl, Hannam-dong"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_tae_2023/albums/0",
+      "source": "Favorites",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Favoris",
+          "proposed": "Favoris"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Favoritos",
+          "proposed": "Favoritos"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_wifi/cap",
+      "source": "house wifi for the guests",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "wifi de la maison pour les invités",
+          "proposed": "wifi de la maison pour les invités"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "wifi de la casa para los invitados",
+          "proposed": "wifi de la casa para los invitados"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_wifi/place",
+      "source": "Gangneung, the sea house",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Gangneung, maison au bord de la mer",
+          "proposed": "Gangneung, maison au bord de la mer"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Gangneung, casa de la playa",
+          "proposed": "Gangneung, casa de la playa"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_seahouse/cap",
+      "source": "the sea house",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "la maison au bord de la mer",
+          "proposed": "la maison au bord de la mer"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "la casa de la playa",
+          "proposed": "la casa de la playa"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_seahouse/place",
+      "source": "Gangneung, the sea house",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Gangneung, maison au bord de la mer",
+          "proposed": "Gangneung, maison au bord de la mer"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Gangneung, casa de la playa",
+          "proposed": "Gangneung, casa de la playa"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_seahouse/albums/0",
+      "source": "Summer 24",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Été 24",
+          "proposed": "Été 24"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Verano del 24",
+          "proposed": "Verano del 24"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_seahouse_party/place",
+      "source": "Gangneung, the sea house",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Gangneung, maison au bord de la mer",
+          "proposed": "Gangneung, maison au bord de la mer"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Gangneung, casa de la playa",
+          "proposed": "Gangneung, casa de la playa"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_seahouse_party/albums/0",
+      "source": "Summer 24",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Été 24",
+          "proposed": "Été 24"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Verano del 24",
+          "proposed": "Verano del 24"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_seahouse_balcony/cap",
+      "source": "the ocean looks like money",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "même l’océan a l’air riche ici",
+          "proposed": "même l’océan a l’air riche ici"
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Preserve the joke about wealth in casual speech.",
+          "existing": "el mar tiene pinta de tener dinero",
+          "proposed": "hasta el mar parece de ricos"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_seahouse_balcony/place",
+      "source": "Gangneung, the sea house",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Gangneung, maison au bord de la mer",
+          "proposed": "Gangneung, maison au bord de la mer"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Gangneung, casa de la playa",
+          "proposed": "Gangneung, casa de la playa"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_seahouse_balcony/albums/0",
+      "source": "Summer 24",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Été 24",
+          "proposed": "Été 24"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Verano del 24",
+          "proposed": "Verano del 24"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_bday16/cap",
+      "source": "16",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "16",
+          "proposed": "16"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "16",
+          "proposed": "16"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_bday16/place",
+      "source": "Seoul, Sorae (private room)",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Séoul, Sorae (salon privé)",
+          "proposed": "Séoul, Sorae (salon privé)"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Seúl, Sorae (sala privada)",
+          "proposed": "Seúl, Sorae (sala privada)"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_bday16/albums/0",
+      "source": "Favorites",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Favoris",
+          "proposed": "Favoris"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Favoritos",
+          "proposed": "Favoritos"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_bday16_grp/cap",
+      "source": "16 with everyone",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "mes 16 ans avec tout le monde",
+          "proposed": "mes 16 ans avec tout le monde"
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Natural birthday caption / distinguish framing from physical seating.",
+          "existing": "los 16 con todos",
+          "proposed": "mis 16 con todos"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_bday16_grp/place",
+      "source": "Seoul, Sorae (private room)",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Séoul, Sorae (salon privé)",
+          "proposed": "Séoul, Sorae (salon privé)"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Seúl, Sorae (sala privada)",
+          "proposed": "Seúl, Sorae (sala privada)"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_council/cap",
+      "source": "first council meeting as president",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "première réunion du conseil en tant que président",
+          "proposed": "première réunion du conseil en tant que président"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "primera reunión del consejo como presidente",
+          "proposed": "primera reunión del consejo como presidente"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_council/place",
+      "source": "Hanseong Academy",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Académie Hanseong",
+          "proposed": "Académie Hanseong"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Academia Hanseong",
+          "proposed": "Academia Hanseong"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_lunch_center/cap",
+      "source": "center table",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "table du milieu",
+          "proposed": "table du milieu"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "mesa del centro",
+          "proposed": "mesa del centro"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_lunch_center/place",
+      "source": "Hanseong Academy · Dining hall",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Académie Hanseong · réfectoire",
+          "proposed": "Académie Hanseong · réfectoire"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Academia Hanseong · comedor",
+          "proposed": "Academia Hanseong · comedor"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_bday17/cap",
+      "source": "17",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "17",
+          "proposed": "17"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "17",
+          "proposed": "17"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_bday17/place",
+      "source": "Seoul, Sorae",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Séoul, Sorae",
+          "proposed": "Séoul, Sorae"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Seúl, Sorae",
+          "proposed": "Seúl, Sorae"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_bday17/albums/0",
+      "source": "Favorites",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Favoris",
+          "proposed": "Favoris"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Favoritos",
+          "proposed": "Favoritos"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_courtyard_sunset/cap",
+      "source": "campus at golden hour",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "le campus à la golden hour",
+          "proposed": "le campus à la golden hour"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "el campus a la hora dorada",
+          "proposed": "el campus a la hora dorada"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_courtyard_sunset/place",
+      "source": "Hanseong Academy · Main courtyard",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Académie Hanseong · cour principale",
+          "proposed": "Académie Hanseong · cour principale"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Academia Hanseong · patio principal",
+          "proposed": "Academia Hanseong · patio principal"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_gym/cap",
+      "source": "mingyu’s game",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "le match de mingyu",
+          "proposed": "le match de mingyu"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "el partido de mingyu",
+          "proposed": "el partido de mingyu"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_gym/place",
+      "source": "Hanseong Academy · Gym",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Académie Hanseong · gymnase",
+          "proposed": "Académie Hanseong · gymnase"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Academia Hanseong · gimnasio",
+          "proposed": "Academia Hanseong · gimnasio"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_city_night/cap",
+      "source": "nye",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "réveillon du nouvel an",
+          "proposed": "réveillon du nouvel an"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "fin de año",
+          "proposed": "fin de año"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_city_night/place",
+      "source": "Seoul, Namsan",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Séoul, Namsan",
+          "proposed": "Séoul, Namsan"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Seúl, Namsan",
+          "proposed": "Seúl, Namsan"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_snow/cap",
+      "source": "first snow",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "première neige",
+          "proposed": "première neige"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "primera nevada",
+          "proposed": "primera nevada"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_snow/place",
+      "source": "Hanseong Academy",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Académie Hanseong",
+          "proposed": "Académie Hanseong"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Academia Hanseong",
+          "proposed": "Academia Hanseong"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_jk_lunch/place",
+      "source": "Hanseong Academy · Dining hall",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Académie Hanseong · réfectoire",
+          "proposed": "Académie Hanseong · réfectoire"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Academia Hanseong · comedor",
+          "proposed": "Academia Hanseong · comedor"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_jk_shot/cap",
+      "source": "Screenshot",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Capture d'écran",
+          "proposed": "Capture d'écran"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Captura de pantalla",
+          "proposed": "Captura de pantalla"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_lego/cap",
+      "source": "Screenshot",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Capture d'écran",
+          "proposed": "Capture d'écran"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Captura de pantalla",
+          "proposed": "Captura de pantalla"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_suit/cap",
+      "source": "navy suit for the herald",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "costume bleu marine pour le Herald",
+          "proposed": "costume bleu marine pour le Herald"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "traje azul marino para el herald",
+          "proposed": "traje azul marino para el herald"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_suit/place",
+      "source": "Seoul, Cheongdam",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Séoul, Cheongdam",
+          "proposed": "Séoul, Cheongdam"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Seúl, Cheongdam",
+          "proposed": "Seúl, Cheongdam"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_ramen/cap",
+      "source": "late ramen",
+      "locales": {
+        "fr": {
+          "status": "REWRITE",
+          "reason": "Keep late-night tone without inventing midnight.",
+          "existing": "ramen de minuit",
+          "proposed": "ramen tard le soir"
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Keep late-night tone without inventing midnight.",
+          "existing": "ramen nocturno",
+          "proposed": "ramen a deshoras"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_ramen/place",
+      "source": "Hanseong Academy · Hall A",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Académie Hanseong · résidence A",
+          "proposed": "Académie Hanseong · résidence A"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Academia Hanseong · residencia A",
+          "proposed": "Academia Hanseong · residencia A"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_coffee/place",
+      "source": "Hanseong Academy",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Académie Hanseong",
+          "proposed": "Académie Hanseong"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Academia Hanseong",
+          "proposed": "Academia Hanseong"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_lib/cap",
+      "source": "one more chapter and i'm going home",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "encore un chapitre et je rentre",
+          "proposed": "encore un chapitre et je rentre"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "un capítulo más y me voy a casa",
+          "proposed": "un capítulo más y me voy a casa"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_lib/place",
+      "source": "Hanseong Academy · Library, 2F",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Académie Hanseong · bibliothèque, 2e étage",
+          "proposed": "Académie Hanseong · bibliothèque, 2e étage"
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Spain vocabulary and consistent descriptive terminology.",
+          "existing": "Academia Hanseong · biblioteca, segundo piso",
+          "proposed": "Academia Hanseong · biblioteca, segunda planta"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_hidden_sehyun/place",
+      "source": "Hanseong Academy · Library, 2F",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Académie Hanseong · bibliothèque, 2e étage",
+          "proposed": "Académie Hanseong · bibliothèque, 2e étage"
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Spain vocabulary and consistent descriptive terminology.",
+          "existing": "Academia Hanseong · biblioteca, segundo piso",
+          "proposed": "Academia Hanseong · biblioteca, segunda planta"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_hidden_list/cap",
+      "source": "Screenshot",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Capture d'écran",
+          "proposed": "Capture d'écran"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Captura de pantalla",
+          "proposed": "Captura de pantalla"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_h_wall/cap",
+      "source": "han river",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "le Han",
+          "proposed": "le Han"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "río han",
+          "proposed": "río han"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_h_wall/place",
+      "source": "Seoul, Ttukseom",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Séoul, Ttukseom",
+          "proposed": "Séoul, Ttukseom"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Seúl, Ttukseom",
+          "proposed": "Seúl, Ttukseom"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_h_kids/cap",
+      "source": "day one 🥹",
+      "locales": {
+        "fr": {
+          "status": "REWRITE",
+          "reason": "Adapt the idiom day one as a longtime friendship.",
+          "existing": "premier jour 🥹",
+          "proposed": "depuis le début 🥹"
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Adapt the idiom day one as a longtime friendship.",
+          "existing": "día uno 🥹",
+          "proposed": "desde el principio 🥹"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_h_kids/place",
+      "source": "Seoul, middle school courtyard",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Séoul, cour du collège",
+          "proposed": "Séoul, cour du collège"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Seúl, patio de la secundaria",
+          "proposed": "Seúl, patio de la secundaria"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_h_kids/albums/0",
+      "source": "us 🌞",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "nous 🌞",
+          "proposed": "nous 🌞"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "nosotros 🌞",
+          "proposed": "nosotros 🌞"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_h_kids/albums/1",
+      "source": "Favorites",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Favoris",
+          "proposed": "Favoris"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Favoritos",
+          "proposed": "Favoritos"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_h_jeju/cap",
+      "source": "jeju (he paid for everything again)",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "jeju (il a encore tout payé)",
+          "proposed": "jeju (il a encore tout payé)"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "jeju (otra vez pagó todo él)",
+          "proposed": "jeju (otra vez pagó todo él)"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_h_jeju/place",
+      "source": "Jeju, Hyeopjae",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Jeju, Hyeopjae",
+          "proposed": "Jeju, Hyeopjae"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Jeju, Hyeopjae",
+          "proposed": "Jeju, Hyeopjae"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_h_jeju/albums/0",
+      "source": "us 🌞",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "nous 🌞",
+          "proposed": "nous 🌞"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "nosotros 🌞",
+          "proposed": "nosotros 🌞"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_h_16/place",
+      "source": "Seoul, Sorae",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Séoul, Sorae",
+          "proposed": "Séoul, Sorae"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Seúl, Sorae",
+          "proposed": "Seúl, Sorae"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_h_16/albums/0",
+      "source": "us 🌞",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "nous 🌞",
+          "proposed": "nous 🌞"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "nosotros 🌞",
+          "proposed": "nosotros 🌞"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_h_gala/cap",
+      "source": "winter gala",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "gala d'hiver",
+          "proposed": "gala d'hiver"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "gala de invierno",
+          "proposed": "gala de invierno"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_h_gala/place",
+      "source": "Hanseong Academy · Hall",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Académie Hanseong · salle des fêtes",
+          "proposed": "Académie Hanseong · salle des fêtes"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Academia Hanseong · salón de actos",
+          "proposed": "Academia Hanseong · salón de actos"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_h_gala/albums/0",
+      "source": "us 🌞",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "nous 🌞",
+          "proposed": "nous 🌞"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "nosotros 🌞",
+          "proposed": "nosotros 🌞"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_h_dance/cap",
+      "source": "practice",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "répèt",
+          "proposed": "répèt"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "ensayo",
+          "proposed": "ensayo"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_h_dance/place",
+      "source": "Hanseong · Studio B",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Hanseong · Studio B",
+          "proposed": "Hanseong · Studio B"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Hanseong · Estudio B",
+          "proposed": "Hanseong · Estudio B"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_h_snacks/cap",
+      "source": "snacks for the library",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "de quoi grignoter à la bibli",
+          "proposed": "de quoi grignoter à la bibli"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "algo para comer en la biblioteca",
+          "proposed": "algo para comer en la biblioteca"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_h_snacks/place",
+      "source": "Hanseong · Hall C convenience store",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Hanseong · supérette de la résidence C",
+          "proposed": "Hanseong · supérette de la résidence C"
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Spain food vocabulary and established residence label.",
+          "existing": "Hanseong · Tienda del hall C",
+          "proposed": "Hanseong · tienda de la residencia C"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_t_wall/cap",
+      "source": "roll 11 · library window",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "pellicule 11 · fenêtre de la bibliothèque",
+          "proposed": "pellicule 11 · fenêtre de la bibliothèque"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "rollo 11 · ventana de la biblioteca",
+          "proposed": "rollo 11 · ventana de la biblioteca"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_t_wall/place",
+      "source": "Hanseong · Library",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Hanseong · Bibliothèque",
+          "proposed": "Hanseong · Bibliothèque"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Hanseong · biblioteca",
+          "proposed": "Hanseong · biblioteca"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_t_wall/albums/0",
+      "source": "film",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "argentique",
+          "proposed": "argentique"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "analógica",
+          "proposed": "analógica"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_t_film1/cap",
+      "source": "roll 11 · courtyard",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "pellicule 11 · cour",
+          "proposed": "pellicule 11 · cour"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "rollo 11 · patio",
+          "proposed": "rollo 11 · patio"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_t_film1/place",
+      "source": "Hanseong · Main courtyard",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Hanseong · Cour principale",
+          "proposed": "Hanseong · Cour principale"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Hanseong · patio principal",
+          "proposed": "Hanseong · patio principal"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_t_film1/albums/0",
+      "source": "film",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "argentique",
+          "proposed": "argentique"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "analógica",
+          "proposed": "analógica"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_t_film2/cap",
+      "source": "roll 12",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "pellicule 12",
+          "proposed": "pellicule 12"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "rollo 12",
+          "proposed": "rollo 12"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_t_film2/place",
+      "source": "Seoul",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Séoul",
+          "proposed": "Séoul"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Seúl",
+          "proposed": "Seúl"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_t_film2/albums/0",
+      "source": "film",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "argentique",
+          "proposed": "argentique"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "analógica",
+          "proposed": "analógica"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_t_film3/cap",
+      "source": "roll 12 · his books, my table",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "pellicule 12 · ses livres, ma table",
+          "proposed": "pellicule 12 · ses livres, ma table"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "rollo 12 · sus libros, mi mesa",
+          "proposed": "rollo 12 · sus libros, mi mesa"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_t_film3/place",
+      "source": "Hanseong · Library",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Hanseong · Bibliothèque",
+          "proposed": "Hanseong · Bibliothèque"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Hanseong · biblioteca",
+          "proposed": "Hanseong · biblioteca"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_t_film3/albums/0",
+      "source": "film",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "argentique",
+          "proposed": "argentique"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "analógica",
+          "proposed": "analógica"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_t_film3/albums/1",
+      "source": "Favorites",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Favoris",
+          "proposed": "Favoris"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Favoritos",
+          "proposed": "Favoritos"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_t_problem/place",
+      "source": "Hanseong · Building C",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Hanseong · Bâtiment C",
+          "proposed": "Hanseong · Bâtiment C"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Hanseong · edificio C",
+          "proposed": "Hanseong · edificio C"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_t_ocean/cap",
+      "source": "the night of the sea house",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "le soir de la fête à la maison au bord de la mer",
+          "proposed": "le soir de la fête à la maison au bord de la mer"
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Natural memory caption.",
+          "existing": "la noche de la casa de la playa",
+          "proposed": "aquella noche en la casa de la playa"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_t_ocean/place",
+      "source": "Gangneung",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Gangneung",
+          "proposed": "Gangneung"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Gangneung",
+          "proposed": "Gangneung"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_t_ocean/albums/0",
+      "source": "film",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "argentique",
+          "proposed": "argentique"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "analógica",
+          "proposed": "analógica"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_t_2023/cap",
+      "source": "old",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "vieilles photos",
+          "proposed": "vieilles photos"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "antiguas",
+          "proposed": "antiguas"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_t_2023/place",
+      "source": "Seoul, Hannam-dong",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Séoul, Hannam-dong",
+          "proposed": "Séoul, Hannam-dong"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Seúl, Hannam-dong",
+          "proposed": "Seúl, Hannam-dong"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_s_wall/cap",
+      "source": "first prototype holds 4.2kg!!",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "le premier prototype supporte 4,2 kg !!",
+          "proposed": "le premier prototype supporte 4,2 kg !!"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "el primer prototipo aguanta 4,2 kg!!",
+          "proposed": "el primer prototipo aguanta 4,2 kg!!"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_s_wall/place",
+      "source": "Hanseong · Robotics room",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Hanseong · salle de robotique",
+          "proposed": "Hanseong · salle de robotique"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Hanseong · aula de robótica",
+          "proposed": "Hanseong · aula de robótica"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_s_wall/albums/0",
+      "source": "robotics",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "robotique",
+          "proposed": "robotique"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "robótica",
+          "proposed": "robótica"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_s_campus/cap",
+      "source": "first day",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "premier jour",
+          "proposed": "premier jour"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "primer día",
+          "proposed": "primer día"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_s_campus/place",
+      "source": "Hanseong Academy",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Académie Hanseong",
+          "proposed": "Académie Hanseong"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Academia Hanseong",
+          "proposed": "Academia Hanseong"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_s_campus/albums/0",
+      "source": "Favorites",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Favoris",
+          "proposed": "Favoris"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Favoritos",
+          "proposed": "Favoritos"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_s_cert/cap",
+      "source": "1st!!",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "1er !!",
+          "proposed": "1er !!"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "1.º!!",
+          "proposed": "1.º!!"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_s_cert/place",
+      "source": "Seoul",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Séoul",
+          "proposed": "Séoul"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Seúl",
+          "proposed": "Seúl"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_s_cert/albums/0",
+      "source": "Favorites",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Favoris",
+          "proposed": "Favoris"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Favoritos",
+          "proposed": "Favoritos"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_s_lunchbox/cap",
+      "source": "mom’s kimbap > dining hall",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "le kimbap de maman > la cantine",
+          "proposed": "le kimbap de maman > la cantine"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "el kimbap de mamá > el comedor",
+          "proposed": "el kimbap de mamá > el comedor"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_s_lunchbox/place",
+      "source": "Hanseong Academy",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Académie Hanseong",
+          "proposed": "Académie Hanseong"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Academia Hanseong",
+          "proposed": "Academia Hanseong"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_s_kaist/cap",
+      "source": "kaist camp day 1",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "stage au KAIST jour 1",
+          "proposed": "stage au KAIST jour 1"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "campamento kaist día 1",
+          "proposed": "campamento kaist día 1"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_s_kaist/place",
+      "source": "Daejeon",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Daejeon",
+          "proposed": "Daejeon"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Daejeon",
+          "proposed": "Daejeon"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_s_street/cap",
+      "source": "walking home from mom’s restaurant",
+      "locales": {
+        "fr": {
+          "status": "REWRITE",
+          "reason": "Natural personal diary phrasing.",
+          "existing": "sur le chemin du retour à pied après le resto de maman",
+          "proposed": "je rentre à pied du resto de maman"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "volviendo a casa desde el restaurante de mamá",
+          "proposed": "volviendo a casa desde el restaurante de mamá"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_s_street/place",
+      "source": "Seoul, Mangwon",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Séoul, Mangwon",
+          "proposed": "Séoul, Mangwon"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Seúl, Mangwon",
+          "proposed": "Seúl, Mangwon"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_s_sunset/place",
+      "source": "Hanseong Academy · Main courtyard",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Académie Hanseong · cour principale",
+          "proposed": "Académie Hanseong · cour principale"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Academia Hanseong · patio principal",
+          "proposed": "Academia Hanseong · patio principal"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_s_unfilt_shot/cap",
+      "source": "Screenshot",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Capture d'écran",
+          "proposed": "Capture d'écran"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Captura de pantalla",
+          "proposed": "Captura de pantalla"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_s_unfilt_shot2/cap",
+      "source": "Screenshot",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Capture d'écran",
+          "proposed": "Capture d'écran"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Captura de pantalla",
+          "proposed": "Captura de pantalla"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_s_transfer/cap",
+      "source": "copy of my request",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "copie de ma demande",
+          "proposed": "copie de ma demande"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "copia de mi solicitud",
+          "proposed": "copia de mi solicitud"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_s_transfer/place",
+      "source": "Hanseong Academy",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Académie Hanseong",
+          "proposed": "Académie Hanseong"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Academia Hanseong",
+          "proposed": "Academia Hanseong"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_s_snow/place",
+      "source": "Hanseong Academy",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Académie Hanseong",
+          "proposed": "Académie Hanseong"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Academia Hanseong",
+          "proposed": "Academia Hanseong"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_s_empty/place",
+      "source": "Hanseong · stairwell 3F",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Hanseong · cage d’escalier, 3e étage",
+          "proposed": "Hanseong · cage d’escalier, 3e étage"
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Spain vocabulary and consistent descriptive terminology.",
+          "existing": "Hanseong · escalera, tercer piso",
+          "proposed": "Hanseong · escalera, tercera planta"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_s_unfilt_img/place",
+      "source": "Hanseong Academy · Library",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Académie Hanseong · Bibliothèque",
+          "proposed": "Académie Hanseong · Bibliothèque"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Academia Hanseong · biblioteca",
+          "proposed": "Academia Hanseong · biblioteca"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_sjw_court/cap",
+      "source": "Scene 1 · courtyard (after removal)",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Scène 1 · cour après la levée du corps",
+          "proposed": "Scène 1 · cour après la levée du corps"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Escena 1 · patio tras el levantamiento del cuerpo",
+          "proposed": "Escena 1 · patio tras el levantamiento del cuerpo"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_sjw_court/place",
+      "source": "Hanseong Academy · Main courtyard",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Académie Hanseong · cour principale",
+          "proposed": "Académie Hanseong · cour principale"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Academia Hanseong · patio principal",
+          "proposed": "Academia Hanseong · patio principal"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_sjw_shoes/cap",
+      "source": "Scene 3 · roof, east edge · shoes",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Scène 3 · toit, bord est · chaussures",
+          "proposed": "Scène 3 · toit, bord est · chaussures"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Escena 3 · borde este de la azotea · calzado",
+          "proposed": "Escena 3 · borde este de la azotea · calzado"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_sjw_shoes/place",
+      "source": "Hanseong Academy · Main Building roof",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Académie Hanseong · Toit du bâtiment principal",
+          "proposed": "Académie Hanseong · Toit du bâtiment principal"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Academia Hanseong · azotea del edificio principal",
+          "proposed": "Academia Hanseong · azotea del edificio principal"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_sjw_door/cap",
+      "source": "Scene 4 · roof access door (unlocked) · camera B",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Scène 4 · porte d'accès au toit (non verrouillée) · caméra B",
+          "proposed": "Scène 4 · porte d'accès au toit (non verrouillée) · caméra B"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Escena 4 · puerta de acceso a la azotea sin cerrar con llave · cámara B",
+          "proposed": "Escena 4 · puerta de acceso a la azotea sin cerrar con llave · cámara B"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_sjw_door/place",
+      "source": "Hanseong Academy · Main Building, 6F",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Académie Hanseong · bâtiment principal, 6e étage",
+          "proposed": "Académie Hanseong · bâtiment principal, 6e étage"
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Spain vocabulary and consistent descriptive terminology.",
+          "existing": "Academia Hanseong · edificio principal, sexto piso",
+          "proposed": "Academia Hanseong · edificio principal, sexta planta"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_sjw_wall/cap",
+      "source": "Scene 5 · east wall, looking north",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Scène 5 · mur est, vue vers le nord",
+          "proposed": "Scène 5 · mur est, vue vers le nord"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Escena 5 · muro este, vista hacia el norte",
+          "proposed": "Escena 5 · muro este, vista hacia el norte"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_sjw_wall/place",
+      "source": "Hanseong Academy · Main Building roof",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Académie Hanseong · Toit du bâtiment principal",
+          "proposed": "Académie Hanseong · Toit du bâtiment principal"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Academia Hanseong · azotea del edificio principal",
+          "proposed": "Academia Hanseong · azotea del edificio principal"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_sj_wall/place",
+      "source": "Seoul, Seongbuk-dong (7F)",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Séoul, Seongbuk-dong (7e étage)",
+          "proposed": "Séoul, Seongbuk-dong (7e étage)"
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Spain vocabulary and consistent descriptive terminology.",
+          "existing": "Seúl, Seongbuk-dong (séptimo piso)",
+          "proposed": "Seúl, Seongbuk-dong (séptima planta)"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_sj_s1/cap",
+      "source": "Sehyunie’s 5th birthday",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "les 5 ans de Sehyunie",
+          "proposed": "les 5 ans de Sehyunie"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "quinto cumpleaños de Sehyunie",
+          "proposed": "quinto cumpleaños de Sehyunie"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_sj_s1/place",
+      "source": "Seoul, Mangwon",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Séoul, Mangwon",
+          "proposed": "Séoul, Mangwon"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Seúl, Mangwon",
+          "proposed": "Seúl, Mangwon"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_sj_s1/albums/0",
+      "source": "Sehyunie",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Sehyunie",
+          "proposed": "Sehyunie"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Sehyunie",
+          "proposed": "Sehyunie"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_sj_s1/albums/1",
+      "source": "Favorites",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Favoris",
+          "proposed": "Favoris"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Favoritos",
+          "proposed": "Favoritos"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_sj_s2/cap",
+      "source": "he sent this 4 times",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "il me l’a envoyée 4 fois",
+          "proposed": "il me l’a envoyée 4 fois"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "me lo mandó 4 veces",
+          "proposed": "me lo mandó 4 veces"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_sj_s2/albums/0",
+      "source": "Sehyunie",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Sehyunie",
+          "proposed": "Sehyunie"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Sehyunie",
+          "proposed": "Sehyunie"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_sj_s3/cap",
+      "source": "the expensive kind",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "les plus chères",
+          "proposed": "les plus chères"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "del caro",
+          "proposed": "del caro"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_sj_s3/place",
+      "source": "Seoul, Jongno",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Séoul, Jongno",
+          "proposed": "Séoul, Jongno"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Seúl, Jongno",
+          "proposed": "Seúl, Jongno"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_sj_s3/albums/0",
+      "source": "Sehyunie",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Sehyunie",
+          "proposed": "Sehyunie"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Sehyunie",
+          "proposed": "Sehyunie"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_sj_s4/cap",
+      "source": "han river",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "le Han",
+          "proposed": "le Han"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "río han",
+          "proposed": "río han"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_sj_s4/place",
+      "source": "Seoul, Mangwon Hangang Park",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Séoul, parc Mangwon Hangang",
+          "proposed": "Séoul, parc Mangwon Hangang"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Seúl, parque Mangwon Hangang",
+          "proposed": "Seúl, parque Mangwon Hangang"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_sj_s4/albums/0",
+      "source": "Sehyunie",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Sehyunie",
+          "proposed": "Sehyunie"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Sehyunie",
+          "proposed": "Sehyunie"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_sj_flowers/place",
+      "source": "Seoul, funeral hall",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Séoul, funérarium",
+          "proposed": "Séoul, funérarium"
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Use Spain funeral facility terminology.",
+          "existing": "Seúl, sala velatoria",
+          "proposed": "Seúl, tanatorio"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_sj_flowers/albums/0",
+      "source": "Sehyunie",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Sehyunie",
+          "proposed": "Sehyunie"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Sehyunie",
+          "proposed": "Sehyunie"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_sj_roofdoor/place",
+      "source": "Hanseong Academy · Main Building, 6F",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Académie Hanseong · bâtiment principal, 6e étage",
+          "proposed": "Académie Hanseong · bâtiment principal, 6e étage"
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Spain vocabulary and consistent descriptive terminology.",
+          "existing": "Academia Hanseong · edificio principal, sexto piso",
+          "proposed": "Academia Hanseong · edificio principal, sexta planta"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_sj_lot/place",
+      "source": "Hanseong Academy · east visitor lot",
+      "locales": {
+        "fr": {
+          "status": "REWRITE",
+          "reason": "Match the parking label in police evidence.",
+          "existing": "Académie Hanseong · parking visiteurs est",
+          "proposed": "Académie Hanseong · parking visiteurs, secteur est"
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Match the parking label in police evidence.",
+          "existing": "Academia Hanseong · estacionamiento este de visitantes",
+          "proposed": "Academia Hanseong · aparcamiento de visitantes de la zona este"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_sj_scene1/place",
+      "source": "Hanseong Academy · Main courtyard",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Académie Hanseong · cour principale",
+          "proposed": "Académie Hanseong · cour principale"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Academia Hanseong · patio principal",
+          "proposed": "Academia Hanseong · patio principal"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_sj_cctv/cap",
+      "source": "cam 04 · 15/02 22:57",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Caméra 04 · 15/02 à 22 h 57",
+          "proposed": "Caméra 04 · 15/02 à 22 h 57"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "cámara 04 · 15/02 22:57",
+          "proposed": "cámara 04 · 15/02 22:57"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_sj_cctv/albums/0",
+      "source": "S.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "S.",
+          "proposed": "S."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "S.",
+          "proposed": "S."
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_nj_wall/cap",
+      "source": "Busan, with Mom",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Busan, avec maman",
+          "proposed": "Busan, avec maman"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Busan, con mamá",
+          "proposed": "Busan, con mamá"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_nj_wall/place",
+      "source": "Busan, Haeundae",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Busan, Haeundae",
+          "proposed": "Busan, Haeundae"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Busan, Haeundae",
+          "proposed": "Busan, Haeundae"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_nj_coffee/place",
+      "source": "Station, 4F",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Commissariat, 4e étage",
+          "proposed": "Commissariat, 4e étage"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Comisaría, cuarta planta",
+          "proposed": "Comisaría, cuarta planta"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_nj_bench/place",
+      "source": "Outside the station",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Devant le commissariat",
+          "proposed": "Devant le commissariat"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Frente a la comisaría",
+          "proposed": "Frente a la comisaría"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_nj_letter/cap",
+      "source": "left on his desk, under the badge",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "laissée sur son bureau, sous son insigne",
+          "proposed": "laissée sur son bureau, sous son insigne"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "lo dejó en su escritorio, debajo de la placa",
+          "proposed": "lo dejó en su escritorio, debajo de la placa"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_nj_letter/place",
+      "source": "Station, 4F",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Commissariat, 4e étage",
+          "proposed": "Commissariat, 4e étage"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Comisaría, cuarta planta",
+          "proposed": "Comisaría, cuarta planta"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_nj_badge/cap",
+      "source": "his desk",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "son bureau",
+          "proposed": "son bureau"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "su escritorio",
+          "proposed": "su escritorio"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_nj_badge/place",
+      "source": "Station, 4F",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Commissariat, 4e étage",
+          "proposed": "Commissariat, 4e étage"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Comisaría, cuarta planta",
+          "proposed": "Comisaría, cuarta planta"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_nj_plaque/cap",
+      "source": "six months on. there are always flowers",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "six mois après. toujours des fleurs",
+          "proposed": "six mois après. toujours des fleurs"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "seis meses después. siempre hay flores",
+          "proposed": "seis meses después. siempre hay flores"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_nj_plaque/place",
+      "source": "Hanseong Academy · Main hall",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Académie Hanseong · hall d’entrée",
+          "proposed": "Académie Hanseong · hall d’entrée"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Academia Hanseong · vestíbulo principal",
+          "proposed": "Academia Hanseong · vestíbulo principal"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_cctv1/cap",
+      "source": "cam 04 · 22:52",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Caméra 04 · 22 h 52",
+          "proposed": "Caméra 04 · 22 h 52"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "cámara 04 · 22:52",
+          "proposed": "cámara 04 · 22:52"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_cctv2/cap",
+      "source": "cam 04 · 22:57 (enhanced)",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "caméra 04 · 22 h 57 (image améliorée)",
+          "proposed": "caméra 04 · 22 h 57 (image améliorée)"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "cámara 04 · 22:57 (imagen mejorada)",
+          "proposed": "cámara 04 · 22:57 (imagen mejorada)"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_cctv3/cap",
+      "source": "cam 04 · 23:15",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Caméra 04 · 23 h 15",
+          "proposed": "Caméra 04 · 23 h 15"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "cámara 04 · 23:15",
+          "proposed": "cámara 04 · 23:15"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_news_courtyard/cap",
+      "source": "Hanseong Academy, Wednesday",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Académie Hanseong, mercredi",
+          "proposed": "Académie Hanseong, mercredi"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Academia Hanseong, miércoles",
+          "proposed": "Academia Hanseong, miércoles"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_news_mayor/cap",
+      "source": "The mayor at City Hall",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Le maire à l’hôtel de ville",
+          "proposed": "Le maire à l’hôtel de ville"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "El alcalde en el ayuntamiento",
+          "proposed": "El alcalde en el ayuntamiento"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_news_roof/cap",
+      "source": "A still from the roof camera footage, released Monday",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Image de la caméra du toit diffusée lundi",
+          "proposed": "Image de la caméra du toit diffusée lundi"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Fotograma de la cámara de la azotea difundido el lunes",
+          "proposed": "Fotograma de la cámara de la azotea difundido el lunes"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_fund_wide/cap",
+      "source": "Families arrive for the winter fundraiser outside the west gym, Friday 12 December.",
+      "locales": {
+        "fr": {
+          "status": "REWRITE",
+          "reason": "Match fundraising-event terminology.",
+          "existing": "Les familles arrivent pour la vente de charité d’hiver devant le gymnase ouest, vendredi 12 décembre.",
+          "proposed": "Les familles arrivent pour la collecte de fonds d’hiver devant le gymnase ouest, vendredi 12 décembre."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Las familias llegan al evento benéfico de invierno junto al gimnasio oeste el viernes 12 de diciembre.",
+          "proposed": "Las familias llegan al evento benéfico de invierno junto al gimnasio oeste el viernes 12 de diciembre."
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_jae_filmcase/cap",
+      "source": "roll to finish",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "pellicule à finir",
+          "proposed": "pellicule à finir"
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Use native Spain photographic vocabulary.",
+          "existing": "terminar el rollo",
+          "proposed": "carrete por terminar"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_jae_filmcase/albums/0",
+      "source": "Recents",
+      "locales": {
+        "fr": {
+          "status": "REWRITE",
+          "reason": "Contextual Photos album name rather than Phone history.",
+          "existing": "Appels récents",
+          "proposed": "Récents"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Recientes",
+          "proposed": "Recientes"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_mg_court/cap",
+      "source": "before the little ones arrive",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "avant l’arrivée des petits",
+          "proposed": "avant l’arrivée des petits"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "antes de que lleguen los pequeños",
+          "proposed": "antes de que lleguen los pequeños"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_mg_court/albums/0",
+      "source": "Recents",
+      "locales": {
+        "fr": {
+          "status": "REWRITE",
+          "reason": "Contextual Photos album name rather than Phone history.",
+          "existing": "Appels récents",
+          "proposed": "Récents"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Recientes",
+          "proposed": "Recientes"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_studio_po_j_jeju_0/cap",
+      "source": "Jeju sunset with hobi",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "coucher de soleil à jeju avec hobi",
+          "proposed": "coucher de soleil à jeju avec hobi"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "atardecer en jeju con hobi",
+          "proposed": "atardecer en jeju con hobi"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_studio_po_j_jeju_0/place",
+      "source": "Jeju, Hyeopjae",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Jeju, Hyeopjae",
+          "proposed": "Jeju, Hyeopjae"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Jeju, Hyeopjae",
+          "proposed": "Jeju, Hyeopjae"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_studio_po_j_jeju_0/albums/0",
+      "source": "Favorites",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Favoris",
+          "proposed": "Favoris"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Favoritos",
+          "proposed": "Favoritos"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_studio_po_j_jeju_0/albums/1",
+      "source": "Jeju 2023",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Jeju 2023",
+          "proposed": "Jeju 2023"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Jeju 2023",
+          "proposed": "Jeju 2023"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_studio_po_j_jeju_1/cap",
+      "source": "me + hobi",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "moi + hobi",
+          "proposed": "moi + hobi"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "yo + hobi",
+          "proposed": "yo + hobi"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_studio_po_j_jeju_1/place",
+      "source": "Jeju, Hyeopjae",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Jeju, Hyeopjae",
+          "proposed": "Jeju, Hyeopjae"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Jeju, Hyeopjae",
+          "proposed": "Jeju, Hyeopjae"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_studio_po_j_jeju_1/albums/0",
+      "source": "Jeju 2023",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Jeju 2023",
+          "proposed": "Jeju 2023"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Jeju 2023",
+          "proposed": "Jeju 2023"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_studio_mxb1vne0cwt0/cap",
+      "source": "Jeju sunset with hobi",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "coucher de soleil à jeju avec hobi",
+          "proposed": "coucher de soleil à jeju avec hobi"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "atardecer en jeju con hobi",
+          "proposed": "atardecer en jeju con hobi"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_studio_mxb29ohrmf00/cap",
+      "source": "first council meeting as president",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "première réunion du conseil en tant que président",
+          "proposed": "première réunion du conseil en tant que président"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "primera reunión del consejo como presidente",
+          "proposed": "primera reunión del consejo como presidente"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_studio_mxb2gswyp511/cap",
+      "source": "17",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "17",
+          "proposed": "17"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "17",
+          "proposed": "17"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_studio_mxb2r7popboq/cap",
+      "source": "first snow",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "première neige",
+          "proposed": "première neige"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "primera nevada",
+          "proposed": "primera nevada"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_studio_mxb37oxyrkda/cap",
+      "source": "one more chapter and i'm going home",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "encore un chapitre et je rentre",
+          "proposed": "encore un chapitre et je rentre"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "un capítulo más y me voy a casa",
+          "proposed": "un capítulo más y me voy a casa"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_studio_mxiuuhqo3psz/cap",
+      "source": "16",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "16",
+          "proposed": "16"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "16",
+          "proposed": "16"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_gallery_jimin_library_extra/albums/0",
+      "source": "Recents",
+      "locales": {
+        "fr": {
+          "status": "REWRITE",
+          "reason": "Contextual Photos album name rather than Phone history.",
+          "existing": "Appels récents",
+          "proposed": "Récents"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Recientes",
+          "proposed": "Recientes"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_gallery_jimin_birthday_extra/albums/0",
+      "source": "Recents",
+      "locales": {
+        "fr": {
+          "status": "REWRITE",
+          "reason": "Contextual Photos album name rather than Phone history.",
+          "existing": "Appels récents",
+          "proposed": "Récents"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Recientes",
+          "proposed": "Recientes"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_gallery_hoseok_tteok/albums/0",
+      "source": "Recents",
+      "locales": {
+        "fr": {
+          "status": "REWRITE",
+          "reason": "Contextual Photos album name rather than Phone history.",
+          "existing": "Appels récents",
+          "proposed": "Récents"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Recientes",
+          "proposed": "Recientes"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_gallery_hoseok_food/albums/0",
+      "source": "Recents",
+      "locales": {
+        "fr": {
+          "status": "REWRITE",
+          "reason": "Contextual Photos album name rather than Phone history.",
+          "existing": "Appels récents",
+          "proposed": "Récents"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Recientes",
+          "proposed": "Recientes"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_gallery_jaehyun_night/albums/0",
+      "source": "Recents",
+      "locales": {
+        "fr": {
+          "status": "REWRITE",
+          "reason": "Contextual Photos album name rather than Phone history.",
+          "existing": "Appels récents",
+          "proposed": "Récents"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Recientes",
+          "proposed": "Recientes"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_gallery_jaehyun_window/albums/0",
+      "source": "Recents",
+      "locales": {
+        "fr": {
+          "status": "REWRITE",
+          "reason": "Contextual Photos album name rather than Phone history.",
+          "existing": "Appels récents",
+          "proposed": "Récents"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Recientes",
+          "proposed": "Recientes"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_gallery_jaehyun_fit/albums/0",
+      "source": "Recents",
+      "locales": {
+        "fr": {
+          "status": "REWRITE",
+          "reason": "Contextual Photos album name rather than Phone history.",
+          "existing": "Appels récents",
+          "proposed": "Récents"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Recientes",
+          "proposed": "Recientes"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_gallery_jaehyun_cafe/albums/0",
+      "source": "Recents",
+      "locales": {
+        "fr": {
+          "status": "REWRITE",
+          "reason": "Contextual Photos album name rather than Phone history.",
+          "existing": "Appels récents",
+          "proposed": "Récents"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Recientes",
+          "proposed": "Recientes"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_y_frame/place",
+      "source": "Gangnam · Min Corporation dinner",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Gangnam · dîner de Min Corporation",
+          "proposed": "Gangnam · dîner de Min Corporation"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Gangnam · cena de Min Corporation",
+          "proposed": "Gangnam · cena de Min Corporation"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_y_frame/cap",
+      "source": "Event photographer, frame 0412 · 21:33",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Photographe de l’événement, image 0412 · 21 h 33",
+          "proposed": "Photographe de l’événement, image 0412 · 21 h 33"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Fotógrafo del evento, foto 0412 · 21:33",
+          "proposed": "Fotógrafo del evento, foto 0412 · 21:33"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_jae_fair/albums/0",
+      "source": "Recents",
+      "locales": {
+        "fr": {
+          "status": "REWRITE",
+          "reason": "Contextual Photos album name rather than Phone history.",
+          "existing": "Appels récents",
+          "proposed": "Récents"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Recientes",
+          "proposed": "Recientes"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_jae_fair/cap",
+      "source": "raffle",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "tombola",
+          "proposed": "tombola"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "rifa",
+          "proposed": "rifa"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_jae_window/albums/0",
+      "source": "Recents",
+      "locales": {
+        "fr": {
+          "status": "REWRITE",
+          "reason": "Contextual Photos album name rather than Phone history.",
+          "existing": "Appels récents",
+          "proposed": "Récents"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Recientes",
+          "proposed": "Recientes"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_jae_window/cap",
+      "source": "16:58",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "16:58",
+          "proposed": "16:58"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "16:58",
+          "proposed": "16:58"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_jae_hoodie/albums/0",
+      "source": "Recents",
+      "locales": {
+        "fr": {
+          "status": "REWRITE",
+          "reason": "Contextual Photos album name rather than Phone history.",
+          "existing": "Appels récents",
+          "proposed": "Récents"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Recientes",
+          "proposed": "Recientes"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_jae_storage/albums/0",
+      "source": "Recents",
+      "locales": {
+        "fr": {
+          "status": "REWRITE",
+          "reason": "Contextual Photos album name rather than Phone history.",
+          "existing": "Appels récents",
+          "proposed": "Récents"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Recientes",
+          "proposed": "Recientes"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_jae_city/albums/0",
+      "source": "Recents",
+      "locales": {
+        "fr": {
+          "status": "REWRITE",
+          "reason": "Contextual Photos album name rather than Phone history.",
+          "existing": "Appels récents",
+          "proposed": "Récents"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Recientes",
+          "proposed": "Recientes"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_mg_win/albums/0",
+      "source": "Recents",
+      "locales": {
+        "fr": {
+          "status": "REWRITE",
+          "reason": "Contextual Photos album name rather than Phone history.",
+          "existing": "Appels récents",
+          "proposed": "Récents"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Recientes",
+          "proposed": "Recientes"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_mg_win/cap",
+      "source": "61–58 🏀",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "61–58 🏀",
+          "proposed": "61–58 🏀"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "61–58 🏀",
+          "proposed": "61–58 🏀"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_mg_score/albums/0",
+      "source": "Recents",
+      "locales": {
+        "fr": {
+          "status": "REWRITE",
+          "reason": "Contextual Photos album name rather than Phone history.",
+          "existing": "Appels récents",
+          "proposed": "Récents"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Recientes",
+          "proposed": "Recientes"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_mg_tteok/albums/0",
+      "source": "Recents",
+      "locales": {
+        "fr": {
+          "status": "REWRITE",
+          "reason": "Contextual Photos album name rather than Phone history.",
+          "existing": "Appels récents",
+          "proposed": "Récents"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Recientes",
+          "proposed": "Recientes"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_mg_tteok/cap",
+      "source": "bribe accepted",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "pot-de-vin accepté",
+          "proposed": "pot-de-vin accepté"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "soborno aceptado",
+          "proposed": "soborno aceptado"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_mg_card/albums/0",
+      "source": "Recents",
+      "locales": {
+        "fr": {
+          "status": "REWRITE",
+          "reason": "Contextual Photos album name rather than Phone history.",
+          "existing": "Appels récents",
+          "proposed": "Récents"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Recientes",
+          "proposed": "Recientes"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_mg_card/cap",
+      "source": "framing this",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "je l’encadre",
+          "proposed": "je l’encadre"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "esto lo voy a enmarcar",
+          "proposed": "esto lo voy a enmarcar"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_jae_plan/albums/0",
+      "source": "Recents",
+      "locales": {
+        "fr": {
+          "status": "REWRITE",
+          "reason": "Contextual Photos album name rather than Phone history.",
+          "existing": "Appels récents",
+          "proposed": "Récents"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Recientes",
+          "proposed": "Recientes"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_mg_drills/albums/0",
+      "source": "Recents",
+      "locales": {
+        "fr": {
+          "status": "REWRITE",
+          "reason": "Contextual Photos album name rather than Phone history.",
+          "existing": "Appels récents",
+          "proposed": "Récents"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Recientes",
+          "proposed": "Recientes"
+        }
+      }
+    }
+  ]
+}

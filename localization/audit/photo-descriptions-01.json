@@ -1,0 +1,2583 @@
+{
+  "baseline": "d043fccea48fa754e1bbb868d3e81143517c832c",
+  "scope": "AI textual language audit only; repeated identical descriptions read once; not a visual audit of photographs, not native human certification",
+  "fields": 135,
+  "languageValues": 270,
+  "changed": 30,
+  "protected": 8,
+  "rows": [
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_wall_jeju/alt",
+      "source": "A view of the turquoise sea and dark rocks at Hyeopjae.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Vue de la mer turquoise et des rochers sombres à Hyeopjae.",
+          "proposed": "Vue de la mer turquoise et des rochers sombres à Hyeopjae."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Vista del mar turquesa y las rocas oscuras de Hyeopjae.",
+          "proposed": "Vista del mar turquesa y las rocas oscuras de Hyeopjae."
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_jeju_sunset/alt",
+      "source": "A red and orange sunset above low buildings on Jeju.",
+      "locales": {
+        "fr": {
+          "status": "REWRITE",
+          "reason": "Natural descriptive wording and fidelity to the source.",
+          "existing": "Un coucher de soleil rouge et orange au-dessus des bâtiments de Jeju.",
+          "proposed": "Un coucher de soleil rouge et orange au-dessus des bâtiments peu élevés de Jeju."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Atardecer rojo y naranja sobre los edificios bajos de Jeju.",
+          "proposed": "Atardecer rojo y naranja sobre los edificios bajos de Jeju."
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_jeju_group/alt",
+      "source": "Two boys on a beach. One stands at the centre of the frame; the other is half out of shot.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Deux garçons sur la plage. L’un est au centre de la photo, l’autre à moitié hors champ.",
+          "proposed": "Deux garçons sur la plage. L’un est au centre de la photo, l’autre à moitié hors champ."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Dos chicos en la playa. Uno está en el centro y el otro queda a medias fuera del encuadre.",
+          "proposed": "Dos chicos en la playa. Uno está en el centro y el otro queda a medias fuera del encuadre."
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_tae_2023/alt",
+      "source": "Two fourteen-year-olds laughing on a balcony at night.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Deux ados de quatorze ans rient sur un balcon, de nuit.",
+          "proposed": "Deux ados de quatorze ans rient sur un balcon, de nuit."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Dos chicos de catorce años riéndose en un balcón de noche.",
+          "proposed": "Dos chicos de catorce años riéndose en un balcón de noche."
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_wifi/alt",
+      "source": "A sticky note: Wi-Fi SEAGLASS_2F, password seaglass1013.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Sur un Post-it, on lit « Wi-Fi SEAGLASS_2F, mot de passe seaglass1013 ».",
+          "proposed": "Sur un Post-it, on lit « Wi-Fi SEAGLASS_2F, mot de passe seaglass1013 »."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Nota adhesiva con los datos del wifi. Red SEAGLASS_2F, contraseña seaglass1013.",
+          "proposed": "Nota adhesiva con los datos del wifi. Red SEAGLASS_2F, contraseña seaglass1013."
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_seahouse_party/alt",
+      "source": "A dark room full of coloured lights and silhouettes.",
+      "locales": {
+        "fr": {
+          "status": "REWRITE",
+          "reason": "Correct which elements are described as coloured.",
+          "existing": "Une pièce sombre pleine de lumières et de silhouettes colorées.",
+          "proposed": "Une pièce sombre pleine de lumières colorées et de silhouettes."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Una sala oscura llena de luces de colores y siluetas.",
+          "proposed": "Una sala oscura llena de luces de colores y siluetas."
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_bday16_grp/alt",
+      "source": "A birthday table. Jimin in the centre; Hoseok at the far edge, slightly out of focus.",
+      "locales": {
+        "fr": {
+          "status": "REWRITE",
+          "reason": "Natural birthday caption / distinguish framing from physical seating.",
+          "existing": "À la table d’anniversaire, Jimin est au centre. Au bout de la table, Hoseok est légèrement flou.",
+          "proposed": "Jimin est au centre de la photo de la table d’anniversaire. À l’extrémité du cadre, Hoseok est légèrement flou."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Mesa de cumpleaños. Jimin en el centro y Hoseok en un extremo, ligeramente desenfocado.",
+          "proposed": "Mesa de cumpleaños. Jimin en el centro y Hoseok en un extremo, ligeramente desenfocado."
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_city_night/alt",
+      "source": "City lights seen through trees on Namsan at night.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Les lumières de Séoul vues entre les arbres de Namsan, de nuit.",
+          "proposed": "Les lumières de Séoul vues entre les arbres de Namsan, de nuit."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Luces de la ciudad entre los árboles de Namsan de noche.",
+          "proposed": "Luces de la ciudad entre los árboles de Namsan de noche."
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_jk_lunch/alt",
+      "source": "A boy eating alone at a corner table, head down.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Un garçon mange seul, la tête baissée, à une table dans un coin.",
+          "proposed": "Un garçon mange seul, la tête baissée, à une table dans un coin."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Un chico come solo en una mesa de la esquina, con la cabeza baja.",
+          "proposed": "Un chico come solo en una mesa de la esquina, con la cabeza baja."
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_jk_shot/alt",
+      "source": "Screenshot of a Instagram post by hanseong.unfiltered: a boy eating alone, 237 likes, caption “Scholarship student aesthetic: eating alone because even charity has limits”.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Capture Instagram de hanseong.unfiltered. Un garçon mange seul, 237 mentions J’aime. Légende : « aesthetic du boursier : manger seul parce que même la charité a ses limites ».",
+          "proposed": "Capture Instagram de hanseong.unfiltered. Un garçon mange seul, 237 mentions J’aime. Légende : « aesthetic du boursier : manger seul parce que même la charité a ses limites »."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Captura de una publicación de Instagram de hanseong.unfiltered. Un chico comiendo solo, 237 Me gusta. Texto: «aesthetic de becado: comer solo porque hasta la caridad tiene sus límites».",
+          "proposed": "Captura de una publicación de Instagram de hanseong.unfiltered. Un chico comiendo solo, 237 Me gusta. Texto: «aesthetic de becado: comer solo porque hasta la caridad tiene sus límites»."
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_ramen/alt",
+      "source": "A close-up of instant noodles in an open cup.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Un gros plan sur des nouilles instantanées dans un gobelet ouvert.",
+          "proposed": "Un gros plan sur des nouilles instantanées dans un gobelet ouvert."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Primer plano de un vaso de fideos instantáneos abierto.",
+          "proposed": "Primer plano de un vaso de fideos instantáneos abierto."
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_coffee/alt",
+      "source": "An iced coffee on a desk next to a laptop.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Un café glacé sur un bureau, à côté d’un ordinateur portable.",
+          "proposed": "Un café glacé sur un bureau, à côté d’un ordinateur portable."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Un café con hielo en un escritorio, junto a un portátil.",
+          "proposed": "Un café con hielo en un escritorio, junto a un portátil."
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_hidden_sehyun/alt",
+      "source": "A boy studying alone at a library table late at night, photographed from behind a shelf.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Photo prise de derrière une étagère. Un garçon révise seul à la bibliothèque, tard le soir.",
+          "proposed": "Photo prise de derrière une étagère. Un garçon révise seul à la bibliothèque, tard le soir."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "De noche, un chico estudia solo en la biblioteca. Foto tomada desde detrás de una estantería.",
+          "proposed": "De noche, un chico estudia solo en la biblioteca. Foto tomada desde detrás de una estantería."
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_hidden_list/alt",
+      "source": "A screenshot of white text on black: “if anyone asks: we were in my room. movie. pizza. mingyu left at 12. same story. no extras.”",
+      "locales": {
+        "fr": {
+          "status": "REWRITE",
+          "reason": "Match visible screenshot wording exactly apart from whitespace.",
+          "existing": "Capture d’écran, texte blanc sur fond noir. « si on vous demande on était dans ma chambre. film. pizza. mingyu est parti à minuit. même version pour tout le monde. rajoutez rien. »",
+          "proposed": "Capture d’écran, texte blanc sur fond noir. « si on nous demande on était dans ma chambre. film. pizza. mingyu est parti à minuit. même version. on rajoute rien. »"
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Match visible screenshot wording exactly apart from whitespace.",
+          "existing": "Captura de texto blanco sobre fondo negro. «si preguntan: estábamos en mi habitación. película. pizza. mingyu se fue a las 12. misma versión. sin añadir nada».",
+          "proposed": "Captura de texto blanco sobre fondo negro. «por si preguntan estábamos en mi cuarto. peli. pizza. mingyu se fue a las 12. todos lo mismo. ni una palabra más.»."
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_h_wall/alt",
+      "source": "The Han River in autumn, trees turning along the bank.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Le fleuve Han en automne, les arbres qui jaunissent le long de la rive.",
+          "proposed": "Le fleuve Han en automne, les arbres qui jaunissent le long de la rive."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "El río Han en otoño. Los árboles de la orilla cambian de color.",
+          "proposed": "El río Han en otoño. Los árboles de la orilla cambian de color."
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_h_kids/alt",
+      "source": "Two twelve-year-olds sitting on a bench, shoulders touching.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Deux enfants de douze ans, assis côte à côte sur un banc, épaule contre épaule.",
+          "proposed": "Deux enfants de douze ans, assis côte à côte sur un banc, épaule contre épaule."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Dos chicos de doce años sentados en un banco, hombro con hombro.",
+          "proposed": "Dos chicos de doce años sentados en un banco, hombro con hombro."
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_h_jeju/alt",
+      "source": "Jimin centred in the frame with arms spread; Hoseok small at the edge.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Jimin est au centre de la photo, les bras écartés. On distingue à peine Hoseok sur le côté.",
+          "proposed": "Jimin est au centre de la photo, les bras écartés. On distingue à peine Hoseok sur le côté."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Jimin en el centro con los brazos abiertos. Hoseok se ve pequeño en un extremo.",
+          "proposed": "Jimin en el centro con los brazos abiertos. Hoseok se ve pequeño en un extremo."
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_h_16/alt",
+      "source": "A birthday table. Jimin in the middle; Hoseok blurred at the far edge, clapping.",
+      "locales": {
+        "fr": {
+          "status": "REWRITE",
+          "reason": "Distinguish position in the frame from seating.",
+          "existing": "Jimin est au milieu de la table d’anniversaire. Au bout de la table, on aperçoit Hoseok qui applaudit, un peu flou.",
+          "proposed": "Jimin est au centre de la photo de la table d’anniversaire. À l’extrémité du cadre, Hoseok applaudit, un peu flou."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Mesa de cumpleaños. Jimin en el centro y Hoseok en un extremo, desenfocado, aplaudiendo.",
+          "proposed": "Mesa de cumpleaños. Jimin en el centro y Hoseok en un extremo, desenfocado, aplaudiendo."
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_h_snacks/alt",
+      "source": "Two triangle kimbap and a banana milk on a convenience store counter.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Deux kimbap triangulaires et un lait à la banane sur le comptoir d’une supérette.",
+          "proposed": "Deux kimbap triangulaires et un lait à la banane sur le comptoir d’une supérette."
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Spain food vocabulary and established residence label.",
+          "existing": "Dos kimbap triangulares y una leche de banana en el mostrador de una tienda.",
+          "proposed": "Dos kimbap triangulares y una leche con sabor a plátano en el mostrador de una tienda."
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_t_2023/alt",
+      "source": "The same balcony photo that is on Jimin’s phone.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "La même photo sur le balcon que celle du téléphone de Jimin.",
+          "proposed": "La même photo sur le balcon que celle du téléphone de Jimin."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "La misma foto del balcón que está en el teléfono de Jimin.",
+          "proposed": "La misma foto del balcón que está en el teléfono de Jimin."
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_s_unfilt_shot/alt",
+      "source": "Screenshot of a post by hanseong.unfiltered: a boy studying alone in the library. Comments: mingyu.dunk “LMAOOO”, lee.jaehyun “🤡”, parkjimin.13 “😂😂”.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Capture d’un post de hanseong.unfiltered. Un garçon révise seul à la bibliothèque. En commentaires, mingyu.dunk a écrit « MDRRR », lee.jaehyun « 🤡 » et parkjimin.13 « 😂😂 ».",
+          "proposed": "Capture d’un post de hanseong.unfiltered. Un garçon révise seul à la bibliothèque. En commentaires, mingyu.dunk a écrit « MDRRR », lee.jaehyun « 🤡 » et parkjimin.13 « 😂😂 »."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Captura de una publicación de hanseong.unfiltered. Un chico estudia solo en la biblioteca. Comentarios de mingyu.dunk «JAJAJA», lee.jaehyun «🤡» y parkjimin.13 «😂😂».",
+          "proposed": "Captura de una publicación de hanseong.unfiltered. Un chico estudia solo en la biblioteca. Comentarios de mingyu.dunk «JAJAJA», lee.jaehyun «🤡» y parkjimin.13 «😂😂»."
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_s_unfilt_shot2/alt",
+      "source": "Screenshot: a post mocking a scholarship student’s coat. parkjimin.13 liked it.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Capture d’un post qui se moque du manteau d’un élève boursier. parkjimin.13 a aimé la publication.",
+          "proposed": "Capture d’un post qui se moque du manteau d’un élève boursier. parkjimin.13 a aimé la publication."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Captura de una publicación que se burla del abrigo de un alumno becado. A parkjimin.13 le gustó.",
+          "proposed": "Captura de una publicación que se burla del abrigo de un alumno becado. A parkjimin.13 le gustó."
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_s_snow/alt",
+      "source": "A snowy path between residence buildings, early morning.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Une allée enneigée entre les résidences, tôt le matin.",
+          "proposed": "Une allée enneigée entre les résidences, tôt le matin."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Camino nevado entre las residencias a primera hora de la mañana.",
+          "proposed": "Camino nevado entre las residencias a primera hora de la mañana."
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_s_unfilt_img/alt",
+      "source": "A boy studying alone at a library table late at night, photographed from behind a shelf.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Photo prise de derrière une étagère. Un garçon révise seul à la bibliothèque, tard le soir.",
+          "proposed": "Photo prise de derrière une étagère. Un garçon révise seul à la bibliothèque, tard le soir."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "De noche, un chico estudia solo en la biblioteca. Foto tomada desde detrás de una estantería.",
+          "proposed": "De noche, un chico estudia solo en la biblioteca. Foto tomada desde detrás de una estantería."
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_sjw_court/alt",
+      "source": "The stone courtyard at dawn, crossed by police tape. A yellow evidence marker. No person is visible.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Au point du jour, un ruban de police délimite une partie de la cour pavée. Un repère jaune est posé au sol. Personne à l’image.",
+          "proposed": "Au point du jour, un ruban de police délimite une partie de la cour pavée. Un repère jaune est posé au sol. Personne à l’image."
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Natural forensic description.",
+          "existing": "Patio de piedra al amanecer, acordonado por la policía. Marcador amarillo de evidencia. No se ve a nadie.",
+          "proposed": "Patio de piedra al amanecer, acordonado por la policía. Señal amarilla de indicio. No se ve a nadie."
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_sjw_shoes/alt",
+      "source": "A pair of dark sneakers placed side by side at the foot of the roof wall, laces tied. Evidence marker 3.",
+      "locales": {
+        "fr": {
+          "status": "REWRITE",
+          "reason": "Natural forensic marker label.",
+          "existing": "Une paire de baskets foncées posées côte à côte au pied du mur du toit, lacets noués. Marqueur de preuve 3.",
+          "proposed": "Une paire de baskets foncées posées côte à côte au pied du mur du toit, lacets noués. Repère n° 3."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Dos zapatillas oscuras, una al lado de la otra, al pie del muro de la azotea. Cordones atados. Marcador 3.",
+          "proposed": "Dos zapatillas oscuras, una al lado de la otra, al pie del muro de la azotea. Cordones atados. Marcador 3."
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_sjw_door/alt",
+      "source": "The roof access door with a camera above it whose status light is off.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Au-dessus de la porte d’accès au toit, le voyant de la caméra est éteint.",
+          "proposed": "Au-dessus de la porte d’accès au toit, le voyant de la caméra est éteint."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Puerta de acceso a la azotea. El indicador de la cámara situada encima está apagado.",
+          "proposed": "Puerta de acceso a la azotea. El indicador de la cámara situada encima está apagado."
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_sj_s1/alt",
+      "source": "A teenage boy crouching beside a small child holding a paper crown.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Un adolescent est accroupi à côté d’un petit garçon qui tient une couronne en papier.",
+          "proposed": "Un adolescent est accroupi à côté d’un petit garçon qui tient une couronne en papier."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Un adolescente agachado junto a un niño que sostiene una corona de papel.",
+          "proposed": "Un adolescente agachado junto a un niño que sostiene una corona de papel."
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_sj_s4/alt",
+      "source": "The Han River in the evening, seen from a bridge.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Le fleuve Han en fin de journée, vu depuis un pont.",
+          "proposed": "Le fleuve Han en fin de journée, vu depuis un pont."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Vista del río Han al anochecer desde un puente.",
+          "proposed": "Vista del río Han al anochecer desde un puente."
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_sj_roofdoor/alt",
+      "source": "The roof access door and the camera above it, photographed in daylight.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "La porte d’accès au toit et la caméra au-dessus, photographiées en plein jour.",
+          "proposed": "La porte d’accès au toit et la caméra au-dessus, photographiées en plein jour."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "La puerta de acceso a la azotea y la cámara de encima, fotografiadas de día.",
+          "proposed": "La puerta de acceso a la azotea y la cámara de encima, fotografiadas de día."
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_sj_scene1/alt",
+      "source": "Wide shot of the cordoned courtyard at first light. The area beyond the tape is out of focus.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Vue d’ensemble de la cour bouclée à l’aube. Au-delà du ruban de police, l’image est floue.",
+          "proposed": "Vue d’ensemble de la cour bouclée à l’aube. Au-delà du ruban de police, l’image est floue."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Vista general del patio acordonado al amanecer. La zona al otro lado de la cinta aparece desenfocada.",
+          "proposed": "Vista general del patio acordonado al amanecer. La zona al otro lado de la cinta aparece desenfocada."
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_sj_cctv/alt",
+      "source": "Grainy CCTV still: three figures entering the Main Building, timestamp 2025-02-15 22:57:14.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Image granuleuse de vidéosurveillance horodatée du 15/02/2025 à 22 h 57 min 14 s. Trois silhouettes entrent dans le bâtiment principal.",
+          "proposed": "Image granuleuse de vidéosurveillance horodatée du 15/02/2025 à 22 h 57 min 14 s. Trois silhouettes entrent dans le bâtiment principal."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Fotograma de videovigilancia con ruido. Tres figuras entran en el edificio principal. Fecha y hora: 2025-02-15 22:57:14.",
+          "proposed": "Fotograma de videovigilancia con ruido. Tres figuras entran en el edificio principal. Fecha y hora: 2025-02-15 22:57:14."
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_nj_wall/alt",
+      "source": "A wide view of the sand and sea at Haeundae.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Une vue de la plage et de la mer à Haeundae.",
+          "proposed": "Une vue de la plage et de la mer à Haeundae."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Vista panorámica de la arena y el mar en Haeundae.",
+          "proposed": "Vista panorámica de la arena y el mar en Haeundae."
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_nj_coffee/alt",
+      "source": "A mug of coffee beside a lit desk lamp and computer.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Une tasse de café près d'une lampe de bureau allumée et d'un ordinateur.",
+          "proposed": "Une tasse de café près d'une lampe de bureau allumée et d'un ordinateur."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Taza de café junto a una lámpara encendida y un ordenador.",
+          "proposed": "Taza de café junto a una lámpara encendida y un ordenador."
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_nj_letter/alt",
+      "source": "A handwritten letter from Seokjin to Namjoon, saying he is leaving and does not regret what he did.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Lettre manuscrite de Seokjin à Namjoon. Il y explique qu’il part et qu’il ne regrette pas ce qu’il a fait.",
+          "proposed": "Lettre manuscrite de Seokjin à Namjoon. Il y explique qu’il part et qu’il ne regrette pas ce qu’il a fait."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Carta manuscrita de Seokjin a Namjoon. Dice que se va y que no se arrepiente de lo que hizo.",
+          "proposed": "Carta manuscrita de Seokjin a Namjoon. Dice que se va y que no se arrepiente de lo que hizo."
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_cctv1/alt",
+      "source": "CCTV still, 22:52: a single figure entering the Main Building.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Image de vidéosurveillance à 22 h 52. Une silhouette entre seule dans le bâtiment principal.",
+          "proposed": "Image de vidéosurveillance à 22 h 52. Une silhouette entre seule dans le bâtiment principal."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Fotograma de videovigilancia, 22:52. Una figura entra sola en el edificio principal.",
+          "proposed": "Fotograma de videovigilancia, 22:52. Una figura entra sola en el edificio principal."
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_cctv2/alt",
+      "source": "CCTV still, 22:57: three figures entering, boxed and labelled with probable initials.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Image de vidéosurveillance à 22 h 57. Trois silhouettes entrent. Chacune est encadrée et annotée des initiales probables de la personne.",
+          "proposed": "Image de vidéosurveillance à 22 h 57. Trois silhouettes entrent. Chacune est encadrée et annotée des initiales probables de la personne."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Fotograma de videovigilancia, 22:57. Tres figuras entran. Cada una aparece enmarcada con sus posibles iniciales.",
+          "proposed": "Fotograma de videovigilancia, 22:57. Tres figuras entran. Cada una aparece enmarcada con sus posibles iniciales."
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_cctv3/alt",
+      "source": "CCTV still, 23:15: three figures leaving.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Image de vidéosurveillance à 23 h 15. Trois silhouettes sortent du bâtiment.",
+          "proposed": "Image de vidéosurveillance à 23 h 15. Trois silhouettes sortent du bâtiment."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Fotograma de videovigilancia, 23:15. Tres figuras salen.",
+          "proposed": "Fotograma de videovigilancia, 23:15. Tres figuras salen."
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_news_courtyard/alt",
+      "source": "News photo: the school courtyard behind police tape.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Photo de presse de la cour du lycée derrière le ruban de police.",
+          "proposed": "Photo de presse de la cour du lycée derrière le ruban de police."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Foto de prensa del patio del colegio acordonado por la policía.",
+          "proposed": "Foto de prensa del patio del colegio acordonado por la policía."
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_news_mayor/alt",
+      "source": "A man at a podium, photographed from a distance.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Un homme à la tribune, photographié de loin.",
+          "proposed": "Un homme à la tribune, photographié de loin."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Un hombre en un podio, fotografiado desde lejos.",
+          "proposed": "Un hombre en un podio, fotografiado desde lejos."
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_news_roof/alt",
+      "source": "Grainy roof-camera still: four figures near a wall at night.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Image granuleuse prise de nuit. Quatre silhouettes près d’un mur.",
+          "proposed": "Image granuleuse prise de nuit. Quatre silhouettes près d’un mur."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Fotograma granuloso de la cámara de la azotea. Cuatro figuras junto a un muro de noche.",
+          "proposed": "Fotograma granuloso de la cámara de la azotea. Cuatro figuras junto a un muro de noche."
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_real_jimin/alt",
+      "source": "Jimin laughing, with a pen in his hand and a black cap turned backwards.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Jimin rit, un stylo à la main et une casquette noire à l’envers.",
+          "proposed": "Jimin rit, un stylo à la main et une casquette noire à l’envers."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Jimin riéndose, con un bolígrafo en la mano y una gorra negra hacia atrás.",
+          "proposed": "Jimin riéndose, con un bolígrafo en la mano y una gorra negra hacia atrás."
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_real_jimin-busan/alt",
+      "source": "Jimin looks toward the camera in a sleeveless basketball jersey.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Jimin regarde l’objectif. Il porte un maillot de basket sans manches.",
+          "proposed": "Jimin regarde l’objectif. Il porte un maillot de basket sans manches."
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Spain vocabulary and consistent descriptive terminology.",
+          "existing": "Jimin mira a la cámara con una camiseta de básquet sin mangas.",
+          "proposed": "Jimin mira a la cámara con una camiseta de baloncesto sin mangas."
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_real_taehyung/alt",
+      "source": "Taehyung holding the rims of his round glasses with both hands.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Taehyung tient des deux mains la monture de ses lunettes rondes.",
+          "proposed": "Taehyung tient des deux mains la monture de ses lunettes rondes."
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Spain vocabulary and consistent descriptive terminology.",
+          "existing": "Taehyung sujeta con ambas manos la montura de sus lentes redondos.",
+          "proposed": "Taehyung sujeta con ambas manos la montura de sus gafas redondas."
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_real_hoseok/alt",
+      "source": "Hoseok in a dark jersey and cap, holding a V beside his eye.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Hoseok, en maillot sombre et casquette, fait un V avec les doigts près de son œil.",
+          "proposed": "Hoseok, en maillot sombre et casquette, fait un V avec les doigts près de son œil."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Hoseok, con camiseta oscura y gorra, hace una V junto al ojo.",
+          "proposed": "Hoseok, con camiseta oscura y gorra, hace una V junto al ojo."
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_real_jungkook/alt",
+      "source": "Jungkook smiling over a table in a black jersey.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Jungkook, en maillot noir, sourit à table.",
+          "proposed": "Jungkook, en maillot noir, sourit à table."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Jungkook sonríe sentado a la mesa con una camiseta negra.",
+          "proposed": "Jungkook sonríe sentado a la mesa con una camiseta negra."
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_real_gimbap/alt",
+      "source": "Sliced rolls of gimbap on a plate with soup on the side.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Des tranches de kimbap dans une assiette, avec un bol de soupe à côté.",
+          "proposed": "Des tranches de kimbap dans une assiette, avec un bol de soupe à côté."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Kimbap en rodajas en un plato, con sopa al lado.",
+          "proposed": "Kimbap en rodajas en un plato, con sopa al lado."
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_real_hotteok/alt",
+      "source": "A stack of golden hotteok, their browned sides facing the camera.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Des hotteok empilés, la face dorée tournée vers l’objectif.",
+          "proposed": "Des hotteok empilés, la face dorée tournée vers l’objectif."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Una pila de hotteok dorados con la parte tostada hacia la cámara.",
+          "proposed": "Una pila de hotteok dorados con la parte tostada hacia la cámara."
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_real_ricecakes/alt",
+      "source": "A close view of rice cakes in a pan of red sauce.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Gros plan sur des gâteaux de riz dans une poêle de sauce rouge.",
+          "proposed": "Gros plan sur des gâteaux de riz dans une poêle de sauce rouge."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Primer plano de pasteles de arroz en una sartén con salsa roja.",
+          "proposed": "Primer plano de pasteles de arroz en una sartén con salsa roja."
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_real_lunch/alt",
+      "source": "Rice, seaweed soup and small side dishes in a divided metal lunch tray.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Riz, soupe aux algues et accompagnements dans un plateau-repas en métal à compartiments.",
+          "proposed": "Riz, soupe aux algues et accompagnements dans un plateau-repas en métal à compartiments."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Arroz, sopa de algas y guarniciones en una bandeja metálica con compartimentos.",
+          "proposed": "Arroz, sopa de algas y guarniciones en una bandeja metálica con compartimentos."
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_real_milk/alt",
+      "source": "A squat bottle of banana milk on a wooden tabletop.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Une petite bouteille de lait à la banane posée sur une table en bois.",
+          "proposed": "Une petite bouteille de lait à la banane posée sur une table en bois."
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Spain food vocabulary.",
+          "existing": "Botellita de leche de banana sobre una mesa de madera.",
+          "proposed": "Botellita de leche con sabor a plátano sobre una mesa de madera."
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_real_ice/alt",
+      "source": "Red beans piled on a small mound of finely shaved ice.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Des haricots rouges sur un dôme de glace pilée.",
+          "proposed": "Des haricots rouges sur un dôme de glace pilée."
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Spain food vocabulary.",
+          "existing": "Frijoles rojos sobre un montículo de hielo finamente raspado.",
+          "proposed": "Judías rojas sobre un montículo de hielo finamente raspado."
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_real_coffee/alt",
+      "source": "Iced coffee in a clear glass.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Café glacé dans un verre transparent.",
+          "proposed": "Café glacé dans un verre transparent."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Café con hielo en un vaso transparente.",
+          "proposed": "Café con hielo en un vaso transparente."
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_real_violin/alt",
+      "source": "The strings cross the bridge of a wooden violin.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Les cordes reposent sur le chevalet d’un violon en bois.",
+          "proposed": "Les cordes reposent sur le chevalet d’un violon en bois."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Las cuerdas pasan por el puente de un violín de madera.",
+          "proposed": "Las cuerdas pasan por el puente de un violín de madera."
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_real_rosin/alt",
+      "source": "An amber block of rosin on a wooden table.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Un bloc de colophane couleur ambre sur une table en bois.",
+          "proposed": "Un bloc de colophane couleur ambre sur une table en bois."
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Precise violin accessory term.",
+          "existing": "Bloque de resina de color ámbar sobre una mesa de madera.",
+          "proposed": "Bloque de colofonia de color ámbar sobre una mesa de madera."
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_real_books/alt",
+      "source": "Two shelves packed tight with Korean schoolbooks.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Deux étagères remplies de manuels scolaires coréens.",
+          "proposed": "Deux étagères remplies de manuels scolaires coréens."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Dos estantes repletos de libros de texto coreanos.",
+          "proposed": "Dos estantes repletos de libros de texto coreanos."
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_real_shelves/alt",
+      "source": "A row of dark book spines standing shoulder to shoulder.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Une rangée de livres serrés les uns contre les autres, le dos sombre.",
+          "proposed": "Une rangée de livres serrés les uns contre les autres, le dos sombre."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Una hilera de libros de lomos oscuros muy juntos.",
+          "proposed": "Una hilera de libros de lomos oscuros muy juntos."
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_real_basket/alt",
+      "source": "A basketball hoop and net caught in a hard light against the dark.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Un panier de basket et son filet se détachent sur le fond noir sous un éclairage cru.",
+          "proposed": "Un panier de basket et son filet se détachent sur le fond noir sous un éclairage cru."
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Spain vocabulary and consistent descriptive terminology.",
+          "existing": "Aro y red de básquet bajo una luz intensa contra un fondo oscuro.",
+          "proposed": "Aro y red de baloncesto bajo una luz intensa contra un fondo oscuro."
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_real_film/alt",
+      "source": "A strip of brown film extending from a yellow 35 mm canister.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Une bande de pellicule brune sort d’une cartouche jaune de 35 mm.",
+          "proposed": "Une bande de pellicule brune sort d’une cartouche jaune de 35 mm."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Tira de película marrón que sale de un cartucho amarillo de 35 mm.",
+          "proposed": "Tira de película marrón que sale de un cartucho amarillo de 35 mm."
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_real_train/alt",
+      "source": "A Line 2 train approaches along the tracks at Guro Digital Complex.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Une rame de la ligne 2 approche de la station Guro Digital Complex.",
+          "proposed": "Une rame de la ligne 2 approche de la station Guro Digital Complex."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Un tren de la línea 2 se acerca a la estación de Guro Digital Complex.",
+          "proposed": "Un tren de la línea 2 se acerca a la estación de Guro Digital Complex."
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_real_river/alt",
+      "source": "Seoul buildings and clouds reflected in the Han River.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Les immeubles de Séoul et les nuages se reflètent dans le Han.",
+          "proposed": "Les immeubles de Séoul et les nuages se reflètent dans le Han."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Edificios de Seúl y nubes reflejados en el río Han.",
+          "proposed": "Edificios de Seúl y nubes reflejados en el río Han."
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_real_stream/alt",
+      "source": "A path beside Cheonggyecheon with trees between the water and the towers.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Un sentier longe le Cheonggyecheon. Des arbres bordent l’eau, au pied des tours.",
+          "proposed": "Un sentier longe le Cheonggyecheon. Des arbres bordent l’eau, au pied des tours."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Sendero junto al Cheonggyecheon, con árboles entre el agua y las torres.",
+          "proposed": "Sendero junto al Cheonggyecheon, con árboles entre el agua y las torres."
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_real_beach/alt",
+      "source": "People scattered across pale sand at Hamdeok Beach.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Quelques personnes sur le sable clair de la plage de Hamdeok.",
+          "proposed": "Quelques personnes sur le sable clair de la plage de Hamdeok."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Personas dispersas por la arena clara de la playa de Hamdeok.",
+          "proposed": "Personas dispersas por la arena clara de la playa de Hamdeok."
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_real_snow/alt",
+      "source": "Snow on a winter day in Seoul.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Séoul sous la neige en hiver.",
+          "proposed": "Séoul sous la neige en hiver."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Nieve en un día de invierno en Seúl.",
+          "proposed": "Nieve en un día de invierno en Seúl."
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_real_flowers/alt",
+      "source": "A small cluster of white chrysanthemums against dark earth.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Quelques chrysanthèmes blancs sur la terre sombre.",
+          "proposed": "Quelques chrysanthèmes blancs sur la terre sombre."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Un pequeño ramo de crisantemos blancos sobre la tierra oscura.",
+          "proposed": "Un pequeño ramo de crisantemos blancos sobre la tierra oscura."
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_fund_wide/alt",
+      "source": "Evening outside the west gym: string lights, a school bus with paper antlers tied to its mirror, a black car parked beside it, and a railing in the foreground with a grey knitted mitten on one post, bottom left. A banner over the doors reads 12.12.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Le soir devant le gymnase ouest : des guirlandes lumineuses, un bus scolaire avec des bois de renne en papier attachés au rétroviseur, une voiture noire garée à côté, et au premier plan une rambarde avec une moufle grise tricotée sur un poteau, en bas à gauche. Une banderole au-dessus des portes indique 12.12.",
+          "proposed": "Le soir devant le gymnase ouest : des guirlandes lumineuses, un bus scolaire avec des bois de renne en papier attachés au rétroviseur, une voiture noire garée à côté, et au premier plan une rambarde avec une moufle grise tricotée sur un poteau, en bas à gauche. Une banderole au-dessus des portes indique 12.12."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Al anochecer, frente al gimnasio oeste. Guirnaldas de luces, un autobús escolar con cuernos de papel atados al retrovisor y un coche negro a su lado. En primer plano, abajo a la izquierda, hay una manopla gris de punto en un poste de la barandilla. Sobre las puertas, un cartel con la fecha 12.12.",
+          "proposed": "Al anochecer, frente al gimnasio oeste. Guirnaldas de luces, un autobús escolar con cuernos de papel atados al retrovisor y un coche negro a su lado. En primer plano, abajo a la izquierda, hay una manopla gris de punto en un poste de la barandilla. Sobre las puertas, un cartel con la fecha 12.12."
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_fund_crop/alt",
+      "source": "A dark, grainy crop of a night photo: a black car next to the front of a bus. Paper antlers stick out from the bus mirror at the top edge. In the bottom-left corner, a small grey shape sits on a railing post.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Un recadrage sombre et granuleux d’une photo de nuit : une voiture noire à côté de l’avant d’un bus. Des bois de renne en papier dépassent du rétroviseur, en haut du cadre. Dans le coin inférieur gauche, une petite forme grise posée sur un poteau de rambarde.",
+          "proposed": "Un recadrage sombre et granuleux d’une photo de nuit : une voiture noire à côté de l’avant d’un bus. Des bois de renne en papier dépassent du rétroviseur, en haut du cadre. Dans le coin inférieur gauche, une petite forme grise posée sur un poteau de rambarde."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Recorte oscuro y granulado de una foto nocturna. Un coche negro junto a la parte delantera de un autobús. En el borde superior asoman unos cuernos de papel sujetos al retrovisor del autobús. Abajo a la izquierda se distingue una pequeña forma gris en un poste de la barandilla.",
+          "proposed": "Recorte oscuro y granulado de una foto nocturna. Un coche negro junto a la parte delantera de un autobús. En el borde superior asoman unos cuernos de papel sujetos al retrovisor del autobús. Abajo a la izquierda se distingue una pequeña forma gris en un poste de la barandilla."
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_fund_mitten/alt",
+      "source": "A close crop of the Courier’s fundraiser photo: a railing post with a grey knitted mitten on it, cat ears on the cuff, circled in red.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Un gros plan de la photo du Courier : un poteau de rambarde avec une moufle grise tricotée, des oreilles de chat sur le poignet, entourée en rouge.",
+          "proposed": "Un gros plan de la photo du Courier : un poteau de rambarde avec une moufle grise tricotée, des oreilles de chat sur le poignet, entourée en rouge."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Detalle de la foto del evento benéfico publicada en el Courier. Un círculo rojo señala una manopla gris de punto con orejas de gato en el puño, sobre un poste de la baranda.",
+          "proposed": "Detalle de la foto del evento benéfico publicada en el Courier. Un círculo rojo señala una manopla gris de punto con orejas de gato en el puño, sobre un poste de la baranda."
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_po_grit/alt",
+      "source": "The path beside Hall A, cleared, with snow banked on both sides.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "L’allée qui longe le hall A, déneigée, la neige entassée de chaque côté.",
+          "proposed": "L’allée qui longe le hall A, déneigée, la neige entassée de chaque côté."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Camino despejado junto a la residencia A, con nieve acumulada a ambos lados.",
+          "proposed": "Camino despejado junto a la residencia A, con nieve acumulada a ambos lados."
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_po_wrapped/alt",
+      "source": "Gimbap rolls on a chopping board, the two end pieces set aside.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Des rouleaux de gimbap sur une planche, les deux bouts mis de côté.",
+          "proposed": "Des rouleaux de gimbap sur une planche, les deux bouts mis de côté."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Rollos de kimbap en una tabla de cortar, con los dos extremos apartados.",
+          "proposed": "Rollos de kimbap en una tabla de cortar, con los dos extremos apartados."
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_po_dinner/alt",
+      "source": "A box of home-made food open on a desk in a residence room.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Une boîte de plats faits maison ouverte sur le bureau d’une chambre en résidence.",
+          "proposed": "Une boîte de plats faits maison ouverte sur le bureau d’une chambre en résidence."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Recipiente de comida casera abierto sobre un escritorio en una habitación de la residencia.",
+          "proposed": "Recipiente de comida casera abierto sobre un escritorio en una habitación de la residencia."
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_po_violin/alt",
+      "source": "A boy in the corner of the orchestra room with a textbook open on his knees.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Un garçon dans un coin de la salle d’orchestre, un manuel ouvert sur les genoux.",
+          "proposed": "Un garçon dans un coin de la salle d’orchestre, un manuel ouvert sur les genoux."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Un chico en un rincón de la sala de orquesta, con un libro de texto abierto sobre las rodillas.",
+          "proposed": "Un chico en un rincón de la sala de orquesta, con un libro de texto abierto sobre las rodillas."
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_po_assembly/alt",
+      "source": "The school hall from the back rows during an assembly.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "La salle des fêtes du lycée vue des derniers rangs pendant une assemblée.",
+          "proposed": "La salle des fêtes du lycée vue des derniers rangs pendant une assemblée."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "El salón de actos durante una asamblea, visto desde las últimas filas.",
+          "proposed": "El salón de actos durante una asamblea, visto desde las últimas filas."
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_po_halla/alt",
+      "source": "The doors of Hall A propped open, a member of staff waiting inside.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Les portes du hall A maintenues ouvertes, un membre du personnel qui attend à l’intérieur.",
+          "proposed": "Les portes du hall A maintenues ouvertes, un membre du personnel qui attend à l’intérieur."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Las puertas de la residencia A están sujetas para que no se cierren. Alguien del personal espera dentro.",
+          "proposed": "Las puertas de la residencia A están sujetas para que no se cierren. Alguien del personal espera dentro."
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_po_plaque/alt",
+      "source": "A memorial plaque on a corridor wall, a jar of loose flowers on the floor beneath it.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Une plaque commémorative sur un mur de couloir, un bocal de fleurs posé par terre en dessous.",
+          "proposed": "Une plaque commémorative sur un mur de couloir, un bocal de fleurs posé par terre en dessous."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Placa conmemorativa en la pared de un pasillo. En el suelo, debajo, hay un frasco con flores.",
+          "proposed": "Placa conmemorativa en la pared de un pasillo. En el suelo, debajo, hay un frasco con flores."
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_fund_stall/alt",
+      "source": "The hotteok stall at the fundraiser, a queue down the gym steps.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Le stand de hotteok pendant la vente de charité, une file d’attente jusqu’en bas des marches du gymnase.",
+          "proposed": "Le stand de hotteok pendant la vente de charité, une file d’attente jusqu’en bas des marches du gymnase."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "El puesto de hotteok del evento benéfico. La fila baja por las escaleras del gimnasio.",
+          "proposed": "El puesto de hotteok del evento benéfico. La fila baja por las escaleras del gimnasio."
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p6_u1/alt",
+      "source": "SPOTTED  same designer bag since september and it's a shopping bag. minho do you need us to start a collection",
+      "locales": {
+        "fr": {
+          "status": "AUTHOR_REVIEW",
+          "reason": "Higher-priority French wording differs; preserve it pending author review.",
+          "existing": "APERÇU  le même sac de luxe depuis septembre et c’est le sac en papier de la boutique. minho on ouvre une cagnotte ?",
+          "proposed": "APERÇU  le même sac de luxe depuis septembre et c’est le sac en papier de la boutique. minho on ouvre une cagnotte ?",
+          "effectiveLegacy": "VU AU LYCÉE  le même sac de marque depuis septembre alors que c'est un sac en papier. minho on lance une cagnotte ?"
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Native wording and matching displayed card / accessibility text.",
+          "existing": "VISTO  con la misma bolsa de diseñador desde septiembre y resulta que es la de la tienda. minho hacemos una colecta o qué",
+          "proposed": "VISTO  desde septiembre con el mismo bolso de marca y resulta que es la bolsa de la tienda. minho hacemos una colecta o qué"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p6_u2/alt",
+      "source": "IN OUR INBOX  nari spent rehearsal telling everyone she should be first chair apparently. did you guys hear her solo",
+      "locales": {
+        "fr": {
+          "status": "AUTHOR_REVIEW",
+          "reason": "Higher-priority French wording differs; preserve it pending author review.",
+          "existing": "EN DM  apparemment nari a passé la répétition à dire qu’elle méritait la place de premier violon. vous avez entendu son solo ou pas",
+          "proposed": "EN DM  apparemment nari a passé la répétition à dire qu’elle méritait la place de premier violon. vous avez entendu son solo ou pas",
+          "effectiveLegacy": "DANS NOS DM  apparemment nari a passé la répète à dire qu'elle devrait être premier violon. vous avez entendu son solo ?"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "POR DM  dicen que nari se pasó el ensayo diciendo que debería ser primer violín. habéis oído su solo?",
+          "proposed": "POR DM  dicen que nari se pasó el ensayo diciendo que debería ser primer violín. habéis oído su solo?"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p6_u3/alt",
+      "source": "ANONYMOUS TIP  mingyu allegedly asked a junior to put his name on their project. apparently he hadn't even opened the slides",
+      "locales": {
+        "fr": {
+          "status": "AUTHOR_REVIEW",
+          "reason": "Higher-priority French wording differs; preserve it pending author review.",
+          "existing": "ANONYME  mingyu aurait demandé à un première de mettre son nom sur son exposé. le gars aurait même pas ouvert le diapo",
+          "proposed": "ANONYME  mingyu aurait demandé à un première de mettre son nom sur son exposé. le gars aurait même pas ouvert le diapo",
+          "effectiveLegacy": "MESSAGE ANONYME  mingyu aurait demandé à un élève plus jeune d'ajouter son nom à leur exposé. apparemment il avait même pas ouvert les diapos"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "ANÓNIMO  dicen que mingyu le pidió a alguien de un curso menos que pusiera su nombre en el proyecto. parece que ni abrió las diapositivas",
+          "proposed": "ANÓNIMO  dicen que mingyu le pidió a alguien de un curso menos que pusiera su nombre en el proyecto. parece que ni abrió las diapositivas"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p6_u4/alt",
+      "source": "WELCOME BACK  seoyoung was apparently telling the first years where they were and weren't allowed to sit at orientation",
+      "locales": {
+        "fr": {
+          "status": "AUTHOR_REVIEW",
+          "reason": "Higher-priority French wording differs; preserve it pending author review.",
+          "existing": "BONNE RENTRÉE  paraît qu’à la réunion d’accueil seoyoung expliquait aux secondes où ils avaient le droit de s’asseoir ou pas",
+          "proposed": "BONNE RENTRÉE  paraît qu’à la réunion d’accueil seoyoung expliquait aux secondes où ils avaient le droit de s’asseoir ou pas",
+          "effectiveLegacy": "BONNE RENTRÉE  apparemment seoyoung disait aux nouveaux où ils avaient le droit de s'asseoir pendant l'intégration"
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Native wording and matching displayed card / accessibility text.",
+          "existing": "BIENVENIDOS  parece que en la orientación seoyoung les iba diciendo a los de primero dónde podían sentarse y dónde no",
+          "proposed": "BIENVENIDOS  parece que en la reunión de bienvenida seoyoung les iba diciendo a los de primero dónde podían sentarse y dónde no"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p6_u5/alt",
+      "source": "HAPPY BIRTHDAY  happy birthday to the only student council member worth keeping around",
+      "locales": {
+        "fr": {
+          "status": "AUTHOR_REVIEW",
+          "reason": "Higher-priority French wording differs; preserve it pending author review.",
+          "existing": "JOYEUX ANNIV  joyeux anniversaire à la seule personne du conseil des élèves qui mérite de rester",
+          "proposed": "JOYEUX ANNIV  joyeux anniversaire à la seule personne du conseil des élèves qui mérite de rester",
+          "effectiveLegacy": "JOYEUX ANNIVERSAIRE  joyeux anniversaire au seul membre du conseil des élèves qu'on a envie de garder"
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Native wording and matching displayed card / accessibility text.",
+          "existing": "FELIZ CUMPLE  felicidades a la única persona del consejo estudiantil que vale la pena conservar",
+          "proposed": "FELIZ CUMPLE  felicidades a la única persona del consejo estudiantil que merece seguir ahí"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p6_u6/alt",
+      "source": "FUNDRAISER TEA  someone said yuna was asking to be credited on every poster after showing up to one rehearsal",
+      "locales": {
+        "fr": {
+          "status": "AUTHOR_REVIEW",
+          "reason": "Higher-priority French wording differs; preserve it pending author review.",
+          "existing": "POTINS DE LA SOIRÉE  on nous dit que yuna aurait demandé son nom sur toutes les affiches après être venue à une seule répétition",
+          "proposed": "POTINS DE LA SOIRÉE  on nous dit que yuna aurait demandé son nom sur toutes les affiches après être venue à une seule répétition",
+          "effectiveLegacy": "LES GOSSIPS DE LA KERMESSE  quelqu'un dit que yuna voulait son nom sur toutes les affiches après être venue à une seule répète"
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Native wording and matching displayed card / accessibility text.",
+          "existing": "CHISME DEL EVENTO  nos dicen que yuna fue a un solo ensayo y ya quería que pusieran su nombre en todos los carteles",
+          "proposed": "SALSEO DEL EVENTO  nos dicen que yuna quería que pusieran su nombre en todos los carteles después de ir a un solo ensayo"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p6_u7/alt",
+      "source": "SUBMISSION REJECTED  someone sent us a tip accusing jaehyun of posting other people's photos. maybe check the credits before embarrassing yourself",
+      "locales": {
+        "fr": {
+          "status": "AUTHOR_REVIEW",
+          "reason": "Higher-priority French wording differs; preserve it pending author review.",
+          "existing": "REFUSÉ  on nous a écrit pour accuser jaehyun de poster les photos des autres. vérifiez les crédits avant de vous afficher",
+          "proposed": "REFUSÉ  on nous a écrit pour accuser jaehyun de poster les photos des autres. vérifiez les crédits avant de vous afficher",
+          "effectiveLegacy": "MESSAGE REFUSÉ  quelqu'un nous a dit que jaehyun postait les photos des autres. vérifie les crédits avant de te ridiculiser"
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Native wording and matching displayed card / accessibility text.",
+          "existing": "ENVÍO RECHAZADO  nos escribieron para acusar a jaehyun de publicar fotos ajenas. mirad los créditos antes de hacer el ridículo",
+          "proposed": "ENVÍO RECHAZADO  nos escribieron para acusar a jaehyun de publicar fotos ajenas. mira los créditos antes de hacer el ridículo"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p6_u8/alt",
+      "source": "STUDIO B  word is hoseok already knows who's getting front row before auditions even start. why bother showing up if you're not in the gc",
+      "locales": {
+        "fr": {
+          "status": "AUTHOR_REVIEW",
+          "reason": "Higher-priority French wording differs; preserve it pending author review.",
+          "existing": "STUDIO B  paraît que hoseok sait déjà qui sera au premier rang alors que les auditions ont même pas commencé. si t’es pas dans le groupe ça sert à quoi de venir",
+          "proposed": "STUDIO B  paraît que hoseok sait déjà qui sera au premier rang alors que les auditions ont même pas commencé. si t’es pas dans le groupe ça sert à quoi de venir",
+          "effectiveLegacy": "STUDIO B  apparemment hoseok sait déjà qui sera devant avant même les auditions. pourquoi se déplacer si t'es pas dans le gc"
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Native wording and matching displayed card / accessibility text.",
+          "existing": "ESTUDIO B  dicen que hoseok ya sabe quién va en primera fila y ni empezaron las audiciones. si no estás en el grupo para qué vas a ir",
+          "proposed": "ESTUDIO B  dicen que hoseok ya sabe quién va en primera fila y todavía no han empezado las audiciones. si no estás en el grupo para qué vas a ir"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p6_cl1/alt",
+      "source": "CLUB FAIR Friday 12 September Main hall · lunch sign up for everything",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "FORUM DES CLUBS Vendredi 12 septembre Hall principal · midi inscrivez-vous partout",
+          "proposed": "FORUM DES CLUBS Vendredi 12 septembre Hall principal · midi inscrivez-vous partout"
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Native wording and matching displayed card / accessibility text.",
+          "existing": "FERIA DE CLUBES Viernes 12 de septiembre Salón de actos · almuerzo apúntate a todo",
+          "proposed": "FERIA DE CLUBES Viernes 12 de septiembre Vestíbulo principal · hora de comer apúntate a todo"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p6_cl2/alt",
+      "source": "WINTER FUNDRAISER Friday 12 December 17:00 · gym raffle · carols · bake sale",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "VENTE DE CHARITÉ D’HIVER Vendredi 12 décembre 17 h · gymnase tombola · chants · gâteaux",
+          "proposed": "VENTE DE CHARITÉ D’HIVER Vendredi 12 décembre 17 h · gymnase tombola · chants · gâteaux"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "EVENTO BENÉFICO DE INVIERNO Viernes 12 de diciembre 17:00 · gimnasio rifa · villancicos · venta de pasteles",
+          "proposed": "EVENTO BENÉFICO DE INVIERNO Viernes 12 de diciembre 17:00 · gimnasio rifa · villancicos · venta de pasteles"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p6_bb1/alt",
+      "source": "FINAL HANSEONG 62 SEONGHWA 58",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "FINAL HANSEONG 62 SEONGHWA 58",
+          "proposed": "FINAL HANSEONG 62 SEONGHWA 58"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "FINAL HANSEONG 62 SEONGHWA 58",
+          "proposed": "FINAL HANSEONG 62 SEONGHWA 58"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p6_bb2/alt",
+      "source": "FINAL HANSEONG 54 DAEWON 56",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "FINAL HANSEONG 54 DAEWON 56",
+          "proposed": "FINAL HANSEONG 54 DAEWON 56"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "FINAL HANSEONG 54 DAEWON 56",
+          "proposed": "FINAL HANSEONG 54 DAEWON 56"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p6_lb1/alt",
+      "source": "OCTOBER READING CHALLENGE read 3 books win a bookmark ask at the desk",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "DÉFI LECTURE D’OCTOBRE lisez 3 livres gagnez un marque-page demandez à l’accueil",
+          "proposed": "DÉFI LECTURE D’OCTOBRE lisez 3 livres gagnez un marque-page demandez à l’accueil"
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Native wording and matching displayed card / accessibility text.",
+          "existing": "RETO DE LECTURA DE OCTUBRE lee 3 libros y gana un marcapáginas pregunta en el mostrador",
+          "proposed": "RETO DE LECTURA DE OCTUBRE lee 3 libros gana un marcapáginas pregunta en el mostrador"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p6_hs_showcase/alt",
+      "source": "The dance club on stage at the winter showcase, mid-pose under coloured stage lights.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Le club de danse sur scène au spectacle d’hiver, en pleine pose sous des projecteurs colorés.",
+          "proposed": "Le club de danse sur scène au spectacle d’hiver, en pleine pose sous des projecteurs colorés."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "El club de danza posa bajo luces de colores en el espectáculo de invierno.",
+          "proposed": "El club de danza posa bajo luces de colores en el espectáculo de invierno."
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p6_hs_tteok/alt",
+      "source": "Four paper cups of tteokbokki on a small counter, hands reaching in with toothpicks.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Quatre gobelets en carton de tteokbokki sur un petit comptoir, des mains qui piquent avec des cure-dents.",
+          "proposed": "Quatre gobelets en carton de tteokbokki sur un petit comptoir, des mains qui piquent avec des cure-dents."
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Native wording and matching displayed card / accessibility text.",
+          "existing": "Cuatro vasos de tteokbokki en un mostrador. Varias manos se acercan con palillos.",
+          "proposed": "Cuatro vasos de tteokbokki en un mostrador. Varias manos se acercan con palillos de dientes."
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p6_jh_lens/alt",
+      "source": "A camera with a new lens on a desk by a window, late-afternoon light.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Un appareil photo avec un nouvel objectif sur un bureau près d’une fenêtre, lumière de fin d’après-midi.",
+          "proposed": "Un appareil photo avec un nouvel objectif sur un bureau près d’une fenêtre, lumière de fin d’après-midi."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Cámara con objetivo nuevo sobre un escritorio junto a una ventana al caer la tarde.",
+          "proposed": "Cámara con objetivo nuevo sobre un escritorio junto a una ventana al caer la tarde."
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p6_jh_window/alt",
+      "source": "Golden light through a school corridor window on an upper floor, city rooftops outside.",
+      "locales": {
+        "fr": {
+          "status": "REWRITE",
+          "reason": "Native wording and matching displayed card / accessibility text.",
+          "existing": "Une lumière dorée à travers la fenêtre d’un couloir du lycée, dans les étages, les toits de la ville dehors.",
+          "proposed": "Une lumière dorée traverse la fenêtre d’un couloir du lycée situé à un étage élevé. On aperçoit les toits de la ville."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Luz dorada en el pasillo de un piso alto del colegio. Por la ventana se ven los tejados.",
+          "proposed": "Luz dorada en el pasillo de un piso alto del colegio. Por la ventana se ven los tejados."
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p6_mg_win/alt",
+      "source": "A school basketball team celebrating on the court after a win, arms in the air.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Une équipe de basket du lycée qui fête une victoire sur le terrain, les bras levés.",
+          "proposed": "Une équipe de basket du lycée qui fête une victoire sur le terrain, les bras levés."
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Native wording and matching displayed card / accessibility text.",
+          "existing": "Un equipo de básquet escolar celebra una victoria en la cancha con los brazos en alto.",
+          "proposed": "Un equipo de baloncesto escolar celebra una victoria en la pista con los brazos en alto."
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p6_sy_fund/alt",
+      "source": "Students in Santa hats behind a raffle table in a school gym, tired but smiling.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Des élèves en bonnet de Père Noël derrière une table de tombola dans un gymnase, fatigués mais souriants.",
+          "proposed": "Des élèves en bonnet de Père Noël derrière une table de tombola dans un gymnase, fatigués mais souriants."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Alumnos con gorros de Navidad detrás de una mesa de rifas en el gimnasio. Sonríen, cansados.",
+          "proposed": "Alumnos con gorros de Navidad detrás de una mesa de rifas en el gimnasio. Sonríen, cansados."
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p6_sol_roll/alt",
+      "source": "A film contact sheet on a light table: rows of small black-and-white frames.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Une planche-contact sur une table lumineuse : des rangées de petites images en noir et blanc.",
+          "proposed": "Une planche-contact sur une table lumineuse : des rangées de petites images en noir et blanc."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Hoja de contactos sobre una mesa de luz. Filas de pequeños fotogramas en blanco y negro.",
+          "proposed": "Hoja de contactos sobre una mesa de luz. Filas de pequeños fotogramas en blanco y negro."
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p6_yn_show/alt",
+      "source": "Dancers taking a bow on a school stage, blurred by motion.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Des danseurs qui saluent sur la scène du lycée, flous à cause du mouvement.",
+          "proposed": "Des danseurs qui saluent sur la scène du lycée, flous à cause du mouvement."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Bailarines saludando en el escenario del colegio. La foto está movida.",
+          "proposed": "Bailarines saludando en el escenario del colegio. La foto está movida."
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p6_nr_concert/alt",
+      "source": "A school orchestra on stage during a winter concert, violins raised.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "L’orchestre du lycée sur scène pendant un concert d’hiver, violons levés.",
+          "proposed": "L’orchestre du lycée sur scène pendant un concert d’hiver, violons levés."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Orquesta escolar en el escenario durante el concierto de invierno, con los violines en alto.",
+          "proposed": "Orquesta escolar en el escenario durante el concierto de invierno, con los violines en alto."
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p6_mh_bus/alt",
+      "source": "A pencil sketch in a notebook of a boy asleep against a bus window, wearing a knitted hat.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Un croquis au crayon dans un carnet : un garçon endormi contre la vitre d’un bus, avec un bonnet en laine.",
+          "proposed": "Un croquis au crayon dans un carnet : un garçon endormi contre la vitre d’un bus, avec un bonnet en laine."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Dibujo a lápiz de un chico con gorro de punto dormido contra la ventana del autobús.",
+          "proposed": "Dibujo a lápiz de un chico con gorro de punto dormido contra la ventana del autobús."
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p6_mh_frogs/alt",
+      "source": "A pencil drawing of five cartoon frogs in matching club t-shirts, one frowning.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Un dessin au crayon de cinq grenouilles de dessin animé en t-shirts de club assortis, l’une fronce les sourcils.",
+          "proposed": "Un dessin au crayon de cinq grenouilles de dessin animé en t-shirts de club assortis, l’une fronce les sourcils."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Dibujo a lápiz de cinco ranas con camisetas iguales del club. Una frunce el ceño.",
+          "proposed": "Dibujo a lápiz de cinco ranas con camisetas iguales del club. Una frunce el ceño."
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p6_dh_robot/alt",
+      "source": "A small school-built robot on a competition table, team badges beside it.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Un petit robot fabriqué par des élèves sur une table de compétition, des badges d’équipe à côté.",
+          "proposed": "Un petit robot fabriqué par des élèves sur une table de compétition, des badges d’équipe à côté."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Pequeño robot escolar en una mesa de competición, con insignias del equipo al lado.",
+          "proposed": "Pequeño robot escolar en una mesa de competición, con insignias del equipo al lado."
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p6_bora_hotteok/alt",
+      "source": "Hotteok sizzling on a flat griddle at a small street-food counter.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Des hotteok qui grésillent sur une plaque dans un petit comptoir de street-food.",
+          "proposed": "Des hotteok qui grésillent sur une plaque dans un petit comptoir de street-food."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Hotteok dorándose en la plancha de un puesto callejero.",
+          "proposed": "Hotteok dorándose en la plancha de un puesto callejero."
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p6_ej_bake/alt",
+      "source": "A folding table covered with homemade cookies and cakes in a school gym, hand-written price cards.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Une table pliante couverte de biscuits et de gâteaux faits maison dans un gymnase, des étiquettes de prix écrites à la main.",
+          "proposed": "Une table pliante couverte de biscuits et de gâteaux faits maison dans un gymnase, des étiquettes de prix écrites à la main."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Mesa plegable con galletas y pasteles caseros en el gimnasio del colegio. Precios escritos a mano.",
+          "proposed": "Mesa plegable con galletas y pasteles caseros en el gimnasio del colegio. Precios escritos a mano."
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_jae_filmcase/alt",
+      "source": "A roll of photographic film.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Une pellicule photo.",
+          "proposed": "Une pellicule photo."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Un rollo de película fotográfica.",
+          "proposed": "Un rollo de película fotográfica."
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_mg_court/alt",
+      "source": "A basketball hoop seen from the court.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Un panier de basket vu du terrain.",
+          "proposed": "Un panier de basket vu du terrain."
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Spain vocabulary and consistent descriptive terminology.",
+          "existing": "Aro de básquet visto desde la cancha.",
+          "proposed": "Aro de baloncesto visto desde la pista."
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_studio_po_j_jeju_0/alt",
+      "source": "A red and orange sunset above low buildings on Jeju.",
+      "locales": {
+        "fr": {
+          "status": "REWRITE",
+          "reason": "Natural descriptive wording and fidelity to the source.",
+          "existing": "Un coucher de soleil rouge et orange au-dessus des bâtiments de Jeju.",
+          "proposed": "Un coucher de soleil rouge et orange au-dessus des bâtiments peu élevés de Jeju."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Atardecer rojo y naranja sobre los edificios bajos de Jeju.",
+          "proposed": "Atardecer rojo y naranja sobre los edificios bajos de Jeju."
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_studio_po_j_jeju_1/alt",
+      "source": "Two boys on a beach. One stands at the centre of the frame; the other is half out of shot.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Deux garçons sur la plage. L’un est au centre de la photo, l’autre à moitié hors champ.",
+          "proposed": "Deux garçons sur la plage. L’un est au centre de la photo, l’autre à moitié hors champ."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Dos chicos en la playa. Uno está en el centro y el otro queda a medias fuera del encuadre.",
+          "proposed": "Dos chicos en la playa. Uno está en el centro y el otro queda a medias fuera del encuadre."
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_studio_mxb1vne0cwt0/alt",
+      "source": "A red and orange sunset above low buildings on Jeju.",
+      "locales": {
+        "fr": {
+          "status": "REWRITE",
+          "reason": "Natural descriptive wording and fidelity to the source.",
+          "existing": "Un coucher de soleil rouge et orange au-dessus des bâtiments de Jeju.",
+          "proposed": "Un coucher de soleil rouge et orange au-dessus des bâtiments peu élevés de Jeju."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Atardecer rojo y naranja sobre los edificios bajos de Jeju.",
+          "proposed": "Atardecer rojo y naranja sobre los edificios bajos de Jeju."
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_studio_mxb1vne0bj14/alt",
+      "source": "Instagram photo",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Photo Instagram",
+          "proposed": "Photo Instagram"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Foto de Instagram",
+          "proposed": "Foto de Instagram"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_studio_mxb1vne0g7pb/alt",
+      "source": "Instagram photo",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Photo Instagram",
+          "proposed": "Photo Instagram"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Foto de Instagram",
+          "proposed": "Foto de Instagram"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_studio_mxb1vne0aw2w/alt",
+      "source": "Instagram photo",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Photo Instagram",
+          "proposed": "Photo Instagram"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Foto de Instagram",
+          "proposed": "Foto de Instagram"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_studio_mxb1vne04z6h/alt",
+      "source": "Instagram photo",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Photo Instagram",
+          "proposed": "Photo Instagram"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Foto de Instagram",
+          "proposed": "Foto de Instagram"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_studio_mxb1vne16oxb/alt",
+      "source": "Instagram photo",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Photo Instagram",
+          "proposed": "Photo Instagram"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Foto de Instagram",
+          "proposed": "Foto de Instagram"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_studio_mxb29ohrmf00/alt",
+      "source": "Instagram photo",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Photo Instagram",
+          "proposed": "Photo Instagram"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Foto de Instagram",
+          "proposed": "Foto de Instagram"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_studio_mxb29ohs48ob/alt",
+      "source": "Instagram photo",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Photo Instagram",
+          "proposed": "Photo Instagram"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Foto de Instagram",
+          "proposed": "Foto de Instagram"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_studio_mxb29ohs618b/alt",
+      "source": "Instagram photo",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Photo Instagram",
+          "proposed": "Photo Instagram"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Foto de Instagram",
+          "proposed": "Foto de Instagram"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_studio_mxb2gswyp511/alt",
+      "source": "Instagram photo",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Photo Instagram",
+          "proposed": "Photo Instagram"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Foto de Instagram",
+          "proposed": "Foto de Instagram"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_studio_mxb2gswy0ap9/alt",
+      "source": "Instagram photo",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Photo Instagram",
+          "proposed": "Photo Instagram"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Foto de Instagram",
+          "proposed": "Foto de Instagram"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_studio_mxb2gswy1xfn/alt",
+      "source": "Instagram photo",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Photo Instagram",
+          "proposed": "Photo Instagram"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Foto de Instagram",
+          "proposed": "Foto de Instagram"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_studio_mxb2r7popboq/alt",
+      "source": "Instagram photo",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Photo Instagram",
+          "proposed": "Photo Instagram"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Foto de Instagram",
+          "proposed": "Foto de Instagram"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_studio_mxb2r7pod1ge/alt",
+      "source": "Instagram photo",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Photo Instagram",
+          "proposed": "Photo Instagram"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Foto de Instagram",
+          "proposed": "Foto de Instagram"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_studio_mxb2r7po83fy/alt",
+      "source": "Instagram photo",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Photo Instagram",
+          "proposed": "Photo Instagram"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Foto de Instagram",
+          "proposed": "Foto de Instagram"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_studio_mxb2r7potzba/alt",
+      "source": "Instagram photo",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Photo Instagram",
+          "proposed": "Photo Instagram"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Foto de Instagram",
+          "proposed": "Foto de Instagram"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_studio_mxb2r7povkif/alt",
+      "source": "Instagram photo",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Photo Instagram",
+          "proposed": "Photo Instagram"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Foto de Instagram",
+          "proposed": "Foto de Instagram"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_studio_mxb2r7poh9jg/alt",
+      "source": "Instagram photo",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Photo Instagram",
+          "proposed": "Photo Instagram"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Foto de Instagram",
+          "proposed": "Foto de Instagram"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_studio_mxb2wbsq2bvi/alt",
+      "source": "Jimin looks toward the camera in a sleeveless basketball jersey.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Jimin regarde l’objectif. Il porte un maillot de basket sans manches.",
+          "proposed": "Jimin regarde l’objectif. Il porte un maillot de basket sans manches."
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Spain vocabulary and consistent descriptive terminology.",
+          "existing": "Jimin mira a la cámara con una camiseta de básquet sin mangas.",
+          "proposed": "Jimin mira a la cámara con una camiseta de baloncesto sin mangas."
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_studio_mxb2wbsspnvc/alt",
+      "source": "Instagram photo",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Photo Instagram",
+          "proposed": "Photo Instagram"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Foto de Instagram",
+          "proposed": "Foto de Instagram"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_studio_mxb2wbssrv5t/alt",
+      "source": "Instagram photo",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Photo Instagram",
+          "proposed": "Photo Instagram"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Foto de Instagram",
+          "proposed": "Foto de Instagram"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_studio_mxb2z2b00mrd/alt",
+      "source": "A box of home-made food open on a desk in a residence room.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Une boîte de plats faits maison ouverte sur le bureau d’une chambre en résidence.",
+          "proposed": "Une boîte de plats faits maison ouverte sur le bureau d’une chambre en résidence."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Recipiente de comida casera abierto sobre un escritorio en una habitación de la residencia.",
+          "proposed": "Recipiente de comida casera abierto sobre un escritorio en una habitación de la residencia."
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_studio_mxb37oxyrkda/alt",
+      "source": "Instagram photo",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Photo Instagram",
+          "proposed": "Photo Instagram"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Foto de Instagram",
+          "proposed": "Foto de Instagram"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_studio_mxb37oxy4gaj/alt",
+      "source": "Instagram photo",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Photo Instagram",
+          "proposed": "Photo Instagram"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Foto de Instagram",
+          "proposed": "Foto de Instagram"
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_ig_h_jeju/alt",
+      "source": "Jimin and Hoseok on Hyeopjae beach at sunset, a casual holiday snapshot.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Jimin et Hoseok sur la plage de Hyeopjae au coucher du soleil, une photo de vacances prise sur le vif.",
+          "proposed": "Jimin et Hoseok sur la plage de Hyeopjae au coucher du soleil, une photo de vacances prise sur le vif."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Foto de vacaciones de Jimin y Hoseok en la playa de Hyeopjae al atardecer.",
+          "proposed": "Foto de vacaciones de Jimin y Hoseok en la playa de Hyeopjae al atardecer."
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_ig_h_river/alt",
+      "source": "The Han River in autumn at dusk, trees turning along the bank.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Le fleuve Han au crépuscule en automne, avec les arbres qui changent de couleur le long de la rive.",
+          "proposed": "Le fleuve Han au crépuscule en automne, avec les arbres qui changent de couleur le long de la rive."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "El río Han al anochecer en otoño. Los árboles de la orilla cambian de color.",
+          "proposed": "El río Han al anochecer en otoño. Los árboles de la orilla cambian de color."
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_ig_h_studio/alt",
+      "source": "A casual dance studio mirror shot with bags, sneakers and water bottles scattered around.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Une photo prise dans le miroir du studio de danse, avec des sacs, des baskets et des bouteilles d’eau éparpillés.",
+          "proposed": "Une photo prise dans le miroir du studio de danse, avec des sacs, des baskets et des bouteilles d’eau éparpillés."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Foto en el espejo del estudio de danza, con bolsos, zapatillas y botellas de agua por el suelo.",
+          "proposed": "Foto en el espejo del estudio de danza, con bolsos, zapatillas y botellas de agua por el suelo."
+        }
+      }
+    },
+    {
+      "path": "localization/narrative/photo.json",
+      "key": "photos/p_ig_h_library_snacks/alt",
+      "source": "Two triangle kimbap and a banana milk on a convenience store counter.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Deux kimbap triangulaires et un lait à la banane sur le comptoir d’une supérette.",
+          "proposed": "Deux kimbap triangulaires et un lait à la banane sur le comptoir d’une supérette."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read the textual description; no specific wording issue identified. Image contents not visually verified.",
+          "existing": "Dos kimbap triangulares y una leche de banana en el mostrador de una tienda.",
+          "proposed": "Dos kimbap triangulares y una leche de banana en el mostrador de una tienda."
+        }
+      }
+    }
+  ]
+}

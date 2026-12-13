@@ -1,0 +1,705 @@
+{
+  "baseline": "d043fccea48fa754e1bbb868d3e81143517c832c",
+  "scope": "web-01 and web-02 titles and bodies only",
+  "reviewer": "ChatGPT",
+  "fields": 30,
+  "languageValues": 60,
+  "changed": 15,
+  "protected": 3,
+  "rows": [
+    {
+      "path": "localization/review/web-01.json",
+      "key": "web/w_bamboo/title",
+      "platform": "Safari",
+      "record": "w_bamboo",
+      "source": "Hanseong Bamboo Forest — anonymous board",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Hanseong Bamboo Forest — forum anonyme",
+          "proposed": "Hanseong Bamboo Forest — forum anonyme"
+        },
+        "es": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Hanseong Bamboo Forest — tablón anónimo",
+          "proposed": "Hanseong Bamboo Forest — tablón anónimo"
+        }
+      }
+    },
+    {
+      "path": "localization/review/web-01.json",
+      "key": "web/w_bamboo/body",
+      "platform": "Safari",
+      "record": "w_bamboo",
+      "source": "**#1184 · 2026-02-11** — is anyone else just… relieved. i’m not proud of it\n\n**#1185** — delete this before someone screenshots it\n\n**#1183 · 2026-02-10** — who took the clear umbrella outside the music room. mine has a blue hair tie on the handle pls check yours\n\n**#1179 · 2026-01-27** — does anyone else get photographed eating alone or is it just the new kids\n\n**#1120 · 2025-11-24** — could whoever booked practice room 3 for the entire week at least turn up\n\n**#0861 · 2025-02-17** — he asked for help. he asked the school to let him leave. they said wait. ask them why\n\n**#0862** — who is “he”\n\n**#0863** — you know who\n\n**#0602 · 2024-10-09** — the account posting photos of scholarship students needs to stop. we know who runs it",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "**#1184 · 2026-02-11** — y a que moi qui suis… soulagé. j'en suis pas fier\n\n**#1185** — supprime ça avant que quelqu'un fasse une capture\n\n**#1183 · 2026-02-10** — qui a pris le parapluie transparent devant la salle de musique. le mien a un élastique bleu sur la poignée vérifiez le vôtre svp\n\n**#1179 · 2026-01-27** — y en a d'autres qui se font prendre en photo quand ils mangent seuls ou c'est juste les nouveaux\n\n**#1120 · 2025-11-24** — la personne qui a réservé la salle de répétition 3 toute la semaine pourrait au moins venir\n\n**#0861 · 2025-02-17** — il a demandé de l'aide. il a demandé au lycée de le laisser partir. ils lui ont dit d'attendre. demandez-leur pourquoi\n\n**#0862** — c'est qui « il »\n\n**#0863** — vous savez très bien\n\n**#0602 · 2024-10-09** — le compte qui poste des photos des boursiers doit arrêter. on sait qui le tient",
+          "proposed": "**#1184 · 2026-02-11** — y a que moi qui suis… soulagé. j'en suis pas fier\n\n**#1185** — supprime ça avant que quelqu'un fasse une capture\n\n**#1183 · 2026-02-10** — qui a pris le parapluie transparent devant la salle de musique. le mien a un élastique bleu sur la poignée vérifiez le vôtre svp\n\n**#1179 · 2026-01-27** — y en a d'autres qui se font prendre en photo quand ils mangent seuls ou c'est juste les nouveaux\n\n**#1120 · 2025-11-24** — la personne qui a réservé la salle de répétition 3 toute la semaine pourrait au moins venir\n\n**#0861 · 2025-02-17** — il a demandé de l'aide. il a demandé au lycée de le laisser partir. ils lui ont dit d'attendre. demandez-leur pourquoi\n\n**#0862** — c'est qui « il »\n\n**#0863** — vous savez très bien\n\n**#0602 · 2024-10-09** — le compte qui poste des photos des boursiers doit arrêter. on sait qui le tient"
+        },
+        "es": {
+          "status": "REGISTER",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Adapt anonymous student speech, preserve uncertainty and keep repeated quotations synchronized with Reddit.",
+          "existing": "**#1184 · 2026-02-11** — alguien más siente como… alivio. no me enorgullece\n\n**#1185** — borra esto antes de que alguien haga captura\n\n**#1183 · 2026-02-10** — quién se llevó el paraguas transparente de fuera del aula de música. el mío tiene una goma azul en el mango mirad el vuestro porfa\n\n**#1179 · 2026-01-27** — a alguien más le hacen fotos cuando come solo o es solo a los nuevos\n\n**#1120 · 2025-11-24** — quien haya reservado la sala de ensayo 3 para toda la semana al menos podría aparecer\n\n**#0861 · 2025-02-17** — pidió ayuda. le pidió al colegio que lo dejara irse. le dijeron que esperara. pregúntenles por qué\n\n**#0862** — quién es «él»\n\n**#0863** — saben quién\n\n**#0602 · 2024-10-09** — la cuenta que publica fotos de alumnos becados tiene que parar. sabemos quién la lleva",
+          "proposed": "**#1184 · 2026-02-11** — a alguien más le da como… alivio? no es que me enorgullezca\n\n**#1185** — borra esto antes de que alguien haga captura\n\n**#1183 · 2026-02-10** — quién se llevó el paraguas transparente de fuera del aula de música. el mío tiene una goma azul en el mango mirad el vuestro porfa\n\n**#1179 · 2026-01-27** — a alguien más le hacen fotos cuando come solo o es solo a los nuevos\n\n**#1120 · 2025-11-24** — quien haya reservado la sala de ensayo 3 para toda la semana al menos podría aparecer\n\n**#0861 · 2025-02-17** — pidió ayuda. le pidió al colegio que lo dejara irse. le dijeron que esperara. preguntadles por qué\n\n**#0862** — quién es «él»\n\n**#0863** — sabéis quién\n\n**#0602 · 2024-10-09** — la cuenta que publica fotos de alumnos becados tiene que parar. sabemos quién la lleva"
+        }
+      }
+    },
+    {
+      "path": "localization/review/web-01.json",
+      "key": "web/w_tae_search/title",
+      "platform": "Safari",
+      "record": "w_tae_search",
+      "source": "Report school violence or bullying",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Signaler des violences ou du harcèlement scolaire",
+          "proposed": "Signaler des violences ou du harcèlement scolaire"
+        },
+        "es": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Denunciar violencia o acoso escolar",
+          "proposed": "Denunciar violencia o acoso escolar"
+        }
+      }
+    },
+    {
+      "path": "localization/review/web-01.json",
+      "key": "web/w_tae_search/body",
+      "platform": "Safari",
+      "record": "w_tae_search",
+      "source": "You can report bullying that is happening to you or to someone else. You do not have to give your name.\n\n- **Call 117**, day or night.\n- **Text 117** if you can’t talk.\n- **Use the online form.** Tick “anonymous” and we will not ask who you are.\n\nA report about a school is passed to the school and to the district office. If you are reporting anonymously, nothing will identify you.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Vous pouvez signaler des faits de harcèlement dont vous êtes victime ou qui concernent quelqu'un d'autre. Vous n'êtes pas tenu de donner votre nom.\n\n- **Appelez le 117**, de jour comme de nuit.\n- **Envoyez un SMS au 117** si vous ne pouvez pas parler.\n- **Utilisez le formulaire en ligne.** Cochez « anonyme » et nous ne vous demanderons pas votre identité.\n\nTout signalement concernant un établissement est transmis à celui-ci et au service éducatif du district. Si vous faites un signalement anonyme, aucun élément ne permettra de vous identifier.",
+          "proposed": "Vous pouvez signaler des faits de harcèlement dont vous êtes victime ou qui concernent quelqu'un d'autre. Vous n'êtes pas tenu de donner votre nom.\n\n- **Appelez le 117**, de jour comme de nuit.\n- **Envoyez un SMS au 117** si vous ne pouvez pas parler.\n- **Utilisez le formulaire en ligne.** Cochez « anonyme » et nous ne vous demanderons pas votre identité.\n\nTout signalement concernant un établissement est transmis à celui-ci et au service éducatif du district. Si vous faites un signalement anonyme, aucun élément ne permettra de vous identifier."
+        },
+        "es": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Puedes denunciar el acoso que sufres tú o que sufre otra persona. No tienes que dar tu nombre.\n\n- **Llama al 117**, de día o de noche.\n- **Envía un SMS al 117** si no puedes hablar.\n- **Utiliza el formulario en línea.** Marca «anónimo» y no te pediremos tu identidad.\n\nLas denuncias relativas a un centro se trasladan al propio centro y a la oficina educativa del distrito. Si denuncias de forma anónima, no se facilitarán datos que permitan identificarte.",
+          "proposed": "Puedes denunciar el acoso que sufres tú o que sufre otra persona. No tienes que dar tu nombre.\n\n- **Llama al 117**, de día o de noche.\n- **Envía un SMS al 117** si no puedes hablar.\n- **Utiliza el formulario en línea.** Marca «anónimo» y no te pediremos tu identidad.\n\nLas denuncias relativas a un centro se trasladan al propio centro y a la oficina educativa del distrito. Si denuncias de forma anónima, no se facilitarán datos que permitan identificarte."
+        }
+      }
+    },
+    {
+      "path": "localization/review/web-01.json",
+      "key": "web/w_hanseong_lib/title",
+      "platform": "Safari",
+      "record": "w_hanseong_lib",
+      "source": "Library: opening hours and evening study",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Bibliothèque : horaires et étude du soir",
+          "proposed": "Bibliothèque : horaires et étude du soir"
+        },
+        "es": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Biblioteca: horarios y estudio por la tarde",
+          "proposed": "Biblioteca: horarios y estudio por la tarde"
+        }
+      }
+    },
+    {
+      "path": "localization/review/web-01.json",
+      "key": "web/w_hanseong_lib/body",
+      "platform": "Safari",
+      "record": "w_hanseong_lib",
+      "source": "**Opening hours (term time)**\nMon–Fri: 08:00–22:00\nSat: 10:00–17:00\n\n**Evening study**\nThe second-floor reading room is reserved for senior students from **18:00 to 21:00 on Tuesdays and Thursdays**. Other students may study on the ground floor.\n\n**After 21:00**\nThe library desk closes at 21:00; the ground floor remains open until 22:00. Entry is counted automatically at the gate. There is no sign-out requirement.\n\n**Study rooms 1–4**\nBook at the desk (maximum three hours). Return the key when you leave.\n\nVisitors must register at the Main Building security desk.",
+      "locales": {
+        "fr": {
+          "status": "AUTHOR_REVIEW",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Legacy version uses natural compact library notice language. Preserve it; proposed bundle includes clearer opening and sign-out wording.",
+          "existing": "**Horaires d'ouverture (période scolaire)**\nLun.–ven. : 8 h–22 h\nSam. : 10 h–17 h\n\n**Étude du soir**\nLa salle de lecture du deuxième étage est réservée aux terminales de **18 h à 21 h les mardis et jeudis**. Les autres élèves peuvent étudier au rez-de-chaussée.\n\n**Après 21 h**\nL'accueil de la bibliothèque ferme à 21 h ; le rez-de-chaussée reste ouvert jusqu'à 22 h. Les entrées sont comptabilisées automatiquement au portique. Aucun enregistrement des sorties n'est requis.\n\n**Salles de travail 1 à 4**\nRéservation à l'accueil (trois heures maximum). Merci de rendre la clé en partant.\n\nLes visiteurs doivent s'enregistrer au poste de sécurité du bâtiment principal.",
+          "proposed": "**Horaires d'ouverture (période scolaire)**\nLun.–ven. : 8 h–22 h\nSam. : 10 h–17 h\n\n**Étude du soir**\nLa salle de lecture du deuxième étage est réservée aux terminales de **18 h à 21 h les mardis et jeudis**. Les autres élèves peuvent étudier au rez-de-chaussée.\n\n**Après 21 h**\nL'accueil de la bibliothèque ferme à 21 h ; le rez-de-chaussée reste ouvert jusqu'à 22 h. Les entrées sont comptabilisées automatiquement au portique. Il n'est pas nécessaire de s'enregistrer à la sortie.\n\n**Salles de travail 1 à 4**\nRéservation à l'accueil (trois heures maximum). Merci de rendre la clé en partant.\n\nLes visiteurs doivent s'enregistrer au poste de sécurité du bâtiment principal.",
+          "effectiveLegacy": "**Horaires en période scolaire**\nLun.–ven. : 8h–22h\nSam. : 10h–17h\n\n**Étude du soir**\nLa salle de lecture du deuxième étage est réservée aux terminales **les mardis et jeudis de 18h à 21h**. Les autres élèves peuvent étudier au rez-de-chaussée.\n\n**Après 21h**\nL'accueil ferme à 21h ; le rez-de-chaussée reste ouvert jusqu'à 22h. Les entrées sont comptabilisées automatiquement au portique. Il n'est pas nécessaire de signaler sa sortie.\n\n**Salles d'étude 1 à 4**\nRéservation à l'accueil (trois heures maximum). Restituer la clé en partant.\n\nLes visiteurs doivent s'enregistrer au poste de sécurité du bâtiment principal.",
+          "bundledChangeReason": "Natural wording for the absence of a sign-out requirement."
+        },
+        "es": {
+          "status": "REGION",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Use Spain floor terminology and natural library access language.",
+          "existing": "**Horario de apertura (periodo lectivo)**\nLun.–vie.: 08:00–22:00\nSáb.: 10:00–17:00\n\n**Estudio por la tarde**\nLa sala de lectura del segundo piso se reserva al alumnado de último curso de **18:00 a 21:00 los martes y jueves**. Los demás alumnos pueden estudiar en la planta baja.\n\n**Después de las 21:00**\nEl mostrador de la biblioteca cierra a las 21:00; la planta baja permanece abierta hasta las 22:00. El torno contabiliza las entradas automáticamente. No es obligatorio registrar la salida.\n\n**Salas de estudio 1–4**\nReserva en el mostrador (tres horas como máximo). Devuelve la llave al marcharte.\n\nLos visitantes deben registrarse en el puesto de seguridad del edificio principal.",
+          "proposed": "**Horario de apertura (periodo lectivo)**\nLun.–vie.: 08:00–22:00\nSáb.: 10:00–17:00\n\n**Estudio por la tarde**\nLa sala de lectura de la segunda planta está reservada a los alumnos de último curso de **18:00 a 21:00 los martes y jueves**. Los demás alumnos pueden estudiar en la planta baja.\n\n**Después de las 21:00**\nEl mostrador de la biblioteca cierra a las 21:00; la planta baja permanece abierta hasta las 22:00. El torno registra las entradas automáticamente. No es obligatorio registrar la salida.\n\n**Salas de estudio 1–4**\nReserva en el mostrador (tres horas como máximo). Devuelve la llave al marcharte.\n\nLos visitantes deben registrarse en el puesto de seguridad del edificio principal."
+        }
+      }
+    },
+    {
+      "path": "localization/review/web-01.json",
+      "key": "web/w_cctv/title",
+      "platform": "Safari",
+      "record": "w_cctv",
+      "source": "CCTV in schools: questions from families",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Vidéosurveillance dans les établissements scolaires : questions des familles",
+          "proposed": "Vidéosurveillance dans les établissements scolaires : questions des familles"
+        },
+        "es": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Videovigilancia en centros escolares: preguntas de las familias",
+          "proposed": "Videovigilancia en centros escolares: preguntas de las familias"
+        }
+      }
+    },
+    {
+      "path": "localization/review/web-01.json",
+      "key": "web/w_cctv/body",
+      "platform": "Safari",
+      "record": "w_cctv",
+      "source": "**How long is footage kept?**\nMost schools keep CCTV recordings for **30 days**, after which they are recorded over. A school must say how long it keeps footage on the signs near its cameras.\n\n**Can I see footage of my child?**\nYou can ask the school in writing. The school may blur other people before showing it to you.\n\n**Can the police see it?**\nPolice can ask for footage as part of an investigation. A school can also keep a copy longer if it is needed for an investigation.",
+      "locales": {
+        "fr": {
+          "status": "REGISTER",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Use accessible parent-facing wording for the retention policy.",
+          "existing": "**Combien de temps les images sont-elles conservées ?**\nLa plupart des établissements conservent les enregistrements de vidéosurveillance pendant **30 jours**, après quoi ils sont écrasés par de nouvelles images. La durée de conservation doit figurer sur les panneaux d'information à proximité des caméras.\n\n**Puis-je consulter les images de mon enfant ?**\nVous pouvez en faire la demande écrite auprès de l'établissement. Celui-ci peut flouter les autres personnes avant de vous montrer les images.\n\n**La police peut-elle les consulter ?**\nLa police peut demander des enregistrements dans le cadre d'une enquête. Un établissement peut également conserver une copie plus longtemps si elle est nécessaire à une enquête.",
+          "proposed": "**Combien de temps les images sont-elles conservées ?**\nLa plupart des établissements conservent les enregistrements de vidéosurveillance pendant **30 jours**, avant d'être remplacés par de nouveaux enregistrements. La durée de conservation doit figurer sur les panneaux d'information à proximité des caméras.\n\n**Puis-je consulter les images de mon enfant ?**\nVous pouvez en faire la demande écrite auprès de l'établissement. Celui-ci peut flouter les autres personnes avant de vous montrer les images.\n\n**La police peut-elle les consulter ?**\nLa police peut demander des enregistrements dans le cadre d'une enquête. Un établissement peut également conserver une copie plus longtemps si elle est nécessaire à une enquête."
+        },
+        "es": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "**¿Cuánto tiempo se conservan las imágenes?**\nLa mayoría de los centros conservan las grabaciones de videovigilancia durante **30 días**, tras los cuales se sobrescriben. El centro debe indicar el plazo de conservación en los carteles situados junto a las cámaras.\n\n**¿Puedo ver las imágenes de mi hijo?**\nPuedes solicitarlo por escrito al centro. El centro puede difuminar a otras personas antes de mostrarte las imágenes.\n\n**¿Puede verlas la policía?**\nLa policía puede solicitar grabaciones en el marco de una investigación. El centro también puede conservar una copia durante más tiempo si es necesaria para una investigación.",
+          "proposed": "**¿Cuánto tiempo se conservan las imágenes?**\nLa mayoría de los centros conservan las grabaciones de videovigilancia durante **30 días**, tras los cuales se sobrescriben. El centro debe indicar el plazo de conservación en los carteles situados junto a las cámaras.\n\n**¿Puedo ver las imágenes de mi hijo?**\nPuedes solicitarlo por escrito al centro. El centro puede difuminar a otras personas antes de mostrarte las imágenes.\n\n**¿Puede verlas la policía?**\nLa policía puede solicitar grabaciones en el marco de una investigación. El centro también puede conservar una copia durante más tiempo si es necesaria para una investigación."
+        }
+      }
+    },
+    {
+      "path": "localization/review/web-01.json",
+      "key": "web/w_hanseong_home/title",
+      "platform": "Safari",
+      "record": "w_hanseong_home",
+      "source": "Hanseong Academy",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Académie Hanseong",
+          "proposed": "Académie Hanseong"
+        },
+        "es": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Academia Hanseong",
+          "proposed": "Academia Hanseong"
+        }
+      }
+    },
+    {
+      "path": "localization/review/web-01.json",
+      "key": "web/w_hanseong_home/body",
+      "platform": "Safari",
+      "record": "w_hanseong_home",
+      "source": "Hanseong Academy · Gangnam, Seoul\nEstablished 1921\n\nSchool news, parent notices, term dates and information for current students.",
+      "locales": {
+        "fr": {
+          "status": "AUTHOR_REVIEW",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Legacy version calls the institution lycée rather than Académie. Preserve author preference pending terminology review.",
+          "existing": "Académie Hanseong · Gangnam, Séoul\nFondée en 1921\n\nActualités du lycée, informations aux familles, calendrier scolaire et renseignements pour les élèves.",
+          "proposed": "Académie Hanseong · Gangnam, Séoul\nFondée en 1921\n\nActualités du lycée, informations aux familles, calendrier scolaire et renseignements pour les élèves.",
+          "effectiveLegacy": "Lycée Hanseong · Gangnam, Séoul\nFondé en 1921\n\nActualités, informations aux familles, calendrier scolaire et renseignements pour les élèves."
+        },
+        "es": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Academia Hanseong · Gangnam, Seúl\nFundada en 1921\n\nNoticias del centro, avisos a las familias, calendario escolar e información para el alumnado matriculado.",
+          "proposed": "Academia Hanseong · Gangnam, Seúl\nFundada en 1921\n\nNoticias del centro, avisos a las familias, calendario escolar e información para el alumnado matriculado."
+        }
+      }
+    },
+    {
+      "path": "localization/review/web-02.json",
+      "key": "web/w_hanseong_council/title",
+      "platform": "Safari",
+      "record": "w_hanseong_council",
+      "source": "Park Jimin addresses opening assembly as Council President",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Park Jimin ouvre l'année scolaire en tant que président du conseil des élèves",
+          "proposed": "Park Jimin ouvre l'année scolaire en tant que président du conseil des élèves"
+        },
+        "es": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Park Jimin pronuncia el discurso de apertura como presidente del consejo",
+          "proposed": "Park Jimin pronuncia el discurso de apertura como presidente del consejo"
+        }
+      }
+    },
+    {
+      "path": "localization/review/web-02.json",
+      "key": "web/w_hanseong_council/body",
+      "platform": "Safari",
+      "record": "w_hanseong_council",
+      "source": "Newly elected Council President Park Jimin opened the academic year with a speech that drew a standing ovation.\n\n“A school is only as strong as the way it treats the people who are newest to it,” he told students. “Whether you came here through your family’s name or your own hard work, this place belongs to you.”\n\nPrincipal Kang Minho called it “the spirit of Hanseong in a single sentence.”",
+      "locales": {
+        "fr": {
+          "status": "REWRITE",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Use idiomatic school journalism for the standing ovation.",
+          "existing": "Nouvellement élu à la présidence du conseil des élèves, Park Jimin a ouvert l'année scolaire par un discours salué par une ovation debout.\n\n« La force d'un établissement se mesure à la façon dont il accueille les nouveaux venus », a-t-il déclaré. « Que vous soyez ici grâce au nom de votre famille ou grâce à votre travail, cet établissement est le vôtre. »\n\nLe proviseur Kang Minho a salué « l'esprit de Hanseong résumé en une phrase ».",
+          "proposed": "Nouvellement élu à la présidence du conseil des élèves, Park Jimin a ouvert l'année scolaire par un discours que les élèves ont applaudi debout.\n\n« La force d'un établissement se mesure à la façon dont il accueille les nouveaux venus », a-t-il déclaré. « Que vous soyez ici grâce au nom de votre famille ou grâce à votre travail, cet établissement est le vôtre. »\n\nLe proviseur Kang Minho a salué « l'esprit de Hanseong résumé en une phrase »."
+        },
+        "es": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Park Jimin, recién elegido presidente del consejo estudiantil, inauguró el curso académico con un discurso que recibió una ovación en pie.\n\n«La fortaleza de un centro educativo se mide por cómo recibe a quienes acaban de llegar», dijo a los alumnos. «Tanto si han llegado aquí por el apellido de su familia como por su propio esfuerzo, este lugar les pertenece».\n\nEl director Kang Minho lo definió como «el espíritu de Hanseong en una sola frase».",
+          "proposed": "Park Jimin, recién elegido presidente del consejo estudiantil, inauguró el curso académico con un discurso que recibió una ovación en pie.\n\n«La fortaleza de un centro educativo se mide por cómo recibe a quienes acaban de llegar», dijo a los alumnos. «Tanto si han llegado aquí por el apellido de su familia como por su propio esfuerzo, este lugar les pertenece».\n\nEl director Kang Minho lo definió como «el espíritu de Hanseong en una sola frase»."
+        }
+      }
+    },
+    {
+      "path": "localization/review/web-02.json",
+      "key": "web/w_hanseong_stmt26/title",
+      "platform": "Safari",
+      "record": "w_hanseong_stmt26",
+      "source": "A statement from Principal Kang Minho",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Communiqué du proviseur Kang Minho",
+          "proposed": "Communiqué du proviseur Kang Minho"
+        },
+        "es": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Comunicado del director Kang Minho",
+          "proposed": "Comunicado del director Kang Minho"
+        }
+      }
+    },
+    {
+      "path": "localization/review/web-02.json",
+      "key": "web/w_hanseong_stmt26/body",
+      "platform": "Safari",
+      "record": "w_hanseong_stmt26",
+      "source": "It is with profound sadness that we share the news of the death of one of our students, Park Jimin.\n\nJimin was a natural leader and a beloved friend to many. He had everything to live for. This is a tragic loss for our entire community.\n\nWe are cooperating fully with the authorities, and we ask that the privacy of Jimin’s family be respected.\n\nCounsellors are available to all students in Hall A.\n\n— Kang Minho, Principal",
+      "locales": {
+        "fr": {
+          "status": "REGISTER",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Correct French location preposition.",
+          "existing": "C'est avec une profonde tristesse que nous vous annonçons le décès de l'un de nos élèves, Park Jimin.\n\nJimin était un meneur né et un ami cher à beaucoup. Il avait toutes les raisons de vivre. C'est une perte tragique pour l'ensemble de notre communauté scolaire.\n\nNous coopérons pleinement avec les autorités et demandons à chacun de respecter la vie privée de la famille de Jimin.\n\nDes psychologues sont à la disposition de tous les élèves au hall A.\n\n— Kang Minho, proviseur",
+          "proposed": "C'est avec une profonde tristesse que nous vous annonçons le décès de l'un de nos élèves, Park Jimin.\n\nJimin était un meneur né et un ami cher à beaucoup. Il avait toutes les raisons de vivre. C'est une perte tragique pour l'ensemble de notre communauté scolaire.\n\nNous coopérons pleinement avec les autorités et demandons à chacun de respecter la vie privée de la famille de Jimin.\n\nDes psychologues sont à la disposition de tous les élèves dans le hall A.\n\n— Kang Minho, proviseur"
+        },
+        "es": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Con profunda tristeza comunicamos el fallecimiento de uno de nuestros alumnos, Park Jimin.\n\nJimin era un líder nato y un amigo muy querido por muchos. Tenía todo por lo que vivir. Es una pérdida trágica para toda nuestra comunidad educativa.\n\nEstamos colaborando plenamente con las autoridades y pedimos que se respete la privacidad de la familia de Jimin.\n\nEl servicio de orientación está a disposición de todos los alumnos en el hall A.\n\n— Kang Minho, director",
+          "proposed": "Con profunda tristeza comunicamos el fallecimiento de uno de nuestros alumnos, Park Jimin.\n\nJimin era un líder nato y un amigo muy querido por muchos. Tenía todo por lo que vivir. Es una pérdida trágica para toda nuestra comunidad educativa.\n\nEstamos colaborando plenamente con las autoridades y pedimos que se respete la privacidad de la familia de Jimin.\n\nEl servicio de orientación está a disposición de todos los alumnos en el hall A.\n\n— Kang Minho, director"
+        }
+      }
+    },
+    {
+      "path": "localization/review/web-02.json",
+      "key": "web/w_hanseong_stmt25/title",
+      "platform": "Safari",
+      "record": "w_hanseong_stmt25",
+      "source": "A statement from Principal Kang Minho",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Communiqué du proviseur Kang Minho",
+          "proposed": "Communiqué du proviseur Kang Minho"
+        },
+        "es": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Comunicado del director Kang Minho",
+          "proposed": "Comunicado del director Kang Minho"
+        }
+      }
+    },
+    {
+      "path": "localization/review/web-02.json",
+      "key": "web/w_hanseong_stmt25/body",
+      "platform": "Safari",
+      "record": "w_hanseong_stmt25",
+      "source": "This is a devastating loss for our school community.\n\nSehyun was a promising student, a **scholarship recipient** who represented the best of what Hanseong Academy strives to achieve: excellence through merit, opportunity through dedication.\n\nHis death is a reminder that **academic pressure affects all students regardless of background**. We are implementing additional counselling resources and reviewing our mental health support to ensure this is not repeated.\n\nOur thoughts are with his family during this difficult time.\n\n*This page was removed from the school website in April 2025.*",
+      "locales": {
+        "fr": {
+          "status": "REGISTER",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Natural institutional condolence statement; align quoted phrase in the police file.",
+          "existing": "C'est une perte dévastatrice pour notre communauté scolaire.\n\nSehyun était un élève prometteur, **bénéficiaire d'une bourse**, qui incarnait les valeurs auxquelles aspire l'académie Hanseong : l'excellence par le mérite, les opportunités par le travail.\n\nSon décès nous rappelle que **la pression scolaire touche tous les élèves, quel que soit leur milieu d'origine**. Nous renforçons les moyens d'accompagnement psychologique et réévaluons nos dispositifs de soutien afin qu'un tel drame ne se reproduise pas.\n\nNos pensées accompagnent sa famille en cette période difficile.\n\n*Cette page a été retirée du site de l'établissement en avril 2025.*",
+          "proposed": "C'est un drame qui touche toute notre communauté scolaire.\n\nSehyun était un élève prometteur, **bénéficiaire d'une bourse**, qui incarnait les valeurs auxquelles aspire l'académie Hanseong : l'excellence par le mérite et les possibilités qu'ouvre le travail.\n\nSon décès nous rappelle que **la pression scolaire touche tous les élèves, quel que soit leur milieu d'origine**. Nous renforçons les moyens consacrés à l'accompagnement psychologique et réévaluons nos dispositifs de soutien afin qu'un tel drame ne se reproduise pas.\n\nNos pensées vont à sa famille dans cette épreuve.\n\n*Cette page a été retirée du site de l'établissement en avril 2025.*"
+        },
+        "es": {
+          "status": "REGISTER",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Native institutional condolence and mission wording; align the police quotation.",
+          "existing": "Es una pérdida devastadora para nuestra comunidad educativa.\n\nSehyun era un alumno prometedor, **beneficiario de una beca**, que representaba los valores a los que aspira la Academia Hanseong: la excelencia a través del mérito y las oportunidades a través de la dedicación.\n\nSu fallecimiento nos recuerda que **la presión académica afecta a todos los alumnos, independientemente de su origen**. Estamos ampliando los recursos de atención psicológica y revisando nuestras medidas de apoyo para evitar que vuelva a ocurrir.\n\nAcompañamos a su familia en estos momentos difíciles.\n\n*Esta página se retiró de la web del colegio en abril de 2025.*",
+          "proposed": "Su pérdida supone un duro golpe para toda nuestra comunidad educativa.\n\nSehyun era un alumno prometedor, **beneficiario de una beca**, que representaba los valores a los que aspira la Academia Hanseong: la excelencia basada en el mérito y las oportunidades que brinda el esfuerzo.\n\nSu fallecimiento nos recuerda que **la presión académica afecta a todos los alumnos, independientemente de su origen**. Estamos ampliando los recursos de atención psicológica y revisando nuestras medidas de apoyo para evitar que vuelva a ocurrir.\n\nAcompañamos a su familia en estos momentos difíciles.\n\n*Esta página se retiró de la web del colegio en abril de 2025.*"
+        }
+      }
+    },
+    {
+      "path": "localization/review/web-02.json",
+      "key": "web/w_hanseong_peer/title",
+      "platform": "Safari",
+      "record": "w_hanseong_peer",
+      "source": "Peer Support Programme",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Programme d'entraide entre élèves",
+          "proposed": "Programme d'entraide entre élèves"
+        },
+        "es": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Programa de apoyo entre alumnos",
+          "proposed": "Programa de apoyo entre alumnos"
+        }
+      }
+    },
+    {
+      "path": "localization/review/web-02.json",
+      "key": "web/w_hanseong_peer/body",
+      "platform": "Safari",
+      "record": "w_hanseong_peer",
+      "source": "Launched in March 2025, our Peer Support Programme pairs trained senior students with anyone who needs someone to talk to.\n\nNo problem is too small. No student is ever alone at Hanseong.\n\n*Peer mentors 2025–26 include Student Council President Park Jimin.*",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Lancé en mars 2025, notre programme d'entraide met en relation des élèves de terminale formés à l'écoute avec ceux qui ont besoin de parler à quelqu'un.\n\nAucun problème n'est insignifiant. Aucun élève n'est seul à Hanseong.\n\n*Parmi les élèves référents 2025–2026 figure Park Jimin, président du conseil des élèves.*",
+          "proposed": "Lancé en mars 2025, notre programme d'entraide met en relation des élèves de terminale formés à l'écoute avec ceux qui ont besoin de parler à quelqu'un.\n\nAucun problème n'est insignifiant. Aucun élève n'est seul à Hanseong.\n\n*Parmi les élèves référents 2025–2026 figure Park Jimin, président du conseil des élèves.*"
+        },
+        "es": {
+          "status": "REWRITE",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Adapt the English promotional slogan idiomatically.",
+          "existing": "Nuestro programa de apoyo entre alumnos, iniciado en marzo de 2025, pone en contacto a estudiantes de último curso formados para escuchar con quienes necesitan hablar con alguien.\n\nNingún problema es demasiado pequeño. Ningún alumno está solo en Hanseong.\n\n*Entre los alumnos mentores de 2025–2026 figura Park Jimin, presidente del consejo estudiantil.*",
+          "proposed": "Nuestro programa de apoyo entre alumnos, iniciado en marzo de 2025, pone en contacto a estudiantes de último curso formados para escuchar con quienes necesitan hablar con alguien.\n\nNo hay problema que no merezca atención. Ningún alumno está solo en Hanseong.\n\n*Entre los alumnos mentores de 2025–2026 figura Park Jimin, presidente del consejo estudiantil.*"
+        }
+      }
+    },
+    {
+      "path": "localization/review/web-02.json",
+      "key": "web/w_courier_home/title",
+      "platform": "Safari",
+      "record": "w_courier_home",
+      "source": "The Seoul Courier",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "The Seoul Courier",
+          "proposed": "The Seoul Courier"
+        },
+        "es": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "The Seoul Courier",
+          "proposed": "The Seoul Courier"
+        }
+      }
+    },
+    {
+      "path": "localization/review/web-02.json",
+      "key": "web/w_courier_home/body",
+      "platform": "Safari",
+      "record": "w_courier_home",
+      "source": "Independent reporting from Seoul since 1952.\nCity Hall · Education · Transport · Local news",
+      "locales": {
+        "fr": {
+          "status": "AUTHOR_REVIEW",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Legacy homepage omits the independent-reporting claim. Flag possible meaning omission without overriding it.",
+          "existing": "L'actualité de Séoul en toute indépendance depuis 1952.\nMunicipalité · Éducation · Transports · Actualités locales",
+          "proposed": "L'actualité de Séoul en toute indépendance depuis 1952.\nMunicipalité · Éducation · Transports · Actualités locales",
+          "effectiveLegacy": "L'actualité de Séoul depuis 1952.\nMairie · Éducation · Transports · Actualités locales"
+        },
+        "es": {
+          "status": "REWRITE",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Remove duplicated desde and use native newsroom phrasing.",
+          "existing": "Información independiente desde Seúl desde 1952.\nAyuntamiento · Educación · Transporte · Noticias locales",
+          "proposed": "Periodismo independiente en Seúl desde 1952.\nAyuntamiento · Educación · Transporte · Noticias locales"
+        }
+      }
+    },
+    {
+      "path": "localization/review/web-02.json",
+      "key": "web/w_courier_jimin/title",
+      "platform": "Safari",
+      "record": "w_courier_jimin",
+      "source": "Mayor’s son found dead at Hanseong Academy",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Le fils du maire retrouvé mort au lycée Hanseong",
+          "proposed": "Le fils du maire retrouvé mort au lycée Hanseong"
+        },
+        "es": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Hallan muerto al hijo del alcalde en la Academia Hanseong",
+          "proposed": "Hallan muerto al hijo del alcalde en la Academia Hanseong"
+        }
+      }
+    },
+    {
+      "path": "localization/review/web-02.json",
+      "key": "web/w_courier_jimin/body",
+      "platform": "Safari",
+      "record": "w_courier_jimin",
+      "source": "Park Jimin, 17, the son of Seoul Mayor Park Geunhee, was found dead early on Wednesday in a courtyard at Hanseong Academy, a private school in Gangnam.\n\nStaff found him shortly after 5 a.m., the school said. Police confirmed they were investigating and said they had not ruled anything out.\n\n“He had everything to live for,” Principal Kang Minho said in a statement. “This is a tragic loss for our entire community.” Classes were suspended for the day.\n\nPark was the president of the student council. A classmate, who asked not to be named, said he “was the centre of the school”.\n\nThe mayor’s office asked for privacy for the family.\n\n**Updated 14:10:** Students have been told to remain in their residence halls. Counsellors are available in Hall A.\n\n*Correction, 11 February: An earlier version of this article carried a photograph in which two students unconnected to this story could be identified. It has been replaced.*",
+      "locales": {
+        "fr": {
+          "status": "REGISTER",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Natural attribution and location phrasing in the press article.",
+          "existing": "Park Jimin, 17 ans, fils du maire de Séoul Park Geunhee, a été retrouvé mort mercredi matin dans une cour du lycée Hanseong, établissement privé de Gangnam.\n\nLe personnel l'a découvert peu après 5 h, a indiqué le lycée. La police a confirmé l'ouverture d'une enquête et précisé qu'elle n'écartait aucune piste.\n\n« Il avait toutes les raisons de vivre », a déclaré le proviseur Kang Minho dans un communiqué. « C'est une perte tragique pour l'ensemble de notre communauté scolaire. » Les cours ont été suspendus pour la journée.\n\nPark présidait le conseil des élèves. Un camarade de classe, qui a souhaité garder l'anonymat, a déclaré qu'il « était au centre de la vie du lycée ».\n\nLe cabinet du maire a demandé le respect de la vie privée de la famille.\n\n**Mise à jour, 14 h 10 :** il a été demandé aux élèves de rester dans leurs résidences. Des psychologues sont disponibles au hall A.\n\n*Rectificatif, 11 février : une version antérieure de cet article comportait une photographie permettant d'identifier deux élèves étrangers à l'affaire. Cette image a été remplacée.*",
+          "proposed": "Park Jimin, 17 ans, fils du maire de Séoul Park Geunhee, a été retrouvé mort mercredi matin dans une cour du lycée Hanseong, établissement privé de Gangnam.\n\nSelon le lycée, il a été découvert par le personnel peu après 5 h. La police a confirmé l'ouverture d'une enquête et précisé qu'elle n'écartait aucune piste.\n\n« Il avait toutes les raisons de vivre », a déclaré le proviseur Kang Minho dans un communiqué. « C'est une perte tragique pour l'ensemble de notre communauté scolaire. » Les cours ont été suspendus pour la journée.\n\nPark présidait le conseil des élèves. Un camarade de classe, qui a souhaité garder l'anonymat, a déclaré qu'il « était au centre de la vie du lycée ».\n\nLe cabinet du maire a demandé le respect de la vie privée de la famille.\n\n**Mise à jour, 14 h 10 :** il a été demandé aux élèves de rester dans leurs résidences. Des psychologues sont disponibles dans le hall A.\n\n*Rectificatif, 11 février : une version antérieure de cet article comportait une photographie permettant d'identifier deux élèves étrangers à l'affaire. Cette image a été remplacée.*"
+        },
+        "es": {
+          "status": "REGISTER",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Natural press wording for an opened investigation and anonymity.",
+          "existing": "Park Jimin, de 17 años e hijo del alcalde de Seúl, Park Geunhee, fue hallado muerto a primera hora del miércoles en un patio de la Academia Hanseong, un centro privado de Gangnam.\n\nEl personal lo encontró poco después de las cinco de la mañana, según el colegio. La policía confirmó que investiga el caso y que no descarta ninguna hipótesis.\n\n«Tenía todo por lo que vivir», afirmó el director Kang Minho en un comunicado. «Es una pérdida trágica para toda nuestra comunidad educativa». Las clases quedaron suspendidas durante toda la jornada.\n\nPark era presidente del consejo estudiantil. Un compañero de clase, que pidió permanecer en el anonimato, aseguró que «era el centro de la vida del colegio».\n\nEl gabinete del alcalde pidió que se respetara la privacidad de la familia.\n\n**Actualización, 14:10:** Se ha pedido a los alumnos que permanezcan en sus residencias. Hay atención psicológica en el hall A.\n\n*Corrección, 11 de febrero: una versión anterior de este artículo incluía una fotografía en la que se podía identificar a dos alumnos ajenos al caso. La imagen ha sido sustituida.*",
+          "proposed": "Park Jimin, de 17 años e hijo del alcalde de Seúl, Park Geunhee, fue hallado muerto a primera hora del miércoles en un patio de la Academia Hanseong, un centro privado de Gangnam.\n\nEl personal lo encontró poco después de las cinco de la mañana, según el colegio. La policía confirmó que ha abierto una investigación y que no descarta ninguna hipótesis.\n\n«Tenía todo por lo que vivir», afirmó el director Kang Minho en un comunicado. «Es una pérdida trágica para toda nuestra comunidad educativa». Las clases quedaron suspendidas durante toda la jornada.\n\nPark era presidente del consejo estudiantil. Un compañero de clase, que pidió mantener el anonimato, aseguró que «era el centro de la vida del colegio».\n\nEl gabinete del alcalde pidió que se respetara la privacidad de la familia.\n\n**Actualización, 14:10:** Se ha pedido a los alumnos que permanezcan en sus residencias. Hay atención psicológica en el hall A.\n\n*Corrección, 11 de febrero: una versión anterior de este artículo incluía una fotografía en la que se podía identificar a dos alumnos ajenos al caso. La imagen ha sido sustituida.*"
+        }
+      }
+    },
+    {
+      "path": "localization/review/web-02.json",
+      "key": "web/w_courier_cams/title",
+      "platform": "Safari",
+      "record": "w_courier_cams",
+      "source": "Hanseong roof cameras were not recording on night of student’s death, school says",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Les caméras du toit de Hanseong n'enregistraient pas la nuit du décès, selon le lycée",
+          "proposed": "Les caméras du toit de Hanseong n'enregistraient pas la nuit du décès, selon le lycée"
+        },
+        "es": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Las cámaras de la azotea de Hanseong no grababan la noche de la muerte del alumno, según el colegio",
+          "proposed": "Las cámaras de la azotea de Hanseong no grababan la noche de la muerte del alumno, según el colegio"
+        }
+      }
+    },
+    {
+      "path": "localization/review/web-02.json",
+      "key": "web/w_courier_cams/body",
+      "platform": "Safari",
+      "record": "w_courier_cams",
+      "source": "The cameras covering the roof of Hanseong Academy’s main building were not recording on the night Park Jimin died, the school confirmed on Thursday.\n\nA notice on the school’s website, dated 3 February, says a fault with the roof-access cameras was reported to the contractor on 1 February and that a repair visit was booked for 16 February.\n\nThe school said cameras at the gates and in the residence halls were working normally. Police declined to comment on the cameras.\n\nParents told the Courier that the school’s letter to families on Wednesday evening did not mention the fault.\n\n*Correction, 12 February, 11:40: An earlier version of this article said Hanseong Academy “had no working cameras”. The fault affected the main building’s roof-access cameras only.*",
+      "locales": {
+        "fr": {
+          "status": "REGISTER",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Use idiomatic press language for declining comment.",
+          "existing": "Les caméras couvrant le toit du bâtiment principal du lycée Hanseong n'enregistraient pas la nuit où Park Jimin est mort, a confirmé jeudi l'établissement.\n\nUn avis publié sur le site du lycée le 3 février précise qu'une panne des caméras de l'accès au toit a été signalée au prestataire le 1er février et qu'une intervention était prévue le 16 février.\n\nSelon le lycée, les caméras des entrées et des résidences fonctionnaient normalement. La police a refusé de faire des commentaires à ce sujet.\n\nDes parents ont indiqué au Courier que le courrier adressé aux familles mercredi soir ne mentionnait pas la panne.\n\n*Rectificatif, 12 février, 11 h 40 : une version antérieure de cet article indiquait qu'« aucune caméra ne fonctionnait » à Hanseong. La panne concernait uniquement les caméras de l'accès au toit du bâtiment principal.*",
+          "proposed": "Les caméras couvrant le toit du bâtiment principal du lycée Hanseong n'enregistraient pas la nuit où Park Jimin est mort, a confirmé jeudi l'établissement.\n\nUn avis publié sur le site du lycée le 3 février précise qu'une panne des caméras de l'accès au toit a été signalée au prestataire le 1er février et qu'une intervention était prévue le 16 février.\n\nSelon le lycée, les caméras des entrées et des résidences fonctionnaient normalement. La police n'a pas souhaité s'exprimer à ce sujet.\n\nDes parents ont indiqué au Courier que le courrier adressé aux familles mercredi soir ne mentionnait pas la panne.\n\n*Rectificatif, 12 février, 11 h 40 : une version antérieure de cet article indiquait qu'« aucune caméra ne fonctionnait » à Hanseong. La panne concernait uniquement les caméras de l'accès au toit du bâtiment principal.*"
+        },
+        "es": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Las cámaras que cubren la azotea del edificio principal de la Academia Hanseong no grababan la noche en que murió Park Jimin, confirmó el jueves el centro.\n\nUn aviso publicado en la web del colegio el 3 de febrero indica que la avería de las cámaras del acceso a la azotea se notificó a la empresa de mantenimiento el 1 de febrero y que se había concertado una visita para el día 16.\n\nSegún el colegio, las cámaras de las entradas y las residencias funcionaban con normalidad. La policía declinó hacer declaraciones sobre las cámaras.\n\nVarios padres aseguraron al Courier que la carta remitida a las familias el miércoles por la noche no mencionaba la avería.\n\n*Corrección, 12 de febrero, 11:40: una versión anterior de este artículo afirmaba que «ninguna cámara funcionaba» en Hanseong. La avería afectaba únicamente a las cámaras del acceso a la azotea del edificio principal.*",
+          "proposed": "Las cámaras que cubren la azotea del edificio principal de la Academia Hanseong no grababan la noche en que murió Park Jimin, confirmó el jueves el centro.\n\nUn aviso publicado en la web del colegio el 3 de febrero indica que la avería de las cámaras del acceso a la azotea se notificó a la empresa de mantenimiento el 1 de febrero y que se había concertado una visita para el día 16.\n\nSegún el colegio, las cámaras de las entradas y las residencias funcionaban con normalidad. La policía declinó hacer declaraciones sobre las cámaras.\n\nVarios padres aseguraron al Courier que la carta remitida a las familias el miércoles por la noche no mencionaba la avería.\n\n*Corrección, 12 de febrero, 11:40: una versión anterior de este artículo afirmaba que «ninguna cámara funcionaba» en Hanseong. La avería afectaba únicamente a las cámaras del acceso a la azotea del edificio principal.*"
+        }
+      }
+    },
+    {
+      "path": "localization/review/web-02.json",
+      "key": "web/w_courier_2025/title",
+      "platform": "Safari",
+      "record": "w_courier_2025",
+      "source": "Student, 17, dies in fall at Gangnam private school",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Un élève de 17 ans meurt après une chute dans un lycée privé de Gangnam",
+          "proposed": "Un élève de 17 ans meurt après une chute dans un lycée privé de Gangnam"
+        },
+        "es": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Un alumno de 17 años muere tras una caída en un colegio privado de Gangnam",
+          "proposed": "Un alumno de 17 años muere tras una caída en un colegio privado de Gangnam"
+        }
+      }
+    },
+    {
+      "path": "localization/review/web-02.json",
+      "key": "web/w_courier_2025/body",
+      "platform": "Safari",
+      "record": "w_courier_2025",
+      "source": "A 17-year-old student died after a fall from a building at Hanseong Academy late on Saturday, police said.\n\nThe student, identified by classmates as **Choi Sehyun**, was a scholarship student in his final years at the school.\n\nPolice said there were no suspicious circumstances. The school said it would increase counselling provision.\n\n*If you are struggling, help is available. Speak to someone you trust or contact a local helpline.*",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Un élève de 17 ans est mort après une chute depuis un bâtiment du lycée Hanseong samedi soir, a annoncé la police.\n\nL'élève, identifié par ses camarades comme **Choi Sehyun**, était boursier et effectuait ses dernières années de scolarité dans l'établissement.\n\nLa police a indiqué qu'il n'y avait aucune circonstance suspecte. Le lycée a annoncé un renforcement de l'accompagnement psychologique.\n\n*Si vous traversez une période difficile, vous pouvez trouver de l'aide. Parlez à une personne de confiance ou contactez un service d'écoute local.*",
+          "proposed": "Un élève de 17 ans est mort après une chute depuis un bâtiment du lycée Hanseong samedi soir, a annoncé la police.\n\nL'élève, identifié par ses camarades comme **Choi Sehyun**, était boursier et effectuait ses dernières années de scolarité dans l'établissement.\n\nLa police a indiqué qu'il n'y avait aucune circonstance suspecte. Le lycée a annoncé un renforcement de l'accompagnement psychologique.\n\n*Si vous traversez une période difficile, vous pouvez trouver de l'aide. Parlez à une personne de confiance ou contactez un service d'écoute local.*"
+        },
+        "es": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Un alumno de 17 años murió tras caer desde un edificio de la Academia Hanseong a última hora del sábado, informó la policía.\n\nEl alumno, identificado por sus compañeros como **Choi Sehyun**, estudiaba con una beca y cursaba sus últimos años en el centro.\n\nLa policía afirmó que no existían circunstancias sospechosas. El colegio anunció que reforzaría la atención psicológica.\n\n*Si estás pasando por un momento difícil, hay ayuda disponible. Habla con alguien de confianza o contacta con un servicio de atención local.*",
+          "proposed": "Un alumno de 17 años murió tras caer desde un edificio de la Academia Hanseong a última hora del sábado, informó la policía.\n\nEl alumno, identificado por sus compañeros como **Choi Sehyun**, estudiaba con una beca y cursaba sus últimos años en el centro.\n\nLa policía afirmó que no existían circunstancias sospechosas. El colegio anunció que reforzaría la atención psicológica.\n\n*Si estás pasando por un momento difícil, hay ayuda disponible. Habla con alguien de confianza o contacta con un servicio de atención local.*"
+        }
+      }
+    },
+    {
+      "path": "localization/review/web-02.json",
+      "key": "web/w_snu/title",
+      "platform": "Safari",
+      "record": "w_snu",
+      "source": "Application status: interview scheduled",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Suivi de candidature : entretien programmé",
+          "proposed": "Suivi de candidature : entretien programmé"
+        },
+        "es": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Estado de la solicitud: entrevista programada",
+          "proposed": "Estado de la solicitud: entrevista programada"
+        }
+      }
+    },
+    {
+      "path": "localization/review/web-02.json",
+      "key": "web/w_snu/body",
+      "platform": "Safari",
+      "record": "w_snu",
+      "source": "**Applicant:** PARK JIMIN\n**Programme:** Business Administration (early admission)\n**Status:** Interview scheduled · Friday 13 February, 10:00\n\nPlease report to the Admissions Office at 09:45 with your student ID. Allow twenty minutes for the interview. Smart dress is expected.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "**Candidat :** PARK JIMIN\n**Formation :** Gestion (admission anticipée)\n**Statut :** Entretien programmé · vendredi 13 février, 10 h\n\nMerci de vous présenter au service des admissions à 9 h 45 avec votre carte d'étudiant. Prévoyez vingt minutes pour l'entretien. Une tenue soignée est attendue.",
+          "proposed": "**Candidat :** PARK JIMIN\n**Formation :** Gestion (admission anticipée)\n**Statut :** Entretien programmé · vendredi 13 février, 10 h\n\nMerci de vous présenter au service des admissions à 9 h 45 avec votre carte d'étudiant. Prévoyez vingt minutes pour l'entretien. Une tenue soignée est attendue."
+        },
+        "es": {
+          "status": "REGISTER",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Use natural admissions instructions.",
+          "existing": "**Solicitante:** PARK JIMIN\n**Programa:** Administración de empresas (admisión anticipada)\n**Estado:** Entrevista programada · viernes 13 de febrero, 10:00\n\nPreséntate en el servicio de admisiones a las 09:45 con tu tarjeta de estudiante. Reserva veinte minutos para la entrevista. Se espera una vestimenta formal.",
+          "proposed": "**Solicitante:** PARK JIMIN\n**Programa:** Administración de empresas (admisión anticipada)\n**Estado:** Entrevista programada · viernes 13 de febrero, 10:00\n\nPreséntate en el servicio de admisiones a las 09:45 con tu tarjeta de estudiante. La entrevista durará unos veinte minutos. Acude con ropa formal."
+        }
+      }
+    },
+    {
+      "path": "localization/review/web-02.json",
+      "key": "web/w_courier_tip/title",
+      "platform": "Safari",
+      "record": "w_courier_tip",
+      "source": "Footage from 2025 Hanseong death surfaces after anonymous tip",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Des images de l'affaire Hanseong de 2025 refont surface après un signalement anonyme",
+          "proposed": "Des images de l'affaire Hanseong de 2025 refont surface après un signalement anonyme"
+        },
+        "es": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Salen a la luz imágenes del caso Hanseong de 2025 tras un aviso anónimo",
+          "proposed": "Salen a la luz imágenes del caso Hanseong de 2025 tras un aviso anónimo"
+        }
+      }
+    },
+    {
+      "path": "localization/review/web-02.json",
+      "key": "web/w_courier_tip/body",
+      "platform": "Safari",
+      "record": "w_courier_tip",
+      "source": "Video from a roof camera that Hanseong Academy said was not working on the night a scholarship student died in February 2025 has been sent to the school’s board, after an anonymous tip pointed to a backup server few knew existed.\n\nThe footage appears to show three students surrounding **Choi Sehyun**, 17, near the roof’s edge for most of a quarter of an hour, and one of them gesturing toward the drop. It then shows Choi alone at the edge for several minutes more.\n\nSources identified one of the three as **Park Jimin**, the Mayor’s son, who died at the same school last month.\n\nThe 2025 case was closed in three days.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Read title/body against English; no specific issue identified in this pass.",
+          "existing": "Les images d'une caméra du toit que le lycée Hanseong déclarait hors service la nuit du décès d'un élève boursier en février 2025 ont été transmises au conseil d'administration, après un signalement anonyme indiquant l'existence d'un serveur de sauvegarde connu de peu de personnes.\n\nLes images semblent montrer trois élèves entourant **Choi Sehyun**, 17 ans, près du bord du toit pendant près d'un quart d'heure, l'un d'eux faisant un geste en direction du vide. On voit ensuite Choi seul près du bord pendant plusieurs minutes supplémentaires.\n\nDes sources identifient l'un des trois élèves comme **Park Jimin**, fils du maire, décédé dans le même lycée le mois dernier.\n\nL'enquête de 2025 avait été classée en trois jours.",
+          "proposed": "Les images d'une caméra du toit que le lycée Hanseong déclarait hors service la nuit du décès d'un élève boursier en février 2025 ont été transmises au conseil d'administration, après un signalement anonyme indiquant l'existence d'un serveur de sauvegarde connu de peu de personnes.\n\nLes images semblent montrer trois élèves entourant **Choi Sehyun**, 17 ans, près du bord du toit pendant près d'un quart d'heure, l'un d'eux faisant un geste en direction du vide. On voit ensuite Choi seul près du bord pendant plusieurs minutes supplémentaires.\n\nDes sources identifient l'un des trois élèves comme **Park Jimin**, fils du maire, décédé dans le même lycée le mois dernier.\n\nL'enquête de 2025 avait été classée en trois jours."
+        },
+        "es": {
+          "status": "REGION",
+          "review": "AI editorial pass, not human verification",
+          "reason": "Use Spain technical vocabulary for backup server.",
+          "existing": "Se ha remitido a la junta directiva del colegio Hanseong una grabación de una cámara de la azotea que, según el centro, no funcionaba la noche en que murió un alumno becado en febrero de 2025. Un aviso anónimo señaló la existencia de un servidor de respaldo que pocos conocían.\n\nLas imágenes parecen mostrar a tres alumnos rodeando a **Choi Sehyun**, de 17 años, junto al borde de la azotea durante casi un cuarto de hora, mientras uno de ellos hace un gesto hacia el vacío. Después aparece Choi solo junto al borde durante varios minutos más.\n\nDiversas fuentes identifican a uno de los tres como **Park Jimin**, hijo del alcalde, fallecido el mes pasado en el mismo centro.\n\nEl caso de 2025 se cerró en tres días.",
+          "proposed": "Se ha remitido a la junta directiva del colegio Hanseong una grabación de una cámara de la azotea que, según el centro, no funcionaba la noche en que murió un alumno becado en febrero de 2025. Un aviso anónimo señaló la existencia de un servidor de copias de seguridad que pocos conocían.\n\nLas imágenes parecen mostrar a tres alumnos rodeando a **Choi Sehyun**, de 17 años, junto al borde de la azotea durante casi un cuarto de hora, mientras uno de ellos hace un gesto hacia el vacío. Después aparece Choi solo junto al borde durante varios minutos más.\n\nDiversas fuentes identifican a uno de los tres como **Park Jimin**, hijo del alcalde, fallecido el mes pasado en el mismo centro.\n\nEl caso de 2025 se cerró en tres días."
+        }
+      }
+    }
+  ]
+}

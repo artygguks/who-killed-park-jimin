@@ -203,6 +203,12 @@
 .appwin.native .iv-actions{border-radius:25px 25px 0 0;background:var(--mist);padding:11px 14px 32px}
 .appwin.native .iv-choices .chip{box-shadow:var(--rim);background:var(--surface)}
 .appwin.native .vm-symbol{display:grid;place-items:center;flex:none;width:39px;height:39px;margin-right:10px;color:#ed493c;background:var(--fill2);border-radius:13px}
+/* Localized recording titles can contain a long word at 320px. Keep the list and its header within the phone. */
+.appwin.native .vm .ltitle,.appwin.native .vm .gh{overflow-wrap:anywhere;white-space:normal}
+.appwin.native .vm .row{gap:8px;min-width:0}
+.appwin.native .vm .vm-symbol{margin-right:0}
+.appwin.native .vm .row .rv{flex:0 0 auto;max-width:none}
+.appwin.native .vm .row .rb{min-width:0;flex:1 1 0}
 .appwin.native .player .ptimes{font-variant-numeric:tabular-nums;color:var(--label2)}
 .appwin.native .player .wave .ph{border-radius:5px;transition:left .08s linear}
 .appwin.native .player .memo-speed select{color:var(--action);background:var(--surface);box-shadow:var(--rim);border:0;border-radius:24px;padding:7px 11px;font-size:16px}

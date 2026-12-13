@@ -8,7 +8,7 @@
       },
       "sub": {
         "source": "Student welfare room · adult of his choice present",
-        "es": "Sala de bienestar estudiantil · acompañado por un adulto de su elección",
+        "es": "Sala de orientación escolar · acompañado por un adulto de su elección",
         "fr": "Salle de vie scolaire · adulte de son choix présent"
       },
       "intro/0/x": {
@@ -18,7 +18,7 @@
       },
       "intro/1/x": {
         "source": "The bit about who got it taken down. Can I read what you wrote first?",
-        "es": "Lo de quién hizo que borraran la foto. ¿Puedo leer primero lo que escribió?",
+        "es": "Lo de quién consiguió que quitaran la foto. ¿Puedo leer primero lo que escribió?",
         "fr": "Le passage sur la personne qui a fait retirer la photo. Je peux d’abord lire ce que vous avez écrit ?"
       },
       "outro/0/x": {
@@ -43,7 +43,7 @@
       },
       "steps/1/claim/1/x": {
         "source": "He got it taken down. I told you that.",
-        "es": "Consiguió que la borraran. Ya se lo dije.",
+        "es": "Consiguió que la quitaran. Ya se lo dije.",
         "fr": "Il l’a fait enlever. Je vous l’ai déjà dit."
       },
       "steps/1/press/0/x": {
@@ -73,7 +73,7 @@
       },
       "steps/1/challenge/denial/0/x": {
         "source": "That’s Tae telling me it would go. Where do you want me to look?",
-        "es": "Ahí Tae me está diciendo que la van a borrar. ¿En qué parte quiere que me fije?",
+        "es": "Ahí Tae me está diciendo que la van a quitar. ¿En qué parte quiere que me fije?",
         "fr": "Là, c’est Tae qui dit qu’elle va disparaître. Vous voulez que je regarde quoi ?"
       },
       "steps/1/challenge/repair/0/x": {
@@ -173,7 +173,7 @@
       },
       "addenda/0/lines/0/x": {
         "source": "My name in the credits. I just carried a tripod, but he put me in there with everybody else. I wanted her to see it.",
-        "es": "Mi nombre en los créditos. Yo solo cargué un trípode, pero me puso ahí con todos los demás. Quería que ella lo viera.",
+        "es": "Mi nombre en los créditos. Yo solo llevé el trípode, pero me puso ahí con todos los demás. Quería que mi madre lo viera.",
         "fr": "Mon nom au générique. J'ai juste porté un trépied, mais il m'a mis avec tout le monde. Je voulais qu'elle le voie."
       }
     }
