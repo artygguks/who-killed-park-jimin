@@ -63,9 +63,11 @@
       const result={key,en:source,stale:[]};
       for(const lang of ['fr','es']){
         const edit=edits?.[lang];
-        const legacyValue=NS.M.frenchEdits?.[source], reviewed=bundled?.[3];
+        // An inline record value or a legacy French edit, unless a reviewed correction is tied
+        // to that exact value. Any later Writer change to it cancels the correction.
+        const legacyValue=inline??NS.M.frenchEdits?.[source], reviewed=bundled?.[3];
         const author=reviewed && reviewed[0]===legacyValue ? reviewed[1] : legacyValue;
-        const legacy=lang==='fr'?(inline??author):undefined;
+        const legacy=lang==='fr'?author:undefined;
         const stale=edit?edit.source!==source:bundled?bundled[0]!==source:legacy==null;
         if(stale)result.stale.push(lang);
         const text=edit?.value??legacy??bundled?.[index[lang]];

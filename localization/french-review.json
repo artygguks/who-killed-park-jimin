@@ -157,11 +157,15 @@
   },
   "c_jh/n2": {
     "author": "17 ans c'est fou tu deviens VIEUX",
-    "proposal": "17 ans déjà t'es un VIEUX"
+    "proposal": "17 ans c'est ouf tu deviens VIEUX",
+    "display": "17 ans c'est ouf tu deviens VIEUX",
+    "reason": "Native French pass (Claude, 13 Dec 2026): reads as written French, not a translation."
   },
   "c_jh/n8": {
     "author": "j'ai réussi à avoir la salle d'étude au 3e !! 17h ?",
-    "proposal": "j'ai réservé la salle de travail au 3e !! 17h ?"
+    "proposal": "j'ai eu la salle de travail du 3e !! 17h ?",
+    "display": "j'ai eu la salle de travail du 3e !! 17h ?",
+    "reason": "Native French pass (Claude, 13 Dec 2026): reads as written French, not a translation."
   },
   "c_jh/n20": {
     "author": "JOYEUX NOËL DIS À TA MÈRE QUE JE L'AIME 😭 ma mère a adoré l'écharpe aussi",
@@ -169,12 +173,15 @@
   },
   "c_jh/n24": {
     "author": "pq tu fais ça",
-    "proposal": "pq tu réagis comme ça"
+    "proposal": "pourquoi tu réagis comme ça",
+    "display": "pourquoi tu réagis comme ça",
+    "reason": "Native French pass (Claude, 13 Dec 2026): reads as written French, not a translation."
   },
   "c_jh/n29": {
     "author": "J'AI LES VANS !!! 3. gare à 19h le 20. je fais plus jamais ça",
-    "proposal": "J'AI LES MINIBUS !!! 3. gare à 19h le 20. plus jamais je fais ça",
-    "reason": "Vans repris dans la discussion de groupe, y compris les trois véhicules et l’heure du rendez-vous."
+    "proposal": "J'AI LES VANS !!! 3. rdv à la gare à 19h le 20. plus jamais je fais ça",
+    "display": "J'AI LES VANS !!! 3. rdv à la gare à 19h le 20. plus jamais je fais ça",
+    "reason": "Native French pass (Claude, 13 Dec 2026): reads as written French, not a translation."
   },
   "c_family/n1": {
     "author": "Vendredi 13, 16h. Photographe du Herald. Costume bleu marine et chemise blanche. J'enverrai la voiture.",
@@ -194,12 +201,15 @@
   },
   "c_jihyun/crane1": {
     "author": "hyung vite t'es fort aux pinces",
-    "proposal": "hyung vite t'es fort aux machines à pince",
-    "reason": "Le contexte de l’arcade suffit pour comprendre les pinces. Garder hyung."
+    "proposal": "hyung vite t'es fort aux machines à pinces ?",
+    "display": "hyung vite t'es fort aux machines à pinces ?",
+    "reason": "Native French pass (Claude, 13 Dec 2026): reads as written French, not a translation."
   },
   "c_jihyun/crane7": {
     "author": "j'ai peut-être utilisé mon argent du bus",
-    "proposal": "j'ai peut-être dépensé l'argent de mon bus"
+    "proposal": "j'ai peut-être utilisé l'argent du bus",
+    "display": "j'ai peut-être utilisé l'argent du bus",
+    "reason": "Native French pass (Claude, 13 Dec 2026): reads as written French, not a translation."
   },
   "c_jihyun/n9": {
     "author": "maman m'a pas demandé mdr",
@@ -207,12 +217,15 @@
   },
   "c_jihyun/extra_n2": {
     "author": "assieds-toi à côté de moi stp si papa est là ça va être herald herald herald",
-    "proposal": "mets-toi à côté de moi stp si papa est à côté ça va parler du herald h24"
+    "proposal": "mets-toi à côté de moi stp si papa s'assoit là ça va être herald herald herald",
+    "display": "mets-toi à côté de moi stp si papa s'assoit là ça va être herald herald herald",
+    "reason": "Native French pass (Claude, 13 Dec 2026): reads as written French, not a translation."
   },
   "c_jmom/perilla2": {
     "author": "oui apparemment mettre du shiso sur du pain fait de lui un chef",
-    "proposal": "ouais apparemment mettre du shiso sur du pain ça fait de lui un chef",
-    "reason": "Le message conserve la plaisanterie sur le pain. L’appellation familiale est maintenue."
+    "proposal": "ouais apparemment mettre une feuille de périlla sur une tartine ça fait de lui un chef",
+    "display": "ouais apparemment mettre une feuille de périlla sur une tartine ça fait de lui un chef",
+    "reason": "Native French pass (Claude, 13 Dec 2026): reads as written French, not a translation."
   },
   "c_jmom/n1": {
     "author": "Mme Choi m'a dit qu'elle t'avait laissé ton petit-déjeuner au frigo et qu'il était encore là à son retour. Tu as mangé ?",
@@ -220,7 +233,9 @@
   },
   "c_jmom/n3": {
     "author": "Ton père a les audiences budgétaires qui approchent. Essaie de ne pas te disputer avec lui cette semaine.",
-    "proposal": "Ton père a bientôt les débats sur le budget. Essaie de ne pas te disputer avec lui cette semaine."
+    "proposal": "Ton père a bientôt les séances sur le budget. Essaie de ne pas te disputer avec lui cette semaine.",
+    "display": "Ton père a bientôt les séances sur le budget. Essaie de ne pas te disputer avec lui cette semaine.",
+    "reason": "Native French pass (Claude, 13 Dec 2026): reads as written French, not a translation."
   },
   "c_jmom/n5": {
     "author": "D'accord. Il y a des fruits dans ton sac, mange-les aujourd'hui ❤️",
@@ -232,20 +247,27 @@
   },
   "c_appa/n2": {
     "author": "Merci, Père. Je les ferai transmettre.",
-    "proposal": "Merci, père. Je les ferai transmettre.",
-    "reason": "La majuscule à Père marque la distance de Jimin."
+    "proposal": "Merci, père. Je les ferai envoyer.",
+    "display": "Merci, père. Je les ferai envoyer.",
+    "reason": "Native French pass (Claude, 13 Dec 2026): reads as written French, not a translation."
   },
   "c_jt/n8": {
     "author": "j'ai juste été pris en option calme-toi",
-    "proposal": "c'est juste une option calme-toi"
+    "proposal": "c'est juste une option calme-toi",
+    "display": "c'est juste une option calme-toi",
+    "reason": "Native French pass (Claude, 13 Dec 2026): reads as written French, not a translation."
   },
   "c_center/n1": {
     "author": "UN AN AVANT D'ÊTRE EN TERMINALE",
-    "proposal": "PLUS QU'UN AN AVANT LA TERMINALE"
+    "proposal": "PLUS QU'UN AN ET ON EST EN TERMINALE",
+    "display": "PLUS QU'UN AN ET ON EST EN TERMINALE",
+    "reason": "Native French pass (Claude, 13 Dec 2026): reads as written French, not a translation."
   },
   "c_center/n2": {
     "author": "comme si tu te comportais pas déjà comme un terminale",
-    "proposal": "comme si tu te prenais pas déjà pour un terminale"
+    "proposal": "comme si tu faisais pas déjà le grand",
+    "display": "comme si tu faisais pas déjà le grand",
+    "reason": "Native French pass (Claude, 13 Dec 2026): reads as written French, not a translation."
   },
   "c_center/n12": {
     "author": "j'ai même pas parlé si fort 😭",
@@ -253,16 +275,21 @@
   },
   "c_center/n13": {
     "author": "il a ENCORE corrigé lee en maths aujourd'hui au fait",
-    "proposal": "au fait il a ENCORE repris lee en maths aujourd'hui"
+    "proposal": "au fait il a ENCORE repris lee en maths aujourd'hui",
+    "display": "au fait il a ENCORE repris lee en maths aujourd'hui",
+    "reason": "Native French pass (Claude, 13 Dec 2026): reads as written French, not a translation."
   },
   "c_center/n19": {
     "author": "il a dû retourner jusqu'à sa chambre comme ça. vous êtes vraiment gênants",
-    "proposal": "il a dû retourner jusqu'à sa chambre comme ça. vous faites vraiment honte",
-    "reason": "Garder l’objection de Seoyoung sans durcir le reproche."
+    "proposal": "il a dû retraverser tout le bâtiment jusqu'à sa chambre comme ça. vous êtes vraiment la honte",
+    "display": "il a dû retraverser tout le bâtiment jusqu'à sa chambre comme ça. vous êtes vraiment la honte",
+    "reason": "Native French pass (Claude, 13 Dec 2026): reads as written French, not a translation."
   },
   "c_center/n20": {
     "author": "ok seoyoung on t'a entendue",
-    "proposal": "ok seoyoung on a compris"
+    "proposal": "ok seoyoung c'est bon on a compris",
+    "display": "ok seoyoung c'est bon on a compris",
+    "reason": "Native French pass (Claude, 13 Dec 2026): reads as written French, not a translation."
   },
   "c_center/n23": {
     "author": "ramène l'enceinte cette fois putain",
@@ -270,21 +297,27 @@
   },
   "c_center/n44": {
     "author": "maison au bord de mer le 20. 30 personnes MAX. invitez personne avant que j'envoie la liste. hobi a les vans",
-    "proposal": "maison au bord de la mer le 20. 30 personnes MAX. invitez personne tant que j'ai pas envoyé la liste. hobi s'occupe des minibus",
-    "reason": "Même vocabulaire que la réservation de Hoseok. Maintenir le plafond de trente personnes."
+    "proposal": "maison à la mer le 20. 30 personnes MAX. vous invitez personne tant que j'ai pas envoyé la liste. hobi s'occupe des vans",
+    "display": "maison à la mer le 20. 30 personnes MAX. vous invitez personne tant que j'ai pas envoyé la liste. hobi s'occupe des vans",
+    "reason": "Native French pass (Claude, 13 Dec 2026): reads as written French, not a translation."
   },
   "c_center/n45": {
     "author": "PQ C'EST TOUJOURS MOI QUI GÈRE LES VANS 😭",
-    "proposal": "PQ C'EST TOUJOURS MOI QUI DOIS GÉRER LES MINIBUS 😭",
-    "reason": "Écho direct au message sur les vans."
+    "proposal": "POURQUOI C'EST TOUJOURS MOI LES VANS 😭",
+    "display": "POURQUOI C'EST TOUJOURS MOI LES VANS 😭",
+    "reason": "Native French pass (Claude, 13 Dec 2026): reads as written French, not a translation."
   },
   "c_center/n47": {
     "author": "je gère",
-    "proposal": "je m'en occupe"
+    "proposal": "je m'en occupe",
+    "display": "je m'en occupe",
+    "reason": "Native French pass (Claude, 13 Dec 2026): reads as written French, not a translation."
   },
   "c_center/n48": {
     "author": "quelqu'un peut ME DIRE si c'est lui svp",
-    "proposal": "quelqu'un peut me dire SVP si c'est lui"
+    "proposal": "quelqu'un peut me dire si c'est lui SVP",
+    "display": "quelqu'un peut me dire si c'est lui SVP",
+    "reason": "Native French pass (Claude, 13 Dec 2026): reads as written French, not a translation."
   },
   "c_center/n50": {
     "author": "La police est dans la cour. Quelqu'un l'a vu ?",
@@ -645,7 +678,9 @@
   },
   "c_tk/n3": {
     "author": "liste de classe. désolé si c'est bizarre",
-    "proposal": "la liste de la classe. désolé si c'est bizarre"
+    "proposal": "la liste de la classe. désolé si c'est chelou",
+    "display": "la liste de la classe. désolé si c'est chelou",
+    "reason": "Native French pass (Claude, 13 Dec 2026): reads as written French, not a translation."
   },
   "c_tk/n4": {
     "author": "nonnon tkt 😭",
@@ -653,7 +688,9 @@
   },
   "c_tk/n8": {
     "author": "ils vont pas t'emmerder aussi du coup ??",
-    "proposal": "mais ils vont pas t'embêter toi aussi du coup ??"
+    "proposal": "mais ils vont pas te faire chier toi aussi du coup ??",
+    "display": "mais ils vont pas te faire chier toi aussi du coup ??",
+    "reason": "Native French pass (Claude, 13 Dec 2026): reads as written French, not a translation."
   },
   "c_tk/freethrow1": {
     "author": "j'en ai mis 9 d'affilée aujourd'hui !!!!",
@@ -661,7 +698,9 @@
   },
   "c_tk/freethrow2": {
     "author": "il s'est passé quoi au 10e",
-    "proposal": "et le dixième"
+    "proposal": "et le 10e alors",
+    "display": "et le 10e alors",
+    "reason": "Native French pass (Claude, 13 Dec 2026): reads as written French, not a translation."
   },
   "c_tk/freethrow4": {
     "author": "il a rebondi et je me le suis pris dans le nez 😐",
@@ -669,20 +708,27 @@
   },
   "c_tk/n10": {
     "author": "mr lee avait UNE HEURE ENTIÈRE pq t'as mis 4 minutes",
-    "proposal": "m lee nous a laissé UNE HEURE pq t'as mis 4 minutes",
-    "reason": "Le texto reprend le nom du professeur tel que saisi. Le contraste une heure contre quatre minutes est conservé."
+    "proposal": "lee nous a donné UNE HEURE ENTIÈRE pourquoi t'as mis 4 minutes",
+    "display": "lee nous a donné UNE HEURE ENTIÈRE pourquoi t'as mis 4 minutes",
+    "reason": "Native French pass (Claude, 13 Dec 2026): reads as written French, not a translation."
   },
   "c_tk/n11": {
     "author": "jsp j'ai lu la question",
-    "proposal": "jsp j'ai lu l'énoncé"
+    "proposal": "jsp j'ai lu l'énoncé",
+    "display": "jsp j'ai lu l'énoncé",
+    "reason": "Native French pass (Claude, 13 Dec 2026): reads as written French, not a translation."
   },
   "c_tk/n14": {
     "author": "hyung le 7 😭 aide",
-    "proposal": "hyung le 7 😭 à l'aide"
+    "proposal": "hyung le 7 😭 à l'aide",
+    "display": "hyung le 7 😭 à l'aide",
+    "reason": "Native French pass (Claude, 13 Dec 2026): reads as written French, not a translation."
   },
   "c_tk/n21": {
     "author": "je déteste de nouveau les maths au fait",
-    "proposal": "au fait je redéteste les maths"
+    "proposal": "au fait je redéteste les maths",
+    "display": "au fait je redéteste les maths",
+    "reason": "Native French pass (Claude, 13 Dec 2026): reads as written French, not a translation."
   },
   "c_tk/n23": {
     "author": "J'AI FINIIII",
@@ -690,7 +736,9 @@
   },
   "c_tk/n25": {
     "author": "le gars d'à côté passe encore cette chanson. je connais toutes les paroles maintenant",
-    "proposal": "le mec d'à côté passe encore cette chanson. je connais toutes les paroles maintenant"
+    "proposal": "le mec d'à côté remet encore cette chanson. je connais toutes les paroles maintenant",
+    "display": "le mec d'à côté remet encore cette chanson. je connais toutes les paroles maintenant",
+    "reason": "Native French pass (Claude, 13 Dec 2026): reads as written French, not a translation."
   },
   "c_tk/n31": {
     "author": "Ils m'ont dit que je devais voir les inspecteurs après manger",
@@ -708,24 +756,33 @@
   },
   "c_tmom/n5j": {
     "author": "D'accord. Décroche si je t'appelle s'il te plaît",
-    "proposal": "D'accord. Décroche si je t'appelle, s'il te plaît"
+    "proposal": "D'accord. Réponds si je t'appelle, s'il te plaît",
+    "display": "D'accord. Réponds si je t'appelle, s'il te plaît",
+    "reason": "Native French pass (Claude, 13 Dec 2026): reads as written French, not a translation."
   },
   "c_ty/amp4": {
     "author": "j'avais démonté tout le truc avant de comprendre",
-    "proposal": "j'ai démonté le truc entier avant de comprendre"
+    "proposal": "j'avais démonté tout le truc avant de comprendre ça",
+    "display": "j'avais démonté tout le truc avant de comprendre ça",
+    "reason": "Native French pass (Claude, 13 Dec 2026): reads as written French, not a translation."
   },
   "c_ty/amp5": {
     "author": "ok moins gênant du coup",
-    "proposal": "ok j'ai moins honte alors"
+    "proposal": "ok c'est moins la honte du coup",
+    "display": "ok c'est moins la honte du coup",
+    "reason": "Native French pass (Claude, 13 Dec 2026): reads as written French, not a translation."
   },
   "c_ty/n6": {
     "author": "j'ai dit qu'il avait des plans pour la semaine prochaine. c'est ce que je savais",
-    "proposal": "j'ai dit qu'il avait des trucs prévus la semaine prochaine. c'est ce que je savais",
-    "reason": "Ne pas faire des projets de la semaine suivante une certitude sur l’état de Jimin."
+    "proposal": "j'ai dit qu'il avait des projets pour la semaine d'après. c'est tout ce que je savais",
+    "display": "j'ai dit qu'il avait des projets pour la semaine d'après. c'est tout ce que je savais",
+    "reason": "Native French pass (Claude, 13 Dec 2026): reads as written French, not a translation."
   },
   "c_ty/y_t2": {
     "author": "comment tu sais pour ça",
-    "proposal": "comment tu sais ça"
+    "proposal": "comment tu sais ça toi",
+    "display": "comment tu sais ça toi",
+    "reason": "Native French pass (Claude, 13 Dec 2026): reads as written French, not a translation."
   },
   "c_i_borrow/credits1": {
     "author": "ma mère a vu ta story et elle croit que j'ai fait le film 😭 le générique défile trop vite",
@@ -737,12 +794,15 @@
   },
   "c_i_borrow/credits4": {
     "author": "oui je me souviens",
-    "proposal": "ouais je m'en souviens"
+    "proposal": "ouais je me souviens",
+    "display": "ouais je me souviens",
+    "reason": "Native French pass (Claude, 13 Dec 2026): reads as written French, not a translation."
   },
   "c_i_borrow/credits5": {
     "author": "tu peux m'envoyer la photo du film par contre elle veut la garder",
-    "proposal": "tu peux m'envoyer le photogramme quand même elle veut le garder",
-    "reason": "Photo du film est plus spontané entre amis que photogramme."
+    "proposal": "par contre tu peux m'envoyer l'image du film elle veut la garder",
+    "display": "par contre tu peux m'envoyer l'image du film elle veut la garder",
+    "reason": "Native French pass (Claude, 13 Dec 2026): reads as written French, not a translation."
   },
   "c_i_borrow/n1": {
     "author": "ton écharpe était sur ma chaise au fait",
@@ -750,7 +810,9 @@
   },
   "c_i_borrow/n5": {
     "author": "je l'ai mise dans mon sac. ils déplacent les chaises le vendredi pour le ménage",
-    "proposal": "je l'ai mise dans mon sac. ils déplacent les chaises pour le ménage le vendredi"
+    "proposal": "je l'ai mise dans mon sac. ils bougent les chaises le vendredi pour le ménage",
+    "display": "je l'ai mise dans mon sac. ils bougent les chaises le vendredi pour le ménage",
+    "reason": "Native French pass (Claude, 13 Dec 2026): reads as written French, not a translation."
   },
   "c_sms_contactsheet/n1": {
     "author": "hey c'est toi qui as pris la photo de midi ? quelqu'un m'a demandé",
@@ -861,5 +923,143 @@
     "author": "j'ai mute score. enfin libre",
     "proposal": "score masqué. je suis libre",
     "reason": "Conserver le nom abrégé et le verbe mute du message privé."
+  },
+  "c_center/n3": {
+    "author": "12h30 table du milieu. hobi sois à l'heure stp",
+    "proposal": "12h30 table du milieu. hobi à l'heure stp",
+    "display": "12h30 table du milieu. hobi à l'heure stp",
+    "reason": "Native French pass (Claude, 13 Dec 2026): reads as written French, not a translation."
+  },
+  "c_center/n4": {
+    "author": "J'AI ÉTÉ EN RETARD UNE FOIS",
+    "proposal": "J'AI ÉTÉ EN RETARD UNE SEULE FOIS",
+    "display": "J'AI ÉTÉ EN RETARD UNE SEULE FOIS",
+    "reason": "Native French pass (Claude, 13 Dec 2026): reads as written French, not a translation."
+  },
+  "c_center/n10": {
+    "author": "seoyoung c'est une photo de lui en train de lire calme-toi",
+    "proposal": "seoyoung c'est juste une photo de lui qui lit détends-toi",
+    "display": "seoyoung c'est juste une photo de lui qui lit détends-toi",
+    "reason": "Native French pass (Claude, 13 Dec 2026): reads as written French, not a translation."
+  },
+  "c_center/n46": {
+    "author": "yoongi vient",
+    "proposal": "yoongi vient ?",
+    "display": "yoongi vient ?",
+    "reason": "Native French pass (Claude, 13 Dec 2026): reads as written French, not a translation."
+  },
+  "c_center/n52": {
+    "author": "arrête. stp",
+    "proposal": "non. stp",
+    "display": "non. stp",
+    "reason": "Native French pass (Claude, 13 Dec 2026): reads as written French, not a translation."
+  },
+  "c_i_borrow/credits3": {
+    "author": "j'ai littéralement juste tenu le trépied",
+    "proposal": "j'ai juste tenu le trépied",
+    "display": "j'ai juste tenu le trépied",
+    "reason": "Native French pass (Claude, 13 Dec 2026): reads as written French, not a translation."
+  },
+  "c_jihyun/n1": {
+    "author": "hyung je dois faire un pont pour vendredi et ce truc tient PAS",
+    "proposal": "hyung je dois faire un pont pour vendredi et ce truc tient PAS DEBOUT",
+    "display": "hyung je dois faire un pont pour vendredi et ce truc tient PAS DEBOUT",
+    "reason": "Native French pass (Claude, 13 Dec 2026): reads as written French, not a translation."
+  },
+  "c_jihyun/n5": {
+    "author": "att en vrai c'est plutôt bien",
+    "proposal": "att en vrai c'est plutôt pas mal",
+    "display": "att en vrai c'est plutôt pas mal",
+    "reason": "Native French pass (Claude, 13 Dec 2026): reads as written French, not a translation."
+  },
+  "c_jihyun/n6": {
+    "author": "corrige les flèches et c'est bon. recommence pas",
+    "proposal": "corrige les flèches et c'est bon. recommence pas tout",
+    "display": "corrige les flèches et c'est bon. recommence pas tout",
+    "reason": "Native French pass (Claude, 13 Dec 2026): reads as written French, not a translation."
+  },
+  "c_jihyun/crane2": {
+    "author": "non pq",
+    "proposal": "non pourquoi",
+    "display": "non pourquoi",
+    "reason": "Native French pass (Claude, 13 Dec 2026): reads as written French, not a translation."
+  },
+  "c_jihyun/crane5": {
+    "author": "ok j'ai plus d'argent",
+    "proposal": "bon j'ai plus de sous",
+    "display": "bon j'ai plus de sous",
+    "reason": "Native French pass (Claude, 13 Dec 2026): reads as written French, not a translation."
+  },
+  "c_jihyun/crane8": {
+    "author": "reste près des portes. je viens te chercher",
+    "proposal": "reste près des portes. j'arrive",
+    "display": "reste près des portes. j'arrive",
+    "reason": "Native French pass (Claude, 13 Dec 2026): reads as written French, not a translation."
+  },
+  "c_jmom/perilla4": {
+    "author": "mdr j'en ai redemandé",
+    "proposal": "mdr j'en ai repris",
+    "display": "mdr j'en ai repris",
+    "reason": "Native French pass (Claude, 13 Dec 2026): reads as written French, not a translation."
+  },
+  "c_jt/n1": {
+    "author": "viens ma mère a fait assez de japchae pour tout le lycée",
+    "proposal": "viens chez moi ma mère a fait du japchae pour tout le lycée",
+    "display": "viens chez moi ma mère a fait du japchae pour tout le lycée",
+    "reason": "Native French pass (Claude, 13 Dec 2026): reads as written French, not a translation."
+  },
+  "c_jt/n3": {
+    "author": "t'es mon préféré au fait dis pas à hobi",
+    "proposal": "t'es mon préféré au fait le dis pas à hobi",
+    "display": "t'es mon préféré au fait le dis pas à hobi",
+    "reason": "Native French pass (Claude, 13 Dec 2026): reads as written French, not a translation."
+  },
+  "c_jt/n4": {
+    "author": "tu lui as dit ça hier",
+    "proposal": "tu lui as dit la même hier",
+    "display": "tu lui as dit la même hier",
+    "reason": "Native French pass (Claude, 13 Dec 2026): reads as written French, not a translation."
+  },
+  "c_jt/n9": {
+    "author": "jsuis content pour toi connard",
+    "proposal": "jsuis trop content pour toi abruti",
+    "display": "jsuis trop content pour toi abruti",
+    "reason": "Native French pass (Claude, 13 Dec 2026): reads as written French, not a translation."
+  },
+  "c_jt/n20": {
+    "author": "tae va dormir",
+    "proposal": "tae va te coucher",
+    "display": "tae va te coucher",
+    "reason": "Native French pass (Claude, 13 Dec 2026): reads as written French, not a translation."
+  },
+  "c_jt/n28": {
+    "author": "jae m'a dit que tu l'avais carrément APPELÉ pour la photo de midi",
+    "proposal": "jae dit que tu l'as carrément APPELÉ pour la photo du midi",
+    "display": "jae dit que tu l'as carrément APPELÉ pour la photo du midi",
+    "reason": "Native French pass (Claude, 13 Dec 2026): reads as written French, not a translation."
+  },
+  "c_tk/n6": {
+    "author": "non. c'est juste des cons",
+    "proposal": "non. c'est juste des connards",
+    "display": "non. c'est juste des connards",
+    "reason": "Native French pass (Claude, 13 Dec 2026): reads as written French, not a translation."
+  },
+  "c_yoongi/y_sep1": {
+    "author": "soirée samedi prochain. t'es dispo ?",
+    "proposal": "un truc samedi prochain. t'es dispo ?",
+    "display": "un truc samedi prochain. t'es dispo ?",
+    "reason": "Native French pass (Claude, 13 Dec 2026): reads as written French, not a translation."
+  },
+  "c_yoongi/y_dec5": {
+    "author": "détends-toi mdr. à plus le 19",
+    "proposal": "relax mdr. on se voit le 19",
+    "display": "relax mdr. on se voit le 19",
+    "reason": "Native French pass (Claude, 13 Dec 2026): reads as written French, not a translation."
+  },
+  "c_yoongi/y_8d": {
+    "author": "le 20. comme d'hab. redis-moi d'ici vendredi",
+    "proposal": "le 20. comme d'hab. dis-moi d'ici vendredi",
+    "display": "le 20. comme d'hab. dis-moi d'ici vendredi",
+    "reason": "Native French pass (Claude, 13 Dec 2026): reads as written French, not a translation."
   }
 }
