@@ -1,0 +1,57 @@
+# Temporary release verification for #145 (Claude). Runs only on this branch; never merged.
+name: WebKit release verification
+on:
+  push:
+    branches: [claude/webkit-verify-145]
+permissions:
+  contents: read
+jobs:
+  webkit:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Build release (strict)
+        run: WKPJ_STRICT_LOCALIZATION=1 bash scripts/check.sh
+      - name: Install Playwright WebKit
+        run: |
+          set -o pipefail
+          mkdir -p /tmp/pw && cd /tmp/pw && npm init -y >/dev/null
+          npm i playwright@1.63.0 > /tmp/pw-i.log 2>&1 || { tail -15 /tmp/pw-i.log | while read -r l; do echo "::error title=npm::$l"; done; exit 1; }
+          npx playwright install --with-deps webkit chromium > /tmp/pw-b.log 2>&1 || { tail -15 /tmp/pw-b.log | while read -r l; do echo "::error title=install::$l"; done; exit 1; }
+          echo "PLAYWRIGHT=/tmp/pw/node_modules/playwright" >> "$GITHUB_ENV"
+      - name: Serve builds
+        run: |
+          (cd _site && python3 -m http.server 8765 >/dev/null 2>&1 &)
+          (cd writer-preview && python3 -m http.server 8766 >/dev/null 2>&1 &)
+          sleep 2
+      - name: "WebKit mobile: six routes (EN/FR/ES x canon/alt)"
+        env: { BASE_URL: 'http://127.0.0.1:8765/', BROWSER: webkit, MOBILE: '1' }
+        run: node test/browser/trilingual.spec.js 2>&1 | tee /tmp/out.log; rc=${PIPESTATUS[0]}; grep -E 'PASS|Error|rror:|expected|actual' /tmp/out.log | head -12 | while read -r l; do echo "::notice title=trilingual.spec.js::$l"; done; exit $rc
+      - name: "WebKit: localized search, passwords, saved language"
+        if: always()
+        env: { BASE_URL: 'http://127.0.0.1:8765/', BROWSER: webkit }
+        run: node test/browser/trilingual-search.spec.js 2>&1 | tee /tmp/out.log; rc=${PIPESTATUS[0]}; grep -E 'PASS|Error|rror:|expected|actual' /tmp/out.log | head -12 | while read -r l; do echo "::notice title=trilingual-search.spec.js::$l"; done; exit $rc
+      - name: "WebKit: Writer EN/FR/ES edits, 375/1280, reload, export"
+        if: always()
+        env: { BROWSER: webkit }
+        run: node test/browser/trilingual-writer.spec.js 2>&1 | tee /tmp/out.log; rc=${PIPESTATUS[0]}; grep -E 'PASS|Error|rror:|expected|actual' /tmp/out.log | head -12 | while read -r l; do echo "::notice title=trilingual-writer.spec.js::$l"; done; exit $rc
+      - name: "WebKit: design system (native/third-party, board zoom, 320px)"
+        if: always()
+        env: { BASE_URL: 'http://127.0.0.1:8765/', BROWSER: webkit }
+        run: node test/browser/design-system.spec.js 2>&1 | tee /tmp/out.log; rc=${PIPESTATUS[0]}; grep -E 'PASS|Error|rror:|expected|actual' /tmp/out.log | head -12 | while read -r l; do echo "::notice title=design-system.spec.js::$l"; done; exit $rc
+      - name: "WebKit: photo library and carousel"
+        if: always()
+        env: { BASE_URL: 'http://127.0.0.1:8765/', BROWSER: webkit }
+        run: node test/browser/photo-library.spec.js 2>&1 | tee /tmp/out.log; rc=${PIPESTATUS[0]}; grep -E 'PASS|Error|rror:|expected|actual' /tmp/out.log | head -12 | while read -r l; do echo "::notice title=photo-library.spec.js::$l"; done; exit $rc
+      - name: "Live Pages bytes equal this build"
+        if: always()
+        run: |
+          for f in index.html player-experience.js; do
+            curl -fsS "https://artygguks.github.io/who-killed-park-jimin/$f?cb=$RANDOM" -o live.tmp
+            a=$(sha256sum live.tmp | cut -c1-64); b=$(sha256sum _site/$f | cut -c1-64)
+            echo "::notice title=$f::live $a build $b"; test "$a" = "$b"
+          done
