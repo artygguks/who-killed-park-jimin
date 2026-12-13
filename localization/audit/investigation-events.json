@@ -1,0 +1,1302 @@
+{
+  "baseline": "d043fccea48fa754e1bbb868d3e81143517c832c",
+  "scope": "Contextual textual AI review; not human native-speaker certification. Effective French calculated from legacy map and exact-value guards on this snapshot.",
+  "fields": 68,
+  "languageValues": 136,
+  "changed": 17,
+  "protected": 4,
+  "rows": [
+    {
+      "key": "events/e_start/do/0/x",
+      "source": "Lab still can’t get into his phone. Six digits.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Le labo arrive toujours pas à déverrouiller son téléphone. Six chiffres.",
+          "proposed": "Le labo arrive toujours pas à déverrouiller son téléphone. Six chiffres.",
+          "effective": "Le labo arrive toujours pas à déverrouiller son téléphone. Six chiffres."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "El laboratorio sigue sin poder desbloquear su teléfono. Seis cifras.",
+          "proposed": "El laboratorio sigue sin poder desbloquear su teléfono. Seis cifras."
+        }
+      }
+    },
+    {
+      "key": "events/e_start/do/1/x",
+      "source": "His mother says he used his little brother’s birthday for everything. Year, month, day. She couldn’t give us more today.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "D’après sa mère, il utilisait la date de naissance de son petit frère pour tout. Année, mois, jour. Elle a pas pu nous en dire plus aujourd’hui.",
+          "proposed": "D’après sa mère, il utilisait la date de naissance de son petit frère pour tout. Année, mois, jour. Elle a pas pu nous en dire plus aujourd’hui.",
+          "effective": "D’après sa mère, il utilisait la date de naissance de son petit frère pour tout. Année, mois, jour. Elle a pas pu nous en dire plus aujourd’hui."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Su madre dice que usaba la fecha de nacimiento de su hermano menor para todo. Año, mes y día. Hoy no pudo decirnos más.",
+          "proposed": "Su madre dice que usaba la fecha de nacimiento de su hermano menor para todo. Año, mes y día. Hoy no pudo decirnos más."
+        }
+      }
+    },
+    {
+      "key": "events/e_start/do/2/x",
+      "source": "Park Jimin’s iPhone has been added to the case. Locked · six-digit passcode.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "iPhone de Park Jimin ajouté au dossier. Verrouillé · code à six chiffres.",
+          "proposed": "iPhone de Park Jimin ajouté au dossier. Verrouillé · code à six chiffres.",
+          "effective": "iPhone de Park Jimin ajouté au dossier. Verrouillé · code à six chiffres."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Se ha incorporado al expediente el iPhone de Park Jimin. Bloqueado · código de seis cifras.",
+          "proposed": "Se ha incorporado al expediente el iPhone de Park Jimin. Bloqueado · código de seis cifras."
+        }
+      }
+    },
+    {
+      "key": "events/e_h_in/do/0/x",
+      "source": "The backup includes his messages and a few other apps. Check his copy of the group chat against Jimin's.",
+      "locales": {
+        "fr": {
+          "status": "AUTHOR_REVIEW",
+          "reason": "Preserve higher-priority French wording; bundled proposal differs.",
+          "existing": "On a ses messages et quelques applis. Compare sa copie de la conversation de groupe avec celle de Jimin.",
+          "proposed": "On a ses messages et quelques applis. Compare sa copie de la conversation de groupe avec celle de Jimin.",
+          "effective": "La sauvegarde contient ses messages et quelques autres applications. Compare sa version de la conversation de groupe à celle de Jimin."
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Contextual register, regional phrasing or evidence terminology adjustment.",
+          "existing": "La copia incluye sus mensajes y algunas aplicaciones. Compara su versión del chat de grupo con la de Jimin.",
+          "proposed": "La copia de seguridad incluye sus mensajes y algunas aplicaciones. Compara su versión del chat de grupo con la de Jimin."
+        }
+      }
+    },
+    {
+      "key": "events/e_t_in/do/0/x",
+      "source": "I’m in Taehyung’s phone.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "J’ai accès au téléphone de Taehyung.",
+          "proposed": "J’ai accès au téléphone de Taehyung.",
+          "effective": "J’ai accès au téléphone de Taehyung."
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Contextual register, regional phrasing or evidence terminology adjustment.",
+          "existing": "Estoy en el teléfono de Taehyung.",
+          "proposed": "Ya tengo acceso al teléfono de Taehyung."
+        }
+      }
+    },
+    {
+      "key": "events/e_t_in/do/1/x",
+      "source": "I won’t ask what the date was.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Je vais pas te demander quelle date c’était.",
+          "proposed": "Je vais pas te demander quelle date c’était.",
+          "effective": "Je vais pas te demander quelle date c’était."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "No te voy a preguntar qué fecha era.",
+          "proposed": "No te voy a preguntar qué fecha era."
+        }
+      }
+    },
+    {
+      "key": "events/e_s_in/do/0/x",
+      "source": "I’m opening Sehyun’s phone too.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "J’ouvre aussi celui de Sehyun.",
+          "proposed": "J’ouvre aussi celui de Sehyun.",
+          "effective": "J’ouvre aussi celui de Sehyun."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Voy a abrir también el teléfono de Sehyun.",
+          "proposed": "Voy a abrir también el teléfono de Sehyun."
+        }
+      }
+    },
+    {
+      "key": "events/e_s_in/do/1/x",
+      "source": "Only use what we need for the case. He was a kid.",
+      "locales": {
+        "fr": {
+          "status": "AUTHOR_REVIEW",
+          "reason": "Preserve higher-priority French wording; bundled proposal differs.",
+          "existing": "Prends juste ce qu’il nous faut pour l’enquête. C’était un gamin.",
+          "proposed": "Prends juste ce qu’il nous faut pour l’enquête. C’était un gamin.",
+          "effective": "Utilise uniquement ce dont on a besoin pour l'enquête. C'était un gamin."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Usa solo lo que haga falta para el caso. Era un niño.",
+          "proposed": "Usa solo lo que haga falta para el caso. Era un niño."
+        }
+      }
+    },
+    {
+      "key": "events/e_nj_file/do/1/x",
+      "source": "I've pulled the 2025 file. Check your inbox.",
+      "locales": {
+        "fr": {
+          "status": "AUTHOR_REVIEW",
+          "reason": "Preserve higher-priority French wording; bundled proposal differs.",
+          "existing": "J’ai ressorti le dossier de 2025. Regarde tes mails.",
+          "proposed": "J’ai ressorti le dossier de 2025. Regarde tes mails.",
+          "effective": "J'ai récupéré le dossier de 2025. Regarde tes mails."
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Contextual register, regional phrasing or evidence terminology adjustment.",
+          "existing": "Recuperé el expediente de 2025. Revisa tu correo.",
+          "proposed": "He recuperado el expediente de 2025. Mira tu correo."
+        }
+      }
+    },
+    {
+      "key": "events/e_nj_file/do/2/x",
+      "source": "Look at the names at the top of the closure report.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Regarde les noms en haut du rapport de classement.",
+          "proposed": "Regarde les noms en haut du rapport de classement.",
+          "effective": "Regarde les noms en haut du rapport de classement."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Fíjate en los nombres que figuran al principio del informe de cierre.",
+          "proposed": "Fíjate en los nombres que figuran al principio del informe de cierre."
+        }
+      }
+    },
+    {
+      "key": "events/e_nj_file/do/3/x",
+      "source": "Park closed it. The second signature is mine.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "C’est Park qui a classé l’affaire. La deuxième signature, c’est la mienne.",
+          "proposed": "C’est Park qui a classé l’affaire. La deuxième signature, c’est la mienne.",
+          "effective": "C’est Park qui a classé l’affaire. La deuxième signature, c’est la mienne."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Park cerró el caso. La segunda firma es mía.",
+          "proposed": "Park cerró el caso. La segunda firma es mía."
+        }
+      }
+    },
+    {
+      "key": "events/e_nj_file/do/4/x",
+      "source": "I want to know what the school had on the bullying when I signed that. There’s nothing in our copy.",
+      "locales": {
+        "fr": {
+          "status": "REWRITE",
+          "reason": "Contextual register, regional phrasing or evidence terminology adjustment.",
+          "existing": "Je veux savoir ce que le lycée avait sur le harcèlement quand j’ai signé. Dans notre exemplaire, il y a rien.",
+          "proposed": "Je veux savoir ce que le lycée savait du harcèlement quand j'ai signé. Dans notre exemplaire, il y a rien.",
+          "effective": "Je veux savoir ce que le lycée savait du harcèlement quand j'ai signé. Dans notre exemplaire, il y a rien."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Quiero saber qué constaba en el colegio sobre el acoso cuando firmé. En nuestra copia no hay nada.",
+          "proposed": "Quiero saber qué constaba en el colegio sobre el acoso cuando firmé. En nuestra copia no hay nada."
+        }
+      }
+    },
+    {
+      "key": "events/e_nj_file/do/5/x",
+      "source": "Go home, Namjoon.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Rentre chez toi, Namjoon.",
+          "proposed": "Rentre chez toi, Namjoon.",
+          "effective": "Rentre chez toi, Namjoon."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Vete a casa, Namjoon.",
+          "proposed": "Vete a casa, Namjoon."
+        }
+      }
+    },
+    {
+      "key": "events/e_sj_in/do/0/x",
+      "source": "Did the lab finish with my phone? I need it back.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Le labo a fini avec mon téléphone ? J’en ai besoin.",
+          "proposed": "Le labo a fini avec mon téléphone ? J’en ai besoin.",
+          "effective": "Le labo a fini avec mon téléphone ? J’en ai besoin."
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Contextual register, regional phrasing or evidence terminology adjustment.",
+          "existing": "¿Ya terminaron en el laboratorio con mi teléfono? Necesito que me lo devuelvan.",
+          "proposed": "¿Ya han terminado en el laboratorio con mi teléfono? Necesito que me lo devuelvan."
+        }
+      }
+    },
+    {
+      "key": "events/e_sj_in/do/1/x",
+      "source": "Tomorrow.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Demain.",
+          "proposed": "Demain.",
+          "effective": "Demain."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Mañana.",
+          "proposed": "Mañana."
+        }
+      }
+    },
+    {
+      "key": "events/e_fullext/do/2/notify/title",
+      "source": "Evidence",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Preuves",
+          "proposed": "Preuves",
+          "effective": "Preuves"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Pruebas",
+          "proposed": "Pruebas"
+        }
+      }
+    },
+    {
+      "key": "events/e_fullext/do/2/notify/x",
+      "source": "Full extraction of Park Jimin’s iPhone complete (requested by Det. Kim Namjoon): an unsent draft, deleted group messages and a deleted photo.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Extraction complète de l’iPhone de Park Jimin à la demande de l’inspecteur Kim Namjoon. Éléments récupérés : un brouillon non envoyé, des messages de groupe supprimés et une photo effacée.",
+          "proposed": "Extraction complète de l’iPhone de Park Jimin à la demande de l’inspecteur Kim Namjoon. Éléments récupérés : un brouillon non envoyé, des messages de groupe supprimés et une photo effacée.",
+          "effective": "Extraction complète de l’iPhone de Park Jimin à la demande de l’inspecteur Kim Namjoon. Éléments récupérés : un brouillon non envoyé, des messages de groupe supprimés et une photo effacée."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Extracción completa del iPhone de Park Jimin a petición del inspector Kim Namjoon. Se recuperaron un borrador sin enviar, mensajes de grupo eliminados y una foto borrada.",
+          "proposed": "Extracción completa del iPhone de Park Jimin a petición del inspector Kim Namjoon. Se recuperaron un borrador sin enviar, mensajes de grupo eliminados y una foto borrada."
+        }
+      }
+    },
+    {
+      "key": "events/e_fullext/do/3/notify/title",
+      "source": "Evidence",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Preuves",
+          "proposed": "Preuves",
+          "effective": "Preuves"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Pruebas",
+          "proposed": "Pruebas"
+        }
+      }
+    },
+    {
+      "key": "events/e_fullext/do/3/notify/x",
+      "source": "Det. Kim Namjoon added 3 documents to Case Files: lab note, night guard re-interview, east visitor lot plate log.",
+      "locales": {
+        "fr": {
+          "status": "REWRITE",
+          "reason": "Contextual register, regional phrasing or evidence terminology adjustment.",
+          "existing": "L’inspecteur Kim Namjoon a versé trois documents au dossier : note du labo, seconde audition du gardien de nuit et relevé des plaques du parking visiteurs est.",
+          "proposed": "L'inspecteur Kim Namjoon a versé trois documents au dossier : note du labo, seconde audition du gardien de nuit et relevé des plaques du parking visiteurs, secteur est.",
+          "effective": "L'inspecteur Kim Namjoon a versé trois documents au dossier : note du labo, seconde audition du gardien de nuit et relevé des plaques du parking visiteurs, secteur est."
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Contextual register, regional phrasing or evidence terminology adjustment.",
+          "existing": "El inspector Kim Namjoon añadió tres documentos al expediente. Nota del laboratorio, segunda entrevista al vigilante nocturno y registro de matrículas del estacionamiento este de visitantes.",
+          "proposed": "El inspector Kim Namjoon añadió tres documentos al expediente. Nota del laboratorio, segunda entrevista al vigilante nocturno y registro de matrículas del aparcamiento de visitantes de la zona este."
+        }
+      }
+    },
+    {
+      "key": "events/e_fullext/do/4/x",
+      "source": "You re-interviewed the guard. Without me.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Tu as réentendu le gardien. Sans moi.",
+          "proposed": "Tu as réentendu le gardien. Sans moi.",
+          "effective": "Tu as réentendu le gardien. Sans moi."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Volviste a interrogar al vigilante. Sin mí.",
+          "proposed": "Volviste a interrogar al vigilante. Sin mí."
+        }
+      }
+    },
+    {
+      "key": "events/e_fullext/do/5/x",
+      "source": "Yes.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Oui.",
+          "proposed": "Oui.",
+          "effective": "Oui."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Sí.",
+          "proposed": "Sí."
+        }
+      }
+    },
+    {
+      "key": "events/e_confront/do/1/x",
+      "source": "I sat on a bench with Taehyung today. He asked me what I’m going to do.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Je me suis assis sur un banc avec Taehyung aujourd’hui. Il m’a demandé ce que j’allais faire.",
+          "proposed": "Je me suis assis sur un banc avec Taehyung aujourd’hui. Il m’a demandé ce que j’allais faire.",
+          "effective": "Je me suis assis sur un banc avec Taehyung aujourd’hui. Il m’a demandé ce que j’allais faire."
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Contextual register, regional phrasing or evidence terminology adjustment.",
+          "existing": "Hoy me senté un rato en un banco con Taehyung. Me preguntó qué voy a hacer.",
+          "proposed": "Hoy me he sentado un rato en un banco con Taehyung. Me ha preguntado qué voy a hacer."
+        }
+      }
+    },
+    {
+      "key": "events/e_confront/do/2/x",
+      "source": "What did you tell him?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Tu lui as dit quoi ?",
+          "proposed": "Tu lui as dit quoi ?",
+          "effective": "Tu lui as dit quoi ?"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "¿Qué le dijiste?",
+          "proposed": "¿Qué le dijiste?"
+        }
+      }
+    },
+    {
+      "key": "events/e_confront/do/3/x",
+      "source": "That I already signed one file I shouldn’t have.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Que j’avais déjà signé un dossier que j’aurais pas dû signer.",
+          "proposed": "Que j’avais déjà signé un dossier que j’aurais pas dû signer.",
+          "effective": "Que j’avais déjà signé un dossier que j’aurais pas dû signer."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Que ya firmé una vez un expediente que no debí firmar.",
+          "proposed": "Que ya firmé una vez un expediente que no debí firmar."
+        }
+      }
+    },
+    {
+      "key": "events/e_confront/do/5/notify/title",
+      "source": "Kim Namjoon",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Kim Namjoon",
+          "proposed": "Kim Namjoon",
+          "effective": "Kim Namjoon"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Kim Namjoon",
+          "proposed": "Kim Namjoon"
+        }
+      }
+    },
+    {
+      "key": "events/e_confront/do/5/notify/x",
+      "source": "Final report — 2026-HS-0211 · 2 attachments",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Rapport final — 2026-HS-0211 · 2 pièces jointes",
+          "proposed": "Rapport final — 2026-HS-0211 · 2 pièces jointes",
+          "effective": "Rapport final — 2026-HS-0211 · 2 pièces jointes"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Informe final — 2026-HS-0211 · 2 archivos adjuntos",
+          "proposed": "Informe final — 2026-HS-0211 · 2 archivos adjuntos"
+        }
+      }
+    },
+    {
+      "key": "events/e_confront/do/6/x",
+      "source": "I wrote two. Read both.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "J’en ai écrit deux. Lis les deux.",
+          "proposed": "J’en ai écrit deux. Lis les deux.",
+          "effective": "J’en ai écrit deux. Lis les deux."
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Contextual register, regional phrasing or evidence terminology adjustment.",
+          "existing": "Escribí dos. Lee los dos.",
+          "proposed": "He redactado dos. Lee los dos."
+        }
+      }
+    },
+    {
+      "key": "events/e_final_ask/do/1/x",
+      "source": "One of them goes to the Chief at nine.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "À neuf heures, j’en remets un au chef.",
+          "proposed": "À neuf heures, j’en remets un au chef.",
+          "effective": "À neuf heures, j’en remets un au chef."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "A las nueve le entrego uno al jefe.",
+          "proposed": "A las nueve le entrego uno al jefe."
+        }
+      }
+    },
+    {
+      "key": "events/e_final_ask/do/2/x",
+      "source": "Tell me which.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Dis-moi lequel.",
+          "proposed": "Dis-moi lequel.",
+          "effective": "Dis-moi lequel."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Dime cuál.",
+          "proposed": "Dime cuál."
+        }
+      }
+    },
+    {
+      "key": "events/e_epi1/do/1/notify/title",
+      "source": "The Seoul Courier",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "The Seoul Courier",
+          "proposed": "The Seoul Courier",
+          "effective": "The Seoul Courier"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "The Seoul Courier",
+          "proposed": "The Seoul Courier"
+        }
+      }
+    },
+    {
+      "key": "events/e_epi1/do/1/notify/x",
+      "source": "Footage from 2025 Hanseong death surfaces after anonymous tip",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Des images de l'affaire Hanseong de 2025 refont surface après un signalement anonyme",
+          "proposed": "Des images de l'affaire Hanseong de 2025 refont surface après un signalement anonyme",
+          "effective": "Des images de l'affaire Hanseong de 2025 refont surface après un signalement anonyme"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Salen a la luz imágenes del caso Hanseong de 2025 tras un aviso anónimo",
+          "proposed": "Salen a la luz imágenes del caso Hanseong de 2025 tras un aviso anónimo"
+        }
+      }
+    },
+    {
+      "key": "events/e_epi1/do/2/x",
+      "source": "Did you see? Someone tipped off the school board about a backup server. They found footage from the roof last February. Remember how they said the camera was broken?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Tu as vu ? Quelqu’un a parlé d’un serveur de sauvegarde au conseil d’administration du lycée. Ils ont retrouvé des images du toit de février dernier. Tu te souviens, ils disaient que la caméra était en panne ?",
+          "proposed": "Tu as vu ? Quelqu’un a parlé d’un serveur de sauvegarde au conseil d’administration du lycée. Ils ont retrouvé des images du toit de février dernier. Tu te souviens, ils disaient que la caméra était en panne ?",
+          "effective": "Tu as vu ? Quelqu’un a parlé d’un serveur de sauvegarde au conseil d’administration du lycée. Ils ont retrouvé des images du toit de février dernier. Tu te souviens, ils disaient que la caméra était en panne ?"
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Contextual register, regional phrasing or evidence terminology adjustment.",
+          "existing": "¿Lo viste? Alguien le avisó al consejo del colegio de que había un servidor de respaldo. Encontraron imágenes de la azotea de febrero del año pasado. ¿Te acuerdas de que nos dijeron que la cámara no funcionaba?",
+          "proposed": "¿Lo has visto? Alguien avisó al consejo del colegio de que había un servidor de copias de seguridad. Han encontrado imágenes de la azotea de febrero del año pasado. ¿Te acuerdas de que nos dijeron que la cámara no funcionaba?"
+        }
+      }
+    },
+    {
+      "key": "events/e_epi1/do/3/x",
+      "source": "It wasn’t me.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "C’était pas moi.",
+          "proposed": "C’était pas moi.",
+          "effective": "C’était pas moi."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "No fui yo.",
+          "proposed": "No fui yo."
+        }
+      }
+    },
+    {
+      "key": "events/e_epi1/do/5/notify/title",
+      "source": "The Seoul Courier",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "The Seoul Courier",
+          "proposed": "The Seoul Courier",
+          "effective": "The Seoul Courier"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "The Seoul Courier",
+          "proposed": "The Seoul Courier"
+        }
+      }
+    },
+    {
+      "key": "events/e_epi1/do/5/notify/x",
+      "source": "Mayor Park Geunhee resigns",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Le maire Park Geunhee démissionne",
+          "proposed": "Le maire Park Geunhee démissionne",
+          "effective": "Le maire Park Geunhee démissionne"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Dimite el alcalde Park Geunhee",
+          "proposed": "Dimite el alcalde Park Geunhee"
+        }
+      }
+    },
+    {
+      "key": "events/e_epi1/do/7/notify/title",
+      "source": "Hanseong Academy",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Académie Hanseong",
+          "proposed": "Académie Hanseong",
+          "effective": "Académie Hanseong"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Academia Hanseong",
+          "proposed": "Academia Hanseong"
+        }
+      }
+    },
+    {
+      "key": "events/e_epi1/do/7/notify/x",
+      "source": "An independent review, a counsellor for scholarship students, and a memorial assembly for Choi Sehyun",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Une enquête indépendante, un conseiller pour les élèves boursiers et une cérémonie en mémoire de Choi Sehyun",
+          "proposed": "Une enquête indépendante, un conseiller pour les élèves boursiers et une cérémonie en mémoire de Choi Sehyun",
+          "effective": "Une enquête indépendante, un conseiller pour les élèves boursiers et une cérémonie en mémoire de Choi Sehyun"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Una investigación independiente, un orientador para los alumnos con beca y un homenaje a Choi Sehyun",
+          "proposed": "Una investigación independiente, un orientador para los alumnos con beca y un homenaje a Choi Sehyun"
+        }
+      }
+    },
+    {
+      "key": "events/e_epi1/do/9/x",
+      "source": "Taehyung texted me from the memorial assembly. Kang read a speech. Then a scholarship student walked up to the microphone without being asked and said, “Choi Sehyun was my friend.” Then others did.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Taehyung m’a écrit pendant la cérémonie. Kang a lu un discours. Puis un boursier s’est avancé jusqu’au micro, de lui-même, et il a dit « Choi Sehyun était mon ami. » D’autres ont fait pareil.",
+          "proposed": "Taehyung m’a écrit pendant la cérémonie. Kang a lu un discours. Puis un boursier s’est avancé jusqu’au micro, de lui-même, et il a dit « Choi Sehyun était mon ami. » D’autres ont fait pareil.",
+          "effective": "Taehyung m’a écrit pendant la cérémonie. Kang a lu un discours. Puis un boursier s’est avancé jusqu’au micro, de lui-même, et il a dit « Choi Sehyun était mon ami. » D’autres ont fait pareil."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Taehyung me escribió desde el homenaje. Kang leyó un discurso. Luego un chico con beca se acercó al micrófono por su cuenta y dijo «Choi Sehyun era mi amigo». Y después lo hicieron otros.",
+          "proposed": "Taehyung me escribió desde el homenaje. Kang leyó un discurso. Luego un chico con beca se acercó al micrófono por su cuenta y dijo «Choi Sehyun era mi amigo». Y después lo hicieron otros."
+        }
+      }
+    },
+    {
+      "key": "events/e_epi2/do/1/x",
+      "source": "Your desk is empty.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Ton bureau est vide.",
+          "proposed": "Ton bureau est vide.",
+          "effective": "Ton bureau est vide."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Tu escritorio está vacío.",
+          "proposed": "Tu escritorio está vacío."
+        }
+      }
+    },
+    {
+      "key": "events/e_epi2/do/2/x",
+      "source": "Seokjin.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Seokjin.",
+          "proposed": "Seokjin.",
+          "effective": "Seokjin."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Seokjin.",
+          "proposed": "Seokjin."
+        }
+      }
+    },
+    {
+      "key": "events/e_epi2/do/3/sys",
+      "source": "This phone was found in his desk drawer that morning, next to a badge, a gun and a resignation letter.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Ce téléphone a été retrouvé ce matin-là dans le tiroir de son bureau, à côté d’un insigne, d’une arme de service et d’une lettre de démission.",
+          "proposed": "Ce téléphone a été retrouvé ce matin-là dans le tiroir de son bureau, à côté d’un insigne, d’une arme de service et d’une lettre de démission.",
+          "effective": "Ce téléphone a été retrouvé ce matin-là dans le tiroir de son bureau, à côté d’un insigne, d’une arme de service et d’une lettre de démission."
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Contextual register, regional phrasing or evidence terminology adjustment.",
+          "existing": "Esa mañana encontraron este teléfono en el cajón de su escritorio, junto a una placa, una pistola y una carta de renuncia.",
+          "proposed": "Esa mañana encontraron este teléfono en el cajón de su escritorio, junto a una placa, una pistola y una carta de dimisión."
+        }
+      }
+    },
+    {
+      "key": "events/e_epi2/do/5/notify/title",
+      "source": "The Seoul Courier",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "The Seoul Courier",
+          "proposed": "The Seoul Courier",
+          "effective": "The Seoul Courier"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "The Seoul Courier",
+          "proposed": "The Seoul Courier"
+        }
+      }
+    },
+    {
+      "key": "events/e_epi2/do/5/notify/x",
+      "source": "Six months on, Hanseong remembers Choi Sehyun",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Six mois plus tard, Hanseong rend hommage à Choi Sehyun",
+          "proposed": "Six mois plus tard, Hanseong rend hommage à Choi Sehyun",
+          "effective": "Six mois plus tard, Hanseong rend hommage à Choi Sehyun"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Seis meses después, Hanseong recuerda a Choi Sehyun",
+          "proposed": "Seis meses después, Hanseong recuerda a Choi Sehyun"
+        }
+      }
+    },
+    {
+      "key": "events/e_epi2/do/6/x",
+      "source": "Six months. There are always flowers.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Six mois. Il y a toujours des fleurs.",
+          "proposed": "Six mois. Il y a toujours des fleurs.",
+          "effective": "Six mois. Il y a toujours des fleurs."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Seis meses. Siempre hay flores.",
+          "proposed": "Seis meses. Siempre hay flores."
+        }
+      }
+    },
+    {
+      "key": "events/e_epi2/do/7/x",
+      "source": "I don’t know why I still write to this number.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Je sais pas pourquoi j’écris encore à ce numéro.",
+          "proposed": "Je sais pas pourquoi j’écris encore à ce numéro.",
+          "effective": "Je sais pas pourquoi j’écris encore à ce numéro."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "No sé por qué le sigo escribiendo a este número.",
+          "proposed": "No sé por qué le sigo escribiendo a este número."
+        }
+      }
+    },
+    {
+      "key": "events/e_epi2/do/9/title",
+      "source": "Epilogue",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Épilogue",
+          "proposed": "Épilogue",
+          "effective": "Épilogue"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Epílogo",
+          "proposed": "Epílogo"
+        }
+      }
+    },
+    {
+      "key": "events/e_epi2/do/9/x",
+      "source": "Det. Kim Namjoon’s phone is open. See the same month from the other side.",
+      "locales": {
+        "fr": {
+          "status": "REWRITE",
+          "reason": "Contextual register, regional phrasing or evidence terminology adjustment.",
+          "existing": "Le téléphone de l’inspecteur Kim Namjoon est accessible. Revis ce mois de l’autre côté.",
+          "proposed": "Le téléphone de l'inspecteur Kim Namjoon est accessible. Redécouvre ce même mois de son point de vue.",
+          "effective": "Le téléphone de l'inspecteur Kim Namjoon est accessible. Redécouvre ce même mois de son point de vue."
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Contextual register, regional phrasing or evidence terminology adjustment.",
+          "existing": "Ya puedes acceder al teléfono del inspector Kim Namjoon. Vuelve a vivir ese mes desde el otro lado.",
+          "proposed": "Ya puedes acceder al teléfono del inspector Kim Namjoon. Redescubre ese mismo mes desde su punto de vista."
+        }
+      }
+    },
+    {
+      "key": "events/e_epiA1/do/0/notify/title",
+      "source": "The Seoul Courier",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "The Seoul Courier",
+          "proposed": "The Seoul Courier",
+          "effective": "The Seoul Courier"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "The Seoul Courier",
+          "proposed": "The Seoul Courier"
+        }
+      }
+    },
+    {
+      "key": "events/e_epiA1/do/0/notify/x",
+      "source": "Detective arrested in death of mayor’s son",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Un inspecteur arrêté dans l'affaire de la mort du fils du maire",
+          "proposed": "Un inspecteur arrêté dans l'affaire de la mort du fils du maire",
+          "effective": "Un inspecteur arrêté dans l'affaire de la mort du fils du maire"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Detenido un inspector de policía por la muerte del hijo del alcalde",
+          "proposed": "Detenido un inspector de policía por la muerte del hijo del alcalde"
+        }
+      }
+    },
+    {
+      "key": "events/e_epiA1/do/1/x",
+      "source": "I told your mother before the press did. Like you asked.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Je l’ai dit à ta mère avant que la presse s’en charge. Comme tu me l’avais demandé.",
+          "proposed": "Je l’ai dit à ta mère avant que la presse s’en charge. Comme tu me l’avais demandé.",
+          "effective": "Je l’ai dit à ta mère avant que la presse s’en charge. Comme tu me l’avais demandé."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Se lo dije a tu madre antes de que saliera en la prensa. Como me pediste.",
+          "proposed": "Se lo dije a tu madre antes de que saliera en la prensa. Como me pediste."
+        }
+      }
+    },
+    {
+      "key": "events/e_epiA1/do/2/sys",
+      "source": "This phone was entered into evidence at 09:40 on 14 March 2026 · bag 2026-HS-0211-07.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Ce téléphone a été placé sous scellé le 14 mars 2026 à 9 h 40 · sachet 2026-HS-0211-07.",
+          "proposed": "Ce téléphone a été placé sous scellé le 14 mars 2026 à 9 h 40 · sachet 2026-HS-0211-07.",
+          "effective": "Ce téléphone a été placé sous scellé le 14 mars 2026 à 9 h 40 · sachet 2026-HS-0211-07."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Este teléfono se incorporó al expediente el 14 de marzo de 2026 a las 09:40 · bolsa 2026-HS-0211-07.",
+          "proposed": "Este teléfono se incorporó al expediente el 14 de marzo de 2026 a las 09:40 · bolsa 2026-HS-0211-07."
+        }
+      }
+    },
+    {
+      "key": "events/e_epiA1/do/4/notify/title",
+      "source": "The Seoul Courier",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "The Seoul Courier",
+          "proposed": "The Seoul Courier",
+          "effective": "The Seoul Courier"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "The Seoul Courier",
+          "proposed": "The Seoul Courier"
+        }
+      }
+    },
+    {
+      "key": "events/e_epiA1/do/4/notify/x",
+      "source": "Footage from 2025 Hanseong death surfaces after anonymous tip",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Des images de l'affaire Hanseong de 2025 refont surface après un signalement anonyme",
+          "proposed": "Des images de l'affaire Hanseong de 2025 refont surface après un signalement anonyme",
+          "effective": "Des images de l'affaire Hanseong de 2025 refont surface après un signalement anonyme"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Salen a la luz imágenes del caso Hanseong de 2025 tras un aviso anónimo",
+          "proposed": "Salen a la luz imágenes del caso Hanseong de 2025 tras un aviso anónimo"
+        }
+      }
+    },
+    {
+      "key": "events/e_epiA1/do/6/notify/title",
+      "source": "The Seoul Courier",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "The Seoul Courier",
+          "proposed": "The Seoul Courier",
+          "effective": "The Seoul Courier"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "The Seoul Courier",
+          "proposed": "The Seoul Courier"
+        }
+      }
+    },
+    {
+      "key": "events/e_epiA1/do/6/notify/x",
+      "source": "Trial of former detective to open next month",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Le procès de l'ancien inspecteur s'ouvrira le mois prochain",
+          "proposed": "Le procès de l'ancien inspecteur s'ouvrira le mois prochain",
+          "effective": "Le procès de l'ancien inspecteur s'ouvrira le mois prochain"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "El juicio del exdetective comenzará el próximo mes",
+          "proposed": "El juicio del exdetective comenzará el próximo mes"
+        }
+      }
+    },
+    {
+      "key": "events/e_epiA1/do/8/title",
+      "source": "Epilogue",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Épilogue",
+          "proposed": "Épilogue",
+          "effective": "Épilogue"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Epílogo",
+          "proposed": "Epílogo"
+        }
+      }
+    },
+    {
+      "key": "events/e_epiA1/do/8/x",
+      "source": "Det. Kim Namjoon’s phone is open. See the same month from the other side.",
+      "locales": {
+        "fr": {
+          "status": "REWRITE",
+          "reason": "Contextual register, regional phrasing or evidence terminology adjustment.",
+          "existing": "Le téléphone de l’inspecteur Kim Namjoon est accessible. Revis ce mois de l’autre côté.",
+          "proposed": "Le téléphone de l'inspecteur Kim Namjoon est accessible. Redécouvre ce même mois de son point de vue.",
+          "effective": "Le téléphone de l'inspecteur Kim Namjoon est accessible. Redécouvre ce même mois de son point de vue."
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Contextual register, regional phrasing or evidence terminology adjustment.",
+          "existing": "Ya puedes acceder al teléfono del inspector Kim Namjoon. Vuelve a vivir ese mes desde el otro lado.",
+          "proposed": "Ya puedes acceder al teléfono del inspector Kim Namjoon. Redescubre ese mismo mes desde su punto de vista."
+        }
+      }
+    },
+    {
+      "key": "events/e_doubt1/do/0/x",
+      "source": "You said he studied there most nights. His calendar only has Tuesdays and Thursdays.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Tu m’as dit qu’il y travaillait presque tous les soirs. Dans son agenda, il y a que les mardis et jeudis.",
+          "proposed": "Tu m’as dit qu’il y travaillait presque tous les soirs. Dans son agenda, il y a que les mardis et jeudis.",
+          "effective": "Tu m’as dit qu’il y travaillait presque tous les soirs. Dans son agenda, il y a que les mardis et jeudis."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Dijiste que estudiaba allí casi todas las noches. En su calendario solo aparecen los martes y los jueves.",
+          "proposed": "Dijiste que estudiaba allí casi todas las noches. En su calendario solo aparecen los martes y los jueves."
+        }
+      }
+    },
+    {
+      "key": "events/e_doubt2/do/0/x",
+      "source": "When I asked if you worked Sehyun’s case, you didn’t answer. I should have asked again.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Quand je t’ai demandé si tu avais travaillé sur l’affaire Sehyun, tu m’as pas répondu. J’aurais dû insister.",
+          "proposed": "Quand je t’ai demandé si tu avais travaillé sur l’affaire Sehyun, tu m’as pas répondu. J’aurais dû insister.",
+          "effective": "Quand je t’ai demandé si tu avais travaillé sur l’affaire Sehyun, tu m’as pas répondu. J’aurais dû insister."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Cuando te pregunté si habías trabajado en el caso de Sehyun, no me contestaste. Debí insistir.",
+          "proposed": "Cuando te pregunté si habías trabajado en el caso de Sehyun, no me contestaste. Debí insistir."
+        }
+      }
+    },
+    {
+      "key": "events/e_doubt3/do/0/x",
+      "source": "You said you always take scene photos on your own phone. You never did. Not once in three years.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Tu m’as dit que tu prenais toujours des photos sur place avec ton téléphone perso. Tu l’as jamais fait. Pas une fois en trois ans.",
+          "proposed": "Tu m’as dit que tu prenais toujours des photos sur place avec ton téléphone perso. Tu l’as jamais fait. Pas une fois en trois ans.",
+          "effective": "Tu m’as dit que tu prenais toujours des photos sur place avec ton téléphone perso. Tu l’as jamais fait. Pas une fois en trois ans."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Me dijiste que siempre usabas tu teléfono para sacar fotos de la escena. Nunca lo hiciste. Ni una vez en tres años.",
+          "proposed": "Me dijiste que siempre usabas tu teléfono para sacar fotos de la escena. Nunca lo hiciste. Ni una vez en tres años."
+        }
+      }
+    },
+    {
+      "key": "events/e_witness_phones/do/0/x",
+      "source": "Lee Jaehyun’s iPhone: limited extraction added to the case.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "iPhone de Lee Jaehyun · extraction partielle versée au dossier.",
+          "proposed": "iPhone de Lee Jaehyun · extraction partielle versée au dossier.",
+          "effective": "iPhone de Lee Jaehyun · extraction partielle versée au dossier."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "iPhone de Lee Jaehyun · extracción parcial incorporada al expediente.",
+          "proposed": "iPhone de Lee Jaehyun · extracción parcial incorporada al expediente."
+        }
+      }
+    },
+    {
+      "key": "events/e_witness_phones/do/1/x",
+      "source": "Kim Mingyu’s iPhone: limited extraction added to the case.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "iPhone de Kim Mingyu · extraction partielle versée au dossier.",
+          "proposed": "iPhone de Kim Mingyu · extraction partielle versée au dossier.",
+          "effective": "iPhone de Kim Mingyu · extraction partielle versée au dossier."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "iPhone de Kim Mingyu · extracción parcial incorporada al expediente.",
+          "proposed": "iPhone de Kim Mingyu · extracción parcial incorporada al expediente."
+        }
+      }
+    },
+    {
+      "key": "events/e_return_jimin/do/1/notify/title",
+      "source": "Investigation",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Enquête",
+          "proposed": "Enquête",
+          "effective": "Enquête"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Investigación",
+          "proposed": "Investigación"
+        }
+      }
+    },
+    {
+      "key": "events/e_return_jimin/do/1/notify/x",
+      "source": "Text Namjoon with your progress.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Envoie un message à Namjoon pour le tenir au courant.",
+          "proposed": "Envoie un message à Namjoon pour le tenir au courant.",
+          "effective": "Envoie un message à Namjoon pour le tenir au courant."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Escríbele a Namjoon para ponerlo al día.",
+          "proposed": "Escríbele a Namjoon para ponerlo al día."
+        }
+      }
+    },
+    {
+      "key": "events/e_recordings_reviewed/do/0/x",
+      "source": "You’ve reviewed Jungkook’s and Yoongi’s interviews. Which lead do you want to follow first?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Tu as consulté les auditions de Jungkook et Yoongi. Quelle piste veux-tu suivre en premier ?",
+          "proposed": "Tu as consulté les auditions de Jungkook et Yoongi. Quelle piste veux-tu suivre en premier ?",
+          "effective": "Tu as consulté les auditions de Jungkook et Yoongi. Quelle piste veux-tu suivre en premier ?"
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Contextual register, regional phrasing or evidence terminology adjustment.",
+          "existing": "Ya revisaste las entrevistas de Jungkook y Yoongi. ¿Por qué pista quieres empezar?",
+          "proposed": "Ya has revisado las entrevistas de Jungkook y Yoongi. ¿Por qué pista quieres empezar?"
+        }
+      }
+    },
+    {
+      "key": "events/e_y_alibi/do/0/x",
+      "source": "Min Corporation has responded. We've got the seating plan, the event photos and the valet log.",
+      "locales": {
+        "fr": {
+          "status": "AUTHOR_REVIEW",
+          "reason": "Preserve higher-priority French wording; bundled proposal differs.",
+          "existing": "Min Corporation a répondu. On a le plan de table, les photos de la soirée et le registre des voituriers.",
+          "proposed": "Min Corporation a répondu. On a le plan de table, les photos de la soirée et le registre des voituriers.",
+          "effective": "Min Corporation a répondu. On a le plan de table, les photos de la soirée et le registre du voiturier."
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Contextual register, regional phrasing or evidence terminology adjustment.",
+          "existing": "Min Corporation respondió. Tenemos el plano de las mesas, las fotos del evento y el registro del servicio de estacionamiento.",
+          "proposed": "Min Corporation ha respondido. Tenemos el plano de las mesas, las fotos del evento y el registro del servicio de aparcacoches."
+        }
+      }
+    },
+    {
+      "key": "events/e_y_alibi/do/1/x",
+      "source": "Table three, beside his father. There’s a photo of him with his phone out at 21:33. Same minute as that first text to Jimin.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Table trois, à côté de son père. Sur une photo de 21 h 33, il a son téléphone à la main. À la minute près, c’est son premier message à Jimin.",
+          "proposed": "Table trois, à côté de son père. Sur une photo de 21 h 33, il a son téléphone à la main. À la minute près, c’est son premier message à Jimin.",
+          "effective": "Table trois, à côté de son père. Sur une photo de 21 h 33, il a son téléphone à la main. À la minute près, c’est son premier message à Jimin."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Mesa tres, al lado de su padre. En una foto de las 21:33 tiene el teléfono en la mano. Justo en el minuto en que le mandó el primer mensaje a Jimin.",
+          "proposed": "Mesa tres, al lado de su padre. En una foto de las 21:33 tiene el teléfono en la mano. Justo en el minuto en que le mandó el primer mensaje a Jimin."
+        }
+      }
+    },
+    {
+      "key": "events/e_y_alibi/do/2/x",
+      "source": "No sign of him leaving through the lobby before half past midnight. We can put him at the dinner and still pursue the supply issue.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Rien n’indique qu’il soit sorti par le hall avant minuit et demi. On peut confirmer sa présence au dîner et continuer à chercher qui a fourni la drogue.",
+          "proposed": "Rien n’indique qu’il soit sorti par le hall avant minuit et demi. On peut confirmer sa présence au dîner et continuer à chercher qui a fourni la drogue.",
+          "effective": "Rien n’indique qu’il soit sorti par le hall avant minuit et demi. On peut confirmer sa présence au dîner et continuer à chercher qui a fourni la drogue."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Nada indica que saliera por el vestíbulo antes de las doce y media. Podemos confirmar que estuvo en la cena y seguir investigando el origen de la droga.",
+          "proposed": "Nada indica que saliera por el vestíbulo antes de las doce y media. Podemos confirmar que estuvo en la cena y seguir investigando el origen de la droga."
+        }
+      }
+    }
+  ]
+}

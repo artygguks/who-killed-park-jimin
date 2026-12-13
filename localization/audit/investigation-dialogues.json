@@ -1,0 +1,865 @@
+{
+  "baseline": "d043fccea48fa754e1bbb868d3e81143517c832c",
+  "scope": "Contextual textual AI review; not human native-speaker certification. Effective French calculated from legacy map and exact-value guards on this snapshot.",
+  "fields": 45,
+  "languageValues": 90,
+  "changed": 7,
+  "protected": 2,
+  "rows": [
+    {
+      "key": "dialogues/dl_final/opts/0/label",
+      "source": "Say nothing",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Garder le silence",
+          "proposed": "Garder le silence",
+          "effective": "Garder le silence"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Guardar silencio",
+          "proposed": "Guardar silencio"
+        }
+      }
+    },
+    {
+      "key": "dialogues/dl_final/opts/0/then/1/x",
+      "source": "Okay.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "D’accord.",
+          "proposed": "D’accord.",
+          "effective": "D’accord."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Está bien.",
+          "proposed": "Está bien."
+        }
+      }
+    },
+    {
+      "key": "dialogues/dl_final/opts/1/label",
+      "source": "The true one.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Celui qui dit la vérité.",
+          "proposed": "Celui qui dit la vérité.",
+          "effective": "Celui qui dit la vérité."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "El que dice la verdad.",
+          "proposed": "El que dice la verdad."
+        }
+      }
+    },
+    {
+      "key": "dialogues/dl_final/opts/1/then/0/x",
+      "source": "You mean that.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Tu le penses vraiment.",
+          "proposed": "Tu le penses vraiment.",
+          "effective": "Tu le penses vraiment."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "¿Lo dices en serio?",
+          "proposed": "¿Lo dices en serio?"
+        }
+      }
+    },
+    {
+      "key": "dialogues/dl_final/opts/1/then/1/x",
+      "source": "I’ll be at my desk at nine. I’d rather it was you than anyone else.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Je serai à mon bureau à neuf heures. Je préfère que ce soit toi.",
+          "proposed": "Je serai à mon bureau à neuf heures. Je préfère que ce soit toi.",
+          "effective": "Je serai à mon bureau à neuf heures. Je préfère que ce soit toi."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Estaré en mi escritorio a las nueve. Prefiero que seas tú.",
+          "proposed": "Estaré en mi escritorio a las nueve. Prefiero que seas tú."
+        }
+      }
+    },
+    {
+      "key": "dialogues/dl_final/opts/1/then/2/x",
+      "source": "Tell my mother before the press does.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Préviens ma mère avant qu’elle l’apprenne par la presse.",
+          "proposed": "Préviens ma mère avant qu’elle l’apprenne par la presse.",
+          "effective": "Préviens ma mère avant qu’elle l’apprenne par la presse."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Avísale a mi madre antes de que se entere por la prensa.",
+          "proposed": "Avísale a mi madre antes de que se entere por la prensa."
+        }
+      }
+    },
+    {
+      "key": "dialogues/dl_final/opts/1/then/3/x",
+      "source": "Okay.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "D’accord.",
+          "proposed": "D’accord.",
+          "effective": "D’accord."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Está bien.",
+          "proposed": "Está bien."
+        }
+      }
+    },
+    {
+      "key": "dialogues/dl_final/head",
+      "source": "This time, his answer decides the case.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Cette fois, sa réponse décidera de l’issue de l’affaire.",
+          "proposed": "Cette fois, sa réponse décidera de l’issue de l’affaire.",
+          "effective": "Cette fois, sa réponse décidera de l’issue de l’affaire."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Esta vez, su respuesta decidirá el desenlace del caso.",
+          "proposed": "Esta vez, su respuesta decidirá el desenlace del caso."
+        }
+      }
+    },
+    {
+      "key": "dialogues/dl_start/head",
+      "source": "Choose what he says",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Choisis sa réponse",
+          "proposed": "Choisis sa réponse",
+          "effective": "Choisis sa réponse"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Elige su respuesta",
+          "proposed": "Elige su respuesta"
+        }
+      }
+    },
+    {
+      "key": "dialogues/dl_start/opts/0/label",
+      "source": "On it.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Je m’en occupe.",
+          "proposed": "Je m’en occupe.",
+          "effective": "Je m’en occupe."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Me encargo.",
+          "proposed": "Me encargo."
+        }
+      }
+    },
+    {
+      "key": "dialogues/dl_start/opts/0/then/0/x",
+      "source": "Thanks. Messages first. Then whatever he posted.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Merci. D’abord ses messages. Ensuite, ce qu’il a publié.",
+          "proposed": "Merci. D’abord ses messages. Ensuite, ce qu’il a publié.",
+          "effective": "Merci. D’abord ses messages. Ensuite, ce qu’il a publié."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Gracias. Primero los mensajes. Luego, lo que haya publicado.",
+          "proposed": "Gracias. Primero los mensajes. Luego, lo que haya publicado."
+        }
+      }
+    },
+    {
+      "key": "dialogues/dl_start/opts/1/label",
+      "source": "Already on it. The library, I'd guess. He studied there most nights.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "J’ai déjà commencé. À la bibliothèque, je dirais. Il y travaillait presque tous les soirs.",
+          "proposed": "J’ai déjà commencé. À la bibliothèque, je dirais. Il y travaillait presque tous les soirs.",
+          "effective": "J’ai déjà commencé. À la bibliothèque, je dirais. Il y travaillait presque tous les soirs."
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Contextual register, regional phrasing or evidence terminology adjustment.",
+          "existing": "Ya estoy en eso. Diría que en la biblioteca. Estudiaba allí casi todas las noches.",
+          "proposed": "Ya estoy con ello. Diría que en la biblioteca. Estudiaba allí casi todas las noches."
+        }
+      }
+    },
+    {
+      "key": "dialogues/dl_start/opts/1/then/0/x",
+      "source": "You know his habits already?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Tu connais déjà ses habitudes ?",
+          "proposed": "Tu connais déjà ses habitudes ?",
+          "effective": "Tu connais déjà ses habitudes ?"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "¿Ya conoces sus costumbres?",
+          "proposed": "¿Ya conoces sus costumbres?"
+        }
+      }
+    },
+    {
+      "key": "dialogues/dl_start/opts/1/then/1/x",
+      "source": "It’s in his calendar.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "C’est dans son agenda.",
+          "proposed": "C’est dans son agenda.",
+          "effective": "C’est dans son agenda."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Lo vi en su calendario.",
+          "proposed": "Lo vi en su calendario."
+        }
+      }
+    },
+    {
+      "key": "dialogues/dl_start/opts/1/then/2/x",
+      "source": "Right. Of course.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Ah oui. Bien sûr.",
+          "proposed": "Ah oui. Bien sûr.",
+          "effective": "Ah oui. Bien sûr."
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Contextual register, regional phrasing or evidence terminology adjustment.",
+          "existing": "Claro. Sí.",
+          "proposed": "Ah, claro."
+        }
+      }
+    },
+    {
+      "key": "dialogues/dl_start/opts/2/label",
+      "source": "How's his mother?",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Comment va sa mère ?",
+          "proposed": "Comment va sa mère ?",
+          "effective": "Comment va sa mère ?"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "¿Cómo está su madre?",
+          "proposed": "¿Cómo está su madre?"
+        }
+      }
+    },
+    {
+      "key": "dialogues/dl_start/opts/2/then/0/x",
+      "source": "Not good. She kept asking if he suffered. I didn’t know what to tell her.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Mal. Elle arrêtait pas de me demander s’il avait souffert. Je savais pas quoi lui dire.",
+          "proposed": "Mal. Elle arrêtait pas de me demander s’il avait souffert. Je savais pas quoi lui dire.",
+          "effective": "Mal. Elle arrêtait pas de me demander s’il avait souffert. Je savais pas quoi lui dire."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Mal. No paraba de preguntarme si había sufrido. No supe qué decirle.",
+          "proposed": "Mal. No paraba de preguntarme si había sufrido. No supe qué decirle."
+        }
+      }
+    },
+    {
+      "key": "dialogues/dl_leads/head",
+      "source": "Choose what he says",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Choisis sa réponse",
+          "proposed": "Choisis sa réponse",
+          "effective": "Choisis sa réponse"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Elige su respuesta",
+          "proposed": "Elige su respuesta"
+        }
+      }
+    },
+    {
+      "key": "dialogues/dl_leads/opts/0/label",
+      "source": "Start with the photo.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "On commence par la photo.",
+          "proposed": "On commence par la photo.",
+          "effective": "On commence par la photo."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Empecemos por la foto.",
+          "proposed": "Empecemos por la foto."
+        }
+      }
+    },
+    {
+      "key": "dialogues/dl_leads/opts/0/then/0/x",
+      "source": "Agreed. Jungkook was shaking when he talked about it.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "D’accord. Jungkook tremblait quand il en parlait.",
+          "proposed": "D’accord. Jungkook tremblait quand il en parlait.",
+          "effective": "D’accord. Jungkook tremblait quand il en parlait."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "De acuerdo. Jungkook temblaba al hablar de eso.",
+          "proposed": "De acuerdo. Jungkook temblaba al hablar de eso."
+        }
+      }
+    },
+    {
+      "key": "dialogues/dl_leads/opts/0/then/1/x",
+      "source": "If you want to question any of them again, the follow-up room is yours. It’s in the Evidence app under Interviews.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Si tu veux les réentendre, la salle est libre. Va dans Preuves, rubrique Auditions.",
+          "proposed": "Si tu veux les réentendre, la salle est libre. Va dans Preuves, rubrique Auditions.",
+          "effective": "Si tu veux les réentendre, la salle est libre. Va dans Preuves, rubrique Auditions."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Si quieres volver a interrogarlos, tienes la sala a tu disposición. Entra en Pruebas y abre Entrevistas.",
+          "proposed": "Si quieres volver a interrogarlos, tienes la sala a tu disposición. Entra en Pruebas y abre Entrevistas."
+        }
+      }
+    },
+    {
+      "key": "dialogues/dl_leads/opts/1/label",
+      "source": "Start with Yoongi. Follow the money.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "D’abord Yoongi. On va suivre la piste de l’argent.",
+          "proposed": "D’abord Yoongi. On va suivre la piste de l’argent.",
+          "effective": "D’abord Yoongi. On va suivre la piste de l’argent."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Empecemos por Yoongi. Sigamos el rastro del dinero.",
+          "proposed": "Empecemos por Yoongi. Sigamos el rastro del dinero."
+        }
+      }
+    },
+    {
+      "key": "dialogues/dl_leads/opts/1/then/0/x",
+      "source": "Fine. But the photo bothers me more.",
+      "locales": {
+        "fr": {
+          "status": "REWRITE",
+          "reason": "Contextual register, regional phrasing or evidence terminology adjustment.",
+          "existing": "D’accord. La photo me travaille davantage, moi.",
+          "proposed": "D'accord. Mais c'est la photo qui me tracasse le plus.",
+          "effective": "D'accord. Mais c'est la photo qui me tracasse le plus."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Bien. Aunque a mí me preocupa más la foto.",
+          "proposed": "Bien. Aunque a mí me preocupa más la foto."
+        }
+      }
+    },
+    {
+      "key": "dialogues/dl_leads/opts/1/then/1/x",
+      "source": "If you want to question any of them again, the follow-up room is yours. It’s in the Evidence app under Interviews.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Si tu veux les réentendre, la salle est libre. Va dans Preuves, rubrique Auditions.",
+          "proposed": "Si tu veux les réentendre, la salle est libre. Va dans Preuves, rubrique Auditions.",
+          "effective": "Si tu veux les réentendre, la salle est libre. Va dans Preuves, rubrique Auditions."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Si quieres volver a interrogarlos, tienes la sala a tu disposición. Entra en Pruebas y abre Entrevistas.",
+          "proposed": "Si quieres volver a interrogarlos, tienes la sala a tu disposición. Entra en Pruebas y abre Entrevistas."
+        }
+      }
+    },
+    {
+      "key": "dialogues/dl_sehyun/head",
+      "source": "Choose what he says",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Choisis sa réponse",
+          "proposed": "Choisis sa réponse",
+          "effective": "Choisis sa réponse"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Elige su respuesta",
+          "proposed": "Elige su respuesta"
+        }
+      }
+    },
+    {
+      "key": "dialogues/dl_sehyun/opts/0/label",
+      "source": "No. Park had it. Three days, then he closed it.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Non. C’était Park. Il a classé le dossier au bout de trois jours.",
+          "proposed": "Non. C’était Park. Il a classé le dossier au bout de trois jours.",
+          "effective": "Non. C’était Park. Il a classé le dossier au bout de trois jours."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "No. Lo llevaba Park. Lo cerró a los tres días.",
+          "proposed": "No. Lo llevaba Park. Lo cerró a los tres días."
+        }
+      }
+    },
+    {
+      "key": "dialogues/dl_sehyun/opts/0/then/0/x",
+      "source": "Three days for a dead kid. I’d remember that too.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Trois jours pour la mort d’un gamin. Moi aussi, je m’en souviendrais.",
+          "proposed": "Trois jours pour la mort d’un gamin. Moi aussi, je m’en souviendrais.",
+          "effective": "Trois jours pour la mort d’un gamin. Moi aussi, je m’en souviendrais."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Tres días por la muerte de un chico. Yo también me acordaría.",
+          "proposed": "Tres días por la muerte de un chico. Yo también me acordaría."
+        }
+      }
+    },
+    {
+      "key": "dialogues/dl_sehyun/opts/1/label",
+      "source": "Everyone at the station remembers that one.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Tout le monde au commissariat se souvient de cette affaire.",
+          "proposed": "Tout le monde au commissariat se souvient de cette affaire.",
+          "effective": "Tout le monde au commissariat se souvient de cette affaire."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "En comisaría todos se acuerdan de ese caso.",
+          "proposed": "En comisaría todos se acuerdan de ese caso."
+        }
+      }
+    },
+    {
+      "key": "dialogues/dl_sehyun/opts/1/then/0/x",
+      "source": "I don’t. I was in Busan that month.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Moi non. J’étais à Busan ce mois-là.",
+          "proposed": "Moi non. J’étais à Busan ce mois-là.",
+          "effective": "Moi non. J’étais à Busan ce mois-là."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Yo no. Ese mes estaba en Busan.",
+          "proposed": "Yo no. Ese mes estaba en Busan."
+        }
+      }
+    },
+    {
+      "key": "dialogues/dl_sehyun/opts/2/label",
+      "source": "Say nothing",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Garder le silence",
+          "proposed": "Garder le silence",
+          "effective": "Garder le silence"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Guardar silencio",
+          "proposed": "Guardar silencio"
+        }
+      }
+    },
+    {
+      "key": "dialogues/dl_sehyun/opts/2/then/0/x",
+      "source": "Okay.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "D’accord.",
+          "proposed": "D’accord.",
+          "effective": "D’accord."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Está bien.",
+          "proposed": "Está bien."
+        }
+      }
+    },
+    {
+      "key": "dialogues/dl_photos/head",
+      "source": "Choose what he says",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Choisis sa réponse",
+          "proposed": "Choisis sa réponse",
+          "effective": "Choisis sa réponse"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Elige su respuesta",
+          "proposed": "Elige su respuesta"
+        }
+      }
+    },
+    {
+      "key": "dialogues/dl_photos/opts/0/label",
+      "source": "The unit camera was late. I didn't want to lose the light.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "L’appareil du service tardait à arriver. Je voulais profiter de la lumière.",
+          "proposed": "L’appareil du service tardait à arriver. Je voulais profiter de la lumière.",
+          "effective": "L’appareil du service tardait à arriver. Je voulais profiter de la lumière."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "La cámara de la unidad tardaba en llegar. No quería quedarme sin luz.",
+          "proposed": "La cámara de la unidad tardaba en llegar. No quería quedarme sin luz."
+        }
+      }
+    },
+    {
+      "key": "dialogues/dl_photos/opts/0/then/0/x",
+      "source": "That’s what I told the Chief.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "C’est ce que j’ai dit au chef.",
+          "proposed": "C’est ce que j’ai dit au chef.",
+          "effective": "C’est ce que j’ai dit au chef."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Eso le dije al jefe.",
+          "proposed": "Eso le dije al jefe."
+        }
+      }
+    },
+    {
+      "key": "dialogues/dl_photos/opts/1/label",
+      "source": "Habit. I always do.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Par habitude. Je le fais toujours.",
+          "proposed": "Par habitude. Je le fais toujours.",
+          "effective": "Par habitude. Je le fais toujours."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Por costumbre. Siempre lo hago.",
+          "proposed": "Por costumbre. Siempre lo hago."
+        }
+      }
+    },
+    {
+      "key": "dialogues/dl_photos/opts/1/then/0/x",
+      "source": "You never have before.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Tu l’avais jamais fait avant.",
+          "proposed": "Tu l’avais jamais fait avant.",
+          "effective": "Tu l’avais jamais fait avant."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Nunca lo habías hecho.",
+          "proposed": "Nunca lo habías hecho."
+        }
+      }
+    },
+    {
+      "key": "dialogues/dl_photos/opts/2/label",
+      "source": "Say nothing",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Garder le silence",
+          "proposed": "Garder le silence",
+          "effective": "Garder le silence"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Guardar silencio",
+          "proposed": "Guardar silencio"
+        }
+      }
+    },
+    {
+      "key": "dialogues/dl_photos/opts/2/then/0/x",
+      "source": "Okay. Goodnight, Seokjin.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "D’accord. Bonne nuit, Seokjin.",
+          "proposed": "D’accord. Bonne nuit, Seokjin.",
+          "effective": "D’accord. Bonne nuit, Seokjin."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Está bien. Buenas noches, Seokjin.",
+          "proposed": "Está bien. Buenas noches, Seokjin."
+        }
+      }
+    },
+    {
+      "key": "dialogues/dl_report_jimin/head",
+      "source": "Send an update to Namjoon",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Tiens Namjoon au courant",
+          "proposed": "Tiens Namjoon au courant",
+          "effective": "Tiens Namjoon au courant"
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Pon a Namjoon al día",
+          "proposed": "Pon a Namjoon al día"
+        }
+      }
+    },
+    {
+      "key": "dialogues/dl_report_jimin/opts/0/label",
+      "source": "I got into Jimin’s phone.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "J’ai réussi à déverrouiller le téléphone de Jimin.",
+          "proposed": "J’ai réussi à déverrouiller le téléphone de Jimin.",
+          "effective": "J’ai réussi à déverrouiller le téléphone de Jimin."
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Contextual register, regional phrasing or evidence terminology adjustment.",
+          "existing": "Ya pude entrar en el teléfono de Jimin.",
+          "proposed": "Ya he conseguido desbloquear el teléfono de Jimin."
+        }
+      }
+    },
+    {
+      "key": "dialogues/dl_report_jimin/opts/0/then/0/x",
+      "source": "Already? The lab's been trying since eight.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Déjà ? Le labo essaie depuis huit heures.",
+          "proposed": "Déjà ? Le labo essaie depuis huit heures.",
+          "effective": "Déjà ? Le labo essaie depuis huit heures."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "¿Ya? El laboratorio lleva desde las ocho intentándolo.",
+          "proposed": "¿Ya? El laboratorio lleva desde las ocho intentándolo."
+        }
+      }
+    },
+    {
+      "key": "dialogues/dl_report_jimin/opts/0/then/1/x",
+      "source": "I'm in interviews until five. Can you start with his last evening? Where he was and who he was in touch with.",
+      "locales": {
+        "fr": {
+          "status": "AUTHOR_REVIEW",
+          "reason": "Preserve higher-priority French wording; bundled proposal differs.",
+          "existing": "Je suis en audition jusqu’à cinq heures. Tu peux reprendre sa dernière soirée ? Où il était et avec qui il était en contact.",
+          "proposed": "Je suis en audition jusqu’à cinq heures. Tu peux reprendre sa dernière soirée ? Où il était et avec qui il était en contact.",
+          "effective": "Je suis en audition jusqu'à 17h. Tu peux commencer par sa dernière soirée ? Où il était et avec qui il était en contact."
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Contextual register, regional phrasing or evidence terminology adjustment.",
+          "existing": "Tengo entrevistas hasta las cinco. ¿Puedes reconstruir su última noche? Dónde estuvo y con quién habló.",
+          "proposed": "Tengo entrevistas hasta las cinco. ¿Puedes reconstruir su última noche? Dónde estuvo y con quién estuvo en contacto."
+        }
+      }
+    },
+    {
+      "key": "dialogues/dl_report_jimin/opts/1/label",
+      "source": "I’ve started looking through Jimin’s phone.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "J’ai commencé à fouiller le téléphone de Jimin.",
+          "proposed": "J’ai commencé à fouiller le téléphone de Jimin.",
+          "effective": "J’ai commencé à fouiller le téléphone de Jimin."
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Contextual register, regional phrasing or evidence terminology adjustment.",
+          "existing": "Ya empecé a revisar el teléfono de Jimin.",
+          "proposed": "Ya he empezado a revisar el teléfono de Jimin."
+        }
+      }
+    },
+    {
+      "key": "dialogues/dl_report_jimin/opts/1/then/0/x",
+      "source": "Already? The lab's been trying since eight.",
+      "locales": {
+        "fr": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "Déjà ? Le labo essaie depuis huit heures.",
+          "proposed": "Déjà ? Le labo essaie depuis huit heures.",
+          "effective": "Déjà ? Le labo essaie depuis huit heures."
+        },
+        "es": {
+          "status": "PASS",
+          "reason": "Read in context; no specific issue identified in this AI pass.",
+          "existing": "¿Ya? El laboratorio lleva desde las ocho intentándolo.",
+          "proposed": "¿Ya? El laboratorio lleva desde las ocho intentándolo."
+        }
+      }
+    },
+    {
+      "key": "dialogues/dl_report_jimin/opts/1/then/1/x",
+      "source": "I'm in interviews until five. Can you start with his last evening? Where he was and who he was in touch with.",
+      "locales": {
+        "fr": {
+          "status": "AUTHOR_REVIEW",
+          "reason": "Preserve higher-priority French wording; bundled proposal differs.",
+          "existing": "Je suis en audition jusqu’à cinq heures. Tu peux reprendre sa dernière soirée ? Où il était et avec qui il était en contact.",
+          "proposed": "Je suis en audition jusqu’à cinq heures. Tu peux reprendre sa dernière soirée ? Où il était et avec qui il était en contact.",
+          "effective": "Je suis en audition jusqu'à 17h. Tu peux commencer par sa dernière soirée ? Où il était et avec qui il était en contact."
+        },
+        "es": {
+          "status": "REWRITE",
+          "reason": "Contextual register, regional phrasing or evidence terminology adjustment.",
+          "existing": "Tengo entrevistas hasta las cinco. ¿Puedes reconstruir su última noche? Dónde estuvo y con quién habló.",
+          "proposed": "Tengo entrevistas hasta las cinco. ¿Puedes reconstruir su última noche? Dónde estuvo y con quién estuvo en contacto."
+        }
+      }
+    }
+  ]
+}
