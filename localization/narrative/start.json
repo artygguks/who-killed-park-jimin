@@ -28,7 +28,7 @@
       },
       "briefCta": {
         "source": "Pick up the phone",
-        "es": "Tomar el teléfono",
+        "es": "Coger el teléfono",
         "fr": "Prendre le téléphone"
       },
       "warnIntro": {
@@ -74,37 +74,37 @@
       "phases/4": {
         "source": "Status · linked inquiry opened (2025)",
         "es": "Estado · apertura de una investigación conexa (2025)",
-        "fr": "Statut · enquête liée ouverte (2025)"
+        "fr": "Statut · enquête connexe ouverte (2025)"
       },
       "phases/5": {
         "source": "Status · linked inquiry opened (2025)",
         "es": "Estado · apertura de una investigación conexa (2025)",
-        "fr": "Statut · enquête liée ouverte (2025)"
+        "fr": "Statut · enquête connexe ouverte (2025)"
       },
       "phases/6": {
         "source": "Status · under review",
         "es": "Estado · en revisión",
-        "fr": "État d'avancement · à l'étude"
+        "fr": "Statut · en cours d'examen"
       },
       "phases/7": {
         "source": "Status · under review",
         "es": "Estado · en revisión",
-        "fr": "État d'avancement · à l'étude"
+        "fr": "Statut · en cours d'examen"
       },
       "phases/8": {
         "source": "Status · under review",
         "es": "Estado · en revisión",
-        "fr": "État d'avancement · à l'étude"
+        "fr": "Statut · en cours d'examen"
       },
       "phases/9": {
         "source": "Status · decision pending",
         "es": "Estado · pendiente de decisión",
-        "fr": "État de la décision en attente"
+        "fr": "Statut · décision en attente"
       },
       "phases/10": {
         "source": "Status · closed",
         "es": "Estado · caso cerrado",
-        "fr": "Statut · fermé"
+        "fr": "Statut · affaire classée"
       },
       "warnings/0": {
         "source": "Murder, and a death presented as suicide",
@@ -253,7 +253,7 @@
       },
       "lock/help/1": {
         "source": "Case Files, admin wing door log: the counselling corridor opened with code 4471.",
-        "es": "En los archivos del caso, consulta el registro de accesos del ala administrativa. Para abrir el pasillo de orientación se usó el código 4471.",
+        "es": "En el Expediente, consulta el registro de accesos del ala administrativa. Para acceder al pasillo del despacho de la orientadora se usó el código 4471.",
         "fr": "Dossiers, journal des portes de l’aile administrative : le couloir de la psychologue s’est ouvert avec le code 4471."
       }
     }
