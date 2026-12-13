@@ -107,7 +107,10 @@
     "folder": "Interview summaries",
     "ref": "Det. Kim N.",
     "t": "2026-02-11T12:30",
-    "req": "phase:2",
+    "req": [
+      "phase:2",
+      "heard:a_int_tae"
+    ],
     "kind": "Summary",
     "body": "**Kim Taehyung, 17.** Former close friend of the deceased. Says they stopped speaking last year and doesn’t know why everyone still calls him Jimin’s friend.\n\n- Said: **“He got what he deserved.”**\n- Says that at fourteen Jimin could humiliate someone in front of a teacher and be thanked for being nice. At lunch he would ask a student, in front of everyone, whether they had enough money to eat.\n- Admits he sat at that table and laughed, most of the time. Won’t offer “some heroic version” of himself.\n- Asked whether he knows what happened on Tuesday: “I wasn’t there on Tuesday.”\n\n*Assessment:* hostile to the deceased. Withholding. Worth following.",
     "id": "d_stmt_tae"
@@ -119,7 +122,10 @@
     "folder": "Interview summaries",
     "ref": "Det. Kim N.",
     "t": "2026-02-11T15:00",
-    "req": "phase:2",
+    "req": [
+      "phase:2",
+      "heard:a_int_jk"
+    ],
     "kind": "Summary",
     "body": "**Jeon Jungkook, 16.** Scholarship student, six months at Hanseong. Lives in Building C.\n\n- On 27 January he saw a phone raised at the centre table. Later he saw a picture of his tray and the empty chair on the unfiltered account. The caption ended in “even charity has limits”. About 200 likes before it disappeared.\n- Taehyung texted him. The post was gone when he looked again. Jungkook could name people at the table. He could not identify who typed the caption or removed the post.\n- When Jungkook arrived at school, Taehyung warned him about the group. Jungkook learned about Choi Sehyun from other students in Building C. They never met.\n- He noticed he could eat lunch again without scanning the room. He asked whether the detective would write that down.",
     "id": "d_stmt_jk"
@@ -131,7 +137,10 @@
     "folder": "Interview summaries",
     "ref": "Det. Kim N.",
     "t": "2026-02-13T16:30",
-    "req": "phase:2",
+    "req": [
+      "phase:2",
+      "heard:a_int_hoseok"
+    ],
     "kind": "Summary",
     "body": "**Jung Hoseok, 17.** Best friend of the deceased since age 12.\n\n- At twelve, some boys had him against the courtyard wall. Jimin got them to leave him alone, then sat with him at lunch and never asked why it had happened. Hoseok was grateful for that.\n- Shut down questions about students who were afraid of Jimin: **“He was always good to me.”**\n- On 10 Feb: went to the library a little after 21:00 because Jimin told him to come by. Their usual place upstairs was empty. Kept texting. At 22:48 he knocked on Jimin’s door and texted that he was outside. No answer. Went to bed with his ringer on.\n\n*Assessment:* grieving, credible on movements, leaving things out about the friendship.",
     "id": "d_stmt_hoseok"
@@ -143,7 +152,10 @@
     "folder": "Interview summaries",
     "ref": "Det. Kim N.",
     "t": "2026-02-13T11:20",
-    "req": "phase:2",
+    "req": [
+      "phase:2",
+      "heard:a_int_yoongi"
+    ],
     "kind": "Summary",
     "body": "**Min Yoongi, 19.** Graduated 2025. Son of Min Corporation CEO Min Sangwook.\n\n- Says he and Jimin were barely in touch after he graduated and that he knew him “from parties”. Jimin had his number saved under a single letter.\n- Asked whether he brought things to the sea house parties: “What people brought isn’t my business.”\n- Last saw him Saturday 7 Feb, when he turned down another party on the 20th. Says there was no contact after that: “I didn’t hear from him and I didn’t message him.”\n- Says there was nothing between them we should hear from him first.\n- Would not guess at Jimin’s state of mind: “From what I knew of him, I wouldn’t have expected it.”\n- Claims an alibi for 10 Feb: his father’s company dinner in Gangnam, 19:00 until after midnight. Volunteered that he “didn’t drive anywhere”. Asked whether police would have to call his father.\n\n*Assessment:* guarded; plays down the relationship. Check what he says about contact against Park Jimin’s phone.",
     "id": "d_stmt_yoongi"
@@ -404,5 +416,35 @@
     "t": "2026-02-11T08:31",
     "req": "req:r_jae_night",
     "body": "**From:** Ahn Jiwon, School counsellor · **To:** Principal Kang Minho · 11 Feb 2026, 08:10\n\nMy office was opened last night. My appointment book had been taken out of the drawer and left on the desk, and the cabinet with student files was unlocked. As far as I can tell nothing is missing. I have not given my code to anyone. Could facilities check the door log?\n\n**From:** Kang Minho · **To:** Ahn Jiwon · 11 Feb 2026, 08:31\n\nThank you, Ms Ahn. Given this morning’s news, please keep this between us for now. The police will be with us all day and I don’t want it confused with what has happened. I have asked facilities to export the log.\n\n*Forwarded by the principal’s office on 21 February at the request of Det. Kim N.*"
+  },
+  "d_stmt_jaehyun": {
+    "device": "evidence",
+    "org": "Metropolitan Police · Major Crimes",
+    "title": "Interview summary — Lee Jaehyun",
+    "folder": "Interview summaries",
+    "ref": "Det. Kim N.",
+    "t": "2026-02-13T12:45",
+    "req": [
+      "phase:2",
+      "heard:a_int_jaehyun"
+    ],
+    "kind": "Summary",
+    "body": "**Initial interview — Lee Jaehyun.**\n\n- Describes Jimin as a close school friend and says students wanted his attention.\n- Says he follows the school meme account but denies having its login. Recalls the cafeteria photograph and suggests reports may have caused its removal. His involvement has not been established.\n- Claims he spent Tuesday evening in his room gaming until around 02:00. Says he heard about Jimin through the group chat. His account of the evening remains unverified.",
+    "id": "d_stmt_jaehyun"
+  },
+  "d_stmt_mingyu": {
+    "device": "evidence",
+    "org": "Metropolitan Police · Major Crimes",
+    "title": "Interview summary — Kim Mingyu",
+    "folder": "Interview summaries",
+    "ref": "Det. Kim N.",
+    "t": "2026-02-13T14:00",
+    "req": [
+      "phase:2",
+      "heard:a_int_mingyu"
+    ],
+    "kind": "Summary",
+    "body": "**Initial interview — Kim Mingyu.**\n\n- Describes Jimin as a friend he usually saw at lunch.\n- Claims he was on the basketball court until 20:00 on 10 February, then showered and returned to his room. Names his roommate as a potential witness; the account has not been corroborated.\n- Says the cafeteria photograph circulated in the group chat before he saw it on Instagram. States that he did not approach the student and cannot describe his reaction.\n- Attributes Jimin’s recent worries to family or student council matters. Requested a break at the end of the interview.",
+    "id": "d_stmt_mingyu"
   }
 }
