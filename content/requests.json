@@ -25,12 +25,9 @@
         "any": [
           "m:c_jh:lib",
           "m:c_jh:here",
-          "m:c_jh:sleep",
-          "m:c_jh:sayingyou",
           "cal:ev_h_lib",
           "cal:ev_speaker",
-          "m:c_sms_warmup:library",
-          "docs:d_iv_hoseok"
+          "m:c_sms_warmup:library"
         ]
       }
     ],
@@ -111,7 +108,6 @@
         "any": [
           "m:c_center:down",
           "m:c_tk:tookdown",
-          "docs:d_stmt_jk",
           "m:c_sms_contactsheet:take_down"
         ]
       }
@@ -184,9 +180,6 @@
         "label": "What he supplied to Jimin",
         "any": [
           "m:c_yoongi:favors",
-          "m:c_yoongi:lucky",
-          "m:c_yoongi:decisions",
-          "docs:d_iv_yoongi",
           "photos:p_j_y_shot1"
         ]
       },
@@ -194,8 +187,7 @@
         "label": "Their exchange on 7 February",
         "any": [
           "m:c_yoongi:wait",
-          "m:c_yoongi:dont",
-          "calls:k_j5"
+          "m:c_yoongi:dont"
         ]
       }
     ],
@@ -302,8 +294,7 @@
           "m:c_center:respectful",
           "m:c_center:ambulances",
           "posts:ch_j3",
-          "notes:n_j_eco",
-          "docs:d_iv_mingyu"
+          "notes:n_j_eco"
         ]
       }
     ],
@@ -637,9 +628,7 @@
           "calls:k_s_0212",
           "calls:k_s_0215",
           "calls:k_s_0104",
-          "notes:n_s_3days",
           "cal:ev_s_hyung",
-          "contacts:k_s_hyung",
           "mails:ml_s_schol"
         ]
       },
@@ -649,19 +638,9 @@
           "calls:k_sj_0212",
           "calls:k_sj_0215",
           "calls:k_sj_0104",
-          "m:c_s_hyung:3days",
-          "m:c_s_hyung:promise",
-          "m:c_s_hyung:gotin",
-          "m:c_s_hyung:got1",
-          "m:c_s_hyung:lasthyung",
-          "m:c_s_hyung:mybrother",
-          "m:c_s_hyung:transfer",
-          "m:c_s_hyung:done",
-          "audio:a_sj_vm_s",
-          "contacts:k_sj_s",
-          "contacts:k_sj_mom",
           "cal:ev_sj_visit",
-          "mails:ml_sjw_hr"
+          "mails:ml_sjw_hr",
+          "contacts:k_sj_mom"
         ]
       }
     ],
@@ -706,7 +685,33 @@
         "x": "Namjoon."
       }
     ],
-    "id": "r_family"
+    "id": "r_family",
+    "proofPairs": [
+      [
+        "calls:k_s_0212",
+        "calls:k_sj_0212"
+      ],
+      [
+        "calls:k_s_0215",
+        "calls:k_sj_0215"
+      ],
+      [
+        "calls:k_s_0104",
+        "calls:k_sj_0104"
+      ],
+      [
+        "cal:ev_s_hyung",
+        "cal:ev_sj_visit"
+      ],
+      [
+        "mails:ml_s_schol",
+        "mails:ml_sjw_hr"
+      ],
+      [
+        "mails:ml_s_schol",
+        "contacts:k_sj_mom"
+      ]
+    ]
   },
   "r_night": {
     "order": 10,
@@ -903,13 +908,15 @@
         "d": 6,
         "msg": "namjoon",
         "doc": "lx_d_doors",
-        "x": "Only the admin wing has readers. Someone used Ms Ahn’s code to get into the counselling corridor at 21:11 and out at 21:34. She was home in Bundang."
+        "x": "Only the admin wing has readers. Someone used Ms Ahn’s code to get into the counselling corridor at 21:11 and out at 21:34. She was home in Bundang.",
+        "flag": "jae_doors_delivered"
       },
       {
         "d": 5,
         "msg": "namjoon",
         "doc": "lx_d_ahn",
-        "x": "She told Kang the next morning that someone had been in her office. He asked her to keep it to herself while we were there."
+        "x": "She told Kang the next morning that someone had been in her office. He asked her to keep it to herself while we were there.",
+        "flag": "jae_ahn_delivered"
       },
       {
         "d": 6,
