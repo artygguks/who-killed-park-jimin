@@ -65,9 +65,10 @@ Branch `claude/yoongi-arc-choi`. It reconciles #106 (Choi Sehyun) and #100 (inde
    - Namjoon **does not** confirm the alibi; he asks Min Corporation for the seating plan.
    - The People card reads “Not yet confirmed”.
 4. **Middle game, optional: `r_yoongi` → `r_y_motive`.** Sources unlock independently:
-   - Hidden album after `r_photo`
-   - Hoseok’s phone (`r_last`)
-   - Taehyung’s phone
+   - Hidden album after the four first-week leads are concluded (`e_sehyun_stage`, since #173)
+   - Hoseok’s backup (his lead, after his recording; `e_hoseok_backup`)
+   - Taehyung’s phone (his lead, after his recording; `e_tae_phone`)
+   - Since #173 `r_y_motive` opens after Yoongi's follow-up (`iv:iv_yoongi`), and his alibi comes back during the second round (`e_y_alibi`).
    - Jimin’s note
    - Hint `h_y_motive` (order 30, so it never displaces a required hint)
 5. **Follow-up interview supplements**, each with two independent saved sources:
