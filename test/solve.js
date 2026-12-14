@@ -5,7 +5,7 @@ ctx.window=ctx; ctx.localStorage={getItem:()=>null,setItem:()=>{},removeItem:()=
 vm.createContext(ctx);
 for(const f of ['util.js','core.js']) vm.runInContext(fs.readFileSync(path.join(__dirname,'../src',f),'utf8'),ctx,{filename:f});
 const NS=ctx.NS; NS.BASE=JSON.parse(fs.readFileSync(path.join(__dirname,'story.plain.json'),'utf8')); NS.mergeStory(); NS.S=NS.freshState();
-const required=['in:jimin','req:r_last','dev:hoseok','dev:taehyung','req:r_photo','req:r_alibi','req:r_sehyun','dev:sehyun','req:r_inst','req:r_social','req:r_contra','dev:seokjin','req:r_family','req:r_duty_copy','fullext','req:r_night','deduced','confronted','dev:namjoon','epilogueDone'];
+const required=['in:jimin','req:r_last','dev:hoseok','dev:taehyung','req:r_photo','req:r_alibi','req:r_hoseok','req:r_sehyun','dev:sehyun','req:r_inst','req:r_social','dev:jaehyun','dev:mingyu','req:r_jae_night','req:r_mingyu','req:r_contra','dev:seokjin','req:r_family','req:r_duty_copy','fullext','req:r_night','deduced','confronted','dev:namjoon','epilogueDone'];
 for(const firstLead of ['photo','yoongi'])for(const ending of ['canon','alt']){
   const result=NS.solve({path:ending,firstLead});
   for(const flag of [...required,'ending:'+ending]) assert.ok(result.flags[flag],ending+' missed '+flag);
@@ -30,6 +30,7 @@ for(const ending of ['canon','alt']){
     const [t,id]=key.split('/'), rec=NS.ST[t]&&NS.ST[t][id];
     if(!rec||!rec.t||!['docs','mails','notes','audio','photos'].includes(t))continue;
     if(rec.device!=='evidence'&&rec.device!==live)continue;
+    if(rec.filedBy)continue; // a follow-up statement is dated when the reader completes the interview (NS.rec re-dates it)
     assert.ok(rec.t<=at,`${ending}: ${key} (${rec.t}) became reachable while the case clock was ${at}`);
   }
 }

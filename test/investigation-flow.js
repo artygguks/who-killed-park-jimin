@@ -24,14 +24,23 @@ for (const r of Object.values(ST.requests)) lists.push(['requests/' + r.id, r.su
 for (const e of Object.values(ST.events)) lists.push(['events/' + e.id, e.do || []]);
 for (const d of Object.values(ST.dialogues)) (d.opts || []).forEach((o, i) => lists.push(['dialogues/' + d.id + '/' + i, o.then || [], o]));
 
-// 1. Suspect phones arrive only with their own lead, from a reader's choice.
-for (const [where, acts, opt] of lists) for (const a of acts) {
-  if (a.device === 'hoseok') ok(opt && opt.lead === 'hoseok', 'Hoseok’s backup handed over outside his lead: ' + where);
-  if (a.device === 'taehyung') ok(opt && opt.lead === 'tae', 'Taehyung’s phone handed over outside his lead: ' + where);
+// 1. Suspect phones arrive only inside their own lead, after a step that gives Seokjin a reason to ask.
+const handover = { hoseok: ['events/e_hoseok_backup', 'lead_hoseok_open', 'heard:a_int_hoseok'], taehyung: ['events/e_tae_phone', 'lead_tae_open', 'heard:a_int_tae'],
+  mingyu: ['events/e_mingyu_phone', 'lead_mingyu_open', 'iv:iv_mingyu'] };
+for (const [where, acts, opt] of lists) for (const [i, a] of acts.entries()) {
+  if (handover[a.device]) {
+    const [src, open, step] = handover[a.device];
+    ok(where === src, a.device + ' handed over outside its lead step: ' + where);
+    const when = rec('events', src.split('/')[1]).when;
+    ok(when.includes(open) && when.includes(step), a.device + ' needs its lead and the step before it');
+    ok(acts.findIndex(x => x.me) === 0, 'Seokjin asks for ' + a.device + '’s phone before it arrives');
+  }
+  if (a.device === 'jaehyun') ok(opt && opt.lead === 'jae', 'Jaehyun’s phone outside his second-round lead: ' + where);
 }
-for (const l of LEADS) {
+for (const l of [...LEADS, 'jae', 'mingyu']) {
   const options = lists.filter(([, , o]) => o && o.lead === l);
   ok(options.length >= 2 && options.every(([, acts]) => acts.some(a => [].concat(a.flag || []).includes('lead_' + l + '_open'))), l + ' opens only through a choice');
+  ok(options.every(([, acts]) => acts.filter(a => a.device).length <= 1), l + ': at most one phone per choice');
 }
 
 // 2. One active lead: with any one lead open, only its recording, report and follow-up can open.
@@ -63,6 +72,23 @@ ok(!LEADS.some(l => l !== 'photo' && N.has('lead_' + l + '_open')) && !N.has('de
 ok(N.evidenceStatus('m:c_jh:mot_h4') === 'orange' && N.evidenceStatus('m:c_yoongi:favors') === 'orange', 'flagged clues stay orange: worth revisiting');
 N.S.flags.lead_yoongi_open = 1; N.S.flags['heard:a_int_yoongi'] = 1;
 ok(N.evidenceStatus('m:c_yoongi:favors') === 'green', 'an early bookmark is recognised when its lead opens');
+// Choosing a lead whose evidence is already flagged starts it; it does not finish it.
+{
+  const keys = [...rec('requests', 'r_photo').groups.flatMap(g => g.any), ...rec('interviews', 'iv_jaehyun').steps.flatMap(s => s.accept || [])];
+  fresh({ introDone: 1, 'in:jimin': 1, 'req:r_last': 1, 'phase:2': 1, ask_leads: 1 });
+  N.S.reqDone.r_last = 1;
+  for (const k of keys) { N.S.flags['saved:' + k] = N.S.flags['seen:' + k] = 1; N.S.saved[k] = {}; N.S.savedOrder.push(k); }
+  N.S.fired = Object.fromEntries(Object.keys(ST.events).filter(id => N.okReal(ST.events[id].when)).map(id => [id, 1]));
+  const before = N.storyPoints().earned;
+  N.S.flags['c:dl_leads'] = 1; N.S.flags.lead_photo_open = 1;
+  N.checkEvents();
+  ok(N.S.pending.length === 0, 'no message cascade when a pre-flagged lead is chosen');
+  ok(N.storyPoints().earned === before, 'no progress jump when a pre-flagged lead is chosen');
+  ok(!N.okReal(rec('requests', 'r_photo').req) && !N.visible(rec('audio', 'a_int_jaehyun'), 'seokjin_work'), 'Seokjin still has to hear Jungkook before the photo lead');
+  N.S.flags['heard:a_int_jk'] = 1;
+  ok(N.okReal(rec('requests', 'r_photo').req) && !N.S.reqDone.r_photo && !N.has('lead_photo_reported'), 'the report is still Seokjin’s to file');
+  ok(N.evidenceStatus('m:c_center:post', 'r_photo') === 'green', 'and his early finds are ready to attach');
+}
 
 // 4. Information has a source. Seokjin names Hoseok before Namjoon does; Namjoon quotes Hoseok's
 //    interview only once the case clock has passed it; the early "Alone." slip still predates the librarian.
@@ -98,7 +124,7 @@ const spoken = [];
 for (const [where, acts] of lists) {
   const lines = acts.filter(a => a.msg || a.me).map(a => a.x).filter(Boolean);
   ok(new Set(lines).size === lines.length, 'a line repeats inside ' + where);
-  if (!/dl_(leads|next_\d)/.test(where)) spoken.push(...lines.map(x => [x, where]));
+  if (!/dl_(leads|next_\d|round2(_next)?)\//.test(where)) spoken.push(...lines.map(x => [x, where]));
 }
 const seen = new Map();
 // Replies under different options of one choice are alternatives: only one is ever delivered.
@@ -120,6 +146,22 @@ for (const p of Object.values(ST.posts)) {
   if (dead[owner[p.by]]) ok(p.t <= dead[owner[p.by]], 'posthumous post ' + p.id);
   for (const c of p.cmts || []) if (dead[owner[c.by]] && c.t) ok(c.t <= dead[owner[c.by]], 'posthumous comment on ' + p.id);
 }
+// Nothing written, sent, photographed or answered by either victim after the fall (an unsent draft
+// typed before it is the one exception the story relies on).
+for (const c of Object.values(ST.convs)) for (const m of c.msgs || []) if (dead[m.f] && m.t) ok(m.t <= dead[m.f], 'posthumous message ' + c.id + '/' + m.id);
+for (const k of Object.values(ST.calls)) if (dead[k.device]) ok(k.t <= dead[k.device] || k.dir === 'missed', 'posthumous call on ' + k.device + ': ' + k.id);
+for (const t of ['photos', 'notes']) for (const r of Object.values(ST[t])) if (dead[r.device] && r.t) ok(r.t <= dead[r.device], 'posthumous ' + t + ' ' + r.id);
+for (const m of Object.values(ST.mails)) if (dead[m.device] && m.box === 'sent') ok(m.t <= dead[m.device], 'posthumous mail ' + m.id);
+// The 2025 night in order: the group goes up, Sehyun follows on camera, he falls, the group deletes.
+const center = Object.fromEntries(rec('convs', 'c_center').msgs.map(m => [m.id, m.t]));
+ok(center.roof1 < center.insane && center.insane < '2025-02-15T23:23' && center.deletethat < center.ambulances, 'the rooftop messages bracket the fall');
+ok(Object.values(ST.convs).flatMap(c => (c.msgs || []).filter(m => m.f === 'sehyun')).every(m => m.t <= '2025-02-15T23:23'), 'Sehyun’s last message precedes the fall');
+// Every statement is dated after the recording it follows, and phones are imaged before their handover.
+for (const iv of Object.values(ST.interviews)) {
+  const doc = rec('docs', 'd_iv_' + iv.id.replace(/^iv_/, ''));
+  const rec0 = Object.values(ST.audio).find(a => a.id === 'a_int_' + ({ jaehyun: 'jaehyun', yoongi: 'yoongi', taehyung: 'tae', hoseok: 'hoseok', mingyu: 'mingyu', jungkook: 'jk' })[iv.id.replace(/^iv_/, '')]);
+  if (doc && rec0 && doc.t && rec0.t) ok(doc.t > rec0.t, iv.id + ': the follow-up statement is dated after the first interview');
+}
 
 // 7. Older saves keep what they had and never replay a handover.
 {
@@ -127,9 +169,23 @@ for (const p of Object.values(ST.posts)) {
   Object.assign(old.flags, { 'req:r_last': 1, 'phase:2': 1, 'dev:hoseok': 1, 'req:r_photo': 1, lead_photo_open: 1, lead_photo_reported: 1, 'dev:taehyung': 1, lead_yoongi_open: 1 });
   const store = new Map([['nsfp_save_v2', JSON.stringify(old)]]);
   ctx.localStorage.getItem = k => store.get(k) ?? null;
-  ok(N.load() && N.S.sequenceRevision === 3, 'old save loads');
+  ok(N.load() && N.S.sequenceRevision === 4, 'old save loads');
   ok(N.has('lead_tae_open') && N.has('hidden_album_open') && !N.has('lead_hoseok_open'), 'phone already handed over stays an open lead; Hoseok waits for a choice');
   const tae = rec('dialogues', 'dl_next_1').opts.find(o => o.lead === 'tae');
   ok(!N.okReal(tae.req), 'Taehyung’s phone is not offered (and handed over) a second time');
 }
-console.log('PASS: investigation flow, ' + checks + ' checks: one active lead, flagged clues inert, sourced knowledge, no repeats, fictional clocks, old saves.');
+{
+  const old = JSON.parse(JSON.stringify(N.freshState())); old.sequenceRevision = 2;
+  Object.assign(old.flags, { 'req:r_last': 1, 'req:r_photo': 1, 'req:r_yoongi': 1, 'req:r_alibi': 1, 'req:r_sehyun': 1, 'req:r_social': 1, footage_delivered: 1, 'view:d_cctv_2025': 1,
+    'ev:e_witness_phones': 1, 'dev:jaehyun': 1, 'dev:mingyu': 1, 'iv:iv_mingyu': 1, 'dev:taehyung': 1, 'dev:hoseok': 1 });
+  ctx.localStorage.getItem = k => k === 'nsfp_save_v2' ? JSON.stringify(old) : null;
+  ok(N.load() && N.S.sequenceRevision === 4, 'old witness-phone save loads');
+  ok(N.has('lead_jae_open') && N.has('lead_mingyu_open') && N.S.fired.e_mingyu_phone && N.S.fired.e_footage_three, 'phones already handed over keep their leads; no handover or question is repeated');
+  ok(!N.okReal(rec('dialogues', 'dl_round2').req), 'the second-round choice is not offered again');
+  N.S.flags['seen:m:c_jimin_mingyu:mot_m4'] = 1;
+  ok(N.okReal(rec('requests', 'r_mingyu').req), 'the new Mingyu report is reachable from the old save');
+  ok(N.okReal(rec('requests', 'r_jae_night').req) || !N.has('in:jaehyun'), 'Jaehyun’s report waits only for his phone to be opened');
+  N.S.fired = Object.fromEntries(Object.keys(ST.events).map(id => [id, 1])); N.S.pending = []; N.checkEvents();
+  ok(N.S.pending.length === 0, 'loading an old save sends nothing');
+}
+console.log('PASS: investigation flow, ' + checks + ' checks: one active lead, staged steps, flagged clues inert, sourced knowledge, no repeats, fictional clocks, old saves.');

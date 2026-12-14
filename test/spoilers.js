@@ -107,17 +107,15 @@ ok('solver completes both endings');
 console.log('PASS: '+n+' spoiler checks.');
 
 
-// #57: supplemental witness recordings and device access must not become early clues.
+// #57 and the second round (14 Dec): Jaehyun's and Mingyu's recordings and phones arrive only
+// through the reader's choice after the 2025 footage, one step at a time, never as early clues.
 {
   const ids=['jaehyun','mingyu'];
-  const event=rec('events','e_witness_phones');
   const chat=rec('convs','c_jaehyun_mingyu');
-  const gate=['req:r_social','view:d_cctv_2025','iv:iv_jaehyun','iv:iv_mingyu'];
-  assert.equal(JSON.stringify(event.when),JSON.stringify(gate));
   assert.equal(JSON.stringify(chat.members),JSON.stringify(ids));
   assert.equal(JSON.stringify(chat.devices),JSON.stringify(ids));
+  assert.ok(!rec('events','e_witness_phones'),'no handover of both phones at once');
   fresh();
-  assert.ok(!N.okReal(event.when));
   for (const id of ids) {
     assert.ok(!N.devAuthorized(id));
     assert.ok(!N.visible(rec('audio','a_int_'+id),'seokjin_work'));
@@ -131,20 +129,21 @@ console.log('PASS: '+n+' spoiler checks.');
   assert.ok(!N.visible(rec('audio','a_int_jaehyun'),'seokjin_work'),'Jaehyun is confronted only once the photo lead is proved');
   N.S.flags['req:r_photo']=1;
   assert.ok(N.visible(rec('audio','a_int_jaehyun'),'seokjin_work'));
-  assert.ok(!N.visible(rec('audio','a_int_mingyu'),'seokjin_work'));
-  N.S.flags['req:r_social']=1;N.S.flags['phase:6']=1;
+  N.S.flags['req:r_social']=1;N.S.flags['phase:6']=1;N.S.flags.footage_delivered=1;N.S.flags['view:d_cctv_2025']=1;
+  N.S.clock={t:'2026-02-21T02:58',at:Date.now()};
+  assert.ok(!N.visible(rec('audio','a_int_mingyu'),'seokjin_work'),'the footage alone does not hand over Mingyu');
+  assert.ok(N.okReal(rec('events','e_footage_three').when),'Seokjin reports the three on camera');
+  N.S.flags.ask_round2=1;
+  const round=rec('dialogues','dl_round2');
+  assert.ok(N.okReal(round.req));
+  const jae=round.opts.find(o=>o.lead==='jae'), mg=round.opts.find(o=>o.lead==='mingyu');
+  assert.ok(jae.then.some(a=>a.device==='jaehyun')&&!mg.then.some(a=>a.device),'choosing Mingyu hands over his recording, not his phone');
+  N.S.flags.lead_mingyu_open=1;
   assert.ok(N.visible(rec('audio','a_int_mingyu'),'seokjin_work'));
-  N.S.clock={t:'2026-02-21T02:58',at:Date.now()};
-  for (const missing of gate) {
-    fresh(Object.fromEntries(gate.filter(x=>x!==missing).map(x=>[x,1])));
-    assert.ok(!N.okReal(event.when),missing+' must be required');
-    assert.ok(!N.visible(chat,'jaehyun'));
-  }
-  fresh(Object.fromEntries(gate.map(x=>[x,1])));
-  N.S.clock={t:'2026-02-21T02:58',at:Date.now()};
-  assert.ok(N.okReal(event.when));
-  assert.ok(!N.visible(chat,'jaehyun'),'conversation waits for handoff');
-  N.S.flags['ev:e_witness_phones']=1;
+  assert.ok(!N.okReal(rec('events','e_mingyu_phone').when),'his phone waits for the follow-up');
+  assert.ok(!N.okReal(rec('requests','r_mingyu').req),'his report waits for his phone');
+  N.S.flags['iv:iv_mingyu']=1;
+  assert.ok(N.okReal(rec('events','e_mingyu_phone').when));
   assert.ok(!N.visible(chat,'mingyu'),'conversation waits for device authorization');
   for(const id of ids) N.S.flags['dev:'+id]=1;
   for(const id of ids) {
@@ -152,8 +151,7 @@ console.log('PASS: '+n+' spoiler checks.');
     assert.ok(N.visible(chat,id));
     assert.ok(chat.msgs.every(m=>m.t<=N.dev(id).now));
   }
-  for(const table of ['requests','interviews','deduction','endings']) {
-    assert.ok(!/c_jaehyun_mingyu|e_witness_phones|dev:jaehyun|dev:mingyu/.test(JSON.stringify(table==='requests'?Object.values(N.BASE.requests).filter(r=>!r.optional):N.BASE[table],(field,value)=>field==='addenda'?undefined:value)),table+' must not depend on optional witness phone backups');
-  }
-  ok('Staged witness recordings, optional phone backups and complete progression');
+  const users=Object.values(N.BASE.requests).filter(r=>/dev:jaehyun|dev:mingyu|in:jaehyun|in:mingyu/.test(JSON.stringify(r.req))).map(r=>r.id).sort();
+  assert.equal(JSON.stringify(users),JSON.stringify(['r_jae_night','r_mingyu']),'only the second-round reports need these phones');
+  ok('Second round: Jaehyun and Mingyu staged by the reader’s choice; phones one at a time');
 }

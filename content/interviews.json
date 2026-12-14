@@ -6,7 +6,8 @@
     "sub": "Interview room 2",
     "req": [
       "lead_hoseok_open",
-      "heard:a_int_hoseok"
+      "heard:a_int_hoseok",
+      "req:r_hoseok"
     ],
     "doc": "d_iv_hoseok",
     "intro": [
@@ -919,6 +920,44 @@
             "x": "I wasn’t going to post Jimin’s. I just wanted him to know I’d seen it. He might’ve left me alone then."
           }
         ]
+      },
+      {
+        "id": "night2025",
+        "req": [
+          "lead_jae_open",
+          "view:d_cctv_2025",
+          "req:r_jae_night"
+        ],
+        "sources": [
+          [
+            "m:c_center:insane",
+            "m:c_center:n23",
+            "m:c_center:roof1",
+            "m:c_center:deletethat"
+          ],
+          [
+            "docs:d_cctv_2025"
+          ]
+        ],
+        "q": "Camera 01 has you going into the Main Building behind Choi Sehyun last February. At 23:19 you wrote “that was insane”.",
+        "lines": [
+          {
+            "w": "jaehyun",
+            "x": "We went up because Jimin wanted to. We were loud and stupid. Mingyu stayed on the stairs."
+          },
+          {
+            "w": "me",
+            "x": "And Sehyun?"
+          },
+          {
+            "w": "jaehyun",
+            "x": "He was still up there when we left. Standing. I swear he was standing."
+          },
+          {
+            "w": "jaehyun",
+            "x": "Then Jimin said to clear the chat, and I did it before I even thought about it."
+          }
+        ]
       }
     ]
   },
@@ -930,7 +969,8 @@
     "req": [
       "phase:2",
       "lead_yoongi_open",
-      "heard:a_int_yoongi"
+      "heard:a_int_yoongi",
+      "req:r_yoongi"
     ],
     "doc": "d_iv_yoongi",
     "intro": [
@@ -1369,7 +1409,8 @@
     "req": [
       "lead_tae_open",
       "in:taehyung",
-      "heard:a_int_tae"
+      "heard:a_int_tae",
+      "req:r_alibi"
     ],
     "doc": "d_iv_taehyung",
     "intro": [
@@ -1650,6 +1691,7 @@
     "req": [
       "req:r_sehyun",
       "phase:6",
+      "lead_mingyu_open",
       "heard:a_int_mingyu"
     ],
     "doc": "d_iv_mingyu",
@@ -1966,7 +2008,7 @@
     "order": 6,
     "title": "Follow-up · Jeon Jungkook",
     "sub": "Student welfare room · adult of his choice present",
-    "req": "req:r_alibi",
+    "req": "lead_tae_reported",
     "optional": true,
     "recording": "a_int_jk",
     "doc": "d_iv_jungkook",

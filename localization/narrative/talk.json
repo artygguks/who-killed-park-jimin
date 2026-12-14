@@ -101,9 +101,9 @@
         "es": "Jungkook. Empecemos por la foto."
       },
       "opts/0/then/0/x": {
-        "source": "Okay. Jungkook’s interview is on your work phone. Listen to how he talks about that table.",
-        "fr": "OK. L’audition de Jungkook est sur ton téléphone pro. Écoute comment il parle de cette table.",
-        "es": "Vale. Tienes la entrevista de Jungkook en el móvil del trabajo. Fíjate en cómo habla de esa mesa."
+        "source": "Okay. I sat in on Jungkook’s interview. Listen to how he talks about that table.",
+        "fr": "OK. J’étais là pour l’audition de Jungkook. Écoute comment il parle de cette table.",
+        "es": "Vale. Estuve en la entrevista de Jungkook. Fíjate en cómo habla de esa mesa."
       },
       "opts/1/label": {
         "source": "Yoongi. Let’s see what he left out.",
@@ -111,9 +111,9 @@
         "es": "Yoongi. A ver qué se ha callado."
       },
       "opts/1/then/0/x": {
-        "source": "Fine. Yoongi’s interview is on your work phone. Notice where he stops answering.",
-        "fr": "D’accord. L’audition de Yoongi est sur ton téléphone pro. Note à quel moment il arrête de répondre.",
-        "es": "Bien. Tienes la entrevista de Yoongi en el móvil del trabajo. Fíjate en cuándo deja de contestar."
+        "source": "Fine. His recording’s on your phone. Notice where he stops answering.",
+        "fr": "D’accord. Son enregistrement est sur ton téléphone. Note à quel moment il arrête de répondre.",
+        "es": "Bien. Tienes la grabación en el móvil. Fíjate en cuándo deja de contestar."
       }
     },
     "dl_sehyun": {
@@ -239,9 +239,9 @@
         "es": "Jungkook y la foto."
       },
       "opts/0/then/0/x": {
-        "source": "Okay. Jungkook’s interview is on your work phone. Listen to how he talks about that table.",
-        "fr": "OK. L’audition de Jungkook est sur ton téléphone pro. Écoute comment il parle de cette table.",
-        "es": "Vale. Tienes la entrevista de Jungkook en el móvil del trabajo. Fíjate en cómo habla de esa mesa."
+        "source": "Okay. I sat in on Jungkook’s interview. Listen to how he talks about that table.",
+        "fr": "OK. J’étais là pour l’audition de Jungkook. Écoute comment il parle de cette table.",
+        "es": "Vale. Estuve en la entrevista de Jungkook. Fíjate en cómo habla de esa mesa."
       },
       "opts/1/label": {
         "source": "Yoongi.",
@@ -249,54 +249,29 @@
         "es": "Yoongi."
       },
       "opts/1/then/0/x": {
-        "source": "Fine. Yoongi’s interview is on your work phone. Notice where he stops answering.",
-        "fr": "D’accord. L’audition de Yoongi est sur ton téléphone pro. Note à quel moment il arrête de répondre.",
-        "es": "Bien. Tienes la entrevista de Yoongi en el móvil del trabajo. Fíjate en cuándo deja de contestar."
+        "source": "Fine. His recording’s on your phone. Notice where he stops answering.",
+        "fr": "D’accord. Son enregistrement est sur ton téléphone. Note à quel moment il arrête de répondre.",
+        "es": "Bien. Tienes la grabación en el móvil. Fíjate en cuándo deja de contestar."
       },
       "opts/2/label": {
         "source": "Taehyung. I want to know what happened between them.",
         "fr": "Taehyung. Je veux savoir ce qui s’est passé entre eux.",
         "es": "Taehyung. Quiero saber qué pasó entre ellos."
       },
-      "opts/2/then/1/x": {
-        "source": "I asked him for his phone. He brought it in this afternoon, but he wouldn’t say the passcode out loud.",
-        "fr": "Je lui ai demandé son téléphone. Il l’a apporté cet après-midi, mais il n’a pas voulu dire le code à voix haute.",
-        "es": "Le pedí el móvil. Lo ha traído esta tarde, pero no ha querido decir el código en voz alta."
-      },
-      "opts/2/then/2/x": {
-        "source": "He said: “You’ll find it. It’s the day I stopped being his friend.”",
-        "fr": "Il m’a dit : « Vous trouverez. C’est le jour où j’ai arrêté d’être son ami »",
-        "es": "Me dijo: «Lo encontrará. Es el día en que dejé de ser su amigo»."
-      },
-      "opts/2/then/3/x": {
-        "source": "Kim Taehyung’s iPhone has been added to the case. No passcode given.",
-        "fr": "L’iPhone de Kim Taehyung a été versé au dossier. Aucun code communiqué.",
-        "es": "Se ha incorporado al expediente el iPhone de Kim Taehyung. No se facilitó el código."
-      },
-      "opts/2/then/4/x": {
-        "source": "His first interview is on your work phone too.",
-        "fr": "Sa première audition est aussi sur ton téléphone pro",
-        "es": "Su primera entrevista también está en el móvil del trabajo."
+      "opts/2/then/0/x": {
+        "source": "When I interviewed him on the 11th, he said Jimin “got what he deserved.” Hear it from him first.",
+        "fr": "Quand je l’ai entendu le 11, il a dit que Jimin « a eu ce qu’il méritait ». Écoute-le d’abord.",
+        "es": "Cuando lo entrevisté el día 11, dijo que Jimin «tuvo lo que se merecía». Escúchalo primero a él."
       },
       "opts/3/label": {
         "source": "Hoseok. They were supposed to meet.",
         "fr": "Hoseok. Ils devaient se retrouver.",
         "es": "Hoseok. Habían quedado."
       },
-      "opts/3/then/1/x": {
-        "source": "The lab’s done with his backup. It’s in the case now.",
-        "fr": "Le labo a fini avec sa sauvegarde. Elle est dans le dossier",
-        "es": "El laboratorio ha terminado con su copia de seguridad. Ya está en el expediente."
-      },
-      "opts/3/then/2/x": {
-        "source": "Jung Hoseok’s partial backup has been added to the case.",
-        "fr": "La sauvegarde partielle de Jung Hoseok a été versée au dossier.",
-        "es": "Se ha incorporado al expediente una copia parcial del teléfono de Jung Hoseok."
-      },
-      "opts/3/then/3/x": {
-        "source": "His interview is on your work phone.",
-        "fr": "Son audition est sur ton téléphone pro",
-        "es": "Tienes su entrevista en el móvil del trabajo."
+      "opts/3/then/0/x": {
+        "source": "Hear his side first. He got defensive the moment I asked about Jimin’s temper.",
+        "fr": "Écoute d’abord sa version. Il s’est braqué dès que je lui ai parlé du caractère de Jimin.",
+        "es": "Escucha primero su versión. Se puso a la defensiva en cuanto le pregunté por el carácter de Jimin."
       }
     },
     "dl_next_2": {
@@ -311,9 +286,9 @@
         "es": "Jungkook y la foto."
       },
       "opts/0/then/0/x": {
-        "source": "Okay. Jungkook’s interview is on your work phone. Listen to how he talks about that table.",
-        "fr": "OK. L’audition de Jungkook est sur ton téléphone pro. Écoute comment il parle de cette table.",
-        "es": "Vale. Tienes la entrevista de Jungkook en el móvil del trabajo. Fíjate en cómo habla de esa mesa."
+        "source": "Okay. I sat in on Jungkook’s interview. Listen to how he talks about that table.",
+        "fr": "OK. J’étais là pour l’audition de Jungkook. Écoute comment il parle de cette table.",
+        "es": "Vale. Estuve en la entrevista de Jungkook. Fíjate en cómo habla de esa mesa."
       },
       "opts/1/label": {
         "source": "Yoongi.",
@@ -321,126 +296,140 @@
         "es": "Yoongi."
       },
       "opts/1/then/0/x": {
-        "source": "Fine. Yoongi’s interview is on your work phone. Notice where he stops answering.",
-        "fr": "D’accord. L’audition de Yoongi est sur ton téléphone pro. Note à quel moment il arrête de répondre.",
-        "es": "Bien. Tienes la entrevista de Yoongi en el móvil del trabajo. Fíjate en cuándo deja de contestar."
+        "source": "Fine. His recording’s on your phone. Notice where he stops answering.",
+        "fr": "D’accord. Son enregistrement est sur ton téléphone. Note à quel moment il arrête de répondre.",
+        "es": "Bien. Tienes la grabación en el móvil. Fíjate en cuándo deja de contestar."
       },
       "opts/2/label": {
         "source": "Taehyung. I want to know what happened between them.",
         "fr": "Taehyung. Je veux savoir ce qui s’est passé entre eux.",
         "es": "Taehyung. Quiero saber qué pasó entre ellos."
       },
-      "opts/2/then/1/x": {
-        "source": "I asked him for his phone. He brought it in this afternoon, but he wouldn’t say the passcode out loud.",
-        "fr": "Je lui ai demandé son téléphone. Il l’a apporté cet après-midi, mais il n’a pas voulu dire le code à voix haute.",
-        "es": "Le pedí el móvil. Lo ha traído esta tarde, pero no ha querido decir el código en voz alta."
-      },
-      "opts/2/then/2/x": {
-        "source": "He said: “You’ll find it. It’s the day I stopped being his friend.”",
-        "fr": "Il m’a dit : « Vous trouverez. C’est le jour où j’ai arrêté d’être son ami »",
-        "es": "Me dijo: «Lo encontrará. Es el día en que dejé de ser su amigo»."
-      },
-      "opts/2/then/3/x": {
-        "source": "Kim Taehyung’s iPhone has been added to the case. No passcode given.",
-        "fr": "L’iPhone de Kim Taehyung a été versé au dossier. Aucun code communiqué.",
-        "es": "Se ha incorporado al expediente el iPhone de Kim Taehyung. No se facilitó el código."
-      },
-      "opts/2/then/4/x": {
-        "source": "His first interview is on your work phone too.",
-        "fr": "Sa première audition est aussi sur ton téléphone pro",
-        "es": "Su primera entrevista también está en el móvil del trabajo."
+      "opts/2/then/0/x": {
+        "source": "When I interviewed him on the 11th, he said Jimin “got what he deserved.” Hear it from him first.",
+        "fr": "Quand je l’ai entendu le 11, il a dit que Jimin « a eu ce qu’il méritait ». Écoute-le d’abord.",
+        "es": "Cuando lo entrevisté el día 11, dijo que Jimin «tuvo lo que se merecía». Escúchalo primero a él."
       },
       "opts/3/label": {
         "source": "Hoseok. They were supposed to meet.",
         "fr": "Hoseok. Ils devaient se retrouver.",
         "es": "Hoseok. Habían quedado."
       },
-      "opts/3/then/1/x": {
-        "source": "The lab’s done with his backup. It’s in the case now.",
-        "fr": "Le labo a fini avec sa sauvegarde. Elle est dans le dossier",
-        "es": "El laboratorio ha terminado con su copia de seguridad. Ya está en el expediente."
-      },
-      "opts/3/then/2/x": {
-        "source": "Jung Hoseok’s partial backup has been added to the case.",
-        "fr": "La sauvegarde partielle de Jung Hoseok a été versée au dossier.",
-        "es": "Se ha incorporado al expediente una copia parcial del teléfono de Jung Hoseok."
-      },
-      "opts/3/then/3/x": {
-        "source": "His interview is on your work phone.",
-        "fr": "Son audition est sur ton téléphone pro",
-        "es": "Tienes su entrevista en el móvil del trabajo."
+      "opts/3/then/0/x": {
+        "source": "Hear his side first. He got defensive the moment I asked about Jimin’s temper.",
+        "fr": "Écoute d’abord sa version. Il s’est braqué dès que je lui ai parlé du caractère de Jimin.",
+        "es": "Escucha primero su versión. Se puso a la defensiva en cuanto le pregunté por el carácter de Jimin."
       }
     },
     "dl_next_3": {
+      "head": {
+        "source": "Reply to Namjoon",
+        "fr": "Réponds à Namjoon",
+        "es": "Responde a Namjoon"
+      },
+      "opts/0/label": {
+        "source": "Then it’s Jungkook and the photo.",
+        "fr": "Alors il reste Jungkook et la photo.",
+        "es": "Entonces queda Jungkook y la foto."
+      },
+      "opts/0/then/0/x": {
+        "source": "Okay. I sat in on Jungkook’s interview. Listen to how he talks about that table.",
+        "fr": "OK. J’étais là pour l’audition de Jungkook. Écoute comment il parle de cette table.",
+        "es": "Vale. Estuve en la entrevista de Jungkook. Fíjate en cómo habla de esa mesa."
+      },
+      "opts/1/label": {
+        "source": "Then it’s Yoongi.",
+        "fr": "Alors il reste Yoongi.",
+        "es": "Entonces queda Yoongi."
+      },
+      "opts/1/then/0/x": {
+        "source": "Fine. His recording’s on your phone. Notice where he stops answering.",
+        "fr": "D’accord. Son enregistrement est sur ton téléphone. Note à quel moment il arrête de répondre.",
+        "es": "Bien. Tienes la grabación en el móvil. Fíjate en cuándo deja de contestar."
+      },
+      "opts/2/label": {
+        "source": "Then it’s Taehyung.",
+        "fr": "Alors il reste Taehyung.",
+        "es": "Entonces queda Taehyung."
+      },
+      "opts/2/then/0/x": {
+        "source": "When I interviewed him on the 11th, he said Jimin “got what he deserved.” Hear it from him first.",
+        "fr": "Quand je l’ai entendu le 11, il a dit que Jimin « a eu ce qu’il méritait ». Écoute-le d’abord.",
+        "es": "Cuando lo entrevisté el día 11, dijo que Jimin «tuvo lo que se merecía». Escúchalo primero a él."
+      },
+      "opts/3/label": {
+        "source": "Then it’s Hoseok.",
+        "fr": "Alors il reste Hoseok.",
+        "es": "Entonces queda Hoseok."
+      },
+      "opts/3/then/0/x": {
+        "source": "Hear his side first. He got defensive the moment I asked about Jimin’s temper.",
+        "fr": "Écoute d’abord sa version. Il s’est braqué dès que je lui ai parlé du caractère de Jimin.",
+        "es": "Escucha primero su versión. Se puso a la defensiva en cuanto le pregunté por el carácter de Jimin."
+      }
+    },
+    "dl_round2": {
       "head": {
         "source": "Choose the next lead",
         "fr": "Choisis la prochaine piste",
         "es": "Elige la siguiente pista"
       },
       "opts/0/label": {
-        "source": "Jungkook and the photo.",
-        "fr": "Jungkook et la photo.",
-        "es": "Jungkook y la foto."
+        "source": "Jaehyun. He lied to us once already.",
+        "fr": "Jaehyun. Il nous a déjà menti une fois.",
+        "es": "Jaehyun. Ya nos ha mentido una vez."
       },
       "opts/0/then/0/x": {
-        "source": "Okay. Jungkook’s interview is on your work phone. Listen to how he talks about that table.",
-        "fr": "OK. L’audition de Jungkook est sur ton téléphone pro. Écoute comment il parle de cette table.",
-        "es": "Vale. Tienes la entrevista de Jungkook en el móvil del trabajo. Fíjate en cómo habla de esa mesa."
+        "source": "His father has agreed to a limited extraction of his phone. It’s in the case.",
+        "fr": "Son père a accepté une extraction partielle de son téléphone. Elle est dans le dossier",
+        "es": "Su padre ha aceptado una extracción parcial de su móvil. Ya está en el expediente."
+      },
+      "opts/0/then/1/x": {
+        "source": "Lee Jaehyun’s iPhone: limited extraction added to the case.",
+        "fr": "iPhone de Lee Jaehyun · extraction partielle versée au dossier.",
+        "es": "iPhone de Lee Jaehyun · extracción parcial incorporada al expediente."
       },
       "opts/1/label": {
-        "source": "Yoongi.",
-        "fr": "Yoongi.",
-        "es": "Yoongi."
+        "source": "Mingyu. He’s the one who sent the lunch photo.",
+        "fr": "Mingyu. C’est lui qui a envoyé la photo de la cantine.",
+        "es": "Mingyu. Fue él quien mandó la foto del comedor."
       },
       "opts/1/then/0/x": {
-        "source": "Fine. Yoongi’s interview is on your work phone. Notice where he stops answering.",
-        "fr": "D’accord. L’audition de Yoongi est sur ton téléphone pro. Note à quel moment il arrête de répondre.",
-        "es": "Bien. Tienes la entrevista de Yoongi en el móvil del trabajo. Fíjate en cuándo deja de contestar."
+        "source": "His interview from the 13th is on your phone. He talked about the lunch photo, not about last February.",
+        "fr": "Son audition du 13 est sur ton téléphone. Il a parlé de la photo de la cantine, pas de février dernier.",
+        "es": "Tienes en el móvil su entrevista del día 13. Habló de la foto del comedor, no del pasado febrero."
+      }
+    },
+    "dl_round2_next": {
+      "head": {
+        "source": "Reply to Namjoon",
+        "fr": "Réponds à Namjoon",
+        "es": "Responde a Namjoon"
       },
-      "opts/2/label": {
-        "source": "Taehyung. I want to know what happened between them.",
-        "fr": "Taehyung. Je veux savoir ce qui s’est passé entre eux.",
-        "es": "Taehyung. Quiero saber qué pasó entre ellos."
+      "opts/0/label": {
+        "source": "Then it’s Jaehyun.",
+        "fr": "Alors il reste Jaehyun.",
+        "es": "Entonces queda Jaehyun."
       },
-      "opts/2/then/1/x": {
-        "source": "I asked him for his phone. He brought it in this afternoon, but he wouldn’t say the passcode out loud.",
-        "fr": "Je lui ai demandé son téléphone. Il l’a apporté cet après-midi, mais il n’a pas voulu dire le code à voix haute.",
-        "es": "Le pedí el móvil. Lo ha traído esta tarde, pero no ha querido decir el código en voz alta."
+      "opts/0/then/0/x": {
+        "source": "His father has agreed to a limited extraction of his phone. It’s in the case.",
+        "fr": "Son père a accepté une extraction partielle de son téléphone. Elle est dans le dossier",
+        "es": "Su padre ha aceptado una extracción parcial de su móvil. Ya está en el expediente."
       },
-      "opts/2/then/2/x": {
-        "source": "He said: “You’ll find it. It’s the day I stopped being his friend.”",
-        "fr": "Il m’a dit : « Vous trouverez. C’est le jour où j’ai arrêté d’être son ami »",
-        "es": "Me dijo: «Lo encontrará. Es el día en que dejé de ser su amigo»."
+      "opts/0/then/1/x": {
+        "source": "Lee Jaehyun’s iPhone: limited extraction added to the case.",
+        "fr": "iPhone de Lee Jaehyun · extraction partielle versée au dossier.",
+        "es": "iPhone de Lee Jaehyun · extracción parcial incorporada al expediente."
       },
-      "opts/2/then/3/x": {
-        "source": "Kim Taehyung’s iPhone has been added to the case. No passcode given.",
-        "fr": "L’iPhone de Kim Taehyung a été versé au dossier. Aucun code communiqué.",
-        "es": "Se ha incorporado al expediente el iPhone de Kim Taehyung. No se facilitó el código."
+      "opts/1/label": {
+        "source": "Then it’s Mingyu.",
+        "fr": "Alors il reste Mingyu.",
+        "es": "Entonces queda Mingyu."
       },
-      "opts/2/then/4/x": {
-        "source": "His first interview is on your work phone too.",
-        "fr": "Sa première audition est aussi sur ton téléphone pro",
-        "es": "Su primera entrevista también está en el móvil del trabajo."
-      },
-      "opts/3/label": {
-        "source": "Hoseok. They were supposed to meet.",
-        "fr": "Hoseok. Ils devaient se retrouver.",
-        "es": "Hoseok. Habían quedado."
-      },
-      "opts/3/then/1/x": {
-        "source": "The lab’s done with his backup. It’s in the case now.",
-        "fr": "Le labo a fini avec sa sauvegarde. Elle est dans le dossier",
-        "es": "El laboratorio ha terminado con su copia de seguridad. Ya está en el expediente."
-      },
-      "opts/3/then/2/x": {
-        "source": "Jung Hoseok’s partial backup has been added to the case.",
-        "fr": "La sauvegarde partielle de Jung Hoseok a été versée au dossier.",
-        "es": "Se ha incorporado al expediente una copia parcial del teléfono de Jung Hoseok."
-      },
-      "opts/3/then/3/x": {
-        "source": "His interview is on your work phone.",
-        "fr": "Son audition est sur ton téléphone pro",
-        "es": "Tienes su entrevista en el móvil del trabajo."
+      "opts/1/then/0/x": {
+        "source": "His interview from the 13th is on your phone. He talked about the lunch photo, not about last February.",
+        "fr": "Son audition du 13 est sur ton téléphone. Il a parlé de la photo de la cantine, pas de février dernier.",
+        "es": "Tienes en el móvil su entrevista del día 13. Habló de la foto del comedor, no del pasado febrero."
       }
     }
   },
@@ -768,18 +757,6 @@
         "fr": "Tu m’as dit que tu prenais toujours des photos sur place avec ton téléphone perso. Tu l’as jamais fait. Pas une fois en trois ans."
       }
     },
-    "e_witness_phones": {
-      "do/0/x": {
-        "source": "Jaehyun’s father agreed to a limited extraction of his phone.",
-        "fr": "Le père de Jaehyun a accepté une extraction partielle de son téléphone",
-        "es": "El padre de Jaehyun ha aceptado una extracción parcial de su móvil."
-      },
-      "do/1/x": {
-        "source": "Lee Jaehyun’s iPhone: limited extraction added to the case.",
-        "fr": "iPhone de Lee Jaehyun · extraction partielle versée au dossier.",
-        "es": "iPhone de Lee Jaehyun · extracción parcial incorporada al expediente."
-      }
-    },
     "e_return_jimin": {
       "do/1/notify/title": {
         "source": "Investigation",
@@ -825,9 +802,9 @@
     },
     "e_next_3": {
       "do/0/x": {
-        "source": "One left on the list.",
-        "fr": "Il en reste un sur la liste",
-        "es": "Queda uno en la lista."
+        "source": "That leaves one.",
+        "fr": "Il n’en reste qu’un",
+        "es": "Solo queda uno."
       }
     },
     "e_sehyun_stage": {
@@ -852,13 +829,129 @@
         "es": "El laboratorio ha abierto su álbum Oculto. Lo que guardaba ahí, lo escondía de todo el mundo."
       }
     },
-    "e_witness_mingyu": {
+    "e_tae_phone": {
       "do/0/x": {
-        "source": "Mingyu’s mother signed the same consent. His phone’s in the case too.",
-        "fr": "La mère de Mingyu a signé le même accord. Son téléphone est aussi dans le dossier",
-        "es": "La madre de Mingyu ha firmado el mismo consentimiento. Su móvil también está en el expediente."
+        "source": "I want to see his phone.",
+        "fr": "Je veux voir son téléphone.",
+        "es": "Quiero ver su móvil."
       },
       "do/1/x": {
+        "source": "I’ll ask him.",
+        "fr": "Je vais lui demander",
+        "es": "Se lo pediré."
+      },
+      "do/3/x": {
+        "source": "He brought it in this afternoon, but he wouldn’t say the passcode out loud.",
+        "fr": "Il l’a apporté cet après-midi, mais il n’a pas voulu dire le code à voix haute.",
+        "es": "Lo ha traído esta tarde, pero no ha querido decir el código en voz alta."
+      },
+      "do/4/x": {
+        "source": "He said: “You’ll find it. It’s the day I stopped being his friend.”",
+        "fr": "Il m’a dit : « Vous trouverez. C’est le jour où j’ai arrêté d’être son ami »",
+        "es": "Me dijo: «Lo encontrará. Es el día en que dejé de ser su amigo»."
+      },
+      "do/5/x": {
+        "source": "Kim Taehyung’s iPhone has been added to the case. No passcode given.",
+        "fr": "L’iPhone de Kim Taehyung a été versé au dossier. Aucun code communiqué.",
+        "es": "Se ha incorporado al expediente el iPhone de Kim Taehyung. No se facilitó el código."
+      }
+    },
+    "e_hoseok_backup": {
+      "do/0/x": {
+        "source": "I want to go through Hoseok’s backup.",
+        "fr": "Je veux examiner la sauvegarde de Hoseok.",
+        "es": "Quiero revisar la copia de seguridad de Hoseok."
+      },
+      "do/2/x": {
+        "source": "The lab’s done with it. It’s in the case now.",
+        "fr": "Le labo a fini avec. Elle est dans le dossier",
+        "es": "El laboratorio ya ha terminado con ella. Está en el expediente."
+      },
+      "do/3/x": {
+        "source": "Jung Hoseok’s partial backup has been added to the case.",
+        "fr": "La sauvegarde partielle de Jung Hoseok a été versée au dossier.",
+        "es": "Se ha incorporado al expediente una copia parcial del teléfono de Jung Hoseok."
+      }
+    },
+    "e_done_photo": {
+      "do/0/x": {
+        "source": "Jaehyun admitted it. He posted the photo and used Jimin’s caption word for word.",
+        "fr": "Jaehyun a avoué. Il a posté la photo et a repris la légende de Jimin mot pour mot.",
+        "es": "Jaehyun lo ha admitido. Publicó la foto y copió el texto de Jimin palabra por palabra."
+      },
+      "do/1/x": {
+        "source": "So Jungkook read that table right.",
+        "fr": "Donc Jungkook avait bien cerné cette table",
+        "es": "O sea, que Jungkook tenía razón sobre esa mesa."
+      }
+    },
+    "e_done_yoongi": {
+      "do/0/x": {
+        "source": "Yoongi admitted July. A sophomore on the floor at the sea house, and Jimin wouldn’t let anyone call an ambulance.",
+        "fr": "Yoongi a reconnu pour juillet. Une élève de seconde par terre dans la maison au bord de la mer, et Jimin a refusé qu’on appelle une ambulance.",
+        "es": "Yoongi ha admitido lo de julio. Una chica de primero en el suelo en la casa de la playa, y Jimin no dejó que nadie llamara a una ambulancia."
+      },
+      "do/1/x": {
+        "source": "And Jimin used it to keep him supplying. If the dinner doesn’t hold, that’s a motive.",
+        "fr": "Et Jimin s’en servait pour qu’il continue à fournir. Si le dîner ne tient pas, c’est un mobile.",
+        "es": "Y Jimin lo usaba para que siguiera suministrando. Si lo de la cena no se sostiene, es un móvil."
+      }
+    },
+    "e_done_tae": {
+      "do/0/x": {
+        "source": "Taehyung was helping Jungkook with calculus all evening. He said he was alone to keep Jungkook out of it.",
+        "fr": "Taehyung a aidé Jungkook en maths toute la soirée. Il a dit qu’il était seul pour ne pas mêler Jungkook à ça.",
+        "es": "Taehyung estuvo ayudando a Jungkook con cálculo toda la noche. Dijo que estaba solo para no meter a Jungkook en esto."
+      },
+      "do/1/x": {
+        "source": "Then he lied to protect a sixteen-year-old. I can live with that one.",
+        "fr": "Il a donc menti pour protéger un gamin de seize ans. Ça, je peux le comprendre.",
+        "es": "O sea, que mintió para proteger a un chaval de dieciséis años. Eso lo puedo entender."
+      }
+    },
+    "e_done_hoseok": {
+      "do/0/x": {
+        "source": "Hoseok finally said it. Jimin would freeze him out in front of everyone, and he’d end up apologising.",
+        "fr": "Hoseok a fini par le dire. Jimin l’ignorait devant tout le monde, et c’est lui qui finissait par s’excuser.",
+        "es": "Hoseok por fin lo ha dicho. Jimin lo ignoraba delante de todos y acababa siendo él quien pedía perdón."
+      },
+      "do/1/x": {
+        "source": "And that night he went to the library ready to say no to him.",
+        "fr": "Et ce soir-là, il allait à la bibliothèque prêt à lui dire non.",
+        "es": "Y esa noche fue a la biblioteca dispuesto a decirle que no."
+      }
+    },
+    "e_footage_three": {
+      "do/0/x": {
+        "source": "The analysis has three of them going in five minutes after Sehyun. Jimin, and most likely Mingyu and Jaehyun.",
+        "fr": "D’après l’analyse, trois personnes entrent cinq minutes après Sehyun. Jimin, et très probablement Mingyu et Jaehyun.",
+        "es": "Según el análisis, tres personas entran cinco minutos después de Sehyun. Jimin y, muy probablemente, Mingyu y Jaehyun."
+      },
+      "do/1/x": {
+        "source": "Then they’re next. Which one first?",
+        "fr": "Alors c’est eux qu’on revoit. Lequel en premier ?",
+        "es": "Entonces les toca a ellos. ¿Cuál primero?"
+      }
+    },
+    "e_round2_next": {
+      "do/0/x": {
+        "source": "That leaves the other one from the footage.",
+        "fr": "Il reste l’autre, sur les images",
+        "es": "Queda el otro de las imágenes."
+      }
+    },
+    "e_mingyu_phone": {
+      "do/0/x": {
+        "source": "I want Mingyu’s phone.",
+        "fr": "Je veux le téléphone de Mingyu.",
+        "es": "Quiero el móvil de Mingyu."
+      },
+      "do/1/x": {
+        "source": "His mother has signed the consent. It’s in the case.",
+        "fr": "Sa mère a signé l’accord. Il est dans le dossier",
+        "es": "Su madre ha firmado el consentimiento. Ya está en el expediente."
+      },
+      "do/2/x": {
         "source": "Kim Mingyu’s iPhone: limited extraction added to the case.",
         "fr": "iPhone de Kim Mingyu · extraction partielle versée au dossier.",
         "es": "iPhone de Kim Mingyu · extracción parcial incorporada al expediente."
@@ -975,11 +1068,6 @@
         "es": "Otra vez Taehyung."
       },
       "success/2/x": {
-        "source": "When I interviewed him, he said Jimin “got what he deserved.” Whatever’s between them is older than a photo.",
-        "fr": "Quand je l’ai entendu, il a dit que Jimin « a eu ce qu’il méritait ». Ce qu’il y a entre eux remonte à bien avant cette photo.",
-        "es": "Cuando lo entrevisté, dijo que Jimin «tuvo lo que se merecía». Lo que hay entre ellos viene de mucho antes de esa foto."
-      },
-      "success/3/x": {
         "source": "Jaehyun told me he didn’t have the login. His interview is on your work phone if you want to put that to him.",
         "fr": "Jaehyun m’a dit qu’il n’avait pas les identifiants. Son audition est sur ton téléphone pro, si tu veux le confronter.",
         "es": "Jaehyun me dijo que no tenía los datos de acceso. Tienes su entrevista en el móvil del trabajo por si quieres planteárselo."
@@ -988,43 +1076,43 @@
     "r_yoongi": {
       "title": {
         "source": "Min Yoongi’s part",
-        "es": "El papel de Min Yoongi",
-        "fr": "Le rôle de Min Yoongi"
+        "fr": "Le rôle de Min Yoongi",
+        "es": "El papel de Min Yoongi"
       },
       "ask": {
         "source": "What Yoongi supplied to Jimin, and what they discussed on 7 February.",
-        "es": "Qué le suministraba Yoongi a Jimin y de qué hablaron el 7 de febrero.",
-        "fr": "Ce que Yoongi fournissait à Jimin et ce dont ils ont parlé le 7 février."
+        "fr": "Ce que Yoongi fournissait à Jimin et ce dont ils ont parlé le 7 février.",
+        "es": "Qué le suministraba Yoongi a Jimin y de qué hablaron el 7 de febrero."
       },
       "brief": {
         "source": "Yoongi says he knew Jimin “from parties” and that what people brought wasn’t his business. Find **what he supplied** and **their exchange on 7 February**.",
-        "es": "Yoongi dice que conocía a Jimin «de las fiestas» y que lo que llevaran los demás no era asunto suyo. Averigua **qué le suministraba** y busca **los mensajes que intercambiaron el 7 de febrero**.",
-        "fr": "Yoongi dit qu’il connaissait Jimin « des soirées » et que ce que les gens apportaient n’était pas ses affaires. Trouve **ce qu’il fournissait** et **leur échange du 7 février**."
+        "fr": "Yoongi dit qu’il connaissait Jimin « des soirées » et que ce que les gens apportaient n’était pas ses affaires. Trouve **ce qu’il fournissait** et **leur échange du 7 février**.",
+        "es": "Yoongi dice que conocía a Jimin «de las fiestas» y que lo que llevaran los demás no era asunto suyo. Averigua **qué le suministraba** y busca **los mensajes que intercambiaron el 7 de febrero**."
       },
       "groups/0/label": {
         "source": "What he supplied to Jimin",
-        "es": "Qué le suministraba a Jimin",
-        "fr": "Ce que Yoongi fournissait à Jimin"
+        "fr": "Ce que Yoongi fournissait à Jimin",
+        "es": "Qué le suministraba a Jimin"
       },
       "groups/1/label": {
         "source": "Their exchange on 7 February",
-        "es": "Los mensajes del 7 de febrero",
-        "fr": "Leur échange du 7 février"
+        "fr": "Leur échange du 7 février",
+        "es": "Los mensajes del 7 de febrero"
       },
       "success/0/x": {
         "source": "He was supplying Jimin's parties. Jimin knew how to use that against him.",
-        "es": "Él conseguía la droga para las fiestas de Jimin. Y Jimin sabía cómo usar eso en su contra.",
-        "fr": "Il fournissait de la drogue pour les soirées de Jimin. Jimin savait s'en servir contre lui."
+        "fr": "Il fournissait de la drogue pour les soirées de Jimin. Jimin savait s'en servir contre lui.",
+        "es": "Él conseguía la droga para las fiestas de Jimin. Y Jimin sabía cómo usar eso en su contra."
       },
       "success/1/x": {
         "source": "He claims he was at his father's company dinner that night. Around forty guests. Still needs checking.",
-        "es": "Dice que esa noche estaba en una cena de la empresa de su padre. Unos cuarenta invitados. Falta comprobarlo.",
-        "fr": "Il dit qu'il était au dîner de l'entreprise de son père ce soir-là. Une quarantaine d'invités. Il reste à vérifier."
+        "fr": "Il dit qu'il était au dîner de l'entreprise de son père ce soir-là. Une quarantaine d'invités. Il reste à vérifier.",
+        "es": "Dice que esa noche estaba en una cena de la empresa de su padre. Unos cuarenta invitados. Falta comprobarlo."
       },
       "success/2/x": {
         "source": "I'll request the seating plan from Min Corporation. They may take a while to respond.",
-        "es": "Voy a pedirle el plano de las mesas a Min Corporation. Puede que tarden en responder.",
-        "fr": "Je vais demander le plan de table à Min Corporation. Ils risquent de mettre du temps à répondre."
+        "fr": "Je vais demander le plan de table à Min Corporation. Ils risquent de mettre du temps à répondre.",
+        "es": "Voy a pedirle el plano de las mesas a Min Corporation. Puede que tarden en responder."
       }
     },
     "r_alibi": {
@@ -1520,73 +1608,73 @@
     "r_jae_night": {
       "title": {
         "source": "Lee Jaehyun’s Tuesday night",
-        "es": "La noche del martes de Lee Jaehyun",
-        "fr": "La soirée de mardi de Lee Jaehyun"
+        "fr": "La soirée de mardi de Lee Jaehyun",
+        "es": "La noche del martes de Lee Jaehyun"
       },
       "ask": {
         "source": "Whether Lee Jaehyun was really in his game on Tuesday night, and how he tried to cover it.",
-        "es": "Si Lee Jaehyun estaba jugando de verdad el martes por la noche y cómo intentó encubrir lo que hizo.",
-        "fr": "Si Lee Jaehyun jouait vraiment mardi soir, et comment il a tenté de le cacher."
+        "fr": "Si Lee Jaehyun jouait vraiment mardi soir, et comment il a tenté de le cacher.",
+        "es": "Si Lee Jaehyun estaba jugando de verdad el martes por la noche y cómo intentó encubrir lo que hizo."
       },
       "brief": {
         "source": "Jaehyun told us he was gaming in his room until two. Find evidence that **he left the game** and that **he tried to cover where he went**.",
-        "es": "Jaehyun nos dijo que estuvo jugando en su habitación hasta las dos. Busca pruebas de que **salió de la partida** y de que **intentó ocultar adónde fue**.",
-        "fr": "Jaehyun nous a dit qu’il avait joué dans sa chambre jusqu’à deux heures. Trouve la preuve qu’**il a quitté la partie** et qu’**il a tenté de cacher où il est allé**."
+        "fr": "Jaehyun nous a dit qu’il avait joué dans sa chambre jusqu’à deux heures. Trouve la preuve qu’**il a quitté la partie** et qu’**il a tenté de cacher où il est allé**.",
+        "es": "Jaehyun nos dijo que estuvo jugando en su habitación hasta las dos. Busca pruebas de que **salió de la partida** y de que **intentó ocultar adónde fue**."
       },
       "groups/0/label": {
         "source": "He left the game",
-        "es": "Salió de la partida",
-        "fr": "Il a quitté la partie"
+        "fr": "Il a quitté la partie",
+        "es": "Salió de la partida"
       },
       "groups/1/label": {
         "source": "He tried to cover it",
-        "es": "Intentó encubrirlo",
-        "fr": "Il a tenté de le cacher"
+        "fr": "Il a tenté de le cacher",
+        "es": "Intentó encubrirlo"
       },
       "success/0/x": {
         "source": "Jaehyun left the game just after nine and asked Mingyu to cover for him.",
-        "es": "Jaehyun salió de la partida poco después de las nueve y le pidió a Mingyu que lo cubriera.",
-        "fr": "Jaehyun a quitté la partie juste après neuf heures et a demandé à Mingyu de le couvrir."
+        "fr": "Jaehyun a quitté la partie juste après neuf heures et a demandé à Mingyu de le couvrir.",
+        "es": "Jaehyun salió de la partida poco después de las nueve y le pidió a Mingyu que lo cubriera."
       },
       "success/1/x": {
         "source": "At 00:41. The guard didn’t find Jimin until 05:20. Why would Jaehyun need an alibi four hours before that?",
-        "es": "A las 00:41. El vigilante encontró a Jimin a las 05:20. ¿Para qué necesitaba Jaehyun una coartada cuatro horas antes?",
-        "fr": "À 0 h 41. Le gardien a trouvé Jimin à 5 h 20. Pourquoi Jaehyun avait-il déjà besoin d’un alibi plus de quatre heures avant ?"
+        "fr": "À 0 h 41. Le gardien a trouvé Jimin à 5 h 20. Pourquoi Jaehyun avait-il déjà besoin d’un alibi plus de quatre heures avant ?",
+        "es": "A las 00:41. El vigilante encontró a Jimin a las 05:20. ¿Para qué necesitaba Jaehyun una coartada cuatro horas antes?"
       },
       "success/2/x": {
         "source": "His searches that night are about the admin building and door codes. I asked the school for every door that opened after nine.",
-        "es": "Esa noche buscó información sobre el edificio administrativo y los códigos de las puertas. Le pedí al colegio la lista de puertas que se abrieron después de las nueve.",
-        "fr": "Ses recherches cette nuit-là portent sur le bâtiment administratif et les codes d’accès. J’ai demandé au lycée la liste des portes ouvertes après neuf heures."
+        "fr": "Ses recherches cette nuit-là portent sur le bâtiment administratif et les codes d’accès. J’ai demandé au lycée la liste des portes ouvertes après neuf heures.",
+        "es": "Esa noche buscó información sobre el edificio administrativo y los códigos de las puertas. Le pedí al colegio la lista de puertas que se abrieron después de las nueve."
       },
       "success/3/x": {
         "source": "Only the admin wing has readers. Someone used Ms Ahn’s code to get into the counselling corridor at 21:11 and out at 21:34. She was home in Bundang.",
-        "es": "Solo hay lectores en el ala administrativa. Alguien usó el código de la orientadora Ahn para entrar en el pasillo de su despacho a las 21:11 y salir a las 21:34. Ella estaba en su casa en Bundang.",
-        "fr": "Seule l’aile administrative est équipée de lecteurs. Quelqu’un a utilisé le code de Mme Ahn pour accéder au couloir de son bureau à 21 h 11 et en ressortir à 21 h 34. Elle était chez elle à Bundang."
+        "fr": "Seule l’aile administrative est équipée de lecteurs. Quelqu’un a utilisé le code de Mme Ahn pour accéder au couloir de son bureau à 21 h 11 et en ressortir à 21 h 34. Elle était chez elle à Bundang.",
+        "es": "Solo hay lectores en el ala administrativa. Alguien usó el código de la orientadora Ahn para entrar en el pasillo de su despacho a las 21:11 y salir a las 21:34. Ella estaba en su casa en Bundang."
       },
       "success/4/x": {
         "source": "She told Kang the next morning that someone had been in her office. He asked her to keep it to herself while we were there.",
-        "es": "A la mañana siguiente le dijo a Kang que alguien había entrado en su oficina. Él le pidió que no se lo contara a nadie mientras estuviéramos allí.",
-        "fr": "Elle a signalé à Kang dès le lendemain matin que quelqu’un était entré dans son bureau. Il lui a demandé de garder ça pour elle pendant qu’on était sur place."
+        "fr": "Elle a signalé à Kang dès le lendemain matin que quelqu’un était entré dans son bureau. Il lui a demandé de garder ça pour elle pendant qu’on était sur place.",
+        "es": "A la mañana siguiente le dijo a Kang que alguien había entrado en su oficina. Él le pidió que no se lo contara a nadie mientras estuviéramos allí."
       },
       "success/5/x": {
         "source": "He lied to us twice.",
-        "es": "Nos mintió dos veces.",
-        "fr": "Il nous a menti deux fois."
+        "fr": "Il nous a menti deux fois.",
+        "es": "Nos mintió dos veces."
       },
       "success/6/x": {
         "source": "If that was Jaehyun, he was across campus at 21:20. All we have so far is the code.",
-        "es": "Si era Jaehyun, a las 21:20 estaba al otro lado del campus. De momento solo tenemos el código.",
-        "fr": "Si c’était Jaehyun, il était à l’autre bout du campus à 21 h 20. Pour l’instant, on a juste le code."
+        "fr": "Si c’était Jaehyun, il était à l’autre bout du campus à 21 h 20. Pour l’instant, on a juste le code.",
+        "es": "Si era Jaehyun, a las 21:20 estaba al otro lado del campus. De momento solo tenemos el código."
       },
       "success/7/x": {
         "source": "Then we can leave him out of this.",
-        "es": "Entonces podemos dejarlo al margen de esto.",
-        "fr": "Alors on peut le laisser tranquille."
+        "fr": "Alors on peut le laisser tranquille.",
+        "es": "Entonces podemos dejarlo al margen de esto."
       },
       "success/8/x": {
         "source": "Ask him about the appointment book first. Ahn says she found it on her desk.",
-        "es": "Primero pregúntale por la agenda de citas. Ahn dice que la encontró sobre su mesa.",
-        "fr": "Interroge-le d’abord sur l’agenda. Mme Ahn dit qu’elle l’a retrouvé sur son bureau."
+        "fr": "Interroge-le d’abord sur l’agenda. Mme Ahn dit qu’elle l’a retrouvé sur son bureau.",
+        "es": "Primero pregúntale por la agenda de citas. Ahn dice que la encontró sobre su mesa."
       }
     },
     "r_hoseok": {
@@ -1634,6 +1722,53 @@
         "source": "He kept texting Jimin until half past eleven. I can’t tell yet if that’s worry or an alibi.",
         "fr": "Il a écrit à Jimin jusqu’à 23 h 30. Je n’arrive pas encore à savoir si c’est de l’inquiétude ou un alibi.",
         "es": "Siguió escribiendo a Jimin hasta las once y media. Todavía no sé si eso es preocupación o una coartada."
+      }
+    },
+    "r_mingyu": {
+      "title": {
+        "source": "What Jimin wanted from Mingyu",
+        "fr": "Ce que Jimin attendait de Mingyu",
+        "es": "Lo que Jimin quería de Mingyu"
+      },
+      "ask": {
+        "source": "On the afternoon Jimin died, he and Mingyu argued about last February. What did Jimin want, and where was Mingyu that night?",
+        "fr": "L’après-midi de sa mort, Jimin s’est disputé avec Mingyu à propos de février dernier. Que voulait Jimin, et où était Mingyu ce soir-là ?",
+        "es": "La tarde en que murió, Jimin discutió con Mingyu por lo del pasado febrero. ¿Qué quería Jimin y dónde estuvo Mingyu esa noche?"
+      },
+      "brief": {
+        "source": "Mingyu says he spent Tuesday evening in his room. Show **what Jimin was asking him to do** and **where Mingyu was after nine**.",
+        "fr": "Mingyu dit avoir passé la soirée de mardi dans sa chambre. Montre **ce que Jimin lui demandait de faire** et **où était Mingyu après 21 h**.",
+        "es": "Mingyu dice que pasó la noche del martes en su habitación. Demuestra **qué le pedía Jimin que hiciera** y **dónde estuvo Mingyu después de las nueve**."
+      },
+      "groups/0/label": {
+        "source": "What Jimin was asking of him",
+        "fr": "Ce que Jimin lui demandait",
+        "es": "Lo que Jimin le pedía"
+      },
+      "groups/1/label": {
+        "source": "Where Mingyu was after nine",
+        "fr": "Où était Mingyu après 21 h",
+        "es": "Dónde estuvo Mingyu después de las nueve"
+      },
+      "success/0/x": {
+        "source": "Jimin wanted Mingyu to say he went into that building alone last February. Mingyu told him he wouldn’t take it for the three of them.",
+        "fr": "Jimin voulait que Mingyu dise qu’il était entré seul dans ce bâtiment en février dernier. Mingyu lui a répondu qu’il ne porterait pas ça pour eux trois.",
+        "es": "Jimin quería que Mingyu dijera que entró solo en ese edificio el pasado febrero. Mingyu le contestó que no iba a cargar con eso por los tres."
+      },
+      "success/1/x": {
+        "source": "From nine he was in a game with Dowon and Jaehyun. He’s the one who noticed Jaehyun had gone.",
+        "fr": "À partir de 21 h, il jouait en ligne avec Dowon et Jaehyun. C’est lui qui a remarqué que Jaehyun était parti.",
+        "es": "Desde las nueve estuvo jugando en línea con Dowon y Jaehyun. Fue él quien se dio cuenta de que Jaehyun se había ido."
+      },
+      "success/2/x": {
+        "source": "So the boy with the best reason to want Jimin quiet was online all evening.",
+        "fr": "Donc celui qui avait la meilleure raison de vouloir faire taire Jimin était en ligne toute la soirée.",
+        "es": "O sea, que el que tenía más motivos para querer callar a Jimin estuvo conectado toda la noche."
+      },
+      "success/3/x": {
+        "source": "And he heard Jaehyun’s door shut at nine.",
+        "fr": "Et il a entendu la porte de Jaehyun se fermer vers 21 h.",
+        "es": "Y oyó cerrarse la puerta de Jaehyun hacia las nueve."
       }
     }
   }

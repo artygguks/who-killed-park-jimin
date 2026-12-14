@@ -31,13 +31,13 @@ assert.equal(N.load(),true);assert.equal(N.S.flags['in:jimin'],1);assert.equal(N
   const old=JSON.parse(JSON.stringify(N.S));delete old.sequenceRevision;
   old.chosen.dl_leads=1;old.flags['c:dl_leads:1']=1;
   store.set(key,JSON.stringify(old));assert(N.load());assert(N.S.flags.lead_yoongi_open);
-  assert(!N.S.flags.lead_photo_open);assert.equal(N.S.sequenceRevision,3);
+  assert(!N.S.flags.lead_photo_open);assert.equal(N.S.sequenceRevision,4);
   old.flags['req:r_yoongi']=1;old.reqDone.r_yoongi=1;
   store.set(key,JSON.stringify(old));assert(N.load());assert(N.S.flags.lead_yoongi_reported&&N.S.flags.lead_photo_open);
   old.flags['req:r_photo']=1;old.reqDone.r_photo=1;old.flags['phase:6']=1;old.flags['ev:e_y_alibi']=1;
   store.set(key,JSON.stringify(old));assert(N.load());
   for(const f of ['lead_photo_reported','secondary_recordings_open','footage_delivered','access_log_delivered','yoongi_alibi_delivered'])assert(N.S.flags[f],f);
-  // Revision 3: a reader who already had both second-round interviews keeps them as open leads,
+  // Revision 4: a reader who already had both second-round interviews keeps them as open leads,
   // and the Hidden album the photo report used to open stays open.
   for(const f of ['lead_tae_open','lead_hoseok_open','hidden_album_open'])assert(N.S.flags[f],f);
   assert(!N.S.flags.lead_tae_reported&&!N.S.flags.lead_hoseok_reported&&!N.S.flags.sehyun_stage);
@@ -51,7 +51,7 @@ assert.equal(N.load(),true);assert.equal(N.S.flags['in:jimin'],1);assert.equal(N
   const waiting=JSON.parse(JSON.stringify(base));Object.assign(waiting.flags,{'req:r_last':1,'phase:2':1,'dev:hoseok':1});waiting.reqDone.r_last=1;
   store.set(key,JSON.stringify(waiting));assert(N.load());
   assert(N.S.flags.ask_leads&&!N.S.flags.lead_hoseok_open,'Hoseok’s early backup is kept, but his lead is not opened');
-  assert.equal(N.S.sequenceRevision,3);
+  assert.equal(N.S.sequenceRevision,4);
   // Already past Choi Sehyun: every first-week lead is closed and no transition is replayed.
   const late=JSON.parse(JSON.stringify(base));Object.assign(late.flags,{'req:r_last':1,'req:r_photo':1,'req:r_yoongi':1,'req:r_alibi':1,'req:r_sehyun':1,'dev:taehyung':1});
   store.set(key,JSON.stringify(late));assert(N.load());

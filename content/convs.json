@@ -960,19 +960,9 @@
     },
     "reqOn": {
       "jaehyun": [
-        "ev:e_witness_phones",
-        "req:r_social",
-        "view:d_cctv_2025",
-        "iv:iv_jaehyun",
-        "iv:iv_mingyu",
         "dev:jaehyun"
       ],
       "mingyu": [
-        "ev:e_witness_phones",
-        "req:r_social",
-        "view:d_cctv_2025",
-        "iv:iv_jaehyun",
-        "iv:iv_mingyu",
         "dev:mingyu"
       ]
     },
@@ -1900,11 +1890,6 @@
     "id": "c_j_jaehyun_dm",
     "reqOn": {
       "jaehyun": [
-        "ev:e_witness_phones",
-        "req:r_social",
-        "view:d_cctv_2025",
-        "iv:iv_jaehyun",
-        "iv:iv_mingyu",
         "dev:jaehyun"
       ]
     }
@@ -2300,11 +2285,6 @@
     ],
     "reqOn": {
       "mingyu": [
-        "ev:e_witness_phones",
-        "req:r_social",
-        "view:d_cctv_2025",
-        "iv:iv_jaehyun",
-        "iv:iv_mingyu",
         "dev:mingyu"
       ]
     },
@@ -4494,11 +4474,6 @@
     "id": "c_x_bus",
     "reqOn": {
       "mingyu": [
-        "ev:e_witness_phones",
-        "req:r_social",
-        "view:d_cctv_2025",
-        "iv:iv_jaehyun",
-        "iv:iv_mingyu",
         "dev:mingyu"
       ]
     }
@@ -5163,11 +5138,6 @@
       "mingyu"
     ],
     "req": [
-      "ev:e_witness_phones",
-      "req:r_social",
-      "view:d_cctv_2025",
-      "iv:iv_jaehyun",
-      "iv:iv_mingyu",
       "dev:jaehyun|dev:mingyu"
     ],
     "receipt": {
@@ -5519,11 +5489,6 @@
     ],
     "reqOn": {
       "jaehyun": [
-        "ev:e_witness_phones",
-        "req:r_social",
-        "view:d_cctv_2025",
-        "iv:iv_jaehyun",
-        "iv:iv_mingyu",
         "dev:jaehyun"
       ]
     },
@@ -5814,11 +5779,6 @@
     ],
     "reqOn": {
       "mingyu": [
-        "ev:e_witness_phones",
-        "req:r_social",
-        "view:d_cctv_2025",
-        "iv:iv_jaehyun",
-        "iv:iv_mingyu",
         "dev:mingyu"
       ]
     },
@@ -6110,11 +6070,6 @@
       "sol"
     ],
     "req": [
-      "ev:e_witness_phones",
-      "req:r_social",
-      "view:d_cctv_2025",
-      "iv:iv_jaehyun",
-      "iv:iv_mingyu",
       "dev:jaehyun"
     ],
     "msgs": [
@@ -6238,11 +6193,6 @@
       "seoyoung"
     ],
     "req": [
-      "ev:e_witness_phones",
-      "req:r_social",
-      "view:d_cctv_2025",
-      "iv:iv_jaehyun",
-      "iv:iv_mingyu",
       "dev:mingyu"
     ],
     "msgs": [
@@ -6338,11 +6288,6 @@
     ],
     "reqOn": {
       "mingyu": [
-        "ev:e_witness_phones",
-        "req:r_social",
-        "view:d_cctv_2025",
-        "iv:iv_jaehyun",
-        "iv:iv_mingyu",
         "dev:mingyu"
       ]
     },
@@ -6419,11 +6364,6 @@
       "seoyoung"
     ],
     "req": [
-      "ev:e_witness_phones",
-      "req:r_social",
-      "view:d_cctv_2025",
-      "iv:iv_jaehyun",
-      "iv:iv_mingyu",
       "dev:jaehyun"
     ],
     "msgs": [
@@ -6488,11 +6428,6 @@
     ],
     "app": "glimpse",
     "req": [
-      "ev:e_witness_phones",
-      "req:r_social",
-      "view:d_cctv_2025",
-      "iv:iv_jaehyun",
-      "iv:iv_mingyu",
       "dev:jaehyun"
     ],
     "msgs": [
@@ -6535,11 +6470,6 @@
     "app": "glimpse",
     "reqOn": {
       "mingyu": [
-        "ev:e_witness_phones",
-        "req:r_social",
-        "view:d_cctv_2025",
-        "iv:iv_jaehyun",
-        "iv:iv_mingyu",
         "dev:mingyu"
       ]
     },
@@ -6583,28 +6513,14 @@
     "app": "chirp",
     "reqOn": {
       "jaehyun": [
-        "ev:e_witness_phones",
-        "req:r_social",
-        "view:d_cctv_2025",
-        "iv:iv_jaehyun",
-        "iv:iv_mingyu",
         "dev:jaehyun"
       ],
       "mingyu": [
-        "ev:e_witness_phones",
-        "req:r_social",
-        "view:d_cctv_2025",
-        "iv:iv_jaehyun",
-        "iv:iv_mingyu",
         "dev:mingyu"
       ]
     },
     "req": [
-      "ev:e_witness_phones",
-      "req:r_social",
-      "view:d_cctv_2025",
-      "iv:iv_jaehyun",
-      "iv:iv_mingyu"
+      "dev:jaehyun|dev:mingyu"
     ],
     "msgs": [
       {
@@ -6643,11 +6559,6 @@
       "jh_dad"
     ],
     "req": [
-      "ev:e_witness_phones",
-      "req:r_social",
-      "view:d_cctv_2025",
-      "iv:iv_jaehyun",
-      "iv:iv_mingyu",
       "dev:jaehyun"
     ],
     "msgs": [
@@ -6741,11 +6652,6 @@
       "mg_mom"
     ],
     "req": [
-      "ev:e_witness_phones",
-      "req:r_social",
-      "view:d_cctv_2025",
-      "iv:iv_jaehyun",
-      "iv:iv_mingyu",
       "dev:mingyu"
     ],
     "msgs": [
@@ -6861,11 +6767,6 @@
     "group": true,
     "name": "tues/thurs q 🎮",
     "req": [
-      "ev:e_witness_phones",
-      "req:r_social",
-      "view:d_cctv_2025",
-      "iv:iv_jaehyun",
-      "iv:iv_mingyu",
       "dev:jaehyun|dev:mingyu"
     ],
     "msgs": [

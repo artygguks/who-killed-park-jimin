@@ -2295,7 +2295,8 @@
     "req": [
       "req:r_last|heard:a_int_mingyu",
       "phase:6|heard:a_int_mingyu",
-      "req:r_social|heard:a_int_mingyu"
+      "req:r_social|heard:a_int_mingyu",
+      "lead_mingyu_open|heard:a_int_mingyu"
     ],
     "lines": [
       {

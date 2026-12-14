@@ -142,8 +142,12 @@
           {
             "d": 3,
             "msg": "namjoon",
-            "x": "Okay. Jungkook’s interview is on your work phone. Listen to how he talks about that table.",
+            "x": "Okay. I sat in on Jungkook’s interview. Listen to how he talks about that table.",
             "flag": "lead_photo_open"
+          },
+          {
+            "d": 1,
+            "clock": "2026-02-14T09:00"
           }
         ]
       },
@@ -154,8 +158,12 @@
           {
             "d": 3,
             "msg": "namjoon",
-            "x": "Fine. Yoongi’s interview is on your work phone. Notice where he stops answering.",
+            "x": "Fine. His recording’s on your phone. Notice where he stops answering.",
             "flag": "lead_yoongi_open"
+          },
+          {
+            "d": 1,
+            "clock": "2026-02-14T09:00"
           }
         ]
       }
@@ -324,7 +332,7 @@
           {
             "d": 3,
             "msg": "namjoon",
-            "x": "Okay. Jungkook’s interview is on your work phone. Listen to how he talks about that table.",
+            "x": "Okay. I sat in on Jungkook’s interview. Listen to how he talks about that table.",
             "flag": "lead_photo_open"
           }
         ]
@@ -339,7 +347,7 @@
           {
             "d": 3,
             "msg": "namjoon",
-            "x": "Fine. Yoongi’s interview is on your work phone. Notice where he stops answering.",
+            "x": "Fine. His recording’s on your phone. Notice where he stops answering.",
             "flag": "lead_yoongi_open"
           }
         ]
@@ -355,29 +363,9 @@
         "alt": true,
         "then": [
           {
-            "d": 1,
-            "clock": "2026-02-14T15:20",
-            "phase": 3
-          },
-          {
             "d": 3,
             "msg": "namjoon",
-            "x": "I asked him for his phone. He brought it in this afternoon, but he wouldn’t say the passcode out loud."
-          },
-          {
-            "d": 3,
-            "msg": "namjoon",
-            "x": "He said: “You’ll find it. It’s the day I stopped being his friend.”"
-          },
-          {
-            "d": 2,
-            "device": "taehyung",
-            "x": "Kim Taehyung’s iPhone has been added to the case. No passcode given."
-          },
-          {
-            "d": 3,
-            "msg": "namjoon",
-            "x": "His first interview is on your work phone too.",
+            "x": "When I interviewed him on the 11th, he said Jimin “got what he deserved.” Hear it from him first.",
             "flag": "lead_tae_open"
           }
         ]
@@ -390,23 +378,9 @@
         "alt": true,
         "then": [
           {
-            "d": 1,
-            "clock": "2026-02-14T09:30"
-          },
-          {
             "d": 3,
             "msg": "namjoon",
-            "x": "The lab’s done with his backup. It’s in the case now."
-          },
-          {
-            "d": 2,
-            "device": "hoseok",
-            "x": "Jung Hoseok’s partial backup has been added to the case."
-          },
-          {
-            "d": 3,
-            "msg": "namjoon",
-            "x": "His interview is on your work phone.",
+            "x": "Hear his side first. He got defensive the moment I asked about Jimin’s temper.",
             "flag": "lead_hoseok_open"
           }
         ]
@@ -436,7 +410,7 @@
           {
             "d": 3,
             "msg": "namjoon",
-            "x": "Okay. Jungkook’s interview is on your work phone. Listen to how he talks about that table.",
+            "x": "Okay. I sat in on Jungkook’s interview. Listen to how he talks about that table.",
             "flag": "lead_photo_open"
           }
         ]
@@ -451,7 +425,7 @@
           {
             "d": 3,
             "msg": "namjoon",
-            "x": "Fine. Yoongi’s interview is on your work phone. Notice where he stops answering.",
+            "x": "Fine. His recording’s on your phone. Notice where he stops answering.",
             "flag": "lead_yoongi_open"
           }
         ]
@@ -467,29 +441,9 @@
         "alt": true,
         "then": [
           {
-            "d": 1,
-            "clock": "2026-02-14T15:20",
-            "phase": 3
-          },
-          {
             "d": 3,
             "msg": "namjoon",
-            "x": "I asked him for his phone. He brought it in this afternoon, but he wouldn’t say the passcode out loud."
-          },
-          {
-            "d": 3,
-            "msg": "namjoon",
-            "x": "He said: “You’ll find it. It’s the day I stopped being his friend.”"
-          },
-          {
-            "d": 2,
-            "device": "taehyung",
-            "x": "Kim Taehyung’s iPhone has been added to the case. No passcode given."
-          },
-          {
-            "d": 3,
-            "msg": "namjoon",
-            "x": "His first interview is on your work phone too.",
+            "x": "When I interviewed him on the 11th, he said Jimin “got what he deserved.” Hear it from him first.",
             "flag": "lead_tae_open"
           }
         ]
@@ -502,23 +456,9 @@
         "alt": true,
         "then": [
           {
-            "d": 1,
-            "clock": "2026-02-14T09:30"
-          },
-          {
             "d": 3,
             "msg": "namjoon",
-            "x": "The lab’s done with his backup. It’s in the case now."
-          },
-          {
-            "d": 2,
-            "device": "hoseok",
-            "x": "Jung Hoseok’s partial backup has been added to the case."
-          },
-          {
-            "d": 3,
-            "msg": "namjoon",
-            "x": "His interview is on your work phone.",
+            "x": "Hear his side first. He got defensive the moment I asked about Jimin’s temper.",
             "flag": "lead_hoseok_open"
           }
         ]
@@ -536,10 +476,10 @@
       "!lead_tae_open|lead_tae_reported",
       "!lead_hoseok_open|lead_hoseok_reported"
     ],
-    "head": "Choose the next lead",
+    "head": "Reply to Namjoon",
     "opts": [
       {
-        "label": "Jungkook and the photo.",
+        "label": "Then it’s Jungkook and the photo.",
         "lead": "photo",
         "req": "!lead_photo_open",
         "canon": true,
@@ -548,13 +488,13 @@
           {
             "d": 3,
             "msg": "namjoon",
-            "x": "Okay. Jungkook’s interview is on your work phone. Listen to how he talks about that table.",
+            "x": "Okay. I sat in on Jungkook’s interview. Listen to how he talks about that table.",
             "flag": "lead_photo_open"
           }
         ]
       },
       {
-        "label": "Yoongi.",
+        "label": "Then it’s Yoongi.",
         "lead": "yoongi",
         "req": "!lead_yoongi_open",
         "canon": true,
@@ -563,13 +503,13 @@
           {
             "d": 3,
             "msg": "namjoon",
-            "x": "Fine. Yoongi’s interview is on your work phone. Notice where he stops answering.",
+            "x": "Fine. His recording’s on your phone. Notice where he stops answering.",
             "flag": "lead_yoongi_open"
           }
         ]
       },
       {
-        "label": "Taehyung. I want to know what happened between them.",
+        "label": "Then it’s Taehyung.",
         "lead": "tae",
         "req": [
           "lead_photo_reported",
@@ -579,59 +519,118 @@
         "alt": true,
         "then": [
           {
-            "d": 1,
-            "clock": "2026-02-14T15:20",
-            "phase": 3
-          },
-          {
             "d": 3,
             "msg": "namjoon",
-            "x": "I asked him for his phone. He brought it in this afternoon, but he wouldn’t say the passcode out loud."
-          },
-          {
-            "d": 3,
-            "msg": "namjoon",
-            "x": "He said: “You’ll find it. It’s the day I stopped being his friend.”"
-          },
-          {
-            "d": 2,
-            "device": "taehyung",
-            "x": "Kim Taehyung’s iPhone has been added to the case. No passcode given."
-          },
-          {
-            "d": 3,
-            "msg": "namjoon",
-            "x": "His first interview is on your work phone too.",
+            "x": "When I interviewed him on the 11th, he said Jimin “got what he deserved.” Hear it from him first.",
             "flag": "lead_tae_open"
           }
         ]
       },
       {
-        "label": "Hoseok. They were supposed to meet.",
+        "label": "Then it’s Hoseok.",
         "lead": "hoseok",
         "req": "!lead_hoseok_open",
         "canon": true,
         "alt": true,
         "then": [
           {
-            "d": 1,
-            "clock": "2026-02-14T09:30"
-          },
+            "d": 3,
+            "msg": "namjoon",
+            "x": "Hear his side first. He got defensive the moment I asked about Jimin’s temper.",
+            "flag": "lead_hoseok_open"
+          }
+        ]
+      }
+    ]
+  },
+  "dl_round2": {
+    "id": "dl_round2",
+    "order": 1.5,
+    "thread": "namjoon",
+    "req": [
+      "ask_round2",
+      "!lead_jae_open",
+      "!lead_mingyu_open"
+    ],
+    "head": "Choose the next lead",
+    "opts": [
+      {
+        "label": "Jaehyun. He lied to us once already.",
+        "lead": "jae",
+        "canon": true,
+        "alt": true,
+        "then": [
           {
             "d": 3,
             "msg": "namjoon",
-            "x": "The lab’s done with his backup. It’s in the case now."
+            "x": "His father has agreed to a limited extraction of his phone. It’s in the case."
           },
           {
             "d": 2,
-            "device": "hoseok",
-            "x": "Jung Hoseok’s partial backup has been added to the case."
-          },
+            "device": "jaehyun",
+            "x": "Lee Jaehyun’s iPhone: limited extraction added to the case.",
+            "flag": "lead_jae_open"
+          }
+        ]
+      },
+      {
+        "label": "Mingyu. He’s the one who sent the lunch photo.",
+        "lead": "mingyu",
+        "canon": true,
+        "alt": true,
+        "then": [
           {
             "d": 3,
             "msg": "namjoon",
-            "x": "His interview is on your work phone.",
-            "flag": "lead_hoseok_open"
+            "x": "His interview from the 13th is on your phone. He talked about the lunch photo, not about last February.",
+            "flag": "lead_mingyu_open"
+          }
+        ]
+      }
+    ]
+  },
+  "dl_round2_next": {
+    "id": "dl_round2_next",
+    "order": 1.6,
+    "thread": "namjoon",
+    "req": [
+      "ask_round2",
+      "ask_round2_next"
+    ],
+    "head": "Reply to Namjoon",
+    "opts": [
+      {
+        "label": "Then it’s Jaehyun.",
+        "lead": "jae",
+        "req": "!lead_jae_open",
+        "canon": true,
+        "alt": true,
+        "then": [
+          {
+            "d": 3,
+            "msg": "namjoon",
+            "x": "His father has agreed to a limited extraction of his phone. It’s in the case."
+          },
+          {
+            "d": 2,
+            "device": "jaehyun",
+            "x": "Lee Jaehyun’s iPhone: limited extraction added to the case.",
+            "flag": "lead_jae_open"
+          }
+        ]
+      },
+      {
+        "label": "Then it’s Mingyu.",
+        "lead": "mingyu",
+        "req": "!lead_mingyu_open",
+        "canon": true,
+        "alt": true,
+        "then": [
+          {
+            "d": 3,
+            "msg": "namjoon",
+            "x": "His interview from the 13th is on your phone. He talked about the lunch photo, not about last February.",
+            "flag": "lead_mingyu_open"
           }
         ]
       }

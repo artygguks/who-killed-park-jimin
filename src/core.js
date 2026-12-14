@@ -52,7 +52,7 @@
   NS.freshState = function () {
     var M = (NS.ST && NS.ST.meta.main) || {};
     return {
-      v: 2, sequenceRevision: 3, started: false, warned: false, introDone: false,
+      v: 2, sequenceRevision: 4, started: false, warned: false, introDone: false,
       clock: { t: M.caseStart || '2026-02-11T14:14', at: Date.now() },
       flags: {}, fired: {}, pending: [], replyDrafts: {},
       dev: {}, active: M.startDevice || 'jimin', screen: 'lock',
@@ -107,7 +107,7 @@
     if (!isMap(s) || s.v !== 2) throw new Error('Save code is from another version.');
     var legacySequence = !s.sequenceRevision;
     var legacyDelivery = (s.sequenceRevision || 0) < 2;
-    var legacyLeads = (s.sequenceRevision || 0) < 3;
+    var legacyLeads = (s.sequenceRevision || 0) < 4;
     var fresh = NS.freshState();
     defaultsInto(s, fresh, ['flags', 'fired', 'pending', 'dev', 'threads', 'clock', 'reqDone', 'chosen', 'iv', 'saved']);
     defaultsInto(s.clock, fresh.clock, ['t', 'at']);
@@ -181,26 +181,41 @@
            !s.pending.some(function(p){return p.a.notify?.app==='mail' && p.src==='e_confront';}))) lf.final_reports_delivered=1;
       s.sequenceRevision=2;
     }
-    // Revision 3: one active suspect lead at a time. Earlier releases handed over Hoseok's
-    // backup with the first report, Taehyung's phone with the photo report and both of their
-    // interviews together. Keep everything a returning reader already has, mark leads already
-    // in progress as open and never replay a handover or a transition they have passed.
+    // Revision 4: one active suspect lead at a time, each lead staged (recording, phone, report,
+    // follow-up), and Jaehyun and Mingyu as a second round after the 2025 footage. Older releases
+    // handed over Hoseok's backup with the first report, Taehyung's phone with the photo report and
+    // both witness phones together. A returning reader keeps everything already in the case; leads in
+    // progress stay open, finished leads count as concluded, and no handover or transition is replayed.
     if (legacyLeads) {
       var g = s.flags, solved = function (id) { return !!(g['req:' + id] || s.reqDone[id]); };
+      var close = function (l) { g['lead_' + l + '_open'] = 1; g['lead_' + l + '_reported'] = 1; };
       if (solved('r_last') && !g.ask_leads && s.chosen.dl_leads === undefined) g.ask_leads = 1;
-      if (solved('r_photo')) { g.lead_photo_open = 1; g.lead_photo_reported = 1; g.hidden_album_open = 1; }
-      if (solved('r_yoongi')) { g.lead_yoongi_open = 1; g.lead_yoongi_reported = 1; }
+      if (solved('r_photo')) { close('photo'); g.hidden_album_open = 1; }
+      if (solved('r_yoongi')) close('yoongi');
       if (g['dev:taehyung'] || g.secondary_recordings_open) g.lead_tae_open = 1;
       if (g.secondary_recordings_open) g.lead_hoseok_open = 1;
-      if (solved('r_alibi')) { g.lead_tae_open = 1; g.lead_tae_reported = 1; g.alibi_reported = 1; }
+      if (solved('r_alibi')) { close('tae'); g.alibi_reported = 1; }
+      if (solved('r_hoseok')) close('hoseok');
+      // Phones already in the case never trigger a second "I want his phone".
+      ['taehyung', 'hoseok', 'mingyu'].forEach(function (d) { if (g['dev:' + d]) { var e = { taehyung: 'e_tae_phone', hoseok: 'e_hoseok_backup', mingyu: 'e_mingyu_phone' }[d]; s.fired[e] = s.fired[e] || 1; } });
       if (solved('r_sehyun') || g.sehyun_stage) {
-        ['photo', 'yoongi', 'tae', 'hoseok'].forEach(function (l) { g['lead_' + l + '_open'] = 1; g['lead_' + l + '_reported'] = 1; });
+        ['photo', 'yoongi', 'tae', 'hoseok'].forEach(close);
         g.sehyun_stage = 1; g.hidden_album_open = 1;
-        ['e_sehyun_stage', 'e_next_1', 'e_next_2', 'e_next_3'].forEach(function (id) { s.fired[id] = s.fired[id] || 1; g['ev:' + id] = g['ev:' + id] || 1; });
+        ['e_sehyun_stage', 'e_next_1', 'e_next_2', 'e_next_3', 'e_done_photo', 'e_done_yoongi', 'e_done_tae', 'e_done_hoseok'].forEach(function (id) { s.fired[id] = s.fired[id] || 1; g['ev:' + id] = g['ev:' + id] || 1; });
         // The Hoseok report did not exist yet; the old route covered him through his follow-up.
         if (!solved('r_hoseok')) { s.reqDone.r_hoseok = Date.now(); g['req:r_hoseok'] = 1; }
       }
-      s.sequenceRevision = 3;
+      // Second round. The old release handed both witness phones over at once.
+      if (g['ev:e_witness_phones'] || g['dev:jaehyun'] || g['dev:mingyu']) { g.ask_round2 = 1; s.chosen.dl_round2 = s.chosen.dl_round2 === undefined ? 0 : s.chosen.dl_round2; g['c:dl_round2'] = 1; s.fired.e_footage_three = s.fired.e_footage_three || 1; }
+      if (g['dev:jaehyun']) g.lead_jae_open = 1;
+      if (g['dev:mingyu'] || g['iv:iv_mingyu']) g.lead_mingyu_open = 1;
+      if (solved('r_jae_night')) close('jae');
+      if (solved('r_contra')) {
+        close('jae'); close('mingyu');
+        ['e_footage_three', 'e_round2_next', 'e_mingyu_phone'].forEach(function (id) { s.fired[id] = s.fired[id] || 1; g['ev:' + id] = g['ev:' + id] || 1; });
+        ['r_jae_night', 'r_mingyu'].forEach(function (id) { if (!solved(id)) { s.reqDone[id] = Date.now(); g['req:' + id] = 1; } });
+      }
+      s.sequenceRevision = 4;
     }
     // Preserve bookmarks when their display ordering is damaged or missing.
     s.savedOrder = Array.from(new Set(s.savedOrder.filter(function (k) { return typeof k === 'string' && Object.prototype.hasOwnProperty.call(s.saved, k); }).concat(Object.keys(s.saved))));
@@ -364,19 +379,14 @@
     // The core path is shared by the authored and projected reader stories.
     // Side requests may enrich the mystery but are not completion requirements.
     ['r_last', 'r_photo', 'r_yoongi', 'r_alibi', 'r_hoseok', 'r_sehyun', 'r_inst',
-      'r_social', 'r_contra', 'r_family', 'r_night'].forEach(function (id) {
+      'r_social', 'r_jae_night', 'r_mingyu', 'r_contra', 'r_family', 'r_night'].forEach(function (id) {
       var lead = NS.rec('requests', id);
       if (!lead) return;
+      // Evidence found early is remembered in Evidence, but only an accepted report is progress:
+      // opening a lead, or bookmarking ahead, never moves the bar.
       var done = !!S.reqDone[id] || NS.has('req:' + id);
-      // Evidence noticed for a lead that is not open yet is remembered, and is credited
-      // as soon as the lead opens, but it is not progress on its own.
-      var open = done || NS.okReal(lead.req);
-      (lead.groups || []).forEach(function (group) {
-        point(done || (open && (group.any || []).some(discovered)));
-      });
-      if (lead.proofPairs && lead.proofPairs.length) {
-        point(done || (open && lead.proofPairs.some(function (pair) { return pair.every(discovered); })));
-      }
+      (lead.groups || []).forEach(function () { point(done); });
+      if (lead.proofPairs && lead.proofPairs.length) point(done);
       point(done, ['r_photo','r_social','r_family'].includes(id) ? 2 : 3);
     });
     ['a_int_jk', 'a_int_yoongi', 'a_int_tae', 'a_int_kang', 'a_int_hoseok',
@@ -886,6 +896,12 @@
         });
         /* thread messages saveable */
         for (var th in S.threads) S.threads[th].forEach(function (m) { var k = 't:' + m.id; if (!keysAvail[k]) { keysAvail[k] = 1; f('saved:' + k); changed = true; } });
+        /* follow-ups: a perfect investigator presents discovered evidence to every contradiction */
+        NS.list('interviews').forEach(function (iv) {
+          if (S.flags['iv:' + iv.id] || !okR(iv.req)) return;
+          var presses = (iv.steps || []).filter(function (st) { return st.type === 'press'; });
+          if (presses.every(function (st) { return (st.accept || []).some(function (k) { return keysAvail[k]; }); }) && f('iv:' + iv.id)) { changed = true; log.push('Interview ' + iv.id); }
+        });
         /* requests */
         NS.list('requests').forEach(function (r) {
           if (S.reqDone[r.id] || !okR(r.req)) return;
@@ -895,7 +911,7 @@
         /* dialogues: take canonical / first option */
         NS.list('dialogues').forEach(function (d) {
           if (S.chosen[d.id] !== undefined || !okR(d.req)) return;
-          var idx = -1, order = opts.leadOrder || (opts.firstLead === 'yoongi' ? ['yoongi', 'photo', 'tae', 'hoseok'] : ['photo', 'yoongi', 'tae', 'hoseok']);
+          var idx = -1, order = (opts.leadOrder || (opts.firstLead === 'yoongi' ? ['yoongi', 'photo', 'tae', 'hoseok'] : ['photo', 'yoongi', 'tae', 'hoseok'])).concat(opts.round2 || ['jae', 'mingyu']);
           var shown = (d.opts || []).map(function (o, i) { return NS.okReal(o.req) ? i : -1; }).filter(function (i) { return i >= 0; });
           if (shown.some(function (i) { return d.opts[i].lead; })) {
             order.some(function (lead) { return shown.some(function (i) { if (d.opts[i].lead !== lead) return false; idx = i; return true; }); });

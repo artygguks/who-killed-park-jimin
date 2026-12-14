@@ -689,19 +689,19 @@
     },
     "h_jae_night": {
       "steps/0": {
-        "source": "Optional. Jaehyun said he was gaming in his room until two. Ask the people he was gaming with.",
-        "es": "Opcional. Jaehyun dice que estuvo jugando en su habitación hasta las dos. Pregunta a sus compañeros de partida.",
-        "fr": "Facultatif. Jaehyun dit qu’il a joué dans sa chambre jusqu’à deux heures. Regarde du côté de ceux avec qui il jouait."
+        "source": "Jaehyun said he was gaming in his room until two. Ask the people he was gaming with.",
+        "fr": "Jaehyun dit qu’il a joué dans sa chambre jusqu’à deux heures. Regarde du côté de ceux avec qui il jouait.",
+        "es": "Jaehyun dice que estuvo jugando en su habitación hasta las dos. Pregunta a sus compañeros de partida."
       },
       "steps/1": {
         "source": "Jaehyun's and Mingyu's phones share a gaming group chat. Read Tuesday from nine o'clock. Then read what Jaehyun asked Mingyu after midnight.",
-        "es": "Jaehyun y Mingyu comparten un chat de grupo del juego. Lee los mensajes del martes desde las nueve y luego lo que le pidió Jaehyun a Mingyu pasada la medianoche.",
-        "fr": "Les téléphones de Jaehyun et de Mingyu partagent une conversation de groupe de jeu. Lis mardi à partir de neuf heures. Puis lis ce que Jaehyun a demandé à Mingyu après minuit."
+        "fr": "Les téléphones de Jaehyun et de Mingyu partagent une conversation de groupe de jeu. Lis mardi à partir de neuf heures. Puis lis ce que Jaehyun a demandé à Mingyu après minuit.",
+        "es": "Jaehyun y Mingyu comparten un chat de grupo del juego. Lee los mensajes del martes desde las nueve y luego lo que le pidió Jaehyun a Mingyu pasada la medianoche."
       },
       "steps/2": {
         "source": "Save one message showing he left the game (“wait 2 min”, “he's afk”, “back. was getting food”) and his message to Mingyu at 00:41. Attach both to the lead.",
-        "es": "Guarda un mensaje que muestre que salió de la partida («esperad 2 min», «está afk» o «ya estoy. he ido a por comida») y el que le mandó a Mingyu a las 00:41. Adjunta ambos.",
-        "fr": "Sauvegarde un message montrant qu’il a quitté la partie (« att 2 min », « il est afk », « re. j'étais parti chercher à manger ») et son message à Mingyu à 0 h 41. Joins les deux à la piste."
+        "fr": "Sauvegarde un message montrant qu’il a quitté la partie (« att 2 min », « il est afk », « re. j'étais parti chercher à manger ») et son message à Mingyu à 0 h 41. Joins les deux à la piste.",
+        "es": "Guarda un mensaje que muestre que salió de la partida («esperad 2 min», «está afk» o «ya estoy. he ido a por comida») y el que le mandó a Mingyu a las 00:41. Adjunta ambos."
       }
     },
     "h_yoongi": {
@@ -759,6 +759,37 @@
         "source": "Return to Messages and answer Namjoon. Your choice decides which lead you follow next.",
         "fr": "Retourne dans Messages et réponds à Namjoon. Ton choix décide de la prochaine piste.",
         "es": "Vuelve a Mensajes y responde a Namjoon. Tu elección decide qué pista sigues ahora."
+      }
+    },
+    "h_choose_r2_0": {
+      "steps/0": {
+        "source": "Return to Messages and answer Namjoon. Your choice decides which lead you follow next.",
+        "fr": "Retourne dans Messages et réponds à Namjoon. Ton choix décide de la prochaine piste.",
+        "es": "Vuelve a Mensajes y responde a Namjoon. Tu elección decide qué pista sigues ahora."
+      }
+    },
+    "h_choose_r2_1": {
+      "steps/0": {
+        "source": "Return to Messages and answer Namjoon. Your choice decides which lead you follow next.",
+        "fr": "Retourne dans Messages et réponds à Namjoon. Ton choix décide de la prochaine piste.",
+        "es": "Vuelve a Mensajes y responde a Namjoon. Tu elección decide qué pista sigues ahora."
+      }
+    },
+    "h_mingyu": {
+      "steps/0": {
+        "source": "Jimin and Mingyu messaged each other on the afternoon of the 10th. What did Jimin want him to say?",
+        "fr": "Jimin et Mingyu se sont écrit l’après-midi du 10. Qu’est-ce que Jimin voulait qu’il dise ?",
+        "es": "Jimin y Mingyu se escribieron la tarde del día 10. ¿Qué quería Jimin que dijera?"
+      },
+      "steps/1": {
+        "source": "On Mingyu’s phone: his chat with Jimin at 17:06, then the gaming group chat from 21:00.",
+        "fr": "Sur le téléphone de Mingyu : sa conversation avec Jimin à 17 h 06, puis le groupe de jeu à partir de 21 h.",
+        "es": "En el móvil de Mingyu: su chat con Jimin a las 17:06 y, después, el grupo de juego desde las 21:00."
+      },
+      "steps/2": {
+        "source": "Save Jimin’s message at 17:06 (“you went in alone”) and Mingyu’s “he’s afk lol” at 21:10. Attach both.",
+        "fr": "Enregistre le message de Jimin de 17 h 06 (« t’y es entré tout seul ») et le « il est afk mdr » de Mingyu à 21 h 10. Joins les deux.",
+        "es": "Guarda el mensaje de Jimin de las 17:06 («entraste solo») y el «está afk jajaja» de Mingyu de las 21:10. Adjunta ambos."
       }
     }
   },

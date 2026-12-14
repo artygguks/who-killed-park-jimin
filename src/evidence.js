@@ -421,13 +421,22 @@
     // Explain the one thing between the reader and the next lead: a reply to Namjoon, or the active suspect's interview.
     var choosing = NS.list('dialogues', function (d) { return (d.thread || 'namjoon') === 'namjoon' && NS.S.chosen[d.id] === undefined && NS.okReal(d.req) && (d.opts || []).some(function (o) { return o.lead; }); }).length;
     var listen = [['photo', 'a_int_jk', 'Jungkook’s', 'de Jungkook', 'de Jungkook'], ['yoongi', 'a_int_yoongi', 'Yoongi’s', 'de Yoongi', 'de Yoongi'],
-      ['tae', 'a_int_tae', 'Taehyung’s', 'de Taehyung', 'de Taehyung'], ['hoseok', 'a_int_hoseok', 'Hoseok’s', 'de Hoseok', 'de Hoseok']].filter(function (l) {
+      ['tae', 'a_int_tae', 'Taehyung’s', 'de Taehyung', 'de Taehyung'], ['hoseok', 'a_int_hoseok', 'Hoseok’s', 'de Hoseok', 'de Hoseok'],
+      ['mingyu', 'a_int_mingyu', 'Mingyu’s', 'de Mingyu', 'de Mingyu']].filter(function (l) {
       var a = NS.rec('audio', l[1]);
       return NS.has('lead_' + l[0] + '_open') && !NS.has('lead_' + l[0] + '_reported') && !NS.has('heard:' + l[1]) && a && NS.okReal(a.req);
     })[0];
     if (NS.has('req:r_last') && !NS.has('phase:2')) opening = copy('Finish your exchange with Namjoon. He will send the next instructions.', 'Termine ton échange avec Namjoon. Il te donnera la suite.', 'Termina de hablar con Namjoon. Te dará las siguientes instrucciones.');
     else if (choosing) opening = copy('Open Messages and choose your next lead with Namjoon.', 'Ouvre Messages et choisis avec Namjoon la prochaine piste.', 'Abre Mensajes y elige con Namjoon la siguiente pista.');
     else if (listen) opening = copy('Review ' + listen[2] + ' interview in Voice Memos on your work phone first.', 'Écoute d’abord l’audition ' + listen[3] + ' dans Dictaphone, sur ton téléphone pro.', 'Revisa primero la entrevista ' + listen[4] + ' en Notas de Voz, en el móvil del trabajo.');
+    else {
+      // The active suspect's follow-up is waiting in Interviews.
+      var again = [['photo', 'iv_jaehyun', 'Jaehyun'], ['yoongi', 'iv_yoongi', 'Yoongi'], ['tae', 'iv_taehyung', 'Taehyung'], ['hoseok', 'iv_hoseok', 'Hoseok'], ['mingyu', 'iv_mingyu', 'Mingyu']].filter(function (l) {
+        var iv = NS.rec('interviews', l[1]);
+        return NS.has('lead_' + l[0] + '_open') && !NS.has('lead_' + l[0] + '_reported') && iv && !NS.has('iv:' + l[1]) && NS.okReal(iv.req);
+      })[0];
+      if (again) opening = copy('Question ' + again[2] + ' again: the follow-up is waiting in Interviews.', 'Réentends ' + again[2] + ' : l’audition de suivi t’attend dans Auditions.', 'Vuelve a interrogar a ' + again[2] + ': la entrevista de seguimiento te espera en Entrevistas.');
+    }
     var done = NS.list('requests', function (q) { return NS.S.reqDone[q.id]; }).sort(function (a, b) { return NS.S.reqDone[b.id] - NS.S.reqDone[a.id]; });
     var card = function (q, isDone) { return '<button class="req' + (isDone ? ' done' : '') + '" data-a="req" data-id="' + esc(q.id) + '"><span class="rby">' + esc(isDone ? 'Closed' : 'Open lead') + '</span><b>' + esc(q.title) + '</b><p>' + esc(q.ask || '') + '</p>' + (!isDone && q.groups ? '<span class="rg">' + q.groups.map(function (g) { return '<span>' + esc(g.label) + '</span>'; }).join('') + '</span>' : '') + '</button>'; };
     var html = h.nav({ back: 'Evidence', title: 'Leads' }) + '<div class="scroll evi">' + big('Leads', 'What you need to prove next. Attach saved evidence that covers every point. The story moves when you can show it.') +

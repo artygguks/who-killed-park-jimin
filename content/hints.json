@@ -202,14 +202,14 @@
   },
   "h_jae_night": {
     "id": "h_jae_night",
-    "order": 31,
+    "order": 8.1,
     "req": [
-      "in:jaehyun",
-      "saved:m:c_lx_squad:lx_sq_wait|seen:m:c_lx_squad:lx_sq_wait|saved:m:c_lx_squad:lx_sq_afk|seen:m:c_lx_squad:lx_sq_afk|saved:m:c_lx_squad:lx_sq_where|seen:m:c_lx_squad:lx_sq_where|saved:m:c_lx_squad:lx_sq_back|seen:m:c_lx_squad:lx_sq_back|saved:m:c_lx_squad:lx_sq_door|seen:m:c_lx_squad:lx_sq_door|saved:m:c_jaehyun_mingyu:lx_al1|seen:m:c_jaehyun_mingyu:lx_al1|saved:m:c_jaehyun_mingyu:lx_al2|seen:m:c_jaehyun_mingyu:lx_al2|saved:m:c_jaehyun_mingyu:lx_al4|seen:m:c_jaehyun_mingyu:lx_al4|saved:m:c_jaehyun_mingyu:lx_al6|seen:m:c_jaehyun_mingyu:lx_al6|saved:m:c_jaehyun_mingyu:lx_al7|seen:m:c_jaehyun_mingyu:lx_al7"
+      "lead_jae_open",
+      "in:jaehyun"
     ],
     "until": "req:r_jae_night",
     "steps": [
-      "Optional. Jaehyun said he was gaming in his room until two. Ask the people he was gaming with.",
+      "Jaehyun said he was gaming in his room until two. Ask the people he was gaming with.",
       "Jaehyun's and Mingyu's phones share a gaming group chat. Read Tuesday from nine o'clock. Then read what Jaehyun asked Mingyu after midnight.",
       "Save one message showing he left the game (“wait 2 min”, “he's afk”, “back. was getting food”) and his message to Mingyu at 00:41. Attach both to the lead."
     ]
@@ -283,6 +283,43 @@
       "Jimin and Hoseok were texting each other that afternoon. What was happening on the 20th?",
       "Jimin’s chat with Hoseok, 10 February from 18:24, shows the argument. The same chat and the librarian’s statement place Hoseok after nine.",
       "Save Jimin’s message about the recommendation letter (18:27) and Hoseok’s “im outside ur room” (22:48). Attach both."
+    ]
+  },
+  "h_choose_r2_0": {
+    "id": "h_choose_r2_0",
+    "order": 7.9,
+    "req": [
+      "ask_round2"
+    ],
+    "until": "c:dl_round2",
+    "steps": [
+      "Return to Messages and answer Namjoon. Your choice decides which lead you follow next."
+    ]
+  },
+  "h_choose_r2_1": {
+    "id": "h_choose_r2_1",
+    "order": 7.91,
+    "req": [
+      "ask_round2_next"
+    ],
+    "until": "c:dl_round2_next",
+    "steps": [
+      "Return to Messages and answer Namjoon. Your choice decides which lead you follow next."
+    ]
+  },
+  "h_mingyu": {
+    "id": "h_mingyu",
+    "order": 8.2,
+    "req": [
+      "lead_mingyu_open",
+      "iv:iv_mingyu",
+      "dev:mingyu"
+    ],
+    "until": "req:r_mingyu",
+    "steps": [
+      "Jimin and Mingyu messaged each other on the afternoon of the 10th. What did Jimin want him to say?",
+      "On Mingyu’s phone: his chat with Jimin at 17:06, then the gaming group chat from 21:00.",
+      "Save Jimin’s message at 17:06 (“you went in alone”) and Mingyu’s “he’s afk lol” at 21:10. Attach both."
     ]
   }
 }

@@ -407,11 +407,6 @@
     "title": "phone storage",
     "body": "[ ] downloads\n[ ] move old screenshots off phone\n[x] cancel game trial",
     "req": [
-      "ev:e_witness_phones",
-      "req:r_social",
-      "view:d_cctv_2025",
-      "iv:iv_jaehyun",
-      "iv:iv_mingyu",
       "dev:jaehyun"
     ]
   },
@@ -422,11 +417,6 @@
     "title": "sizes",
     "body": "hoodie L (leave it alone)\nblack case\ncheck how long i have to return it",
     "req": [
-      "ev:e_witness_phones",
-      "req:r_social",
-      "view:d_cctv_2025",
-      "iv:iv_jaehyun",
-      "iv:iv_mingyu",
       "dev:jaehyun"
     ]
   },
@@ -437,11 +427,6 @@
     "title": "basketball bag",
     "body": "[x] shoes\n[ ] socks\n[ ] sleeves\n[ ] WATER",
     "req": [
-      "ev:e_witness_phones",
-      "req:r_social",
-      "view:d_cctv_2025",
-      "iv:iv_jaehyun",
-      "iv:iv_mingyu",
       "dev:mingyu"
     ]
   },
@@ -452,11 +437,6 @@
     "title": "washing kit",
     "body": "cold wash. SLEEVES OUT BEFORE DRYER",
     "req": [
-      "ev:e_witness_phones",
-      "req:r_social",
-      "view:d_cctv_2025",
-      "iv:iv_jaehyun",
-      "iv:iv_mingyu",
       "dev:mingyu"
     ]
   },
@@ -558,11 +538,6 @@
     "t": "2026-02-06T21:10",
     "body": "[x] winter fair (raffle, stage, the good tree)\n[x] council group — AGAIN (mingyu blinked)\n[ ] basketball home game — get gyu NOT mid-yell\n[ ] dance club rehearsal (ask hobi when)\n[ ] music room, golden hour",
     "req": [
-      "ev:e_witness_phones",
-      "req:r_social",
-      "view:d_cctv_2025",
-      "iv:iv_jaehyun",
-      "iv:iv_mingyu",
       "dev:jaehyun"
     ],
     "created": "2026-01-12T22:40"
@@ -574,11 +549,6 @@
     "t": "2026-02-02T18:30",
     "body": "portra 400 — 2 frames left\ndevelop: the lab by euljiro 3-ga (cash only??)\nscan at 4000, not the cheap one\ndon’t open the back. AGAIN.",
     "req": [
-      "ev:e_witness_phones",
-      "req:r_social",
-      "view:d_cctv_2025",
-      "iv:iv_jaehyun",
-      "iv:iv_mingyu",
       "dev:jaehyun"
     ]
   },
@@ -589,11 +559,6 @@
     "t": "2026-01-26T23:05",
     "body": "media arts — 15 images + statement\n\n- the window series (enough??)\n- winter fair, no handshakes\n- people > places (art teacher said)\n- statement: something about light. NOT “capturing moments” 🤢\n\ndeadline sept. dad says “a real degree first”",
     "req": [
-      "ev:e_witness_phones",
-      "req:r_social",
-      "view:d_cctv_2025",
-      "iv:iv_jaehyun",
-      "iv:iv_mingyu",
       "dev:jaehyun"
     ],
     "created": "2025-11-02T19:20"
@@ -605,11 +570,6 @@
     "t": "2026-02-07T17:50",
     "body": "dinner w dad’s people, 7\nnavy jacket. no camera\n“answer questions about university like an adult”\ndo NOT bring up basketball",
     "req": [
-      "ev:e_witness_phones",
-      "req:r_social",
-      "view:d_cctv_2025",
-      "iv:iv_jaehyun",
-      "iv:iv_mingyu",
       "dev:jaehyun"
     ]
   },
@@ -620,11 +580,6 @@
     "t": "2026-02-15T22:10",
     "body": "sol asked for pics of him\n\n- raffle (he’d kill me)\n- council, first day\n- the one where he’s actually laughing\n- NOT anything from the account",
     "req": [
-      "ev:e_witness_phones",
-      "req:r_social",
-      "view:d_cctv_2025",
-      "iv:iv_jaehyun",
-      "iv:iv_mingyu",
       "dev:jaehyun"
     ],
     "created": "2026-02-15T21:40"
@@ -636,11 +591,6 @@
     "t": "2026-02-09T20:15",
     "body": "goal: 8/10 every practice\n\nmon 6/10 💀\ntue 7/10\nthu 8/10 ✅\nsat (w the kids) 9/10 (they were cheering so it counts)\nmon 8/10\n\njimin: 3/10. never let him forget",
     "req": [
-      "ev:e_witness_phones",
-      "req:r_social",
-      "view:d_cctv_2025",
-      "iv:iv_jaehyun",
-      "iv:iv_mingyu",
       "dev:mingyu"
     ],
     "created": "2026-01-12T20:30"
@@ -652,11 +602,6 @@
     "t": "2026-02-07T13:05",
     "body": "doyun — cries if he misses, let him take one more\nara — best shooter. do not tell her\nminseo — lefty!!\nthe twins — split them up\nsmall ball for everyone under 9",
     "req": [
-      "ev:e_witness_phones",
-      "req:r_social",
-      "view:d_cctv_2025",
-      "iv:iv_jaehyun",
-      "iv:iv_mingyu",
       "dev:mingyu"
     ]
   },
@@ -667,11 +612,6 @@
     "t": "2026-02-02T21:30",
     "body": "the grey scarf from the window she pretended not to look at\ncard (write it myself this year)\nask jae to print a photo of us??",
     "req": [
-      "ev:e_witness_phones",
-      "req:r_social",
-      "view:d_cctv_2025",
-      "iv:iv_jaehyun",
-      "iv:iv_mingyu",
       "dev:mingyu"
     ]
   },
@@ -682,11 +622,6 @@
     "t": "2026-02-18T22:05",
     "body": "- coach let me run warm-ups\n- ate an actual meal. happy?\n- nobody sits in your seat at lunch\n- seoyoung laughed at something today. first time",
     "req": [
-      "ev:e_witness_phones",
-      "req:r_social",
-      "view:d_cctv_2025",
-      "iv:iv_jaehyun",
-      "iv:iv_mingyu",
       "dev:mingyu"
     ],
     "created": "2026-02-12T22:40"

@@ -131,13 +131,7 @@
       {
         "d": 4,
         "msg": "namjoon",
-        "x": "When I interviewed him, he said Jimin “got what he deserved.” Whatever’s between them is older than a photo."
-      },
-      {
-        "d": 4,
-        "msg": "namjoon",
-        "x": "Jaehyun told me he didn’t have the login. His interview is on your work phone if you want to put that to him.",
-        "flag": "lead_photo_reported"
+        "x": "Jaehyun told me he didn’t have the login. His interview is on your work phone if you want to put that to him."
       }
     ],
     "id": "r_photo"
@@ -182,8 +176,7 @@
       {
         "d": 3,
         "msg": "namjoon",
-        "x": "I'll request the seating plan from Min Corporation. They may take a while to respond.",
-        "flag": "lead_yoongi_reported"
+        "x": "I'll request the seating plan from Min Corporation. They may take a while to respond."
       }
     ],
     "id": "r_yoongi"
@@ -232,10 +225,7 @@
         "d": 4,
         "msg": "namjoon",
         "x": "Agreed. Keep looking through his phone anyway. We still need to understand his relationship with Jimin.",
-        "flag": [
-          "alibi_reported",
-          "lead_tae_reported"
-        ]
+        "flag": "alibi_reported"
       }
     ],
     "id": "r_alibi"
@@ -244,7 +234,8 @@
     "order": 4.5,
     "req": [
       "lead_hoseok_open",
-      "heard:a_int_hoseok"
+      "heard:a_int_hoseok",
+      "dev:hoseok"
     ],
     "title": "What Hoseok was going to say",
     "ask": "Jimin was waiting for Hoseok. What were they going to talk about, and where was Hoseok after nine?",
@@ -293,8 +284,7 @@
       {
         "d": 4,
         "msg": "namjoon",
-        "x": "He kept texting Jimin until half past eleven. I can’t tell yet if that’s worry or an alibi.",
-        "flag": "lead_hoseok_reported"
+        "x": "He kept texting Jimin until half past eleven. I can’t tell yet if that’s worry or an alibi."
       }
     ],
     "id": "r_hoseok"
@@ -547,9 +537,69 @@
     ],
     "id": "r_social"
   },
+  "r_mingyu": {
+    "order": 7.5,
+    "req": [
+      "lead_mingyu_open",
+      "iv:iv_mingyu",
+      "dev:mingyu"
+    ],
+    "title": "What Jimin wanted from Mingyu",
+    "ask": "On the afternoon Jimin died, he and Mingyu argued about last February. What did Jimin want, and where was Mingyu that night?",
+    "brief": "Mingyu says he spent Tuesday evening in his room. Show **what Jimin was asking him to do** and **where Mingyu was after nine**.",
+    "groups": [
+      {
+        "label": "What Jimin was asking of him",
+        "any": [
+          "m:c_jimin_mingyu:mot_m4",
+          "m:c_jimin_mingyu:mot_m5",
+          "m:c_jimin_mingyu:mot_m7",
+          "notes:n_mg_motive"
+        ]
+      },
+      {
+        "label": "Where Mingyu was after nine",
+        "any": [
+          "m:c_lx_squad:lx_sq06",
+          "m:c_lx_squad:lx_sq10",
+          "m:c_lx_squad:lx_sq_where",
+          "m:c_lx_squad:lx_sq_door",
+          "m:c_jaehyun_mingyu:lx_al9"
+        ]
+      }
+    ],
+    "success": [
+      {
+        "d": 2,
+        "me": "namjoon",
+        "x": "Jimin wanted Mingyu to say he went into that building alone last February. Mingyu told him he wouldn’t take it for the three of them."
+      },
+      {
+        "d": 3,
+        "me": "namjoon",
+        "x": "From nine he was in a game with Dowon and Jaehyun. He’s the one who noticed Jaehyun had gone."
+      },
+      {
+        "d": 4,
+        "msg": "namjoon",
+        "x": "So the boy with the best reason to want Jimin quiet was online all evening."
+      },
+      {
+        "d": 4,
+        "msg": "namjoon",
+        "x": "And he heard Jaehyun’s door shut at nine.",
+        "flag": "lead_mingyu_reported"
+      }
+    ],
+    "id": "r_mingyu"
+  },
   "r_contra": {
     "order": 8,
-    "req": "req:r_social",
+    "req": [
+      "req:r_social",
+      "lead_jae_reported",
+      "lead_mingyu_reported"
+    ],
     "title": "Something doesn’t add up",
     "ask": "Compare the dates of the statements and records. Was information known before it was officially obtained?",
     "brief": "Go back over what you’ve found: what was written, what was kept, and when.\n\nShow **something that was known before any record of it**, and **a record that shows it couldn’t have been known then**.",
@@ -772,7 +822,8 @@
     "order": 11,
     "req": [
       "lead_tae_open",
-      "in:taehyung"
+      "in:taehyung",
+      "req:r_alibi"
     ],
     "title": "The date on the car photo",
     "ask": "Does the picture circulating outside school belong to February?",
@@ -822,7 +873,7 @@
   },
   "r_y_motive": {
     "order": 13,
-    "req": "req:r_yoongi",
+    "req": "iv:iv_yoongi",
     "id": "r_y_motive",
     "title": "What Jimin had on Yoongi",
     "ask": "What Jimin was holding over Yoongi, and how Yoongi answered it.",
@@ -876,8 +927,8 @@
   "r_jae_night": {
     "order": 14,
     "id": "r_jae_night",
-    "optional": true,
     "req": [
+      "lead_jae_open",
       "in:jaehyun",
       "saved:m:c_lx_squad:lx_sq_wait|seen:m:c_lx_squad:lx_sq_wait|saved:m:c_lx_squad:lx_sq_afk|seen:m:c_lx_squad:lx_sq_afk|saved:m:c_lx_squad:lx_sq_where|seen:m:c_lx_squad:lx_sq_where|saved:m:c_lx_squad:lx_sq_back|seen:m:c_lx_squad:lx_sq_back|saved:m:c_lx_squad:lx_sq_door|seen:m:c_lx_squad:lx_sq_door|saved:m:c_jaehyun_mingyu:lx_al1|seen:m:c_jaehyun_mingyu:lx_al1|saved:m:c_jaehyun_mingyu:lx_al2|seen:m:c_jaehyun_mingyu:lx_al2|saved:m:c_jaehyun_mingyu:lx_al4|seen:m:c_jaehyun_mingyu:lx_al4|saved:m:c_jaehyun_mingyu:lx_al6|seen:m:c_jaehyun_mingyu:lx_al6|saved:m:c_jaehyun_mingyu:lx_al7|seen:m:c_jaehyun_mingyu:lx_al7"
     ],
@@ -954,7 +1005,8 @@
       {
         "d": 5,
         "msg": "namjoon",
-        "x": "Ask him about the appointment book first. Ahn says she found it on her desk."
+        "x": "Ask him about the appointment book first. Ahn says she found it on her desk.",
+        "flag": "lead_jae_reported"
       }
     ]
   }
