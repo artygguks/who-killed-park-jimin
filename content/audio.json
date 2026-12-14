@@ -827,10 +827,7 @@
     "id": "a_int_tae",
     "req": [
       "req:r_last|heard:a_int_tae",
-      "lead_photo_reported|heard:a_int_tae",
-      "lead_yoongi_reported|heard:a_int_tae",
-      "req:r_photo|heard:a_int_tae",
-      "secondary_recordings_open|heard:a_int_tae"
+      "lead_tae_open|heard:a_int_tae"
     ]
   },
   "a_int_jk": {
@@ -960,8 +957,9 @@
     ],
     "id": "a_int_jk",
     "req": [
-      "req:r_last",
-      "phase:2"
+      "req:r_last|heard:a_int_jk",
+      "phase:2|heard:a_int_jk",
+      "lead_photo_open|heard:a_int_jk"
     ]
   },
   "a_int_yoongi": {
@@ -1126,8 +1124,9 @@
     ],
     "id": "a_int_yoongi",
     "req": [
-      "req:r_last",
-      "phase:2"
+      "req:r_last|heard:a_int_yoongi",
+      "phase:2|heard:a_int_yoongi",
+      "lead_yoongi_open|heard:a_int_yoongi"
     ]
   },
   "a_int_hoseok": {
@@ -1223,9 +1222,7 @@
     "id": "a_int_hoseok",
     "req": [
       "req:r_last|heard:a_int_hoseok",
-      "lead_photo_reported|heard:a_int_hoseok",
-      "lead_yoongi_reported|heard:a_int_hoseok",
-      "secondary_recordings_open|heard:a_int_hoseok"
+      "lead_hoseok_open|heard:a_int_hoseok"
     ]
   },
   "a_sj_vm_s": {
@@ -2195,7 +2192,7 @@
     "dur": 114,
     "req": [
       "req:r_last|heard:a_int_jaehyun",
-      "phase:2|heard:a_int_jaehyun",
+      "req:r_photo|heard:a_int_jaehyun",
       "lead_photo_open|heard:a_int_jaehyun"
     ],
     "lines": [

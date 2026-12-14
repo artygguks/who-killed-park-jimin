@@ -418,15 +418,20 @@
   function requestsView() {
     var open = NS.requestsVisible();
     var opening = '';
-    if (NS.has('req:r_last') && !NS.has('lead_photo_open') && !NS.has('lead_yoongi_open')) {
-      if (!NS.has('phase:2')) opening = copy('Finish your exchange with Namjoon. He will send the next instructions.', 'Termine ton échange avec Namjoon. Il te donnera la suite.', 'Termina de hablar con Namjoon. Te dará las siguientes instrucciones.');
-      else if (!NS.has('heard:a_int_jk') || !NS.has('heard:a_int_yoongi')) opening = copy('Review Jungkook’s and Yoongi’s recordings on your work phone first.', 'Écoute d’abord les auditions de Jungkook et Yoongi sur ton téléphone pro.', 'Revisa primero las grabaciones de Jungkook y Yoongi en el móvil del trabajo.');
-      else opening = copy('Open Messages and choose your first lead with Namjoon.', 'Ouvre Messages et choisis avec Namjoon la première piste à suivre.', 'Abre Mensajes y elige con Namjoon qué pista seguir primero.');
-    }
+    // Explain the one thing between the reader and the next lead: a reply to Namjoon, or the active suspect's interview.
+    var choosing = NS.list('dialogues', function (d) { return (d.thread || 'namjoon') === 'namjoon' && NS.S.chosen[d.id] === undefined && NS.okReal(d.req) && (d.opts || []).some(function (o) { return o.lead; }); }).length;
+    var listen = [['photo', 'a_int_jk', 'Jungkook’s', 'de Jungkook', 'de Jungkook'], ['yoongi', 'a_int_yoongi', 'Yoongi’s', 'de Yoongi', 'de Yoongi'],
+      ['tae', 'a_int_tae', 'Taehyung’s', 'de Taehyung', 'de Taehyung'], ['hoseok', 'a_int_hoseok', 'Hoseok’s', 'de Hoseok', 'de Hoseok']].filter(function (l) {
+      var a = NS.rec('audio', l[1]);
+      return NS.has('lead_' + l[0] + '_open') && !NS.has('lead_' + l[0] + '_reported') && !NS.has('heard:' + l[1]) && a && NS.okReal(a.req);
+    })[0];
+    if (NS.has('req:r_last') && !NS.has('phase:2')) opening = copy('Finish your exchange with Namjoon. He will send the next instructions.', 'Termine ton échange avec Namjoon. Il te donnera la suite.', 'Termina de hablar con Namjoon. Te dará las siguientes instrucciones.');
+    else if (choosing) opening = copy('Open Messages and choose your next lead with Namjoon.', 'Ouvre Messages et choisis avec Namjoon la prochaine piste.', 'Abre Mensajes y elige con Namjoon la siguiente pista.');
+    else if (listen) opening = copy('Review ' + listen[2] + ' interview in Voice Memos on your work phone first.', 'Écoute d’abord l’audition ' + listen[3] + ' dans Dictaphone, sur ton téléphone pro.', 'Revisa primero la entrevista ' + listen[4] + ' en Notas de Voz, en el móvil del trabajo.');
     var done = NS.list('requests', function (q) { return NS.S.reqDone[q.id]; }).sort(function (a, b) { return NS.S.reqDone[b.id] - NS.S.reqDone[a.id]; });
     var card = function (q, isDone) { return '<button class="req' + (isDone ? ' done' : '') + '" data-a="req" data-id="' + esc(q.id) + '"><span class="rby">' + esc(isDone ? 'Closed' : 'Open lead') + '</span><b>' + esc(q.title) + '</b><p>' + esc(q.ask || '') + '</p>' + (!isDone && q.groups ? '<span class="rg">' + q.groups.map(function (g) { return '<span>' + esc(g.label) + '</span>'; }).join('') + '</span>' : '') + '</button>'; };
     var html = h.nav({ back: 'Evidence', title: 'Leads' }) + '<div class="scroll evi">' + big('Leads', 'What you need to prove next. Attach saved evidence that covers every point. The story moves when you can show it.') +
-      (open.length ? open.map(function (q) { return card(q); }).join('') : NS.h.empty('No open leads', opening || (NS.has('in:jimin') && !NS.has('ask_start') && !NS.has('req:r_last') ? 'Open Messages and send Namjoon an update using one of the proposed replies. He’ll give you the first lead.' : 'Keep reading his phone. New leads open as the case develops.'))) +
+      (open.length ? (opening ? '<div class="gf" style="margin-top:0">' + esc(opening) + '</div>' : '') + open.map(function (q) { return card(q); }).join('') : NS.h.empty('No open leads', opening || (NS.has('in:jimin') && !NS.has('ask_start') && !NS.has('req:r_last') ? 'Open Messages and send Namjoon an update using one of the proposed replies. He’ll give you the first lead.' : 'Keep reading his phone. New leads open as the case develops.'))) +
       (done.length ? '<div class="gh">Closed</div>' + done.map(function (q) { return card(q, true); }).join('') : '') + '</div>';
     return view(html, { grouped: true });
   }
@@ -525,9 +530,9 @@
     });
   }
   function interviewReviewPrompt() {
-    return '<p class="hintp" data-verbatim>' + (copy('Review each interview recording to open its summary.', 'Les résumés se débloquent après la consultation des enregistrements correspondants.')) + '</p>' +
+    return '<p class="hintp" data-verbatim>' + (copy('Review each interview recording to open its summary.', 'Les résumés se débloquent après la consultation des enregistrements correspondants.', 'Revisa cada grabación para desbloquear su resumen.')) + '</p>' +
       '<button class="bigbtn sec" data-a="reviewCaseRecordings" data-verbatim>' +
-      (copy('Open Voice Memos', 'Ouvrir Dictaphone')) + '</button>';
+      (copy('Open Voice Memos', 'Ouvrir Dictaphone', 'Abrir Notas de Voz')) + '</button>';
   }
   ui.actions.reviewCaseRecordings = function (button) {
     if (button.closest('.sheet')) ui.closeLayer();

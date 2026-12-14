@@ -1012,6 +1012,9 @@
      socialNow is that moment for each extraction; Messages keeps its own clock. */
   NS.socialNow = function (devId) { var d = NS.dev(devId); return (d && d.socialNow) || NS.devNow(devId); };
   function sNow(devId) { return NS.socialNow(devId); }
+  /* Labels ("17 hours ago") are read against the phone's own clock, like a stale feed opened
+     later. A forensic image never shows a dead owner's post as "8 min ago". */
+  function lNow(devId) { var d = NS.dev(devId), n = NS.devNow(devId), c = sNow(devId); return n && c && n < c ? c : n; }
   function myProfile(app, devId) { var ow = NS.dev(devId).owner; return NS.list('profiles', function (p) { return p.app === app && p.char === ow; })[0]; }
   function canSeeProfile(pid, devId) { var p = NS.rec('profiles', pid); if (!p || !p.private) return true; var me = myProfile(p.app, devId); return (me && (me.id === pid || (me.following || []).indexOf(pid) >= 0)) || NS.preview.all; }
   function postVisible(p, devId, ownerView) {
@@ -1207,7 +1210,7 @@
       (imgs.length > 1 ? '<div class="pdots2">' + imgs.map(function (x, i) { return '<i class="' + (i ? '' : 'on') + '"></i>'; }).join('') + '</div>' : '');
   }
   function glPost(p, devId, full) {
-    var key = 'posts:' + p.id, now = sNow(devId), cmts = socialComments(p, devId), by = esc(p.by), pr = NS.rec('profiles', p.by) || {};
+    var key = 'posts:' + p.id, now = lNow(devId), cmts = socialComments(p, devId), by = esc(p.by), pr = NS.rec('profiles', p.by) || {};
     var saved = NS.isSaved(key);
     return '<article class="post igp"' + h.lp(key) + '>' +
       '<div class="ph2"><button class="ph2-av" data-a="prof" data-id="' + by + '" aria-label="' + esc(profName(p.by)) + '">' + profAv(p.by, 32) + '</button><div><button class="ph2-name" data-a="prof" data-id="' + by + '">' + esc(profName(p.by)) + badge(pr) + '</button>' + (p.place ? '<span>' + esc(p.place) + '</span>' : '') + '</div><button class="igp-more" data-a="ro" aria-label="More">' + SI.dots + '</button></div>' +
@@ -1231,7 +1234,7 @@
       others.map(function (p) { return '<button data-a="story" data-id="' + esc(p.id) + '"><span class="ring">' + profAv(p.id, 62) + '</span><span class="st-n" data-verbatim>' + esc(p.handle.length > 11 ? p.handle.slice(0, 10) + '…' : p.handle) + '</span></button>'; }).join('') + '</div>';
   }
   function igActivity(c) {
-    var devId = c.devId, me = myProfile('glimpse', devId), now = sNow(devId); if (!me) return view(socNav({ back: true, title: 'Notifications' }) + h.empty('No activity'), { cls: 'igv' });
+    var devId = c.devId, me = myProfile('glimpse', devId), now = lNow(devId); if (!me) return view(socNav({ back: true, title: 'Notifications' }) + h.empty('No activity'), { cls: 'igv' });
     var items = [];
     profPosts(me.id, devId, true, {}).forEach(function (p) { socialComments(p, devId).forEach(function (cm) { if (cm.by !== me.id) items.push({ t: cm.t || p.t, by: cm.by, post: p, x: cm.x, kind: 'c' }); }); });
     mentionsOf('glimpse', me.handle, devId).forEach(function (p) { if (p.by !== me.id) items.push({ t: p.t, by: p.by, post: p, x: p.x, kind: 'm' }); });
@@ -1341,7 +1344,7 @@
     var devId = c.devId;
     var list = convsFor(devId, app).filter(function (conv) { return msgsFor(conv, devId).length; });
     list.sort(function (a, b) { var la = lastMsg(a, devId), lb = lastMsg(b, devId); return (lb ? lb.t : '') > (la ? la.t : '') ? 1 : -1; });
-    var me = myProfile(app, devId), now = sNow(devId), ig = app === 'glimpse';
+    var me = myProfile(app, devId), now = lNow(devId), ig = app === 'glimpse';
     var rows = list.map(function (x) {
       var m = lastMsg(x, devId); var other = (x.members || []).filter(function (m2) { return m2 !== c.dev.owner; });
       var op = !x.group && socialProfileOf(app, other[0]);
@@ -1365,7 +1368,7 @@
     var owner = c.dev.owner, others = (conv.members || []).filter(function (m) { return m !== owner; });
     var op = !conv.group && socialProfileOf(app, others[0]);
     var title = conv.name || (op ? (op.name || op.handle) : socialName(app, others[0]));
-    var now = sNow(devId), ig = app === 'glimpse';
+    var now = lNow(devId), ig = app === 'glimpse';
     var ms = msgsFor(conv, devId).flatMap(splitMsg);
     var out = [], prevT = null, prevF = null;
     ms.forEach(function (m, i) {
@@ -1441,7 +1444,7 @@
   /* ---------- X ---------- */
   function chTweet(p, devId, opts) {
     opts = opts || {};
-    var key = 'posts:' + p.id, now = sNow(devId), q = p.quote ? NS.rec('posts', p.quote) : null;
+    var key = 'posts:' + p.id, now = lNow(devId), q = p.quote ? NS.rec('posts', p.quote) : null;
     if (q && !directPost(q, devId)) q = { gone: true };
     var parent = p.replyTo ? NS.rec('posts', p.replyTo) : null;
     var nReplies = opts.isComment ? 0 : socialComments(p, devId).length + NS.list('posts', function (child) { return child.replyTo === p.id && directPost(child, devId); }).length;
@@ -1528,7 +1531,7 @@
       content + '</div>' + (isTab || own ? xFab() : '') + chTabs(isTab ? 'me' : tab, devId), { cls: 'xv' });
   }
   function xNotifs(r, c) {
-    var devId = c.devId, me = myProfile('chirp', devId), now = sNow(devId);
+    var devId = c.devId, me = myProfile('chirp', devId), now = lNow(devId);
     var only = r.nt === 'mentions';
     var items = [];
     if (me) {

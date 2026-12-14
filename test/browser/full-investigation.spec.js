@@ -5,7 +5,9 @@ const assert = require('node:assert/strict');
 const { chromium, webkit } = require(process.env.PLAYWRIGHT || 'playwright');
 const engine = process.env.BROWSER === 'webkit' ? webkit : chromium;
 
-async function investigate({ language, ending, explore, stop }) {
+async function investigate({ language, ending, explore, stop, order }) {
+  // The order in which this reader takes the four first-week leads (Taehyung only after the photo).
+  const plan = order || (explore ? ['yoongi', 'hoseok', 'photo', 'tae'] : ['photo', 'yoongi', 'tae', 'hoseok']);
   const N = window.NS, ui = N.ui;
   const wait = ms => new Promise(resolve => setTimeout(resolve, ms));
   const until = async (test, desc, limit = 5000) => {
@@ -48,8 +50,12 @@ async function investigate({ language, ending, explore, stop }) {
         const conv = N.liveConv(thread);
         if (conv) ui.openApp('messages', {reset:true, v:'conv', id:conv.id});
         else ui.openEvidence({v:'thread', id:thread});
-        const found = item.opts.findIndex(o => item.id === 'dl_final' && ending === 'alt' ? o.alt : o.canon);
-        const choice = document.querySelector('[data-a=choose][data-d="' + item.id + '"][data-i="' + Math.max(found,0) + '"]');
+        // Only replies on screen can be chosen. Lead choices follow this reader's plan.
+        const shown = item.opts.map((o, i) => [o, i]).filter(([o]) => !o.req || N.okReal(o.req));
+        const byLead = plan.map(l => shown.find(([o]) => o.lead === l)).find(Boolean);
+        const byPath = shown.find(([o]) => item.id === 'dl_final' && ending === 'alt' ? o.alt : o.canon);
+        const found = (byLead || byPath || shown[0] || [null, 0])[1];
+        const choice = document.querySelector('[data-a=choose][data-d="' + item.id + '"][data-i="' + found + '"]');
         if (!choice) throw Error('No visible choice for ' + item.id + ' in ' + thread);
         choice.click();
         sent = true;
@@ -255,9 +261,18 @@ async function investigate({ language, ending, explore, stop }) {
   if(button('.pview')||getComputedStyle(library).visibility==='hidden'||libraryScroll.scrollTop!==scrollBefore)throw Error('Gallery not restored after closing photo');
   console.log('QA photo viewer hides gallery chrome and restores scroll');
   await phone(work);await settle();await lead('r_last');
-  for(const id of (explore?['r_yoongi','r_photo']:['r_photo','r_yoongi']))await lead(id);
-  for(const id of ['iv_hoseok','iv_jaehyun','iv_yoongi','iv_taehyung'])await witness(id);
-  await lead('r_alibi');await lead('r_sehyun');await lead('r_inst');await lead('r_social');
+  // One suspect at a time: the lead chosen in Messages is the only one open; the others wait.
+  const report={photo:'r_photo',yoongi:'r_yoongi',tae:'r_alibi',hoseok:'r_hoseok'};
+  const followUp={photo:'iv_jaehyun',yoongi:'iv_yoongi',tae:'iv_taehyung',hoseok:'iv_hoseok'};
+  for(const [i,l] of plan.entries()){
+    if(N.has('lead_'+l+'_reported')){await witness(followUp[l]);continue;} // resumed save: already covered
+    if(!N.has('lead_'+l+'_open'))throw Error('Lead not chosen in order: '+l);
+    for(const later of plan.slice(i+1))if(N.okReal(N.rec('requests',report[later]).req)||N.has('lead_'+later+'_open'))throw Error(later+' opened while '+l+' is active');
+    if((l!=='hoseok'&&!plan.slice(0,i).includes('hoseok')&&N.devAuthorized('hoseok'))||(l!=='tae'&&!plan.slice(0,i).includes('tae')&&N.devAuthorized('taehyung')))throw Error('A suspect phone arrived before its lead');
+    await lead(report[l]);await witness(followUp[l]);
+  }
+  if(!N.has('sehyun_stage'))throw Error('First week did not close');
+  await lead('r_sehyun');await lead('r_inst');await lead('r_social');
   await witness('iv_mingyu');
   if(explore){await witness('iv_jungkook');await witness('iv_kang');await lead('r_photo_date');
     // Lore pass 1: the false lead on Jaehyun, from his lie to the counselling office.
@@ -307,5 +322,7 @@ if(require.main===module)(async()=>{
   const browser=await engine.launch(engine===chromium&&process.env.CHROME?{executablePath:process.env.CHROME}:{});
   try{const outcomes=await Promise.allSettled([route(browser,{language:'en',ending:'canon',explore:false}),route(browser,{language:'fr',ending:'alt',explore:true})]);
     for(const r of outcomes)if(r.status==='rejected')throw r.reason;
+    // A third reader, on a phone in Spanish, takes the leads in another order.
+    await route(browser,{language:'es',ending:'canon',explore:false,mobile:true,order:['yoongi','photo','hoseok','tae']});
   }finally{await browser.close();}
 })().catch(err=>{console.error(err);process.exitCode=1;});

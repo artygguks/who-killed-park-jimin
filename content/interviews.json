@@ -5,10 +5,7 @@
     "title": "Follow-up · Jung Hoseok",
     "sub": "Interview room 2",
     "req": [
-      "req:r_last",
-      "lead_photo_reported",
-      "lead_yoongi_reported",
-      "in:hoseok",
+      "lead_hoseok_open",
       "heard:a_int_hoseok"
     ],
     "doc": "d_iv_hoseok",
@@ -388,7 +385,7 @@
             ]
           },
           {
-            "q": "Did Mingyu contact you privately after the group chat found out?",
+            "q": "Has Mingyu talked to you since the group chat found out?",
             "a": [
               {
                 "w": "jaehyun",
@@ -984,7 +981,8 @@
                 "w": "yoongi",
                 "x": "I don't think Jimin jumped. That's what I told him."
               }
-            ]
+            ],
+            "req": "saved:m:c_hy:sure|seen:m:c_hy:sure|visit:hoseok"
           }
         ]
       },
@@ -1369,9 +1367,8 @@
     "title": "Follow-up · Kim Taehyung",
     "sub": "Interview room 2",
     "req": [
+      "lead_tae_open",
       "in:taehyung",
-      "lead_photo_reported",
-      "lead_yoongi_reported",
       "heard:a_int_tae"
     ],
     "doc": "d_iv_taehyung",

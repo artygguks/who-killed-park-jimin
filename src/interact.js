@@ -130,7 +130,8 @@
       var asked = 0;
       (step.qs || []).forEach(function (q, i) {
         if (s.asked[s.s + ':' + i]) asked++;
-        else chips += control('ivAsk', iv, NS.catalog?NS.field(q,'q'):q.q, i);
+        // Seokjin only asks about what he has actually come across.
+        else if (!q.req || NS.okReal(q.req)) chips += control('ivAsk', iv, NS.catalog?NS.field(q,'q'):q.q, i);
       });
       if (asked >= (step.min || 1)) chips += control('ivNext', iv, 'Move on ›', null, true);
     } else if (step && step.type === 'press') {
@@ -165,7 +166,7 @@
   E.act.ivOpen = function (el) { ui.push({ v: 'interview', id: el.dataset.id }); };
   E.act.ivDoc = function (el) { ui.push({ v: 'doc', id: el.dataset.id }); };
   E.act.ivAsk = ivAct(function (iv, s, el) {
-    var step = iv.steps[s.s], q = step && (step.qs || [])[+el.dataset.i]; if (s.done || !q || step.type!=='ask' || s.asked[s.s + ':' + el.dataset.i]) return;
+    var step = iv.steps[s.s], q = step && (step.qs || [])[+el.dataset.i]; if (s.done || !q || step.type!=='ask' || s.asked[s.s + ':' + el.dataset.i] || (q.req && !NS.okReal(q.req))) return;
     s.asked[s.s + ':' + el.dataset.i] = 1;
     push(s, [{ w: 'me', ...localizedLine(q,'q') }]); push(s, q.a);
   });

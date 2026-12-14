@@ -128,6 +128,8 @@ console.log('PASS: '+n+' spoiler checks.');
   N.S.flags['req:r_last']=1;N.S.flags['phase:2']=1;
   for (const id of ids) assert.ok(!N.visible(rec('audio','a_int_'+id),'seokjin_work'));
   N.S.flags.lead_photo_open=1;
+  assert.ok(!N.visible(rec('audio','a_int_jaehyun'),'seokjin_work'),'Jaehyun is confronted only once the photo lead is proved');
+  N.S.flags['req:r_photo']=1;
   assert.ok(N.visible(rec('audio','a_int_jaehyun'),'seokjin_work'));
   assert.ok(!N.visible(rec('audio','a_int_mingyu'),'seokjin_work'));
   N.S.flags['req:r_social']=1;N.S.flags['phase:6']=1;

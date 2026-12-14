@@ -128,41 +128,33 @@
     "thread": "namjoon",
     "req": [
       "ask_leads",
-      "!req:r_photo",
-      "!req:r_yoongi"
+      "!lead_photo_open",
+      "!lead_yoongi_open"
     ],
     "head": "Choose what he says",
     "opts": [
       {
-        "label": "Start with the photo.",
+        "label": "Jungkook. Start with the photo.",
+        "lead": "photo",
         "canon": true,
         "alt": true,
         "then": [
           {
             "d": 3,
             "msg": "namjoon",
-            "x": "Agreed. Jungkook was shaking when he talked about it."
-          },
-          {
-            "d": 4,
-            "msg": "namjoon",
-            "x": "I’ve opened the photo lead. Jaehyun’s first interview is on your work phone. Review it before you question him again.",
+            "x": "Okay. Jungkook’s interview is on your work phone. Listen to how he talks about that table.",
             "flag": "lead_photo_open"
           }
         ]
       },
       {
-        "label": "Start with Yoongi. Follow the money.",
+        "label": "Yoongi. Let’s see what he left out.",
+        "lead": "yoongi",
         "then": [
           {
             "d": 3,
             "msg": "namjoon",
-            "x": "Fine. But the photo bothers me more."
-          },
-          {
-            "d": 4,
-            "msg": "namjoon",
-            "x": "I’ve opened Yoongi’s lead. You can question him again in the Evidence app if you need to.",
+            "x": "Fine. Yoongi’s interview is on your work phone. Notice where he stops answering.",
             "flag": "lead_yoongi_open"
           }
         ]
@@ -304,6 +296,342 @@
           {
             "d": 2,
             "flag": "ask_start"
+          }
+        ]
+      }
+    ]
+  },
+  "dl_next_1": {
+    "id": "dl_next_1",
+    "order": 1.1,
+    "thread": "namjoon",
+    "req": [
+      "ask_next_1",
+      "!lead_photo_open|lead_photo_reported",
+      "!lead_yoongi_open|lead_yoongi_reported",
+      "!lead_tae_open|lead_tae_reported",
+      "!lead_hoseok_open|lead_hoseok_reported"
+    ],
+    "head": "Choose the next lead",
+    "opts": [
+      {
+        "label": "Jungkook and the photo.",
+        "lead": "photo",
+        "req": "!lead_photo_open",
+        "canon": true,
+        "alt": true,
+        "then": [
+          {
+            "d": 3,
+            "msg": "namjoon",
+            "x": "Okay. Jungkook’s interview is on your work phone. Listen to how he talks about that table.",
+            "flag": "lead_photo_open"
+          }
+        ]
+      },
+      {
+        "label": "Yoongi.",
+        "lead": "yoongi",
+        "req": "!lead_yoongi_open",
+        "canon": true,
+        "alt": true,
+        "then": [
+          {
+            "d": 3,
+            "msg": "namjoon",
+            "x": "Fine. Yoongi’s interview is on your work phone. Notice where he stops answering.",
+            "flag": "lead_yoongi_open"
+          }
+        ]
+      },
+      {
+        "label": "Taehyung. I want to know what happened between them.",
+        "lead": "tae",
+        "req": [
+          "lead_photo_reported",
+          "!lead_tae_open"
+        ],
+        "canon": true,
+        "alt": true,
+        "then": [
+          {
+            "d": 1,
+            "clock": "2026-02-14T15:20",
+            "phase": 3
+          },
+          {
+            "d": 3,
+            "msg": "namjoon",
+            "x": "I asked him for his phone. He brought it in this afternoon, but he wouldn’t say the passcode out loud."
+          },
+          {
+            "d": 3,
+            "msg": "namjoon",
+            "x": "He said: “You’ll find it. It’s the day I stopped being his friend.”"
+          },
+          {
+            "d": 2,
+            "device": "taehyung",
+            "x": "Kim Taehyung’s iPhone has been added to the case. No passcode given."
+          },
+          {
+            "d": 3,
+            "msg": "namjoon",
+            "x": "His first interview is on your work phone too.",
+            "flag": "lead_tae_open"
+          }
+        ]
+      },
+      {
+        "label": "Hoseok. They were supposed to meet.",
+        "lead": "hoseok",
+        "req": "!lead_hoseok_open",
+        "canon": true,
+        "alt": true,
+        "then": [
+          {
+            "d": 1,
+            "clock": "2026-02-14T09:30"
+          },
+          {
+            "d": 3,
+            "msg": "namjoon",
+            "x": "The lab’s done with his backup. It’s in the case now."
+          },
+          {
+            "d": 2,
+            "device": "hoseok",
+            "x": "Jung Hoseok’s partial backup has been added to the case."
+          },
+          {
+            "d": 3,
+            "msg": "namjoon",
+            "x": "His interview is on your work phone.",
+            "flag": "lead_hoseok_open"
+          }
+        ]
+      }
+    ]
+  },
+  "dl_next_2": {
+    "id": "dl_next_2",
+    "order": 1.2,
+    "thread": "namjoon",
+    "req": [
+      "ask_next_2",
+      "!lead_photo_open|lead_photo_reported",
+      "!lead_yoongi_open|lead_yoongi_reported",
+      "!lead_tae_open|lead_tae_reported",
+      "!lead_hoseok_open|lead_hoseok_reported"
+    ],
+    "head": "Choose the next lead",
+    "opts": [
+      {
+        "label": "Jungkook and the photo.",
+        "lead": "photo",
+        "req": "!lead_photo_open",
+        "canon": true,
+        "alt": true,
+        "then": [
+          {
+            "d": 3,
+            "msg": "namjoon",
+            "x": "Okay. Jungkook’s interview is on your work phone. Listen to how he talks about that table.",
+            "flag": "lead_photo_open"
+          }
+        ]
+      },
+      {
+        "label": "Yoongi.",
+        "lead": "yoongi",
+        "req": "!lead_yoongi_open",
+        "canon": true,
+        "alt": true,
+        "then": [
+          {
+            "d": 3,
+            "msg": "namjoon",
+            "x": "Fine. Yoongi’s interview is on your work phone. Notice where he stops answering.",
+            "flag": "lead_yoongi_open"
+          }
+        ]
+      },
+      {
+        "label": "Taehyung. I want to know what happened between them.",
+        "lead": "tae",
+        "req": [
+          "lead_photo_reported",
+          "!lead_tae_open"
+        ],
+        "canon": true,
+        "alt": true,
+        "then": [
+          {
+            "d": 1,
+            "clock": "2026-02-14T15:20",
+            "phase": 3
+          },
+          {
+            "d": 3,
+            "msg": "namjoon",
+            "x": "I asked him for his phone. He brought it in this afternoon, but he wouldn’t say the passcode out loud."
+          },
+          {
+            "d": 3,
+            "msg": "namjoon",
+            "x": "He said: “You’ll find it. It’s the day I stopped being his friend.”"
+          },
+          {
+            "d": 2,
+            "device": "taehyung",
+            "x": "Kim Taehyung’s iPhone has been added to the case. No passcode given."
+          },
+          {
+            "d": 3,
+            "msg": "namjoon",
+            "x": "His first interview is on your work phone too.",
+            "flag": "lead_tae_open"
+          }
+        ]
+      },
+      {
+        "label": "Hoseok. They were supposed to meet.",
+        "lead": "hoseok",
+        "req": "!lead_hoseok_open",
+        "canon": true,
+        "alt": true,
+        "then": [
+          {
+            "d": 1,
+            "clock": "2026-02-14T09:30"
+          },
+          {
+            "d": 3,
+            "msg": "namjoon",
+            "x": "The lab’s done with his backup. It’s in the case now."
+          },
+          {
+            "d": 2,
+            "device": "hoseok",
+            "x": "Jung Hoseok’s partial backup has been added to the case."
+          },
+          {
+            "d": 3,
+            "msg": "namjoon",
+            "x": "His interview is on your work phone.",
+            "flag": "lead_hoseok_open"
+          }
+        ]
+      }
+    ]
+  },
+  "dl_next_3": {
+    "id": "dl_next_3",
+    "order": 1.3,
+    "thread": "namjoon",
+    "req": [
+      "ask_next_3",
+      "!lead_photo_open|lead_photo_reported",
+      "!lead_yoongi_open|lead_yoongi_reported",
+      "!lead_tae_open|lead_tae_reported",
+      "!lead_hoseok_open|lead_hoseok_reported"
+    ],
+    "head": "Choose the next lead",
+    "opts": [
+      {
+        "label": "Jungkook and the photo.",
+        "lead": "photo",
+        "req": "!lead_photo_open",
+        "canon": true,
+        "alt": true,
+        "then": [
+          {
+            "d": 3,
+            "msg": "namjoon",
+            "x": "Okay. Jungkook’s interview is on your work phone. Listen to how he talks about that table.",
+            "flag": "lead_photo_open"
+          }
+        ]
+      },
+      {
+        "label": "Yoongi.",
+        "lead": "yoongi",
+        "req": "!lead_yoongi_open",
+        "canon": true,
+        "alt": true,
+        "then": [
+          {
+            "d": 3,
+            "msg": "namjoon",
+            "x": "Fine. Yoongi’s interview is on your work phone. Notice where he stops answering.",
+            "flag": "lead_yoongi_open"
+          }
+        ]
+      },
+      {
+        "label": "Taehyung. I want to know what happened between them.",
+        "lead": "tae",
+        "req": [
+          "lead_photo_reported",
+          "!lead_tae_open"
+        ],
+        "canon": true,
+        "alt": true,
+        "then": [
+          {
+            "d": 1,
+            "clock": "2026-02-14T15:20",
+            "phase": 3
+          },
+          {
+            "d": 3,
+            "msg": "namjoon",
+            "x": "I asked him for his phone. He brought it in this afternoon, but he wouldn’t say the passcode out loud."
+          },
+          {
+            "d": 3,
+            "msg": "namjoon",
+            "x": "He said: “You’ll find it. It’s the day I stopped being his friend.”"
+          },
+          {
+            "d": 2,
+            "device": "taehyung",
+            "x": "Kim Taehyung’s iPhone has been added to the case. No passcode given."
+          },
+          {
+            "d": 3,
+            "msg": "namjoon",
+            "x": "His first interview is on your work phone too.",
+            "flag": "lead_tae_open"
+          }
+        ]
+      },
+      {
+        "label": "Hoseok. They were supposed to meet.",
+        "lead": "hoseok",
+        "req": "!lead_hoseok_open",
+        "canon": true,
+        "alt": true,
+        "then": [
+          {
+            "d": 1,
+            "clock": "2026-02-14T09:30"
+          },
+          {
+            "d": 3,
+            "msg": "namjoon",
+            "x": "The lab’s done with his backup. It’s in the case now."
+          },
+          {
+            "d": 2,
+            "device": "hoseok",
+            "x": "Jung Hoseok’s partial backup has been added to the case."
+          },
+          {
+            "d": 3,
+            "msg": "namjoon",
+            "x": "His interview is on your work phone.",
+            "flag": "lead_hoseok_open"
           }
         ]
       }

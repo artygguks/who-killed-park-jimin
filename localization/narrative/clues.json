@@ -440,18 +440,18 @@
     "h_photo": {
       "steps/0": {
         "source": "Jungkook’s interview summary mentions a photo posted on 27 January. Who was talking about it that day?",
-        "es": "El resumen de la entrevista de Jungkook menciona una foto publicada el 27 de enero. ¿Quién hablaba de ella ese día?",
-        "fr": "Le résumé d’audition de Jungkook parle d’une photo publiée le 27 janvier. Qui en parlait ce jour-là ?"
+        "fr": "Le résumé d’audition de Jungkook parle d’une photo publiée le 27 janvier. Qui en parlait ce jour-là ?",
+        "es": "El resumen de la entrevista de Jungkook menciona una foto publicada el 27 de enero. ¿Quién hablaba de ella ese día?"
       },
       "steps/1": {
-        "source": "The group chat “center table 🍽” (on Jimin’s phone and on Hoseok’s) has all of it: who posted, who wrote the caption, who got it taken down.",
-        "es": "El chat «mesa del centro 🍽» está en los teléfonos de Jimin y Hoseok. Ahí verás quién publicó la foto, quién escribió el texto y quién consiguió que la retiraran.",
-        "fr": "Sur les téléphones de Jimin et de Hoseok, le groupe de la table du milieu 🍽 permet de retrouver la personne qui a posté la photo, celle qui a écrit la légende et celle qui a demandé son retrait."
+        "source": "The group chat “center table 🍽” on Jimin’s phone has all of it: who posted, who wrote the caption, who got it taken down.",
+        "fr": "Sur le téléphone de Jimin, le groupe de la table du milieu 🍽 permet de retrouver la personne qui a posté la photo, celle qui a écrit la légende et celle qui a demandé son retrait.",
+        "es": "En el móvil de Jimin, el chat «mesa del centro 🍽» lo tiene todo: quién publicó la foto, quién escribió el texto y quién consiguió que la retiraran."
       },
       "steps/2": {
         "source": "Save Jaehyun's message announcing the post, Jimin's caption, and Jaehyun's message about Taehyung calling. Attach all three to the lead.",
-        "es": "Guarda el mensaje de Jaehyun que anuncia la publicación, el texto de Jimin y el mensaje de Jaehyun sobre la llamada de Taehyung. Adjunta los tres a la pista.",
-        "fr": "Enregistre le message de Jaehyun annonçant la publication, la légende de Jimin et le message de Jaehyun au sujet de l'appel de Taehyung. Joins les trois à la piste."
+        "fr": "Enregistre le message de Jaehyun annonçant la publication, la légende de Jimin et le message de Jaehyun au sujet de l'appel de Taehyung. Joins les trois à la piste.",
+        "es": "Guarda el mensaje de Jaehyun que anuncia la publicación, el texto de Jimin y el mensaje de Jaehyun sobre la llamada de Taehyung. Adjunta los tres a la pista."
       }
     },
     "h_tae": {
@@ -673,18 +673,18 @@
     "h_y_motive": {
       "steps/0": {
         "source": "Optional. Yoongi says Saturday was the end of it. Was it?",
-        "es": "Opcional. Yoongi dice que todo terminó el sábado. ¿Fue así?",
-        "fr": "Facultatif. Yoongi dit que tout s’est arrêté samedi. Vraiment ?"
+        "fr": "Facultatif. Yoongi dit que tout s’est arrêté samedi. Vraiment ?",
+        "es": "Opcional. Yoongi dice que todo terminó el sábado. ¿Fue así?"
       },
       "steps/1": {
-        "source": "Jimin’s chat with “Y.” keeps going after Saturday. His Hidden album has something from July 2024. Hoseok and Taehyung each heard from Yoongi that week.",
-        "es": "El chat de Jimin con «Y.» continúa después del sábado. En el álbum Oculto hay algo de julio de 2024. Yoongi también escribió a Hoseok y a Taehyung esa semana.",
-        "fr": "La conversation de Jimin avec « Y. » continue après samedi. Son album Caché contient quelque chose de juillet 2024. Hoseok et Taehyung ont chacun eu des nouvelles de Yoongi cette semaine-là."
+        "source": "Jimin’s chat with “Y.” keeps going after Saturday. Hoseok and Taehyung each heard from Yoongi that week.",
+        "fr": "La conversation de Jimin avec « Y. » continue après samedi. Hoseok et Taehyung ont chacun eu des nouvelles de Yoongi cette semaine-là.",
+        "es": "El chat de Jimin con «Y.» continúa después del sábado. Yoongi también escribió a Hoseok y a Taehyung esa semana."
       },
       "steps/2": {
-        "source": "Save the July screenshot (Hidden album) or Jimin’s note “Y / 20th”, and one of Yoongi’s messages on the 10th (“i'm done…”). Attach them to the lead.",
-        "es": "Guarda la captura de julio del álbum Oculto o la nota «Y / 20» de Jimin y uno de los mensajes de Yoongi del día 10 («se acabó…»). Adjúntalos a la pista.",
-        "fr": "Enregistre la capture de juillet (album Caché) ou la note de Jimin « Y / le 20 », et un des messages de Yoongi du 10 (« j'arrête… »). Joins-les à la piste."
+        "source": "Save Jimin’s note “Y / 20th”, or the July screenshot once the lab opens his Hidden album, and one of Yoongi’s messages on the 10th (“i'm done…”). Attach them to the lead.",
+        "fr": "Enregistre la note de Jimin « Y / le 20 », ou la capture de juillet une fois que le labo aura ouvert son album Caché, et un des messages de Yoongi du 10 (« c’est fini… »). Joins-les à la piste.",
+        "es": "Guarda la nota «Y / 20» de Jimin, o la captura de julio cuando el laboratorio abra su álbum Oculto, y uno de los mensajes de Yoongi del día 10 («se acabó…»). Adjúntalos a la pista."
       }
     },
     "h_jae_night": {
@@ -716,25 +716,49 @@
         "es": "Busca la conversación sobre lo que iba a llevar a la fiesta y los mensajes del 7 de febrero sobre reponer las existencias."
       }
     },
-    "h_first_recordings": {
+    "h_hoseok": {
       "steps/0": {
-        "source": "Open Voice Memos on Seokjin’s work phone. Review both Jungkook’s and Yoongi’s interviews before choosing a lead.",
-        "fr": "Ouvre Dictaphone sur le téléphone pro de Seokjin. Écoute les auditions de Jungkook et Yoongi avant de choisir une piste.",
-        "es": "Abre Notas de Voz en el móvil del trabajo de Seokjin. Revisa las entrevistas de Jungkook y Yoongi antes de elegir una pista."
+        "source": "Jimin and Hoseok were texting each other that afternoon. What was happening on the 20th?",
+        "fr": "Jimin et Hoseok s’écrivaient cet après-midi-là. Que devait-il se passer le 20 ?",
+        "es": "Jimin y Hoseok se escribieron esa tarde. ¿Qué pasaba el día 20?"
+      },
+      "steps/1": {
+        "source": "Jimin’s chat with Hoseok, 10 February from 18:24, shows the argument. The same chat and the librarian’s statement place Hoseok after nine.",
+        "fr": "Dans la conversation entre Jimin et Hoseok, le 10 février à partir de 18 h 24, on voit la dispute. La même conversation et la déposition de la bibliothécaire situent Hoseok après 21 h.",
+        "es": "En el chat de Jimin con Hoseok, el 10 de febrero desde las 18:24, se ve la discusión. Ese mismo chat y la declaración de la bibliotecaria sitúan a Hoseok después de las nueve."
+      },
+      "steps/2": {
+        "source": "Save Jimin’s message about the recommendation letter (18:27) and Hoseok’s “im outside ur room” (22:48). Attach both.",
+        "fr": "Enregistre le message de Jimin sur la lettre de recommandation (18 h 27) et le « jsuis devant ta chambre » de Hoseok (22 h 48). Joins les deux.",
+        "es": "Guarda el mensaje de Jimin sobre la carta de recomendación (18:27) y el «estoy en la puerta de tu cuarto» de Hoseok (22:48). Adjunta ambos."
       }
     },
-    "h_choose_lead": {
+    "h_choose_0": {
       "steps/0": {
-        "source": "Return to Messages and answer Namjoon. Your choice determines which lead opens first.",
-        "fr": "Retourne dans Messages et réponds à Namjoon. Ton choix détermine la première piste à suivre.",
-        "es": "Vuelve a Mensajes y responde a Namjoon. Tu elección determina qué pista se abre primero."
+        "source": "Return to Messages and answer Namjoon. Your choice decides which lead you follow next.",
+        "fr": "Retourne dans Messages et réponds à Namjoon. Ton choix décide de la prochaine piste.",
+        "es": "Vuelve a Mensajes y responde a Namjoon. Tu elección decide qué pista sigues ahora."
       }
     },
-    "h_followup_recordings": {
+    "h_choose_1": {
       "steps/0": {
-        "source": "Review Taehyung’s interview on the work phone before submitting his alibi. Hoseok’s interview is also available now.",
-        "fr": "Écoute l’audition de Taehyung sur le téléphone pro avant de transmettre les éléments sur son alibi. Celle de Hoseok est aussi disponible.",
-        "es": "Revisa la entrevista de Taehyung en el móvil del trabajo antes de presentar su coartada. La de Hoseok también está disponible."
+        "source": "Return to Messages and answer Namjoon. Your choice decides which lead you follow next.",
+        "fr": "Retourne dans Messages et réponds à Namjoon. Ton choix décide de la prochaine piste.",
+        "es": "Vuelve a Mensajes y responde a Namjoon. Tu elección decide qué pista sigues ahora."
+      }
+    },
+    "h_choose_2": {
+      "steps/0": {
+        "source": "Return to Messages and answer Namjoon. Your choice decides which lead you follow next.",
+        "fr": "Retourne dans Messages et réponds à Namjoon. Ton choix décide de la prochaine piste.",
+        "es": "Vuelve a Mensajes y responde a Namjoon. Tu elección decide qué pista sigues ahora."
+      }
+    },
+    "h_choose_3": {
+      "steps/0": {
+        "source": "Return to Messages and answer Namjoon. Your choice decides which lead you follow next.",
+        "fr": "Retourne dans Messages et réponds à Namjoon. Ton choix décide de la prochaine piste.",
+        "es": "Vuelve a Mensajes y responde a Namjoon. Tu elección decide qué pista sigues ahora."
       }
     }
   },
@@ -872,9 +896,9 @@
     },
     "poi_yoongi": {
       "rel": {
-        "source": "Supplier to Jimin’s parties",
-        "es": "Suministraba droga para las fiestas de Jimin",
-        "fr": "Fournisseur des soirées de Jimin"
+        "source": "Graduated 2025 · from Jimin’s parties",
+        "fr": "Diplômé en 2025 · connu des soirées de Jimin",
+        "es": "Se graduó en 2025 · de las fiestas de Jimin"
       },
       "lines/0/k": {
         "source": "Statement",
@@ -986,9 +1010,9 @@
     },
     "poi_mingyu": {
       "rel": {
-        "source": "In Jimin’s circle · cam 01, 15 Feb 2025",
-        "es": "Del círculo de Jimin · cámara 01, 15 de febrero de 2025",
-        "fr": "Cercle de Jimin · caméra 01, 15 février 2025"
+        "source": "Jimin’s friend · center table",
+        "fr": "Ami de Jimin · table du milieu",
+        "es": "Amigo de Jimin · mesa del centro"
       },
       "lines/0/k": {
         "source": "2025",
@@ -1023,9 +1047,9 @@
     },
     "poi_jaehyun": {
       "rel": {
-        "source": "Runs “hanseong.unfiltered” · cam 01, 15 Feb 2025",
-        "es": "Administra «hanseong.unfiltered» · cámara 01, 15 de febrero de 2025",
-        "fr": "Gère le compte hanseong.unfiltered · caméra 01, 15 février 2025"
+        "source": "Jimin’s friend · center table",
+        "fr": "Ami de Jimin · table du milieu",
+        "es": "Amigo de Jimin · mesa del centro"
       },
       "lines/0/k": {
         "source": "2025",
