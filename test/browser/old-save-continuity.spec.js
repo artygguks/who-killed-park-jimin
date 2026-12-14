@@ -33,7 +33,8 @@ async function boot(page, fresh) {
     const oldErrors = []; old.on('pageerror', e => oldErrors.push(String(e)));
     await old.addInitScript(() => { window.NS_FAST = .002; });
     await old.goto(OLD); await boot(old, true);
-    const mid = await old.evaluate(oldInvestigate, { language: LANG, ending: ENDING, explore: false, stop: STOP });
+    // OLD_EXPLORE=1 drives the old build through its optional leads too (its r_jae_night, and the witness phones before r_contra).
+    const mid = await old.evaluate(oldInvestigate, { language: LANG, ending: ENDING, explore: !!process.env.OLD_EXPLORE, stop: STOP });
     assert.equal(mid.stopped, STOP, 'old build did not reach ' + STOP + ': ' + JSON.stringify(mid));
     await old.evaluate(() => NS.save(true));
     const storage = await old.evaluate(() => JSON.stringify(Object.fromEntries(Object.entries(localStorage))));
@@ -50,12 +51,13 @@ async function boot(page, fresh) {
     const errors = []; page.on('pageerror', e => errors.push(String(e)));
     await page.goto(NEW); await boot(page, false);
     const before = await page.evaluate(() => ({ leads: Object.keys(NS.S.reqDone), lang: NS.language(), v: NS.S.v, rev: NS.S.sequenceRevision,
-      namjoon: (NS.S.threads.namjoon || []).map(m => m.id), open: ['photo', 'yoongi', 'tae', 'hoseok', 'jae', 'mingyu'].filter(l => NS.has('lead_' + l + '_open') && !NS.has('lead_' + l + '_reported')) }));
+      namjoon: (NS.S.threads.namjoon || []).map(m => m.id), open: ['photo', 'yoongi', 'tae', 'hoseok', 'jae', 'mingyu'].filter(l => NS.has('lead_' + l + '_open') && !NS.has('lead_' + l + '_reported')),
+      phones: ['taehyung', 'hoseok', 'jaehyun', 'mingyu'].filter(d => NS.has('dev:' + d) || NS.S.pending.some(p => p.a.device === d)) }));
     // Reports filed on the old build stay filed; a report the new build now counts as automatic (r_hoseok, the second round) may be added.
     assert.ok(mid.leads.every(id => before.leads.includes(id)), 'progress lost on upgrade');
     assert.equal(new Set(before.namjoon).size, before.namjoon.length, 'duplicated Namjoon messages after the upgrade');
     assert.ok(before.open.length <= 1, 'more than one lead active after the upgrade: ' + before.open);
-    console.log('upgraded save: revision', before.rev, 'reports', before.leads.length, 'active lead', before.open.join(',') || 'none');
+    console.log('upgraded save: revision', before.rev, 'reports', before.leads.join(','), 'active lead', before.open.join(',') || 'none', 'phones', before.phones.join(','));
     const end = await page.evaluate(investigate, { language: LANG, ending: ENDING, explore: false });
     assert.equal(end.ending, ENDING); assert.deepEqual(errors, []);
     console.log('PASS old save (' + OLD + ', ' + STOP + ') finished on the current build:', JSON.stringify(end));

@@ -422,11 +422,21 @@
         "es": "iPhone de Lee Jaehyun · extracción parcial incorporada al expediente."
       },
       "opts/1/label": {
+        "source": "Then it’s Jaehyun.",
+        "fr": "Alors il reste Jaehyun.",
+        "es": "Entonces queda Jaehyun."
+      },
+      "opts/1/then/0/x": {
+        "source": "His phone’s already in the case. Start with where he was that Tuesday night.",
+        "fr": "Son téléphone est déjà au dossier. Commence par ce qu’il faisait ce mardi soir-là.",
+        "es": "Su móvil ya está en el expediente. Empieza por dónde estaba aquel martes por la noche."
+      },
+      "opts/2/label": {
         "source": "Then it’s Mingyu.",
         "fr": "Alors il reste Mingyu.",
         "es": "Entonces queda Mingyu."
       },
-      "opts/1/then/0/x": {
+      "opts/2/then/0/x": {
         "source": "Listen to his interview from the 13th again. He talked about the lunch photo and said nothing about last February.",
         "fr": "Réécoute son audition du 13. Il a parlé de la photo de la cantine et n’a rien dit sur février dernier.",
         "es": "Vuelve a escuchar su entrevista del día 13. Habló de la foto del comedor y no dijo nada del pasado febrero."

@@ -195,6 +195,7 @@
       if (solved('r_alibi')) { close('tae'); g.alibi_reported = 1; }
       // Hoseok had no report before this change: his follow-up, started or finished on an old build, stands for it.
       var ivStarted = function (id) { return !!(g['iv:' + id] || (s.iv && s.iv[id])); };
+      var hasPhone = function (d) { return !!(g['dev:' + d] || (s.pending || []).some(function (p) { return p && p.a && p.a.device === d; })); };
       if (ivStarted('iv_hoseok') && !solved('r_hoseok')) { s.reqDone.r_hoseok = Date.now(); g['req:r_hoseok'] = 1; }
       if (g['iv:iv_hoseok']) close('hoseok');
       if (!(solved('r_sehyun') || g.sehyun_stage)) {
@@ -203,7 +204,7 @@
         // working in; the others wait for Namjoon's next question, and any phone already handed over stays browsable.
         var week = ['photo', 'yoongi', 'tae', 'hoseok'], ivOf = { photo: 'iv_jaehyun', yoongi: 'iv_yoongi', tae: 'iv_taehyung', hoseok: 'iv_hoseok' };
         var done = function (l) { return !!g['lead_' + l + '_reported']; };
-        var underway = { photo: g.lead_photo_open, yoongi: g.lead_yoongi_open, tae: g['dev:taehyung'] || g.secondary_recordings_open, hoseok: g.secondary_recordings_open };
+        var underway = { photo: g.lead_photo_open, yoongi: g.lead_yoongi_open, tae: hasPhone('taehyung') || g.secondary_recordings_open, hoseok: g.secondary_recordings_open };
         var rank = function (l) { return (l === 'photo' || l === 'yoongi') && g['lead_' + l + '_open'] ? 0 : ivStarted(ivOf[l]) ? 1 : 2; };
         var active = week.filter(function (l) { return !done(l) && underway[l]; }).sort(function (a, b) { return rank(a) - rank(b); })[0];
         week.forEach(function (l) { if (!done(l)) { if (l === active) g['lead_' + l + '_open'] = 1; else delete g['lead_' + l + '_open']; } });
@@ -215,8 +216,8 @@
           s.fired['e_next_' + k] = s.fired['e_next_' + k] || 1; g['ev:e_next_' + k] = g['ev:e_next_' + k] || 1; g['ask_next_' + k] = 1;
         }
       }
-      // Phones already in the case never trigger a second "I want his phone".
-      ['taehyung', 'hoseok', 'mingyu'].forEach(function (d) { if (g['dev:' + d]) { var e = { taehyung: 'e_tae_phone', hoseok: 'e_hoseok_backup', mingyu: 'e_mingyu_phone' }[d]; s.fired[e] = s.fired[e] || 1; } });
+      // Phones already in the case, or still on their way from an old handover in the queue, never trigger a second "I want his phone".
+      ['taehyung', 'hoseok', 'mingyu'].forEach(function (d) { if (hasPhone(d)) { var e = { taehyung: 'e_tae_phone', hoseok: 'e_hoseok_backup', mingyu: 'e_mingyu_phone' }[d]; s.fired[e] = s.fired[e] || 1; } });
       if (solved('r_sehyun') || g.sehyun_stage) {
         ['photo', 'yoongi', 'tae', 'hoseok'].forEach(close);
         g.sehyun_stage = 1; g.hidden_album_open = 1;
@@ -224,11 +225,24 @@
         // The Hoseok report did not exist yet; the old route covered him through his follow-up.
         if (!solved('r_hoseok')) { s.reqDone.r_hoseok = Date.now(); g['req:r_hoseok'] = 1; }
       }
-      // Second round. The old release handed both witness phones over at once.
-      if (g['ev:e_witness_phones'] || g['dev:jaehyun'] || g['dev:mingyu']) { g.ask_round2 = 1; s.chosen.dl_round2 = s.chosen.dl_round2 === undefined ? 0 : s.chosen.dl_round2; g['c:dl_round2'] = 1; s.fired.e_footage_three = s.fired.e_footage_three || 1; }
-      if (g['dev:jaehyun']) g.lead_jae_open = 1;
-      if (g['dev:mingyu'] || g['iv:iv_mingyu']) g.lead_mingyu_open = 1;
-      if (solved('r_jae_night')) close('jae');
+      // Second round. The old release questioned Mingyu after the access log and then handed both witness phones over at
+      // once (e_witness_phones). Both phones stay in the case, but only one of the two leads is active: Mingyu's when his
+      // follow-up is under way or only his phone was opened, otherwise Jaehyun's. The other waits for Namjoon's
+      // "That leaves the other one" (e_round2_next). Nothing is replayed: the footage question counts as asked and answered.
+      var mingyuWork = hasPhone('mingyu') || ivStarted('iv_mingyu'), jaeWork = hasPhone('jaehyun');
+      if (!solved('r_contra') && (g['ev:e_witness_phones'] || mingyuWork || jaeWork)) {
+        if (solved('r_jae_night')) close('jae');
+        if (solved('r_mingyu')) close('mingyu');
+        var r2done = function (l) { return !!g['lead_' + l + '_reported']; };
+        var mingyuMid = s.iv && s.iv.iv_mingyu && !g['iv:iv_mingyu'];
+        var r2active = ['jae', 'mingyu'].filter(function (l) { return !r2done(l) && (l === 'jae' ? jaeWork : mingyuWork); })
+          .sort(function (a, b) { var pref = mingyuMid || (g['in:mingyu'] && !g['in:jaehyun']) || !jaeWork ? 'mingyu' : 'jae'; return (a === pref ? 0 : 1) - (b === pref ? 0 : 1); })[0];
+        ['jae', 'mingyu'].forEach(function (l) { if (!r2done(l)) { if (l === r2active) g['lead_' + l + '_open'] = 1; else delete g['lead_' + l + '_open']; } });
+        var r2first = ['jae', 'mingyu'].filter(r2done)[0] || r2active;
+        var r2opts = (NS.ST && NS.ST.dialogues && NS.ST.dialogues.dl_round2 && NS.ST.dialogues.dl_round2.opts) || [];
+        g.ask_round2 = 1; s.fired.e_footage_three = s.fired.e_footage_three || 1; g['ev:e_footage_three'] = g['ev:e_footage_three'] || 1;
+        if (r2first && s.chosen.dl_round2 === undefined) { s.chosen.dl_round2 = Math.max(0, r2opts.findIndex(function (o) { return o.lead === r2first; })); g['c:dl_round2'] = 1; }
+      }
       if (solved('r_contra')) {
         close('jae'); close('mingyu');
         ['e_footage_three', 'e_round2_next', 'e_mingyu_phone'].forEach(function (id) { s.fired[id] = s.fired[id] || 1; g['ev:' + id] = g['ev:' + id] || 1; });

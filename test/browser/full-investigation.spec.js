@@ -303,7 +303,9 @@ async function investigate({ language, ending, explore, stop, order, round2 }) {
   // The 2025 footage names the three; Seokjin has to read the analysis before Namjoon asks who is next.
   if(!halted&&!N.has('ask_round2')&&(N.has('dev:jaehyun')||N.has('lead_mingyu_open')))throw Error('Second round opened before the footage');
   if(!halted){await collect('docs:d_cctv_2025',false);await settle();}
-  for(const l of second){
+  const underway2=second.find(l=>N.has('lead_'+l+'_open')&&!N.has('lead_'+l+'_reported'));
+  const second2=underway2?[underway2,...second.filter(l=>l!==underway2)]:second;
+  for(const l of second2){
     if(halted)break;
     if(N.has('lead_'+l+'_reported'))continue; // resumed save
     if(!N.has('lead_'+l+'_open'))throw Error('Second-round lead not chosen in order: '+l);
