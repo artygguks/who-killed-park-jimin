@@ -37,9 +37,11 @@ assert.equal(N.load(),true);assert.equal(N.S.flags['in:jimin'],1);assert.equal(N
   old.flags['req:r_photo']=1;old.reqDone.r_photo=1;old.flags['phase:6']=1;old.flags['ev:e_y_alibi']=1;
   store.set(key,JSON.stringify(old));assert(N.load());
   for(const f of ['lead_photo_reported','secondary_recordings_open','footage_delivered','access_log_delivered','yoongi_alibi_delivered'])assert(N.S.flags[f],f);
-  // Revision 4: a reader who already had both second-round interviews keeps them as open leads,
-  // and the Hidden album the photo report used to open stays open.
-  for(const f of ['lead_tae_open','lead_hoseok_open','hidden_album_open'])assert(N.S.flags[f],f);
+  // Revision 4: a reader who already had both later recordings continues with one active lead (Taehyung);
+  // Hoseok's recording stays heard and his lead is named next. The Hidden album the photo report used to open stays open.
+  for(const f of ['lead_tae_open','hidden_album_open'])assert(N.S.flags[f],f);
+  assert(!N.S.flags.lead_hoseok_open,'one active lead after the upgrade');
+  assert(N.S.chosen.dl_next_2!==undefined&&!N.S.fired.e_next_3,'after Taehyung, Namjoon names the last lead');
   assert(!N.S.flags.lead_tae_reported&&!N.S.flags.lead_hoseok_reported&&!N.S.flags.sehyun_stage);
   store.set(key,JSON.stringify(prev));assert(N.load());
 }

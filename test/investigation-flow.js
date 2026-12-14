@@ -96,7 +96,7 @@ ok(N.evidenceStatus('m:c_yoongi:favors') === 'green', 'an early bookmark is reco
   const s = rec('requests', 'r_last').success;
   const firstNj = s.findIndex(a => a.msg && /Hoseok/.test(a.x)), firstSj = s.findIndex(a => a.me && /Hoseok/.test(a.x));
   ok(firstSj >= 0 && firstSj < firstNj, 'Seokjin reports the Hoseok connection he found');
-  const clockAt = s.findIndex(a => a.clock), arrival = s.findIndex(a => a.msg && /came in/.test(a.x));
+  const clockAt = s.findIndex(a => a.clock), arrival = s.findIndex(a => a.msg && /told us the same/.test(a.x));
   ok(clockAt >= 0 && clockAt < arrival && s[clockAt].clock >= rec('audio', 'a_int_hoseok').t, 'Namjoon cites Hoseok’s interview only after it happened');
   const alone = s.findIndex(a => a.id === 't_alone');
   ok(alone >= 0 && alone < clockAt, 'the slip is sent before the clock moves');
@@ -170,9 +170,28 @@ for (const iv of Object.values(ST.interviews)) {
   const store = new Map([['nsfp_save_v2', JSON.stringify(old)]]);
   ctx.localStorage.getItem = k => store.get(k) ?? null;
   ok(N.load() && N.S.sequenceRevision === 4, 'old save loads');
-  ok(N.has('lead_tae_open') && N.has('hidden_album_open') && !N.has('lead_hoseok_open'), 'phone already handed over stays an open lead; Hoseok waits for a choice');
-  const tae = rec('dialogues', 'dl_next_1').opts.find(o => o.lead === 'tae');
-  ok(!N.okReal(tae.req), 'Taehyung’s phone is not offered (and handed over) a second time');
+  // The old build opened Yoongi's lead and handed over Taehyung's phone with the photo report: Yoongi stays the one active lead.
+  const active = ['photo', 'yoongi', 'tae', 'hoseok'].filter(l => N.has('lead_' + l + '_open') && !N.has('lead_' + l + '_reported'));
+  ok(active.join() === 'yoongi' && N.has('hidden_album_open'), 'one active lead after the upgrade: ' + active);
+  ok(N.has('dev:taehyung') && N.S.fired.e_tae_phone, 'Taehyung’s phone stays browsable and is never asked for again');
+  ok(N.S.chosen.dl_next_1 !== undefined && !N.S.fired.e_next_2, 'Namjoon’s next question is the second one, after Yoongi');
+  N.S.fired = Object.fromEntries(Object.keys(ST.events).filter(id => !/^e_(next_2|done_yoongi)$/.test(id)).map(id => [id, 1])); N.S.pending = [];
+  Object.assign(N.S.flags, { 'heard:a_int_yoongi': 1, 'req:r_yoongi': 1, 'iv:iv_yoongi': 1 }); N.S.reqDone.r_yoongi = 1;
+  for (let i = 0; i < 12; i++) { N.checkEvents(); for (const id of Object.keys(N.S.replyDrafts)) N.sendReplyDraft(id, 0); N.S.pending.forEach(p => { p.due = 0; }); N.tick(); }
+  ok(N.has('lead_yoongi_reported') && N.S.fired.e_next_2, 'Yoongi concludes, then Namjoon asks what next');
+  const shown = rec('dialogues', 'dl_next_2').opts.filter(o => N.okReal(o.req)).map(o => o.lead);
+  ok(shown.join() === 'tae,hoseok', 'Taehyung and Hoseok are still the reader’s to choose: ' + shown);
+}
+{
+  // Mid-follow-up with Hoseok on an old build (both later recordings had arrived at once): Hoseok stays active.
+  const old = JSON.parse(JSON.stringify(N.freshState())); old.sequenceRevision = 2;
+  Object.assign(old.flags, { 'req:r_last': 1, 'req:r_photo': 1, 'req:r_yoongi': 1, lead_photo_open: 1, lead_yoongi_open: 1, 'dev:hoseok': 1, 'dev:taehyung': 1, secondary_recordings_open: 1, 'heard:a_int_hoseok': 1, 'seen:m:c_jh:n13': 1 });
+  old.iv = { iv_hoseok: { s: 1, asked: { '0:0': 1 } } };
+  ctx.localStorage.getItem = k => k === 'nsfp_save_v2' ? JSON.stringify(old) : null;
+  ok(N.load(), 'old mid-interview save loads');
+  const active = ['photo', 'yoongi', 'tae', 'hoseok'].filter(l => N.has('lead_' + l + '_open') && !N.has('lead_' + l + '_reported'));
+  ok(active.join() === 'hoseok' && N.S.reqDone.r_hoseok && N.okReal(rec('interviews', 'iv_hoseok').req), 'the interview in progress stays open: ' + active);
+  ok(N.S.chosen.dl_next_2 !== undefined && !N.S.fired.e_next_3, 'after Hoseok, Namjoon names the last lead');
 }
 {
   const old = JSON.parse(JSON.stringify(N.freshState())); old.sequenceRevision = 2;

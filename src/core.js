@@ -192,10 +192,29 @@
       if (solved('r_last') && !g.ask_leads && s.chosen.dl_leads === undefined) g.ask_leads = 1;
       if (solved('r_photo')) { close('photo'); g.hidden_album_open = 1; }
       if (solved('r_yoongi')) close('yoongi');
-      if (g['dev:taehyung'] || g.secondary_recordings_open) g.lead_tae_open = 1;
-      if (g.secondary_recordings_open) g.lead_hoseok_open = 1;
       if (solved('r_alibi')) { close('tae'); g.alibi_reported = 1; }
-      if (solved('r_hoseok')) close('hoseok');
+      // Hoseok had no report before this change: his follow-up, started or finished on an old build, stands for it.
+      var ivStarted = function (id) { return !!(g['iv:' + id] || (s.iv && s.iv[id])); };
+      if (ivStarted('iv_hoseok') && !solved('r_hoseok')) { s.reqDone.r_hoseok = Date.now(); g['req:r_hoseok'] = 1; }
+      if (g['iv:iv_hoseok']) close('hoseok');
+      if (!(solved('r_sehyun') || g.sehyun_stage)) {
+        // One active lead after the upgrade. Old builds could leave two in progress: the second lead opened by the first
+        // report, Taehyung's phone handed over with it, both later recordings at once. Keep the one the reader was
+        // working in; the others wait for Namjoon's next question, and any phone already handed over stays browsable.
+        var week = ['photo', 'yoongi', 'tae', 'hoseok'], ivOf = { photo: 'iv_jaehyun', yoongi: 'iv_yoongi', tae: 'iv_taehyung', hoseok: 'iv_hoseok' };
+        var done = function (l) { return !!g['lead_' + l + '_reported']; };
+        var underway = { photo: g.lead_photo_open, yoongi: g.lead_yoongi_open, tae: g['dev:taehyung'] || g.secondary_recordings_open, hoseok: g.secondary_recordings_open };
+        var rank = function (l) { return (l === 'photo' || l === 'yoongi') && g['lead_' + l + '_open'] ? 0 : ivStarted(ivOf[l]) ? 1 : 2; };
+        var active = week.filter(function (l) { return !done(l) && underway[l]; }).sort(function (a, b) { return rank(a) - rank(b); })[0];
+        week.forEach(function (l) { if (!done(l)) { if (l === active) g['lead_' + l + '_open'] = 1; else delete g['lead_' + l + '_open']; } });
+        // Namjoon's next question follows from how many leads are already taken.
+        var taken = week.filter(function (l) { return g['lead_' + l + '_open']; }).length;
+        if (taken && s.chosen.dl_leads === undefined) { s.chosen.dl_leads = g.lead_yoongi_open && !g.lead_photo_open ? 1 : 0; g['c:dl_leads'] = 1; g.ask_leads = 1; }
+        for (var k = 1; k < taken && k <= 3; k++) {
+          if (s.chosen['dl_next_' + k] === undefined) { s.chosen['dl_next_' + k] = 0; g['c:dl_next_' + k] = 1; }
+          s.fired['e_next_' + k] = s.fired['e_next_' + k] || 1; g['ev:e_next_' + k] = g['ev:e_next_' + k] || 1; g['ask_next_' + k] = 1;
+        }
+      }
       // Phones already in the case never trigger a second "I want his phone".
       ['taehyung', 'hoseok', 'mingyu'].forEach(function (d) { if (g['dev:' + d]) { var e = { taehyung: 'e_tae_phone', hoseok: 'e_hoseok_backup', mingyu: 'e_mingyu_phone' }[d]; s.fired[e] = s.fired[e] || 1; } });
       if (solved('r_sehyun') || g.sehyun_stage) {

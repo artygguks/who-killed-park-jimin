@@ -18,7 +18,8 @@ async function startFromCheckpoint(page, language, withReports = true) {
     state.settings.tutorialSeen = state.started = state.warned = state.introDone = true;
     state.clock.t = '2026-03-13T23:00';
     const flags = ['introDone', 'in:seokjin_work'];
-    if (withReports) flags.push('phase:9', 'deduced', 'confronted', 'ev:e_confront');
+    // e_confront's last step delivers the reports (final_reports_delivered, #168); the fixture marks it fired, so set its flag too.
+    if (withReports) flags.push('phase:9', 'deduced', 'confronted', 'ev:e_confront', 'final_reports_delivered');
     for (const flag of flags) {
       state.flags[flag] = Date.now();
     }

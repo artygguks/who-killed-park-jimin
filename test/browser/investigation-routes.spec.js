@@ -1,14 +1,14 @@
 /* Reader routes for the one-active-lead investigation (14 Dec), run against the public build at BASE_URL.
    A Jungkook first (EN, desktop) · B Yoongi first (FR, phone) · C wandering, flagging and switching language (ES, phone)
-   E closing the tab mid-reply and coming back · F every language on a phone: Jimin's post age and the first choice.
-   Usage: node test/browser/investigation-routes.spec.js [A|B|C|E|F] [screenshot dir]; no route runs all five. */
+   D every photo-lead exhibit flagged before the choice (no cascade) · E closing the tab mid-reply and coming back · F every language on a phone: Jimin's post age and the first choice.
+   Usage: node test/browser/investigation-routes.spec.js [A|B|C|D|E|F] [screenshot dir]; no route runs all six. */
 'use strict';
 const { chromium } = require(process.env.PLAYWRIGHT || 'playwright');
 const fs = require('fs'), path = require('path'), assert = require('node:assert/strict');
 const BASE = process.env.BASE_URL || 'http://127.0.0.1:8765/';
 const which = process.argv[2], out = process.argv[3] || require('node:os').tmpdir() + '/wkpj-routes';
 if (!which) {
-  for (const r of ['A', 'B', 'C', 'E', 'F']) {
+  for (const r of ['A', 'B', 'C', 'D', 'E', 'F']) {
     const run = require('node:child_process').spawnSync(process.execPath, [__filename, r, out], { stdio: 'inherit' });
     if (run.status) process.exit(run.status);
   }
@@ -81,19 +81,34 @@ async function opening(page) {
       assert(flagged.saved && flagged.status === 'orange' && flagged.newMessages === 0 && !flagged.pending && !flagged.hoseokPhone && !flagged.hoseokLead && !flagged.hoseokMemo);
       await ev(page, () => { QA.N().ui.openEvidence({ v: 'saved' }); });
       await QA_wait(page, 300); await shot(page, '2-flagged-orange');
-      // Work the active lead to its report.
-      if (first === 'photo') await ev(page, async () => { await QA.recording('a_int_jk'); await QA.lead('r_photo'); await QA.settle(); });
-      else await ev(page, async () => { await QA.recording('a_int_yoongi'); await QA.lead('r_yoongi'); await QA.settle(); });
+      // Work the active lead one step at a time: recording, report, follow-up, then Seokjin's conclusion.
+      const memo = first === 'photo' ? 'a_int_jk' : 'a_int_yoongi', report = first === 'photo' ? 'r_photo' : 'r_yoongi', follow = first === 'photo' ? 'iv_jaehyun' : 'iv_yoongi';
+      const stage0 = await ev(page, () => QA.snapshot());
+      assert.deepEqual([stage0.leads, stage0.followUps], [[], []], 'choosing a lead opens only its recording');
+      await ev(page, async id => { await QA.recording(id); await QA.settle(); }, memo);
+      const stage1 = await ev(page, () => QA.snapshot());
+      log('after the recording', JSON.stringify({ leads: stage1.leads, followUps: stage1.followUps, memos: stage1.memos, progress: stage1.progress }));
+      assert.deepEqual([stage1.leads, stage1.followUps], [[report], []], 'the recording opens the report, nothing else');
+      await ev(page, async id => { await QA.lead(id); await QA.settle(); }, report);
       const next = await ev(page, () => QA.snapshot());
       log('after first report', JSON.stringify(next, null, 1));
+      assert.deepEqual(await ev(page, () => QA.namjoonChoices()), [], 'no next choice while the follow-up is outstanding');
+      assert(!next.phones.includes('hoseok') && !next.phones.includes('taehyung'), 'no phone handed over before its lead is chosen');
+      if (first === 'photo') {
+        assert(next.memos.includes('a_int_jaehyun') && !next.followUps.includes('iv_jaehyun'), 'Jaehyun’s recording follows the proven photo; his follow-up waits until it is reviewed');
+        await ev(page, async () => { await QA.recording('a_int_jaehyun'); });
+      } else assert(next.followUps.includes('iv_yoongi'), 'Yoongi’s follow-up after the report');
+      await ev(page, async id => { await QA.witness(id); await QA.settle(); }, follow);
+      const closed = await ev(page, () => QA.snapshot());
+      log('lead concluded', JSON.stringify({ last: closed.lastMessages.slice(-5), progress: closed.progress, clock: closed.clock }));
       const chips = await ev(page, () => QA.namjoonChoices());
       log('next-lead chips', chips);
       await shot(page, '3-next-choice');
-      assert(!next.phones.includes('hoseok') && !next.phones.includes('taehyung'), 'no phone handed over before its lead is chosen');
+      assert(!closed.phones.includes('hoseok') && !closed.phones.includes('taehyung'), 'no phone handed over before its lead is chosen');
       assert.equal(chips.length, first === 'photo' ? 3 : 2);
-      if (first === 'photo') assert(next.memos.includes('a_int_jaehyun') && !next.followUps.includes('iv_jaehyun'), 'Jaehyun’s recording follows the proven photo; his follow-up waits until it is reviewed');
+      const next2 = closed;
       // Same transition after a reload: no repeated message, same choice on screen.
-      const count = next.threadLength;
+      const count = next2.threadLength;
       await page.reload(); await page.waitForFunction(() => window.NS && NS.S && NS.S.introDone);
       const again = await ev(page, async () => { await QA.settle(); return QA.snapshot(); });
       assert.equal(again.threadLength, count, 'reload does not resend Namjoon’s messages');
@@ -134,9 +149,11 @@ async function opening(page) {
       log('Yoongi active (es)', JSON.stringify(yo, null, 1));
       assert.deepEqual(yo.memos, ['a_int_yoongi']);
       // The early bookmarks are still there and are recognised now that the lead is open.
-      const recog = await ev(page, async () => { await QA.recording('a_int_yoongi'); const N = QA.N(); return { favors: N.evidenceStatus('m:c_yoongi:favors'), saw: N.evidenceStatus('m:c_jt:saw'), lead: N.requestsVisible().map(r => r.id) }; });
+      const recog = await ev(page, async () => { await QA.recording('a_int_yoongi'); const N = QA.N(); return { favors: N.evidenceStatus('m:c_yoongi:favors'), saw: N.evidenceStatus('m:c_jt:saw'), lead: N.requestsVisible().map(r => r.id), followUp: N.okReal(N.rec('interviews', 'iv_yoongi').req) }; });
       log('early evidence recognised', JSON.stringify(recog));
       assert.equal(recog.favors, 'green'); assert.equal(recog.saw, 'orange');
+      assert(recog.lead.includes('r_yoongi') && !recog.followUp, 'the report comes before the follow-up');
+      await ev(page, async () => { await QA.lead('r_yoongi'); await QA.settle(); });
       // Leave Yoongi's follow-up without pushing: nothing breaks, the follow-up stays available.
       const left = await ev(page, async () => {
         const N = QA.N(); await QA.collect('m:c_yoongi:n5'); await QA.phone(N.mainDev()); N.ui.openEvidence({ v: 'interview', id: 'iv_yoongi' }); await QA.wait(150);
@@ -150,6 +167,34 @@ async function opening(page) {
       log('left Yoongi follow-up', JSON.stringify(left));
       assert(!left.asks.some(q => /Hoseok/.test(q)), 'Seokjin cannot ask about Yoongi’s text to Hoseok before seeing it');
       await shot(page, '2-interview-left');
+      assert.deepEqual(errors, []);
+      log('PASS');
+    }
+    if (which === 'D') {
+      // A reader who bookmarks every photo-lead exhibit before choosing it: the choice starts the lead, nothing more.
+      const { page, errors } = await open(browser, { language: 'en', mobile: true });
+      await begin(page, 'en');
+      await opening(page);
+      const keys = await ev(page, async () => {
+        const N = QA.N(), keys = [...N.rec('requests', 'r_photo').groups.flatMap(g => g.any), ...N.rec('interviews', 'iv_jaehyun').steps.flatMap(s => s.accept || [])];
+        const got = []; for (const k of keys) if (await QA.collect(k)) got.push(k);
+        return got;
+      });
+      log('pre-flagged', keys.length, 'exhibits');
+      const before = await ev(page, () => QA.snapshot());
+      await ev(page, async () => { await QA.settle('photo'); await QA.settle(); await QA.wait(1500); QA.N().tick(); });
+      const after = await ev(page, () => ({ snap: null, pending: QA.N().S.pending.length, reported: QA.N().has('lead_photo_reported'), reqDone: Object.keys(QA.N().S.reqDone), ivs: Object.keys(QA.N().S.ivFiledAt || {}) }));
+      const snap = await ev(page, () => QA.snapshot());
+      log('chose photo with everything flagged', JSON.stringify({ added: snap.threadLength - before.threadLength, last: snap.lastMessages.slice(-3), leads: snap.leads, followUps: snap.followUps, memos: snap.memos, progress: [before.progress, snap.progress], ...after }));
+      assert(keys.length >= 3, 'the reader could flag the exhibits early');
+      assert.equal(snap.threadLength - before.threadLength, 2, 'only the choice and Namjoon’s handover line');
+      assert.deepEqual([snap.leads, snap.followUps, snap.memos], [[], [], ['a_int_jk']], 'only Jungkook’s recording opens');
+      assert(!after.reported && after.reqDone.length === 1 && after.ivs.length === 0 && snap.progress === before.progress, 'nothing completes by itself');
+      await ev(page, async () => { await QA.recording('a_int_jk'); await QA.settle(); });
+      const ready = await ev(page, () => ({ status: QA.N().evidenceStatus('m:c_center:post', 'r_photo'), open: QA.N().requestsVisible().map(r => r.id), done: Object.keys(QA.N().S.reqDone) }));
+      log('after the recording', JSON.stringify(ready));
+      assert(ready.status === 'green' && ready.open.includes('r_photo') && !ready.done.includes('r_photo'), 'early finds are ready to attach; the report is still the reader’s to file');
+      await shot(page, 'preflagged');
       assert.deepEqual(errors, []);
       log('PASS');
     }

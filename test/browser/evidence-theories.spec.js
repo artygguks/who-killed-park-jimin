@@ -62,9 +62,13 @@ const engine = process.env.BROWSER === 'webkit' ? webkit : chromium;
     await phase(3); // Incoming story actions while writing must not reassign the open entry.
     await reason.fill(originalReason + ' 21 h.');
     await back();
-    assert.equal(await value(), '30');
+    // Progress counts finished work (#165, investigation-flow overhaul): a phase change on its own earns nothing,
+    // and the bar always shows the engine's own figure.
+    const shown = await page.evaluate(() => NS.storyProgress());
+    assert.equal(shown, 0, 'a bare phase change does not move progress');
+    assert.equal(await value(), String(shown));
     await page.getByRole('progressbar', { name: 'Progression de l’enquête' }).waitFor();
-    assert.match(await page.locator('.progress-heading span').innerText(), /^30[\s\u202f]+%$/);
+    assert.match(await page.locator('.progress-heading span').innerText(), new RegExp('^' + shown + '[\\s\\u202f]+%$'));
     await open();
     assert.equal(await picker.inputValue(), 'second');
     assert.equal(await picker.locator('option').count(), 2);
@@ -90,9 +94,14 @@ const engine = process.env.BROWSER === 'webkit' ? webkit : chromium;
     await reason.fill('');
     assert.deepEqual(await page.evaluate(() => Object.keys(NS.S.theories)), ['first']);
     await back();
-    for (const [action, expected] of [[{ phase: 9 }, '90'], [{ ending: 'alt' }, '95'], [{ phase: 10 }, '95'], [{ flag: 'epilogueDone' }, '100']]) {
+    // Phase changes alone never move the bar; an ending never reads 100 before the epilogue; the epilogue does.
+    let last = Number(await value());
+    for (const [action, rule] of [[{ phase: 9 }, v => v === last], [{ ending: 'alt' }, v => v >= last && v <= 99], [{ phase: 10 }, v => v === last], [{ flag: 'epilogueDone' }, v => v === 100]]) {
       await page.evaluate(action => NS.runActions([action]), action);
-      assert.equal(await value(), expected);
+      const v = Number(await value());
+      assert.ok(rule(v), JSON.stringify(action) + ' gave ' + v + ' after ' + last);
+      assert.equal(v, await page.evaluate(() => NS.storyProgress()));
+      last = v;
     }
     assert.deepEqual(errors, []);
     console.log('PASS ' + engine.name() + ' Evidence milestones, optional private entries, EN/FR, legacy save, reload and import.');
