@@ -103,3 +103,4 @@ Phones in the case are snapshots. Instagram and X still show only what was loade
 * `test/investigation-flow.js` (in `scripts/check.sh`): one active lead, flagged clues inert, phone handovers only on choice, sourced lines, no repeated lines, fictional clocks, old saves.
 * `validate-progression.cjs`: progress points, all nine legal lead orders with the real gates, six solver routes to both endings.
 * `test/browser/full-investigation.spec.js`: three complete readers (EN canon photo first, FR alternative ending with every optional lead, ES on a phone, Yoongi first).
+* `test/browser/investigation-routes.spec.js`: Jungkook first (EN), Yoongi first (FR, phone), a wandering Spanish reader who flags other suspects' clues and switches language, closing the tab mid-reply, and Jimin's post age in all three languages.
