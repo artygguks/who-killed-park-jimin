@@ -7,10 +7,10 @@ const engine = process.env.BROWSER === 'webkit' ? webkit : chromium;
 
 async function investigate({ language, ending, explore, stop, order, round2 }) {
   // The order in which this reader takes the four first-week leads (Taehyung only after the photo).
-  const plan = order || (explore ? ['yoongi', 'hoseok', 'photo', 'tae'] : ['photo', 'yoongi', 'tae', 'hoseok']);
+  let plan = order || (explore ? ['yoongi', 'hoseok', 'photo', 'tae'] : ['photo', 'yoongi', 'tae', 'hoseok']);
   // The second round, once the 2025 footage names Jaehyun and Mingyu.
   const second = round2 || (explore ? ['mingyu', 'jae'] : ['jae', 'mingyu']);
-  const choices = [...plan, ...second];
+  let choices = [...plan, ...second];
   const N = window.NS, ui = N.ui;
   // A save from an older build may already hold a phone handed over by the old sequence; only new early handovers are errors.
   const heldAtStart = { hoseok: N.devAuthorized('hoseok'), taehyung: N.devAuthorized('taehyung') };
@@ -272,11 +272,17 @@ async function investigate({ language, ending, explore, stop, order, round2 }) {
   const followUp={photo:'iv_jaehyun',yoongi:'iv_yoongi',tae:'iv_taehyung',hoseok:'iv_hoseok'};
   const heardFirst={photo:'a_int_jk',yoongi:'a_int_yoongi',tae:'a_int_tae',hoseok:'a_int_hoseok'};
   const reqOpen=id=>N.okReal(N.rec('requests',id).req), ivOpen=id=>N.okReal(N.rec('interviews',id).req);
+  // A resumed or upgraded save may already have a lead underway: it comes first, the rest keep the planned order.
+  const underway=plan.find(l=>N.has('lead_'+l+'_open')&&!N.has('lead_'+l+'_reported'));
+  if(underway){plan=[underway,...plan.filter(l=>l!==underway)];choices=[...plan,...second];}
   for(const [i,l] of plan.entries()){
     if(halted)break; // a checkpoint run stops here; the caller resumes from the save
-    if(N.has('lead_'+l+'_reported'))continue; // resumed save: already covered
+    if(N.has('lead_'+l+'_reported')){ // resumed save: concluded; an upgraded one may still owe the follow-up, which stays open
+      if(!N.has('iv:'+followUp[l])&&N.S.reqDone[report[l]])await witness(followUp[l]);
+      continue;
+    }
     if(!N.has('lead_'+l+'_open'))throw Error('Lead not chosen in order: '+l);
-    for(const later of plan.slice(i+1))if(reqOpen(report[later])||N.has('lead_'+later+'_open'))throw Error(later+' opened while '+l+' is active');
+    for(const later of plan.slice(i+1))if(!N.has('lead_'+later+'_reported')&&(reqOpen(report[later])||N.has('lead_'+later+'_open')))throw Error(later+' opened while '+l+' is active');
     if((l!=='hoseok'&&!plan.slice(0,i).includes('hoseok')&&!heldAtStart.hoseok&&N.devAuthorized('hoseok'))||(l!=='tae'&&!plan.slice(0,i).includes('tae')&&!heldAtStart.taehyung&&N.devAuthorized('taehyung')))throw Error('A suspect phone arrived before its lead');
     if(!N.S.reqDone[report[l]]){
       if(!N.has('heard:'+heardFirst[l])&&(reqOpen(report[l])||ivOpen(followUp[l])))throw Error(l+': report or follow-up open before the recording');

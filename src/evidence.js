@@ -431,10 +431,12 @@
     else if (listen) opening = copy('Review ' + listen[2] + ' interview in Voice Memos on your work phone first.', 'Écoute d’abord l’audition ' + listen[3] + ' dans Dictaphone, sur ton téléphone pro.', 'Revisa primero la entrevista ' + listen[4] + ' en Notas de Voz, en el móvil del trabajo.');
     else {
       // The active suspect's follow-up is waiting in Interviews.
-      var again = [['photo', 'iv_jaehyun', 'Jaehyun'], ['yoongi', 'iv_yoongi', 'Yoongi'], ['tae', 'iv_taehyung', 'Taehyung'], ['hoseok', 'iv_hoseok', 'Hoseok'], ['mingyu', 'iv_mingyu', 'Mingyu']].filter(function (l) {
+      var follow = [['photo', 'iv_jaehyun', 'Jaehyun'], ['yoongi', 'iv_yoongi', 'Yoongi'], ['tae', 'iv_taehyung', 'Taehyung'], ['hoseok', 'iv_hoseok', 'Hoseok'], ['mingyu', 'iv_mingyu', 'Mingyu']].filter(function (l) {
         var iv = NS.rec('interviews', l[1]);
-        return NS.has('lead_' + l[0] + '_open') && !NS.has('lead_' + l[0] + '_reported') && iv && !NS.has('iv:' + l[1]) && NS.okReal(iv.req);
-      })[0];
+        return NS.has('lead_' + l[0] + '_open') && iv && !NS.has('iv:' + l[1]) && NS.okReal(iv.req);
+      });
+      // The active suspect first; a save upgraded from an older build may also owe the follow-up of a lead it had already reported.
+      var again = follow.filter(function (l) { return !NS.has('lead_' + l[0] + '_reported'); })[0] || follow[0];
       if (again) opening = copy('Question ' + again[2] + ' again: the follow-up is waiting in Interviews.', 'Réentends ' + again[2] + ' : l’audition de suivi t’attend dans Auditions.', 'Vuelve a interrogar a ' + again[2] + ': la entrevista de seguimiento te espera en Entrevistas.');
     }
     var done = NS.list('requests', function (q) { return NS.S.reqDone[q.id]; }).sort(function (a, b) { return NS.S.reqDone[b.id] - NS.S.reqDone[a.id]; });
