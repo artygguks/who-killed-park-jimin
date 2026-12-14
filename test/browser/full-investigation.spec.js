@@ -184,7 +184,9 @@ async function investigate({ language, ending, explore, stop, order, round2 }) {
     await phone(work);ui.openEvidence({v:'interview',id});
     const action=async(a,i)=>{
       const selector='.iv-actions [data-a="'+a+'"]'+(i===undefined?'':'[data-i="'+i+'"]');
-      await until(()=>button(selector),'missing '+id+' '+selector+' at step '+JSON.stringify(N.S.iv[id]?.s)+' on '+N.S.active+' '+JSON.stringify(ui.route())+': '+[...document.querySelectorAll('.iv-actions')].map(e=>e.textContent.slice(0,200)).join(' | '),10000);
+      // A line still being typed (it can start just after read() looked, and a background page's timers run slowly)
+      // is shown in full, as a reader tapping "Show this passage" would.
+      await until(()=>{if(a!=='ivReadNow'){const now=button('.iv-actions [data-a="ivReadNow"]');if(now)input('.iv-actions [data-a="ivReadNow"]');}return button(selector);},'missing '+id+' '+selector+' at step '+JSON.stringify(N.S.iv[id]?.s)+' on '+N.S.active+' '+JSON.stringify(ui.route())+': '+[...document.querySelectorAll('.iv-actions')].map(e=>e.textContent.slice(0,200)).join(' | '),10000);
       input(selector);await wait(55);
     };
     const read=async()=>{if(N.ivBusy(N.S.iv[id]))await action('ivReadNow');};
