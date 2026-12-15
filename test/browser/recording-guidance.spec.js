@@ -28,7 +28,7 @@ const engine = process.env.BROWSER === 'webkit' ? webkit : chromium;
       const prompt = page.locator('.view [data-a=reviewCaseRecordings]');
       assert.equal(await prompt.count(), 0, 'guidance must not anticipate the first lead');
       await page.evaluate(() => {
-        for (const flag of ['ev:e_unlock', 'dev:jimin', 'in:jimin', 'req:r_last', 'phase:2', 'dev:hoseok', 'in:hoseok']) {
+        for (const flag of ['ev:e_unlock', 'dev:jimin', 'in:jimin', 'req:r_last', 'phase:2', 'ask_leads', 'c:dl_leads', 'lead_photo_open']) {
           NS.S.flags[flag] = true;
         }
         NS.S.clock = { t: '2026-02-13T23:10', at: Date.now() };

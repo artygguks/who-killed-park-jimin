@@ -43,7 +43,7 @@ The display engine uses the [FSRCNN x3 luminance weights](https://github.com/Saa
 
 ## Publication and evidence boundaries
 
-CAM 04 sees the east entrance. At 22:52:31 one person enters, at 22:57:14 three enter, at 23:15:48 three leave. The investigator's 22:57 copy and the enhanced view come from the same exposure. The latter alone gets the three qualified initials. The R2 roof release is a separate four-person frame at 23:04:09. The camera and time are read from the records. The scene and its annotations are fictional.
+CAM 01 sees the east entrance. At 22:52:31 one person enters, at 22:57:14 three enter, at 23:15:48 three leave. The investigator's 22:57 copy and the enhanced view come from the same exposure. The latter alone gets the three qualified initials. The R2 roof release is a separate four-person frame at 23:04:09. The camera and time are read from the records. The scene and its annotations are fictional.
 
 The 12 December west gym wide view, degraded car crop and circled mitten use the same source. Only the wide picture includes the 12.12 sign. The dinner image shows table 3, the phone below its edge and two adjacent guests. Its seating plan and availability remain governed by the dinner report. No new links or gates expose these photos.
 

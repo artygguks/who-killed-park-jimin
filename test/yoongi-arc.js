@@ -17,7 +17,8 @@ const find=key=>{const [t,id,sub]=key.split(':');return t==='m'?ST.convs[id]?.ms
 const r=ST.requests.r_y_motive; assert.ok(r,'r_y_motive missing');
 for(const x of Object.values(ST.requests)) assert.ok(!JSON.stringify(x.req||'').includes('r_y_motive'),x.id+' must not require the optional Yoongi lead');
 assert.ok(!JSON.stringify(ST.interviews.iv_yoongi.req).includes('y_'),'follow-up must not need the new evidence');
-assert.deepEqual(ST.events.e_y_alibi.when,['req:r_yoongi','req:r_social','phase:6']);
+// The alibi comes back while the second round is under way: Yoongi is revisited, not closed early.
+assert.deepEqual(ST.events.e_y_alibi.when,['req:r_yoongi','req:r_social','phase:6','lead_jae_reported|lead_mingyu_reported']);
 // 2. Every source exists, and the blackmail predates the death.
 for(const g of r.groups) for(const k of g.any) assert.ok(find(k),'missing '+k);
 for(const a of ST.interviews.iv_yoongi.addenda) for(const k of a.sources.flat()) assert.ok(find(k),a.id+' missing '+k);

@@ -217,7 +217,8 @@
     var app = n.app || 'messages';
     var icon = app === 'evidence' || app === 'news' ? (app === 'news' ? '<svg viewBox="0 0 60 60" class="ai-svg"><rect width="60" height="60" fill="#e8343a"/><text x="30" y="40" text-anchor="middle" font-size="28" font-weight="800" fill="#fff" font-family="Georgia">C</text></svg>' : NS.appIconSvg('evidence')) : NS.appIconSvg(app);
     var when = n.live ? 'now' : NS.rel(n.t, NS.devNow());
-    if (n.live && n.at) { var mins = Math.floor((Date.now() - n.at) / 60000); when = mins < 1 ? 'now' : mins < 60 ? mins + 'm ago' : Math.floor(mins / 60) + 'h ago'; }
+    // Live notices age on the case clock, so a jump to another day never shows yesterday's message as "2m ago".
+    if (n.live && n.t) { var mins = Math.max(0, Math.round((NS.pd(NS.caseNow()) - NS.pd(n.t)) / 60000)); var hrs = Math.floor(mins / 60), cp = NS.copy || function (en) { return en; }; when = mins < 1 ? 'now' : mins < 60 ? cp(mins + 'm ago', 'il y a ' + mins + ' min', 'hace ' + mins + ' min') : mins < 1440 ? cp(hrs + 'h ago', 'il y a ' + hrs + ' h', 'hace ' + hrs + ' h') : NS.rel(n.t, NS.caseNow()); }
     var avatar = n.from ? '<span style="position:absolute;right:-3px;bottom:-3px">' + '</span>' : '';
     return '<button class="nt ' + (extra || '') + (n.count > 1 ? ' stack' : '') + '" data-a="notifGo" data-n="' + esc(n.id || '') + '">' +
       '<span class="ni">' + icon + avatar + '</span><span class="nb"><span class="nh"><b>' + esc(n.title || ui.appName(app)) + '</b><span>' + esc(when) + '</span></span>' +
