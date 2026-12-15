@@ -128,42 +128,42 @@
     "thread": "namjoon",
     "req": [
       "ask_leads",
-      "!req:r_photo",
-      "!req:r_yoongi"
+      "!lead_photo_open",
+      "!lead_yoongi_open"
     ],
     "head": "Choose what he says",
     "opts": [
       {
-        "label": "Start with the photo.",
+        "label": "Jungkook. Start with the photo.",
+        "lead": "photo",
         "canon": true,
         "alt": true,
         "then": [
           {
             "d": 3,
             "msg": "namjoon",
-            "x": "Agreed. Jungkook was shaking when he talked about it."
+            "x": "Okay. Go back to Jungkook’s interview. Listen to how he talks about that table.",
+            "flag": "lead_photo_open"
           },
           {
-            "d": 4,
-            "msg": "namjoon",
-            "x": "I’ve opened the photo lead. Jaehyun’s first interview is on your work phone. Review it before you question him again.",
-            "flag": "lead_photo_open"
+            "d": 1,
+            "clock": "2026-02-14T09:00"
           }
         ]
       },
       {
-        "label": "Start with Yoongi. Follow the money.",
+        "label": "Yoongi. Let’s see what he left out.",
+        "lead": "yoongi",
         "then": [
           {
             "d": 3,
             "msg": "namjoon",
-            "x": "Fine. But the photo bothers me more."
+            "x": "Fine. His recording’s on your phone. Notice where he stops answering.",
+            "flag": "lead_yoongi_open"
           },
           {
-            "d": 4,
-            "msg": "namjoon",
-            "x": "I’ve opened Yoongi’s lead. You can question him again in the Evidence app if you need to.",
-            "flag": "lead_yoongi_open"
+            "d": 1,
+            "clock": "2026-02-14T09:00"
           }
         ]
       }
@@ -304,6 +304,354 @@
           {
             "d": 2,
             "flag": "ask_start"
+          }
+        ]
+      }
+    ]
+  },
+  "dl_next_1": {
+    "id": "dl_next_1",
+    "order": 1.1,
+    "thread": "namjoon",
+    "req": [
+      "ask_next_1",
+      "!lead_photo_open|lead_photo_reported",
+      "!lead_yoongi_open|lead_yoongi_reported",
+      "!lead_tae_open|lead_tae_reported",
+      "!lead_hoseok_open|lead_hoseok_reported"
+    ],
+    "head": "Choose the next lead",
+    "opts": [
+      {
+        "label": "Jungkook and the photo.",
+        "lead": "photo",
+        "req": "!lead_photo_open",
+        "canon": true,
+        "alt": true,
+        "then": [
+          {
+            "d": 3,
+            "msg": "namjoon",
+            "x": "Okay. Go back to Jungkook’s interview. Listen to how he talks about that table.",
+            "flag": "lead_photo_open"
+          }
+        ]
+      },
+      {
+        "label": "Yoongi.",
+        "lead": "yoongi",
+        "req": "!lead_yoongi_open",
+        "canon": true,
+        "alt": true,
+        "then": [
+          {
+            "d": 3,
+            "msg": "namjoon",
+            "x": "Fine. His recording’s on your phone. Notice where he stops answering.",
+            "flag": "lead_yoongi_open"
+          }
+        ]
+      },
+      {
+        "label": "Taehyung. I want to know what happened between them.",
+        "lead": "tae",
+        "req": [
+          "lead_photo_reported",
+          "!lead_tae_open"
+        ],
+        "canon": true,
+        "alt": true,
+        "then": [
+          {
+            "d": 3,
+            "msg": "namjoon",
+            "x": "On the 11th he told us Jimin “got what he deserved.” Listen to it again before you decide anything.",
+            "flag": "lead_tae_open"
+          }
+        ]
+      },
+      {
+        "label": "Hoseok. They were supposed to meet.",
+        "lead": "hoseok",
+        "req": "!lead_hoseok_open",
+        "canon": true,
+        "alt": true,
+        "then": [
+          {
+            "d": 3,
+            "msg": "namjoon",
+            "x": "Listen to him again. He shut down the moment you asked about Jimin’s temper.",
+            "flag": "lead_hoseok_open"
+          }
+        ]
+      }
+    ]
+  },
+  "dl_next_2": {
+    "id": "dl_next_2",
+    "order": 1.2,
+    "thread": "namjoon",
+    "req": [
+      "ask_next_2",
+      "!lead_photo_open|lead_photo_reported",
+      "!lead_yoongi_open|lead_yoongi_reported",
+      "!lead_tae_open|lead_tae_reported",
+      "!lead_hoseok_open|lead_hoseok_reported"
+    ],
+    "head": "Choose the next lead",
+    "opts": [
+      {
+        "label": "Jungkook and the photo.",
+        "lead": "photo",
+        "req": "!lead_photo_open",
+        "canon": true,
+        "alt": true,
+        "then": [
+          {
+            "d": 3,
+            "msg": "namjoon",
+            "x": "Okay. Go back to Jungkook’s interview. Listen to how he talks about that table.",
+            "flag": "lead_photo_open"
+          }
+        ]
+      },
+      {
+        "label": "Yoongi.",
+        "lead": "yoongi",
+        "req": "!lead_yoongi_open",
+        "canon": true,
+        "alt": true,
+        "then": [
+          {
+            "d": 3,
+            "msg": "namjoon",
+            "x": "Fine. His recording’s on your phone. Notice where he stops answering.",
+            "flag": "lead_yoongi_open"
+          }
+        ]
+      },
+      {
+        "label": "Taehyung. I want to know what happened between them.",
+        "lead": "tae",
+        "req": [
+          "lead_photo_reported",
+          "!lead_tae_open"
+        ],
+        "canon": true,
+        "alt": true,
+        "then": [
+          {
+            "d": 3,
+            "msg": "namjoon",
+            "x": "On the 11th he told us Jimin “got what he deserved.” Listen to it again before you decide anything.",
+            "flag": "lead_tae_open"
+          }
+        ]
+      },
+      {
+        "label": "Hoseok. They were supposed to meet.",
+        "lead": "hoseok",
+        "req": "!lead_hoseok_open",
+        "canon": true,
+        "alt": true,
+        "then": [
+          {
+            "d": 3,
+            "msg": "namjoon",
+            "x": "Listen to him again. He shut down the moment you asked about Jimin’s temper.",
+            "flag": "lead_hoseok_open"
+          }
+        ]
+      }
+    ]
+  },
+  "dl_next_3": {
+    "id": "dl_next_3",
+    "order": 1.3,
+    "thread": "namjoon",
+    "req": [
+      "ask_next_3",
+      "!lead_photo_open|lead_photo_reported",
+      "!lead_yoongi_open|lead_yoongi_reported",
+      "!lead_tae_open|lead_tae_reported",
+      "!lead_hoseok_open|lead_hoseok_reported"
+    ],
+    "head": "Reply to Namjoon",
+    "opts": [
+      {
+        "label": "Then it’s Jungkook and the photo.",
+        "lead": "photo",
+        "req": "!lead_photo_open",
+        "canon": true,
+        "alt": true,
+        "then": [
+          {
+            "d": 3,
+            "msg": "namjoon",
+            "x": "Okay. Go back to Jungkook’s interview. Listen to how he talks about that table.",
+            "flag": "lead_photo_open"
+          }
+        ]
+      },
+      {
+        "label": "Then it’s Yoongi.",
+        "lead": "yoongi",
+        "req": "!lead_yoongi_open",
+        "canon": true,
+        "alt": true,
+        "then": [
+          {
+            "d": 3,
+            "msg": "namjoon",
+            "x": "Fine. His recording’s on your phone. Notice where he stops answering.",
+            "flag": "lead_yoongi_open"
+          }
+        ]
+      },
+      {
+        "label": "Then it’s Taehyung.",
+        "lead": "tae",
+        "req": [
+          "lead_photo_reported",
+          "!lead_tae_open"
+        ],
+        "canon": true,
+        "alt": true,
+        "then": [
+          {
+            "d": 3,
+            "msg": "namjoon",
+            "x": "On the 11th he told us Jimin “got what he deserved.” Listen to it again before you decide anything.",
+            "flag": "lead_tae_open"
+          }
+        ]
+      },
+      {
+        "label": "Then it’s Hoseok.",
+        "lead": "hoseok",
+        "req": "!lead_hoseok_open",
+        "canon": true,
+        "alt": true,
+        "then": [
+          {
+            "d": 3,
+            "msg": "namjoon",
+            "x": "Listen to him again. He shut down the moment you asked about Jimin’s temper.",
+            "flag": "lead_hoseok_open"
+          }
+        ]
+      }
+    ]
+  },
+  "dl_round2": {
+    "id": "dl_round2",
+    "order": 1.5,
+    "thread": "namjoon",
+    "req": [
+      "ask_round2",
+      "!lead_jae_open",
+      "!lead_mingyu_open"
+    ],
+    "head": "Choose the next lead",
+    "opts": [
+      {
+        "label": "Jaehyun. He lied to us once already.",
+        "lead": "jae",
+        "canon": true,
+        "alt": true,
+        "then": [
+          {
+            "d": 3,
+            "msg": "namjoon",
+            "x": "His father has agreed to a limited extraction of his phone. It’s in the case."
+          },
+          {
+            "d": 2,
+            "device": "jaehyun",
+            "x": "Lee Jaehyun’s iPhone: limited extraction added to the case.",
+            "flag": "lead_jae_open"
+          }
+        ]
+      },
+      {
+        "label": "Mingyu. He’s the one who sent the lunch photo.",
+        "lead": "mingyu",
+        "canon": true,
+        "alt": true,
+        "then": [
+          {
+            "d": 3,
+            "msg": "namjoon",
+            "x": "Listen to his interview from the 13th again. He talked about the lunch photo and said nothing about last February.",
+            "flag": "lead_mingyu_open"
+          }
+        ]
+      }
+    ]
+  },
+  "dl_round2_next": {
+    "id": "dl_round2_next",
+    "order": 1.6,
+    "thread": "namjoon",
+    "req": [
+      "ask_round2",
+      "ask_round2_next"
+    ],
+    "head": "Reply to Namjoon",
+    "opts": [
+      {
+        "label": "Then it’s Jaehyun.",
+        "lead": "jae",
+        "req": [
+          "!lead_jae_open",
+          "!dev:jaehyun"
+        ],
+        "canon": true,
+        "alt": true,
+        "then": [
+          {
+            "d": 3,
+            "msg": "namjoon",
+            "x": "His father has agreed to a limited extraction of his phone. It’s in the case."
+          },
+          {
+            "d": 2,
+            "device": "jaehyun",
+            "x": "Lee Jaehyun’s iPhone: limited extraction added to the case.",
+            "flag": "lead_jae_open"
+          }
+        ]
+      },
+      {
+        "label": "Then it’s Jaehyun.",
+        "lead": "jae",
+        "req": [
+          "!lead_jae_open",
+          "dev:jaehyun"
+        ],
+        "canon": true,
+        "alt": true,
+        "then": [
+          {
+            "d": 3,
+            "msg": "namjoon",
+            "x": "His phone’s already in the case. Start with where he was that Tuesday night.",
+            "flag": "lead_jae_open"
+          }
+        ]
+      },
+      {
+        "label": "Then it’s Mingyu.",
+        "lead": "mingyu",
+        "req": "!lead_mingyu_open",
+        "canon": true,
+        "alt": true,
+        "then": [
+          {
+            "d": 3,
+            "msg": "namjoon",
+            "x": "Listen to his interview from the 13th again. He talked about the lunch photo and said nothing about last February.",
+            "flag": "lead_mingyu_open"
           }
         ]
       }

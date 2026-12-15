@@ -26,11 +26,14 @@
   },
   "h_photo": {
     "order": 3,
-    "req": "phase:2",
+    "req": [
+      "lead_photo_open",
+      "heard:a_int_jk"
+    ],
     "until": "req:r_photo",
     "steps": [
       "Jungkook’s interview summary mentions a photo posted on 27 January. Who was talking about it that day?",
-      "The group chat “center table 🍽” (on Jimin’s phone and on Hoseok’s) has all of it: who posted, who wrote the caption, who got it taken down.",
+      "The group chat “center table 🍽” on Jimin’s phone has all of it: who posted, who wrote the caption, who got it taken down.",
       "Save Jaehyun's message announcing the post, Jimin's caption, and Jaehyun's message about Taehyung calling. Attach all three to the lead."
     ],
     "id": "h_photo"
@@ -48,7 +51,10 @@
   },
   "h_alibi": {
     "order": 5,
-    "req": "in:taehyung",
+    "req": [
+      "lead_tae_open",
+      "in:taehyung"
+    ],
     "until": "req:r_alibi",
     "steps": [
       "Check Taehyung's messages from the evening of 10 February.",
@@ -59,7 +65,7 @@
   },
   "h_sehyun": {
     "order": 6,
-    "req": "req:r_photo",
+    "req": "sehyun_stage",
     "until": "req:r_sehyun",
     "steps": [
       "You’ve heard the name Sehyun. Look him up. Safari searches the web from his phone, or from Jimin’s or Taehyung’s.",
@@ -190,20 +196,20 @@
     "id": "h_y_motive",
     "steps": [
       "Optional. Yoongi says Saturday was the end of it. Was it?",
-      "Jimin’s chat with “Y.” keeps going after Saturday. His Hidden album has something from July 2024. Hoseok and Taehyung each heard from Yoongi that week.",
-      "Save the July screenshot (Hidden album) or Jimin’s note “Y / 20th”, and one of Yoongi’s messages on the 10th (“i'm done…”). Attach them to the lead."
+      "Jimin’s chat with “Y.” keeps going after Saturday. Hoseok and Taehyung each heard from Yoongi that week.",
+      "Save Jimin’s note “Y / 20th”, or the July screenshot once the lab opens his Hidden album, and one of Yoongi’s messages on the 10th (“i'm done…”). Attach them to the lead."
     ]
   },
   "h_jae_night": {
     "id": "h_jae_night",
-    "order": 31,
+    "order": 8.1,
     "req": [
-      "in:jaehyun",
-      "saved:m:c_lx_squad:lx_sq_wait|seen:m:c_lx_squad:lx_sq_wait|saved:m:c_lx_squad:lx_sq_afk|seen:m:c_lx_squad:lx_sq_afk|saved:m:c_lx_squad:lx_sq_where|seen:m:c_lx_squad:lx_sq_where|saved:m:c_lx_squad:lx_sq_back|seen:m:c_lx_squad:lx_sq_back|saved:m:c_lx_squad:lx_sq_door|seen:m:c_lx_squad:lx_sq_door|saved:m:c_jaehyun_mingyu:lx_al1|seen:m:c_jaehyun_mingyu:lx_al1|saved:m:c_jaehyun_mingyu:lx_al2|seen:m:c_jaehyun_mingyu:lx_al2|saved:m:c_jaehyun_mingyu:lx_al4|seen:m:c_jaehyun_mingyu:lx_al4|saved:m:c_jaehyun_mingyu:lx_al6|seen:m:c_jaehyun_mingyu:lx_al6|saved:m:c_jaehyun_mingyu:lx_al7|seen:m:c_jaehyun_mingyu:lx_al7"
+      "lead_jae_open",
+      "in:jaehyun"
     ],
     "until": "req:r_jae_night",
     "steps": [
-      "Optional. Jaehyun said he was gaming in his room until two. Ask the people he was gaming with.",
+      "Jaehyun said he was gaming in his room until two. Ask the people he was gaming with.",
       "Jaehyun's and Mingyu's phones share a gaming group chat. Read Tuesday from nine o'clock. Then read what Jaehyun asked Mingyu after midnight.",
       "Save one message showing he left the game (“wait 2 min”, “he's afk”, “back. was getting food”) and his message to Mingyu at 00:41. Attach both to the lead."
     ]
@@ -212,10 +218,8 @@
     "id": "h_yoongi",
     "order": 3.1,
     "req": [
-      "phase:2",
       "lead_yoongi_open",
-      "heard:a_int_yoongi",
-      "in:hoseok"
+      "heard:a_int_yoongi"
     ],
     "until": "req:r_yoongi",
     "steps": [
@@ -223,50 +227,99 @@
       "Find the party favors exchange and the messages on 7 February about restocking."
     ]
   },
-  "h_first_recordings": {
-    "id": "h_first_recordings",
-    "order": 2.5,
-    "req": [
-      "req:r_last",
-      "phase:2",
-      "!ask_leads",
-      "!c:dl_leads",
-      "!req:r_photo",
-      "!req:r_yoongi"
-    ],
-    "until": [
-      "heard:a_int_jk",
-      "heard:a_int_yoongi"
-    ],
-    "steps": [
-      "Open Voice Memos on Seokjin’s work phone. Review both Jungkook’s and Yoongi’s interviews before choosing a lead."
-    ]
-  },
-  "h_choose_lead": {
-    "id": "h_choose_lead",
+  "h_choose_0": {
+    "id": "h_choose_0",
     "order": 2.6,
     "req": [
-      "ask_leads",
-      "!c:dl_leads",
-      "!req:r_photo",
-      "!req:r_yoongi"
+      "ask_leads"
     ],
     "until": "c:dl_leads",
     "steps": [
-      "Return to Messages and answer Namjoon. Your choice determines which lead opens first."
+      "Return to Messages and answer Namjoon. Your choice decides which lead you follow next."
     ]
   },
-  "h_followup_recordings": {
-    "id": "h_followup_recordings",
-    "order": 4.1,
+  "h_choose_1": {
+    "id": "h_choose_1",
+    "order": 2.61,
     "req": [
-      "secondary_recordings_open",
-      "!req:r_alibi",
-      "!heard:a_int_tae"
+      "ask_next_1"
     ],
-    "until": "heard:a_int_tae",
+    "until": "c:dl_next_1",
     "steps": [
-      "Review Taehyung’s interview on the work phone before submitting his alibi. Hoseok’s interview is also available now."
+      "Return to Messages and answer Namjoon. Your choice decides which lead you follow next."
+    ]
+  },
+  "h_choose_2": {
+    "id": "h_choose_2",
+    "order": 2.62,
+    "req": [
+      "ask_next_2"
+    ],
+    "until": "c:dl_next_2",
+    "steps": [
+      "Return to Messages and answer Namjoon. Your choice decides which lead you follow next."
+    ]
+  },
+  "h_choose_3": {
+    "id": "h_choose_3",
+    "order": 2.63,
+    "req": [
+      "ask_next_3"
+    ],
+    "until": "c:dl_next_3",
+    "steps": [
+      "Return to Messages and answer Namjoon. Your choice decides which lead you follow next."
+    ]
+  },
+  "h_hoseok": {
+    "id": "h_hoseok",
+    "order": 4.6,
+    "req": [
+      "lead_hoseok_open",
+      "heard:a_int_hoseok"
+    ],
+    "until": "req:r_hoseok",
+    "steps": [
+      "Jimin and Hoseok were texting each other that afternoon. What was happening on the 20th?",
+      "Jimin’s chat with Hoseok, 10 February from 18:24, shows the argument. The same chat and the librarian’s statement place Hoseok after nine.",
+      "Save Jimin’s message about the recommendation letter (18:27) and Hoseok’s “im outside ur room” (22:48). Attach both."
+    ]
+  },
+  "h_choose_r2_0": {
+    "id": "h_choose_r2_0",
+    "order": 7.9,
+    "req": [
+      "ask_round2"
+    ],
+    "until": "c:dl_round2",
+    "steps": [
+      "Return to Messages and answer Namjoon. Your choice decides which lead you follow next."
+    ]
+  },
+  "h_choose_r2_1": {
+    "id": "h_choose_r2_1",
+    "order": 7.91,
+    "req": [
+      "ask_round2_next"
+    ],
+    "until": "c:dl_round2_next",
+    "steps": [
+      "Return to Messages and answer Namjoon. Your choice decides which lead you follow next."
+    ]
+  },
+  "h_mingyu": {
+    "id": "h_mingyu",
+    "order": 8.2,
+    "req": [
+      "lead_mingyu_open",
+      "iv:iv_mingyu",
+      "dev:mingyu"
+    ],
+    "until": "req:r_mingyu",
+    "steps": [
+      "Jimin and Mingyu messaged each other on the afternoon of the 10th. What did Jimin want him to say?",
+      "On Mingyu’s phone: his chat with Jimin at 17:06, then the gaming group chat from 21:00.",
+      "Save Jimin’s message at 17:06 (“you went in alone”) and Mingyu’s “he’s afk lol” at 21:10. Attach both."
     ]
   }
 }

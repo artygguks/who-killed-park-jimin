@@ -29,17 +29,17 @@ ok('Jaehyun chronology: calls 21:03/21:19, corridor 21:11–21:34, alibi request
 
 // 2. Gates: nothing about Jaehyun's night appears before his phone, and the lead needs a discovery.
 const lead = B.requests.r_jae_night;
-assert.equal(lead.optional, true);
-assert.ok(lead.req.includes('in:jaehyun') && lead.req.some(r => /seen:m:c_lx_squad/.test(r)));
+assert.ok(!lead.optional, 'Jaehyun’s night is his second-round lead');
+assert.ok(lead.req.includes('lead_jae_open') && lead.req.includes('in:jaehyun') && lead.req.some(r => /seen:m:c_lx_squad/.test(r)));
 for (const g of lead.groups) for (const k of g.any) { const [, c, id] = k.split(':'); assert.ok(msg(c, id), 'missing ' + k); }
-for (const id of ['c_lx_squad']) assert.equal(JSON.stringify(B.convs[id].req.slice(0, 5)), JSON.stringify(['ev:e_witness_phones', 'req:r_social', 'view:d_cctv_2025', 'iv:iv_jaehyun', 'iv:iv_mingyu']));
+for (const id of ['c_lx_squad']) assert.equal(JSON.stringify(B.convs[id].req), JSON.stringify(['dev:jaehyun|dev:mingyu']), 'the gaming chat arrives with either phone');
 assert.ok(B.convs.c_lx_squad.msgs.every(m => m.t <= B.devices.jaehyun.now && m.t <= B.devices.mingyu.now));
 for (const d of ['lx_d_doors', 'lx_d_ahn']) assert.ok(B.docs[d].req.includes('req:r_jae_night') && B.docs[d].req.includes(d==='lx_d_doors'?'jae_doors_delivered':'jae_ahn_delivered'));
 assert.ok(B.notes.lx_n_jh_ahn.lock.pw.every(p => doors.includes(p)), 'note password is in the door log');
 const counsel = B.interviews.iv_jaehyun.addenda.find(a => a.id === 'lx_counsel');
 assert.ok(counsel.req.includes('req:r_jae_night')&&counsel.req.includes('view:lx_d_doors')&&counsel.req.includes('view:lx_d_ahn'));
 assert.ok(B.interviews.iv_jaehyun.addenda.find(a => a.id === 'lx_calls').sources[1].every(k => !B.convs.c_jimin_jaehyun.msgs.find(m => 'm:c_jimin_jaehyun:' + m.id === k).del), 'early supplement uses messages visible on Jimin’s phone');
-ok('Jaehyun gates: optional lead after his phone and a discovery; explanation only after the lead');
+ok('Jaehyun gates: his lead after his phone and a discovery; explanation only after the lead');
 
 // 3. Jimin curated his own phone: the threats are deleted there, visible on the recipients' phones.
 for (const [c, p, dev] of [['c_jimin_jaehyun', 'mot_j', 'jaehyun'], ['c_jimin_mingyu', 'mot_m', 'mingyu']]) {
@@ -58,7 +58,7 @@ ok('Jimin: threats deleted on his phone, father’s order visible, 2025 cover st
 for (const path of ['canon', 'alt']) {
   const r = N.solve({ path });
   assert.ok(r.flags['ending:' + path], path);
-  assert.ok(r.flags['req:r_jae_night'], 'optional lead reachable on ' + path);
+  assert.ok(r.flags['req:r_jae_night'] && r.flags['req:r_mingyu'], 'second-round leads reachable on ' + path);
 }
-ok('Both endings solve; the optional Jaehyun lead is reachable');
+ok('Both endings solve; Jaehyun’s and Mingyu’s leads are reachable');
 console.log('PASS: supporting lore chronology, gates and endings.');

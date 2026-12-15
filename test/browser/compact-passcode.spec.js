@@ -45,7 +45,11 @@ async function checkKeypad(browser, { width, height, mobile, language }) {
       NS.ui.renderAll();
       NS.ui.unlockAttempt();
     }, language);
-    if (height !== startingHeight) await page.setViewportSize({ width, height });
+    if (height !== startingHeight) {
+      await page.setViewportSize({ width, height });
+      // The phone is refitted on the next animation frame after a resize (os.js fitViewport); measure after it.
+      await page.evaluate(() => new Promise(done => requestAnimationFrame(() => requestAnimationFrame(done))));
+    }
 
     const keypad = page.locator('.pass.on');
     const checkLayout = async stage => {

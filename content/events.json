@@ -35,13 +35,7 @@
   "e_h_in": {
     "order": 2,
     "when": "visit:hoseok|in:hoseok",
-    "do": [
-      {
-        "d": 8,
-        "msg": "namjoon",
-        "x": "The backup includes his messages and a few other apps. Check his copy of the group chat against Jimin's."
-      }
-    ],
+    "do": [],
     "id": "e_h_in"
   },
   "e_t_in": {
@@ -559,28 +553,6 @@
     ],
     "id": "e_doubt3"
   },
-  "e_witness_phones": {
-    "id": "e_witness_phones",
-    "order": 19,
-    "when": [
-      "req:r_social",
-      "view:d_cctv_2025",
-      "iv:iv_jaehyun",
-      "iv:iv_mingyu"
-    ],
-    "do": [
-      {
-        "d": 1,
-        "device": "jaehyun",
-        "x": "Lee Jaehyun’s iPhone: limited extraction added to the case."
-      },
-      {
-        "d": 2,
-        "device": "mingyu",
-        "x": "Kim Mingyu’s iPhone: limited extraction added to the case."
-      }
-    ]
-  },
   "e_return_jimin": {
     "id": "e_return_jimin",
     "order": 1.5,
@@ -617,35 +589,13 @@
       }
     ]
   },
-  "e_recordings_reviewed": {
-    "id": "e_recordings_reviewed",
-    "order": 18,
-    "when": [
-      "req:r_last",
-      "heard:a_int_jk",
-      "heard:a_int_yoongi",
-      "!req:r_photo",
-      "!req:r_yoongi",
-      "!c:dl_leads"
-    ],
-    "do": [
-      {
-        "d": 2,
-        "msg": "namjoon",
-        "x": "You’ve reviewed Jungkook’s and Yoongi’s interviews. Which lead do you want to follow first?"
-      },
-      {
-        "d": 1,
-        "flag": "ask_leads"
-      }
-    ]
-  },
   "e_y_alibi": {
     "order": 20,
     "when": [
       "req:r_yoongi",
       "req:r_social",
-      "phase:6"
+      "phase:6",
+      "lead_jae_reported|lead_mingyu_reported"
     ],
     "id": "e_y_alibi",
     "do": [
@@ -668,54 +618,335 @@
       }
     ]
   },
-  "e_next_yoongi": {
-    "id": "e_next_yoongi",
-    "order": 21,
+  "e_next_1": {
+    "id": "e_next_1",
+    "order": 21.1,
     "when": [
-      "lead_photo_reported",
-      "!lead_yoongi_open",
-      "!req:r_yoongi"
+      "c:dl_leads",
+      "lead_photo_reported|lead_yoongi_reported",
+      "!lead_photo_open|lead_photo_reported",
+      "!lead_yoongi_open|lead_yoongi_reported",
+      "!lead_tae_open|lead_tae_reported",
+      "!lead_hoseok_open|lead_hoseok_reported",
+      "!lead_photo_reported|!lead_yoongi_reported|!lead_tae_reported|!lead_hoseok_reported"
     ],
     "do": [
       {
         "d": 2,
         "msg": "namjoon",
-        "x": "Good. Let’s pick up Yoongi’s lead now. Check his messages against what he told us.",
-        "flag": "lead_yoongi_open"
+        "x": "Good. Who do you want to look at next?",
+        "flag": "ask_next_1"
       }
     ]
   },
-  "e_next_photo": {
-    "id": "e_next_photo",
-    "order": 21,
+  "e_next_2": {
+    "id": "e_next_2",
+    "order": 21.2,
     "when": [
-      "lead_yoongi_reported",
-      "!lead_photo_open",
-      "!req:r_photo"
+      "c:dl_next_1",
+      "!lead_photo_open|lead_photo_reported",
+      "!lead_yoongi_open|lead_yoongi_reported",
+      "!lead_tae_open|lead_tae_reported",
+      "!lead_hoseok_open|lead_hoseok_reported",
+      "!lead_photo_reported|!lead_yoongi_reported|!lead_tae_reported|!lead_hoseok_reported"
     ],
     "do": [
       {
         "d": 2,
         "msg": "namjoon",
-        "x": "Now the photo. I’ve added Jaehyun’s first interview to your recordings. Review it before you question him again.",
-        "flag": "lead_photo_open"
+        "x": "Where do you want to go from here?",
+        "flag": "ask_next_2"
       }
     ]
   },
-  "e_secondary_recordings": {
-    "id": "e_secondary_recordings",
-    "order": 21,
+  "e_next_3": {
+    "id": "e_next_3",
+    "order": 21.3,
     "when": [
-      "lead_photo_reported",
-      "lead_yoongi_reported",
-      "!secondary_recordings_open"
+      "c:dl_next_2",
+      "!lead_photo_open|lead_photo_reported",
+      "!lead_yoongi_open|lead_yoongi_reported",
+      "!lead_tae_open|lead_tae_reported",
+      "!lead_hoseok_open|lead_hoseok_reported",
+      "!lead_photo_reported|!lead_yoongi_reported|!lead_tae_reported|!lead_hoseok_reported"
     ],
     "do": [
       {
         "d": 2,
         "msg": "namjoon",
-        "x": "We’ve got both leads on file. I’ve added Hoseok’s and Taehyung’s interviews. Go over their accounts before we move on.",
-        "flag": "secondary_recordings_open"
+        "x": "That leaves one.",
+        "flag": "ask_next_3"
+      }
+    ]
+  },
+  "e_sehyun_stage": {
+    "id": "e_sehyun_stage",
+    "order": 21.5,
+    "when": [
+      "lead_photo_reported",
+      "lead_yoongi_reported",
+      "lead_tae_reported",
+      "lead_hoseok_reported"
+    ],
+    "do": [
+      {
+        "d": 3,
+        "msg": "namjoon",
+        "x": "That’s everyone we spoke to that first week. Every one of them had a reason to be angry with him. None of it puts anyone on that roof."
+      },
+      {
+        "d": 3,
+        "notify": {
+          "app": "evidence",
+          "title": "Evidence",
+          "x": "The lab has opened the Hidden album on Park Jimin’s iPhone.",
+          "go": {
+            "dev": "jimin",
+            "app": "photos",
+            "r": {
+              "v": "album",
+              "id": "Hidden"
+            }
+          },
+          "kind": "device"
+        },
+        "flag": "hidden_album_open"
+      },
+      {
+        "d": 4,
+        "msg": "namjoon",
+        "x": "The lab got into his Hidden album. Whatever he kept there, he kept from everyone.",
+        "flag": "sehyun_stage"
+      }
+    ]
+  },
+  "e_tae_phone": {
+    "id": "e_tae_phone",
+    "order": 3.1,
+    "when": [
+      "lead_tae_open",
+      "heard:a_int_tae",
+      "!dev:taehyung"
+    ],
+    "do": [
+      {
+        "d": 2,
+        "me": "namjoon",
+        "x": "I want to see his phone."
+      },
+      {
+        "d": 3,
+        "msg": "namjoon",
+        "x": "I’ll ask him."
+      },
+      {
+        "d": 1,
+        "clock": "2026-02-14T15:20",
+        "phase": 3
+      },
+      {
+        "d": 4,
+        "msg": "namjoon",
+        "x": "He brought it in this afternoon, but he wouldn’t say the passcode out loud."
+      },
+      {
+        "d": 3,
+        "msg": "namjoon",
+        "x": "He said: “You’ll find it. It’s the day I stopped being his friend.”"
+      },
+      {
+        "d": 2,
+        "device": "taehyung",
+        "x": "Kim Taehyung’s iPhone has been added to the case. No passcode given."
+      }
+    ]
+  },
+  "e_hoseok_backup": {
+    "id": "e_hoseok_backup",
+    "order": 3.2,
+    "when": [
+      "lead_hoseok_open",
+      "heard:a_int_hoseok",
+      "!dev:hoseok"
+    ],
+    "do": [
+      {
+        "d": 2,
+        "me": "namjoon",
+        "x": "I want to go through Hoseok’s backup."
+      },
+      {
+        "d": 1,
+        "clock": "2026-02-14T09:30"
+      },
+      {
+        "d": 4,
+        "msg": "namjoon",
+        "x": "The lab’s done with it. It’s in the case now."
+      },
+      {
+        "d": 2,
+        "device": "hoseok",
+        "x": "Jung Hoseok’s partial backup has been added to the case."
+      }
+    ]
+  },
+  "e_done_photo": {
+    "id": "e_done_photo",
+    "order": 20.5,
+    "when": [
+      "lead_photo_open",
+      "req:r_photo",
+      "iv:iv_jaehyun",
+      "!lead_photo_reported"
+    ],
+    "do": [
+      {
+        "d": 2,
+        "me": "namjoon",
+        "x": "Jaehyun admits it now. He sat through the whole thing with his father next to him."
+      },
+      {
+        "d": 4,
+        "msg": "namjoon",
+        "x": "So Jungkook read that table right.",
+        "flag": "lead_photo_reported"
+      }
+    ]
+  },
+  "e_done_yoongi": {
+    "id": "e_done_yoongi",
+    "order": 20.5,
+    "when": [
+      "lead_yoongi_open",
+      "req:r_yoongi",
+      "iv:iv_yoongi",
+      "!lead_yoongi_reported"
+    ],
+    "do": [
+      {
+        "d": 2,
+        "me": "namjoon",
+        "x": "Yoongi told me about July. A sophomore on the floor at the sea house, and Jimin wouldn’t take her to hospital."
+      },
+      {
+        "d": 4,
+        "msg": "namjoon",
+        "x": "That’s the part he couldn’t afford to have come out. I’m still waiting on Min Corporation.",
+        "flag": "lead_yoongi_reported"
+      }
+    ]
+  },
+  "e_done_tae": {
+    "id": "e_done_tae",
+    "order": 20.5,
+    "when": [
+      "lead_tae_open",
+      "req:r_alibi",
+      "iv:iv_taehyung",
+      "!lead_tae_reported"
+    ],
+    "do": [
+      {
+        "d": 2,
+        "me": "namjoon",
+        "x": "Taehyung told me why he said he was alone that night. He wanted Jungkook kept out of it."
+      },
+      {
+        "d": 4,
+        "msg": "namjoon",
+        "x": "Then he lied to protect a sixteen-year-old. I can live with that one.",
+        "flag": "lead_tae_reported"
+      }
+    ]
+  },
+  "e_done_hoseok": {
+    "id": "e_done_hoseok",
+    "order": 20.5,
+    "when": [
+      "lead_hoseok_open",
+      "req:r_hoseok",
+      "iv:iv_hoseok",
+      "!lead_hoseok_reported"
+    ],
+    "do": [
+      {
+        "d": 2,
+        "me": "namjoon",
+        "x": "Hoseok finally said it. Jimin would shut him down in front of the others, and Hoseok would be the one to say sorry."
+      },
+      {
+        "d": 4,
+        "msg": "namjoon",
+        "x": "That’s a reason to finally say no to him. It’s also a reason to lose his temper.",
+        "flag": "lead_hoseok_reported"
+      }
+    ]
+  },
+  "e_footage_three": {
+    "id": "e_footage_three",
+    "order": 22,
+    "when": [
+      "footage_delivered",
+      "view:d_cctv_2025"
+    ],
+    "do": [
+      {
+        "d": 2,
+        "me": "namjoon",
+        "x": "The analysis has three of them going in five minutes after Sehyun. Jimin, and most likely Mingyu and Jaehyun."
+      },
+      {
+        "d": 4,
+        "msg": "namjoon",
+        "x": "Then they’re next. Which one first?",
+        "flag": "ask_round2"
+      }
+    ]
+  },
+  "e_round2_next": {
+    "id": "e_round2_next",
+    "order": 22.1,
+    "when": [
+      "ask_round2",
+      "c:dl_round2",
+      "lead_jae_reported|lead_mingyu_reported",
+      "!lead_jae_open|lead_jae_reported",
+      "!lead_mingyu_open|lead_mingyu_reported",
+      "!lead_jae_reported|!lead_mingyu_reported"
+    ],
+    "do": [
+      {
+        "d": 3,
+        "msg": "namjoon",
+        "x": "That leaves the other one from the footage.",
+        "flag": "ask_round2_next"
+      }
+    ]
+  },
+  "e_mingyu_phone": {
+    "id": "e_mingyu_phone",
+    "order": 22.2,
+    "when": [
+      "lead_mingyu_open",
+      "iv:iv_mingyu",
+      "!dev:mingyu"
+    ],
+    "do": [
+      {
+        "d": 2,
+        "me": "namjoon",
+        "x": "I want Mingyu’s phone."
+      },
+      {
+        "d": 4,
+        "msg": "namjoon",
+        "x": "His mother has signed the consent. It’s in the case."
+      },
+      {
+        "d": 2,
+        "device": "mingyu",
+        "x": "Kim Mingyu’s iPhone: limited extraction added to the case."
       }
     ]
   }

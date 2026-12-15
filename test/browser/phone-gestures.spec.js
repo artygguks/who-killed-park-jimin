@@ -55,7 +55,16 @@ async function run(browser) {
     await page.touchscreen.tap(point.x, point.y);
     await page.waitForTimeout(450);
   };
-  const wait = (fn, arg) => page.waitForFunction(fn, arg, { timeout: 8000 });
+  // The page runs on Playwright's fake clock: a wait must let that clock move, or a timer-driven step (an unlock
+  // animation, a device switch) can sit frozen while real time runs out. Advance it in small steps while polling.
+  const wait = async (fn, arg) => {
+    for (let i = 0; i < 80; i++) {
+      if (await page.evaluate(fn, arg)) return;
+      await page.clock.runFor(100);
+      await page.waitForTimeout(25);
+    }
+    throw new Error('Timed out waiting for ' + String(fn).slice(0, 120));
+  };
   const shown = selector => locate(selector).waitFor({ state: 'visible', timeout: 8000 });
   const app = name => `.app-ic[data-app="${name}"]`;
   const closeControlCentre = async () => {

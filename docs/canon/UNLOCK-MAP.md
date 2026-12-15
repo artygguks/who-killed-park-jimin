@@ -1,5 +1,7 @@
 # Unlock map: devices, leads, events and interviews
 
+> **December 14:** the first week now runs one suspect at a time, in the reader's order. Hoseok's backup, Taehyung's phone and every suspect interview arrive only with their chosen lead; `r_hoseok` is new; the Hidden album opens when the first week closes. See [INVESTIGATION-FLOW.md](INVESTIGATION-FLOW.md), which supersedes §3–§6 below for the first week.
+>
 > December 12 update. See [the release audit](AUDIT-2026-12.md) §13 and [current proof groups](EDITORIAL-111.md#release-proof-groups) for all 14 leads. This older reference predates the two optional motive leads and the expanded witness phones.
 
 Status: analysis document for issue #5. No game content was changed to produce it.

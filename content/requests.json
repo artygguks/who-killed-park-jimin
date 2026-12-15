@@ -40,38 +40,44 @@
       {
         "d": 3,
         "me": "namjoon",
+        "x": "He’d asked Hoseok to come by after nine. Hoseok texted him at 21:12 asking where he was."
+      },
+      {
+        "d": 3,
+        "me": "namjoon",
         "id": "t_alone",
         "x": "He left a little after nine. Alone. No outgoing messages after that."
       },
       {
         "d": 4,
         "msg": "namjoon",
-        "x": "Jung Hoseok says he arrived just after nine. Their usual table was empty. He didn't see Jimin leave."
-      },
-      {
-        "d": 3,
-        "msg": "namjoon",
-        "x": "He’s given us a backup of his phone. He wants to help."
+        "x": "Hoseok’s on my list. I’ll ask him what time he got there."
       },
       {
         "d": 1,
         "clock": "2026-02-13T23:10"
       },
       {
-        "d": 2,
-        "device": "hoseok",
-        "x": "Jung Hoseok’s partial backup has been added to the case."
+        "d": 3,
+        "msg": "namjoon",
+        "x": "Hoseok told us the same thing this afternoon. Just after nine, their usual table empty, and nobody saw Jimin leave."
       },
       {
-        "d": 4,
+        "d": 3,
         "msg": "namjoon",
-        "x": "I’ve put Jungkook’s and Yoongi’s interviews on your work phone. Their summaries will be in Case Files once you’ve reviewed them."
+        "x": "He gave us a backup of his phone. It’s with the lab."
       },
       {
         "d": 5,
         "msg": "namjoon",
-        "x": "Start with those two recordings. Then we’ll decide which lead to follow first.",
-        "phase": 2
+        "x": "Two others stood out in the interviews. Jeon Jungkook, the scholarship student someone photographed eating alone. And Min Yoongi: he’s in Jimin’s phone under one letter and says they barely spoke."
+      },
+      {
+        "d": 3,
+        "msg": "namjoon",
+        "x": "Who do you want to start with?",
+        "phase": 2,
+        "flag": "ask_leads"
       }
     ],
     "id": "r_last"
@@ -81,8 +87,7 @@
     "req": [
       "phase:2",
       "lead_photo_open",
-      "heard:a_int_jk",
-      "in:hoseok"
+      "heard:a_int_jk"
     ],
     "title": "The cafeteria photo",
     "ask": "Jungkook says someone photographed him eating alone on 27 January and posted it with a cruel caption.",
@@ -124,42 +129,9 @@
         "x": "Taehyung again."
       },
       {
-        "d": 3,
-        "notify": {
-          "app": "evidence",
-          "title": "Evidence",
-          "x": "The lab has opened the Hidden album on Park Jimin’s iPhone.",
-          "go": {
-            "dev": "jimin",
-            "app": "photos",
-            "r": {
-              "v": "album",
-              "id": "Hidden"
-            }
-          },
-          "kind": "device"
-        }
-      },
-      {
         "d": 4,
         "msg": "namjoon",
-        "x": "He told us Jimin “got what he deserved.” He’s angry about something older than a photo. I asked him for his phone."
-      },
-      {
-        "d": 3,
-        "msg": "namjoon",
-        "x": "He handed it over, but he wouldn’t say the passcode out loud. He said: “You’ll find it. It’s the day I stopped being his friend.”"
-      },
-      {
-        "d": 1,
-        "clock": "2026-02-14T15:20",
-        "phase": 3
-      },
-      {
-        "d": 2,
-        "device": "taehyung",
-        "x": "Kim Taehyung’s iPhone has been added to the case. No passcode given.",
-        "flag": "lead_photo_reported"
+        "x": "Jaehyun told us he didn’t have the login. His interview is on your work phone if you want to put that to him."
       }
     ],
     "id": "r_photo"
@@ -169,8 +141,7 @@
     "req": [
       "phase:2",
       "lead_yoongi_open",
-      "heard:a_int_yoongi",
-      "in:hoseok"
+      "heard:a_int_yoongi"
     ],
     "title": "Min Yoongi’s part",
     "ask": "What Yoongi supplied to Jimin, and what they discussed on 7 February.",
@@ -205,8 +176,7 @@
       {
         "d": 3,
         "msg": "namjoon",
-        "x": "I'll request the seating plan from Min Corporation. They may take a while to respond.",
-        "flag": "lead_yoongi_reported"
+        "x": "I'll request the seating plan from Min Corporation. They may take a while to respond."
       }
     ],
     "id": "r_yoongi"
@@ -214,9 +184,8 @@
   "r_alibi": {
     "order": 4,
     "req": [
+      "lead_tae_open",
       "in:taehyung",
-      "lead_photo_reported",
-      "lead_yoongi_reported",
       "heard:a_int_tae"
     ],
     "title": "The night of February 10",
@@ -245,7 +214,7 @@
       {
         "d": 2,
         "msg": "namjoon",
-        "x": "Keycards agree. Taehyung badged into Hall B at 18:41 and didn’t come out until 07:12. Jungkook signed in at Building C at 20:58."
+        "x": "I checked with the dorm office. Taehyung badged into Hall B at 18:41 and didn’t come out until 07:12. Jungkook signed in at Building C at 20:58."
       },
       {
         "d": 3,
@@ -255,20 +224,79 @@
       {
         "d": 4,
         "msg": "namjoon",
-        "x": "Agreed. Keep looking through his phone anyway. We still need to understand his relationship with Jimin."
-      },
-      {
-        "d": 3,
-        "msg": "namjoon",
-        "x": "Check the earlier interviews as well.",
+        "x": "Agreed. Keep looking through his phone anyway. We still need to understand his relationship with Jimin.",
         "flag": "alibi_reported"
       }
     ],
     "id": "r_alibi"
   },
+  "r_hoseok": {
+    "order": 4.5,
+    "req": [
+      "lead_hoseok_open",
+      "heard:a_int_hoseok",
+      "dev:hoseok"
+    ],
+    "title": "What Hoseok was going to say",
+    "ask": "Jimin was waiting for Hoseok. What were they going to talk about, and where was Hoseok after nine?",
+    "brief": "Hoseok says he went to the library to meet Jimin and never found him. Show **what they were arguing about that day** and **where Hoseok was after nine**.",
+    "groups": [
+      {
+        "label": "What they were arguing about",
+        "any": [
+          "m:c_jh:mot_h1",
+          "m:c_jh:mot_h2",
+          "m:c_jh:mot_h3",
+          "m:c_jh:mot_h4",
+          "m:c_jh:mot_h5",
+          "m:c_jh:mot_h6",
+          "m:c_jh:mot_h7",
+          "notes:n_h_motive"
+        ]
+      },
+      {
+        "label": "Where Hoseok was after nine",
+        "any": [
+          "m:c_jh:here",
+          "m:c_jh:n34",
+          "m:c_jh:n36",
+          "m:c_jh:sleep",
+          "docs:d_stmt_librarian"
+        ]
+      }
+    ],
+    "success": [
+      {
+        "d": 2,
+        "me": "namjoon",
+        "x": "They’d been arguing since six. Jimin wanted him to give up his audition on the 20th and drive everyone to the party. Hoseok had decided to keep it."
+      },
+      {
+        "d": 3,
+        "me": "namjoon",
+        "x": "He reached the library at 21:12 and the librarian saw him leave a few minutes later. Then one text at 21:40, and nothing until he’s outside Jimin’s door at 22:48."
+      },
+      {
+        "d": 4,
+        "msg": "namjoon",
+        "x": "So he went there angry, and for most of those ninety minutes we only have his word."
+      },
+      {
+        "d": 4,
+        "msg": "namjoon",
+        "x": "He kept texting Jimin until half past eleven. I can’t tell yet if that’s worry or an alibi."
+      }
+    ],
+    "id": "r_hoseok"
+  },
   "r_sehyun": {
     "order": 5,
     "req": [
+      "sehyun_stage",
+      "lead_photo_reported",
+      "lead_yoongi_reported",
+      "lead_tae_reported",
+      "lead_hoseok_reported",
       "req:r_photo",
       "read:c_jt|view:d_stmt_jk|view:n_tae_letter|search:sehyun|heard:a_int_jk",
       "req:r_alibi",
@@ -387,8 +415,8 @@
     "success": [
       {
         "d": 2,
-        "msg": "namjoon",
-        "x": "He contacted the counselling office in December. Automatic reply. Then he requested a transfer in January and they told him to wait."
+        "me": "namjoon",
+        "x": "He wrote to the counselling office in December and got an automatic reply. In January he asked for a transfer, and they told him to wait."
       },
       {
         "d": 3,
@@ -480,11 +508,6 @@
       {
         "d": 3,
         "msg": "namjoon",
-        "x": "Check the timestamps in the recovered footage."
-      },
-      {
-        "d": 3,
-        "msg": "namjoon",
         "doc": "d_cctv_2025",
         "x": "I've attached the footage analysis. Check it against the statements.",
         "flag": "footage_delivered"
@@ -492,13 +515,8 @@
       {
         "d": 5,
         "msg": "namjoon",
-        "x": "There is also an archive access log. Compare it with the original file."
-      },
-      {
-        "d": 2,
-        "msg": "namjoon",
         "doc": "d_access_log",
-        "x": "Access log.",
+        "x": "The archive also sent the access log for the image of Sehyun’s phone.",
         "flag": "access_log_delivered"
       },
       {
@@ -519,9 +537,69 @@
     ],
     "id": "r_social"
   },
+  "r_mingyu": {
+    "order": 7.5,
+    "req": [
+      "lead_mingyu_open",
+      "iv:iv_mingyu",
+      "dev:mingyu"
+    ],
+    "title": "What Jimin wanted from Mingyu",
+    "ask": "On the afternoon Jimin died, he and Mingyu argued about last February. What did Jimin want, and where was Mingyu that night?",
+    "brief": "Mingyu says he spent Tuesday evening in his room. Show **what Jimin was asking him to do** and **where Mingyu was after nine**.",
+    "groups": [
+      {
+        "label": "What Jimin was asking of him",
+        "any": [
+          "m:c_jimin_mingyu:mot_m4",
+          "m:c_jimin_mingyu:mot_m5",
+          "m:c_jimin_mingyu:mot_m7",
+          "notes:n_mg_motive"
+        ]
+      },
+      {
+        "label": "Where Mingyu was after nine",
+        "any": [
+          "m:c_lx_squad:lx_sq06",
+          "m:c_lx_squad:lx_sq10",
+          "m:c_lx_squad:lx_sq_where",
+          "m:c_lx_squad:lx_sq_door",
+          "m:c_jaehyun_mingyu:lx_al9"
+        ]
+      }
+    ],
+    "success": [
+      {
+        "d": 2,
+        "me": "namjoon",
+        "x": "Jimin wanted Mingyu to say he went into that building alone last February. Mingyu told him he wouldn’t take it for the three of them."
+      },
+      {
+        "d": 3,
+        "me": "namjoon",
+        "x": "Their squad chat has him in a game with Dowon and Jaehyun from nine to about a quarter to ten. He’s the one who noticed Jaehyun had gone."
+      },
+      {
+        "d": 4,
+        "msg": "namjoon",
+        "x": "That’s messages in a chat, not him in his room. At best it covers part of the evening."
+      },
+      {
+        "d": 4,
+        "msg": "namjoon",
+        "x": "And he heard Jaehyun’s door shut at nine.",
+        "flag": "lead_mingyu_reported"
+      }
+    ],
+    "id": "r_mingyu"
+  },
   "r_contra": {
     "order": 8,
-    "req": "req:r_social",
+    "req": [
+      "req:r_social",
+      "lead_jae_reported",
+      "lead_mingyu_reported"
+    ],
     "title": "Something doesn’t add up",
     "ask": "Compare the dates of the statements and records. Was information known before it was officially obtained?",
     "brief": "Go back over what you’ve found: what was written, what was kept, and when.\n\nShow **something that was known before any record of it**, and **a record that shows it couldn’t have been known then**.",
@@ -743,9 +821,9 @@
   "r_photo_date": {
     "order": 11,
     "req": [
+      "lead_tae_open",
       "in:taehyung",
-      "lead_photo_reported",
-      "lead_yoongi_reported"
+      "req:r_alibi"
     ],
     "title": "The date on the car photo",
     "ask": "Does the picture circulating outside school belong to February?",
@@ -795,7 +873,7 @@
   },
   "r_y_motive": {
     "order": 13,
-    "req": "req:r_yoongi",
+    "req": "iv:iv_yoongi",
     "id": "r_y_motive",
     "title": "What Jimin had on Yoongi",
     "ask": "What Jimin was holding over Yoongi, and how Yoongi answered it.",
@@ -849,8 +927,8 @@
   "r_jae_night": {
     "order": 14,
     "id": "r_jae_night",
-    "optional": true,
     "req": [
+      "lead_jae_open",
       "in:jaehyun",
       "saved:m:c_lx_squad:lx_sq_wait|seen:m:c_lx_squad:lx_sq_wait|saved:m:c_lx_squad:lx_sq_afk|seen:m:c_lx_squad:lx_sq_afk|saved:m:c_lx_squad:lx_sq_where|seen:m:c_lx_squad:lx_sq_where|saved:m:c_lx_squad:lx_sq_back|seen:m:c_lx_squad:lx_sq_back|saved:m:c_lx_squad:lx_sq_door|seen:m:c_lx_squad:lx_sq_door|saved:m:c_jaehyun_mingyu:lx_al1|seen:m:c_jaehyun_mingyu:lx_al1|saved:m:c_jaehyun_mingyu:lx_al2|seen:m:c_jaehyun_mingyu:lx_al2|saved:m:c_jaehyun_mingyu:lx_al4|seen:m:c_jaehyun_mingyu:lx_al4|saved:m:c_jaehyun_mingyu:lx_al6|seen:m:c_jaehyun_mingyu:lx_al6|saved:m:c_jaehyun_mingyu:lx_al7|seen:m:c_jaehyun_mingyu:lx_al7"
     ],
@@ -927,7 +1005,8 @@
       {
         "d": 5,
         "msg": "namjoon",
-        "x": "Ask him about the appointment book first. Ahn says she found it on her desk."
+        "x": "Ask him about the appointment book first. Ahn says she found it on her desk.",
+        "flag": "lead_jae_reported"
       }
     ]
   }

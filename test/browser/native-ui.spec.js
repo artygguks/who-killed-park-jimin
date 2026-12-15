@@ -36,6 +36,7 @@ async function check(browser,width,height,lang,theme) {
     await page.evaluate(()=>{
       const s=NS.S;
       for(const n of [1,2,3,4,5,6])s.flags['phase:'+n]=true;
+      s.flags.footage_delivered=true; // the 2025 analysis is listed once Namjoon has sent it (r_social)
       for(const key of ['photos:p_jeju_group','docs:d_cctv_2025']){
         s.savedOrder.push(key);s.saved[key]={note:''};
       }
@@ -47,7 +48,8 @@ async function check(browser,width,height,lang,theme) {
     await find('[data-a=caseSearch]').click();
     await find('[data-efilter]').fill('xxxxzzzz');
     assert.equal(await find('.ex-row:visible').count(),0);
-    await find('[data-efilter]').fill(lang==='en'?'cam 04':lang==='fr'?'caméra 04':'cámara 04');
+    // The approved 2025 frames come from camera 01 (c771570, 5023e72); the search must find them in every language.
+    await find('[data-efilter]').fill(lang==='en'?'cam 01':lang==='fr'?'caméra 01':'cámara 01');
     assert.equal(await find('.ex-row:visible').count(),1);
     await find('[data-a=inspectSaved]:visible').click();
     const images=find('.ex-film button');
