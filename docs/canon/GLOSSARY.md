@@ -99,7 +99,7 @@ hyung, oppa, -ah / -ie suffixes (Jimin-ah, jihyunie, hobi), hagwon, Hanseong, So
 
 ## Native-usage pass (January 2027)
 
-Method: patterns checked over every FR and ES record. Read in full: about two thirds of the private conversations, all Instagram posts, all interviews and message exchanges, the interface. Still to read line by line: the remaining conversations, X, Reddit, recordings, documents, mails, notes, web pages and photo captions. Checked against published usage (justice.fr on witness interviews; studies of teenagers' messages in French and Spanish). The author's own French was not edited.
+Method: patterns checked over every FR and ES record, then every table read in full in FR and ES (private conversations, Instagram, X, Reddit, recordings, mails, documents, notes, web pages, photo captions, board, hints, dialogues, endings, interface). English source texts read in full for idiom and errors; each character keeps their own usage (*mum* or *mom*). Quotations in hints, timeline and profiles were matched against the messages they quote. No native speaker has reviewed the result. Checked against published usage (justice.fr on witness interviews; studies of teenagers' messages in French and Spanish). The author's own French was not edited.
 
 - **ES, same-day past:** European Spanish takes the perfect with *hoy, esta mañana, esta semana* ("esta mañana **hemos ido**", not "fuimos"). Simple past for finished periods.
 - **ES, approximate time:** "sobre las once", not "como a las once". *Andar*, not *caminar*, in speech.
