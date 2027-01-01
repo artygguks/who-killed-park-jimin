@@ -114,4 +114,6 @@ All fixes are in EN, FR and ES. "Branches" = `test/dialogue-branches.js`; "read"
 
 **Read by hand:** every line of the seven interviews and all message exchanges, assembled by branch, in the three languages.
 
-**Limits:** Chromium only, no physical phone. Ease of reading by native speakers was not tested with people. Witness tone does not carry over from one interview to the next. Old transcripts keep the wording they were played with.
+**Follow-up (same day).** In a confrontation the heading filled the reply panel and pushed every reply below the screen, in all browsers. Fixed; `test/browser/interview-layout.spec.js` checks that replies are visible, at four sizes in three languages. Full playthroughs also pass in WebKitGTK 2.52 (Safari's engine family) in EN, FR and ES.
+
+**Limits:** no physical iPhone. Ease of reading by native speakers was not tested with people. Witness tone does not carry over from one interview to the next. Old transcripts keep the wording they were played with.
