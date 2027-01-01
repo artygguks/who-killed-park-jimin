@@ -1447,6 +1447,16 @@
           "source": "Seokjin?",
           "value": "Seokjin?"
         }
+      },
+      "posts/po_shelf/x": {
+        "fr": {
+          "source": "Lost property: Please collect it from the library desk. 🐸",
+          "value": "Objets trouvés : à récupérer à l’accueil du CDI. 🐸"
+        },
+        "es": {
+          "source": "Lost property: Please collect it from the library desk. 🐸",
+          "value": "Objetos perdidos: recogedlos en el mostrador de la biblioteca. 🐸"
+        }
       }
     },
     "clockStages": [
