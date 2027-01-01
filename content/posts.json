@@ -356,32 +356,38 @@
     "app": "glimpse",
     "by": "pf_tae",
     "t": "2025-10-21T20:00",
-    "imgs": [
-      "p_t_film1",
-      "p_ta_preview_read"
-    ],
     "x": "",
     "likes": 41,
-    "id": "po_t1"
+    "id": "po_t1",
+    "imgs": [
+      "p_studio_myd8z6gckcfm",
+      "p_studio_myd8z6gd0bo5"
+    ]
   },
   "po_t2": {
     "app": "glimpse",
     "by": "pf_tae",
     "t": "2026-02-05T21:00",
-    "imgs": [
-      "p_t_film3",
-      "p_ta_preview_cafe"
-    ],
     "x": "feb so far 🎞️",
     "likes": 63,
+    "id": "po_t2",
+    "imgs": [
+      "p_studio_myd98l2pmh86",
+      "p_studio_myd98l2ptk2d",
+      "p_studio_myd98l2q8jzc",
+      "p_studio_myd98l2qbxg2",
+      "p_studio_myd98l2qzw4q",
+      "p_studio_myd98l2qkm8n",
+      "p_studio_myd98l2qtag0",
+      "p_studio_myd98l2qj6yb"
+    ],
     "cmts": [
       {
         "by": "pf_jk",
         "x": "MY WHOLE ARM 😭",
         "t": "2026-02-05T21:02"
       }
-    ],
-    "id": "po_t2"
+    ]
   },
   "po_t3": {
     "app": "glimpse",
@@ -551,19 +557,21 @@
     "app": "glimpse",
     "by": "pf_tae",
     "t": "2025-01-02T16:30",
-    "imgs": [
-      "p_real_film"
-    ],
     "x": "end of the roll",
     "likes": 55,
+    "id": "po_firstroll",
+    "imgs": [
+      "p_real_film",
+      "p_studio_myd8ktbn2ogc",
+      "p_studio_myd8ktbnb7q1"
+    ],
     "cmts": [
       {
         "by": "pf_hoseok",
         "x": "post the one i took of uuu",
         "t": "2025-01-02T16:41"
       }
-    ],
-    "id": "po_firstroll"
+    ]
   },
   "po_shelf": {
     "app": "glimpse",
@@ -634,13 +642,15 @@
     "app": "glimpse",
     "by": "pf_tae",
     "t": "2025-10-08T19:03",
-    "imgs": [
-      "p_ta_preview_glasses",
-      "p_ta_preview_drink",
-      "p_real_taehyung"
-    ],
     "x": "not mine",
     "likes": 52,
+    "id": "po_glasses",
+    "imgs": [
+      "p_studio_myd8snvgzd9v",
+      "p_studio_myd8snvgqy09",
+      "p_studio_myd8snvgcpne",
+      "p_studio_myd8snvg6rvg"
+    ],
     "cmts": [
       {
         "by": "pf_jk",
@@ -652,27 +662,26 @@
         "x": "come here i'm by the door",
         "t": "2025-10-08T19:12"
       }
-    ],
-    "id": "po_glasses"
+    ]
   },
   "po_walkhome": {
     "app": "glimpse",
     "by": "pf_tae",
     "t": "2025-10-18T09:44",
-    "imgs": [
-      "p_real_stream",
-      "p_ta_preview_rain"
-    ],
     "x": "roll 11",
     "likes": 102,
+    "id": "po_walkhome",
+    "imgs": [
+      "p_studio_myd8tz9y8ac8",
+      "p_studio_myd8uaczlbic"
+    ],
     "cmts": [
       {
         "by": "pf_jk",
         "x": "so THATS why u were late",
         "t": "2025-10-18T10:01"
       }
-    ],
-    "id": "po_walkhome"
+    ]
   },
   "po_pan": {
     "app": "glimpse",
@@ -3056,12 +3065,16 @@
     "app": "glimpse",
     "by": "pf_tae",
     "t": "2026-02-08T15:22",
-    "imgs": [
-      "p_roll_window_print",
-      "p_ta_preview_hall"
-    ],
-    "x": "last few",
+    "x": "last few📸",
     "likes": 76,
+    "imgs": [
+      "p_studio_myd9q5l05z4z",
+      "p_studio_myd9q5l0d05v",
+      "p_studio_myd9q5l0r0fb",
+      "p_studio_myd9q5l0uwkb",
+      "p_studio_myd9q5l0y1sf",
+      "p_studio_myd9q5l0gz50"
+    ],
     "cmts": [
       {
         "by": "pf_jk",
@@ -3184,8 +3197,12 @@
     "x": "cold as hell",
     "likes": 68,
     "imgs": [
-      "p_ta_preview_winter",
-      "p_t_film2"
+      "p_studio_myd9kab3dkpe",
+      "p_studio_myd9kab310jx",
+      "p_studio_myd9kab310xa",
+      "p_studio_myd9kab3p8na",
+      "p_studio_myd9kab3z1lw",
+      "p_studio_myd9kab386aj"
     ],
     "cmts": [
       {
@@ -3202,10 +3219,12 @@
     "t": "2025-07-14T21:06",
     "x": "been a minute",
     "likes": 57,
+    "cmts": [],
     "imgs": [
-      "p_ta_preview_mirror"
-    ],
-    "cmts": []
+      "p_studio_myd8oozd2hg1",
+      "p_studio_myd8oozd0478",
+      "p_studio_myd8oozd05nz"
+    ]
   },
   "po_jk_ordinary_nov": {
     "id": "po_jk_ordinary_nov",

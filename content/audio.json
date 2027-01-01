@@ -6,49 +6,8 @@
     "title": "Dad",
     "t": "2026-02-11T07:41",
     "dur": 34.505,
-    "lines": [
-      {
-        "s": 0,
-        "who": "mayor",
-        "x": "Jimin. It's your father."
-      },
-      {
-        "s": 2.6,
-        "who": "mayor",
-        "x": "The headmaster called me before six. He says you were not in your room last night."
-      },
-      {
-        "s": 9.991,
-        "who": "mayor",
-        "x": "Answer your phone."
-      },
-      {
-        "s": 12.561,
-        "who": "mayor",
-        "x": "There are... people saying things I can't— I'm not going to repeat them."
-      },
-      {
-        "s": 19.201,
-        "who": "mayor",
-        "x": "Your mother hasn't stopped calling you."
-      },
-      {
-        "s": 22.412,
-        "who": "mayor",
-        "x": "Jimin-ah."
-      },
-      {
-        "s": 26.052,
-        "who": "mayor",
-        "x": "Just pick up. Please. Pick up, son."
-      },
-      {
-        "s": 30.135,
-        "who": "mayor",
-        "x": "...I'm coming to the school."
-      }
-    ],
     "id": "a_vm_appa",
+    "trackType": "recorded",
     "waveform": [
       98,
       54,
@@ -115,7 +74,48 @@
       12,
       11
     ],
-    "trackType": "recorded"
+    "lines": [
+      {
+        "s": 0,
+        "who": "mayor",
+        "x": "Jimin. It's dad."
+      },
+      {
+        "s": 2.6,
+        "who": "mayor",
+        "x": "The headmaster called me before six. He says you were not in your room last night."
+      },
+      {
+        "s": 9.991,
+        "who": "mayor",
+        "x": "Answer your phone."
+      },
+      {
+        "s": 12.561,
+        "who": "mayor",
+        "x": "There are... people saying things I can't— I'm not going to repeat them."
+      },
+      {
+        "s": 19.201,
+        "who": "mayor",
+        "x": "Your mother hasn't stopped calling you."
+      },
+      {
+        "s": 22.412,
+        "who": "mayor",
+        "x": "Jimin-ah."
+      },
+      {
+        "s": 26.052,
+        "who": "mayor",
+        "x": "Just pick up. Please. Pick up, son."
+      },
+      {
+        "s": 30.135,
+        "who": "mayor",
+        "x": "...I'm coming to the school."
+      }
+    ]
   },
   "a_j_speech": {
     "device": "jimin",
