@@ -209,6 +209,7 @@
           var path = 'content/' + t + '.json';
           if (!h.files[path]) { byTable[t].forEach(function (k) { conflicts.push(k + ' — ' + path + ' is not in the repository'); }); return; }
           return readJson(h.files[path]).then(function (obj) {
+            var beforeProfiles = t === 'profiles' ? {...obj} : null;
             var changed = false, old = byTable[t].some(function (k) { return bases[k] === UNKNOWN_BASE; });
             return (old ? fileHistory(path, h.head) : Promise.resolve(null)).then(function (versions) {
               return byTable[t].reduce(function (inner, k) {
@@ -225,7 +226,7 @@
                     if (!same(r.publish, remote)) {
                       if (r.publish === undefined) delete obj[id]; else obj[id] = r.publish;
                       changed = true; written.push(k);
-                      var had = mediaIn(remote, new Set()); mediaIn(r.publish, new Set()).forEach(function (p) { if (!had.has(p)) needed.add(p); });
+                      if (!beforeProfiles) { var had = mediaIn(remote, new Set()); mediaIn(r.publish, new Set()).forEach(function (p) { if (!had.has(p)) needed.add(p); }); }
                       if (!same(r.publish, mine)) merged.push(k);
                     }
                     if (!r.conflicts.length) { done.push(k); return; }
@@ -236,6 +237,46 @@
                 });
               }, Promise.resolve());
             }).then(function () {
+              if (beforeProfiles) {
+                // Three-way merge can accept fields independently. Treat a linked
+                // avatar as one image: never commit two different resulting pictures.
+                for (const [a,b] of NS.profileAvatarPairs) {
+                  const ak = 'profiles/'+a, bk = 'profiles/'+b;
+                  if (!obj[a] || !obj[b] || obj[a].app !== 'glimpse' || obj[b].app !== 'chirp' ||
+                      obj[a].char !== obj[b].char || obj[a].avatar === obj[b].avatar ||
+                      (!drafts[ak] && !drafts[bk])) continue;
+                  const originalA = beforeProfiles[a], originalB = beforeProfiles[b];
+                  // A pre-sync, one-sided upload can safely be mirrored if the
+                  // repository started with equal pictures and the other record
+                  // has no draft. Keep all remote fields other than its avatar.
+                  if (originalA && originalB && same(originalA.avatar, originalB.avatar) &&
+                      !!drafts[ak] !== !!drafts[bk]) {
+                    const source = drafts[ak] ? a : b, target = drafts[ak] ? b : a;
+                    const key = 'profiles/'+target;
+                    obj[target] = {...obj[target]};
+                    if (obj[source].avatar === undefined) delete obj[target].avatar;
+                    else obj[target].avatar = obj[source].avatar;
+                    published[key] = obj[target]; written.push(key);
+                    continue;
+                  }
+                  // Both pictures changed differently, or a conflict was only
+                  // resolved on one side. Preserve both drafts and the conflict
+                  // chooser, and let unrelated records publish normally.
+                  for (const [id,key] of [[a,ak],[b,bk]]) {
+                    if (beforeProfiles[id]) obj[id] = beforeProfiles[id]; else delete obj[id];
+                    delete published[key]; delete left[key];
+                    for (const list of [done,written,merged]) {
+                      const pos = list.indexOf(key); if (pos >= 0) list.splice(pos,1);
+                    }
+                  }
+                  conflicts.push(ak+' / '+bk+' — shared profile picture has conflicting values; choose the same avatar for both accounts or reapply it after Get latest.');
+                }
+                changed = written.some(k => split(k)[0] === 'profiles');
+                for (const k of written.filter(k => split(k)[0] === 'profiles')) {
+                  const id = split(k)[1], had = mediaIn(beforeProfiles[id], new Set());
+                  mediaIn(obj[id], new Set()).forEach(p => { if (!had.has(p)) needed.add(p); });
+                }
+              }
               if (changed) entries.push({ path: path, mode: '100644', type: 'blob', content: JSON.stringify(obj, null, 2) + '\n' });
             });
           });
