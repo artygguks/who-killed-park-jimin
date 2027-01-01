@@ -99,6 +99,8 @@ async function check(browser,lang,width,height) {
     // A preloaded slide may just touch the viewport before it scrolls into view.
     // The full-size Evidence image must also follow every selection, including a return to the first.
     const expected=await page.evaluate(()=>{
+      // The author may replace this post's pictures at any time, so use three bundled ones here.
+      NS.rec('posts','po6_mg1').imgs=NS.list('photos',p=>/^media\/roll-/.test(p.src||'')&&!p.video).slice(0,3).map(p=>p.id);
       NS.ui.openApp('glimpse',{reset:true,v:'post',id:'po6_mg1'});
       return NS.rec('posts','po6_mg1').imgs.map(id=>NS.h.photoUrl(id));
     });
