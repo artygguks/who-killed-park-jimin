@@ -43,7 +43,7 @@ Case-clock anchors are in brackets. The order inside the first week is the reade
    | Jungkook and the photo | `dl_leads` / `dl_next_*` | Jungkook's interview | — | `r_photo`, then Jaehyun's interview | `iv_jaehyun` | `e_done_photo` |
    | Yoongi | `dl_leads` / `dl_next_*` | Yoongi's interview | — | `r_yoongi` | `iv_yoongi` (then optional `r_y_motive`) | `e_done_yoongi` |
    | Taehyung (offered once the photo lead is concluded) | `dl_next_*` | Taehyung's interview | `e_tae_phone` [14 Feb 15:20], riddle | `r_alibi` | `iv_taehyung` (then optional `r_photo_date`, `iv_jungkook`) | `e_done_tae` |
-   | Hoseok | `dl_next_*` | Hoseok's interview | `e_hoseok_backup` [14 Feb 09:30] | `r_hoseok` | `iv_hoseok` | `e_done_hoseok` |
+   | Hoseok | `dl_next_*` | Hoseok's interview | `e_hoseok_backup` [14 Feb] | `r_hoseok` | `iv_hoseok` | `e_done_hoseok` |
 
    Namjoon's transition prompts (`e_next_1–3`) arrive only after a conclusion, when no lead is active, each once.
 3. **End of the first week** (`e_sehyun_stage`, after all four reports). Namjoon sums up: everyone had a reason to be angry, nothing puts anyone on the roof. The lab opens Jimin's Hidden album. `r_sehyun` opens once the reader has seen what ties Jimin to Sehyun.

@@ -47,7 +47,7 @@ Branch `claude/yoongi-arc-choi`. It reconciles #106 (Choi Sehyun) and #100 (inde
 | 13 Feb 18:14–18:41 | Taehyung: “i watched him take them”; Yoongi: “don’t say that to the police” | `c_ty:y_t*` |
 | 13 Feb 21:58 | “I’m sure of it, someone killed him.” | `c_hy:sure` |
 | 14 Feb 11:30 | Follow-up (Seokjin); supplements become available as evidence is saved | `iv_yoongi` |
-| 20 Feb 16:20 (document date) | Min Corporation’s lawyers send the dinner records. **Delivered only after `r_yoongi` and `r_social`.** | `e_y_alibi`, `d_yoongi_alibi` |
+| 24 Feb 09:40 (document date) | Min Corporation’s lawyers send the dinner records. **Delivered only after `r_yoongi` and `r_social`.** | `e_y_alibi`, `d_yoongi_alibi` |
 
 ## 3. Intended discovery order
 
