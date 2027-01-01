@@ -1106,5 +1106,5 @@ Object.assign(window.NS_LOCALES.fr, {
   "◀ Evidence": "◀ Preuves",
   "Drag up from the bottom bar for Home · hold to switch phones": "Fais glisser la barre du bas vers le haut pour revenir à l’accueil · maintiens pour changer de téléphone",
   "interactive fiction": "fiction interactive",
-  "Lost property: Please collect it from the library desk. 🐸": "Objet trouvé. À récupérer à l'accueil de la bibliothèque. 🐸"
+  "Lost property: Please collect it from the library desk. 🐸": "Objets trouvés : à récupérer à l’accueil de la bibliothèque. 🐸"
 });
