@@ -125,3 +125,8 @@ body.studio-on .st-floater{display:flex}
 /* Private author phone-first view, on desktop as well as mobile. */
 body.studio-on.st-phone #studio{display:none}
 body.studio-on.st-phone #stage{left:0}
+
+/* Writer-only review flags; distinct from story/evidence statuses. */
+.st-miss[data-review-status="missing"]{border-left:4px solid #d64545}
+.st-miss[data-review-status="review"]{border-left:4px solid #eaa528}
+.st-misslist .st-miss .mi{overflow-wrap:anywhere}
