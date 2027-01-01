@@ -6,7 +6,7 @@ Scope: every conversation in which the reader chooses what Seokjin says. Compani
 
 | Mechanism | Where | Count | Reader's choices |
 |---|---|---|---|
-| Follow-up interviews | `content/interviews.json`, `src/interact.js` | 7 (Hoseok, Jaehyun, Yoongi, Taehyung, Mingyu, Jungkook, Kang) | 17 questions, 8 disputed topics, 18 supplements |
+| Follow-up interviews | `content/interviews.json`, `src/interact.js` | 7 (Hoseok, Jaehyun, Yoongi, Taehyung, Mingyu, Jungkook, Kang) | 17 questions, 8 disputed topics, 17 supplements |
 | Replies to Namjoon | `content/dialogues.json` | 11 exchanges, 32 replies | includes silence, 2 endings |
 | Lead selection | `dl_leads`, `dl_next_1–3`, `dl_round2`, `dl_round2_next` | 6 leads | one active lead at a time |
 | Evidence reports | `content/requests.json` | 16 | which exhibits to attach |
