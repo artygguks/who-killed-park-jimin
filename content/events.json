@@ -641,7 +641,7 @@
       {
         "d": 2,
         "msg": "namjoon",
-        "x": "Good. Who do you want to look at next?",
+        "x": "Who do you want to look at next?",
         "flag": "ask_next_1"
       }
     ]
@@ -931,16 +931,15 @@
     "when": [
       "ask_round2",
       "c:dl_round2",
-      "lead_jae_reported|lead_mingyu_reported",
-      "!lead_jae_open|lead_jae_reported",
-      "!lead_mingyu_open|lead_mingyu_reported",
-      "!lead_jae_reported|!lead_mingyu_reported"
+      "!ask_round2_next",
+      "lead_jae_reported",
+      "!lead_mingyu_open"
     ],
     "do": [
       {
         "d": 3,
         "msg": "namjoon",
-        "x": "That leaves the other one from the footage.",
+        "x": "Back to the footage, then. That leaves Mingyu.",
         "flag": "ask_round2_next"
       }
     ]
@@ -974,6 +973,40 @@
         "d": 2,
         "device": "mingyu",
         "x": "Kim Mingyu’s iPhone: limited extraction added to the case."
+      }
+    ]
+  },
+  "e_round2_next_jae": {
+    "id": "e_round2_next_jae",
+    "order": 22.15,
+    "when": [
+      "ask_round2",
+      "c:dl_round2",
+      "!ask_round2_next",
+      "lead_mingyu_reported",
+      "!lead_jae_open"
+    ],
+    "do": [
+      {
+        "d": 3,
+        "msg": "namjoon",
+        "x": "Back to the footage, then. That leaves Jaehyun.",
+        "flag": "ask_round2_next"
+      }
+    ]
+  },
+  "e_sehyun_silence": {
+    "id": "e_sehyun_silence",
+    "order": 5.5,
+    "when": [
+      "req:r_inst",
+      "!c:dl_sehyun",
+      "!ev:e_confront"
+    ],
+    "do": [
+      {
+        "d": 0,
+        "flag": "nj_doubt2"
       }
     ]
   }

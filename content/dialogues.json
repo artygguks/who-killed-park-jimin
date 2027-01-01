@@ -73,7 +73,10 @@
   "dl_start": {
     "order": 0,
     "thread": "namjoon",
-    "req": "ask_start",
+    "req": [
+      "ask_start",
+      "!req:r_last"
+    ],
     "head": "Choose what he says",
     "opts": [
       {
@@ -173,7 +176,10 @@
   "dl_sehyun": {
     "order": 2,
     "thread": "namjoon",
-    "req": "ask_sehyun",
+    "req": [
+      "ask_sehyun",
+      "!req:r_inst"
+    ],
     "head": "Choose what he says",
     "opts": [
       {
@@ -194,7 +200,7 @@
           {
             "d": 4,
             "msg": "namjoon",
-            "x": "I don’t. I was in Busan that month."
+            "x": "I don’t. I was in Busan that week."
           }
         ]
       },
@@ -216,7 +222,10 @@
   "dl_photos": {
     "order": 3,
     "thread": "namjoon",
-    "req": "ask_photos",
+    "req": [
+      "ask_photos",
+      "!req:r_family"
+    ],
     "head": "Choose what he says",
     "opts": [
       {
@@ -289,12 +298,12 @@
         ]
       },
       {
-        "label": "I’ve started looking through Jimin’s phone.",
+        "label": "His brother’s birthday worked. I’m in.",
         "then": [
           {
             "d": 4,
             "msg": "namjoon",
-            "x": "Already? The lab’s been at it since eight this morning."
+            "x": "Good. I’ll tell his mother it helped."
           },
           {
             "d": 4,
@@ -353,7 +362,7 @@
         ]
       },
       {
-        "label": "Taehyung. I want to know what happened between them.",
+        "label": "Taehyung. I want to know what happened between him and Jimin.",
         "lead": "tae",
         "req": [
           "lead_photo_reported",
@@ -431,7 +440,7 @@
         ]
       },
       {
-        "label": "Taehyung. I want to know what happened between them.",
+        "label": "Taehyung. I want to know what happened between him and Jimin.",
         "lead": "tae",
         "req": [
           "lead_photo_reported",

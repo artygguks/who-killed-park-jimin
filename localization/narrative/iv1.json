@@ -41,6 +41,16 @@
         "es": "Yo los sigo desde primero. Y la mitad de los profesores también.",
         "fr": "Je suis abonné depuis la seconde. La moitié des profs aussi."
       },
+      "steps/0/qs/0/a/2/x": {
+        "source": "Staff follow it?",
+        "es": "¿Lo siguen profesores?",
+        "fr": "Des profs sont abonnés ?"
+      },
+      "steps/0/qs/0/a/3/x": {
+        "source": "Ask them. I’m not their mum.",
+        "es": "Pregúnteles a ellos. Yo no soy su madre.",
+        "fr": "Demandez-leur. Je suis pas leur mère."
+      },
       "steps/0/qs/1/q": {
         "source": "You said you were gaming Tuesday. Could anyone confirm that?",
         "es": "Dijiste que el martes estuviste jugando. ¿Alguien puede confirmarlo?",
@@ -52,9 +62,9 @@
         "fr": "Demandez aux gars avec qui je joue. À deux heures j’étais encore connecté. On m’entend à travers le mur, demandez à côté si vous voulez."
       },
       "steps/0/qs/2/q": {
-        "source": "Has Mingyu talked to you since the group chat found out?",
-        "fr": "Mingyu t’a parlé depuis que le groupe l’a appris ?",
-        "es": "¿Mingyu ha hablado contigo desde que se enteraron en el grupo?"
+        "source": "Has Mingyu talked to you since you all heard about Jimin?",
+        "es": "¿Mingyu ha hablado contigo desde que os enterasteis de lo de Jimin?",
+        "fr": "Mingyu t’a parlé depuis que vous avez appris pour Jimin ?"
       },
       "steps/0/qs/2/a/0/x": {
         "source": "Yeah. He kept asking if they'd got the wrong person. I had no idea what to say to him. What would you say?",
@@ -80,6 +90,16 @@
         "source": "Then Tae called. I couldn't even get a word in. I took it down while he was still yelling at me.",
         "es": "Después me llamó Tae. No me dejaba ni hablar. La quité mientras seguía gritándome.",
         "fr": "Puis Tae a appelé. J’arrivais même pas à en placer une. J’ai supprimé la photo alors qu’il me criait encore dessus."
+      },
+      "steps/1/ok/2/x": {
+        "source": "And before he called? Two hundred likes. Was it still funny?",
+        "es": "¿Y antes de que llamara? Doscientos me gusta. ¿Seguía teniendo gracia?",
+        "fr": "Et avant son appel ? Deux cents likes. C’était toujours drôle ?"
+      },
+      "steps/1/ok/3/x": {
+        "source": "...Yeah. It was, okay? Until he called.",
+        "es": "...Sí. Tenía gracia, ¿vale? Hasta que llamó.",
+        "fr": "...Ouais. Ça l’était, d’accord ? Jusqu’à ce qu’il appelle."
       },
       "steps/1/press/0/x": {
         "source": "You're sure?",
@@ -216,6 +236,11 @@
         "es": "Volvamos a quién publicó la foto.",
         "fr": "Revenons à la personne qui a publié la photo."
       },
+      "steps/1/again/0/x": {
+        "source": "It still wasn’t me.",
+        "es": "Que yo no fui.",
+        "fr": "C’était toujours pas moi."
+      },
       "steps/2/claim/0/x": {
         "source": "And the caption?",
         "es": "¿Y el texto de la foto?",
@@ -236,6 +261,16 @@
         "es": "Yo le mandaba las respuestas. Si alguna le hacía gracia, me pedía que la fijara.",
         "fr": "Je lui envoyais les commentaires. Quand y en avait un qui le faisait rire il me demandait de l’épingler."
       },
+      "steps/2/ok/2/x": {
+        "source": "So he had a say in what stayed up there.",
+        "es": "O sea, que opinaba sobre lo que se quedaba publicado.",
+        "fr": "Donc il avait son mot à dire sur ce qui restait en ligne."
+      },
+      "steps/2/ok/3/x": {
+        "source": "He had a say in everything. He was Jimin.",
+        "es": "Opinaba sobre todo. Era Jimin.",
+        "fr": "Il avait son mot à dire sur tout. C’était Jimin."
+      },
       "steps/2/press/0/x": {
         "source": "Every word?",
         "es": "¿Lo escribiste todo tú?",
@@ -252,9 +287,9 @@
         "fr": "Il lit et hausse les épaules. « Et alors ? »"
       },
       "steps/2/skip/0/x": {
-        "source": "Can we go? My dad has a meeting.",
-        "es": "¿Nos podemos ir? Mi padre tiene una reunión.",
-        "fr": "On peut y aller ? Mon père a une réunion."
+        "source": "Who cares who wrote it? It’s gone.",
+        "es": "¿Qué más da quién lo escribiera? Ya no está.",
+        "fr": "On s’en fout de qui l’a écrite, non ? Elle est plus en ligne."
       },
       "steps/2/help/0": {
         "source": "Someone suggested those exact words a minute after Jaehyun asked for a caption.",
@@ -316,6 +351,11 @@
         "es": "¿Puede pausar eso mientras hablo con mi padre?",
         "fr": "Vous pouvez mettre sur pause le temps que je parle à mon père ?"
       },
+      "steps/2/challenge/rounds/0/3/lines/1/x": {
+        "source": "His father tells him to answer first.",
+        "es": "Su padre le dice que primero conteste.",
+        "fr": "Son père lui dit de répondre d’abord."
+      },
       "steps/2/challenge/rounds/1/0/label": {
         "source": "Just the words. Who wrote them first?",
         "es": "Solo te pregunto por el texto. ¿Quién lo escribió primero?",
@@ -337,9 +377,9 @@
         "fr": "Ouais. Je l’ai fait."
       },
       "steps/2/challenge/rounds/1/2/label": {
-        "source": "That's what you're trying to tell me?",
-        "es": "¿Eso es lo que intentas decirme?",
-        "fr": "C’est ça que tu essaies de me dire ?"
+        "source": "So you’re putting it on Jimin.",
+        "es": "O sea, que le echas la culpa a Jimin.",
+        "fr": "Donc tu mets ça sur le dos de Jimin."
       },
       "steps/2/challenge/rounds/1/2/lines/0/x": {
         "source": "No! Fuck, that's not what I said.",
@@ -357,9 +397,14 @@
         "fr": "Vous demandez qui a écrit la légende. Elle est où, la légende, là ?"
       },
       "steps/2/revisit": {
-        "source": "I want to separate the caption from the photograph.",
-        "es": "Quiero que hablemos por separado de la foto y de lo que se escribió.",
-        "fr": "Je voudrais distinguer la légende de la photo."
+        "source": "Let’s go back to the caption. Was it yours?",
+        "es": "Volvamos al texto de la foto. ¿Era tuyo?",
+        "fr": "Revenons à la légende. Elle était de toi ?"
+      },
+      "steps/2/again/0/x": {
+        "source": "I told you. I write them.",
+        "es": "Ya se lo dije. Los escribo yo.",
+        "fr": "Je vous l’ai dit. C’est moi qui les écris."
       },
       "outro/0/x": {
         "source": "Are we done? My dad has a meeting.",
@@ -377,159 +422,174 @@
         "fr": "L’enregistrement s’arrête le temps que Jaehyun parle seul à seul avec son père."
       },
       "resume/0/x": {
-        "source": "Ask me. He didn’t post anything.",
-        "es": "Pregúnteme a mí. Él no publicó nada.",
-        "fr": "Demandez-moi à moi. Il a rien posté, lui."
+        "source": "Ask me. Not him.",
+        "es": "Pregúnteme a mí. A él no.",
+        "fr": "Demandez-moi à moi. Pas à lui."
       },
       "addenda/0/q": {
         "source": "Why sign the yearbook pictures and leave your name off that account?",
-        "fr": "Pourquoi signer les photos de l’album et laisser ce compte anonyme ?",
-        "es": "¿Por qué firmas las fotos del anuario y en esa cuenta no pones tu nombre?"
+        "es": "¿Por qué firmas las fotos del anuario y en esa cuenta no pones tu nombre?",
+        "fr": "Pourquoi signer les photos de l’album et laisser ce compte anonyme ?"
       },
       "addenda/0/lines/0/x": {
         "source": "My mum cuts the credits out of the yearbook. She's got them stuck to the fridge. I don't want her seeing those other ones.",
-        "fr": "Ma mère découpe les crédits dans l’album de promo. Elle les colle sur le frigo. Les autres, j’ai pas envie qu’elle les voie.",
-        "es": "Mi madre recorta los créditos del anuario. Los tiene pegados en la nevera. No quiero que vea las otras fotos."
+        "es": "Mi madre recorta los créditos del anuario. Los tiene pegados en la nevera. No quiero que vea las otras fotos.",
+        "fr": "Ma mère découpe les crédits dans l’album de promo. Elle les colle sur le frigo. Les autres, j’ai pas envie qu’elle les voie."
       },
       "addenda/1/q": {
         "source": "You wanted to see him in person that evening. Why were you worried about being expelled?",
-        "fr": "Tu voulais le voir en personne ce soir-là. Pourquoi avais-tu peur d'être renvoyé ?",
-        "es": "Esa noche querías verlo en persona. ¿Por qué te preocupaba que te expulsaran?"
+        "es": "Esa noche querías verlo en persona. ¿Por qué te preocupaba que te expulsaran?",
+        "fr": "Tu voulais le voir en personne ce soir-là. Pourquoi avais-tu peur d'être renvoyé ?"
       },
       "addenda/1/lines/0/x": {
         "source": "He was going to give Kang my name. Dad, if they expel me, what am I supposed to put on my university applications?",
-        "fr": "Il allait donner mon nom à Kang. Papa, s’ils me virent, je mets quoi dans mes dossiers pour la fac ?",
-        "es": "Iba a darle mi nombre a Kang. Papá, si me expulsan, ¿qué se supone que voy a poner en las solicitudes para la universidad?"
+        "es": "Iba a darle mi nombre a Kang. Papá, si me expulsan, ¿qué se supone que voy a poner en las solicitudes para la universidad?",
+        "fr": "Il allait donner mon nom à Kang. Papa, s’ils me virent, je mets quoi dans mes dossiers pour la fac ?"
       },
       "addenda/1/lines/1/x": {
         "source": "Did you meet him?",
-        "fr": "Tu l'as vu ?",
-        "es": "¿Llegaste a verlo?"
+        "es": "¿Llegaste a verlo?",
+        "fr": "Tu l'as vu ?"
       },
       "addenda/1/lines/2/x": {
         "source": "No. He said he was busy. I got on with the guys around nine.",
-        "fr": "Non. Il a dit qu’il était occupé. J’ai rejoint les autres en ligne vers neuf heures.",
-        "es": "No. Dijo que estaba ocupado. Me conecté con los chicos como a las nueve."
+        "es": "No. Dijo que estaba ocupado. Me conecté con los chicos como a las nueve.",
+        "fr": "Non. Il a dit qu’il était occupé. J’ai rejoint les autres en ligne vers neuf heures."
       },
       "addenda/1/lines/3/x": {
         "source": "You stayed at your desk from nine until two?",
-        "fr": "Tu es resté à ton bureau de neuf heures à deux heures du matin ?",
-        "es": "¿Estuviste en tu escritorio de nueve a dos?"
+        "es": "¿Estuviste en tu escritorio de nueve a dos?",
+        "fr": "Tu es resté à ton bureau de neuf heures à deux heures du matin ?"
       },
       "addenda/1/lines/4/x": {
         "source": "I said I was logged in. You want me to remember every time I got up?",
-        "fr": "J’ai dit que j’étais connecté. Vous voulez que je me rappelle chaque fois que je me suis levé ?",
-        "es": "Dije que estaba conectado. ¿Quiere que me acuerde de cada vez que me levanté?"
+        "es": "Dije que estaba conectado. ¿Quiere que me acuerde de cada vez que me levanté?",
+        "fr": "J’ai dit que j’étais connecté. Vous voulez que je me rappelle chaque fois que je me suis levé ?"
+      },
+      "addenda/1/lines/5/x": {
+        "source": "Until you went to Ms Ahn’s office.",
+        "es": "Hasta que fuiste al despacho de Ahn.",
+        "fr": "Jusqu’à ce que tu ailles au bureau de Mme Ahn."
+      },
+      "addenda/1/lines/6/x": {
+        "source": "Yeah. Until then. I never saw him.",
+        "es": "Sí. Hasta entonces. A él no lo vi.",
+        "fr": "Ouais. Jusque-là. Lui, je l’ai pas vu."
       },
       "addenda/2/q": {
         "source": "Jimin's phone shows two missed calls from you on Tuesday, at 21:03 and 21:19. What were they about?",
-        "fr": "Le téléphone de Jimin montre deux appels manqués de ta part mardi, à 21 h 03 et 21 h 19. C’était pour quoi ?",
-        "es": "En el teléfono de Jimin figuran dos llamadas perdidas tuyas el martes, a las 21:03 y a las 21:19. ¿Por qué lo llamaste?"
+        "es": "En el teléfono de Jimin figuran dos llamadas perdidas tuyas el martes, a las 21:03 y a las 21:19. ¿Por qué lo llamaste?",
+        "fr": "Le téléphone de Jimin montre deux appels manqués de ta part mardi, à 21 h 03 et 21 h 19. C’était pour quoi ?"
       },
       "addenda/2/lines/0/x": {
         "source": "The account. He said he was busy and I didn't believe him.",
-        "fr": "Le compte. Il disait qu’il était occupé et je le croyais pas.",
-        "es": "Por la cuenta. Me dijo que estaba ocupado y no le creí."
+        "es": "Por la cuenta. Me dijo que estaba ocupado y no le creí.",
+        "fr": "Le compte. Il disait qu’il était occupé et je le croyais pas."
       },
       "addenda/2/lines/1/x": {
         "source": "He didn't pick up.",
-        "fr": "Il n’a pas décroché.",
-        "es": "No contestó."
+        "es": "No contestó.",
+        "fr": "Il n’a pas décroché."
       },
       "addenda/2/lines/2/x": {
         "source": "No. So I went back to the game. Ask the guys, I told you.",
-        "fr": "Non. Donc j'ai repris la partie. Demandez aux autres, je vous l'ai dit.",
-        "es": "No. Así que volví a la partida. Ya le dije que les preguntara a los chicos."
+        "es": "No. Así que volví a la partida. Ya le dije que les preguntara a los chicos.",
+        "fr": "Non. Donc j'ai repris la partie. Demandez aux autres, je vous l'ai dit."
+      },
+      "addenda/2/lines/3/x": {
+        "source": "No. The second one was from her office. I already told you that.",
+        "es": "No. La segunda fue desde el despacho de ella. Ya se lo dije.",
+        "fr": "Non. Le deuxième, c’était depuis le bureau de Mme Ahn. Je vous l’ai déjà dit."
       },
       "addenda/3/q": {
         "source": "Ms Ahn's code opened the counselling corridor at 21:11 on Tuesday. She was at home in Bundang. Where were you?",
-        "fr": "Mardi à 21 h 11, quelqu’un a utilisé le code de Mme Ahn pour accéder au couloir de son bureau. Elle était chez elle, à Bundang. Et toi, tu étais où ?",
-        "es": "El martes a las 21:11 se usó el código de la orientadora Ahn para acceder al pasillo de su despacho. Ella estaba en su casa en Bundang. ¿Dónde estabas tú?"
+        "es": "El martes a las 21:11 se usó el código de la orientadora Ahn para acceder al pasillo de su despacho. Ella estaba en su casa en Bundang. ¿Dónde estabas tú?",
+        "fr": "Mardi à 21 h 11, quelqu’un a utilisé le code de Mme Ahn pour accéder au couloir de son bureau. Elle était chez elle, à Bundang. Et toi, tu étais où ?"
       },
       "addenda/3/lines/0/x": {
         "source": "Can my dad wait outside?",
-        "fr": "Mon père peut attendre dehors ?",
-        "es": "¿Mi padre puede esperar fuera?"
+        "es": "¿Mi padre puede esperar fuera?",
+        "fr": "Mon père peut attendre dehors ?"
       },
       "addenda/3/lines/1/x": {
         "source": "His father doesn't move. Jaehyun looks at the table for a long time.",
-        "fr": "Son père ne bouge pas. Jaehyun fixe la table un long moment.",
-        "es": "Su padre no se mueve. Jaehyun se queda un buen rato mirando la mesa."
+        "es": "Su padre no se mueve. Jaehyun se queda un buen rato mirando la mesa.",
+        "fr": "Son père ne bouge pas. Jaehyun fixe la table un long moment."
       },
       "addenda/3/lines/2/x": {
         "source": "I went in. I put everything back in the drawer.",
-        "fr": "J’y suis entré. J’ai tout remis dans le tiroir.",
-        "es": "Entré yo. Lo dejé todo en el cajón como estaba."
+        "es": "Entré yo. Lo dejé todo en el cajón como estaba.",
+        "fr": "J’y suis entré. J’ai tout remis dans le tiroir."
       },
       "addenda/3/lines/3/x": {
         "source": "She found the appointment book on her desk. What were you looking for?",
-        "fr": "Elle a retrouvé son agenda sur le bureau. Tu cherchais quoi ?",
-        "es": "Encontró la agenda de citas sobre el escritorio. ¿Qué buscabas?"
+        "es": "Encontró la agenda de citas sobre el escritorio. ¿Qué buscabas?",
+        "fr": "Elle a retrouvé son agenda sur le bureau. Tu cherchais quoi ?"
       },
       "addenda/3/lines/4/x": {
         "source": "Oh. That, yeah. Gyu saw her that afternoon. He’d told Jimin he nearly said something. I wanted to check if my name was in there.",
-        "fr": "Ah. L'agenda, oui. Gyu l'avait vue l'après-midi. Il avait dit à Jimin qu'il avait failli parler. Je voulais vérifier si mon nom y figurait.",
-        "es": "Ah. Eso, sí. Gyu fue a verla esa tarde. Le había dicho a Jimin que casi se le escapaba algo. Quería ver si salía mi nombre."
+        "es": "Ah. Eso, sí. Gyu fue a verla esa tarde. Le había dicho a Jimin que casi se le escapaba algo. Quería ver si salía mi nombre.",
+        "fr": "Ah. L'agenda, oui. Gyu l'avait vue l'après-midi. Il avait dit à Jimin qu'il avait failli parler. Je voulais vérifier si mon nom y figurait."
       },
       "addenda/3/lines/5/x": {
         "source": "And the call at 21:19?",
-        "fr": "Et l’appel de 21 h 19 ?",
-        "es": "¿Y la llamada de las 21:19?"
+        "es": "¿Y la llamada de las 21:19?",
+        "fr": "Et l’appel de 21 h 19 ?"
       },
       "addenda/3/lines/6/x": {
         "source": "I saw Jimin’s name when I flipped back. Every Thursday that autumn, in 2024. I called him from her office.",
-        "fr": "En remontant les pages je suis tombé sur Jimin. Tous les jeudis, à l’automne 2024. Je l’ai appelé du bureau de Mme Ahn.",
-        "es": "Pasé unas páginas hacia atrás y vi el nombre de Jimin. Todos los jueves de ese otoño, en 2024. Lo llamé desde la oficina de ella."
+        "es": "Pasé unas páginas hacia atrás y vi el nombre de Jimin. Todos los jueves de ese otoño, en 2024. Lo llamé desde la oficina de ella.",
+        "fr": "En remontant les pages je suis tombé sur Jimin. Tous les jeudis, à l’automne 2024. Je l’ai appelé du bureau de Mme Ahn."
       },
       "addenda/3/lines/7/x": {
         "source": "How do you know her code?",
-        "fr": "Comment tu connais son code ?",
-        "es": "¿Cómo sabes su código?"
+        "es": "¿Cómo sabes su código?",
+        "fr": "Comment tu connais son code ?"
       },
       "addenda/3/lines/8/x": {
         "source": "You can see her punch it in from the hall. I’ve known it since second year. How do you think I got all those names for the account?",
-        "fr": "Depuis le couloir on la voit taper le code. Je le connais depuis la deuxième année. Vous croyez que je les trouvais où, tous ces noms pour le compte ?",
-        "es": "Desde el pasillo se ve cuando lo marca. Me lo sé desde segundo. ¿De dónde cree que saqué todos esos nombres para la cuenta?"
+        "es": "Desde el pasillo se ve cuando lo marca. Me lo sé desde segundo. ¿De dónde cree que saqué todos esos nombres para la cuenta?",
+        "fr": "Depuis le couloir on la voit taper le code. Je le connais depuis la deuxième année. Vous croyez que je les trouvais où, tous ces noms pour le compte ?"
       },
       "addenda/3/lines/9/x": {
         "source": "Choi Sehyun is in that book.",
-        "fr": "Choi Sehyun est dans cet agenda.",
-        "es": "Choi Sehyun figura en esa agenda."
+        "es": "Choi Sehyun figura en esa agenda.",
+        "fr": "Choi Sehyun est dans cet agenda."
       },
       "addenda/3/lines/10/x": {
         "source": "He’d emailed her twice. She kept putting him on the waiting list.",
-        "fr": "Il lui avait envoyé deux mails. Elle le remettait sur liste d’attente.",
-        "es": "Le había mandado dos correos. Ella lo volvía a poner en lista de espera."
+        "es": "Le había mandado dos correos. Ella lo volvía a poner en lista de espera.",
+        "fr": "Il lui avait envoyé deux mails. Elle le remettait sur liste d’attente."
       },
       "addenda/3/lines/11/x": {
         "source": "I wasn’t going to post Jimin’s. I just wanted him to know I’d seen it. He might’ve left me alone then.",
-        "fr": "Pour Jimin, j’allais rien publier. Je voulais juste qu’il sache que j’avais vu. Il m’aurait peut-être lâché après.",
-        "es": "Lo de Jimin no iba a publicarlo. Solo quería que supiera que lo había visto. A lo mejor así me dejaba en paz."
+        "es": "Lo de Jimin no iba a publicarlo. Solo quería que supiera que lo había visto. A lo mejor así me dejaba en paz.",
+        "fr": "Pour Jimin, j’allais rien publier. Je voulais juste qu’il sache que j’avais vu. Il m’aurait peut-être lâché après."
       },
       "addenda/4/q": {
         "source": "Camera 01 has you going into the Main Building behind Choi Sehyun last February. At 23:19 you wrote “that was insane”.",
-        "fr": "La caméra 01 te filme en train d’entrer dans le bâtiment principal derrière Choi Sehyun, en février dernier. À 23 h 19, tu as écrit « c’était abusé ».",
-        "es": "La cámara 01 te graba entrando en el edificio principal detrás de Choi Sehyun el pasado febrero. A las 23:19 escribiste «lo de antes ha sido una locura»."
+        "es": "La cámara 01 te graba entrando en el edificio principal detrás de Choi Sehyun el pasado febrero. A las 23:19 escribiste «lo de antes ha sido una locura».",
+        "fr": "La caméra 01 te filme en train d’entrer dans le bâtiment principal derrière Choi Sehyun, en février dernier. À 23 h 19, tu as écrit « c’était abusé »."
       },
       "addenda/4/lines/0/x": {
         "source": "We went up because Jimin wanted to. We were loud and stupid. Mingyu stayed on the stairs.",
-        "fr": "On est montés parce que Jimin voulait. On faisait du bruit, on était cons. Mingyu est resté dans l’escalier.",
-        "es": "Subimos porque Jimin quería. Hicimos ruido, hicimos el idiota. Mingyu se quedó en la escalera."
+        "es": "Subimos porque Jimin quería. Hicimos ruido, hicimos el idiota. Mingyu se quedó en la escalera.",
+        "fr": "On est montés parce que Jimin voulait. On faisait du bruit, on était cons. Mingyu est resté dans l’escalier."
       },
       "addenda/4/lines/1/x": {
         "source": "And Sehyun?",
-        "fr": "Et Sehyun ?",
-        "es": "¿Y Sehyun?"
+        "es": "¿Y Sehyun?",
+        "fr": "Et Sehyun ?"
       },
       "addenda/4/lines/2/x": {
         "source": "He was still up there when we left. Standing. I swear he was standing.",
-        "fr": "Il était encore là-haut quand on est partis. Debout. Je vous jure qu’il était debout.",
-        "es": "Seguía allí arriba cuando nos fuimos. De pie. Le juro que estaba de pie."
+        "es": "Seguía allí arriba cuando nos fuimos. De pie. Le juro que estaba de pie.",
+        "fr": "Il était encore là-haut quand on est partis. Debout. Je vous jure qu’il était debout."
       },
       "addenda/4/lines/3/x": {
         "source": "Then Jimin said to clear the chat, and I did it before I even thought about it.",
-        "fr": "Après, Jimin a dit d’effacer la conversation, et je l’ai fait sans même réfléchir.",
-        "es": "Luego Jimin dijo que borráramos el chat y lo hice sin pensarlo."
+        "es": "Luego Jimin dijo que borráramos el chat y lo hice sin pensarlo.",
+        "fr": "Après, Jimin a dit d’effacer la conversation, et je l’ai fait sans même réfléchir."
       }
     }
   }

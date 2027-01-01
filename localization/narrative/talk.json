@@ -138,9 +138,9 @@
         "fr": "Tout le monde au commissariat se souvient de cette affaire."
       },
       "opts/1/then/0/x": {
-        "source": "I don’t. I was in Busan that month.",
-        "es": "Yo no. Ese mes estaba en Busan.",
-        "fr": "Moi non. J’étais à Busan ce mois-là."
+        "source": "I don’t. I was in Busan that week.",
+        "es": "Yo no. Esa semana estaba en Busan.",
+        "fr": "Moi non. J’étais à Busan cette semaine-là."
       },
       "opts/2/label": {
         "source": "Say nothing",
@@ -212,14 +212,14 @@
         "fr": "Je suis au secrétariat du lycée, je récupère son dossier et je cale nos auditions de vendredi. Tu peux commencer par sa dernière soirée ? Où il était, et avec qui il était en contact."
       },
       "opts/1/label": {
-        "source": "I’ve started looking through Jimin’s phone.",
-        "es": "Ya he empezado a revisar el teléfono de Jimin.",
-        "fr": "J’ai commencé à fouiller le téléphone de Jimin."
+        "source": "His brother’s birthday worked. I’m in.",
+        "es": "La fecha de nacimiento de su hermano ha funcionado. Ya estoy dentro.",
+        "fr": "La date de naissance de son frère, c’était bien ça. Je suis dans son téléphone."
       },
       "opts/1/then/0/x": {
-        "source": "Already? The lab’s been at it since eight this morning.",
-        "es": "¿Ya? El laboratorio lleva con él desde esta mañana.",
-        "fr": "Déjà ? Le labo est dessus depuis ce matin."
+        "source": "Good. I’ll tell his mother it helped.",
+        "es": "Bien. Le diré a su madre que nos ha servido.",
+        "fr": "Bien. Je dirai à sa mère que ça nous a aidés."
       },
       "opts/1/then/1/x": {
         "source": "I’m at the school office, getting his file and setting up Friday’s interviews. Can you start with his last evening? Where he was and who he was in touch with.",
@@ -254,9 +254,9 @@
         "es": "Bien. Tienes la grabación en el móvil. Fíjate en cuándo deja de contestar."
       },
       "opts/2/label": {
-        "source": "Taehyung. I want to know what happened between them.",
-        "fr": "Taehyung. Je veux savoir ce qui s’est passé entre eux.",
-        "es": "Taehyung. Quiero saber qué pasó entre ellos."
+        "source": "Taehyung. I want to know what happened between him and Jimin.",
+        "fr": "Taehyung. Je veux savoir ce qui s’est passé entre Jimin et lui.",
+        "es": "Taehyung. Quiero saber qué pasó entre Jimin y él."
       },
       "opts/2/then/0/x": {
         "source": "On the 11th he told us Jimin “got what he deserved.” Listen to it again before you decide anything.",
@@ -301,9 +301,9 @@
         "es": "Bien. Tienes la grabación en el móvil. Fíjate en cuándo deja de contestar."
       },
       "opts/2/label": {
-        "source": "Taehyung. I want to know what happened between them.",
-        "fr": "Taehyung. Je veux savoir ce qui s’est passé entre eux.",
-        "es": "Taehyung. Quiero saber qué pasó entre ellos."
+        "source": "Taehyung. I want to know what happened between him and Jimin.",
+        "fr": "Taehyung. Je veux savoir ce qui s’est passé entre Jimin et lui.",
+        "es": "Taehyung. Quiero saber qué pasó entre Jimin y él."
       },
       "opts/2/then/0/x": {
         "source": "On the 11th he told us Jimin “got what he deserved.” Listen to it again before you decide anything.",
@@ -803,9 +803,9 @@
     },
     "e_next_1": {
       "do/0/x": {
-        "source": "Good. Who do you want to look at next?",
-        "fr": "Bien. On s’intéresse à qui, maintenant ?",
-        "es": "Bien. ¿A quién quieres investigar ahora?"
+        "source": "Who do you want to look at next?",
+        "fr": "On s’intéresse à qui, maintenant ?",
+        "es": "¿A quién quieres investigar ahora?"
       }
     },
     "e_next_2": {
@@ -950,9 +950,9 @@
     },
     "e_round2_next": {
       "do/0/x": {
-        "source": "That leaves the other one from the footage.",
-        "fr": "Il reste l’autre, sur les images",
-        "es": "Queda el otro de las imágenes."
+        "source": "Back to the footage, then. That leaves Mingyu.",
+        "fr": "On revient aux images, alors. Il reste Mingyu.",
+        "es": "Volvamos a las imágenes, entonces. Queda Mingyu."
       }
     },
     "e_mingyu_phone": {
@@ -975,6 +975,13 @@
         "source": "Kim Mingyu’s iPhone: limited extraction added to the case.",
         "es": "iPhone de Kim Mingyu · extracción parcial incorporada al expediente.",
         "fr": "iPhone de Kim Mingyu · extraction partielle versée au dossier."
+      }
+    },
+    "e_round2_next_jae": {
+      "do/0/x": {
+        "source": "Back to the footage, then. That leaves Jaehyun.",
+        "es": "Volvamos a las imágenes, entonces. Queda Jaehyun.",
+        "fr": "On revient aux images, alors. Il reste Jaehyun."
       }
     }
   },
@@ -1162,19 +1169,24 @@
         "es": "Dónde estaba Jungkook"
       },
       "success/0/x": {
-        "source": "I checked with the dorm office. Taehyung badged into Hall B at 18:41 and didn’t come out until 07:12. Jungkook signed in at Building C at 20:58.",
-        "fr": "J’ai vérifié auprès de l’internat. Taehyung a badgé à l’entrée de la résidence B à 18 h 41 et n’en est ressorti qu’à 7 h 12. Jungkook a signé le registre du bâtiment C à 20 h 58.",
-        "es": "Lo he comprobado con la residencia. Taehyung entró en la residencia B a las 18:41 y no salió hasta las 07:12. Jungkook registró su entrada al edificio C a las 20:58."
+        "source": "Taehyung spent that hour texting Jungkook through his maths homework. Jungkook was already back in Building C.",
+        "es": "Taehyung se pasó esa hora ayudando a Jungkook con los deberes de mates por mensaje. Jungkook ya estaba en el edificio C.",
+        "fr": "Taehyung a passé cette heure-là à aider Jungkook pour ses maths, par message. Jungkook était déjà rentré au bâtiment C."
       },
       "success/1/x": {
-        "source": "Then neither of them was on that roof.",
-        "fr": "Donc aucun des deux n’était sur ce toit",
-        "es": "Entonces ninguno de los dos estaba en la azotea."
+        "source": "That fits the dorm office’s records. Taehyung badged into Hall B at 18:41 and didn’t come out until 07:12. Jungkook signed in at Building C at 20:58.",
+        "es": "Encaja con los registros de la residencia. Taehyung entró en la residencia B a las 18:41 y no salió hasta las 07:12. Jungkook registró su entrada al edificio C a las 20:58.",
+        "fr": "Ça colle avec les relevés de l’internat. Taehyung a badgé à l’entrée de la résidence B à 18 h 41 et n’en est ressorti qu’à 7 h 12. Jungkook a signé le registre du bâtiment C à 20 h 58."
       },
       "success/2/x": {
+        "source": "Then neither of them was on that roof.",
+        "es": "Entonces ninguno de los dos estaba en la azotea.",
+        "fr": "Donc aucun des deux n’était sur ce toit"
+      },
+      "success/3/x": {
         "source": "Agreed. Keep looking through his phone anyway. We still need to understand his relationship with Jimin.",
-        "fr": "D'accord. Continue quand même à examiner son téléphone. Il faut encore comprendre sa relation avec Jimin.",
-        "es": "De acuerdo. De todas formas, sigue revisando su teléfono. Nos falta entender qué relación tenía con Jimin."
+        "es": "De acuerdo. De todas formas, sigue revisando su teléfono. Nos falta entender qué relación tenía con Jimin.",
+        "fr": "D'accord. Continue quand même à examiner son téléphone. Il faut encore comprendre sa relation avec Jimin."
       }
     },
     "r_sehyun": {
@@ -1204,9 +1216,9 @@
         "fr": "Son lien avec Jimin"
       },
       "success/1/x": {
-        "source": "Choi Sehyun. Do you remember that one?",
-        "es": "Choi Sehyun. ¿Te acuerdas de ese caso?",
-        "fr": "Choi Sehyun. Tu te souviens de cette affaire ?"
+        "source": "What you sent keeps coming back to Choi Sehyun. Do you remember that one?",
+        "es": "Todo lo que me mandas acaba llevando a Choi Sehyun. ¿Te acuerdas de ese caso?",
+        "fr": "Ce que tu m’envoies nous ramène toujours à Choi Sehyun. Tu te souviens de cette affaire ?"
       },
       "success/2/x": {
         "source": "Seventeen. The fifteenth of February last year. Same roof.",
@@ -1358,9 +1370,9 @@
         "es": "Buen trabajo."
       },
       "success/7/x": {
-        "source": "I’d have asked him about those photos myself if I’d seen them last year.",
-        "fr": "Si j’avais vu ces photos l’an dernier, je l’aurais interrogé moi-même.",
-        "es": "Si hubiera visto esas fotos el año pasado, yo mismo le habría preguntado por ellas."
+        "source": "If I’d seen those screenshots last year, I’d have asked Jimin about them myself.",
+        "fr": "Si j’avais vu ces captures l’an dernier, j’aurais interrogé Jimin moi-même.",
+        "es": "Si hubiera visto esas capturas el año pasado, yo mismo le habría preguntado a Jimin por ellas."
       },
       "success/8/x": {
         "source": "Maybe.",
@@ -1549,6 +1561,21 @@
         "source": "The original, with its date",
         "es": "El original con fecha",
         "fr": "L’original, avec sa date"
+      },
+      "success/0/x": {
+        "source": "The car photo going round on X isn’t from the 10th. It was taken at the school’s winter fundraiser on 12 December.",
+        "es": "La foto del coche que circula por X no es del día 10. Se hizo en la campaña benéfica de invierno del colegio, el 12 de diciembre.",
+        "fr": "La photo de la voiture qui tourne sur X ne date pas du 10. Elle a été prise à la collecte d’hiver du lycée, le 12 décembre."
+      },
+      "success/1/x": {
+        "source": "Okay. I’ll let the press office know.",
+        "es": "Vale. Aviso a prensa.",
+        "fr": "OK. Je préviens le service de presse."
+      },
+      "success/2/x": {
+        "source": "That rules out the photo. It doesn’t rule out a car.",
+        "es": "Eso descarta la foto. No descarta que hubiera un coche.",
+        "fr": "Ça écarte la photo. Ça n’écarte pas une voiture."
       }
     },
     "r_duty_copy": {

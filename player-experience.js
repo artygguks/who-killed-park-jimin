@@ -258,7 +258,7 @@
     const i=info(s),p=s?.pace?.[0];
     if(!NS.ivBusy(s)||!i||!p)return "";
     const chars=[...i.draft],draft=chars.slice(0,Math.floor(i.progress*chars.length)).join("");
-    return '<div class="iv-line iv-active '+(i.side==="me"?"iv-officer":"iv-witness")+'"><span class="iv-speaker" data-verbatim>'+esc(NS.ivTranscriptSpeaker(p.line.w))+'</span><p class="iv-text"><span class="iv-live-text" data-verbatim data-iv="'+esc(iv.id)+'" data-typing-key="'+esc(i.key)+'">'+esc(draft)+'</span><span class="iv-caret" aria-hidden="true"></span></p></div>';
+    return '<div class="iv-line iv-active '+(i.side==="me"||p.line.w==="namjoon"?"iv-officer":"iv-witness")+'"><span class="iv-speaker" data-verbatim>'+esc(NS.ivTranscriptSpeaker(p.line.w))+'</span><p class="iv-text"><span class="iv-live-text" data-verbatim data-iv="'+esc(iv.id)+'" data-typing-key="'+esc(i.key)+'">'+esc(draft)+'</span><span class="iv-caret" aria-hidden="true"></span></p></div>';
   };
   setInterval(()=>{
     if(!NS.S)return;

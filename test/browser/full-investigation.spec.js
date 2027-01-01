@@ -182,6 +182,7 @@ async function investigate({ language, ending, explore, stop, order, round2 }) {
     const picks={};
     for (const step of iv.steps.filter(s=>s.type==='press')) picks[step.id]=await first(step.accept);
     await phone(work);ui.openEvidence({v:'interview',id});
+    const second=async()=>{const sel='.iv-actions [data-a="ivApproach"]';await until(()=>{document.querySelector('.iv-actions [data-a="ivReadNow"]')?.click();return document.querySelectorAll(sel).length>1;},'no replies '+id);return +document.querySelectorAll(sel)[1].dataset.i;};
     const action=async(a,i)=>{
       const selector='.iv-actions [data-a="'+a+'"]'+(i===undefined?'':'[data-i="'+i+'"]');
       // A line still being typed (it can start just after read() looked, and a background page's timers run slowly)
@@ -200,7 +201,7 @@ async function investigate({ language, ending, explore, stop, order, round2 }) {
     for(const step of iv.steps.filter((s,i)=>s.type==='press'&&i>=(st().s||0))){
       await action('ivPresent');
       input('[data-a=ivShow][data-k="'+picks[step.id]+'"]');await wait(55);await read();
-      await action('ivApproach',1);await read();await action('ivApproach',1);await read();
+      await action('ivApproach',await second());await read();await action('ivApproach',1);await read();
     }
     if(!N.has('iv:'+id))throw Error('Missing statement '+id);
     await action('ivDoc');await until(()=>!!button('.paper[data-lp="docs:'+iv.doc+'"]'),'filed statement unavailable '+id);

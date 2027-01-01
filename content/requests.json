@@ -213,8 +213,13 @@
     "success": [
       {
         "d": 2,
+        "me": "namjoon",
+        "x": "Taehyung spent that hour texting Jungkook through his maths homework. Jungkook was already back in Building C."
+      },
+      {
+        "d": 2,
         "msg": "namjoon",
-        "x": "I checked with the dorm office. Taehyung badged into Hall B at 18:41 and didn’t come out until 07:12. Jungkook signed in at Building C at 20:58."
+        "x": "That fits the dorm office’s records. Taehyung badged into Hall B at 18:41 and didn’t come out until 07:12. Jungkook signed in at Building C at 20:58."
       },
       {
         "d": 3,
@@ -336,7 +341,7 @@
       {
         "d": 2,
         "msg": "namjoon",
-        "x": "Choi Sehyun. Do you remember that one?"
+        "x": "What you sent keeps coming back to Choi Sehyun. Do you remember that one?"
       },
       {
         "d": 4,
@@ -528,7 +533,7 @@
       {
         "d": 4,
         "me": "namjoon",
-        "x": "I’d have asked him about those photos myself if I’d seen them last year."
+        "x": "If I’d seen those screenshots last year, I’d have asked Jimin about them myself."
       },
       {
         "d": 9,
@@ -839,7 +844,23 @@
         ]
       }
     ],
-    "success": [],
+    "success": [
+      {
+        "d": 2,
+        "me": "namjoon",
+        "x": "The car photo going round on X isn’t from the 10th. It was taken at the school’s winter fundraiser on 12 December."
+      },
+      {
+        "d": 4,
+        "msg": "namjoon",
+        "x": "Okay. I’ll let the press office know."
+      },
+      {
+        "d": 3,
+        "msg": "namjoon",
+        "x": "That rules out the photo. It doesn’t rule out a car."
+      }
+    ],
     "id": "r_photo_date"
   },
   "r_duty_copy": {

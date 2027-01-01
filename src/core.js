@@ -292,7 +292,7 @@
       // Second round. The old release questioned Mingyu after the access log and then handed both witness phones over at
       // once (e_witness_phones). Both phones stay in the case, but only one of the two leads is active: Mingyu's when his
       // follow-up is under way or only his phone was opened, otherwise Jaehyun's. The other waits for Namjoon's
-      // "That leaves the other one" (e_round2_next). Nothing is replayed: the footage question counts as asked and answered.
+      // "That leaves ..." (e_round2_next, e_round2_next_jae). Nothing is replayed: the footage question counts as asked and answered.
       var mingyuWork = hasPhone('mingyu') || ivStarted('iv_mingyu'), jaeWork = hasPhone('jaehyun');
       if (!solved('r_contra') && (g['ev:e_witness_phones'] || mingyuWork || jaeWork)) {
         if (solved('r_jae_night')) close('jae');
@@ -309,7 +309,7 @@
       }
       if (solved('r_contra')) {
         close('jae'); close('mingyu');
-        ['e_footage_three', 'e_round2_next', 'e_mingyu_phone'].forEach(function (id) { s.fired[id] = s.fired[id] || 1; g['ev:' + id] = g['ev:' + id] || 1; });
+        ['e_footage_three', 'e_round2_next', 'e_round2_next_jae', 'e_mingyu_phone'].forEach(function (id) { s.fired[id] = s.fired[id] || 1; g['ev:' + id] = g['ev:' + id] || 1; });
         ['r_jae_night', 'r_mingyu'].forEach(function (id) { if (!solved(id)) { s.reqDone[id] = Date.now(); g['req:' + id] = 1; } });
       }
       s.sequenceRevision = 4;
