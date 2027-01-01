@@ -62,7 +62,7 @@
   /* desk chrome */
   function desk() {
     var M = NS.M;
-    $('#deskLabel').innerHTML = '<b>' + esc(M.title || '') + '</b><br>' + esc(M.caseNo || '') + ' · interactive fiction<br>You’re holding Det. Kim Seokjin’s phone.<br>Drag up from the bottom bar for Home · hold to switch phones';
+    $('#deskLabel').innerHTML = '<b>' + esc(M.title || '') + '</b><br>' + esc(M.caseNo || '') + ' · <span>interactive fiction</span><br>You’re holding Det. Kim Seokjin’s phone.<br>Drag up from the bottom bar for Home · hold to switch phones';
     var ctl = $('#sideCtl');
     ctl.innerHTML = [['home', NS.ic.home, 'Home'], ['switcher', NS.ic.devices, 'Switch phones'], ['evidence', NS.ic.shield, 'Evidence'], ['nc', NS.ic.bell, 'Notifications'], ['cc', NS.ic.sliders, 'Control Centre']].map(function (b) { return '<button data-s="' + b[0] + '" aria-label="' + b[2] + '">' + b[1] + '<span class="tip">' + b[2] + '</span></button>'; }).join('') + '<button data-s="studio" id="studioBtn" style="display:none" aria-label="Story Studio">' + NS.ic.edit + '<span class="tip">Story Studio</span></button>';
     ctl.addEventListener('click', function (e) {

@@ -1103,5 +1103,7 @@ Object.assign(window.NS_LOCALES.fr, {
   "Notification, keyboard and call sounds play through the game. Silent mode mutes all of them.": "Le jeu joue les sons des notifications, du clavier et des appels. Le mode silencieux les coupe tous.",
   "Examiner’s description": "Description du labo",
   "Done": "Terminer",
-  "◀ Evidence": "◀ Preuves"
+  "◀ Evidence": "◀ Preuves",
+  "Drag up from the bottom bar for Home · hold to switch phones": "Fais glisser la barre du bas vers le haut pour revenir à l’accueil · maintiens pour changer de téléphone",
+  "interactive fiction": "fiction interactive"
 });
