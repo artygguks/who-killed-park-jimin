@@ -68,7 +68,8 @@
     }
   }
 
-  NS.mergeStory = function () {
+  // The records as written: base, published and draft layers, before anything is derived from them.
+  NS.sourceStory = function () {
     var st = {};
     TABLES.forEach(function (t) { st[t] = {}; var src = NS.BASE && NS.BASE[t]; if (src) for (var k in src) st[t][k] = src[k]; });
     [NS.PUB, NS.DRAFT].forEach(function (layer) {
@@ -80,6 +81,10 @@
         if (rec && rec.__deleted) delete st[t][id]; else st[t][id] = rec;
       }
     });
+    return st;
+  };
+  NS.mergeStory = function () {
+    var st = NS.sourceStory();
     syncTaeRoll(st);
     NS.ST = st;
     NS.M = st.meta.main || {};

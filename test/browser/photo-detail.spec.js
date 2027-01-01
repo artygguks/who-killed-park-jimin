@@ -77,16 +77,16 @@ async function check(browser,lang,width,height) {
       return [!NS.photoPending(photo),archive.archived,archive.imgs.includes(id),override,src===NS.h.photoUrl(id)];
     });
     assert.deepEqual(result,[true,true,true,true,true]);
-    for(const id of ['p_jeju_group','p_council','p_courtyard_sunset']){
+    for(const id of ['p_s_sunset','p_council','p_courtyard_sunset']){
       await page.evaluate(id=>NS.ui.openPhoto(id),id);
       const hero=page.locator('.pview .pimg img');
       await hero.waitFor();
-      if(id==='p_jeju_group') await page.waitForFunction(()=>document.querySelector('.pview .pimg img')?.currentSrc.startsWith('data:image/'));
+      if(id==='p_s_sunset') await page.waitForFunction(()=>document.querySelector('.pview .pimg img')?.currentSrc.startsWith('data:image/'));
       const dims=await hero.evaluate(async img=>{
         const load=async src=>{const im=new Image();im.src=src;await im.decode();return [im.naturalWidth,im.naturalHeight];};
         return {source:await load(img.src),display:await load(img.currentSrc),same:img.src===img.currentSrc};
       });
-      if(id==='p_jeju_group'){
+      if(id==='p_s_sunset'){
         assert.deepEqual(dims.display,dims.source.map(n=>n*3));
         assert.ok(dims.display[0]>=1080);
       }else{
