@@ -77,7 +77,10 @@
     "gen": {
       "s": "note",
       "text": "Wi-Fi\nSEAGLASS_2F\n\npw: seaglass1013",
-      "color": "#d7f0ff"
+      "color": "#d7f0ff",
+      "print": {
+        "en": "media/snap-wifi.webp"
+      }
     },
     "cap": "house wifi for the guests",
     "place": "Gangneung, the sea house",
@@ -266,7 +269,10 @@
       "s": "paper",
       "title": "TRUSS BRIDGES",
       "text": "Warren truss — load spreads through triangles.\nPratt truss — diagonals in tension.\nMy design: 40cm, popsicle sticks.",
-      "hand": "by Park Jihyun 7-2"
+      "hand": "by Park Jihyun 7-2",
+      "print": {
+        "en": "media/snap-j-bridge.webp"
+      }
     },
     "cap": "",
     "place": "",
@@ -621,7 +627,10 @@
       "s": "paper",
       "title": "Set 6 — #7",
       "text": "f(x) = (2x−5)/(x+2)\nf′(x) = [2(x+2) − (2x−5)] / (x+2)²\n= 9/(x+2)²   at x = …\n\n(where did the negative go??)",
-      "hand": "jk"
+      "hand": "jk",
+      "print": {
+        "en": "media/snap-t-problem.webp"
+      }
     },
     "cap": "",
     "place": "Hanseong · Building C",
@@ -711,7 +720,10 @@
       "s": "cert",
       "title": "Regional Mathematics Olympiad",
       "name": "Choi Sehyun",
-      "text": "First Prize, Senior Division · Seoul Region · 2023"
+      "text": "First Prize, Senior Division · Seoul Region · 2023",
+      "print": {
+        "en": "media/snap-s-cert.webp"
+      }
     },
     "cap": "1st!!",
     "place": "Seoul",
@@ -813,7 +825,10 @@
       "head": "HANSEONG ACADEMY · STUDENT SERVICES",
       "title": "Request for transfer",
       "text": "Student: Choi Sehyun (scholarship)\nReason: personal circumstances\nRequested effective: immediately\n\nI would like to transfer as soon as possible.",
-      "hand": "Choi Sehyun"
+      "hand": "Choi Sehyun",
+      "print": {
+        "en": "media/snap-s-transfer.webp"
+      }
     },
     "cap": "copy of my request",
     "place": "Hanseong Academy",
@@ -960,9 +975,13 @@
     "gen": {
       "s": "paper",
       "head": "HANSEONG ACADEMY",
-      "title": "Letter of admission",
-      "text": "Dear Choi Sehyun,\nWe are delighted to offer you a place with a full scholarship…",
-      "hand": "hyung look!!!"
+      "title": "Office of Admissions",
+      "text": "5 January 2023\n\nOffer of admission\n\nDear Choi Sehyun,\n\nWe are pleased to offer you a place at Hanseong Academy for the school year beginning in March 2023.\n\nThe Scholarship Committee has awarded you a full scholarship. You will find the terms of your award in the enclosed scholarship agreement.\n\nTo accept your place, please return the enrolment form and the scholarship agreement to the Office of Admissions. Both documents require your signature and that of a parent or guardian.\n\nCongratulations on your admission. We look forward to welcoming you in March.\n\nYours sincerely,\n\nDirector of Admissions\nHanseong Academy",
+      "print": {
+        "en": "media/snap-sj-s2.webp",
+        "fr": "media/snap-sj-s2-fr.webp",
+        "es": "media/snap-sj-s2-es.webp"
+      }
     },
     "cap": "he sent this 4 times",
     "place": "",
@@ -1131,7 +1150,10 @@
     "req": "ending:canon",
     "gen": {
       "s": "letter",
-      "text": "Namjoon,\n\nYou’re a better detective than I\never was. I know what you chose and\nwhat it cost you, and I’m sorry I\nput you there.\n\nI don’t regret what I did. I can’t\nstand beside you and pretend to\nbelieve in the thing that failed him.\nSo I’m going.\n\nNobody gave Sehyun justice. Not the\nschool, not the law, not me in time.\nI gave him the only kind I had left.\n\nForgive yourself before you forgive me.\n\n— Seokjin"
+      "text": "Namjoon,\n\nYou’re a better detective than I\never was. I know what you chose and\nwhat it cost you, and I’m sorry I\nput you there.\n\nI don’t regret what I did. I can’t\nstand beside you and pretend to\nbelieve in the thing that failed him.\nSo I’m going.\n\nNobody gave Sehyun justice. Not the\nschool, not the law, not me in time.\nI gave him the only kind I had left.\n\nForgive yourself before you forgive me.\n\n— Seokjin",
+      "print": {
+        "en": "media/snap-nj-letter.webp"
+      }
     },
     "cap": "left on his desk, under the badge",
     "place": "Station, 4F",
@@ -1146,7 +1168,10 @@
       "s": "paper",
       "title": "LETTER OF RESIGNATION",
       "text": "I resign my position effective immediately, for personal reasons, and to pursue other opportunities.\n\nKim Seokjin\nBadge 4417",
-      "stamp": "RECEIVED"
+      "stamp": "RECEIVED",
+      "print": {
+        "en": "media/snap-nj-badge.webp"
+      }
     },
     "cap": "his desk",
     "place": "Station, 4F",
@@ -3110,7 +3135,10 @@
       "s": "paper",
       "title": "MIN CORPORATION · 10.02.2026 · TABLE 3",
       "text": "Min Sangwook (CEO)\nMin Yoongi\nYoon Hyejin (CFO)\nPark Daesung\nLee Sora\nKang Minjae\nChoi Hyunwoo\nJeon Ara",
-      "hand": "arr. 19:10 — dep. 00:38 (valet)"
+      "hand": "arr. 19:10 — dep. 00:38 (valet)",
+      "print": {
+        "en": "media/snap-y-seating.webp"
+      }
     },
     "cap": "",
     "alt": "Seating plan for table three at the Min Corporation dinner, 10 February 2026. Min Yoongi is seated next to his father. A handwritten note: “arr. 19:10 — dep. 00:38 (valet)”.",

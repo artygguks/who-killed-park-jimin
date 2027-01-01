@@ -1,6 +1,7 @@
 'use strict';
 /* Reviewed French social copy; published Writer overrides take priority. */
 window.NS_EDITORIAL_FR_SOCIAL = {
+  "last few📸": "les dernières📸",
   "one more chapter and i'm going home": "encore un chapitre et je rentre",
   "you posted this instead of reading it": "t'as posté ça au lieu de le lire",
   "i still have the pencil you chewed in music class": "j'ai toujours le crayon que t'as mâchouillé en cours de musique",

@@ -15,6 +15,59 @@
   NS.emit = function (ev, a, b) { (listeners[ev] || []).forEach(function (fn) { try { fn(a, b); } catch (e) { console.error(e); } }); };
 
   /* ---------- story merge ---------- */
+  // Derive the roll after applying Writer layers. Never write into a saved layer.
+  function syncTaeRoll(st) {
+    const slots = {
+      "po_t1": [
+        0,
+        "p_t_film1",
+        "media/roll-september-yard-fe395733.webp"
+      ],
+      "po_t2": [
+        0,
+        "p_t_film3",
+        "media/roll-his-books-c5d81597.webp"
+      ],
+      "po_ta_winter_dump": [
+        1,
+        "p_t_film2",
+        "media/roll-winter-sky-ccc42a54.webp"
+      ],
+      "po_firstroll": [
+        0,
+        "p_real_film",
+        "media/roll-last-frame-feb5d054.webp"
+      ],
+      "po_walkhome": [
+        0,
+        "p_real_stream",
+        "media/roll-stream-path-b019cf3e.webp"
+      ]
+    };
+    const feed = Object.values(st.posts).filter(p => p.by === 'pf_tae' && p.app === 'glimpse' &&
+      !p.deleted && !p.archived && !p.hidden && Array.isArray(p.imgs));
+    const active = new Set(feed.flatMap(p => p.imgs));
+    const onPhone = p => [].concat(p.device).includes('taehyung');
+    const known = new Set(Object.values(st.photos).filter(onPhone).map(p => p.src).filter(Boolean));
+    const usable = p => p && p.device === 'world' && p.src && !p.hidden && !p.deleted && !p.req;
+    for (const post of feed) {
+      if (!slots[post.id]) continue;
+      const [index, id, original] = slots[post.id];
+      const shot = st.photos[post.imgs[index]], previous = st.photos[id];
+      if (!usable(shot) || known.has(shot.src) || active.has(id) || !previous ||
+          previous.src !== original || previous.studioReplaced || !onPhone(previous) ||
+          previous.hidden || previous.deleted || NS.DRAFT?.['photos/'+id] || NS.PUB?.['photos/'+id]) continue;
+      st.photos[id] = {...previous, src:shot.src, alt:shot.alt || '', cap:'', place:''};
+      known.add(shot.src);
+    }
+    for (const post of feed) for (const id of post.imgs) {
+      const shot = st.photos[id];
+      if (!usable(shot) || known.has(shot.src)) continue;
+      st.photos[id] = {...shot, device:['world','taehyung'], t:shot.t || post.t};
+      known.add(shot.src);
+    }
+  }
+
   NS.mergeStory = function () {
     var st = {};
     TABLES.forEach(function (t) { st[t] = {}; var src = NS.BASE && NS.BASE[t]; if (src) for (var k in src) st[t][k] = src[k]; });
@@ -27,6 +80,7 @@
         if (rec && rec.__deleted) delete st[t][id]; else st[t][id] = rec;
       }
     });
+    syncTaeRoll(st);
     NS.ST = st;
     NS.M = st.meta.main || {};
     NS.emit('story');
