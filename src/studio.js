@@ -111,6 +111,7 @@
     if (NS.author.local || location.hash === '#studio') ST.open();
     window.addEventListener('hashchange', function () { if (NS.author.local || location.hash === '#studio') ST.open(); });
   };
+  ST.openPhotoReview = function () { state.sec='missing'; state.table=null; state.id=null; ST.open(); };
   ST.open = function () {
     if (!NS.canEdit) return;
     root = root || $('#studio');
@@ -126,7 +127,7 @@
   function render() {
     if (!root) return;
     var nav = '<div class="st-nav"><div class="brand">Story Studio<small data-pubn>' + (draftCount() ? draftCount() + ' unpublished' : 'All published') + '</small></div>' +
-      '<h6>Studio</h6>' + [['overview', NS.author.local?'Overview & export':'Overview & publish'], ['missing','Missing photos'], ['recordings','Recordings'], ['pictures','Pictures'], ['french','Texte français'], ['test', 'Test & preview'], ['map', 'Progression map'], ['check', 'Check story'], ['uploads', 'Uploads'], ['bible', 'Story bible'], ['help', 'Help']].map(function (s) { return '<button class="' + (state.sec === s[0] && !state.table ? 'on' : '') + '" data-sec="' + s[0] + '">' + s[1] + '</button>'; }).join('') +
+      '<h6>Studio</h6>' + [['overview', NS.author.local?'Overview & export':'Overview & publish'], ['missing','Missing photos & HD'], ['recordings','Recordings'], ['pictures','Pictures'], ['french','Texte français'], ['test', 'Test & preview'], ['map', 'Progression map'], ['check', 'Check story'], ['uploads', 'Uploads'], ['bible', 'Story bible'], ['help', 'Help']].map(function (s) { return '<button class="' + (state.sec === s[0] && !state.table ? 'on' : '') + '" data-sec="' + s[0] + '">' + s[1] + '</button>'; }).join('') +
       GROUPS.map(function (g) { return '<h6>' + g[0] + '</h6>' + g[1].map(function (t) { return '<button class="' + (state.table === t[0] ? 'on' : '') + '" data-table="' + t[0] + '">' + t[1] + '<span class="n">' + Object.keys(NS.ST[t[0]] || {}).length + '</span></button>'; }).join(''); }).join('') +
       '<div class="grow"></div><button data-sec="close">✕ Close Studio</button></div>';
     var main = '<div class="st-main">' + (state.table ? (state.id ? editorView() : listView()) : secView()) + '</div>';
