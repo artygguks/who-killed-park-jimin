@@ -26,6 +26,22 @@ const image = {
       document.querySelectorAll('.intro,.brief,.language-panel').length,
       NS.devList().length,NS.list('devices').length
     ]),[true,true,true,0,9,9]);
+    // Exercise the current photo audit without making future author uploads fail the test.
+    const expected=await page.evaluate(()=>{
+      const a=NS.author;
+      const rows=a.photoAudit();
+      return {consistent:rows.every(r=>a.photoReview(r.p)===r.status)};
+    });
+    assert.equal(expected.consistent,true);
+    await page.locator('#wi-bar [data-photo-review]').click();
+    if(await page.locator('[data-miss-dev] option[value="taehyung"]').count()&&await page.locator('[data-miss-app] option[value="glimpse"]').count()){
+      await page.locator('[data-miss-dev]').selectOption('taehyung');
+      await page.locator('[data-miss-app]').selectOption('glimpse');
+      assert.equal(await page.locator('.st-miss[data-pid="p_jeju_group"]').count(),0);
+    }
+    await page.locator('[data-sec="close"]').click();
+    await page.evaluate(()=>{NS.S.active='jimin';NS.ui.renderAll();NS.ui.openApp('photos',{reset:true,v:'root',tab:'library'});});
+    await page.waitForFunction(()=>[...document.querySelectorAll('[data-a="photo"]')].every(e=>(e.dataset.wPhotoStatus||'')===NS.author.photoReview(NS.rec('photos',e.dataset.id))));
     const picker=page.locator('#wi-bar [data-phone]');
     for(const id of ['jimin','hoseok','taehyung','sehyun','seokjin_work','seokjin','namjoon','jaehyun','mingyu']){
       await picker.selectOption(id);

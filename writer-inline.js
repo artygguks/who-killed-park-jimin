@@ -486,7 +486,7 @@ function mobileToolbar(){
     moved=false;setCollapsed(!bar.classList.contains('wi-collapsed'));
   });
   bar.addEventListener('click',e=>{
-    if(mobile()&&e.target.closest('[data-mode],[data-screen],[data-studio],[data-add-story]'))setCollapsed(true);
+    if(mobile()&&e.target.closest('[data-mode],[data-screen],[data-studio],[data-photo-review],[data-add-story]'))setCollapsed(true);
   });
   bar.querySelector('[data-phone]').addEventListener('change',()=>{if(mobile())setCollapsed(true);});
   window.addEventListener('resize',fit);
@@ -494,12 +494,57 @@ function mobileToolbar(){
   new MutationObserver(fit).observe(document.body,{attributes:true,attributeFilter:['class']});
   document.body.classList.add('wi-toolbar-ready');
 }
+// Private visual overlay. Derive flags from current records and original URLs, never
+// from rendered resolution or player evidence state. A draft replacement clears its flag.
+let flagFrame=0, flagStory=null, flagSources=new Map();
+function sourceFlags(){
+  if(flagStory===NS.ST)return flagSources;
+  flagStory=NS.ST;flagSources=new Map();
+  for(const p of NS.list('photos')){
+    const flag=NS.author.photoReview(p);
+    if(flag&&!NS.author.photoUnused(p)){const src=h.photoUrl(p.id);if(src)flagSources.set(src,flag);}
+  }
+  for(const table of ['characters','contacts','profiles','convs']){
+    for(const entry of NS.list(table))for(const field of ['avatar','banner']){
+      const flag=NS.author.imageReview(entry[field]),src=flag&&NS.safeUrl(entry[field]);
+      if(src)flagSources.set(src,flag);
+    }
+  }
+  for(const d of NS.list('devices')){
+    const flag=NS.author.imageReview(d.wallpaper?.img),src=flag&&NS.safeUrl(d.wallpaper.img);
+    if(src)flagSources.set(src,flag);
+  }
+  return flagSources;
+}
+function paintPhotoFlags(){
+  flagFrame=0;
+  const os=document.getElementById('os');if(!os)return;
+  const enabled=NS.author.photoFlags;
+  const sources=enabled?sourceFlags():new Map();
+  for(const el of os.querySelectorAll('img,[style*="background-image"],[data-w-photo-status]')){
+    let flag='';
+    if(enabled){
+      const action=el.getAttribute('data-a'),id=el.getAttribute('data-id');
+      if(['photo','openPhoto','openPhotoSheet'].includes(action)&&id)flag=NS.author.photoReview(rec('photos',id));
+      if(!flag&&el.tagName==='IMG')flag=sources.get(el.getAttribute('src'));
+      if(!flag&&el.style.backgroundImage){
+        // The detail worker can add a reconstructed layer ahead of the original.
+        const urls=el.style.backgroundImage.matchAll(/url\(["']?(.*?)["']?\)(?=,|$)/g);
+        for(const m of urls){flag=sources.get(m[1]);if(flag)break;}
+      }
+    }
+    if(flag){el.dataset.wPhotoStatus=flag;el.setAttribute('aria-description',NS.author.reviewLabel(flag));}
+    else if(el.hasAttribute('data-w-photo-status')){delete el.dataset.wPhotoStatus;el.removeAttribute('aria-description');}
+  }
+}
+function schedulePhotoFlags(){if(!flagFrame)flagFrame=requestAnimationFrame(paintPhotoFlags);}
+NS.author.refreshPhotoFlags=schedulePhotoFlags;
 function update(){if(!bar)return;bar.querySelector('[data-mode]').textContent=editing?'Done editing':'Edit on phone';bar.querySelector('[data-undo]').disabled=!undo.length;bar.querySelector('[data-redo]').disabled=!redo.length;document.body.classList.toggle('wi-editing',editing);}
 function toggle(){editing=!editing;update();if(editing){NS.preview.all=true;document.body.classList.add('st-phone');if(!document.querySelector('#os .story .simg')){if(NS.D().app)NS.ui.rerender();else NS.ui.renderAll();}NS.ui.fit();notify('Tap the item you want to edit');}}
 const init=ST.init;ST.init=function(){
   init.apply(this,arguments);if(bar||!NS.canEdit)return;
   bar=document.createElement('div');bar.id='wi-bar';bar.classList.add('wi-collapsed');
-  bar.innerHTML='<button data-wi-grip aria-expanded="false" aria-label="Writer tools, tap to open or drag to move">✎ Writer ▾</button><select data-phone aria-label="Choose phone"></select><button data-studio>Studio</button><button data-mode>Edit on phone</button><button data-undo>Undo</button><button data-redo>Redo</button><button data-screen>Edit screen</button><button data-add-story hidden>Add story</button>';
+  bar.innerHTML='<button data-wi-grip aria-expanded="false" aria-label="Writer tools, tap to open or drag to move">✎ Writer ▾</button><select data-phone aria-label="Choose phone"></select><button data-studio>Studio</button><button data-photo-review title="Red = missing; amber = replace / HD">Photo review</button><button data-mode>Edit on phone</button><button data-undo>Undo</button><button data-redo>Redo</button><button data-screen>Edit screen</button><button data-add-story hidden>Add story</button>';
   if(NS.catalog){
     const button=document.createElement('button');
     button.dataset.translations='';button.textContent='Translations';button.onclick=openTranslations;
@@ -513,6 +558,11 @@ const init=ST.init;ST.init=function(){
   phones.onchange=()=>{NS.preview.all=true;document.body.classList.add('st-phone');NS.ui.switchDevice(phones.value,()=>{syncPhones();NS.ui.fit();});};
   bar.querySelector('[data-studio]').onclick=()=>{if(document.body.classList.contains('st-phone'))ST.open();else{document.body.classList.add('st-phone');NS.ui.fit();}};
   bar.querySelector('[data-mode]').onclick=toggle;
+  bar.querySelector('[data-photo-review]').onclick=()=>ST.openPhotoReview();
+  const phoneRoot=document.getElementById('os');
+  if(phoneRoot)new MutationObserver(schedulePhotoFlags).observe(phoneRoot,{childList:true,subtree:true,attributes:true,attributeFilter:['src','style']});
+  NS.on('view',schedulePhotoFlags);
+  schedulePhotoFlags();
   bar.querySelector('[data-undo]').onclick=()=>history(undo,redo);
   bar.querySelector('[data-redo]').onclick=()=>history(redo,undo);
   bar.querySelector('[data-screen]').onclick=()=>open(current());
@@ -538,6 +588,11 @@ body.studio-on #wi-bar [data-wi-grip]{background:#42382f;color:#ffd9ad}
   #wi-bar button,#wi-bar select{min-height:44px}
   #wi-bar [hidden]{display:none!important}
 }
+`;
+style.textContent += `
+body.studio-on #os [data-w-photo-status="review"]{outline:3px solid #ffbc39!important;outline-offset:-3px!important}
+body.studio-on #os [data-w-photo-status="missing"]{outline:3px solid #ff4d55!important;outline-offset:-3px!important}
+body.studio-on #wi-bar [data-photo-review]{background:#604415;color:#ffe1a0}
 `;
 document.head.append(style);
 })(window.NS);

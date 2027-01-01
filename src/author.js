@@ -146,32 +146,75 @@
     NS.list('requests',r=>JSON.stringify(r.groups||[]).includes('photos:'+pid)).forEach(r=>where.push('Evidence for: '+r.title));
     return where;
   }
-  // Former Instagram slides are still editable. If a post uses one again,
-  // it immediately rejoins the missing photos checklist.
+  // Author-only quality audit: the generated roll/plate assets are not final photographs.
+  // Never infer that a personal upload is low quality from its dimensions or filename size.
+  A.imageReview=function(src){
+    if(typeof src!=='string')return '';
+    if(/^media\//.test(src) && window.NS_EMBEDDED_MEDIA && !Object.prototype.hasOwnProperty.call(window.NS_EMBEDDED_MEDIA,src))return 'missing';
+    if(/^media\/roll-(?!hd-|courtyard-)/.test(src)||/^media\/plate-(?!east-|roof-)/.test(src))return 'review';
+    return '';
+  };
+  A.photoReview=function(p){
+    if(!p)return 'missing';
+    if(NS.photoPending(p))return 'missing';
+    if(NS.isCctv(p)||p.video)return '';
+    return A.imageReview(p.src);
+  };
+  A.reviewLabel=s=>s==='missing'?'Missing':'Replace / HD';
+  A.photoFlags=true;
   const retired = new Set(['p6_hs_showcase','p6_hs_tteok','p6_jh_lens','p6_jh_window',
     'p_ig_h_jeju','p_ig_h_river','p_ig_h_studio','p_ig_h_library_snacks',
-    'p_ig_jh_night','p_ig_jh_mingyu','p_ig_jh_cafe','p_ig_jh_fit','p_ig_jh_selfie']);
-  const unused = p=>p.device==='world' && retired.has(p.id) && !usage(p.id).length;
-  const missingState={dev:'',q:'',done:false,unused:false};
-  function missingList(){
-    return NS.list('photos',p=>NS.photoPending(p)||p.studioReplaced).filter(p=>!missingState.dev||(Array.isArray(p.device)?p.device.includes(missingState.dev):p.device===missingState.dev))
-      .filter(p=>!missingState.q||NS.norm([p.id,p.cap,p.alt,p.place].join(' ')).includes(NS.norm(missingState.q)))
-      .sort((a,b)=>String(a.device).localeCompare(String(b.device))||String(a.t).localeCompare(String(b.t)));
+    'p_ig_jh_night','p_ig_jh_mingyu','p_ig_jh_cafe','p_ig_jh_fit','p_ig_jh_selfie',
+    'p_real_gimbap','p_po_dinner']);
+  const unused = p=>p.device==='world' && retired.has(p.id) && !usage(p.id).length && !NS.list('docs',d=>(d.imgs||[]).includes(p.id)).length;
+  A.photoUnused=unused;
+  const missingState={dev:'',app:'',status:'',q:'',done:false,unused:false};
+  const phoneLabel=d=>!d?'All phones and shared apps':d==='world'?'Shared accounts / websites':d==='evidence'?'Case files / evidence':(NS.dev(d)?.label||d);
+  const appLabel=a=>a==='home'?'Wallpaper / home screen':NS.ui.appName(a);
+  function placements(p){
+    const out=[], add=(dev,app,detail)=>out.push({dev,app,detail});
+    for(const d of [p.device].flat().filter(Boolean))if(d!=='world'&&d!=='evidence')add(d,'photos',p.hidden?'Hidden album':p.deleted?'Recently deleted':'Camera roll');
+    NS.list('posts',x=>(x.imgs||[]).includes(p.id)).forEach(x=>{
+      const profile=NS.rec('profiles',x.by), phones=NS.list('devices',d=>d.owner===profile?.char&&(d.apps||[]).includes(x.app));
+      (phones.length?phones.map(d=>d.id):['world']).forEach(d=>(x.imgs||[]).forEach((id,i)=>{if(id===p.id)add(d,x.app,'@'+(profile?.handle||x.by)+' · '+(x.hl?'Highlight '+x.hl:x.x||x.id)+' · slide '+(i+1));}));
+    });
+    NS.list('convs',c=>(c.msgs||[]).some(m=>m.img===p.id)).forEach(c=>(c.devices||[]).forEach(d=>add(d,c.app||'messages',c.name||NS.convTitle(c,d))));
+    NS.list('web',w=>w.img===p.id||(w.gallery||[]).some(g=>g.img===p.id)).forEach(w=>add('world','safari',w.title));
+    NS.list('docs',d=>(d.imgs||[]).includes(p.id)).forEach(d=>[d.device||'evidence'].flat().forEach(dev=>add(dev,'files',d.title)));
+    NS.list('mails',m=>(m.att||[]).includes('p:'+p.id)).forEach(m=>[m.device||'world'].flat().forEach(dev=>add(dev,'mail',m.subj||m.id)));
+    NS.list('devices').forEach(d=>{
+      if(d.wallpaper?.photo===p.id)add(d.id,'home','Wallpaper');
+      if((d.home||[]).flat().some(w=>w?.widget==='photo'&&w.id===p.id))add(d.id,'home','Photo widget');
+    });
+    NS.list('requests',r=>JSON.stringify(r.groups||[]).includes('photos:'+p.id)).forEach(r=>add('evidence','evidence',r.title));
+    if(!out.length)add(p.device==='evidence'?'evidence':'world',p.device==='evidence'?'evidence':'glimpse','Unassigned photo record');
+    return out;
   }
+  function auditRows(){
+    return NS.list('photos').map(p=>({p,status:A.photoReview(p),where:placements(p),unused:unused(p)})).filter(r=>r.status||r.p.studioReplaced);
+  }
+  A.photoAudit=auditRows;
   function missingView(){
-    const all=NS.list('photos',p=>NS.photoPending(p)||p.studioReplaced), left=all.filter(p=>NS.photoPending(p)&&!unused(p)).length;
-    const inactive=all.filter(unused).length;
-    const devs=['',...new Set(all.flatMap(p=>Array.isArray(p.device)?p.device:[p.device]))];
-    const label=d=>!d?'All phones and websites':d==='world'?'Websites and other people’s posts':d==='evidence'?'Case file (CCTV stills)':(NS.dev(d)?.label||d);
-    const rows=missingList().filter(p=>(missingState.unused||!unused(p))&&(missingState.done||NS.photoPending(p))).map(p=>{
-      const cctv=NS.isCctv(p),done=!NS.photoPending(p);
-      return '<div class="st-miss'+(done?' done':'')+'" data-pid="'+esc(p.id)+'"><img alt="" src="'+esc(NS.h.photoUrl(p.id))+'"><div class="mi"><b>'+esc(p.cap||(cctv?'CCTV still':'Photo'))+'</b><span class="mm">'+esc(label(Array.isArray(p.device)?p.device[0]:p.device))+(p.t?' · '+esc(NS.fullDate(p.t)+' '+NS.hm(p.t,true)):'')+' · '+esc(p.id)+'</span>'+
-        (p.alt?'<p>'+esc(p.alt)+'</p>':'')+(unused(p)?'<span class="mu">Unused former Instagram slide</span>':'')+(usage(p.id).length?'<span class="mu">Used in: '+esc(usage(p.id).join(' · '))+'</span>':'')+
-        '<div class="st-row">'+(done?'<span class="st-tag pub">Replaced</span><button class="st-btn sm" data-miss="undo">Remove</button>':'<button class="st-btn sm pri" data-miss="photo">Upload photo</button><button class="st-btn sm" data-miss="video">'+(cctv?'Upload CCTV video':'Upload video')+'</button>')+'</div></div></div>';
+    const all=auditRows(), active=all.filter(r=>!r.unused), missing=active.filter(r=>r.status==='missing').length, review=active.filter(r=>r.status==='review').length;
+    const inactive=all.filter(r=>r.unused).length;
+    const devs=['',...new Set(all.flatMap(r=>r.where.map(w=>w.dev)))];
+    const apps=['',...new Set(all.flatMap(r=>r.where.map(w=>w.app)))];
+    const rows=all.filter(r=>(missingState.unused||!r.unused)&&(missingState.done||r.status)&&(!missingState.status||r.status===missingState.status)&&
+      r.where.some(w=>(!missingState.dev||w.dev===missingState.dev)&&(!missingState.app||w.app===missingState.app))&&
+      (!missingState.q||NS.norm([r.p.id,r.p.cap,r.p.alt,r.p.place,...r.where.map(w=>phoneLabel(w.dev)+' '+appLabel(w.app)+' '+w.detail)].join(' ')).includes(NS.norm(missingState.q))))
+      .sort((a,b)=>Number(b.status==='missing')-Number(a.status==='missing')||String(a.p.device).localeCompare(String(b.p.device))||String(a.p.t).localeCompare(String(b.p.t))).map(({p,status,where,unused})=>{
+      const cctv=NS.isCctv(p),done=!status;
+      const title=p.cap||p.alt||(cctv?'CCTV still':'Photo');
+      return '<div class="st-miss'+(done?' done':'')+'" data-pid="'+esc(p.id)+'" data-review-status="'+esc(status||'done')+'"><img loading="lazy" alt="" src="'+esc(NS.h.photoUrl(p.id))+'"><div class="mi"><b>'+esc(title)+'</b><span class="mm">'+(p.t?esc(NS.fullDate(p.t)+' '+NS.hm(p.t,true))+' · ':'')+esc(p.id)+'</span>'+
+        (p.alt&&p.alt!==title?'<p>'+esc(p.alt)+'</p>':'')+(unused?'<span class="mu">Unused former slot</span>':'')+
+        '<span class="mu">'+esc(where.map(w=>phoneLabel(w.dev)+' / '+appLabel(w.app)+' · '+w.detail).join(' | '))+'</span>'+
+        '<div class="st-row"><span class="st-tag '+(done?'pub':status==='missing'?'del':'draft')+'">'+esc(done?'Replaced':A.reviewLabel(status))+'</span><button class="st-btn sm pri" data-miss="photo">'+(done?'Upload another':'Upload photo')+'</button><button class="st-btn sm" data-miss="video">'+(cctv?'Upload CCTV video':'Upload video')+'</button></div></div></div>';
     }).join('');
-    return card('Missing photos','<p><b>'+left+'</b> missing in the game. Upload a photo or video to replace it wherever it appears. Keep any details the clues depend on.</p>'+
-      (inactive?'<label class="chk"><input type="checkbox" data-miss-unused'+(missingState.unused?' checked':'')+'> Show '+inactive+' unused former Instagram slides</label>':'')+
-      '<div class="st-row"><select data-miss-dev>'+devs.map(d=>'<option value="'+esc(d)+'"'+(d===missingState.dev?' selected':'')+'>'+esc(label(d))+'</option>').join('')+'</select><input data-miss-q type="search" placeholder="Search descriptions" value="'+esc(missingState.q)+'"><label class="chk"><input type="checkbox" data-miss-done'+(missingState.done?' checked':'')+'> Show replaced</label></div>'+
+    return card('Missing photos & HD review','<p><b>'+missing+' missing · '+review+' need replacement / HD</b> (active photo records). Red = missing, amber = generated image to review. Your uploaded pictures, recovered HD originals, finalized CCTV and intentional documents are not flagged.</p>'+
+      '<label class="chk"><input type="checkbox" data-miss-flags'+(A.photoFlags?' checked':'')+'> Highlight flagged pictures directly on the Writer phone</label>'+
+      (inactive?'<label class="chk"><input type="checkbox" data-miss-unused'+(missingState.unused?' checked':'')+'> Show '+inactive+' unused former slots</label>':'')+
+      '<div class="st-row"><select aria-label="Phone" data-miss-dev>'+devs.map(d=>'<option value="'+esc(d)+'"'+(d===missingState.dev?' selected':'')+'>'+esc(phoneLabel(d))+'</option>').join('')+'</select><select aria-label="App" data-miss-app>'+apps.map(a=>'<option value="'+esc(a)+'"'+(a===missingState.app?' selected':'')+'>'+esc(a?appLabel(a):'All apps')+'</option>').join('')+'</select>'+
+      '<select aria-label="Flag" data-miss-status>'+[['','All flags'],['missing','Missing only'],['review','Replace / HD only']].map(([v,l])=>'<option value="'+v+'"'+(v===missingState.status?' selected':'')+'>'+l+'</option>').join('')+'</select><input data-miss-q type="search" placeholder="Search caption, account, app or ID" value="'+esc(missingState.q)+'"><label class="chk"><input type="checkbox" data-miss-done'+(missingState.done?' checked':'')+'> Show replaced</label></div>'+
       '<div class="st-misslist">'+(rows||'<p>Nothing left to replace here.</p>')+'</div>'+(local?'<p><button class="st-btn" data-reader-export>Export the game for players</button></p>':''));
   }
   const recState={open:''};
@@ -194,18 +237,20 @@
     const retiredToggle=root.querySelector('[data-miss-unused]');
     if(retiredToggle)retiredToggle.onchange=e=>{missingState.unused=e.target.checked;api.rerender();};
     root.querySelector('[data-miss-dev]').onchange=e=>{missingState.dev=e.target.value;api.rerender();};
+    root.querySelector('[data-miss-app]').onchange=e=>{missingState.app=e.target.value;api.rerender();};
+    root.querySelector('[data-miss-status]').onchange=e=>{missingState.status=e.target.value;api.rerender();};
+    root.querySelector('[data-miss-flags]').onchange=e=>{A.photoFlags=e.target.checked;A.refreshPhotoFlags?.();};
     q.onchange=e=>{missingState.q=e.target.value;api.rerender();};
     root.querySelector('[data-miss-done]').onchange=e=>{missingState.done=e.target.checked;api.rerender();};
     root.querySelector('.st-misslist').onclick=async e=>{
       const b=e.target.closest('[data-miss]');if(!b)return;
       const pid=b.closest('[data-pid]').dataset.pid, p=NS.clone(NS.rec('photos',pid));
-      if(b.dataset.miss==='undo'){delete p.src;delete p.video;p.pending=true;delete p.studioReplaced;api.save({['photos/'+pid]:p});api.rerender();return;}
       const f=await pick(b.dataset.miss==='video'?'video/*':'image/*');if(!f||bigFile(f,api))return;
       try{
         if(b.dataset.miss==='video'){
           const url=await A.mediaFile(f), info=await A.videoPoster(url);
           p.video=url;p.src=info.poster;p.dur=Math.round(info.duration*10)/10;
-        }else p.src=await A.imageFile(f);
+        }else {p.src=await A.imageFile(f);delete p.video;}
         delete p.pending;p.studioReplaced=true;
         api.save({['photos/'+pid]:p});api.toast(b.dataset.miss==='video'?'Video added':'Photo added');api.rerender();
       }catch(err){api.alertBox('This browser could not read that file. Try a JPEG or PNG photo, or an MP4 video.');}
@@ -244,13 +289,13 @@
     root.onkeydown=e=>{if(e.code==='Space'&&recState.open&&e.target.tagName!=='INPUT'){e.preventDefault();root.querySelector('[data-rec="mark"]')?.click();}};
     root.tabIndex=-1;
   }
-  const pictureState={group:groups[0],filter:'',selected:''};
+  const pictureState={group:groups[0],filter:'',selected:'',flagged:false};
   const frenchState={filter:'',selected:''};
   const card=(heading,body)=>'<div class="st-top"><h2>'+heading+'</h2></div><div class="st-body"><div class="st-card author-card">'+body+'</div></div>';
   A.view=function(section) {
     if(section==='missing')return missingView();
     if(section==='recordings')return recordingsView();
-    if(section==='pictures')return card('Pictures','<label>Where the picture appears<select data-pic-group>'+groups.map(g=>'<option'+(g===pictureState.group?' selected':'')+'>'+esc(g)+'</option>').join('')+'</select></label><label>Find a picture<input data-pic-query type="search" placeholder="Name, handle, caption…" value="'+esc(pictureState.filter)+'"></label><label>Picture<select data-pic-record></select></label><div class="author-art" data-pic-preview></div><p data-pic-desc></p><button class="st-btn pri" data-pic-upload>Choose an image…</button> <button class="st-btn" data-pic-clear>Use initials / no picture</button>'+ (local?' <button class="st-btn" data-reader-export>Export reader HTML</button>':'')+'<p data-pic-status role="status"></p>');
+    if(section==='pictures')return card('Pictures','<label>Where the picture appears<select data-pic-group>'+groups.map(g=>'<option'+(g===pictureState.group?' selected':'')+'>'+esc(g)+'</option>').join('')+'</select></label><label>Find a picture<input data-pic-query type="search" placeholder="Name, handle, caption…" value="'+esc(pictureState.filter)+'"></label><label class="chk"><input type="checkbox" data-pic-flagged'+(pictureState.flagged?' checked':'')+'> Only flagged pictures</label><label>Picture<select data-pic-record></select></label><div class="author-art" data-pic-preview></div><p data-pic-desc></p><button class="st-btn pri" data-pic-upload>Choose an image…</button> <button class="st-btn" data-pic-clear>Use initials / no picture</button>'+ (local?' <button class="st-btn" data-reader-export>Export reader HTML</button>':'')+'<p data-pic-status role="status"></p>');
     if(section==='french')return card('Texte français','<label>Rechercher en français ou en anglais<input data-fr-search type="search" placeholder="Un mot ou le début d’une phrase" value="'+esc(frenchState.filter)+'"></label><label>Texte à corriger<select data-fr-key></select></label><label>Original anglais<textarea data-fr-original rows="4"></textarea></label><label>Version française<textarea data-fr-value rows="7"></textarea></label><button class="st-btn pri" data-fr-save>Enregistrer la correction</button>'+ (local?' <button class="st-btn" data-reader-export>Exporter le jeu HTML</button>':'')+'<p data-fr-status role="status"></p>');
   };
   A.bind=function(section,root,api) {
@@ -271,19 +316,28 @@
         else{box.textContent=NS.initials(c.label.split(' · ').pop());}
         find('[data-pic-desc]').textContent=state.group===groups[0]?'Replaces this photo wherever the same photo is used.':state.group===groups[1]?'Replaces this picture on this post only. Other copies keep their own image.':state.group===groups[2]?'Used everywhere this person has no separate contact or profile picture.':'Applies to this entry.';
       }
+      function flag(c){
+        const r=NS.rec(c.table,c.id);
+        if(c.photo)return A.photoReview(NS.rec('photos',c.photo));
+        if(c.table==='photos')return A.photoReview(r);
+        if(c.field==='wallpaper')return r?.wallpaper?.img?A.imageReview(r.wallpaper.img):r?.wallpaper?.photo?A.photoReview(NS.rec('photos',r.wallpaper.photo)):'';
+        if(c.field==='avatar'&&c.slot&&!r?.avatar)return A.imageReview(NS.rec('characters',c.slot.char)?.avatar);
+        return A.imageReview(r?.[c.field]);
+      }
       function refresh(){
-        shown=choices(state.group).filter(c=>NS.norm(c.label+' '+c.id).includes(NS.norm(state.filter))).sort((a,b)=>a.label.localeCompare(b.label));
-        sel.replaceChildren(...shown.map(c=>new Option(c.label,c.id+':'+(c.index??c.app??''))));if(shown.some(c=>c.id+':'+(c.index??c.app??'')===state.selected))sel.value=state.selected;preview();
+        shown=choices(state.group).filter(c=>(!state.flagged||flag(c))&&NS.norm(c.label+' '+c.id).includes(NS.norm(state.filter))).sort((a,b)=>Number(!!flag(b))-Number(!!flag(a))||a.label.localeCompare(b.label));
+        sel.replaceChildren(...shown.map(c=>new Option((flag(c)?'⚑ '+A.reviewLabel(flag(c))+' · ':'')+c.label,c.id+':'+(c.index??c.app??''))));if(shown.some(c=>c.id+':'+(c.index??c.app??'')===state.selected))sel.value=state.selected;preview();
       }
       group.onchange=()=>{state.group=group.value;state.filter='';find('[data-pic-query]').value='';info.textContent='';refresh();};
       find('[data-pic-query]').oninput=e=>{state.filter=e.target.value;refresh();};
+      find('[data-pic-flagged]').onchange=e=>{state.flagged=e.target.checked;refresh();};
       sel.onchange=()=>{info.textContent='';preview();};
       button.onclick=()=>{
         const c=shown[sel.selectedIndex];if(!c)return;
         api.upload('image',url=>{
           const r=NS.clone(NS.rec(c.table,c.id)||Object.assign({id:c.id},c.slot?{device:c.slot.device,char:c.slot.char,name:c.slot.name}:{}));let lo={};
           if(c.photo){
-            const p=NS.clone(NS.rec('photos',c.photo));p.id='p_studio_'+c.id+'_'+c.index;p.device='world';p.src=url;
+            const p=NS.clone(NS.rec('photos',c.photo));p.id='p_studio_'+c.id+'_'+c.index;p.device='world';p.src=url;delete p.pending;delete p.video;p.studioReplaced=true;
             lo['photos/'+p.id]=p;r.imgs[c.index]=p.id;
           }else if(c.app){r.appIcons={...r.appIcons,[c.app]:url};}
           else if(c.field==='wallpaper'){r.wallpaper={...r.wallpaper,img:url};}
