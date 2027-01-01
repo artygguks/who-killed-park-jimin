@@ -79,18 +79,20 @@ assert.ok(!story.web.w_speaking && !Object.values(story.web).some(w=>w.url?.star
 for(const a of Object.values(story.audio).filter(a=>a.trackType==='archive')) assert.ok(!NS.ok(a.req),'Reader can access a production reference');
 assert.ok(Object.values(story.audio).every(a=>!a.src || !/^media\/live-/.test(a.src)),'A recording still uses a livestream mix');
 assert.ok(Object.values(story.audio).every(a=>(a.lines||[]).length),'A recording has no transcript');
+// Writer translations are keyed by record and source, not just literal text.
+const writerFrench = new Set(Object.values(story.meta.main.localizedEdits || {})
+  .filter(e => typeof e.fr?.source === 'string' && typeof e.fr?.value === 'string' && e.fr.value.trim())
+  .map(e => e.fr.source));
 const storyLines = new Set();
 for (const c of Object.values(story.convs)) for (const m of c.msgs) if (m.x && m.f!=='sys') storyLines.add(m.x);
 for (const p of Object.values(story.posts)) { storyLines.add(p.x); for (const c of (p.cmts||[])) storyLines.add(c.x); }
 for (const a of Object.values(story.audio).filter(a=>a.trackType!=='archive')) for (const l of a.lines||[]) storyLines.add(l.x);
-// French typed by the author in the Writer is a translation too; it must match the current English line.
-const writerFrench = new Set(Object.values(story.meta.main.localizedEdits||{}).filter(e=>e.fr&&e.fr.value).map(e=>e.fr.source));
 for (const lang of ['en','fr']) {
   NS.setLanguage(lang);
   assert.equal(NS.language(),lang);
   assert.equal(document.documentElement.lang,lang);
   if (lang!=='en') for (const line of storyLines) {
-    if (line && /[a-z]/i.test(line)) assert.ok(frenchStory[line]||writerFrench.has(line),lang+' missing: '+line);
+    if (line && /[a-z]/i.test(line)) assert.ok(frenchStory[line] || writerFrench.has(line),lang+' missing: '+line);
   }
   for (const c of Object.values(story.convs)) for (const m of c.msgs) {
     if (m.f==='sys' || !m.x) continue;

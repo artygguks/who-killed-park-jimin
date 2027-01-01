@@ -443,11 +443,13 @@ function addStory(){
   open({table:'posts',id,path:[],seed});
 }
 let bar;
-function mobileToolbar(){
+function movableToolbar(){
   const grip=bar.querySelector('[data-wi-grip]');
   const mobile=()=>window.matchMedia('(max-width:820px)').matches;
   const bounds=()=>({w:window.visualViewport?.width||document.documentElement.clientWidth,h:window.visualViewport?.height||document.documentElement.clientHeight});
   let drag=null, moved=false, placed=false;
+  const positionKey='wkpj-writer-toolbar-'+(mobile()?'mobile':'desktop');
+  let saved;try{saved=JSON.parse(localStorage.getItem(positionKey)||'null');}catch{}
   function clamp(x,y){
     const {w,h}=bounds(), r=bar.getBoundingClientRect();
     bar.style.left=Math.max(8,Math.min(x,w-r.width-8))+'px';
@@ -456,8 +458,9 @@ function mobileToolbar(){
     placed=true;
   }
   function fit(){
-    if(!mobile()){bar.style.left=bar.style.top=bar.style.right=bar.style.bottom=bar.style.transform='';placed=false;return;}
-    if(!placed||!bar.getClientRects().length)return;
+    if(!bar.getClientRects().length)return;
+    if(!placed&&saved&&Number.isFinite(saved.x)&&Number.isFinite(saved.y)){clamp(saved.x,saved.y);return;}
+    if(!placed)return;
     const r=bar.getBoundingClientRect();clamp(r.left,r.top);
   }
   function setCollapsed(value){
@@ -465,10 +468,10 @@ function mobileToolbar(){
     bar.classList.toggle('wi-collapsed',value);
     grip.setAttribute('aria-expanded',String(!value));
     grip.textContent=value?'✎ Writer ▾':'⠿ Writer ▴';
-    if(mobile()&&r.width)clamp(r.left,r.top);
+    if(r.width&&placed)clamp(r.left,r.top);
   }
   grip.addEventListener('pointerdown',e=>{
-    if(!mobile()||!e.isPrimary||e.button!==0)return;
+    if(!e.isPrimary||e.button!==0)return;
     const r=bar.getBoundingClientRect();moved=false;
     drag={id:e.pointerId,x:e.clientX,y:e.clientY,left:r.left,top:r.top};
     grip.setPointerCapture(e.pointerId);
@@ -479,7 +482,7 @@ function mobileToolbar(){
     if(!moved&&Math.hypot(dx,dy)<6)return;
     moved=true;clamp(drag.left+dx,drag.top+dy);
   });
-  function stop(e){if(drag?.id===e.pointerId)drag=null;}
+  function stop(e){if(drag?.id!==e.pointerId)return;drag=null;if(moved){const r=bar.getBoundingClientRect();saved={x:r.left,y:r.top};try{localStorage.setItem(positionKey,JSON.stringify(saved));}catch{}}}
   grip.addEventListener('pointerup',stop);grip.addEventListener('pointercancel',stop);grip.addEventListener('lostpointercapture',stop);
   grip.addEventListener('click',e=>{
     if(moved&&e.detail!==0){moved=false;return;}
@@ -493,6 +496,8 @@ function mobileToolbar(){
   window.visualViewport?.addEventListener('resize',fit);
   new MutationObserver(fit).observe(document.body,{attributes:true,attributeFilter:['class']});
   document.body.classList.add('wi-toolbar-ready');
+  if(!mobile())setCollapsed(false);
+  requestAnimationFrame(fit);
 }
 // Private visual overlay. Derive flags from current records and original URLs, never
 // from rendered resolution or player evidence state. A draft replacement clears its flag.
@@ -551,7 +556,7 @@ const init=ST.init;ST.init=function(){
     bar.querySelector('[data-screen]').after(button);
   }
   document.body.append(bar);
-  mobileToolbar();
+  movableToolbar();
   const phones=bar.querySelector('[data-phone]');
   const syncPhones=()=>{phones.replaceChildren(...NS.list('devices').sort((a,b)=>(a.order||0)-(b.order||0)).map(d=>new Option(d.short||d.label,d.id)));phones.value=NS.S.active;bar.querySelector('[data-add-story]').hidden=NS.D().app!=='glimpse';};
   syncPhones();NS.on('view',syncPhones);
@@ -576,7 +581,7 @@ body.studio-on #wi-bar{border-radius:23px;background:linear-gradient(112deg,#302
 body.studio-on #wi-bar :is(button,select){border-radius:16px;transition:transform .16s ease}
 body.studio-on #wi-bar button:active{transform:scale(.97)}
 body.studio-on #wi-bar [data-wi-grip]{background:#42382f;color:#ffd9ad}
-#wi-bar [data-wi-grip]{display:none}
+#wi-bar [data-wi-grip]{display:block;touch-action:none;user-select:none;-webkit-user-select:none;cursor:grab}\n#wi-bar [data-wi-grip]:active{cursor:grabbing}\n#wi-bar.wi-collapsed>:not([data-wi-grip]){display:none!important}\n#wi-bar{width:max-content;max-height:calc(100dvh - 16px);overflow-y:auto}
 @media(max-width:820px){
   body.wi-toolbar-ready .st-floater{display:none!important}
   body.studio-on:not(.st-phone) #wi-bar{display:none}

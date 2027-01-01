@@ -428,6 +428,9 @@
     "id": "c_jh"
   },
   "c_family": {
+    "group": true,
+    "name": "Park family 🏠",
+    "id": "c_family",
     "devices": [
       "jimin"
     ],
@@ -437,8 +440,7 @@
       "jmom",
       "jihyun"
     ],
-    "group": true,
-    "name": "Park family 🏠",
+    "avatar": "media/writer-01853e6d88d4220b.jpg",
     "msgs": [
       {
         "id": "n1",
@@ -548,8 +550,7 @@
         "t": "2026-02-10T18:10",
         "x": "I'll be there at 7."
       }
-    ],
-    "id": "c_family"
+    ]
   },
   "c_jihyun": {
     "devices": [
