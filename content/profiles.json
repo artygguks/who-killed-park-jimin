@@ -82,6 +82,8 @@
     "name": "Kim Mingyu 🏀",
     "bio": "#7 🏀",
     "followers": 3300,
+    "id": "pf_mingyu",
+    "followingCount": 296,
     "following": [
       "pf_jimin",
       "pf_jaehyun",
@@ -94,9 +96,7 @@
       "pf_i_sol",
       "pf_i_bora"
     ],
-    "id": "pf_mingyu",
-    "avatar": "media/roll-night-net-8f48a5f3.webp",
-    "followingCount": 296
+    "avatar": "media/writer-f994d0f3f3b07763.jpg"
   },
   "pf_seoyoung": {
     "app": "glimpse",
@@ -105,6 +105,8 @@
     "name": "Seoyoung",
     "bio": "hanseong '26 | council & dance",
     "followers": 980,
+    "id": "pf_seoyoung",
+    "followingCount": 301,
     "following": [
       "pf_jimin",
       "pf_hoseok",
@@ -117,9 +119,7 @@
       "pf_i_sol",
       "pf_unfiltered"
     ],
-    "id": "pf_seoyoung",
-    "avatar": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%20120%22%3E%3Crect%20width%3D%22120%22%20height%3D%22120%22%20fill%3D%22%238d697a%22%2F%3E%3Ctext%20x%3D%2260%22%20y%3D%2265%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-weight%3D%22700%22%20font-size%3D%2239%22%20fill%3D%22%23ffffff%22%3ESY%3C%2Ftext%3E%3C%2Fsvg%3E",
-    "followingCount": 301
+    "avatar": "media/writer-54974c62085ed5c1.jpg"
   },
   "pf_unfiltered": {
     "app": "glimpse",
@@ -229,6 +229,8 @@
     "name": "Jungkook",
     "bio": "hanseong '27 | swim",
     "followers": 140,
+    "id": "pf_jk",
+    "followingCount": 89,
     "following": [
       "pf_tae",
       "pf_i_school",
@@ -236,9 +238,7 @@
       "pf_i_library",
       "pf_i_sol"
     ],
-    "id": "pf_jk",
-    "avatar": "media/jungkook.webp",
-    "followingCount": 89
+    "avatar": "media/writer-e7fac54dafcd82a4.jpg"
   },
   "pf_sehyun": {
     "app": "glimpse",
@@ -320,6 +320,9 @@
     "handle": "yu.na__",
     "bio": "studio b 🫶",
     "followers": 682,
+    "char": "yuna",
+    "id": "pf_i_yuna",
+    "followingCount": 324,
     "following": [
       "pf_hoseok",
       "pf_seoyoung",
@@ -330,10 +333,7 @@
       "pf_i_school",
       "pf_unfiltered"
     ],
-    "avatar": "media/roll-third-milk-863d7eb8.webp",
-    "char": "yuna",
-    "id": "pf_i_yuna",
-    "followingCount": 324
+    "avatar": "media/writer-ee92714d8384c34a.jpg"
   },
   "pf_x_yuna": {
     "app": "chirp",
@@ -352,6 +352,9 @@
     "handle": "hans0l_",
     "bio": "hanseong yearbook / film 📸",
     "followers": 273,
+    "char": "sol",
+    "id": "pf_i_sol",
+    "followingCount": 201,
     "following": [
       "pf_jaehyun",
       "pf_jimin",
@@ -364,10 +367,7 @@
       "pf_i_council",
       "pf_unfiltered"
     ],
-    "avatar": "media/roll-sol-film-c9f21fda.webp",
-    "char": "sol",
-    "id": "pf_i_sol",
-    "followingCount": 201
+    "avatar": "media/writer-f1e271f8f521ec02.jpg"
   },
   "pf_x_sol": {
     "app": "chirp",
@@ -415,16 +415,16 @@
     "handle": "bora_snack",
     "bio": "Bora's 🍢 Across from Hanseong Academy\n7am–7pm | Closed Mondays",
     "followers": 419,
+    "char": "bora",
+    "id": "pf_i_bora",
+    "followingCount": 96,
     "following": [
       "pf_i_school",
       "pf_i_hoops",
       "pf_i_eunji",
       "pf_hoseok"
     ],
-    "avatar": "media/roll-red-pan-98bc4a3a.webp",
-    "char": "bora",
-    "id": "pf_i_bora",
-    "followingCount": 96
+    "avatar": "media/writer-39e207811b99efd3.jpg"
   },
   "pf_i_school": {
     "app": "glimpse",
@@ -523,13 +523,13 @@
     "handle": "hanseong.library",
     "bio": "Hanseong Academy Library 📚 Mon–Fri 8am–10pm · Senior study on the 2nd floor",
     "followers": 854,
+    "id": "pf_i_library",
+    "followingCount": 24,
     "following": [
       "pf_i_school",
       "pf_i_council"
     ],
-    "avatar": "media/roll-dark-spines-589abdec.webp",
-    "id": "pf_i_library",
-    "followingCount": 24
+    "avatar": "media/writer-2ec6308c760c5ff6.jpg"
   },
   "pf_x_library": {
     "app": "chirp",
