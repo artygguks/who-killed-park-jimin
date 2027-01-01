@@ -54,7 +54,7 @@ const engine = process.env.BROWSER === 'webkit' ? webkit : chromium;
     await resume(); // Unblurred text survives an immediate reload.
     assert.equal(await reason.inputValue(), originalReason);
     await page.evaluate(() => NS.setLanguage('fr'));
-    await page.getByLabel('Qui soupçonnez-vous ?').waitFor();
+    await page.getByLabel('Qui soupçonnes-tu ?').waitFor();
     assert.equal(await suspect.inputValue(), 'Evidence', 'player-written words stay verbatim');
     assert.equal(await reason.inputValue(), originalReason);
     assert.deepEqual(await state(), before, 'typing and translation do not change investigation state');

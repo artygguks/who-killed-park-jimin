@@ -61,7 +61,8 @@
       NS.ui.toast('Open the packaged Writer to download the portable Reader.');
       return;
     }
-    const rows = encodeStory(NS.prepareReleaseStory(NS.ST));
+    // The Reader derives Taehyung's camera roll itself, so the download carries the original records.
+    const rows = encodeStory(NS.prepareReleaseStory(NS.sourceStory()));
     const safeJSON = value => JSON.stringify(value).replace(/</g,'\\u003c');
     const page = A.readerTemplate.replace('@@PORTABLE_ROWS@@', () => safeJSON(rows))
       .replace('@@PORTABLE_MEDIA@@', () => safeJSON(window.NS_EMBEDDED_MEDIA || {}));
