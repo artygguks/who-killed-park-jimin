@@ -199,11 +199,13 @@
   "pf_tae": {
     "app": "glimpse",
     "char": "taehyung",
-    "handle": "th.kim__",
+    "handle": "THK",
     "name": "tae",
     "bio": "🎞️",
     "private": true,
     "followers": 212,
+    "followingCount": 64,
+    "id": "pf_tae",
     "following": [
       "pf_jk",
       "pf_i_sol",
@@ -218,9 +220,7 @@
       "pf_i_council",
       "pf_mingyu"
     ],
-    "followingCount": 64,
-    "id": "pf_tae",
-    "avatar": "media/taehyung.webp"
+    "avatar": "media/writer-e331a29e9207454d.jpg"
   },
   "pf_jk": {
     "app": "glimpse",

@@ -35,39 +35,41 @@
   "p_jeju_group": {
     "device": "jimin",
     "t": "2023-08-05T16:20",
+    "cap": "me + hobi",
+    "place": "Jeju, Hyeopjae",
+    "alt": "Two boys on a beach. One stands at the centre of the frame; the other is half out of shot.",
+    "id": "p_jeju_group",
+    "studioReplaced": true,
+    "albums": [
+      "Jeju 2023"
+    ],
+    "src": "media/writer-ecab801069901a38.jpg",
     "gen": {
       "s": "people",
       "n": 2,
       "place": "beach",
       "tone": "day",
       "center": 0
-    },
-    "cap": "me + hobi",
-    "place": "Jeju, Hyeopjae",
-    "albums": [
-      "Jeju 2023"
-    ],
-    "alt": "Two boys on a beach. One stands at the centre of the frame; the other is half out of shot.",
-    "id": "p_jeju_group",
-    "src": "media/roll-hyeopjae-friends-90924c41.webp"
+    }
   },
   "p_tae_2023": {
     "device": "jimin",
     "t": "2023-05-20T20:10",
+    "cap": "tae + me",
+    "place": "Seoul, Hannam-dong",
+    "alt": "Two fourteen-year-olds laughing on a balcony at night.",
+    "id": "p_tae_2023",
+    "studioReplaced": true,
+    "albums": [
+      "Favorites"
+    ],
+    "src": "media/writer-3d39e8d0513f13dd.jpg",
     "gen": {
       "s": "people",
       "n": 2,
       "place": "night",
       "tone": "night"
-    },
-    "cap": "tae + me",
-    "place": "Seoul, Hannam-dong",
-    "albums": [
-      "Favorites"
-    ],
-    "alt": "Two fourteen-year-olds laughing on a balcony at night.",
-    "id": "p_tae_2023",
-    "src": "media/roll-may-balcony-6c4b4b29.webp"
+    }
   },
   "p_wifi": {
     "device": "jimin",
@@ -75,7 +77,10 @@
     "gen": {
       "s": "note",
       "text": "Wi-Fi\nSEAGLASS_2F\n\npw: seaglass1013",
-      "color": "#d7f0ff"
+      "color": "#d7f0ff",
+      "print": {
+        "en": "media/snap-wifi.webp"
+      }
     },
     "cap": "house wifi for the guests",
     "place": "Gangneung, the sea house",
@@ -85,82 +90,87 @@
   "p_seahouse": {
     "device": "jimin",
     "t": "2024-07-19T20:58",
+    "cap": "the sea house",
+    "place": "Gangneung, the sea house",
+    "id": "p_seahouse",
+    "studioReplaced": true,
+    "albums": [
+      "Summer 24"
+    ],
+    "src": "media/writer-133867df29c5b9d0.jpg",
     "gen": {
       "s": "house",
       "tone": "dusk",
       "party": true
-    },
-    "cap": "the sea house",
-    "place": "Gangneung, the sea house",
-    "albums": [
-      "Summer 24"
-    ],
-    "id": "p_seahouse",
-    "src": "media/roll-gangneung-house-b26d5fca.webp"
+    }
   },
   "p_seahouse_party": {
     "device": "jimin",
     "t": "2024-07-19T23:40",
-    "gen": {
-      "s": "party",
-      "glass": true
-    },
     "cap": "",
     "place": "Gangneung, the sea house",
+    "alt": "A dark room full of coloured lights and silhouettes.",
+    "id": "p_seahouse_party",
+    "studioReplaced": true,
     "albums": [
       "Summer 24"
     ],
-    "alt": "A dark room full of coloured lights and silhouettes.",
-    "id": "p_seahouse_party",
-    "src": "media/roll-downstairs-7ee98680.webp"
+    "src": "media/writer-2c555ec07c39708f.jpg",
+    "gen": {
+      "s": "party",
+      "glass": true
+    }
   },
   "p_seahouse_balcony": {
     "device": "jimin",
     "t": "2024-07-19T23:58",
+    "cap": "the ocean looks like money",
+    "place": "Gangneung, the sea house",
+    "id": "p_seahouse_balcony",
+    "studioReplaced": true,
+    "albums": [
+      "Summer 24"
+    ],
+    "src": "media/writer-ce76db445e5ef94e.jpg",
     "gen": {
       "s": "ocean",
       "rail": true,
       "glass": true
-    },
-    "cap": "the ocean looks like money",
-    "place": "Gangneung, the sea house",
-    "albums": [
-      "Summer 24"
-    ],
-    "id": "p_seahouse_balcony",
-    "src": "media/roll-balcony-sea-fe514ae5.webp"
+    }
   },
   "p_bday16": {
     "device": "jimin",
     "t": "2024-10-13T21:00",
+    "cap": "16",
+    "place": "Seoul, Sorae (private room)",
+    "id": "p_bday16",
+    "studioReplaced": true,
+    "albums": [
+      "Favorites"
+    ],
+    "src": "media/writer-e3f8058bb774635d.jpg",
     "gen": {
       "s": "cake",
       "n": 6,
       "text": "happy 16th jimin"
-    },
-    "cap": "16",
-    "place": "Seoul, Sorae (private room)",
-    "albums": [
-      "Favorites"
-    ],
-    "id": "p_bday16",
-    "src": "media/roll-cake-sixteen-556182f4.webp"
+    }
   },
   "p_bday16_grp": {
     "device": "jimin",
     "t": "2024-10-13T21:04",
+    "cap": "16 with everyone",
+    "place": "Seoul, Sorae (private room)",
+    "alt": "A birthday table. Jimin in the centre; Hoseok at the far edge, slightly out of focus.",
+    "id": "p_bday16_grp",
+    "studioReplaced": true,
+    "src": "media/writer-bffae68c37bc053f.jpg",
     "gen": {
       "s": "people",
       "n": 5,
       "place": "restaurant",
       "tone": "gold",
       "center": 2
-    },
-    "cap": "16 with everyone",
-    "place": "Seoul, Sorae (private room)",
-    "alt": "A birthday table. Jimin in the centre; Hoseok at the far edge, slightly out of focus.",
-    "id": "p_bday16_grp",
-    "src": "media/roll-sorae-birthday-5d30a11b.webp"
+    }
   },
   "p_council": {
     "device": "jimin",
@@ -177,14 +187,15 @@
   "p_lunch_center": {
     "device": "jimin",
     "t": "2025-10-02T12:44",
-    "gen": {
-      "s": "cafeteria",
-      "crowd": true
-    },
     "cap": "center table",
     "place": "Hanseong Academy · Dining hall",
     "id": "p_lunch_center",
-    "src": "media/roll-centre-table-2bc94432.webp"
+    "studioReplaced": true,
+    "src": "media/writer-ddf6be31ad417ad5.jpg",
+    "gen": {
+      "s": "cafeteria",
+      "crowd": true
+    }
   },
   "p_bday17": {
     "device": "jimin",
@@ -217,13 +228,14 @@
   "p_gym": {
     "device": "jimin",
     "t": "2025-12-05T19:30",
-    "gen": {
-      "s": "gym"
-    },
     "cap": "mingyu’s game",
     "place": "Hanseong Academy · Gym",
     "id": "p_gym",
-    "src": "media/roll-december-game-c8dce587.webp"
+    "studioReplaced": true,
+    "src": "media/writer-dd9a9c0ba1bfa4ea.jpg",
+    "gen": {
+      "s": "gym"
+    }
   },
   "p_city_night": {
     "device": "jimin",
@@ -241,13 +253,14 @@
   "p_snow": {
     "device": "jimin",
     "t": "2026-01-20T07:40",
-    "gen": {
-      "s": "snow"
-    },
     "cap": "first snow",
     "place": "Hanseong Academy",
     "id": "p_snow",
-    "src": "media/roll-first-snow-e0ab8ade.webp"
+    "studioReplaced": true,
+    "src": "media/writer-956b379e867d5c2d.jpg",
+    "gen": {
+      "s": "snow"
+    }
   },
   "p_j_bridge": {
     "device": "jimin",
@@ -256,7 +269,10 @@
       "s": "paper",
       "title": "TRUSS BRIDGES",
       "text": "Warren truss — load spreads through triangles.\nPratt truss — diagonals in tension.\nMy design: 40cm, popsicle sticks.",
-      "hand": "by Park Jihyun 7-2"
+      "hand": "by Park Jihyun 7-2",
+      "print": {
+        "en": "media/snap-j-bridge.webp"
+      }
     },
     "cap": "",
     "place": "",
@@ -318,15 +334,16 @@
   "p_suit": {
     "device": "jimin",
     "t": "2026-02-06T17:40",
+    "cap": "navy suit for the herald",
+    "place": "Seoul, Cheongdam",
+    "id": "p_suit",
+    "studioReplaced": true,
+    "src": "media/writer-dbb42bfcb85bf4f5.jpg",
     "gen": {
       "s": "people",
       "n": 1,
       "tone": "grey"
-    },
-    "cap": "navy suit for the herald",
-    "place": "Seoul, Cheongdam",
-    "id": "p_suit",
-    "src": "media/roll-fitting-656e2226.webp"
+    }
   },
   "p_ramen": {
     "device": "jimin",
@@ -344,16 +361,17 @@
   "p_coffee": {
     "device": "jimin",
     "t": "2026-02-09T08:05",
-    "gen": {
-      "s": "food",
-      "kind": "coffee",
-      "bg": "#3b2f28"
-    },
     "cap": "",
     "place": "Hanseong Academy",
     "id": "p_coffee",
     "alt": "An iced coffee on a desk next to a laptop.",
-    "src": "media/roll-iced-desk-39cedb25.webp"
+    "studioReplaced": true,
+    "src": "media/writer-d56e60f0cab36284.jpg",
+    "gen": {
+      "s": "food",
+      "kind": "coffee",
+      "bg": "#3b2f28"
+    }
   },
   "p_lib": {
     "device": "jimin",
@@ -416,33 +434,35 @@
   "p_h_wall": {
     "device": "hoseok",
     "t": "2025-10-18T17:10",
-    "gen": {
-      "s": "city",
-      "tone": "dusk"
-    },
     "cap": "han river",
     "place": "Seoul, Ttukseom",
     "id": "p_h_wall",
     "alt": "The Han River in autumn, trees turning along the bank.",
-    "src": "media/roll-han-bike-7a2d80df.webp"
+    "studioReplaced": true,
+    "src": "media/writer-60c0c512b8770dc8.jpg",
+    "gen": {
+      "s": "city",
+      "tone": "dusk"
+    }
   },
   "p_h_kids": {
     "device": "hoseok",
     "t": "2020-05-12T16:02",
-    "gen": {
-      "s": "people",
-      "n": 2,
-      "tone": "day"
-    },
     "cap": "day one 🥹",
     "place": "Seoul, middle school courtyard",
+    "alt": "Two twelve-year-olds sitting on a bench, shoulders touching.",
+    "id": "p_h_kids",
+    "studioReplaced": true,
     "albums": [
       "us 🌞",
       "Favorites"
     ],
-    "alt": "Two twelve-year-olds sitting on a bench, shoulders touching.",
-    "id": "p_h_kids",
-    "src": "media/roll-school-bench-a5afbb38.webp"
+    "src": "media/writer-6d1cfd5c281984a9.jpg",
+    "gen": {
+      "s": "people",
+      "n": 2,
+      "tone": "day"
+    }
   },
   "p_h_jeju": {
     "device": "hoseok",
@@ -466,23 +486,24 @@
   "p_h_16": {
     "device": "hoseok",
     "t": "2024-10-13T21:05",
+    "cap": "",
+    "place": "Seoul, Sorae",
+    "deleted": true,
+    "delReq": "always",
+    "alt": "A birthday table. Jimin in the middle; Hoseok blurred at the far edge, clapping.",
+    "id": "p_h_16",
+    "studioReplaced": true,
+    "albums": [
+      "us 🌞"
+    ],
+    "src": "media/writer-df7a9fbd16206ded.jpg",
     "gen": {
       "s": "people",
       "n": 5,
       "place": "restaurant",
       "tone": "gold",
       "center": 2
-    },
-    "cap": "",
-    "place": "Seoul, Sorae",
-    "albums": [
-      "us 🌞"
-    ],
-    "deleted": true,
-    "delReq": "always",
-    "alt": "A birthday table. Jimin in the middle; Hoseok blurred at the far edge, clapping.",
-    "id": "p_h_16",
-    "src": "media/roll-sorae-applause-a8dbb31b.webp"
+    }
   },
   "p_h_gala": {
     "device": "hoseok",
@@ -507,27 +528,29 @@
   "p_h_dance": {
     "device": "hoseok",
     "t": "2026-02-06T19:40",
-    "gen": {
-      "s": "gym"
-    },
     "cap": "practice",
     "place": "Hanseong · Studio B",
     "id": "p_h_dance",
-    "src": "media/roll-studio-floor-8499c323.webp"
+    "studioReplaced": true,
+    "src": "media/writer-498fd6ed008becca.jpg",
+    "gen": {
+      "s": "gym"
+    }
   },
   "p_h_snacks": {
     "device": "hoseok",
     "t": "2026-02-10T20:55",
-    "gen": {
-      "s": "food",
-      "kind": "kimbap",
-      "bg": "#2b2b2b"
-    },
     "cap": "snacks for the library",
     "place": "Hanseong · Hall C convenience store",
     "alt": "Two triangle kimbap and a banana milk on a convenience store counter.",
     "id": "p_h_snacks",
-    "src": "media/roll-two-triangles-b405bd9c.webp"
+    "studioReplaced": true,
+    "src": "media/writer-bd3e5bbd9e228282.jpg",
+    "gen": {
+      "s": "food",
+      "kind": "kimbap",
+      "bg": "#2b2b2b"
+    }
   },
   "p_t_wall": {
     "device": "taehyung",
@@ -604,7 +627,10 @@
       "s": "paper",
       "title": "Set 6 — #7",
       "text": "f(x) = (2x−5)/(x+2)\nf′(x) = [2(x+2) − (2x−5)] / (x+2)²\n= 9/(x+2)²   at x = …\n\n(where did the negative go??)",
-      "hand": "jk"
+      "hand": "jk",
+      "print": {
+        "en": "media/snap-t-problem.webp"
+      }
     },
     "cap": "",
     "place": "Hanseong · Building C",
@@ -616,32 +642,34 @@
   "p_t_ocean": {
     "device": "taehyung",
     "t": "2024-07-20T00:30",
-    "gen": {
-      "s": "ocean",
-      "moon": true
-    },
     "cap": "the night of the sea house",
     "place": "Gangneung",
+    "id": "p_t_ocean",
+    "studioReplaced": true,
     "albums": [
       "film"
     ],
-    "id": "p_t_ocean",
-    "src": "media/roll-midnight-surf-be13f8cc.webp"
+    "src": "media/writer-c4a85224dd3a16ce.jpg",
+    "gen": {
+      "s": "ocean",
+      "moon": true
+    }
   },
   "p_t_2023": {
     "device": "taehyung",
     "t": "2023-05-20T20:10",
+    "cap": "old",
+    "place": "Seoul, Hannam-dong",
+    "alt": "The same balcony photo that is on Jimin’s phone.",
+    "id": "p_t_2023",
+    "studioReplaced": true,
+    "src": "media/writer-3d39e8d0513f13dd.jpg",
     "gen": {
       "s": "people",
       "n": 2,
       "place": "night",
       "tone": "night"
-    },
-    "cap": "old",
-    "place": "Seoul, Hannam-dong",
-    "alt": "The same balcony photo that is on Jimin’s phone.",
-    "id": "p_t_2023",
-    "src": "media/roll-may-balcony-6c4b4b29.webp"
+    }
   },
   "p_t_black": {
     "device": "taehyung",
@@ -692,7 +720,10 @@
       "s": "cert",
       "title": "Regional Mathematics Olympiad",
       "name": "Choi Sehyun",
-      "text": "First Prize, Senior Division · Seoul Region · 2023"
+      "text": "First Prize, Senior Division · Seoul Region · 2023",
+      "print": {
+        "en": "media/snap-s-cert.webp"
+      }
     },
     "cap": "1st!!",
     "place": "Seoul",
@@ -794,7 +825,10 @@
       "head": "HANSEONG ACADEMY · STUDENT SERVICES",
       "title": "Request for transfer",
       "text": "Student: Choi Sehyun (scholarship)\nReason: personal circumstances\nRequested effective: immediately\n\nI would like to transfer as soon as possible.",
-      "hand": "Choi Sehyun"
+      "hand": "Choi Sehyun",
+      "print": {
+        "en": "media/snap-s-transfer.webp"
+      }
     },
     "cap": "copy of my request",
     "place": "Hanseong Academy",
@@ -941,9 +975,13 @@
     "gen": {
       "s": "paper",
       "head": "HANSEONG ACADEMY",
-      "title": "Letter of admission",
-      "text": "Dear Choi Sehyun,\nWe are delighted to offer you a place with a full scholarship…",
-      "hand": "hyung look!!!"
+      "title": "Office of Admissions",
+      "text": "5 January 2023\n\nOffer of admission\n\nDear Choi Sehyun,\n\nWe are pleased to offer you a place at Hanseong Academy for the school year beginning in March 2023.\n\nThe Scholarship Committee has awarded you a full scholarship. You will find the terms of your award in the enclosed scholarship agreement.\n\nTo accept your place, please return the enrolment form and the scholarship agreement to the Office of Admissions. Both documents require your signature and that of a parent or guardian.\n\nCongratulations on your admission. We look forward to welcoming you in March.\n\nYours sincerely,\n\nDirector of Admissions\nHanseong Academy",
+      "print": {
+        "en": "media/snap-sj-s2.webp",
+        "fr": "media/snap-sj-s2-fr.webp",
+        "es": "media/snap-sj-s2-es.webp"
+      }
     },
     "cap": "he sent this 4 times",
     "place": "",
@@ -1112,7 +1150,10 @@
     "req": "ending:canon",
     "gen": {
       "s": "letter",
-      "text": "Namjoon,\n\nYou’re a better detective than I\never was. I know what you chose and\nwhat it cost you, and I’m sorry I\nput you there.\n\nI don’t regret what I did. I can’t\nstand beside you and pretend to\nbelieve in the thing that failed him.\nSo I’m going.\n\nNobody gave Sehyun justice. Not the\nschool, not the law, not me in time.\nI gave him the only kind I had left.\n\nForgive yourself before you forgive me.\n\n— Seokjin"
+      "text": "Namjoon,\n\nYou’re a better detective than I\never was. I know what you chose and\nwhat it cost you, and I’m sorry I\nput you there.\n\nI don’t regret what I did. I can’t\nstand beside you and pretend to\nbelieve in the thing that failed him.\nSo I’m going.\n\nNobody gave Sehyun justice. Not the\nschool, not the law, not me in time.\nI gave him the only kind I had left.\n\nForgive yourself before you forgive me.\n\n— Seokjin",
+      "print": {
+        "en": "media/snap-nj-letter.webp"
+      }
     },
     "cap": "left on his desk, under the badge",
     "place": "Station, 4F",
@@ -1127,7 +1168,10 @@
       "s": "paper",
       "title": "LETTER OF RESIGNATION",
       "text": "I resign my position effective immediately, for personal reasons, and to pursue other opportunities.\n\nKim Seokjin\nBadge 4417",
-      "stamp": "RECEIVED"
+      "stamp": "RECEIVED",
+      "print": {
+        "en": "media/snap-nj-badge.webp"
+      }
     },
     "cap": "his desk",
     "place": "Station, 4F",
@@ -1311,14 +1355,15 @@
     "id": "p_real_ricecakes"
   },
   "p_real_lunch": {
+    "t": "2026-02-04T00:00",
+    "alt": "Rice, seaweed soup and small side dishes in a divided metal lunch tray.",
+    "id": "p_real_lunch",
+    "studioReplaced": true,
     "device": [
       "world",
       "jimin"
     ],
-    "t": "2026-02-04T00:00",
-    "src": "media/roll-lunch-survey-bfc65d7a.webp",
-    "alt": "Rice, seaweed soup and small side dishes in a divided metal lunch tray.",
-    "id": "p_real_lunch"
+    "src": "media/writer-866ccf81a6f22341.jpg"
   },
   "p_real_milk": {
     "device": "world",
@@ -1377,14 +1422,15 @@
     "id": "p_real_basket"
   },
   "p_real_film": {
+    "t": "2025-01-02T00:00",
+    "alt": "A strip of brown film extending from a yellow 35 mm canister.",
+    "id": "p_real_film",
+    "studioReplaced": true,
     "device": [
       "world",
       "taehyung"
     ],
-    "t": "2025-01-02T00:00",
-    "src": "media/roll-last-frame-feb5d054.webp",
-    "alt": "A strip of brown film extending from a yellow 35 mm canister.",
-    "id": "p_real_film"
+    "src": "media/writer-ae624d070679232c.jpg"
   },
   "p_real_train": {
     "device": "world",
@@ -3089,7 +3135,10 @@
       "s": "paper",
       "title": "MIN CORPORATION · 10.02.2026 · TABLE 3",
       "text": "Min Sangwook (CEO)\nMin Yoongi\nYoon Hyejin (CFO)\nPark Daesung\nLee Sora\nKang Minjae\nChoi Hyunwoo\nJeon Ara",
-      "hand": "arr. 19:10 — dep. 00:38 (valet)"
+      "hand": "arr. 19:10 — dep. 00:38 (valet)",
+      "print": {
+        "en": "media/snap-y-seating.webp"
+      }
     },
     "cap": "",
     "alt": "Seating plan for table three at the Min Corporation dinner, 10 February 2026. Min Yoongi is seated next to his father. A handwritten note: “arr. 19:10 — dep. 00:38 (valet)”.",
@@ -3104,8 +3153,9 @@
     "place": "Gangnam · Min Corporation dinner",
     "cap": "Event photographer, frame 0412 · 21:33",
     "alt": "Event photographer’s frame, 21:33, Min Corporation dinner in a Gangnam hotel ballroom. Table three, white cloth, place cards. Min Yoongi (black hair, dark suit, no tie) sits beside his father with his phone held low under the table edge, looking down at it. Other guests mid-conversation; a waiter blurred in the foreground. Warm ballroom light, slight motion blur.",
-    "src": "media/roll-ballroom-351ae525.webp",
-    "req": "yoongi_alibi_delivered"
+    "req": "yoongi_alibi_delivered",
+    "studioReplaced": true,
+    "src": "media/writer-65ec396440421d0f.webp"
   },
   "p_jae_fair": {
     "id": "p_jae_fair",
@@ -3410,5 +3460,338 @@
     "t": "2025-01-12T21:30",
     "src": "media/roll-dorm-tin-c3257d37.webp",
     "alt": "Kimbap"
+  },
+  "p_studio_myd8ktbn2ogc": {
+    "id": "p_studio_myd8ktbn2ogc",
+    "device": "world",
+    "t": "2025-01-02T16:30",
+    "cap": "",
+    "alt": "Instagram photo",
+    "studioReplaced": true,
+    "src": "media/writer-c9c60525245b2d54.jpg"
+  },
+  "p_studio_myd8ktbnb7q1": {
+    "id": "p_studio_myd8ktbnb7q1",
+    "device": "world",
+    "t": "2025-01-02T16:30",
+    "cap": "",
+    "alt": "Instagram photo",
+    "studioReplaced": true,
+    "src": "media/writer-9fdc3daeafeb7b96.jpg"
+  },
+  "p_studio_myd8oozd2hg1": {
+    "id": "p_studio_myd8oozd2hg1",
+    "device": "world",
+    "t": "2025-07-14T21:06",
+    "cap": "",
+    "alt": "A messy-haired mirror selfie.",
+    "studioReplaced": true,
+    "src": "media/writer-9da386b33a181a10.jpg"
+  },
+  "p_studio_myd8oozd0478": {
+    "id": "p_studio_myd8oozd0478",
+    "device": "world",
+    "t": "2025-07-14T21:06",
+    "cap": "",
+    "alt": "Instagram photo",
+    "studioReplaced": true,
+    "src": "media/writer-642029feb2377894.jpg"
+  },
+  "p_studio_myd8oozd05nz": {
+    "id": "p_studio_myd8oozd05nz",
+    "device": "world",
+    "t": "2025-07-14T21:06",
+    "cap": "",
+    "alt": "Instagram photo",
+    "studioReplaced": true,
+    "src": "media/writer-2e38c9e7dd7716ae.jpg"
+  },
+  "p_studio_myd8snvgzd9v": {
+    "id": "p_studio_myd8snvgzd9v",
+    "device": "world",
+    "t": "2025-10-08T19:03",
+    "cap": "",
+    "alt": "Instagram photo",
+    "studioReplaced": true,
+    "src": "media/writer-7c8c68c4b031c8cd.jpg"
+  },
+  "p_studio_myd8snvgqy09": {
+    "id": "p_studio_myd8snvgqy09",
+    "device": "world",
+    "t": "2025-10-08T19:03",
+    "cap": "",
+    "alt": "Instagram photo",
+    "studioReplaced": true,
+    "src": "media/writer-ebd90f0e530c2fd9.jpg"
+  },
+  "p_studio_myd8snvgcpne": {
+    "id": "p_studio_myd8snvgcpne",
+    "device": "world",
+    "t": "2025-10-08T19:03",
+    "cap": "",
+    "alt": "Instagram photo",
+    "studioReplaced": true,
+    "src": "media/writer-ab96d77defe38b6a.jpg"
+  },
+  "p_studio_myd8snvg6rvg": {
+    "id": "p_studio_myd8snvg6rvg",
+    "device": "world",
+    "t": "2025-10-08T19:03",
+    "cap": "",
+    "alt": "Instagram photo",
+    "studioReplaced": true,
+    "src": "media/writer-036fe8b712ed1b4a.jpg"
+  },
+  "p_studio_myd8tz9y8ac8": {
+    "id": "p_studio_myd8tz9y8ac8",
+    "device": "world",
+    "t": "2025-10-18T09:44",
+    "cap": "",
+    "alt": "Instagram photo",
+    "studioReplaced": true,
+    "src": "media/writer-a39275e03a33d4be.jpg"
+  },
+  "p_studio_myd8tz9ypl21": {
+    "id": "p_studio_myd8tz9ypl21",
+    "device": "world",
+    "t": "2025-10-18T09:44",
+    "cap": "",
+    "alt": "Instagram photo",
+    "studioReplaced": true,
+    "src": "media/writer-a3b5734d3f5e6f2d.jpg"
+  },
+  "p_studio_myd8uaczlbic": {
+    "id": "p_studio_myd8uaczlbic",
+    "device": "world",
+    "t": "2025-10-18T09:44",
+    "cap": "",
+    "alt": "Instagram photo",
+    "studioReplaced": true,
+    "src": "media/writer-5fc0021dba117dad.jpg"
+  },
+  "p_studio_myd8z6gckcfm": {
+    "id": "p_studio_myd8z6gckcfm",
+    "device": "world",
+    "t": "2025-10-21T20:00",
+    "cap": "",
+    "alt": "Instagram photo",
+    "studioReplaced": true,
+    "src": "media/writer-b7c5ca8fe4e2b37e.jpg"
+  },
+  "p_studio_myd8z6gd0bo5": {
+    "id": "p_studio_myd8z6gd0bo5",
+    "device": "world",
+    "t": "2025-10-21T20:00",
+    "cap": "",
+    "alt": "Instagram photo",
+    "studioReplaced": true,
+    "src": "media/writer-c6da798d5e70b9be.jpg"
+  },
+  "p_studio_myd98l2pmh86": {
+    "id": "p_studio_myd98l2pmh86",
+    "device": "world",
+    "t": "2026-02-05T21:00",
+    "cap": "",
+    "alt": "Instagram photo",
+    "studioReplaced": true,
+    "src": "media/writer-ce9a99625af2097c.jpg"
+  },
+  "p_studio_myd98l2ptk2d": {
+    "id": "p_studio_myd98l2ptk2d",
+    "device": "world",
+    "t": "2026-02-05T21:00",
+    "cap": "",
+    "alt": "Instagram photo",
+    "studioReplaced": true,
+    "src": "media/writer-24b6916aae107a95.jpg"
+  },
+  "p_studio_myd98l2q8jzc": {
+    "id": "p_studio_myd98l2q8jzc",
+    "device": "world",
+    "t": "2026-02-05T21:00",
+    "cap": "",
+    "alt": "Instagram photo",
+    "studioReplaced": true,
+    "src": "media/writer-1161ed0a2520ce2a.jpg"
+  },
+  "p_studio_myd98l2qbxg2": {
+    "id": "p_studio_myd98l2qbxg2",
+    "device": "world",
+    "t": "2026-02-05T21:00",
+    "cap": "",
+    "alt": "Instagram photo",
+    "studioReplaced": true,
+    "src": "media/writer-d31fd55f9bb9e042.jpg"
+  },
+  "p_studio_myd98l2qzw4q": {
+    "id": "p_studio_myd98l2qzw4q",
+    "device": "world",
+    "t": "2026-02-05T21:00",
+    "cap": "",
+    "alt": "Instagram photo",
+    "studioReplaced": true,
+    "src": "media/writer-344587166600b264.jpg"
+  },
+  "p_studio_myd98l2qkm8n": {
+    "id": "p_studio_myd98l2qkm8n",
+    "device": "world",
+    "t": "2026-02-05T21:00",
+    "cap": "",
+    "alt": "Instagram photo",
+    "studioReplaced": true,
+    "src": "media/writer-1904e59fb9602d87.jpg"
+  },
+  "p_studio_myd98l2qtag0": {
+    "id": "p_studio_myd98l2qtag0",
+    "device": "world",
+    "t": "2026-02-05T21:00",
+    "cap": "",
+    "alt": "Instagram photo",
+    "studioReplaced": true,
+    "src": "media/writer-379353b17fb125a4.jpg"
+  },
+  "p_studio_myd98l2qj6yb": {
+    "id": "p_studio_myd98l2qj6yb",
+    "device": "world",
+    "t": "2026-02-05T21:00",
+    "cap": "",
+    "alt": "Instagram photo",
+    "studioReplaced": true,
+    "src": "media/writer-6a744eec73a808a5.jpg"
+  },
+  "p_studio_myd9a9bm2oxo": {
+    "id": "p_studio_myd9a9bm2oxo",
+    "device": "world",
+    "t": "2026-02-07T20:14",
+    "cap": "",
+    "alt": "Black-haired Taehyung wearing glasses and a scarf.",
+    "studioReplaced": true,
+    "src": "media/writer-ec2c086d79bb38cc.jpg"
+  },
+  "p_studio_myd9kab3dkpe": {
+    "id": "p_studio_myd9kab3dkpe",
+    "device": "world",
+    "t": "2026-02-07T20:14",
+    "cap": "",
+    "alt": "Instagram photo",
+    "studioReplaced": true,
+    "src": "media/writer-46294aba7de14a90.jpg"
+  },
+  "p_studio_myd9kab310jx": {
+    "id": "p_studio_myd9kab310jx",
+    "device": "world",
+    "t": "2026-02-07T20:14",
+    "cap": "",
+    "alt": "Instagram photo",
+    "studioReplaced": true,
+    "src": "media/writer-fd2c7be9f43892cd.jpg"
+  },
+  "p_studio_myd9kab310xa": {
+    "id": "p_studio_myd9kab310xa",
+    "device": "world",
+    "t": "2026-02-07T20:14",
+    "cap": "",
+    "alt": "Instagram photo",
+    "studioReplaced": true,
+    "src": "media/writer-e95b2916a8366789.jpg"
+  },
+  "p_studio_myd9kab3p8na": {
+    "id": "p_studio_myd9kab3p8na",
+    "device": "world",
+    "t": "2026-02-07T20:14",
+    "cap": "",
+    "alt": "Instagram photo",
+    "studioReplaced": true,
+    "src": "media/writer-e0d124b73a83383d.jpg"
+  },
+  "p_studio_myd9kab3z1lw": {
+    "id": "p_studio_myd9kab3z1lw",
+    "device": "world",
+    "t": "2026-02-07T20:14",
+    "cap": "",
+    "alt": "Instagram photo",
+    "studioReplaced": true,
+    "src": "media/writer-473d52863f506bd7.jpg"
+  },
+  "p_studio_myd9kab386aj": {
+    "id": "p_studio_myd9kab386aj",
+    "device": "world",
+    "t": "2026-02-07T20:14",
+    "cap": "",
+    "alt": "Instagram photo",
+    "studioReplaced": true,
+    "src": "media/writer-0ab852cda825d0e3.jpg"
+  },
+  "p_studio_myd9l74hugtu": {
+    "id": "p_studio_myd9l74hugtu",
+    "device": "world",
+    "t": "2026-02-08T15:22",
+    "cap": "",
+    "alt": "Seoul",
+    "studioReplaced": true,
+    "src": "media/writer-a3b5734d3f5e6f2d.jpg"
+  },
+  "p_studio_myd9l74hs7n3": {
+    "id": "p_studio_myd9l74hs7n3",
+    "device": "world",
+    "t": "2026-02-08T15:22",
+    "cap": "",
+    "alt": "Taehyung with glasses, eyes closed, leaning against a post.",
+    "studioReplaced": true,
+    "src": "media/writer-4a1f0dc8bf1e483c.jpg"
+  },
+  "p_studio_myd9q5l05z4z": {
+    "id": "p_studio_myd9q5l05z4z",
+    "device": "world",
+    "t": "2026-02-08T15:22",
+    "cap": "",
+    "alt": "Instagram photo",
+    "studioReplaced": true,
+    "src": "media/writer-48c9f721facb6e5f.jpg"
+  },
+  "p_studio_myd9q5l0d05v": {
+    "id": "p_studio_myd9q5l0d05v",
+    "device": "world",
+    "t": "2026-02-08T15:22",
+    "cap": "",
+    "alt": "Instagram photo",
+    "studioReplaced": true,
+    "src": "media/writer-6b563f6f079200e0.jpg"
+  },
+  "p_studio_myd9q5l0r0fb": {
+    "id": "p_studio_myd9q5l0r0fb",
+    "device": "world",
+    "t": "2026-02-08T15:22",
+    "cap": "",
+    "alt": "Instagram photo",
+    "studioReplaced": true,
+    "src": "media/writer-a9711f3e22483aa1.jpg"
+  },
+  "p_studio_myd9q5l0uwkb": {
+    "id": "p_studio_myd9q5l0uwkb",
+    "device": "world",
+    "t": "2026-02-08T15:22",
+    "cap": "",
+    "alt": "Instagram photo",
+    "studioReplaced": true,
+    "src": "media/writer-29590824c688dd3e.jpg"
+  },
+  "p_studio_myd9q5l0y1sf": {
+    "id": "p_studio_myd9q5l0y1sf",
+    "device": "world",
+    "t": "2026-02-08T15:22",
+    "cap": "",
+    "alt": "Instagram photo",
+    "studioReplaced": true,
+    "src": "media/writer-d0f8d016f199bd90.jpg"
+  },
+  "p_studio_myd9q5l0gz50": {
+    "id": "p_studio_myd9q5l0gz50",
+    "device": "world",
+    "t": "2026-02-08T15:22",
+    "cap": "",
+    "alt": "Instagram photo",
+    "studioReplaced": true,
+    "src": "media/writer-b5c6182280249b57.jpg"
   }
 }

@@ -18,11 +18,9 @@
     "now": "2026-02-11T14:14",
     "socialNow": "2026-02-10T21:06",
     "mailAccount": "jimin.park@hanseong.ac.kr",
-    "wallpaper": {
-      "photo": "p_wall_jeju",
-      "label": "Jeju, August 2023",
-      "css": "linear-gradient(165deg,#2c4a6b 0%,#183049 55%,#0d1b2b 100%)"
-    },
+    "hiddenReq": "hidden_album_open",
+    "account": "jimin.park@icloud.com",
+    "id": "jimin",
     "apps": [
       "messages",
       "phone",
@@ -36,29 +34,6 @@
       "chirp",
       "settings",
       "spotify"
-    ],
-    "home": [
-      [
-        {
-          "widget": "cal"
-        },
-        {
-          "widget": "photo",
-          "id": "p_jeju_sunset",
-          "label": "Memories · Jeju"
-        },
-        "messages",
-        "photos",
-        "notes",
-        "calendar",
-        "mail",
-        "safari",
-        "glimpse",
-        "chirp",
-        "voicememos",
-        "settings",
-        "spotify"
-      ]
     ],
     "dock": [
       "phone",
@@ -79,8 +54,6 @@
       "kang": "Principal Kang",
       "school": "Hanseong Academy"
     },
-    "hiddenReq": "hidden_album_open",
-    "account": "jimin.park@icloud.com",
     "lock": [
       {
         "app": "messages",
@@ -164,7 +137,6 @@
         "t": "2026-02-11T11:02"
       }
     ],
-    "id": "jimin",
     "recentSearches": [
       {
         "t": "2026-02-10T17:52",
@@ -190,6 +162,35 @@
         "t": "2026-01-28T19:23",
         "q": "reported photo how long until removed"
       }
+    ],
+    "wallpaper": {
+      "photo": "p_wall_jeju",
+      "label": "Jeju, August 2023",
+      "css": "linear-gradient(165deg,#2c4a6b 0%,#183049 55%,#0d1b2b 100%)",
+      "img": "media/writer-5c8b14797ad7da7d.jpg"
+    },
+    "home": [
+      [
+        {
+          "widget": "cal"
+        },
+        {
+          "widget": "photo",
+          "id": "p_jeju_sunset",
+          "label": "Memories · Jeju"
+        },
+        "messages",
+        "photos",
+        "notes",
+        "calendar",
+        "mail",
+        "safari",
+        "glimpse",
+        "chirp",
+        "voicememos",
+        "settings",
+        "spotify"
+      ]
     ]
   },
   "hoseok": {
@@ -206,11 +207,8 @@
     "theme": "light",
     "battery": 81,
     "now": "2026-02-13T22:41",
-    "wallpaper": {
-      "photo": "p_h_wall",
-      "label": "Han river, autumn",
-      "css": "linear-gradient(165deg,#d7a35b 0%,#a2573a 55%,#4b2730 100%)"
-    },
+    "backup": "Partial backup · Messages, Photos, Notes, Calendar, Safari history, Instagram and Voice Memos",
+    "id": "hoseok",
     "apps": [
       "messages",
       "photos",
@@ -221,28 +219,13 @@
       "safari",
       "voicememos"
     ],
-    "home": [
-      [
-        {
-          "widget": "note",
-          "id": "n_h_memorial"
-        },
-        "messages",
-        "photos",
-        "notes",
-        "calendar",
-        "settings",
-        "glimpse",
-        "safari",
-        "voicememos"
-      ]
-    ],
     "dock": [
       "messages",
       "photos",
       "notes",
       "calendar"
     ],
+    "restricted": {},
     "contacts": {
       "jimin": "jimin-ah 🐥",
       "taehyung": "Taehyung",
@@ -252,8 +235,6 @@
       "jaehyun": "Jaehyun",
       "yuna": "Yuna · studio B"
     },
-    "restricted": {},
-    "backup": "Partial backup · Messages, Photos, Notes, Calendar, Safari history, Instagram and Voice Memos",
     "lock": [
       {
         "app": "messages",
@@ -268,7 +249,6 @@
         "t": "2026-02-13T20:12"
       }
     ],
-    "id": "hoseok",
     "recentSearches": [
       {
         "t": "2026-02-13T18:24",
@@ -294,6 +274,28 @@
         "t": "2026-01-27T20:31",
         "q": "speaker buzz only on left side"
       }
+    ],
+    "wallpaper": {
+      "photo": "p_h_wall",
+      "label": "Han river, autumn",
+      "css": "linear-gradient(165deg,#d7a35b 0%,#a2573a 55%,#4b2730 100%)",
+      "img": "media/writer-8dadb8f34031c1f2.jpg"
+    },
+    "home": [
+      [
+        {
+          "widget": "note",
+          "id": "n_h_memorial"
+        },
+        "messages",
+        "photos",
+        "notes",
+        "calendar",
+        "settings",
+        "glimpse",
+        "safari",
+        "voicememos"
+      ]
     ]
   },
   "taehyung": {
@@ -312,11 +314,7 @@
     "theme": "dark",
     "battery": 54,
     "now": "2026-02-14T15:20",
-    "wallpaper": {
-      "photo": "p_t_wall",
-      "label": "Film, Hanseong library window",
-      "css": "linear-gradient(165deg,#6f6150 0%,#3f382f 55%,#1f1c19 100%)"
-    },
+    "id": "taehyung",
     "apps": [
       "messages",
       "phone",
@@ -329,25 +327,6 @@
       "chirp",
       "calendar",
       "spotify"
-    ],
-    "home": [
-      [
-        {
-          "widget": "photo",
-          "id": "p_t_film3",
-          "label": "Film · roll 12"
-        },
-        "messages",
-        "photos",
-        "notes",
-        "voicememos",
-        "safari",
-        "glimpse",
-        "settings",
-        "chirp",
-        "calendar",
-        "spotify"
-      ]
     ],
     "dock": [
       "phone",
@@ -377,7 +356,6 @@
         "t": "2026-02-14T09:02"
       }
     ],
-    "id": "taehyung",
     "recentSearches": [
       {
         "t": "2026-02-13T23:38",
@@ -403,6 +381,31 @@
         "t": "2025-02-18T02:10",
         "q": "how to report bullying anonymously"
       }
+    ],
+    "wallpaper": {
+      "photo": "p_t_wall",
+      "label": "Film, Hanseong library window",
+      "css": "linear-gradient(165deg,#6f6150 0%,#3f382f 55%,#1f1c19 100%)",
+      "img": "media/writer-29f111b2de2fc044.jpg"
+    },
+    "home": [
+      [
+        {
+          "widget": "photo",
+          "id": "p_t_film3",
+          "label": "Film · roll 12"
+        },
+        "messages",
+        "photos",
+        "notes",
+        "voicememos",
+        "safari",
+        "glimpse",
+        "settings",
+        "chirp",
+        "calendar",
+        "spotify"
+      ]
     ]
   },
   "sehyun": {
@@ -422,11 +425,9 @@
     "socialNow": "2025-02-15T22:40",
     "signal": "none",
     "carrier": "No Service",
-    "wallpaper": {
-      "photo": "p_s_wall",
-      "label": "Robotics club, first prototype",
-      "css": "linear-gradient(165deg,#9fb6cf 0%,#5d7896 55%,#2e3f55 100%)"
-    },
+    "backup": "Partial image. Family-restricted contacts withheld by archive policy.",
+    "aboutNote": "Family-restricted records were withheld when this image was archived. Ask an investigator if you need them released.",
+    "id": "sehyun",
     "apps": [
       "messages",
       "phone",
@@ -439,25 +440,6 @@
       "settings",
       "safari",
       "spotify"
-    ],
-    "home": [
-      [
-        {
-          "widget": "note",
-          "id": "n_s_goals"
-        },
-        "messages",
-        "phone",
-        "photos",
-        "notes",
-        "mail",
-        "calendar",
-        "voicememos",
-        "glimpse",
-        "settings",
-        "safari",
-        "spotify"
-      ]
     ],
     "dock": [
       "phone",
@@ -473,8 +455,6 @@
       "school": "Hanseong Academy",
       "unknown": "Unknown"
     },
-    "backup": "Partial image. Family-restricted contacts withheld by archive policy.",
-    "aboutNote": "Family-restricted records were withheld when this image was archived. Ask an investigator if you need them released.",
     "lock": [
       {
         "app": "phone",
@@ -501,7 +481,6 @@
         "t": "2025-02-15T09:00"
       }
     ],
-    "id": "sehyun",
     "recentSearches": [
       {
         "t": "2025-02-14T16:01",
@@ -523,6 +502,31 @@
         "t": "2024-12-08T10:07",
         "q": "robotics regional engineering prize"
       }
+    ],
+    "wallpaper": {
+      "photo": "p_s_wall",
+      "label": "Robotics club, first prototype",
+      "css": "linear-gradient(165deg,#9fb6cf 0%,#5d7896 55%,#2e3f55 100%)",
+      "img": "media/writer-1b0195e9fed1b1e3.webp"
+    },
+    "home": [
+      [
+        {
+          "widget": "note",
+          "id": "n_s_goals"
+        },
+        "messages",
+        "phone",
+        "photos",
+        "notes",
+        "mail",
+        "calendar",
+        "voicememos",
+        "glimpse",
+        "settings",
+        "safari",
+        "spotify"
+      ]
     ]
   },
   "seokjin_work": {
@@ -539,10 +543,8 @@
     "sub": "Work phone · issued to Det. Kim Seokjin",
     "theme": "light",
     "battery": 92,
-    "wallpaper": {
-      "css": "linear-gradient(160deg,#3a4a63 0%,#1d2533 60%,#151a22 100%)",
-      "label": "Default"
-    },
+    "mailAccount": "kim.seokjin@metro-police.example",
+    "id": "seokjin_work",
     "apps": [
       "messages",
       "mail",
@@ -557,22 +559,6 @@
       "evidence",
       "reddit"
     ],
-    "home": [
-      [
-        {
-          "widget": "cal"
-        },
-        "mail",
-        "files",
-        "photos",
-        "notes",
-        "voicememos",
-        "calendar",
-        "safari",
-        "settings",
-        "reddit"
-      ]
-    ],
     "dock": [
       "phone",
       "messages",
@@ -586,7 +572,6 @@
       "kang": "Kang Minho (Hanseong)",
       "guard": "Choi B. (Hanseong security)"
     },
-    "mailAccount": "kim.seokjin@metro-police.example",
     "lock": [
       {
         "app": "messages",
@@ -601,7 +586,6 @@
         "t": "2026-02-11T13:15"
       }
     ],
-    "id": "seokjin_work",
     "recentSearches": [
       {
         "t": "2026-02-12T09:31",
@@ -627,6 +611,27 @@
         "t": "2026-01-15T08:31",
         "q": "coffee pot 30 cm cupboard"
       }
+    ],
+    "wallpaper": {
+      "css": "linear-gradient(160deg,#3a4a63 0%,#1d2533 60%,#151a22 100%)",
+      "label": "Default",
+      "img": "media/writer-1726b666e579f69a.jpg"
+    },
+    "home": [
+      [
+        {
+          "widget": "cal"
+        },
+        "mail",
+        "files",
+        "photos",
+        "notes",
+        "voicememos",
+        "calendar",
+        "safari",
+        "settings",
+        "reddit"
+      ]
     ]
   },
   "seokjin": {
@@ -643,11 +648,8 @@
     "theme": "dark",
     "battery": 47,
     "now": "2026-03-03T23:40",
-    "wallpaper": {
-      "photo": "p_sj_wall",
-      "label": "Seoul at night, from the 7th floor",
-      "css": "linear-gradient(165deg,#283142 0%,#151b26 60%,#0b0e14 100%)"
-    },
+    "mailAccount": "seokjin.kim.private@mailbox.example",
+    "id": "seokjin",
     "apps": [
       "messages",
       "phone",
@@ -658,6 +660,12 @@
       "calendar",
       "safari",
       "settings"
+    ],
+    "dock": [
+      "phone",
+      "messages",
+      "photos",
+      "mail"
     ],
     "home": [
       [
@@ -672,19 +680,12 @@
         "settings"
       ]
     ],
-    "dock": [
-      "phone",
-      "messages",
-      "photos",
-      "mail"
-    ],
     "contacts": {
       "sehyun": "Sehyunie 🐣",
       "mira": "Mom",
       "namjoon": "Namjoon",
       "chief": "Chief Oh"
     },
-    "mailAccount": "seokjin.kim.private@mailbox.example",
     "lock": [
       {
         "app": "messages",
@@ -693,7 +694,6 @@
         "t": "2026-03-01T19:20"
       }
     ],
-    "id": "seokjin",
     "recentSearches": [
       {
         "t": "2026-02-15T23:02",
@@ -715,7 +715,13 @@
         "t": "2025-01-25T11:23",
         "q": "how to wash old wool mittens"
       }
-    ]
+    ],
+    "wallpaper": {
+      "photo": "p_sj_wall",
+      "label": "Seoul at night, from the 7th floor",
+      "css": "linear-gradient(165deg,#283142 0%,#151b26 60%,#0b0e14 100%)",
+      "img": "media/writer-7c3e0143b2e5347f.jpg"
+    }
   },
   "namjoon": {
     "owner": "namjoon",
@@ -731,11 +737,7 @@
     "theme": "light",
     "battery": 38,
     "now": "2026-09-14T22:00",
-    "wallpaper": {
-      "photo": "p_nj_wall",
-      "label": "Busan, home",
-      "css": "linear-gradient(165deg,#3d7f8c 0%,#22505d 55%,#122b33 100%)"
-    },
+    "id": "namjoon",
     "apps": [
       "files",
       "notes",
@@ -746,6 +748,12 @@
       "settings",
       "safari",
       "calendar"
+    ],
+    "dock": [
+      "messages",
+      "files",
+      "notes",
+      "mail"
     ],
     "home": [
       [
@@ -759,12 +767,6 @@
         "safari",
         "calendar"
       ]
-    ],
-    "dock": [
-      "messages",
-      "files",
-      "notes",
-      "mail"
     ],
     "contacts": {
       "seokjin": "Seokjin",
@@ -780,7 +782,6 @@
         "t": "2026-03-13T23:02"
       }
     ],
-    "id": "namjoon",
     "recentSearches": [
       {
         "t": "2026-03-13T23:12",
@@ -798,7 +799,13 @@
         "t": "2026-02-06T20:36",
         "q": "puzzle frame odd sizes"
       }
-    ]
+    ],
+    "wallpaper": {
+      "photo": "p_nj_wall",
+      "label": "Busan, home",
+      "css": "linear-gradient(165deg,#3d7f8c 0%,#22505d 55%,#122b33 100%)",
+      "img": "media/writer-2fc971fe0f1d6a8f.jpg"
+    }
   },
   "jaehyun": {
     "model": "iPhone 16 Pro",
@@ -806,17 +813,6 @@
     "capacity": "256 GB",
     "source": "Limited extraction · guardian consent",
     "backup": "Selected messages, social accounts, contacts, calls, photographs, notes, calendar and Safari history",
-    "apps": [
-      "messages",
-      "notes",
-      "calendar",
-      "safari",
-      "settings",
-      "glimpse",
-      "chirp",
-      "phone",
-      "photos"
-    ],
     "lock": [],
     "id": "jaehyun",
     "owner": "jaehyun",
@@ -828,10 +824,21 @@
     "theme": "dark",
     "battery": 67,
     "now": "2026-02-20T18:30",
-    "wallpaper": {
-      "css": "linear-gradient(155deg,#25232a,#100e14 65%,#30232a)",
-      "label": "Dark gradient"
-    },
+    "apps": [
+      "messages",
+      "notes",
+      "calendar",
+      "safari",
+      "settings",
+      "glimpse",
+      "chirp",
+      "phone",
+      "photos"
+    ],
+    "dock": [
+      "messages",
+      "safari"
+    ],
     "home": [
       [
         "messages",
@@ -844,10 +851,6 @@
         "phone",
         "photos"
       ]
-    ],
-    "dock": [
-      "messages",
-      "safari"
     ],
     "contacts": {
       "mingyu": "gyu",
@@ -894,7 +897,12 @@
         "t": "2026-01-26T22:00",
         "q": "media arts university portfolio requirements"
       }
-    ]
+    ],
+    "wallpaper": {
+      "css": "linear-gradient(155deg,#25232a,#100e14 65%,#30232a)",
+      "label": "Dark gradient",
+      "img": "media/writer-35746e43ee0a852e.webp"
+    }
   },
   "mingyu": {
     "model": "iPhone 15",
@@ -902,17 +910,6 @@
     "capacity": "128 GB",
     "source": "Limited extraction · guardian consent",
     "backup": "Selected messages, social accounts, contacts, calls, photographs, notes, calendar and Safari history",
-    "apps": [
-      "messages",
-      "notes",
-      "calendar",
-      "safari",
-      "settings",
-      "glimpse",
-      "chirp",
-      "phone",
-      "photos"
-    ],
     "lock": [],
     "id": "mingyu",
     "owner": "mingyu",
@@ -924,10 +921,22 @@
     "theme": "light",
     "battery": 43,
     "now": "2026-02-20T19:05",
-    "wallpaper": {
-      "css": "linear-gradient(150deg,#b6c8d1,#5f8298 60%,#24394d)",
-      "label": "Blue gradient"
-    },
+    "apps": [
+      "messages",
+      "notes",
+      "calendar",
+      "safari",
+      "settings",
+      "glimpse",
+      "chirp",
+      "phone",
+      "photos"
+    ],
+    "dock": [
+      "messages",
+      "notes",
+      "calendar"
+    ],
     "home": [
       [
         "calendar",
@@ -940,11 +949,6 @@
         "phone",
         "photos"
       ]
-    ],
-    "dock": [
-      "messages",
-      "notes",
-      "calendar"
     ],
     "contacts": {
       "jaehyun": "Jae",
@@ -983,6 +987,11 @@
         "t": "2026-02-02T21:20",
         "q": "grey cashmere scarf women"
       }
-    ]
+    ],
+    "wallpaper": {
+      "css": "linear-gradient(150deg,#b6c8d1,#5f8298 60%,#24394d)",
+      "label": "Blue gradient",
+      "img": "media/writer-2f44efbec298791b.jpg"
+    }
   }
 }
