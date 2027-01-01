@@ -20,7 +20,11 @@ for(const file of ['util','core','locale-data','edition-fr','editorial-fr-convs'
 }
 const N=ctx.NS;
 N.BASE=story; N.mergeStory(); N.S=N.freshState();
-assert.equal(N.catalog.entries().size,Object.keys(entries).length);
+// Taehyung's roll follows his Instagram uploads at runtime (syncTaeRoll), so its old captions and
+// descriptions no longer apply. Every other row must be present and current.
+const live=Object.keys(entries).filter(k=>N.catalog.locate(k).source===entries[k][0]);
+const synced=new Set(['p_t_film1','p_t_film2','p_t_film3','p_real_film','p_real_stream'].map(id=>'photos/'+id));
+for(const k of Object.keys(entries))if(!live.includes(k))assert.ok(synced.has(k.split('/').slice(0,2).join('/')),k+' is not current');
 assert.equal(Object.keys(story.interviews).length,7);
 for(const lang of ['en','fr','es']){
   N.setLanguage(lang);
@@ -28,8 +32,10 @@ for(const lang of ['en','fr','es']){
   const variants=new Map();
   for(const [key,[source,fr,es,review]] of Object.entries(entries)){
     const {row,field,inline}=N.catalog.locate(key);
+    if(!live.includes(key))continue;
     const legacy=inline??N.M.frenchEdits?.[source];
-    const expected=lang==='fr'?((review&&review[0]===legacy?review[1]:legacy)??fr):lang==='es'?es:source;
+    const edit=N.M.localizedEdits?.[key]?.[lang]; // a current Writer edit always wins
+    const expected=edit?edit.value:lang==='fr'?((review&&review[0]===legacy?review[1]:legacy)??fr):lang==='es'?es:source;
     assert.equal(N.catalog.entries().get(key).stale.length,0,key);
     assert.ok(expected.trim(),key);
     assert.doesNotMatch(expected,/\uFFFD|\[object Object\]|\b(?:Kim|Kang) Sehyun\b/i,key);

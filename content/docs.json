@@ -352,7 +352,7 @@
     "title": "Follow-up — Kim Taehyung",
     "folder": "Statements",
     "ref": "Det. Kim S.",
-    "t": "2026-02-15T10:00",
+    "t": "2026-02-14T16:40",
     "req": "iv:iv_taehyung",
     "kind": "Statement",
     "body": "**Clarification.** Taehyung says he was in his room and exchanging calculus problems with Jungkook. He describes his earlier omission as an attempt to keep the younger student out of the inquiry.\n\n**Record.** The exchange is timestamped. A room location is Taehyung’s account and needs its own support.",
@@ -365,7 +365,7 @@
     "title": "Follow-up — Kim Mingyu",
     "folder": "Statements",
     "ref": "Det. Kim S.",
-    "t": "2026-02-21T02:55",
+    "t": "2026-02-24T17:00",
     "req": "iv:iv_mingyu",
     "kind": "Statement",
     "body": "**Admission.** Mingyu places himself, Jimin and Jaehyun inside the Main Building on 15 February 2025. He first described an evening watching a film.\n\n**Unverified.** He says he stayed on the stairs. The entrance camera covers the doorway. It cannot settle where each person went inside.",
@@ -379,7 +379,7 @@
     "title": "Follow-up — Jeon Jungkook",
     "folder": "Statements",
     "ref": "Det. Kim S.",
-    "t": "2026-02-15T10:20",
+    "t": "2026-02-14T17:40",
     "req": "iv:iv_jungkook",
     "kind": "Statement",
     "body": "**Direct observation.** Jungkook saw the post on his phone and later found it unavailable at the same link.\n\n**Reported to him.** Taehyung told him he intervened. Jungkook did not hear the call or identify who answered.",
@@ -392,7 +392,7 @@
     "title": "Follow-up — Kang Minho",
     "folder": "Statements",
     "ref": "Det. Kim S.",
-    "t": "2026-02-18T16:00",
+    "t": "2026-02-20T10:10",
     "req": "iv:iv_kang",
     "kind": "Statement",
     "body": "**Documentary record.** The school issued a written response to the transfer request.\n\n**Statement.** Kang cannot identify anyone who met the family or give a meeting date. Whether someone met them remains an open question.",
@@ -404,7 +404,7 @@
     "title": "Min Corporation dinner — confirmation of attendance",
     "folder": "Records",
     "ref": "Det. Kim N.",
-    "t": "2026-02-20T16:20",
+    "t": "2026-02-24T09:40",
     "req": [
       "ev:e_y_alibi",
       "yoongi_alibi_delivered"
@@ -430,7 +430,7 @@
       "req:r_jae_night",
       "jae_doors_delivered"
     ],
-    "body": "**Admin wing · card and code readers · Tuesday 10 February 2026, 18:00–24:00.** Exported on 11 February at 08:55 at Ms Ahn’s request. Forwarded by the principal’s office on 21 February.\n\n| Time | Door | Credential | Event |\n|---|---|---|---|\n| 18:42 | Main entrance (courtyard side) | Staff 2210 · Kang M. | Exit |\n| 19:05 | Main entrance (courtyard side) | Cleaning contractor | Entry |\n| 19:51 | Main entrance (courtyard side) | Cleaning contractor | Exit · night mode set |\n| 21:11 | Rear door, counselling corridor | Code 4471 · Ahn J. | Entry |\n| 21:34 | Rear door, counselling corridor | Code 4471 · Ahn J. | Exit |\n\n*Facilities note.* Readers are fitted to the admin wing only. Teaching buildings, including the Main Building, are not logged. The rear door opens onto the staff car park path to the residence halls and cannot be seen from the main courtyard. Ms Ahn states she was at home in Bundang on the evening of 10 February."
+    "body": "**Admin wing · card and code readers · Tuesday 10 February 2026, 18:00–24:00.** Exported on 11 February at 08:55 at Ms Ahn’s request. Forwarded by the principal’s office on 24 February.\n\n| Time | Door | Credential | Event |\n|---|---|---|---|\n| 18:42 | Main entrance (courtyard side) | Staff 2210 · Kang M. | Exit |\n| 19:05 | Main entrance (courtyard side) | Cleaning contractor | Entry |\n| 19:51 | Main entrance (courtyard side) | Cleaning contractor | Exit · night mode set |\n| 21:11 | Rear door, counselling corridor | Code 4471 · Ahn J. | Entry |\n| 21:34 | Rear door, counselling corridor | Code 4471 · Ahn J. | Exit |\n\n*Facilities note.* Readers are fitted to the admin wing only. Teaching buildings, including the Main Building, are not logged. The rear door opens onto the staff car park path to the residence halls and cannot be seen from the main courtyard. Ms Ahn states she was at home in Bundang on the evening of 10 February."
   },
   "lx_d_ahn": {
     "id": "lx_d_ahn",
@@ -445,7 +445,7 @@
       "req:r_jae_night",
       "jae_ahn_delivered"
     ],
-    "body": "**From:** Ahn Jiwon, School counsellor · **To:** Principal Kang Minho · 11 Feb 2026, 08:10\n\nMy office was opened last night. My appointment book had been taken out of the drawer and left on the desk, and the cabinet with student files was unlocked. As far as I can tell nothing is missing. I have not given my code to anyone. Could facilities check the door log?\n\n**From:** Kang Minho · **To:** Ahn Jiwon · 11 Feb 2026, 08:31\n\nThank you, Ms Ahn. Given this morning’s news, please keep this between us for now. The police will be with us all day and I don’t want it confused with what has happened. I have asked facilities to export the log.\n\n*Forwarded by the principal’s office on 21 February at the request of Det. Kim N.*"
+    "body": "**From:** Ahn Jiwon, School counsellor · **To:** Principal Kang Minho · 11 Feb 2026, 08:10\n\nMy office was opened last night. My appointment book had been taken out of the drawer and left on the desk, and the cabinet with student files was unlocked. As far as I can tell nothing is missing. I have not given my code to anyone. Could facilities check the door log?\n\n**From:** Kang Minho · **To:** Ahn Jiwon · 11 Feb 2026, 08:31\n\nThank you, Ms Ahn. Given this morning’s news, please keep this between us for now. The police will be with us all day and I don’t want it confused with what has happened. I have asked facilities to export the log.\n\n*Forwarded by the principal’s office on 24 February at the request of Det. Kim N.*"
   },
   "d_stmt_jaehyun": {
     "device": "evidence",

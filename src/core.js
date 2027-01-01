@@ -106,7 +106,7 @@
   NS.freshState = function () {
     var M = (NS.ST && NS.ST.meta.main) || {};
     return {
-      v: 2, sequenceRevision: 4, started: false, warned: false, introDone: false,
+      v: 2, sequenceRevision: 5, started: false, warned: false, introDone: false,
       clock: { t: M.caseStart || '2026-02-11T14:14', at: Date.now() },
       flags: {}, fired: {}, pending: [], replyDrafts: {},
       dev: {}, active: M.startDevice || 'jimin', screen: 'lock',
@@ -156,6 +156,16 @@
     return Array.isArray(stack) && stack.length > 0 && stack.every(function (route) {
       return isMap(route) && typeof route.v === 'string' && route.v.length > 0;
     });
+  }
+  // Every time the story itself sets, in order, starting with the opening scene.
+  function storyClockSteps(start) {
+    var out = [start];
+    function take(acts) { (acts || []).forEach(function (a) { if (a.clock) out.push(a.clock); }); }
+    NS.list('events').forEach(function (e) { take(e.do); });
+    NS.list('requests').forEach(function (r) { take(r.success); });
+    NS.list('dialogues').forEach(function (d) { (d.opts || []).forEach(function (o) { take(o.then); }); });
+    NS.list('deduction').forEach(function (d) { take(d.success); });
+    return out.sort();
   }
   function normalizeSave(s) {
     if (!isMap(s) || s.v !== 2) throw new Error('Save code is from another version.');
@@ -304,6 +314,32 @@
       }
       s.sequenceRevision = 4;
     }
+    // Revision 5: the case clock no longer follows the reader's device. Older builds added up to four real hours to
+    // every story step, so live messages could carry impossible times (18:14 on a message sent at 14:14).
+    if (s.sequenceRevision < 5) {
+      var steps = storyClockSteps(fresh.clock.t);
+      var stepBefore = function (t) { return steps.filter(function (x) { return x <= t; }).pop() || steps[0]; };
+      Object.keys(s.threads).forEach(function (id) {
+        var base = null, at = null;
+        s.threads[id].forEach(function (m) {
+          if (typeof m.t !== 'string') return;
+          var own = m.sourceKey && /^m:([^:]+):(.+)$/.exec(m.sourceKey);
+          var row = own && ((NS.ST.convs[own[1]] || {}).msgs || []).filter(function (x) { return x.id === own[2]; })[0];
+          if (row) { m.t = row.t; return; }
+          var b = stepBefore(m.t);
+          at = b !== base ? b : NS.addMin(at, 1);
+          base = b;
+          if (at < m.t) m.t = at;
+          if (m.t > s.clock.t) s.clock.t = m.t;
+        });
+      });
+      s.notifs.forEach(function (n) { if (isMap(n) && n.t > s.clock.t) n.t = s.clock.t; });
+      Object.keys(s.ivFiledAt || {}).forEach(function (id) {
+        var t = s.ivFiledAt[id], iv = NS.rec('interviews', id) || {};
+        if (typeof t === 'string' && NS.pd(t)) s.ivFiledAt[id] = NS.officeSlot(t, t, iv.weekdays);
+      });
+      s.sequenceRevision = 5;
+    }
     // Preserve bookmarks when their display ordering is damaged or missing.
     s.savedOrder = Array.from(new Set(s.savedOrder.filter(function (k) { return typeof k === 'string' && Object.prototype.hasOwnProperty.call(s.saved, k); }).concat(Object.keys(s.saved))));
     return s;
@@ -392,11 +428,39 @@
   NS.devNow = function (id) { var d = NS.dev(id); return d.now || NS.caseNow(); };
 
   /* case clock */
-  NS.caseNow = function () {
-    var c = NS.S.clock; var mins = Math.max(0, Math.min(240, Math.floor((Date.now() - c.at) / 60000)));
-    return NS.addMin(c.t, mins);
-  };
+  // The case clock is fiction. Only the story moves it: scripted steps (`clock` in an action) and the small
+  // amounts below for work Seokjin does. The reader's own clock, time zone and absences never do.
+  // `clock.at` stays in the save for older builds and is never read here.
+  NS.caseNow = function () { return NS.S.clock.t; };
   NS.setClock = function (t) { NS.S.clock = { t: t, at: Date.now() }; NS.save(); NS.emit('clock'); };
+  // Time the work takes, in case minutes.
+  NS.CASE_MINUTES = { message: 1, report: 40, interview: 40 };
+  // Latest time each stage may reach (meta.main.clockStages), so the work of one stage can never run
+  // into the next scripted step. After the last stage only scripted steps move the clock.
+  NS.clockCeiling = function () {
+    var stage = ((NS.M && NS.M.clockStages) || []).filter(function (x) { return !NS.okReal(x.until); })[0];
+    return stage ? stage.max : null;
+  };
+  NS.advanceClock = function (mins) {
+    var max = NS.clockCeiling(), now = NS.caseNow();
+    if (!max || now >= max) return now;
+    var next = NS.addMin(now, mins);
+    NS.setClock(next > max ? max : next);
+    return NS.caseNow();
+  };
+  // A formal interview happens in office hours. Opened at night, it is held the next morning when the stage
+  // allows it; otherwise it was held earlier the same day. Returns the time it starts.
+  NS.officeSlot = function (now, max, weekdays) {
+    function time(t, h) { return t.slice(0, 11) + h; }
+    function free(t) { var d = NS.pd(t).getUTCDay(); return !weekdays || (d !== 0 && d !== 6); }
+    if (time(now, '09:00') <= now && now < time(now, '19:00') && free(now)) return now;
+    var t = now < time(now, '09:00') ? time(now, '09:30') : time(NS.addMin(now, 1440), '09:30');
+    while (!free(t)) t = NS.addMin(t, 1440);
+    if (max && t <= max) return t;
+    t = now >= time(now, '19:00') ? time(now, '18:00') : time(NS.addMin(now, -1440), '18:00');
+    while (!free(t)) t = NS.addMin(t, -1440);
+    return t;
+  };
 
   /* ---------- flags & conditions ---------- */
   NS.has = function (f) { return !!(NS.S && NS.S.flags[f]); };
@@ -422,7 +486,12 @@
     if (!f || NS.S.flags[f]) return false;
     if (f.startsWith('iv:')) {
       NS.S.ivFiledAt = NS.S.ivFiledAt || {};
-      NS.S.ivFiledAt[f.slice(3)] = NS.caseNow();
+      // Held earlier in the day (a slot in the past) keeps that time; otherwise the clock moves with it.
+      var iv = NS.rec('interviews', f.slice(3)) || {}, before = NS.caseNow();
+      var slot = NS.officeSlot(before, NS.clockCeiling(), iv.weekdays);
+      if (slot > before) NS.setClock(slot);
+      if (slot >= before) slot = NS.advanceClock(NS.CASE_MINUTES.interview);
+      NS.S.ivFiledAt[f.slice(3)] = slot;
     }
     NS.S.flags[f] = Date.now();
     NS.save();
@@ -612,8 +681,11 @@
     var arr = NS.S.threads[thread] = NS.S.threads[thread] || [];
     m.id = m.id || NS.uid('tm');
     if (arr.some(function (x) { return x.id === m.id; })) return;
+    var sentNow = !m.t;
     m.t = m.t || NS.caseNow();
     arr.push(m);
+    // One minute per message; the split bubbles of one message share its time.
+    if (sentNow && m.from !== 'sys' && m.chatFinal !== false) NS.advanceClock(NS.CASE_MINUTES.message);
     if (m.from !== 'me' && m.from !== 'sys') {
       var viewing = NS.ui && NS.ui.viewingThread && NS.ui.viewingThread() === thread;
       if (!viewing) {
@@ -837,6 +909,7 @@
     if (ok) {
       keys.filter(k=>NS.isSaved(k)&&NS.requestAccepts(r,k)&&(!k.startsWith('audio:')||NS.has('heard:'+k.slice(6)))).forEach(k=>NS.markEvidenceUsed(k,'req:'+rid));
       NS.S.reqDone[rid] = Date.now();
+      NS.advanceClock(NS.CASE_MINUTES.report);
       NS.flag('req:' + rid);
       NS.runActions(r.success || [], 'req:' + rid);
     } else {

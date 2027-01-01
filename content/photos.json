@@ -873,10 +873,10 @@
   },
   "p_sjw_court": {
     "device": "seokjin_work",
-    "t": "2026-02-11T06:02",
+    "t": "2026-02-11T06:41",
     "cap": "Scene 1 · courtyard (after removal)",
     "place": "Hanseong Academy · Main courtyard",
-    "alt": "The stone courtyard at dawn, crossed by police tape. A yellow evidence marker. No person is visible.",
+    "alt": "The stone courtyard before sunrise, crossed by police tape. A yellow evidence marker. No person is visible.",
     "id": "p_sjw_court",
     "studioReplaced": true,
     "gen": {
@@ -892,7 +892,7 @@
   },
   "p_sjw_shoes": {
     "device": "seokjin_work",
-    "t": "2026-02-11T06:20",
+    "t": "2026-02-11T06:48",
     "cap": "Scene 3 · roof, east edge · shoes",
     "place": "Hanseong Academy · Main Building roof",
     "alt": "A pair of dark sneakers placed side by side at the foot of the roof wall, laces tied. Evidence marker 3.",
@@ -911,7 +911,7 @@
   },
   "p_sjw_door": {
     "device": "seokjin_work",
-    "t": "2026-02-11T06:24",
+    "t": "2026-02-11T06:52",
     "cap": "Scene 4 · roof access door (unlocked) · camera B",
     "place": "Hanseong Academy · Main Building, 6F",
     "alt": "The roof access door with a camera above it whose status light is off.",
@@ -926,7 +926,7 @@
   },
   "p_sjw_wall": {
     "device": "seokjin_work",
-    "t": "2026-02-11T06:27",
+    "t": "2026-02-11T06:55",
     "cap": "Scene 5 · east wall, looking north",
     "place": "Hanseong Academy · Main Building roof",
     "id": "p_sjw_wall",
@@ -1082,7 +1082,7 @@
         ]
       ]
     },
-    "alt": "Wide shot of the cordoned courtyard at first light. The area beyond the tape is out of focus.",
+    "alt": "Wide shot of the cordoned courtyard before sunrise. The area beyond the tape is out of focus.",
     "id": "p_sj_scene1",
     "src": "media/roll-first-light-24764dc7.webp"
   },

@@ -169,7 +169,7 @@ for (const iv of Object.values(ST.interviews)) {
   Object.assign(old.flags, { 'req:r_last': 1, 'phase:2': 1, 'dev:hoseok': 1, 'req:r_photo': 1, lead_photo_open: 1, lead_photo_reported: 1, 'dev:taehyung': 1, lead_yoongi_open: 1 });
   const store = new Map([['nsfp_save_v2', JSON.stringify(old)]]);
   ctx.localStorage.getItem = k => store.get(k) ?? null;
-  ok(N.load() && N.S.sequenceRevision === 4, 'old save loads');
+  ok(N.load() && N.S.sequenceRevision === 5, 'old save loads');
   // The old build opened Yoongi's lead and handed over Taehyung's phone with the photo report: Yoongi stays the one active lead.
   const active = ['photo', 'yoongi', 'tae', 'hoseok'].filter(l => N.has('lead_' + l + '_open') && !N.has('lead_' + l + '_reported'));
   ok(active.join() === 'yoongi' && N.has('hidden_album_open'), 'one active lead after the upgrade: ' + active);
@@ -205,7 +205,7 @@ for (const iv of Object.values(ST.interviews)) {
     const old = JSON.parse(JSON.stringify(N.freshState())); old.sequenceRevision = 2;
     Object.assign(old.flags, late, flags); for (const r of reqs) old.reqDone[r] = 1; old.fired.e_witness_phones = 1; Object.assign(old, extra);
     ctx.localStorage.getItem = k => k === 'nsfp_save_v2' ? JSON.stringify(old) : null;
-    ok(N.load() && N.S.sequenceRevision === 4, 'old second-round save loads');
+    ok(N.load() && N.S.sequenceRevision === 5, 'old second-round save loads');
   };
   const active = () => ['jae', 'mingyu'].filter(l => N.has('lead_' + l + '_open') && !N.has('lead_' + l + '_reported'));
   const settle = () => { for (let i = 0; i < 14; i++) { N.checkEvents(); for (const id of Object.keys(N.S.replyDrafts)) N.sendReplyDraft(id, 0); N.S.pending.forEach(p => { p.due = 0; }); N.tick(); } };

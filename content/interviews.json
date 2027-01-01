@@ -17,11 +17,11 @@
       },
       {
         "w": "sys",
-        "x": "Jung Hoseok has agreed to talk again. Det. Kim Seokjin leads. You choose his questions."
+        "x": "Jung Hoseok has agreed to talk again. Det. Kim Seokjin leads and Det. Kim Namjoon takes notes. You choose Seokjin’s questions."
       },
       {
         "w": "hoseok",
-        "x": "To the library? I told the other detective all this."
+        "x": "To the library? I told you both all this yesterday."
       }
     ],
     "steps": [
@@ -351,7 +351,7 @@
       },
       {
         "w": "sys",
-        "x": "Lee Jaehyun came in with his father, who sits in the corner checking his phone."
+        "x": "Lee Jaehyun came in with his father, who sits in the corner checking his phone. Det. Kim Namjoon has the case file open beside Seokjin."
       },
       {
         "w": "jaehyun",
@@ -980,7 +980,7 @@
       },
       {
         "w": "sys",
-        "x": "Min Yoongi came back on his own. No lawyer. He says he doesn't need one."
+        "x": "Min Yoongi came back on his own. No lawyer. He says he doesn’t need one. He looks at Det. Kim Namjoon’s notebook before he sits down."
       },
       {
         "w": "yoongi",
@@ -1420,7 +1420,7 @@
       },
       {
         "w": "sys",
-        "x": "Kim Taehyung answers every question looking at the window."
+        "x": "Kim Taehyung answers every question looking at the window. Det. Kim Namjoon writes the times down as he says them."
       },
       {
         "w": "taehyung",
@@ -1702,7 +1702,7 @@
       },
       {
         "w": "sys",
-        "x": "Kim Mingyu keeps his team jacket zipped up. He asks whether his coach will get a copy."
+        "x": "Kim Mingyu keeps his team jacket zipped up. He asks both detectives whether his coach will get a copy."
       },
       {
         "w": "mingyu",
@@ -2462,6 +2462,7 @@
           }
         ]
       }
-    ]
+    ],
+    "weekdays": true
   }
 }

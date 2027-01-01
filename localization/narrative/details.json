@@ -593,19 +593,8 @@
         "es": "iPhone 16e (de servicio) · Insp. Kim S."
       }
     },
-    "p_sj_cctv": {
-      "gen/cam": {
-        "source": "CAM 04  MAIN BLDG E-ENTR",
-        "fr": "CAM 04 BÂT. PRINCIPAL ENTRÉE EST",
-        "es": "CÁM. 04 EDIF. PRINCIPAL ENTR. E"
-      }
-    },
+    "p_sj_cctv": {},
     "p_news_roof": {
-      "gen/cam": {
-        "source": "CAM R2  ROOF (BACKUP SRV)",
-        "fr": "CAM R2 TOIT (SERVEUR DE SECOURS)",
-        "es": "CÁM. R2 AZOTEA (COPIA SEG.)"
-      },
       "gen/label": {
         "source": "released by the school board",
         "fr": "rendues publiques par le conseil d’administration de l’école",

@@ -426,6 +426,20 @@
     "when": "epiA1",
     "do": [
       {
+        "d": 5,
+        "msg": "namjoon",
+        "x": "I told your mother before the press did. Like you asked."
+      },
+      {
+        "d": 5,
+        "sys": "This phone was entered into evidence at 09:40 on 14 March 2026 · bag 2026-HS-0211-07.",
+        "thread": "namjoon"
+      },
+      {
+        "d": 3,
+        "clock": "2026-03-14T13:40"
+      },
+      {
         "d": 4,
         "notify": {
           "app": "news",
@@ -439,16 +453,6 @@
             }
           }
         }
-      },
-      {
-        "d": 5,
-        "msg": "namjoon",
-        "x": "I told your mother before the press did. Like you asked."
-      },
-      {
-        "d": 5,
-        "sys": "This phone was entered into evidence at 09:40 on 14 March 2026 · bag 2026-HS-0211-07.",
-        "thread": "namjoon"
       },
       {
         "d": 8,
@@ -804,7 +808,7 @@
       {
         "d": 2,
         "me": "namjoon",
-        "x": "Jaehyun admits it now. He sat through the whole thing with his father next to him."
+        "x": "So he did have the login. And he said it with his father sitting right there."
       },
       {
         "d": 4,
@@ -827,7 +831,7 @@
       {
         "d": 2,
         "me": "namjoon",
-        "x": "Yoongi told me about July. A sophomore on the floor at the sea house, and Jimin wouldn’t take her to hospital."
+        "x": "A sophomore on the floor at the sea house, and Jimin wouldn’t take her to hospital. He sat on that for a year and a half."
       },
       {
         "d": 4,
@@ -850,7 +854,7 @@
       {
         "d": 2,
         "me": "namjoon",
-        "x": "Taehyung told me why he said he was alone that night. He wanted Jungkook kept out of it."
+        "x": "He told us he was on his own because he wanted Jungkook kept out of it."
       },
       {
         "d": 4,
@@ -873,7 +877,7 @@
       {
         "d": 2,
         "me": "namjoon",
-        "x": "Hoseok finally said it. Jimin would shut him down in front of the others, and Hoseok would be the one to say sorry."
+        "x": "It took him long enough to say it. Jimin would shut him down in front of the others, and he’d be the one saying sorry."
       },
       {
         "d": 4,
@@ -891,6 +895,10 @@
       "view:d_cctv_2025"
     ],
     "do": [
+      {
+        "d": 1,
+        "clock": "2026-02-21T09:10"
+      },
       {
         "d": 2,
         "me": "namjoon",
@@ -937,6 +945,12 @@
         "d": 2,
         "me": "namjoon",
         "x": "I want Mingyu’s phone."
+      },
+      {
+        "d": 2,
+        "msg": "namjoon",
+        "x": "I’ll call his parents.",
+        "clock": "2026-02-24T18:50"
       },
       {
         "d": 4,
