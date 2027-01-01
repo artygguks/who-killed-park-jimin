@@ -6,6 +6,7 @@ node build.js --studio
 node test/references.js
 node test/hd-photos.js
 node test/photo-review.js
+node test/profile-avatars.js
 node test/solve.js
 node test/reader.js
 # Separate editorial source-snapshot validation from normal Writer publishing.

@@ -81,7 +81,7 @@
   /* ---------------- draft store ---------------- */
   function saveDraft() { if (NS.author.local) NS.author.store(NS.DRAFT).catch(()=>alertBox('The browser could not keep this draft. Export reader HTML before closing this tab.'));
     else NS.lsSet(DRAFT_KEY, JSON.stringify(NS.DRAFT)); NS.mergeStory(); refreshPhone(); updateCounts(); }
-  function putRec(t, id, rec) { NS.DRAFT[t + '/' + id] = rec; saveDraft(); }
+  function putRec(t, id, rec) { Object.assign(NS.DRAFT, NS.linkProfileAvatarEdits({[t + '/' + id]:rec})); saveDraft(); }
   function delRec(t, id) { NS.DRAFT[t + '/' + id] = { __deleted: true }; saveDraft(); }
   function status(t, id) { var k = t + '/' + id; if (NS.DRAFT[k]) return NS.DRAFT[k].__deleted ? 'del' : 'draft'; if (NS.PUB[k]) return 'pub'; return ''; }
   function refreshPhone() { try { if (NS.ui && NS.ui.renderAll && NS.S) { var D = NS.D(); if (D.app) NS.ui.rerender(); else NS.ui.renderAll(); } } catch (e) { console.error(e); } }
@@ -144,7 +144,7 @@
     var main = root.querySelector('.st-main');
     main.addEventListener('click', onMainClick);
     if (!state.table && ['pictures','french','missing','recordings'].includes(state.sec)) {
-      NS.author.bind(state.sec,main,{upload,save:records=>{Object.assign(NS.DRAFT,records);saveDraft();},rerender:render,toast,alertBox});
+      NS.author.bind(state.sec,main,{upload,save:records=>{Object.assign(NS.DRAFT,NS.linkProfileAvatarEdits(records));saveDraft();},rerender:render,toast,alertBox});
     }
     if (state.table && state.id) bindEditor(main);
     if (state.table && !state.id) { var q = main.querySelector('.st-search'); if (q) { q.focus(); q.setSelectionRange(q.value.length, q.value.length); q.addEventListener('input', function () { state.q = q.value; var pos = q.selectionStart; render(); var q2 = root.querySelector('.st-search'); if (q2) { q2.focus(); q2.setSelectionRange(pos, pos); } }); } var dsel = main.querySelector('[data-devfilter]'); if (dsel) dsel.addEventListener('change', function () { state.dev = dsel.value; render(); }); }

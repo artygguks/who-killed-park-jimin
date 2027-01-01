@@ -130,9 +130,21 @@
           if (!h.files[path]) { byTable[t].forEach(function (k) { conflicts.push(k + ' — ' + path + ' is not in the repository'); }); return; }
           return readJson(h.files[path]).then(function (obj) {
             var changed = false;
+            // Do not publish half of a shared avatar edit if one of its two
+            // profile records has a remote conflict. Leave both drafts intact.
+            var blocked = new Set();
+            if (t === 'profiles') for (const [a,b] of NS.profileAvatarPairs) {
+              const ak = 'profiles/'+a, bk = 'profiles/'+b;
+              if (!drafts[ak] || !drafts[bk]) continue;
+              const avatarEdit = [ak,bk].some(k => !drafts[k].__deleted && drafts[k].avatar !== bases[k]?.avatar);
+              if (!avatarEdit) continue;
+              const stale = [ak,bk].some(k => !same(obj[split(k)[1]], bases[k] ?? undefined) && !same(obj[split(k)[1]],live(drafts[k])));
+              if (stale) { blocked.add(ak); blocked.add(bk); }
+            }
             return byTable[t].reduce(function (inner, k) {
               return inner.then(function () {
                 var id = split(k)[1], draft = drafts[k], remote = obj[id];
+                if (blocked.has(k)) { conflicts.push(k + ' — linked profile changed on GitHub; reapply the avatar to the latest profiles'); return; }
                 /* Keep a stale draft when the repository record changed after its base. */
                 if (!same(remote, bases[k] ?? undefined) && !same(remote, live(draft))) {
                   conflicts.push(k + (bases[k] === UNKNOWN_BASE ? ' — original draft base is unknown' : ' — changed on GitHub since this draft’s base'));

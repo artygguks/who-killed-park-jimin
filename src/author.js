@@ -62,7 +62,9 @@
       return;
     }
     // The Reader derives Taehyung's camera roll itself, so the download carries the original records.
-    const rows = encodeStory(NS.prepareReleaseStory(NS.sourceStory()));
+    const source = NS.sourceStory();
+    NS.syncProfileAvatars(source);
+    const rows = encodeStory(NS.prepareReleaseStory(source));
     const safeJSON = value => JSON.stringify(value).replace(/</g,'\\u003c');
     const page = A.readerTemplate.replace('@@PORTABLE_ROWS@@', () => safeJSON(rows))
       .replace('@@PORTABLE_MEDIA@@', () => safeJSON(window.NS_EMBEDDED_MEDIA || {}));
@@ -315,7 +317,7 @@
         else if(c.app){box.innerHTML=NS.appIconSvg(c.app);}
         else if(c.table==='convs'){const conv=NS.rec('convs',c.id);box.innerHTML=NS.h.avGroup(conv.members,100,conv);}
         else{box.textContent=NS.initials(c.label.split(' · ').pop());}
-        find('[data-pic-desc]').textContent=state.group===groups[0]?'Replaces this photo wherever the same photo is used.':state.group===groups[1]?'Replaces this picture on this post only. Other copies keep their own image.':state.group===groups[2]?'Used everywhere this person has no separate contact or profile picture.':'Applies to this entry.';
+        find('[data-pic-desc]').textContent=state.group===groups[0]?'Replaces this photo wherever the same photo is used.':state.group===groups[1]?'Replaces this picture on this post only. Other copies keep their own image.':state.group===groups[2]?'Used everywhere this person has no separate contact or profile picture.':c.table==='profiles'&&c.field==='avatar'&&NS.profileAvatarPartner(c.id)?'Shared Instagram and X profile picture. Changing it here changes both accounts.':'Applies to this entry.';
       }
       function flag(c){
         const r=NS.rec(c.table,c.id);
