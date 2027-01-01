@@ -68,6 +68,82 @@
     }
   }
 
+  // Explicit account identities, never inferred from names, images or anonymous handles.
+  const profileAvatarPairs = [
+    ["pf_jimin","pf_jimin_ch"],
+    ["pf_hoseok","pf_x_hoseok"],
+    ["pf_jaehyun","pf_x_jaehyun"],
+    ["pf_mingyu","pf_x_mingyu"],
+    ["pf_seoyoung","pf_x_seoyoung"],
+    ["pf_tae","pf_tae_ch"],
+    ["pf_dahye","pf_x_dahye"],
+    ["pf_i_nari","pf_x_nari"],
+    ["pf_i_yuna","pf_x_yuna"],
+    ["pf_i_sol","pf_x_sol"],
+    ["pf_i_eunji","pf_x_eunji"],
+    ["pf_i_minho","pf_x_minho"],
+    ["pf_i_school","pf_x_school"],
+    ["pf_courier_g","pf_courier_ch"],
+    ["pf_i_council","pf_x_council"],
+    ["pf_i_hoops","pf_x_hoops"],
+    ["pf_i_library","pf_x_library"]
+  ];
+  NS.profileAvatarPairs = profileAvatarPairs;
+  function validAvatarPair(profiles, a, b) {
+    return profiles[a]?.app === 'glimpse' && profiles[b]?.app === 'chirp' &&
+      profiles[a].char === profiles[b].char;
+  }
+  NS.profileAvatarPartner = function (id) {
+    const pair = profileAvatarPairs.find(ids => ids.includes(id));
+    return pair && validAvatarPair(NS.ST?.profiles || {}, ...pair) ? pair.find(other => other !== id) : null;
+  };
+  // Expand a Writer edit before recording undo history. Copy only the avatar;
+  // the other account keeps its own handle, biography, banner and other drafts.
+  NS.linkProfileAvatarEdits = function (records) {
+    const out = {...records}, profiles = NS.ST?.profiles || {};
+    for (const [a,b] of profileAvatarPairs) {
+      const ak = 'profiles/'+a, bk = 'profiles/'+b;
+      const next = {...profiles, [a]:out[ak] || profiles[a], [b]:out[bk] || profiles[b]};
+      if (!validAvatarPair(next,a,b) || next[a].__deleted || next[b].__deleted ||
+          (Object.hasOwn(out,ak) && !out[ak]) || (Object.hasOwn(out,bk) && !out[bk])) continue;
+      const changedA = out[ak] && out[ak].avatar !== profiles[a]?.avatar;
+      const changedB = out[bk] && out[bk].avatar !== profiles[b]?.avatar;
+      if (!changedA && !changedB) continue;
+      // For a batch with two conflicting explicit avatars, Instagram wins.
+      const avatar = changedA ? next[a].avatar : next[b].avatar;
+      for (const [id,key] of [[a,ak],[b,bk]]) {
+        if (next[id].avatar === avatar) continue;
+        out[key] = {...next[id]};
+        if (avatar === undefined) delete out[key].avatar;
+        else out[key].avatar = avatar;
+      }
+    }
+    return out;
+  };
+  // Older Writer drafts/published layers may still contain only one side of an
+  // avatar change. Render the changed value, preferring Instagram on a tie.
+  // Never mutate persisted records, including the original account images.
+  NS.syncProfileAvatars = function (st) {
+    const profiles = st.profiles, base = NS.BASE?.profiles || {};
+    for (const [a,b] of profileAvatarPairs) {
+      if (!validAvatarPair(profiles,a,b) || profiles[a].avatar === profiles[b].avatar) continue;
+      const ak = 'profiles/'+a, bk = 'profiles/'+b;
+      const pubA = NS.PUB[ak], pubB = NS.PUB[bk];
+      const draftA = NS.DRAFT[ak], draftB = NS.DRAFT[bk];
+      let avatar = base[a]?.avatar ?? profiles[a].avatar;
+      if (pubA && !pubA.__deleted && pubA.avatar !== base[a]?.avatar) avatar = pubA.avatar;
+      else if (pubB && !pubB.__deleted && pubB.avatar !== base[b]?.avatar) avatar = pubB.avatar;
+      if (draftA && !draftA.__deleted && draftA.avatar !== (pubA || base[a])?.avatar) avatar = draftA.avatar;
+      else if (draftB && !draftB.__deleted && draftB.avatar !== (pubB || base[b])?.avatar) avatar = draftB.avatar;
+      for (const id of [a,b]) {
+        if (profiles[id].avatar === avatar) continue;
+        profiles[id] = {...profiles[id]};
+        if (avatar === undefined) delete profiles[id].avatar;
+        else profiles[id].avatar = avatar;
+      }
+    }
+  };
+
   // The records as written: base, published and draft layers, before anything is derived from them.
   NS.sourceStory = function () {
     var st = {};
@@ -86,6 +162,7 @@
   NS.mergeStory = function () {
     var st = NS.sourceStory();
     syncTaeRoll(st);
+    NS.syncProfileAvatars(st);
     NS.ST = st;
     NS.M = st.meta.main || {};
     NS.emit('story');
