@@ -842,12 +842,13 @@ Object.assign(window.NS_LOCALES.fr, {
   "His father signed the consent yesterday. The extraction’s in the case.": "Son père a signé l’accord hier. L’extraction est au dossier.",
   "So he did have the login. And he said it with his father sitting right there.": "Donc il avait bien accès au compte. Et il l’a reconnu devant son père.",
   "A sophomore on the floor at the sea house, and Jimin wouldn’t take her to hospital. He sat on that for a year and a half.": "Une élève de seconde par terre, dans la maison au bord de la mer, et Jimin refuse de l’emmener à l’hôpital. Il a gardé ça pour lui pendant un an et demi.",
-  "He told us he was on his own because he wanted Jungkook kept out of it.": "Il nous a dit qu’il était seul pour laisser Jungkook en dehors de tout ça.",
+  "He told us he was studying on his own. He just wanted Jungkook kept out of it.": "Il nous a dit qu’il révisait tout seul. Il voulait juste laisser Jungkook en dehors de ça.",
   "It took him long enough to say it. Jimin would shut him down in front of the others, and he’d be the one saying sorry.": "Il aura mis du temps à le dire. Jimin le rabaissait devant les autres, et c’est lui qui finissait par s’excuser.",
   "I’ll call his parents.": "J’appelle ses parents.",
   "Hoseok’s down for Friday. We’ll ask him what time he got there.": "On voit Hoseok vendredi. On lui demandera à quelle heure il est arrivé.",
   "Jaehyun told us he didn’t have the login. Listen to his interview again before we put that to him.": "Jaehyun nous a dit qu’il n’avait pas accès au compte. Réécoute son audition avant qu’on le confronte à ça.",
   "He told us he was at his father’s company dinner that night. Still needs checking.": "Il nous a dit qu’il était au dîner de l’entreprise de son père ce soir-là. Ça reste à vérifier.",
+  "Namjoon. Why did you ask for Sehyun’s family records?": "Namjoon. Pourquoi t’as demandé le dossier familial de Sehyun ?",
   "If that was Jaehyun, he was across campus from 21:11 to 21:34. All we have so far is the code.": "Si c’était Jaehyun, il était à l’autre bout du campus de 21 h 11 à 21 h 34. Pour l’instant, on a juste le code.",
   "Let’s ask him about the appointment book first. Ahn says she found it on her desk.": "On l’interroge d’abord sur l’agenda. Mme Ahn dit qu’elle l’a retrouvé sur son bureau."
 });

@@ -45,7 +45,8 @@
       {
         "d": 2,
         "me": "namjoon",
-        "x": "I’m in Taehyung’s phone."
+        "x": "I’m in Taehyung’s phone.",
+        "unless": "req:r_alibi"
       },
       {
         "d": 4,
@@ -67,7 +68,8 @@
       {
         "d": 4,
         "me": "namjoon",
-        "x": "Only use what we need for the case. He was a kid."
+        "x": "Only use what we need for the case. He was a kid.",
+        "unless": "req:r_inst"
       }
     ],
     "id": "e_s_in"
@@ -116,7 +118,8 @@
       {
         "d": 25,
         "me": "namjoon",
-        "x": "Did the lab finish with my phone? I need it back."
+        "x": "Did the lab finish with my phone? I need it back.",
+        "unless": "req:r_family"
       },
       {
         "d": 7,
@@ -652,7 +655,11 @@
       "!lead_yoongi_open|lead_yoongi_reported",
       "!lead_tae_open|lead_tae_reported",
       "!lead_hoseok_open|lead_hoseok_reported",
-      "!lead_photo_reported|!lead_yoongi_reported|!lead_tae_reported|!lead_hoseok_reported"
+      "!lead_photo_reported|!lead_yoongi_reported|!lead_tae_reported|!lead_hoseok_reported",
+      "lead_yoongi_reported|lead_tae_reported|lead_hoseok_reported",
+      "lead_photo_reported|lead_tae_reported|lead_hoseok_reported",
+      "lead_photo_reported|lead_yoongi_reported|lead_hoseok_reported",
+      "lead_photo_reported|lead_yoongi_reported|lead_tae_reported"
     ],
     "do": [
       {
@@ -672,7 +679,13 @@
       "!lead_yoongi_open|lead_yoongi_reported",
       "!lead_tae_open|lead_tae_reported",
       "!lead_hoseok_open|lead_hoseok_reported",
-      "!lead_photo_reported|!lead_yoongi_reported|!lead_tae_reported|!lead_hoseok_reported"
+      "!lead_photo_reported|!lead_yoongi_reported|!lead_tae_reported|!lead_hoseok_reported",
+      "lead_photo_reported|lead_yoongi_reported",
+      "lead_photo_reported|lead_tae_reported",
+      "lead_photo_reported|lead_hoseok_reported",
+      "lead_yoongi_reported|lead_tae_reported",
+      "lead_yoongi_reported|lead_hoseok_reported",
+      "lead_tae_reported|lead_hoseok_reported"
     ],
     "do": [
       {
@@ -854,7 +867,7 @@
       {
         "d": 2,
         "me": "namjoon",
-        "x": "He told us he was on his own because he wanted Jungkook kept out of it."
+        "x": "He told us he was studying on his own. He just wanted Jungkook kept out of it."
       },
       {
         "d": 4,

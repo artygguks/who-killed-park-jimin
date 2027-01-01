@@ -745,6 +745,7 @@
     });
   };
   function offerReply(draft) {
+    if (draft.line.unless && NS.okReal(draft.line.unless)) return;
     var id = 'reply_' + NS.uid();
     NS.S.replyDrafts[id] = draft;
     if (NS.ui && NS.ui.viewingThread && NS.ui.viewingThread() === draft.thread) return;
@@ -752,6 +753,16 @@
     NS.notify({ id: id, app: 'messages', title: 'Messages', x: 'A reply is ready on your work phone.',
       go: conv ? { dev: NS.mainDev(), app: 'messages', r: { v: 'conv', id: conv.id } } : { app: 'evidence', thread: draft.thread },
       live: true, silent: true });
+  }
+  // `unless` on a reply: once that condition holds the moment has passed (Seokjin has already reported on the
+  // phone he was about to mention), so the unsent line and the answer that depends on it are dropped.
+  function dropStaleReplies() {
+    Object.keys(NS.S.replyDrafts || {}).forEach(function (id) {
+      var line = NS.S.replyDrafts[id].line;
+      if (!line || !line.unless || !NS.okReal(line.unless)) return;
+      delete NS.S.replyDrafts[id];
+      NS.S.notifs = NS.S.notifs.filter(function (n) { return n.id !== id; });
+    });
   }
   NS.sendReplyDraft = function (id, index) {
     var draft = NS.S.replyDrafts[id];
@@ -813,6 +824,7 @@
   };
   NS.checkEvents = function () {
     if (!NS.S || !NS.ST) return;
+    dropStaleReplies();
     var changed = true, guard = 0;
     while (changed && guard++ < 50) {
       changed = false;
