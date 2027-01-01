@@ -249,14 +249,18 @@
     var bg = dark ? '#000' : '#fff', fg = dark ? '#fff' : '#000', gray = dark ? '#262629' : '#e9e9eb';
     var b = '<rect width="300" height="600" fill="' + bg + '"/><text x="22" y="26" font-size="12" font-weight="600" fill="' + fg + '" font-family="-apple-system,Inter,Arial">' + esc(p.time || '9:41') + '</text>';
     b += '<rect x="0" y="40" width="300" height="56" fill="' + (dark ? '#111' : '#f6f6f6') + '"/><circle cx="150" cy="60" r="14" fill="#9aa"/><text x="150" y="90" font-size="10" text-anchor="middle" fill="' + fg + '" font-family="-apple-system,Inter,Arial">' + esc(p.title || '') + '</text>';
-    var y = 116;
+    b += '<path d="M22 60l-6 6 6 6M242 26h3v-4h-3zm5 0h3v-7h-3zm5 0h3v-10h-3z" stroke="#2884e5" fill="none"/><rect x="265" y="17" width="17" height="9" rx="2" fill="'+fg+'"/>';
+    if(!p.post) b += '<path d="M144 67q6-10 12 0" fill="#fff"/><circle cx="150" cy="57" r="4" fill="white"/><rect x="46" y="535" height="31" width="239" rx="16" stroke="#aaa" fill="none"/><circle cx="24" cy="550" r="13" fill="'+gray+'"/><path d="M18 550h12m-6-6v12" stroke="#777" stroke-width="2"/>';
+    var y = 132;
     (p.lines || []).forEach(function (l) {
       var txt = l.x || '', chars = Math.min(30, txt.length), w = Math.max(40, chars * 6.4 + 22);
-      var lines = Math.ceil(txt.length / 30), h = 14 + lines * 14;
+      var parts = txt.match(/.{1,30}(?:\s|$)/g) || [txt];
+      var h = 14 + parts.length * 14;
       var x = l.me ? 300 - 14 - w : 14;
       b += '<rect x="' + x + '" y="' + y + '" width="' + w + '" height="' + h + '" rx="14" fill="' + (l.me ? '#0a84ff' : gray) + '"/>';
-      var parts = txt.match(/.{1,30}(\s|$)/g) || [txt];
+
       parts.forEach(function (pt, i) { b += '<text x="' + (x + 11) + '" y="' + (y + 18 + i * 14) + '" font-size="11" fill="' + (l.me ? '#fff' : fg) + '" font-family="-apple-system,Inter,Arial">' + esc(pt.trim()) + '</text>'; });
+      if(!l.me) b+='<path d="M14 '+(y+h-14)+'q1 11-5 14l16-2" fill="'+gray+'"/>';
       y += h + 8;
     });
     if (p.post) {
@@ -267,9 +271,11 @@
       } else {
         b += '<rect x="0" y="84" width="300" height="300" fill="#9a958d"/>' + silhouette(220, 360, 1.1, '#3b3f4a') + '<rect x="190" y="300" width="60" height="12" fill="#ddd"/>';
       }
-      b += '<text x="12" y="404" font-size="11" font-weight="700" fill="' + fg + '" font-family="Arial">♥ ' + esc(p.post.likes || '') + '</text>';
-      b += typed(p.post.cap || '', 12, 424, 11, fg, 276, 1.4);
+      b+='<path d="M22 395c-11-8-4-14 0-9 5-5 11 1 0 9zm17 0a6 6 0 1 1 4 0l-6 2zM56 385h13l-6 11-1-6zM273 385h10v12l-5-4-5 4z" fill="none" stroke="'+fg+'" stroke-width="1.3"/>';
+      b += '<text x="12" y="413" font-size="11" font-weight="700" fill="' + fg + '" font-family="Arial">♥ ' + esc(p.post.likes || '') + '</text>';
+      b += typed(p.post.cap || '', 12, 432, 11, fg, 264, 1.4);
     }
+    b+='<rect x="100" y="588" width="100" height="4" rx="2" fill="'+fg+'"/>';
     return svg(W, H, b);
   };
   S.people = function (p, r) {
@@ -356,7 +362,98 @@
     for (var i = 0; i < 9; i++) b += '<circle cx="' + (110 + r() * 80).toFixed(0) + '" cy="' + (120 + r() * 60).toFixed(0) + '" r="' + (12 + r() * 8).toFixed(0) + '" fill="' + ['#fff', '#fbe3ea', '#fff4cc', '#e8f1ff'][i % 4] + '"/>';
     return svg(W, H, b + grainRect(W, H, .3), grain);
   };
-  S.text = function (p) {
+  // Lay out localized text as a phone screen or a social post, using the
+  // same glyph widths as the browser. Digital originals stay pixel sharp.
+  function digital(p, id) {
+    const ink = '#17171a', pale = '#f2f2f7', white = '#fff';
+    const family = '-apple-system,Helvetica,Arial,sans-serif';
+    const ctx = typeof document !== 'undefined' && document.createElement?.('canvas')?.getContext?.('2d');
+    function measure(t,n,w) {
+      if (!ctx) return Array.from(t).length*n*.58;
+      ctx.font = w+' '+n+'px '+family;
+      return ctx.measureText(t).width;
+    }
+    function lines(t,width,n,w) {
+      return t.split('\n').flatMap(line => {
+        let row='', out=[];
+        for (const word of line.split(' ')) {
+          const next = row ? row+' '+word : word;
+          if(row && measure(next,n,w)>width) {out.push(row);row=word;}
+          else row=next;
+        }
+        return out.concat(row);
+      });
+    }
+    let b='', H=720;
+    function rect(x,y,w,h,c,r=0) {
+      b+='<rect x="'+x+'" y="'+y+'" width="'+w+'" height="'+h+'" rx="'+r+'" fill="'+c+'"/>';
+    }
+    function label(t,x,y,size,c=ink,w=400,max=360,anchor='start') {
+      const n=Math.min(size,size*max/Math.max(1,measure(t,size,w)));
+      b+='<text x="'+x+'" y="'+y+'" text-anchor="'+anchor+'" font-family="'+family+'" font-size="'+n+'" font-weight="'+w+'" fill="'+c+'">'+esc(t)+'</text>';
+    }
+    const rows=(p.text || '').split('\n').filter(Boolean), title=rows.shift() || '';
+    const bg=p.bg || '#202023';
+    if (/^p6_u|^p_unfiltered_extra_/.test(id)) {
+      H=400;
+      const body=p.text.split('\n').slice(1).join('\n').trim();
+      const light=id.startsWith('p_unfiltered');
+      const fg=light ? bg : white;
+      rect(0,0,400,H,light?'#f6f3ef':bg);
+      rect(28,32,31,4,light?bg:'#e4ae99');
+      label(title,28,66,15,fg,700,342);
+      let n=32;
+      while(n>15 && lines(body,342,n,600).length*n*1.17>258) n--;
+      const copy=lines(body,342,n,600);
+      copy.forEach((s,i)=>label(s,28,217+(i-(copy.length-1)/2)*n*1.17+n*.34,n,fg,600,342));
+      b+='<path d="M28 369H372" opacity=".28" stroke="'+fg+'"/>';
+    } else if (/^p6_bb/.test(id) || id==='p_mg_score') {
+      H=400;rect(0,0,400,H,bg);
+      if(id==='p_mg_score') rows.unshift(title); else label(title,24,55,20,white,700);
+      rows.forEach((s,i)=>{
+        const m=s.match(/^(.*) (\d+)$/), y=175+i*120;
+        rect(24,y-88,352,1,'#ffffff55');
+        label(m?m[1]:s,24,y-15,26,white,700,205);
+        if(m) label(m[2],375,y,85,'#f8deb0',800,138,'end');
+      });
+    } else if (/^p6_(cl|lb)/.test(id)) {
+      H=400;rect(0,0,400,H,bg);
+      b+='<path stroke="#fff" opacity=".22" fill="none" stroke-width="12" d="M345 -26l-15 170M265 41l150 31M276 120L398 5M288 0l100 142"/>';
+      lines(title,340,43,800).forEach((s,i)=>label(s,25,74+48*i,43,white,800,345));
+      rows.forEach((s,i)=>label(s,26,237+51*i,26,i===rows.length-1?'#ffe1a0':white,600,348));
+    } else if (id==='p_jae_storage') {
+      rect(0,0,400,H,'#000');label(title,200,60,19,white,600,315,'middle');
+      label('‹',18,65,39,'#409cff');
+      rect(16,102,368,113,'#1c1c1e',15);
+      label(rows.shift(),34,143,17,white,500,329);
+      let x=34;
+      const colors=['#ff453a','#888890','#30d158','#ff9f0a','#48484a'];
+      [142,41,18,30.4,24.6].forEach((v,i)=>{rect(x,165,332*v/256,21,colors[i]);x+=332*v/256;});
+      rows.forEach((s,i)=>{
+        rect(16,243+i*75,368,74,'#1c1c1e',5);
+        rect(32,262+i*75,36,36,colors[i],9);
+        const parts=s.split(' · ');
+        label(parts[0],80,286+i*75,17,white,400,181);
+        label(parts[1]||'',363,286+i*75,16,'#bbb',400,94,'end');
+      });
+    } else if(id==='p_hidden_list') {
+      rect(0,0,400,H,'#171718');label('‹',19,57,38,'#ffcc42');
+      label('⋯',356,54,24,'#ffcc42');
+      lines(p.text,350,21,400).forEach((s,i)=>label(s,23,118+32*i,i?21:28,white,i?400:700,350));
+    } else if(id==='p_lego'||id==='p_jae_hoodie') {
+      rect(0,0,400,H,pale);rect(0,0,400,80,white);
+      label('‹',21,55,34);label('•••',349,49,15);
+      rect(17,107,366,395,white,16);
+      b+='<circle cx="56" cy="158" r="20" fill="#e1f3eb"/><path d="M47 158l6 6 12-14" stroke="#137950" fill="none" stroke-width="3"/>';
+      label(title,36,222,26,ink,700,328);
+      rows.forEach((s,i)=>{rect(35,251+i*77,330,1,'#ddd');label(s,35,295+i*77,18,i?'#505053':ink,i?400:600,329);});
+    } else return '';
+    if(H===720)rect(130,701,140,5,'#888',3);
+    return svg(400,H,b);
+  }
+  S.text = function (p,r,id) {
+    const screen=digital(p,id);
+    if(screen) return screen;
     var W = 300, H = p.h || 400;
     var b = '<rect width="300" height="' + H + '" fill="' + (p.bg || '#111') + '"/>' + typed(p.text || '', 24, 60, p.size || 18, p.fg || '#fff', 252, 1.45, p.weight || 600);
     return svg(W, H, b);
@@ -416,7 +513,7 @@
     if (cache[key]) return cache[key];
     var fn = S[gen.s] || S.sky;
     var out;
-    try { out = fn(gen, NS.rng(id || key)); } catch (e) { out = S.sky({}, NS.rng('x')); }
+    try { out = fn(gen, NS.rng(id || key), id); } catch (e) { out = S.sky({}, NS.rng('x')); }
     // Gallery backgrounds use single-quoted CSS URLs. URI encoding alone leaves
     // apostrophes from handwriting font names and contractions in those URLs.
     var url = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(out).replace(/'/g,'%27');
