@@ -79,6 +79,11 @@ ok(!/dawn|first light/.test(ST.photos.p_sjw_court.alt + ST.photos.p_sj_scene1.al
 ok([].concat(rec('convs', 'c_x_press').msgs.find(m => m.id === 'n7').req).includes('ending:canon'), 'the Courier does not ask an arrested man for comment');
 ok(rec('web', 'w_courier_arrest').t > '2026-03-14T12:00' && ST.events.e_epiA1.do.findIndex(a => a.msg) < ST.events.e_epiA1.do.findIndex(a => a.notify), 'his mother hears before the press');
 
+/* 11. The entrance camera worked on the night Jimin died. Seokjin signed the recording out; the file never had it. */
+ok(/cam 01\) working/.test(rec('docs', 'd_inc_report').body) && /Entrance camera reviewed/.test(rec('docs', 'd_summary_sj').body), 'his paperwork claims it was reviewed');
+ok(/handed to Det\. Kim S\./.test(rec('docs', 'd_parking').body) && /was ever entered/.test(rec('docs', 'd_parking').body), 'the answer arrives with the plate log');
+ok(!/signed|only copy/.test(rec('docs', 'd_inc_report').body + rec('docs', 'd_summary_sj').body), 'nothing incriminating before the full extraction');
+
 /* 10. All three languages are complete and current. */
 ok(catalog.stale.length === 0, 'stale localisation: ' + catalog.stale.join(', '));
 const digits = s => (s.match(/\d+/g) || []).length;

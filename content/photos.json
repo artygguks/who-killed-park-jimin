@@ -876,9 +876,8 @@
     "t": "2026-02-11T06:41",
     "cap": "Scene 1 · courtyard (after removal)",
     "place": "Hanseong Academy · Main courtyard",
-    "alt": "The stone courtyard before sunrise, crossed by police tape. A yellow evidence marker. No person is visible.",
+    "alt": "The stone courtyard before sunrise, lit by a camera flash. A yellow evidence marker, number 1. No person is visible.",
     "id": "p_sjw_court",
-    "studioReplaced": true,
     "gen": {
       "s": "courtyard",
       "tone": "dawn",
@@ -888,7 +887,7 @@
     "meta": {
       "cam": "iPhone 16e (issued) · Det. Kim S."
     },
-    "src": "media/writer-2249ab6120823827.jpg"
+    "src": "media/roll-scene-yard-f9689061.webp"
   },
   "p_sjw_shoes": {
     "device": "seokjin_work",

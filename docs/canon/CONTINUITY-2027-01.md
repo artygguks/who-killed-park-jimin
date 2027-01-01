@@ -100,22 +100,22 @@ Languages: all three unless noted. Status: **fixed** unless noted. "C" = `test/c
 | 19 | Medium | alternate ending | The press reports the half-brother 30 minutes after the arrest, and the Courier later asks the arrested man for comment | no branch, no gap | article 13:30, message limited to the canonical ending | C9 |
 | 20 | Medium | `e_epi1`, FR and ES | The student at the microphone is Dahye; both translations made her a boy | English does not show it | corrected | read in context |
 | 21 | Medium | `a_vm_appa`, ES | First line of the voicemail shown in English | an old Writer translation tied to a previous English line | relinked, wording unchanged | trilingual |
-| 22 | Low | scene photos | "Dawn" and "first light" before 07:00 in February; removal 15 minutes after Seokjin arrives | | 06:41–06:55, "before sunrise"; "I didn't want to wait". Images untouched | C9 |
+| 22 | Low | scene photos | "Dawn" and "first light" before 07:00 in February; removal 15 minutes after Seokjin arrives | | 06:41–06:55, "before sunrise"; "I didn't want to wait". One image replaced, see section 6 | C9 |
 | 23 | Low | school life | Rematch 21 or 27 Feb; showcase 27 Feb or 20 Mar; practice days; library desk closed when Hoseok asks at it; keys returned before the last interview | separate authors | aligned | C9 |
 | 24 | Low | `n_sjw_todo`, `lx_n_jh_ahn`, `r_yoongi`, `deduction` | phone "locked" a day after it was opened; December email filed under November; "forty guests" from nowhere; "until the roof" stated as known | | corrected | read in context |
 | 25 | Low | strict localization suite | failing on `main` since the last photo upload | retired captions | test follows the synced roll | CI |
 
 Checked and kept, because they are intentional: both calendars show the day off on 11 Feb (the swap is the rota lead); "He left… Alone."; the transfer request; the roof note of November 2025; "Just leaving now" thirteen minutes before he arrives; "Then we can leave him out of this"; "I'll look in the morning".
 
-## 6. Open decisions for the author
+## 6. Decisions (delegated by the author, 1 January 2027)
 
-1. **Camera 01 on 10 February.** The entrance camera that solves 2025 was working in 2026: only the roof cameras were down. Nobody in the story asks for that night's recording. Proposal: the incident report says Seokjin requested it, and Namjoon's file shows the request was never sent. It adds a clue against Seokjin, so it is not included here.
-2. **`p_sjw_court`** (`media/writer-2249ab6120823827.jpg`) has a visible "© Connecticut State Police" mark: a real crime-scene photograph. Crop or replace? Not touched.
-3. **#172** (absolute dates or relative ages on recovered phones) is still waiting for a choice.
+1. **Camera 01 on 10 February** (new canon). The entrance camera worked that night. Seokjin signed out the only copy on 11 February at 09:20, reported "nothing relevant" and never filed it. The player reads his two claims early (`d_inc_report`, `d_summary_sj`) and the answer late (`d_parking`, after the full extraction). It counts as evidence of what he did afterwards. What the recording showed stays unseen.
+2. **`p_sjw_court`**: the upload carried a "© Connecticut State Police" mark, a real crime-scene photograph. Cropping would only hide the source, so it is replaced by Hanseong's own courtyard (`roll-courtyard`, regraded for night and flash, with a marker). The old file is out of the published media and remains in git history.
+3. **#172**: recovered phones keep relative ages read on the phone's own clock, with exact dates in evidence details.
 
 ## 7. Localization
 
-* 45 English lines changed or added, each with its own French and Spanish. French lines the author had worded herself keep her wording around the corrected fact.
+* About 50 English lines changed or added, each with its own French and Spanish. French lines the author had worded herself keep her wording around the corrected fact.
 * Every row (4,726) was compared for numbers, dates and times in the three languages, including 624 French Writer overrides: no conflicting fact.
 * Namjoon and Seokjin's complete conversation was read in order in English, French and Spanish.
 * **Not done:** a line-by-line native reread of all French and Spanish phone content. It was last done in #155–#162.
