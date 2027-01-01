@@ -55,6 +55,8 @@ Order of work, from the author's priorities: story faithfulness â†’ chronology â
 
 ## Done
 
+- #191 Shared Instagram/X avatars: explicit account pairs, shared Writer editing, and conflict protection. Existing Instagram images are the initial reference; IDs, contact pictures and anonymous profiles stay separate.
+
 - #141 Large views retain the #137 display enhancement after Instagram swipes and Evidence filmstrip selections.
 
 - #137 Photo detail and missing courtyard. The phone viewer enlarges small local images on demand, Writer separates retired slots, and #138 board previews include the image and time. See the [inventory](canon/PHOTO-INVENTORY.md).
