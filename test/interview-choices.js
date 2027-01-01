@@ -25,7 +25,12 @@ const src = fs.readFileSync(path.join(root, 'src/interact.js'), 'utf8');
 new Function('window', 'document', 'setTimeout', src)({ NS }, { querySelector: () => null }, () => 0);
 const E = NS.apps.evidence;
 const render = id => E.render({ v: 'interview', id }, {});
-const act = (id, name, i) => E.act[name]({ dataset: { id, i: String(i) } });
+// Yoongi's second opening question depends on the exhibit: his own message from the next morning has its own wording.
+const act = (id, name, i) => {
+  const s = NS.S.iv[id], c = s && s.confrontation;
+  if (name === 'ivApproach' && id === 'iv_yoongi' && i === 1 && c && c.round === 0) i = 4;
+  return E.act[name]({ dataset: { id, i: String(i) } });
+};
 const show = (id, k) => NS.ui.actions.ivShow({ dataset: { id, k } });
 function open(iv) {
   flags.delete('iv:' + iv.id);
@@ -76,7 +81,7 @@ for (const iv of Object.values(interviews)) {
   steps.forEach(() => act(id, 'ivSkip'));
   assert(s.done && !flags.has('iv:' + id));
   const oldLog = JSON.stringify(s.log);
-  const last = steps[steps.length - 1];
+  const last = steps.filter(x => !x.needs).pop();
   act(id, 'ivRevisit', iv.steps.indexOf(last));
   assert.equal(JSON.stringify(s.log.slice(0, JSON.parse(oldLog).length)), oldLog);
   exhibit(iv, last);
@@ -101,8 +106,8 @@ for (const iv of Object.values(interviews)) {
     act(id, 'ivApproach', 0);
     assert(s.broke[last.id]);
   }
-  for (const step of steps.slice(0, -1)) {
-    act(id, 'ivRevisit', iv.steps.indexOf(step));
+  for (const step of steps.filter(x => x !== last)) {
+    if (s.done) act(id, 'ivRevisit', iv.steps.indexOf(step));
     exhibit(iv, step);
     act(id, 'ivApproach', 3);
     assert(s.log.some(line => line.beat === 'silence'));

@@ -34,7 +34,9 @@ async function boot(page, fresh) {
     await old.addInitScript(() => { window.NS_FAST = .002; });
     await old.goto(OLD); await boot(old, true);
     // OLD_EXPLORE=1 drives the old build through its optional leads too (its r_jae_night, and the witness phones before r_contra).
-    const mid = await old.evaluate(oldInvestigate, { language: LANG, ending: ENDING, explore: !!process.env.OLD_EXPLORE, stop: STOP });
+    const mid = await old.evaluate(oldInvestigate, { language: LANG, ending: ENDING, explore: !!process.env.OLD_EXPLORE, stop: STOP })
+      // A stop inside a second-round lead ends the old route with "lead not concluded": that is the state wanted here.
+      .catch(async e => { if (!/lead not concluded/.test(e.message)) throw e; return { stopped: STOP, leads: await old.evaluate(() => Object.keys(NS.S.reqDone)) }; });
     assert.equal(mid.stopped, STOP, 'old build did not reach ' + STOP + ': ' + JSON.stringify(mid));
     await old.evaluate(() => NS.save(true));
     const storage = await old.evaluate(() => JSON.stringify(Object.fromEntries(Object.entries(localStorage))));

@@ -45,16 +45,16 @@ for (const iv of Object.values(publicStory.interviews)) {
     for(const choice of choices) assert(fr[choice.label], 'Untranslated option '+choice.label);
   }
   // An early completed statement can be read on the minute at which its flag is filed.
-  N.setClock('2026-02-13T23:10');
+  N.setClock('2026-02-13T15:10');
   for(const dev of Object.keys(publicStory.devices))assert(!readable(renderStatement(iv.doc,dev)),iv.id+' visible before filing on '+dev);
   N.flag('iv:'+iv.id);
   for(const dev of Object.keys(publicStory.devices))assert(readable(renderStatement(iv.doc,dev)),iv.id+' unavailable on '+dev);
   N.setClock('2026-02-11T14:14');
   assert(readable(renderStatement(iv.doc,N.mainDev())),iv.id+' disappeared after case-clock rollback');
   assert(!readable(renderStatement(iv.doc,'jimin','Files')),iv.id+' leaked into private Files');
-  assert.equal(N.rec('docs',iv.doc).t,'2026-02-13T23:10');
+  assert.equal(N.rec('docs',iv.doc).t,'2026-02-13T15:10');
   N.setClock('2026-03-14T00:02');
-  assert.equal(N.list('docs').find(d=>d.id===iv.doc).t,'2026-02-13T23:10');
+  assert.equal(N.list('docs').find(d=>d.id===iv.doc).t,'2026-02-13T15:10');
 }
 // Four optional suspect-motive chains use genuinely separate, pre-death records.
 for (const [id,addendum,note] of [

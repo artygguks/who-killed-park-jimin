@@ -24,9 +24,11 @@ node test/opening-report.js
 node test/contextual-feedback.js
 node test/interview-entry.js
 node test/interview-choices.js
+node test/dialogue-branches.js    # every exhibit, tone, clarification, break, refusal and reopening; replies match their choice
 node test/edition-continuity.js
 node test/yoongi-arc.js
 node test/investigation-flow.js   # one active lead, flagged clues inert, sourced knowledge, fictional clocks
+node test/continuity.js           # case clock independent of the device, prompt order, office hours, mirrored records
 touch .nojekyll
 python3 prepare-player.py   # reader release in _site/, runs validate-progression.cjs and validate-pacing.cjs
 node test/reddit.js         # public sources, gates and Writer field stripping

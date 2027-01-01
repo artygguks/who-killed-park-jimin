@@ -36,6 +36,16 @@
         "es": "El equipo de atención al alumnado supervisa ese buzón. A mí me remiten los asuntos urgentes. En aquel entonces se seguía el mismo procedimiento.",
         "fr": "Le service de la vie scolaire gère cette boîte. Les courriers urgents me sont transmis. La procédure était déjà la même à l'époque."
       },
+      "steps/0/qs/0/a/1/x": {
+        "source": "He wrote to you on 4 January. The answer is dated 1 February.",
+        "es": "Le escribió el 4 de enero. La respuesta es del 1 de febrero.",
+        "fr": "Il vous a écrit le 4 janvier. La réponse date du 1er février."
+      },
+      "steps/0/qs/0/a/2/x": {
+        "source": "Requests are dealt with in the order they arrive.",
+        "es": "Las solicitudes se atienden por orden de llegada.",
+        "fr": "Les demandes sont traitées dans l’ordre d’arrivée."
+      },
       "steps/1/claim/0/x": {
         "source": "Who met the student after the transfer request?",
         "es": "¿Quién se reunió con el alumno después de que solicitara el traslado?",
@@ -63,8 +73,8 @@
       },
       "steps/1/ok/0/x": {
         "source": "I can give you the date we wrote to him. If you need the name of someone who sat down with them, I’ll have to get back to you.",
-        "es": "Puedo darle la fecha en que le escribimos. Si necesita el nombre de la persona que se reunió con ellos, tendré que consultarlo y avisarle.",
-        "fr": "Je peux vous donner la date du courrier qu’on lui a adressé. Pour le nom de la personne qui les a reçus, il faudra que je revienne vers vous."
+        "es": "Puedo darle la fecha en que le escribimos. Si busca el nombre de alguien que se sentara con ellos, tendré que consultarlo y avisarle.",
+        "fr": "Je peux vous donner la date du courrier qu’on lui a adressé. Si vous cherchez le nom de quelqu’un qui les aurait reçus, il faudra que je revienne vers vous."
       },
       "steps/1/challenge/wrong/0/x": {
         "source": "I can answer for the school register. Is that an entry from it?",
@@ -72,9 +82,9 @@
         "fr": "Je peux répondre du registre de l’établissement. Est-ce un extrait de ce registre ?"
       },
       "steps/1/challenge/denial/0/x": {
-        "source": "That is a correspondence register. 'Handled' does not necessarily mean an appointment was held.",
-        "es": "Es un registro de correspondencia. Que figure como «atendido» no implica necesariamente que se haya celebrado una reunión.",
-        "fr": "Il s'agit d'un registre de correspondance. « Traité » ne signifie pas nécessairement qu'un rendez-vous a eu lieu."
+        "source": "That is correspondence. ‘Handled’ in the register does not necessarily mean an appointment was held.",
+        "es": "Eso es correspondencia. Que en el registro figure como «atendido» no implica necesariamente que se celebrara una reunión.",
+        "fr": "Il s’agit de courrier. « Traité », dans le registre, ne signifie pas nécessairement qu’un rendez-vous a eu lieu."
       },
       "steps/1/challenge/repair/0/x": {
         "source": "I can speak to the form. Questions about the family’s feelings should go to them.",
@@ -147,9 +157,19 @@
         "fr": "Lisez-moi le nom en face de « rendez-vous »."
       },
       "steps/1/challenge/rounds/1/2/lines/0/x": {
-        "source": "There’s no entry with that name.",
-        "es": "No hay ninguna anotación con ese nombre.",
-        "fr": "Aucune rubrique ne porte ce nom."
+        "source": "There’s no such field on the form.",
+        "es": "En el formulario no hay ninguna casilla con ese nombre.",
+        "fr": "Il n’y a pas de case de ce nom sur le formulaire."
+      },
+      "steps/1/revisit": {
+        "source": "Can we go back to who met the student?",
+        "es": "¿Volvemos a quién se reunió con el alumno?",
+        "fr": "Revenons à la personne qui a reçu l’élève, voulez-vous ?"
+      },
+      "steps/1/again/0/x": {
+        "source": "‘Handled’ would normally mean that somebody did.",
+        "es": "«Atendido» significa, en principio, que alguien lo hizo.",
+        "fr": "« Traité » signifie en principe que quelqu’un l’a fait."
       },
       "resumeLabel": {
         "source": "Shall we return to the entry?",

@@ -169,7 +169,7 @@ for (const iv of Object.values(ST.interviews)) {
   Object.assign(old.flags, { 'req:r_last': 1, 'phase:2': 1, 'dev:hoseok': 1, 'req:r_photo': 1, lead_photo_open: 1, lead_photo_reported: 1, 'dev:taehyung': 1, lead_yoongi_open: 1 });
   const store = new Map([['nsfp_save_v2', JSON.stringify(old)]]);
   ctx.localStorage.getItem = k => store.get(k) ?? null;
-  ok(N.load() && N.S.sequenceRevision === 4, 'old save loads');
+  ok(N.load() && N.S.sequenceRevision === 5, 'old save loads');
   // The old build opened Yoongi's lead and handed over Taehyung's phone with the photo report: Yoongi stays the one active lead.
   const active = ['photo', 'yoongi', 'tae', 'hoseok'].filter(l => N.has('lead_' + l + '_open') && !N.has('lead_' + l + '_reported'));
   ok(active.join() === 'yoongi' && N.has('hidden_album_open'), 'one active lead after the upgrade: ' + active);
@@ -205,7 +205,7 @@ for (const iv of Object.values(ST.interviews)) {
     const old = JSON.parse(JSON.stringify(N.freshState())); old.sequenceRevision = 2;
     Object.assign(old.flags, late, flags); for (const r of reqs) old.reqDone[r] = 1; old.fired.e_witness_phones = 1; Object.assign(old, extra);
     ctx.localStorage.getItem = k => k === 'nsfp_save_v2' ? JSON.stringify(old) : null;
-    ok(N.load() && N.S.sequenceRevision === 4, 'old second-round save loads');
+    ok(N.load() && N.S.sequenceRevision === 5, 'old second-round save loads');
   };
   const active = () => ['jae', 'mingyu'].filter(l => N.has('lead_' + l + '_open') && !N.has('lead_' + l + '_reported'));
   const settle = () => { for (let i = 0; i < 14; i++) { N.checkEvents(); for (const id of Object.keys(N.S.replyDrafts)) N.sendReplyDraft(id, 0); N.S.pending.forEach(p => { p.due = 0; }); N.tick(); } };
@@ -220,7 +220,7 @@ for (const iv of Object.values(ST.interviews)) {
   ok(N.S.fired.e_mingyu_phone && N.S.fired.e_footage_three && N.S.chosen.dl_round2 !== undefined && !N.okReal(rec('dialogues', 'dl_round2').req), 'no handover, footage question or first choice is replayed');
   ok(!N.okReal(rec('requests', 'r_mingyu').req), 'Mingyu’s report waits for his lead');
   let before = thread().length;
-  N.S.fired = Object.fromEntries(Object.keys(ST.events).filter(id => !/^e_(round2_next|y_alibi)$/.test(id)).map(id => [id, 1])); N.S.pending = [];
+  N.S.fired = Object.fromEntries(Object.keys(ST.events).filter(id => !/^e_(round2_next(_jae)?|y_alibi)$/.test(id)).map(id => [id, 1])); N.S.pending = [];
   settle();
   ok(thread().length === before, 'loading the old save sends nothing');
   finishJae();
@@ -235,7 +235,7 @@ for (const iv of Object.values(ST.interviews)) {
   // 2. Jaehyun's (optional, old) report already filed, cross-check not yet: Mingyu is the one active lead.
   upgrade({ 'dev:jaehyun': 1, 'dev:mingyu': 1, 'in:jaehyun': 1, 'req:r_jae_night': 1 }, { reqDone: Object.fromEntries([...reqs, 'r_jae_night'].map(r => [r, 1])) });
   ok(N.has('lead_jae_reported') && active().join() === 'mingyu', 'Jaehyun concluded, Mingyu active: ' + active());
-  N.S.fired = Object.fromEntries(Object.keys(ST.events).filter(id => !/^e_(round2_next|y_alibi)$/.test(id)).map(id => [id, 1])); N.S.pending = [];
+  N.S.fired = Object.fromEntries(Object.keys(ST.events).filter(id => !/^e_(round2_next(_jae)?|y_alibi)$/.test(id)).map(id => [id, 1])); N.S.pending = [];
   finishMingyu();
   ok(N.okReal(rec('requests', 'r_contra').req), 'and the cross-check opens after his report');
 
@@ -243,7 +243,7 @@ for (const iv of Object.values(ST.interviews)) {
   upgrade({ 'dev:jaehyun': 1, 'dev:mingyu': 1, 'in:mingyu': 1, 'iv:iv_mingyu': 0 }, { iv: { iv_mingyu: { s: 1, asked: { '0:0': 1 } } } });
   delete N.S.flags['iv:iv_mingyu'];
   ok(active().join() === 'mingyu', 'the interview under way keeps Mingyu active: ' + active());
-  N.S.fired = Object.fromEntries(Object.keys(ST.events).filter(id => !/^e_(round2_next|y_alibi)$/.test(id)).map(id => [id, 1])); N.S.pending = [];
+  N.S.fired = Object.fromEntries(Object.keys(ST.events).filter(id => !/^e_(round2_next(_jae)?|y_alibi)$/.test(id)).map(id => [id, 1])); N.S.pending = [];
   N.flag('iv:iv_mingyu'); finishMingyu();
   const jaeNext = rec('dialogues', 'dl_round2_next').opts.map((o, i) => [o, i]).filter(([o]) => N.okReal(o.req));
   ok(jaeNext.length === 1 && jaeNext[0][0].lead === 'jae' && !jaeNext[0][0].then.some(a => a.device), 'Jaehyun is named next, and his phone is not handed over again');
@@ -258,7 +258,7 @@ for (const iv of Object.values(ST.interviews)) {
     { a: { d: 2, device: 'mingyu', x: 'Kim Mingyu’s iPhone: limited extraction added to the case.' }, due: 2, src: 'e_witness_phones' }];
   upgrade({}, { pending: queued });
   ok(active().join() === 'jae' && N.S.fired.e_mingyu_phone, 'queued phones count as handed over: one active lead, no second request for Mingyu’s phone');
-  N.S.fired = Object.fromEntries(Object.keys(ST.events).filter(id => !/^e_(round2_next|y_alibi)$/.test(id)).map(id => [id, 1]));
+  N.S.fired = Object.fromEntries(Object.keys(ST.events).filter(id => !/^e_(round2_next(_jae)?|y_alibi)$/.test(id)).map(id => [id, 1]));
   settle();
   ok(N.has('dev:jaehyun') && N.has('dev:mingyu') && active().join() === 'jae', 'the queued deliveries land once and change nothing else');
 }

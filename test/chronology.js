@@ -325,11 +325,11 @@ for (const s of sources) for (const a of s.acts) {
   if (a.ending) (flagSource['ending:' + a.ending] = flagSource['ending:' + a.ending] || []).push(s);
   if (a.device) (flagSource['dev:' + a.device] = flagSource['dev:' + a.device] || []).push(s);
 }
-const START = S.meta.main.caseStart, DRIFT_MIN = 240; // the clock also creeps forward with real time, at most 240 minutes per step
+const START = S.meta.main.caseStart, DRIFT_MIN = 240; // allowance for case work inside a stage (meta.main.clockStages); the reader's device never moves the clock
 const recById = {}; for (const t of Object.keys(S)) for (const r of recs(t)) recById[r.id] = Object.assign({ _t: t }, r);
 const liveDevs = new Set(recs('devices').filter(d => d.live).map(d => d.id));
 const memo = new Map();
-// floor(cond): earliest case-clock value (ignoring the creeping minutes) at which the condition string can hold
+// floor(cond): earliest case-clock value (ignoring the minutes added by case work) at which the condition string can hold
 function floorOf(cond, stack) {
   stack = stack || [];
   if (!cond || (Array.isArray(cond) && !cond.length)) return START;

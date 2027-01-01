@@ -17,9 +17,9 @@
         "fr": "Taehyung, tu te souviens de ce que tu as dit sur Jimin mercredi ?"
       },
       "intro/1/x": {
-        "source": "Kim Taehyung answers every question looking at the window.",
-        "es": "Kim Taehyung responde a todas las preguntas con la vista fija en la ventana.",
-        "fr": "Kim Taehyung répond à chaque question en regardant par la fenêtre."
+        "source": "Kim Taehyung answers every question looking at the window. Det. Kim Namjoon writes the times down as he says them.",
+        "es": "Kim Taehyung responde a todas las preguntas con la vista fija en la ventana. El inspector Kim Namjoon va anotando las horas.",
+        "fr": "Kim Taehyung répond à chaque question en regardant par la fenêtre. L’inspecteur Kim Namjoon note les heures au fur et à mesure."
       },
       "intro/2/x": {
         "source": "I remember. Are you going to read it back to me again?",
@@ -35,6 +35,16 @@
         "source": "Everybody asked what I'd done to him. I'd been eating at his house for years.",
         "es": "Todos me preguntaban qué le había hecho. Llevaba años comiendo en su casa.",
         "fr": "Tout le monde m’a demandé ce que je lui avais fait. Ça faisait des années que j’allais manger chez lui."
+      },
+      "steps/0/qs/0/a/1/x": {
+        "source": "And what had you done?",
+        "es": "¿Y qué habías hecho?",
+        "fr": "Et qu’est-ce que tu avais fait ?"
+      },
+      "steps/0/qs/0/a/2/x": {
+        "source": "Nothing. That was the problem.",
+        "es": "Nada. Ese era el problema.",
+        "fr": "Rien. C’était bien le problème."
       },
       "steps/0/qs/1/q": {
         "source": "Why call Jaehyun rather than report the lunch picture to the school?",
@@ -76,6 +86,16 @@
         "es": "Me pidió que hiciera que Jimin parara. Sabía cómo iba a sonar eso si lo leían. Tiene dieciséis años.",
         "fr": "Il m’a demandé de faire en sorte que Jimin arrête. Je savais ce que vous alliez en penser en lisant ça. Il a seize ans."
       },
+      "steps/1/ok/2/x": {
+        "source": "21:08 to 21:52. That’s most of the hour.",
+        "es": "De las 21:08 a las 21:52. Casi toda la hora.",
+        "fr": "De 21 h 08 à 21 h 52. Ça fait presque toute l’heure."
+      },
+      "steps/1/ok/3/x": {
+        "source": "Then write most of the hour.",
+        "es": "Pues ponga «casi toda la hora».",
+        "fr": "Alors écrivez « presque toute l’heure »."
+      },
       "steps/1/press/0/x": {
         "source": "Did you speak to anyone during that hour?",
         "es": "¿Hablaste con alguien durante esa hora?",
@@ -112,9 +132,9 @@
         "fr": "Ouais, j’ai envoyé des messages. Ça veut pas dire que j’étais pas seul."
       },
       "steps/1/challenge/denial/1/x": {
-        "source": "Why are you going through his messages?",
-        "es": "¿Por qué está leyendo sus mensajes?",
-        "fr": "Pourquoi vous fouillez dans ses messages ?"
+        "source": "I gave you my phone because of Jimin. Why are you reading Jungkook’s messages?",
+        "es": "Le di mi teléfono por lo de Jimin. ¿Por qué está leyendo los mensajes de Jungkook?",
+        "fr": "Je vous ai donné mon téléphone pour Jimin. Pourquoi vous lisez les messages de Jungkook ?"
       },
       "steps/1/challenge/rounds/0/0/label": {
         "source": "You can leave the personal bits out. When did he text you?",
@@ -142,9 +162,9 @@
         "fr": "Taehyung, j'ai besoin que tu répondes à la question."
       },
       "steps/1/challenge/rounds/0/2/lines/0/x": {
-        "source": "You want me to say I killed him or something? Because I didn't.",
-        "es": "¿Quiere que le diga que lo maté yo o qué? Porque yo no fui.",
-        "fr": "Vous voulez que je dise que je l’ai tué ou quoi ? Parce que je l’ai pas fait."
+        "source": "You want me to say I killed Jimin or something? Because I didn’t.",
+        "es": "¿Quiere que le diga que maté a Jimin o qué? Porque yo no fui.",
+        "fr": "Vous voulez que je dise que j’ai tué Jimin ou quoi ? Parce que je l’ai pas fait."
       },
       "steps/1/challenge/rounds/0/3/label": {
         "source": "Wait for the witness to speak.",
@@ -177,9 +197,9 @@
         "fr": "À mon bureau. Je l’aidais pour ses devoirs."
       },
       "steps/1/challenge/rounds/1/2/label": {
-        "source": "Maybe he'll be more willing to talk.",
-        "es": "Quizá él quiera hablar.",
-        "fr": "Il sera peut-être plus disposé à parler."
+        "source": "Maybe Jungkook will be more willing to talk.",
+        "es": "Quizá Jungkook sí quiera hablar.",
+        "fr": "Jungkook sera peut-être plus disposé à parler."
       },
       "steps/1/challenge/rounds/1/2/lines/0/x": {
         "source": "For fuck's sake, leave him alone.",
@@ -206,15 +226,20 @@
         "es": "¿Podemos repasar los horarios del martes?",
         "fr": "On peut reprendre les horaires de mardi ?"
       },
+      "steps/1/again/0/x": {
+        "source": "I was studying. On my own. You wrote it down.",
+        "es": "Estudiaba. Solo. Lo tiene apuntado.",
+        "fr": "Je révisais. Tout seul. Vous l’avez noté."
+      },
       "outro/0/x": {
         "source": "Leave Jungkook out of whatever you write.",
         "es": "Escriba lo que escriba, deje a Jungkook fuera.",
         "fr": "Laissez Jungkook en dehors de ce que vous écrirez."
       },
       "resumeLabel": {
-        "source": "Can we continue with the times?",
-        "es": "¿Seguimos con los horarios?",
-        "fr": "On reprend les horaires ?"
+        "source": "Can we carry on?",
+        "es": "¿Podemos seguir?",
+        "fr": "On peut reprendre ?"
       },
       "pauseNote": {
         "source": "Taehyung steps outside. The accompanying adult stays with him.",
@@ -222,9 +247,9 @@
         "fr": "Taehyung sort avec l’adulte qui l’accompagne."
       },
       "resume/0/x": {
-        "source": "The times. Fine.",
-        "es": "Los horarios. Bien.",
-        "fr": "Les horaires. D’accord."
+        "source": "Yeah. Fine.",
+        "es": "Sí. Bien.",
+        "fr": "Ouais. D’accord."
       },
       "addenda/0/q": {
         "source": "Jungkook asked for a still from your film. Which one did you send him?",

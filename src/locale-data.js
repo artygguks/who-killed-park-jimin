@@ -6827,7 +6827,7 @@ Object.assign(window.NS_LOCALES.fr, {
   "Hoseok rubs his thumb across the edge of his sleeve.": "Hoseok frotte le bord de sa manche du pouce.",
   "You don't have to protect him here.": "Vous n’avez pas à le protéger ici.",
   "I'm not asking you to stop loving him. I'm asking what it was like to be his friend.": "Je ne vous demande pas d’arrêter de l’aimer. Je vous demande ce que c’était d’être son ami.",
-  "...You make it sound like I was scared of him. I wasn't.": "...On dirait que vous dites que j’avais peur de lui. C’était pas le cas.",
+  "...You make it sound like I was scared of him. I wasn't.": "...Vous dites ça comme si j’avais peur de lui. C’était pas le cas.",
   "Then explain why you apologised.": "Alors expliquez pourquoi vous vous êtes excusé.",
   "You said something reasonable. You ended up apologising. Why?": "Vous avez dit quelque chose de raisonnable. Et c’est vous qui vous êtes excusé. Pourquoi ?",
   "Because I didn't want to fight! Jesus. Friends fight all the time.": "Parce que je voulais pas qu’on se dispute ! Putain. Ça arrive tout le temps entre potes.",

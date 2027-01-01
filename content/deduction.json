@@ -70,7 +70,7 @@
               "mingyu",
               "jaehyun"
             ],
-            "x": "They were in the building with Sehyun in 2025. Nothing places either of them there in 2026."
+            "x": "They were in the building with Sehyun in 2025. Nothing places either of them on the roof in 2026."
           },
           {
             "m": [
@@ -116,7 +116,7 @@
         "why": {
           "0": "Nothing points to money.",
           "2": "His career was the thing he risked, not the thing he protected.",
-          "3": "Jimin didn’t know who he was until the roof."
+          "3": "Nothing shows Jimin knew who he was."
         },
         "right": "Yes."
       },
@@ -192,7 +192,8 @@
           "docs:d_summary_sj",
           "docs:d_guard1",
           "docs:d_guard2",
-          "m:c_sj_mom:justacase"
+          "m:c_sj_mom:justacase",
+          "docs:d_parking"
         ],
         "weak": "That doesn’t show anything he did after the fall.",
         "right": "Shown."
