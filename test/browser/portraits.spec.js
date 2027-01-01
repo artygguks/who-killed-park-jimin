@@ -2,7 +2,7 @@
 /* Official portraits on case-file screens; pictures inside the phones stay the phone owner's own. */
 const assert = require('node:assert/strict'), { chromium, webkit } = require(process.env.PLAYWRIGHT || 'playwright');
 const engine = process.env.BROWSER === 'webkit' ? webkit : chromium, shots = process.env.SHOTS;
-const SEVEN = ['jimin', 'hoseok', 'taehyung', 'yoongi', 'seokjin', 'namjoon', 'jungkook'];
+const OFFICIAL = ['jimin', 'hoseok', 'taehyung', 'yoongi', 'seokjin', 'namjoon', 'jungkook', 'mingyu', 'sehyun', 'jaehyun', 'kang'];
 (async () => {
   const b = await engine.launch();
   try {
@@ -28,13 +28,13 @@ const SEVEN = ['jimin', 'hoseok', 'taehyung', 'yoongi', 'seokjin', 'namjoon', 'j
         for (const who of expected) assert.ok(seen.some(x => x[0] === who), lang + ' ' + name + ' shows ' + who + ', saw ' + seen.map(x => x[0]));
         if (shots) await p.screenshot({ path: shots + '/' + lang + '-' + name + '.png' });
       };
-      assert.deepEqual(await p.evaluate(list => list.filter(k => !/^media\/portrait-/.test(NS.rec('characters', k).portrait)), SEVEN), []);
+      assert.deepEqual(await p.evaluate(list => list.filter(k => !/^media\/portrait-/.test(NS.rec('characters', k).portrait)), OFFICIAL), []);
       await check('board', () => NS.ui.openEvidence({ v: 'board' }), ['jimin', 'hoseok', 'taehyung']);
-      for (const who of SEVEN) await check('dossier-' + who, 'NS.ui.openEvidence({v:"person",id:"' + who + '"})', [who]);
+      for (const who of OFFICIAL) await check('dossier-' + who, 'NS.ui.openEvidence({v:"person",id:"' + who + '"})', [who]);
       if (lang !== 'en') assert.ok(!/Graduated|Theories/.test(await p.evaluate(() => { const v = [...document.querySelectorAll('#os .scroll.evi')].pop(); return v.innerText + [...document.querySelectorAll('#poiNote')].map(x => x.placeholder); })), lang + ': English left in a dossier');
       await check('devices', () => NS.ui.openEvidence({ v: 'devices' }), ['jimin', 'hoseok', 'taehyung']);
       const ivs = await p.evaluate(() => NS.list('interviews').map(i => [i.id, i.who]));
-      for (const [id, who] of ivs) await check('interview-' + id, 'NS.ui.openEvidence({v:"interview",id:"' + id + '"})', SEVEN.includes(who) ? [who] : []);
+      for (const [id, who] of ivs) await check('interview-' + id, 'NS.ui.openEvidence({v:"interview",id:"' + id + '"})', OFFICIAL.includes(who) ? [who] : []);
       await check('switcher', () => NS.ui.openSwitcher(), ['jimin', 'hoseok', 'taehyung']);
       // Inside a phone: never the official portrait.
       const leaks = await p.evaluate(() => {
