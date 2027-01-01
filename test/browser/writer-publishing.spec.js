@@ -128,6 +128,8 @@ const small = 'media/writer-57278a1758a7d4c0.jpg', root = __dirname + '/../../';
       assert.equal(table('profiles')[PROFILE].avatar, 'media/jungkook.webp'); assert.match((await drafts())['profiles/' + PROFILE].avatar, /^data:image\/jpeg/);
       await page.evaluate(() => { const d = document.createElement('div'); d.id = 'gh'; d.style.cssText = 'position:fixed;inset:0;overflow:auto;background:#fff;color:#111;z-index:99999'; d.innerHTML = NS.github.card(); document.body.append(d); });
       assert.equal(await page.locator('#gh [data-gh-conflict] img').count(), 2);
+      await page.waitForFunction(() => [...document.querySelectorAll('#gh [data-gh-conflict] img')].every(i => i.complete));
+      assert.ok(await page.evaluate(() => [...document.querySelectorAll('#gh [data-gh-conflict] img')].every(i => i.naturalWidth > 0)), 'both pictures are visible in the comparison');
       assert.ok(await page.evaluate(() => document.querySelector('#gh').scrollWidth <= innerWidth), 'the comparison fits the screen');
       if (process.env.SHOT) await page.screenshot({ path: process.env.SHOT + viewport.width + '.png' });
       await page.locator('#gh [data-gh-pick=mine]').click(); await page.evaluate(() => document.querySelector('#gh').remove());

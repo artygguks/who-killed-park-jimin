@@ -273,6 +273,8 @@
         /* Local state changes only after GitHub accepted the commit. */
         var pub = loadPub(), originals = {};
         Object.keys(images).forEach(function (p) { originals[p] = 'data:image/' + (/\.jpg$/.test(p) ? 'jpeg' : p.slice(p.lastIndexOf('.') + 1)) + ';base64,' + images[p]; });
+        /* An unpublished picture exists only here, so the comparison must show the draft's own copy. */
+        open.forEach(function (c) { c.fields.forEach(function (f) { f.preview = restoreImages(f.mine, originals); }); });
         Object.keys(published).forEach(function (k) {
           pub[k] = published[k]; NS.PUB[k] = published[k];
           var untouched = same(NS.DRAFT[k], drafts[k]);
@@ -401,7 +403,7 @@
     var rows = [];
     openConflicts.forEach(function (c, i) { c.fields.forEach(function (f, j) {
       if (!f.choice) rows.push('<div data-gh-conflict style="border-top:1px solid #ddd;padding:10px 0"><b>' + esc(c.key) + '</b> · ' + esc(f.path || 'whole record') +
-        '<div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:6px 0;font-size:13px"><div><small>Your draft</small><br>' + shown(f.mine) + '</div><div><small>On GitHub now</small><br>' + shown(f.theirs) + '</div></div>' +
+        '<div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:6px 0;font-size:13px"><div><small>Your draft</small><br>' + shown(f.preview) + '</div><div><small>On GitHub now</small><br>' + shown(f.theirs) + '</div></div>' +
         '<button class="st-btn sm" data-gh-pick="mine" data-c="' + i + '" data-f="' + j + '">Keep mine</button> <button class="st-btn sm" data-gh-pick="theirs" data-c="' + i + '" data-f="' + j + '">Use GitHub’s</button></div>');
     }); });
     return rows.length ? '<div data-gh-conflicts style="margin-top:12px"><h4 style="margin:0 0 4px">' + rows.length + ' to choose</h4><p style="font-size:13px;margin:0 0 6px">These were changed both here and on GitHub. Nothing is lost: your version stays a draft until you choose.</p>' + rows.join('') + '</div>' : '';
