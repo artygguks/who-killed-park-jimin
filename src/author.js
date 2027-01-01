@@ -42,6 +42,21 @@
     });
     return writes;
   };
+  /* Automatic backups: the last ten different sets of unpublished drafts. */
+  A.snapshots=async function() {
+    try{const d=await db();return await new Promise((resolve,reject)=>{const r=d.transaction('drafts').objectStore('drafts').get(key+':backups');r.onsuccess=()=>resolve(r.result||[]);r.onerror=()=>reject(r.error);});}
+    catch{return [];}
+  };
+  A.snapshot=async function(label,data) {
+    if(!data||!Object.keys(data.records||data).length)return;
+    try{
+      const list=await A.snapshots(), text=JSON.stringify(data);
+      if(list[0]&&JSON.stringify(list[0].data)===text)return;
+      list.unshift({label,at:Date.now(),data:NS.clone(data)});
+      const d=await db();
+      await new Promise((resolve,reject)=>{const tx=d.transaction('drafts','readwrite');tx.objectStore('drafts').put(list.slice(0,10),key+':backups');tx.oncomplete=resolve;tx.onabort=tx.onerror=()=>reject(tx.error);});
+    }catch(e){console.warn('Automatic draft backup not saved',e);}
+  };
   function encodeStory(story) {
     const rows=[], key='hanseong-roof-0211', encoder=new TextEncoder();
     for(const [table,records] of Object.entries(story)) for(const [id,r] of Object.entries(records)) {
@@ -70,17 +85,46 @@
     const a=document.createElement('a');a.href=url;a.download='no-signs-of-foul-play.html';document.body.appendChild(a);a.click();a.remove();
     setTimeout(()=>URL.revokeObjectURL(url),60000);
   };
+  /* A phone photo can carry the place it was taken. Pictures become public, so drop that block; the image
+     itself is untouched. Returns null when the block also holds a rotation, which has to be drawn in. */
+  A.withoutLocation=function(bytes) {
+    if(bytes[0]!==0xff||bytes[1]!==0xd8)return null;
+    const keep=[bytes.subarray(0,2)];let i=2;
+    while(i+4<=bytes.length&&bytes[i]===0xff&&bytes[i+1]!==0xda){
+      const size=bytes[i+2]*256+bytes[i+3],end=i+2+size;
+      if(size<2||end>bytes.length)return null;
+      if(bytes[i+1]===0xe1){
+        const b=bytes.subarray(i+4,end);
+        if(String.fromCharCode(...b.subarray(0,4))==='Exif'){
+          const t=b.subarray(6),little=t[0]===0x49,u16=o=>little?t[o]+t[o+1]*256:t[o]*256+t[o+1];
+          const u32=o=>little?u16(o)+u16(o+2)*65536:u16(o)*65536+u16(o+2);
+          const dir=u32(4),n=u16(dir);
+          for(let e=0;e<n;e++){const o=dir+2+e*12;if(u16(o)===0x112&&u16(o+8)>1)return null;}
+        }
+      }else keep.push(bytes.subarray(i,end));
+      i=end;
+    }
+    keep.push(bytes.subarray(i));
+    const out=new Uint8Array(keep.reduce((n,p)=>n+p.length,0));let at=0;for(const p of keep){out.set(p,at);at+=p.length;}
+    return out;
+  };
   A.imageFile=async function(file) {
-    // Keep small originals lossless. Resize large phone photos before adding them to a portable game.
-    if(file.size<450000 && /image\/(jpeg|png|webp|gif)/.test(file.type))
-      return new Promise((resolve,reject)=>{const r=new FileReader();r.onload=()=>resolve(r.result);r.onerror=()=>reject(r.error);r.readAsDataURL(file);});
+    // Keep originals as they are up to 2 MB. Only larger camera photos are resized, to keep the game fast on a phone.
+    const original=blob=>new Promise((resolve,reject)=>{const r=new FileReader();r.onload=()=>resolve(r.result);r.onerror=()=>reject(r.error);r.readAsDataURL(blob);});
+    if(file.size<2000000 && /image\/(jpeg|png|webp|gif)/.test(file.type)){
+      if(file.type!=='image/jpeg')return original(file);
+      const clean=A.withoutLocation(new Uint8Array(await file.arrayBuffer()));
+      if(clean)return original(new Blob([clean],{type:'image/jpeg'}));
+    }
     const temp=URL.createObjectURL(file);
     try{
       const img=new Image();img.src=temp;await img.decode();
-      const scale=Math.min(1,1600/Math.max(img.naturalWidth,img.naturalHeight));
+      const scale=Math.min(1,2400/Math.max(img.naturalWidth,img.naturalHeight));
       const canvas=document.createElement('canvas');canvas.width=Math.max(1,Math.round(img.naturalWidth*scale));canvas.height=Math.max(1,Math.round(img.naturalHeight*scale));
       canvas.getContext('2d').drawImage(img,0,0,canvas.width,canvas.height);
-      return canvas.toDataURL('image/webp',.87);
+      // Safari cannot write WebP and would silently return a huge PNG instead.
+      const webp=canvas.toDataURL('image/webp',.92);
+      return webp.startsWith('data:image/webp')||file.type==='image/png'?webp:canvas.toDataURL('image/jpeg',.92);
     }finally{URL.revokeObjectURL(temp);}
   };
 
@@ -93,7 +137,7 @@
     switch(group) {
       case groups[0]:return list('photos').map(p=>choice('photos',p,'src',(p.cap||p.alt||p.id)+' · '+p.id,h.photoUrl(p.id)));
       case groups[1]:return list('posts').flatMap(p=>(p.imgs||[]).map((id,index)=>choice('posts',p,'imgs','@'+(NS.rec('profiles',p.by)?.handle||p.by)+' · '+(p.x||p.hl||p.id)+' · '+(index+1),h.photoUrl(id),{src:h.photoUrl(id),index,photo:id})));
-      case groups[2]:return list('characters',c=>c.id!=='sfx').map(c=>choice('characters',c,'avatar',c.name,'',{round:true}));
+      case groups[2]:return list('characters',c=>c.id!=='sfx').flatMap(c=>[choice('characters',c,'portrait',c.name+' · official portrait',NS.safeUrl(c.avatar),{round:true,index:'portrait'}),choice('characters',c,'avatar',c.name+' · default phone picture','',{round:true})]);
       case groups[3]:return contactSlots();
       case groups[4]:return list('profiles').map(p=>choice('profiles',p,'avatar',NS.ui.appName(p.app)+' · @'+p.handle,p.avatar==='none'?'':NS.safeUrl(NS.char(p.char||'').avatar),{round:true}));
       case groups[5]:return list('profiles',p=>p.app==='chirp').map(p=>choice('profiles',p,'banner','X · @'+p.handle+' · banner',''));
@@ -151,7 +195,9 @@
   // Never infer that a personal upload is low quality from its dimensions or filename size.
   A.imageReview=function(src){
     if(typeof src!=='string')return '';
-    if(/^media\//.test(src) && window.NS_EMBEDDED_MEDIA && !Object.prototype.hasOwnProperty.call(window.NS_EMBEDDED_MEDIA,src))return 'missing';
+    // Not inside this build is not the same as missing: a picture published since then is on GitHub.
+    if(/^media\//.test(src) && window.NS_EMBEDDED_MEDIA && !Object.prototype.hasOwnProperty.call(window.NS_EMBEDDED_MEDIA,src))
+      return /^media\/writer-/.test(src) && (!A.publishedMedia||A.publishedMedia.has(src)) ? '' : 'missing';
     if(/^media\/roll-(?!hd-|courtyard-)/.test(src)||/^media\/plate-(?!east-|roof-)/.test(src))return 'review';
     return '';
   };
@@ -315,7 +361,7 @@
         else if(c.app){box.innerHTML=NS.appIconSvg(c.app);}
         else if(c.table==='convs'){const conv=NS.rec('convs',c.id);box.innerHTML=NS.h.avGroup(conv.members,100,conv);}
         else{box.textContent=NS.initials(c.label.split(' · ').pop());}
-        find('[data-pic-desc]').textContent=state.group===groups[0]?'Replaces this photo wherever the same photo is used.':state.group===groups[1]?'Replaces this picture on this post only. Other copies keep their own image.':state.group===groups[2]?'Used everywhere this person has no separate contact or profile picture.':'Applies to this entry.';
+        find('[data-pic-desc]').textContent=state.group===groups[0]?'Replaces this photo wherever the same photo is used.':state.group===groups[1]?'Replaces this picture on this post only. Other copies keep their own image.':state.group===groups[2]?(c.field==='portrait'?'Used on the board, dossiers, interviews and phone selection. Pictures inside the phones do not change.':'Used inside the phones when this person has no separate contact or profile picture.'):'Applies to this entry.';
       }
       function flag(c){
         const r=NS.rec(c.table,c.id);
@@ -354,7 +400,7 @@
         else if(c.app){const icons={...r.appIcons};delete icons[c.app];r.appIcons=icons;}
         else if(c.field==='wallpaper'){r.wallpaper={...r.wallpaper};delete r.wallpaper.img;delete r.wallpaper.photo;}
         else if(c.field==='banner'){delete r.banner;}
-        else if(c.table==='characters'){delete r.avatar;}
+        else if(c.table==='characters'){delete r[c.field];}
         else{r[c.field]='none';}
         lo[c.table+'/'+c.id]=r;api.save(lo);refresh();info.textContent='Picture removed.';
       };

@@ -127,7 +127,7 @@
       poiFlag: function (el) { var id = el.dataset.id; if (NS.S.poiAdded[id]) delete NS.S.poiAdded[id]; else { NS.S.poiAdded[id] = Date.now(); NS.flag('flagged:' + id); } NS.save(); ui.rerender(); },
       poiAdd: function () {
         var known = NS.list('characters', function (ch) { return ch.known && NS.okReal(ch.known); });
-        ui.sheet({ title: 'Flag a person', html: '<p style="color:var(--label2);font-size:14px;margin:0 4px 10px">Anyone you have encountered in the case can be added to your board.</p><div class="grp" style="margin:0;background:var(--fill2)">' + known.map(function (ch) { return '<button class="row" data-a="poiFlagSheet" data-id="' + esc(ch.id) + '">' + h.av(ch.id, 36) + '<span class="rb"><span class="rt">' + esc(ch.full || ch.name) + '</span><span class="rs">' + esc(ch.role || '') + '</span></span><span class="rv">' + (onBoard(ch.id) ? NS.ic.check : '') + '</span></button>'; }).join('') + '</div>' });
+        ui.sheet({ title: 'Flag a person', html: '<p style="color:var(--label2);font-size:14px;margin:0 4px 10px">Anyone you have encountered in the case can be added to your board.</p><div class="grp" style="margin:0;background:var(--fill2)">' + known.map(function (ch) { return '<button class="row" data-a="poiFlagSheet" data-id="' + esc(ch.id) + '">' + h.portrait(ch.id, 36) + '<span class="rb"><span class="rt">' + esc(ch.full || ch.name) + '</span><span class="rs">' + esc(ch.role || '') + '</span></span><span class="rv">' + (onBoard(ch.id) ? NS.ic.check : '') + '</span></button>'; }).join('') + '</div>' });
       },
       poiFlagSheet: function (el) { var id = el.dataset.id; if (NS.S.poiAdded[id]) delete NS.S.poiAdded[id]; else { NS.S.poiAdded[id] = Date.now(); NS.flag('flagged:' + id); } NS.save(); ui.closeLayer(); ui.rerender(); },
       seg: function (el) { var r = ui.route(); r.sub = el.dataset.s; NS.save(); ui.rerender(); },
@@ -365,7 +365,7 @@
       if (m.aud) inner += '<button class="att" data-a="tmAud" data-id="' + esc(m.aud) + '">' + NS.ic.wave + ' ' + esc((NS.rec('audio', m.aud) || {}).title || 'Recording') + '</button>';
       if (m.doc) [].concat(m.doc).forEach(function (d) { inner += '<button class="att" data-a="tmDoc" data-id="' + esc(d) + '">' + NS.ic.doc + ' ' + esc((NS.rec('docs', d) || {}).title || 'Document') + '</button>'; });
       if (m.att && !me) [].concat(m.att).forEach(function (k) { var inf = NS.itemInfo(k); if (inf) inner += '<button class="att" data-a="attItem" data-k="' + esc(k) + '">' + NS.ic.link + ' ' + esc(NS.excerpt(inf.title,40)) + '</button>'; });
-      out.push('<div class="mrow' + (me ? ' me' : '') + (last ? ' last' : '') + (prevF !== m.from && !gap ? ' gap' : '') + '">' + (me ? '' : h.av(m.from, 30)) + '<div class="bub' + (NS.isSaved(key) ? ' saved' : '') + '"' + (me ? '' : h.lp(key)) + '>' + inner + '</div></div>');
+      out.push('<div class="mrow' + (me ? ' me' : '') + (last ? ' last' : '') + (prevF !== m.from && !gap ? ' gap' : '') + '">' + (me ? '' : h.portrait(m.from, 30)) + '<div class="bub' + (NS.isSaved(key) ? ' saved' : '') + '"' + (me ? '' : h.lp(key)) + '>' + inner + '</div></div>');
       prevT = m.t; prevF = m.from;
     });
     if (NS.typingFor(r.id)) out.push('<div class="typing"><i></i><i></i><i></i></div>');
@@ -374,7 +374,7 @@
     var chips = dl.map(function (d) { return (d.opts || []).filter(function (o) { return !o.req || NS.okReal(o.req); }).map(function (o) { return '<button class="chip glass" data-a="choose" data-d="' + esc(d.id) + '" data-i="' + d.opts.indexOf(o) + '">' + esc(NS.catalog?NS.field(o,'label'):o.label) + '</button>'; }).join(''); }).join('');
     if (reqs.length) chips = '<button class="chip primary" data-a="openReqs">Send findings (' + reqs.length + ')</button>' + chips;
     if (t.hints) chips += '<button class="chip glass" data-a="hint">' + NS.ic.hint.replace(/20/g, '15') + ' Ask for a pointer</button>';
-    var html = h.nav({ back: '', right: '' }) + '<div class="chatfade"></div><button class="chathead" data-a="go" data-v="person" data-id="' + esc(r.id) + '">' + h.av(r.id, 52) + '<span class="glass">' + esc(t.label || NS.char(r.id).name) + ' ›</span></button>' +
+    var html = h.nav({ back: '', right: '' }) + '<div class="chatfade"></div><button class="chathead" data-a="go" data-v="person" data-id="' + esc(r.id) + '">' + h.portrait(r.id, 52) + '<span class="glass">' + esc(t.label || NS.char(r.id).name) + ' ›</span></button>' +
       '<div class="scroll notop"><div class="chat" style="padding-bottom:' + (chips ? 130 : 96) + 'px"><div class="sys">' + esc(t.intro || 'End-to-end encrypted investigation channel.') + '</div>' + out.join('') + '</div></div>' +
       '<div class="inputbar" style="flex-direction:column;align-items:stretch">' + (chips ? '<div class="chips">' + chips + '</div>' : '') + '<div style="display:flex;gap:8px"><button class="fld glass" data-a="reportReply" style="flex:1">' + esc(chips ? 'Choose a reply above' : 'Waiting for the investigation…') + '</button></div></div>';
     return view(html, { bottom: true });
@@ -386,7 +386,7 @@
     var html = h.nav({ back: 'Evidence', title: 'Devices' }) + '<div class="scroll">' + big('Forensic images', 'Phones added to case 2026-HS-0211. Each one opens on its own. Tap ◀ Evidence at the top left to come back.') + '<div class="grp">' + list.map(function (d) {
       var w = d.wallpaper || {}, url = NS.wallUrl(w);
       var D = NS.D(d.id), cur = d.id === NS.S.active;
-      return '<button class="devcard" data-a="swDev" data-d="' + esc(d.id) + '"><span class="mini" style="' + (url ? 'background-image:url(\'' + url + '\')' : 'background:' + (w.css || '#333')) + '"></span><span><b>' + esc(NS.field(d,'label')) + '</b><span>' + esc(NS.field(d,'source')) + '</span><span>' + esc(NS.field(d,'sub')) + '</span><span class="st' + (cur ? ' cur' : '') + '">' + (d.id === NS.mainDev() ? 'His phone · the one in your hand' : cur ? 'Open now' : (D.unlocked || !d.passcode) ? 'Accessible' : 'Locked · passcode required') + '</span></span></button>';
+      return '<button class="devcard" data-a="swDev" data-d="' + esc(d.id) + '"><span class="mini" style="' + (url ? 'background-image:url(\'' + url + '\')' : 'background:' + (w.css || '#333')) + '">' + h.portrait(d.owner, 38) + '</span><span><b>' + esc(NS.field(d,'label')) + '</b><span>' + esc(NS.field(d,'source')) + '</span><span>' + esc(NS.field(d,'sub')) + '</span><span class="st' + (cur ? ' cur' : '') + '">' + (d.id === NS.mainDev() ? 'His phone · the one in your hand' : cur ? 'Open now' : (D.unlocked || !d.passcode) ? 'Accessible' : 'Locked · passcode required') + '</span></span></button>';
     }).join('') + '</div><div class="gf">You can also swipe up and hold from the bottom edge (or double-click the bar) to switch phones.</div></div>';
     return view(html, { grouped: true });
   }
@@ -476,7 +476,7 @@
   function poiCard(p, charId) {
     var ch = NS.char(charId);
     var lvl = NS.S.poiMark[charId] || 'none';
-    return '<button class="poi" data-a="go" data-v="person" data-id="' + esc(charId) + '"><span class="ph3">' + h.av(charId, 52) + '<span><b>' + esc(ch.full || ch.name) + '</b><span>' + esc((p && p.rel) || ch.role || '') + '</span></span><span class="lvl ' + lvl + '">' + esc(p && p.section === 'inv' && !NS.S.poiAdded[charId] ? 'Investigator' : LV[lvl]) + '</span></span></button>';
+    return '<button class="poi" data-a="go" data-v="person" data-id="' + esc(charId) + '"><span class="ph3">' + h.portrait(charId, 52) + '<span><b>' + esc(ch.full || ch.name) + '</b><span>' + esc((p && p.rel) || ch.role || '') + '</span></span><span class="lvl ' + lvl + '">' + esc(p && p.section === 'inv' && !NS.S.poiAdded[charId] ? 'Investigator' : LV[lvl]) + '</span></span></button>';
   }
   function poiView(r) {
     var recs = poiRecs();
@@ -495,11 +495,11 @@
     var secs = {}; lines.forEach(function (l) { (secs[l.k] = secs[l.k] || []).push(l); });
     var lvl = NS.S.poiMark[id] || 'none';
     var isInv = p && p.section === 'inv';
-    var html = h.nav({ back: '', title: ch.full || ch.name }) + '<div class="scroll evi"><div style="text-align:center;padding:0 0 14px">' + h.av(id, 90) + '<div style="font-size:24px;font-weight:700;margin-top:10px">' + esc(ch.full || ch.name) + '</div><div style="color:var(--label2);font-size:14px">' + esc((p && p.rel) || ch.role || '') + (ch.age ? ' · ' + esc(ch.age) : '') + '</div></div>' +
+    var html = h.nav({ back: '', title: ch.full || ch.name }) + '<div class="scroll evi"><div style="text-align:center;padding:0 0 14px">' + h.portrait(id, 90) + '<div style="font-size:24px;font-weight:700;margin-top:10px">' + esc(ch.full || ch.name) + '</div><div style="color:var(--label2);font-size:14px">' + esc((p && p.rel ? NS.field(p, 'rel') : ch.role ? NS.field(ch, 'role') : '')) + (ch.age ? ' · ' + esc(ch.age) : '') + '</div></div>' +
       '<div class="gh">Your assessment</div><div class="seg" style="margin-bottom:6px">' + ['none', 'l1', 'l2', 'l3', 'cleared'].map(function (l) { return '<button class="' + (lvl === l ? 'on' : '') + '" data-a="poiLevel" data-id="' + esc(id) + '" data-l="' + l + '">' + (l === 'none' ? '—' : LV[l]) + '</button>'; }).join('') + '</div>' +
       (isInv ? '<button class="bigbtn sec" data-a="poiFlag" data-id="' + esc(id) + '">' + (NS.S.poiAdded[id] ? 'Remove from my board' : 'Add to persons of interest') + '</button>' : (!p ? '<button class="bigbtn sec" data-a="poiFlag" data-id="' + esc(id) + '">' + (NS.S.poiAdded[id] ? 'Remove from my board' : 'Add to persons of interest') + '</button>' : '')) +
       '<div class="pnote" style="white-space:normal">' + (Object.keys(secs).length ? Object.keys(secs).map(function (k) { return '<div class="poisec"><h5>' + esc(k) + '</h5>' + secs[k].map(function (l) { return '<div class="ln">' + NS.md(l.x) + '</div>'; }).join('') + '</div>'; }).join('') : '<span style="color:var(--label2)">' + esc(ch.bio || 'Nothing on file yet.') + '</span>') + '</div>' +
-      '<div class="gh">Your notes</div><div class="pnote" style="padding:8px"><textarea id="poiNote" rows="5" placeholder="Theories, questions, contradictions…" style="width:100%;border:0;background:none;outline:none;font-size:15px;color:var(--label);resize:vertical">' + esc(NS.S.poiNotes[id] || '') + '</textarea></div></div>';
+      '<div class="gh">Your notes</div><div class="pnote" style="padding:8px"><textarea id="poiNote" rows="5" placeholder="' + esc(NS.tr('Theories, questions, contradictions…')) + '" style="width:100%;border:0;background:none;outline:none;font-size:15px;color:var(--label);resize:vertical">' + esc(NS.S.poiNotes[id] || '') + '</textarea></div></div>';
     return view(html, { grouped: true });
   }
 

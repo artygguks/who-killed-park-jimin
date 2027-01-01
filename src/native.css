@@ -226,6 +226,8 @@
  .appwin.native .iv-actions .chip{padding:9px 11px}
  .appwin.native .iv-choices{padding-bottom:8px}
  .appwin.native .iv-metadata{font-size:10px}
+ .appwin.native .iv-subject{margin:3px 0;gap:9px}
+ .appwin.native .iv-subject .av{width:42px!important;height:42px!important}
  .appwin.native .bd-tools .cork-zoom button{padding:0 6px}
  .os .appwin.native .evtabs{height:61px}
 }

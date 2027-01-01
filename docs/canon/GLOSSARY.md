@@ -96,3 +96,13 @@ hyung, oppa, -ah / -ie suffixes (Jimin-ah, jihyunie, hobi), hagwon, Hanseong, So
 - "Académie Hanseong" vs "lycée Hanseong" vs "Hanseong Academy" across other records.
 - Fallback fragment keys: `NS.md` translates a note or mail body as one key, so the whole-body entries are what players see. The older per-line and per-" — " fragments of the same bodies (some are rough machine translations, e.g. Jimin's `n_j_eco` and `n_j_todo` lines) are only a fallback and can be pruned in the #7 source consolidation.
 - Seokjin phone: "statement for Chief by Fri" (`n_sjw_todo`) kept as "déclaration pour le chef"; the English does not say whether it is a report or a briefing. Seokjin's resignation letter keeps "ce qui l’a abandonné" (no explicit "mon frère").
+
+## Native-usage pass (January 2027)
+
+Method: patterns checked over every FR and ES record. Read in full: about two thirds of the private conversations, all Instagram posts, all interviews and message exchanges, the interface. Still to read line by line: the remaining conversations, X, Reddit, recordings, documents, mails, notes, web pages and photo captions. Checked against published usage (justice.fr on witness interviews; studies of teenagers' messages in French and Spanish). The author's own French was not edited.
+
+- **ES, same-day past:** European Spanish takes the perfect with *hoy, esta mañana, esta semana* ("esta mañana **hemos ido**", not "fuimos"). Simple past for finished periods.
+- **ES, approximate time:** "sobre las once", not "como a las once". *Andar*, not *caminar*, in speech.
+- **ES, teen messages:** no opening marks, few accents only where already established, *porfa, tío, bro, literal, curro, marrón*. No 2026 meme slang: it dates within months.
+- **FR, teen messages:** *tkt, jsp, jpp, mdr, pq, stp, vénère*. *JSP* means "je sais pas", never "happy birthday".
+- **FR, police:** *audition*, *déposition*, *procès-verbal*. "M'arrêter" reads as an arrest: for a detective who stops someone to talk, "me tomber dessus".
