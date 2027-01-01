@@ -50,6 +50,13 @@ out=Path("_site");out.mkdir(exist_ok=True)
 (out/"index.html").write_text(s)
 shutil.copyfile(".nojekyll",out/".nojekyll")
 shutil.copyfile("player-experience.js",out/"player-experience.js")
+# The private Writer reads this to tell whether a published change is really live.
+import os as _os, json as _json, subprocess as _sp
+_sha = _os.environ.get("GITHUB_SHA", "")
+if not _sha:
+    try: _sha = _sp.run(["git","rev-parse","HEAD"],capture_output=True,text=True).stdout.strip()
+    except OSError: pass  # no git inside the Writer's build image
+(out/"version.json").write_text(_json.dumps({"commit":_sha})+"\n")
 shutil.copytree("media",out/"media",dirs_exist_ok=True,ignore=shutil.ignore_patterns("*.mp3","*.wav","*.m4a","*.ogg"))
 assert not list(out.rglob("*.mp3"))
 assert "audio-preview.js" not in s

@@ -66,7 +66,7 @@ if(n){
   const item=keyTarget(n.dataset.wRecord);
   if(item)return {...item,appImage:n.dataset.wImage||null};
 }
-n=el.closest('[data-w-profile]');if(n)return ref('profiles',n.dataset.wProfile,[],'avatar');n=el.closest('[data-w-group]');if(n&&(!el.closest('[data-w-contact]')||el===n))return ref('convs',n.dataset.wGroup,[],'avatar');n=el.closest('[data-w-contact]');if(n)return contact(n.dataset.wContact);n=el.closest('.x-banner');if(n&&current()?.table==='profiles')return {...current(),field:'banner'};
+n=el.closest('[data-w-profile]');if(n)return ref('profiles',n.dataset.wProfile,[],'avatar');n=el.closest('[data-w-group]');if(n&&(!el.closest('[data-w-contact]')||el===n))return ref('convs',n.dataset.wGroup,[],'avatar');n=el.closest('[data-portrait]');if(n)return ref('characters',n.dataset.portrait,[],'portrait');n=el.closest('[data-w-contact]');if(n)return contact(n.dataset.wContact);n=el.closest('.x-banner');if(n&&current()?.table==='profiles')return {...current(),field:'banner'};
 n=el.closest('[data-a="choose"][data-d][data-i]');if(n)return ref('dialogues',n.dataset.d,['opts',Number(n.dataset.i)]);
 n=el.closest('[data-lp^="playlists:"],[data-lp^="listening:"]');if(n){const music=keyTarget(n.dataset.lp);if(music)return music;}
 const image=fromImage(el);if(image)return image;
@@ -319,7 +319,7 @@ const jsonErrors=new Set();
 const fields=t.table==='posts'&&base.story?['x','t','hl']:interviewFields[t.type]|| (t.forumUser?['name','about']:t.commentId?['by','body','t','score','parent','mod','removed','cites','rel','authorNote']:isMsg?['x','f','t']:isOpt?['label']:musicTrack?['title','artist','album','year','added','addedBy']:musicEntry?['playlist','track','t']:fieldSets[t.table]||[]);
 const appImages=musicTrack?['cover','artistImage']:musicPlaylist?['cover']:musicProfile||t.forumUser?['avatar']:forumCommunity?['banner','avatar']:forumPost?['image']:[];
 const instagramPost=t.table==='posts'&&base.app==='glimpse'&&!t.path.length;
-const imageFields=instagramPost?[]:t.appImage&&appImages.includes(t.appImage)?[t.appImage]:appImages.length?appImages:t.field==='postImage'?['postImage']:t.field?['avatar','banner','src'].includes(t.field)?[t.field]:[]:({contacts:['avatar'],characters:['avatar'],profiles:['avatar','banner'],convs:isMsg?[]:['avatar'],photos:['src'],devices:['wallpaper']}[t.table]||[]);
+const imageFields=instagramPost?[]:t.appImage&&appImages.includes(t.appImage)?[t.appImage]:appImages.length?appImages:t.field==='postImage'?['postImage']:t.field?['portrait','avatar','banner','src'].includes(t.field)?[t.field]:[]:({contacts:['avatar'],characters:['avatar'],profiles:['avatar','banner'],convs:isMsg?[]:['avatar'],photos:['src'],devices:['wallpaper']}[t.table]||[]);
 const modal=document.createElement('div');modal.id='wi-dialog';modal.innerHTML='<section role="dialog" aria-modal="true"><header><b>Edit here</b><button type="button" data-close aria-label="Close">×</button></header><div class="wi-info">'+esc(t.table+' / '+t.id+(isMsg?' / '+t.messageId:''))+'</div><div class="wi-fields"></div><div class="wi-images"></div><div class="wi-status" aria-live="polite"></div><footer><button type="button" data-more>Full record</button><button type="button" data-close>Cancel</button><button type="button" data-save>Save changes</button></footer></section>';
 document.body.append(modal);const fieldsBox=modal.querySelector('.wi-fields'),images=modal.querySelector('.wi-images'),status=modal.querySelector('.wi-status');const changes={};let pending=false;
 const photoEditor=instagramPost?postPhotosEditor(base,status,busy=>{pending=busy;modal.querySelector('[data-save]').disabled=busy;},t.index):null;
@@ -510,7 +510,7 @@ function sourceFlags(){
     if(flag&&!NS.author.photoUnused(p)){const src=h.photoUrl(p.id);if(src)flagSources.set(src,flag);}
   }
   for(const table of ['characters','contacts','profiles','convs']){
-    for(const entry of NS.list(table))for(const field of ['avatar','banner']){
+    for(const entry of NS.list(table))for(const field of ['portrait','avatar','banner']){
       const flag=NS.author.imageReview(entry[field]),src=flag&&NS.safeUrl(entry[field]);
       if(src)flagSources.set(src,flag);
     }

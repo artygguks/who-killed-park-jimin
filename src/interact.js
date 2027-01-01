@@ -172,7 +172,7 @@
     var status = busy ? 'Transcribing…' : s.paused ? 'Recording paused' : s.done ? 'Interview ended' : 'Awaiting your next question';
     var html = h.nav({ back: 'Interviews', title: 'Transcript', always: true, right: '' }) +
       '<div class="iv-meta"><div class="iv-kicker"><span>METROPOLITAN POLICE</span><span data-verbatim>' + esc((NS.field?NS.field(NS.M,'caseNo'):NS.tr(NS.M.caseNo || '')) || '') + '</span></div>' +
-      '<h2 data-verbatim>' + esc(subject) + '</h2><p>' + esc(iv.sub || '') + '</p><div class="iv-metadata"><span>Follow-up interview</span><span>Interviewers: Det. Kim Seokjin, Det. Kim Namjoon</span></div></div>' +
+      '<div class="iv-subject">' + h.portrait(iv.who, 58) + '<div><h2 data-verbatim>' + esc(subject) + '</h2><p>' + esc(iv.sub || '') + '</p></div></div><div class="iv-metadata"><span>Follow-up interview</span><span>Interviewers: Det. Kim Seokjin, Det. Kim Namjoon</span></div></div>' +
       '<div class="scroll iv-scroll"><div class="ivtranscript"><div class="iv-paper-head"><span>INTERVIEW TRANSCRIPT</span><span>Q / A</span></div>' +
       s.log.map(transcriptLine).join('') + (NS.ivPacingMarkup ? NS.ivPacingMarkup(s, iv) : '') + '</div></div>' +
       '<div class="iv-actions"><div class="iv-status"><span class="iv-status-dot' + ((!s.done && !s.paused) || busy ? ' live' : '') + '"></span>' + ((!s.done && !s.paused) || busy ? '<b class="iv-rec" data-verbatim>REC</b>' : '') + '<span>' + esc(status) + '</span></div>' +
@@ -447,13 +447,13 @@
     strings += hypotheses.map(([id,t])=>{var a=pinOf(t.a),b=pinOf(t.b);return '<line class="bd-hyp-line" x1="'+a.x+'" y1="'+a.y+'" x2="'+b.x+'" y2="'+b.y+'"/>';}).join('');
     var height=P.some(p=>p.manual)?' style="aspect-ratio:auto;height:'+Math.max(260,Math.ceil(P.length/3)*104)+'px"':'';
     var cork = '<div class="bd-canvas"><div class="cork"'+height+'><div class="cork-pan"><svg class="strings" viewBox="0 0 100 100" preserveAspectRatio="none">' + strings + '</svg>' + P.map(function (p, i) {
-      return '<button class="pin' + (boardSel === p.char ? ' sel' : '') + '" style="left:' + p.x + '%;top:' + p.y + '%;--tilt:' + ((i % 3) - 1) * 3 + 'deg" data-a="bdPin" data-c="' + esc(p.char) + '"><i class="tack"></i>' + h.av(p.char, 44) + '<span>' + esc(charShort(p.char)) + '</span></button>';
+      return '<button class="pin' + (boardSel === p.char ? ' sel' : '') + '" style="left:' + p.x + '%;top:' + p.y + '%;--tilt:' + ((i % 3) - 1) * 3 + 'deg" data-a="bdPin" data-c="' + esc(p.char) + '"><i class="tack"></i>' + h.portrait(p.char, 44) + '<span>' + esc(charShort(p.char)) + '</span></button>';
     }).join('') + '</div></div><div class="bd-tools">'+
       (boardSel ? '<button class="bd-person" data-a="go" data-v="person" data-id="'+esc(boardSel)+'">'+esc(charShort(boardSel))+NS.ic.chev+'</button>':'')+
       '<div class="cork-zoom glass"><button data-zoom="in" aria-label="Zoom in">+</button><button data-zoom="out" aria-label="Zoom out">−</button><button data-zoom="fit" aria-label="Fit">' + bt('Fit','Ajuster') + '</button></div></div></div>';
     var made2 = Ls.filter(function (l) { return made[l.id]; }).map(function (l) {
       var info = NS.itemInfo(made[l.id]);
-      return '<div class="bdlink"><span class="bdpair">' + h.av(l.a, 24) + h.av(l.b, 24) + '</span><span class="rb"><b>' + esc(NS.char(l.a).name.split(' ').slice(1).join(' ') || NS.char(l.a).name) + ' — ' + esc(NS.char(l.b).name.split(' ').slice(1).join(' ') || NS.char(l.b).name) + '</b><span>' + esc(l.label) + '</span>' + (info ? '<small>' + esc(info.title) + '</small>' : '') + '</span></div>';
+      return '<div class="bdlink"><span class="bdpair">' + h.portrait(l.a, 24) + h.portrait(l.b, 24) + '</span><span class="rb"><b>' + esc(NS.char(l.a).name.split(' ').slice(1).join(' ') || NS.char(l.a).name) + ' — ' + esc(NS.char(l.b).name.split(' ').slice(1).join(' ') || NS.char(l.b).name) + '</b><span>' + esc(l.label) + '</span>' + (info ? '<small>' + esc(info.title) + '</small>' : '') + '</span></div>';
     }).join('');
     var line = Ss.map(function (x) {
       var k = put[x.id], info = k && NS.itemInfo(k);
@@ -461,7 +461,7 @@
     }).join('');
     var theories=hypotheses.map(([id,t])=>{
       var i=t.k&&NS.evidenceInfo(t.k);
-      return '<div class="bdlink bd-hyp"><span class="bdpair">'+h.av(t.a,24)+h.av(t.b,24)+'</span><span class="rb"><b>'+esc(charShort(t.a)+' — '+charShort(t.b))+'</b><span>'+esc(bt('Unverified hypothesis','Hypothèse non vérifiée'))+'</span>'+(i?'<small>'+esc(evidenceExcerpt(i))+'</small>':'')+'</span><button class="bd-remove" data-a="bdForget" data-id="'+esc(id)+'" aria-label="'+esc(bt('Remove hypothesis','Retirer l’hypothèse'))+'">×</button></div>';
+      return '<div class="bdlink bd-hyp"><span class="bdpair">'+h.portrait(t.a,24)+h.portrait(t.b,24)+'</span><span class="rb"><b>'+esc(charShort(t.a)+' — '+charShort(t.b))+'</b><span>'+esc(bt('Unverified hypothesis','Hypothèse non vérifiée'))+'</span>'+(i?'<small>'+esc(evidenceExcerpt(i))+'</small>':'')+'</span><button class="bd-remove" data-a="bdForget" data-id="'+esc(id)+'" aria-label="'+esc(bt('Remove hypothesis','Retirer l’hypothèse'))+'">×</button></div>';
     }).join('');
     var keys=savedKeys();
     var tray = keys.slice(0,24).map(function(k){
@@ -518,7 +518,7 @@
   E.act.bdTab=function(el){boardMode=el.dataset.mode==='timeline'?'timeline':'people';boardSel=null;ui.rerender();var sc=document.querySelector('.bd-workspace');if(sc)sc.scrollTop=0;};
   E.act.bdAdd=function(){
     var auto=new Set(['jimin']), present=new Set(pins().map(p=>p.char));
-    var html='<p class="bdtip">'+esc(bt('People already encountered are available here. The victim stays on the board.','Les personnes déjà rencontrées sont disponibles ici. La victime reste sur le tableau.'))+'</p><div class="grp">'+knownPeople().map(c=>'<button class="row" data-a="bdPersonToggle" data-id="'+esc(c.id)+'"'+(auto.has(c.id)?' disabled':'')+'>'+h.av(c.id,36)+'<span class="rb"><span class="rt">'+esc(c.full||c.name)+'</span></span><span class="rv">'+esc(auto.has(c.id)?bt('Case pin','Fiche du dossier'):present.has(c.id)?bt('Remove','Retirer'):bt('Add','Ajouter'))+'</span></button>').join('')+'</div>';
+    var html='<p class="bdtip">'+esc(bt('People already encountered are available here. The victim stays on the board.','Les personnes déjà rencontrées sont disponibles ici. La victime reste sur le tableau.'))+'</p><div class="grp">'+knownPeople().map(c=>'<button class="row" data-a="bdPersonToggle" data-id="'+esc(c.id)+'"'+(auto.has(c.id)?' disabled':'')+'>'+h.portrait(c.id,36)+'<span class="rb"><span class="rt">'+esc(c.full||c.name)+'</span></span><span class="rv">'+esc(auto.has(c.id)?bt('Case pin','Fiche du dossier'):present.has(c.id)?bt('Remove','Retirer'):bt('Add','Ajouter'))+'</span></button>').join('')+'</div>';
     ui.sheet({title:bt('Manage people','Gérer les personnes'),html:html});
   };
   ui.actions.bdPersonToggle=function(el){
@@ -542,7 +542,7 @@
   ui.actions.bdOpenOriginal=function(el){ui.closeLayer();NS.openItem(el.dataset.k);};
   function choosePerson(k,first){
     var available=pins().filter(p=>p.char!==first);
-    var html='<div class="grp">'+available.map(p=>'<button class="row" data-a="'+(first?'bdConnectExhibit':'bdChooseSecond')+'" data-k="'+esc(k)+'" data-id="'+esc(p.char)+'" data-first="'+esc(first||'')+'">'+h.av(p.char,36)+'<span class="rb"><span class="rt">'+esc(NS.char(p.char).name)+'</span></span></button>').join('')+'</div>';
+    var html='<div class="grp">'+available.map(p=>'<button class="row" data-a="'+(first?'bdConnectExhibit':'bdChooseSecond')+'" data-k="'+esc(k)+'" data-id="'+esc(p.char)+'" data-first="'+esc(first||'')+'">'+h.portrait(p.char,36)+'<span class="rb"><span class="rt">'+esc(NS.char(p.char).name)+'</span></span></button>').join('')+'</div>';
     if(!available.length || (!first&&available.length<2))html='<p class="bdtip">'+esc(bt('Add at least two people to the board first.','Ajoutez au moins deux personnes au tableau.'))+'</p>';
     ui.sheet({title:first?bt('Choose the second person','Choisir la deuxième personne'):bt('Choose the first person','Choisir la première personne'),html:html});
   }

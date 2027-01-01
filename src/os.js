@@ -24,6 +24,13 @@
     var inner = img ? '<img src="' + esc(img) + '" alt="">' : esc(c && c.emoji ? c.emoji : NS.initials(name));
     return '<span class="av ' + (cls || '') + '" style="width:' + size + 'px;height:' + size + 'px;font-size:' + Math.round(size * .38) + 'px;background:' + (img ? '#222' : 'linear-gradient(' + col + ',' + shade(col) + ')') + '">' + inner + '</span>';
   };
+  /* Official case-file portrait: board, dossiers, interviews and phone selection.
+     Pictures inside a phone (contacts, messages, social apps) keep using h.av. */
+  h.portrait = function (who, size) {
+    var c = NS.rec('characters', who), src = NS.safeUrl(c && c.portrait);
+    if (!src) return h.av(who, size);   // no official portrait: same picture as before
+    return '<span class="av portrait" data-portrait="' + esc(who) + '" style="width:' + size + 'px;height:' + size + 'px;background:#222"><img src="' + esc(src) + '" alt=""></span>';
+  };
   h.avGroup = function (members, size, conv) {
     if (conv && conv.avatar) return h.av(conv.name || 'Group', size, '', {avatar:conv.avatar});
     size = size || 40; var s = Math.round(size * .66);
@@ -582,7 +589,7 @@
       var w = d.wallpaper || {}, url = NS.wallUrl(w);
       var D = NS.D(d.id), now = NS.caseNow();
       var unread = devUnread(d.id);
-      return '<button class="swc' + (d.id === cur ? ' cur' : '') + '" data-a="swDev" data-d="' + esc(d.id) + '"><span class="shead">' + h.av(d.owner, 26) + '<span>' + esc(d.label || d.id) + '</span></span>' +
+      return '<button class="swc' + (d.id === cur ? ' cur' : '') + '" data-a="swDev" data-d="' + esc(d.id) + '"><span class="shead">' + h.portrait(d.owner, 44) + '<span>' + esc(d.label || d.id) + '</span></span>' +
         '<span class="scard" style="' + (url ? 'background-image:url(\'' + url + '\')' : 'background:' + (w.css || '#333')) + '"><span class="stime">' + esc(NS.clockTxt(now)) + '</span>' + (unread ? '<span class="badge ublob" style="position:absolute">' + unread + '</span>' : '') +
         '<span class="sin glass-dark">' + esc(d.source || 'Recovered device') + '<br><b>' + (NS.preview.all || D.unlocked || !d.passcode ? (D.app ? NS.copy('Last open: ','Dernière app ouverte : ','Última app abierta: ') + esc(NS.tr(ui.appName(D.app))) : 'Unlocked') : 'Locked · passcode required') + '</b></span></span>' +
         '<span class="ssub">' + esc(d.sub || '') + '</span></button>';

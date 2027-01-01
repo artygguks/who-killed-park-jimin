@@ -13,7 +13,7 @@
   /* ---------------- schema ---------------- */
   var CHAR = 'char', DEV = 'dev', DEVS = 'devs', CHARS = 'chars';
   var F = {
-    characters: [['name', 'text'], ['full', 'text'], ['age', 'text'], ['role', 'text'], ['bio', 'area'], ['color', 'color'], ['avatar', 'image'], ['emoji', 'text'], ['known', 'cond', 'When the player can flag this person manually']],
+    characters: [['name', 'text'], ['full', 'text'], ['age', 'text'], ['role', 'text'], ['bio', 'area'], ['color', 'color'], ['portrait', 'image', 'Official portrait: board, dossiers, interviews and phone selection'], ['avatar', 'image', 'Default picture inside the phones'], ['emoji', 'text'], ['known', 'cond', 'When the player can flag this person manually']],
     devices: [['label', 'text'], ['owner', CHAR], ['short', 'text'], ['source', 'text'], ['sub', 'text'], ['model', 'text'], ['os', 'text'], ['passcode', 'text', 'Leave empty for no passcode'], ['passHint', 'text', 'Shown after three wrong tries'], ['theme', ['light', 'dark', 'auto']], ['battery', 'num'], ['now', 'date', 'Frozen “now” for relative dates on this device'], ['wallpaper', 'json', '{ "photo": "p_id" } or { "img": "url" } or { "css": "gradient" }'], ['apps', 'json'], ['home', 'json', 'Pages of app ids, widgets and folders'], ['dock', 'json'], ['contacts', 'json', 'Display names on this device, by character id'], ['restricted', 'json', '{ appId: "message shown instead" }'], ['lock', 'json', 'Lock-screen notifications'], ['hiddenReq', 'cond', 'When the Hidden photo album opens'], ['backup', 'text'], ['aboutNote', 'text'], ['mailAccount', 'text'], ['signal', 'text'], ['carrier', 'text']],
     convs: [['avatar','image','Optional group picture'], ['devices', DEVS], ['members', CHARS], ['group', 'bool'], ['name', 'text', 'Group name'], ['msgs', 'msgs'], ['title', 'json', 'Optional: "Name" or { deviceId: "Name" }'], ['app', ['messages', 'glimpse', 'chirp']], ['sms', 'bool', 'Green bubbles'], ['req', 'cond'], ['folder', 'json', '{ deviceId: "archived" | "deleted" }'], ['recoverReq', 'json', '{ deviceId: "flag" } — when a deleted conversation is recovered'], ['withheld', 'json', '{ deviceId: "flag" } — shows a locked row until the flag'], ['unread', 'json', '{ deviceId: count }'], ['pin', 'json'], ['receipt', 'json', '{ deviceId: "Read 9:14 PM" }'], ['note', 'area']],
     calls: [['device', DEV], ['who', CHAR], ['t', 'date'], ['dir', ['in', 'out', 'missed']], ['dur', 'num', 'seconds'], ['count', 'num'], ['vm', 'text', 'audio id of a voicemail'], ['kind', 'text'], ['number', 'text'], ['note', 'text'], ['fresh', 'bool', 'counts toward the badge'], ['req', 'cond']],
@@ -539,8 +539,8 @@
       var s = b.dataset.s; if (!s) return;
       if (s === 'readerExport') NS.author.exportReader();
       if (s === 'publish') publishAll();
-      if (s === 'discardAll') confirmBox('Discard all drafts?', 'Every unpublished change in this browser will be lost.', 'Discard', function () { NS.DRAFT = {}; saveDraft(); render(); });
-      if (s === 'exportChanges') showExport(NS.DRAFT, 'Your unpublished changes');
+      if (s === 'discardAll') confirmBox('Discard all drafts?', 'Every unpublished change in this browser will be removed. The Writer keeps an automatic backup.', 'Discard', function () { Promise.resolve(NS.author.snapshot && NS.author.snapshot('Before discarding', NS.author.exportDrafts ? NS.author.exportDrafts() : NS.DRAFT)).then(function () { NS.DRAFT = {}; saveDraft(); render(); }); });
+      if (s === 'exportChanges') showExport(NS.author.exportDrafts ? NS.author.exportDrafts() : NS.DRAFT, 'Your unpublished changes');
       if (s === 'exportAll') showExport(NS.ST, 'The whole story (merged)');
       if (s === 'import') importJson();
       if (s === 'addflag') { var v = main.querySelector('[data-flagin]').value.trim(); if (v) { NS.flag(v); render(); } }
@@ -578,6 +578,11 @@
       m.querySelector('[data-ok]').addEventListener('click', function () {
         try {
           var o = JSON.parse(m.querySelector('[data-in]').value), n = 0;
+          if (NS.author.importDrafts && (o.writerDraftFormat === 1 || Object.keys(o).every(function (k) { return k.indexOf('/') > 0; }))) {
+            var r = NS.author.importDrafts(o); saveDraft(); m.remove(); render();
+            if (r.kept.length) alertBox(r.added + ' records imported. ' + r.kept.length + ' already had a different draft here, which was kept:\n' + r.kept.join('\n')); else toast(r.added + ' records imported as drafts');
+            return;
+          }
           var isFull = NS.TABLES.some(function (t) { return o[t] && typeof o[t] === 'object' && !o[t].__deleted; });
           if (isFull) { NS.TABLES.forEach(function (t) { for (var id in (o[t] || {})) { if (JSON.stringify(o[t][id]) !== JSON.stringify(NS.rec(t, id))) { NS.DRAFT[t + '/' + id] = o[t][id]; n++; } } }); }
           else for (var k in o) { if (k.indexOf('/') > 0) { NS.DRAFT[k] = o[k]; n++; } }
