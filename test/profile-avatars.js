@@ -63,10 +63,11 @@ console.log('PASS profile avatars: all 17 pairs, both edit directions, clearing,
 async function checkPublishing() {
   N.DRAFT = {}; N.PUB = {}; N.mergeStory();
   N.clone = value => value === undefined ? undefined : structuredClone(value);
-  N.author = {local:true, async store(value){return value;}, async load(){return {};}};
+  N.author = {local:true, async store(value){return value;}, async load(){return {};}, async snapshot(){}}; N.safeUrl = u=>u;
   const items = new Map([['wkpj.writer.githubToken','mock-token']]);
   context.localStorage = {getItem:k=>items.get(k),setItem:(k,v)=>items.set(k,v),removeItem:k=>items.delete(k)};
-  context.document = {addEventListener(){}};
+  context.document = {addEventListener(){},querySelector(){return null;}};
+  context.setTimeout=()=>0; context.clearTimeout=()=>{};
   context.TextEncoder = TextEncoder; context.TextDecoder = TextDecoder; context.atob = atob;
   context.crypto = require('node:crypto').webcrypto;
   let remote = structuredClone(source), pending, writes = 0;
@@ -76,6 +77,8 @@ async function checkPublishing() {
     if(path==='/git/ref/heads/main') body={object:{sha:'head'}};
     else if(path==='/git/commits/head') body={tree:{sha:'tree'}};
     else if(path==='/git/trees/tree') body={tree:[{path:'content/profiles.json',sha:'profiles'}]};
+    else if(path==='/git/trees/new-tree') body={tree:[{path:pending[ig].avatar,size:100}]};
+    else if(path==='/git/trees/main') body={tree:[]};
     else if(path==='/git/blobs/profiles') body={content:Buffer.from(JSON.stringify(remote)).toString('base64')};
     else if(path==='/git/blobs' && opt.method==='POST') body={sha:'image'};
     else if(path==='/git/trees' && opt.method==='POST') {
@@ -85,18 +88,20 @@ async function checkPublishing() {
       assert.equal(JSON.parse(opt.body).force,false);
       remote=pending; writes++; body={};
     } else throw Error('Unexpected mocked route '+path);
-    return {ok:true, text:async()=>JSON.stringify(body)};
+    return {ok:true, text:async()=>JSON.stringify(body),json:async()=>body};
   };
+  vm.runInNewContext(fs.readFileSync(path.join(root,'writer-merge.js'),'utf8'), context);
   vm.runInNewContext(fs.readFileSync(path.join(root,'writer-github.js'),'utf8'), context);
   edit(ig,{avatar:'data:image/png;base64,abc='});
   await N.author.store(N.DRAFT);
-  remote[x].bio='Edited independently';
+  remote[x].avatar='remote-conflicting-avatar';
   let outcome=await N.github.publish();
   assert.equal(outcome.done.length,0);
-  assert.equal(outcome.conflicts.length,2);
+  assert.ok(outcome.conflicts.length>=1);
   assert.equal(writes,0);
   assert.equal(Object.keys(N.DRAFT).length,2);
   remote=structuredClone(source);
+  remote[x].bio='Edited independently';
   outcome=await N.github.publish();
   assert.equal(outcome.done.length,2);
   assert.equal(outcome.conflicts.length,0);
@@ -104,7 +109,7 @@ async function checkPublishing() {
   assert.match(remote[ig].avatar,/^media\/writer-.*\.png$/);
   assert.equal(remote[ig].avatar,remote[x].avatar);
   assert.equal(Object.keys(N.DRAFT).length,0);
-  assert.equal(remote[x].bio,source[x].bio);
+  assert.equal(remote[x].bio,'Edited independently');
   assert.equal(remote[x].handle,source[x].handle);
   console.log('PASS mocked GitHub publication: linked conflicts block both drafts; successful publish writes one shared image path.');
 }

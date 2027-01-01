@@ -4,6 +4,7 @@ set -euo pipefail
 cd "$(dirname "$0")/.."
 node build.js --studio
 node test/references.js
+node test/media-integrity.js      # every picture, video and sound a record points to exists and is readable
 node test/hd-photos.js
 node test/photo-review.js
 node test/profile-avatars.js
@@ -17,6 +18,7 @@ if [[ "${WKPJ_STRICT_LOCALIZATION:-0}" == 1 ]]; then
   node test/trilingual.js
 fi
 node test/spotify.js
+node test/writer-merge.js         # Writer publishing: field merge, real conflicts kept, old drafts
 node test/audio.js
 node test/chronology.js
 node test/save-state.js

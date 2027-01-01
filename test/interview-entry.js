@@ -6,7 +6,7 @@ const ctx={console,Date,setTimeout:()=>0,clearTimeout:()=>0,setInterval:()=>0,lo
 for(const f of ['util','core'])vm.runInContext(fs.readFileSync(path.join(root,'src',f+'.js'),'utf8'),ctx);
 const N=ctx.NS;N.BASE=JSON.parse(fs.readFileSync(path.join(root,'test/story.plain.json'),'utf8'));N.mergeStory();N.S=N.freshState();
 N.ui={actions:{}};N.apps={evidence:{act:{},render:()=>'',after:()=>{}}};
-N.h={nav:()=>'',empty:(a,b)=>a+' '+b,av:()=>''};N.view=x=>x;N.big=(a,b)=>a+' '+b;N.tr=x=>x;
+N.h={nav:()=>'',empty:(a,b)=>a+' '+b,av:()=>'',portrait:()=>''};N.view=x=>x;N.big=(a,b)=>a+' '+b;N.tr=x=>x;
 vm.runInContext(fs.readFileSync(path.join(root,'src/interact.js'),'utf8'),ctx);
 const tile=()=>N.interactTiles().find(t=>t[0]==='interviews');
 assert.equal(tile()[2],'Not yet available');

@@ -8,7 +8,8 @@
     "known": "introDone",
     "bio": "Son of Seoul’s mayor, Park Geunhee. Charismatic, admired, the centre of every room.",
     "id": "jimin",
-    "avatar": "media/avatar-jimin.webp"
+    "avatar": "media/avatar-jimin.webp",
+    "portrait": "media/portrait-jimin-663a7662.webp"
   },
   "hoseok": {
     "name": "Jung Hoseok",
@@ -18,7 +19,8 @@
     "color": "#f2b84b",
     "known": "saved:m:c_jh:lib|seen:m:c_jh:lib|saved:m:c_jh:here|seen:m:c_jh:here|heard:a_int_hoseok",
     "id": "hoseok",
-    "avatar": "media/avatar-hoseok.webp"
+    "avatar": "media/avatar-hoseok.webp",
+    "portrait": "media/portrait-hoseok-e324dcf4.webp"
   },
   "taehyung": {
     "name": "Kim Taehyung",
@@ -28,7 +30,8 @@
     "color": "#6f8f7a",
     "known": "heard:a_int_tae|saved:m:c_jt:end|seen:m:c_jt:end|saved:m:c_center:down|seen:m:c_center:down",
     "id": "taehyung",
-    "avatar": "media/avatar-taehyung.webp"
+    "avatar": "media/avatar-taehyung.webp",
+    "portrait": "media/portrait-taehyung-88f34a9a.webp"
   },
   "jungkook": {
     "name": "Jeon Jungkook",
@@ -38,7 +41,8 @@
     "color": "#5f7fb8",
     "known": "heard:a_int_jk|saved:m:c_center:post|seen:m:c_center:post",
     "id": "jungkook",
-    "avatar": "media/avatar-jungkook.webp"
+    "avatar": "media/avatar-jungkook.webp",
+    "portrait": "media/portrait-jungkook-c5503909.webp"
   },
   "yoongi": {
     "name": "Min Yoongi",
@@ -48,7 +52,8 @@
     "color": "#8a8f98",
     "known": "heard:a_int_yoongi|saved:m:c_yoongi:favors|seen:m:c_yoongi:favors|saved:m:c_yoongi:wait|seen:m:c_yoongi:wait",
     "id": "yoongi",
-    "avatar": "media/avatar-yoongi.webp"
+    "avatar": "media/avatar-yoongi.webp",
+    "portrait": "media/portrait-yoongi-3bac1d54.webp"
   },
   "sehyun": {
     "name": "Choi Sehyun",
@@ -57,7 +62,8 @@
     "role": "Scholarship student · died 15 Feb 2025",
     "color": "#7d9cc4",
     "known": "heard:a_int_jk|saved:m:c_jt:name|seen:m:c_jt:name|saved:notes:n_tae_letter|seen:notes:n_tae_letter|view:n_tae_letter|saved:web:w_courier_2025|seen:web:w_courier_2025|view:w_courier_2025",
-    "id": "sehyun"
+    "id": "sehyun",
+    "portrait": "media/portrait-sehyun-6c60f9c1.webp"
   },
   "seokjin": {
     "name": "Kim Seokjin",
@@ -68,7 +74,8 @@
     "known": "introDone",
     "bio": "Lead detective on Case 2026-HS-0211. Calm, exacting, twelve years in.",
     "id": "seokjin",
-    "avatar": "media/avatar-seokjin.webp"
+    "avatar": "media/avatar-seokjin.webp",
+    "portrait": "media/portrait-seokjin-a0e002de.webp"
   },
   "namjoon": {
     "name": "Kim Namjoon",
@@ -79,7 +86,8 @@
     "known": "introDone",
     "bio": "Detective, Seokjin’s partner for three years. Methodical. Asks the questions nobody else wants asked.",
     "id": "namjoon",
-    "avatar": "media/avatar-namjoon.webp"
+    "avatar": "media/avatar-namjoon.webp",
+    "portrait": "media/portrait-namjoon-75524453.webp"
   },
   "kang": {
     "name": "Kang Minho",
@@ -88,7 +96,8 @@
     "role": "Principal, Hanseong Academy",
     "color": "#7a6a55",
     "known": "saved:mails:ml_j_cam|seen:mails:ml_j_cam|view:ml_j_cam|heard:a_int_kang",
-    "id": "kang"
+    "id": "kang",
+    "portrait": "media/portrait-kang-252cfd75.webp"
   },
   "mayor": {
     "name": "Park Geunhee",
@@ -120,7 +129,8 @@
     "role": "Senior · basketball · Jimin’s circle",
     "color": "#a35d4a",
     "known": "saved:m:c_center:n32|seen:m:c_center:n32|saved:m:c_jt:saw|seen:m:c_jt:saw|saved:docs:d_cctv_2025|seen:docs:d_cctv_2025|view:d_cctv_2025",
-    "id": "mingyu"
+    "id": "mingyu",
+    "portrait": "media/portrait-mingyu-4cd653c8.webp"
   },
   "jaehyun": {
     "name": "Lee Jaehyun",
@@ -129,7 +139,8 @@
     "role": "Senior · Jimin’s circle",
     "color": "#9a6fb0",
     "known": "saved:m:c_center:post|seen:m:c_center:post|saved:m:c_center:cap|seen:m:c_center:cap|saved:m:c_j_jaehyun_dm:n1|seen:m:c_j_jaehyun_dm:n1",
-    "id": "jaehyun"
+    "id": "jaehyun",
+    "portrait": "media/portrait-jaehyun-46f0aa57.webp"
   },
   "seoyoung": {
     "name": "Han Seoyoung",
