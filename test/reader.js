@@ -83,12 +83,14 @@ const storyLines = new Set();
 for (const c of Object.values(story.convs)) for (const m of c.msgs) if (m.x && m.f!=='sys') storyLines.add(m.x);
 for (const p of Object.values(story.posts)) { storyLines.add(p.x); for (const c of (p.cmts||[])) storyLines.add(c.x); }
 for (const a of Object.values(story.audio).filter(a=>a.trackType!=='archive')) for (const l of a.lines||[]) storyLines.add(l.x);
+// French typed by the author in the Writer is a translation too; it must match the current English line.
+const writerFrench = new Set(Object.values(story.meta.main.localizedEdits||{}).filter(e=>e.fr&&e.fr.value).map(e=>e.fr.source));
 for (const lang of ['en','fr']) {
   NS.setLanguage(lang);
   assert.equal(NS.language(),lang);
   assert.equal(document.documentElement.lang,lang);
   if (lang!=='en') for (const line of storyLines) {
-    if (line && /[a-z]/i.test(line)) assert.ok(frenchStory[line],lang+' missing: '+line);
+    if (line && /[a-z]/i.test(line)) assert.ok(frenchStory[line]||writerFrench.has(line),lang+' missing: '+line);
   }
   for (const c of Object.values(story.convs)) for (const m of c.msgs) {
     if (m.f==='sys' || !m.x) continue;
