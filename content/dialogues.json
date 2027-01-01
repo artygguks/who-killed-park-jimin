@@ -73,7 +73,10 @@
   "dl_start": {
     "order": 0,
     "thread": "namjoon",
-    "req": "ask_start",
+    "req": [
+      "ask_start",
+      "!req:r_last"
+    ],
     "head": "Choose what he says",
     "opts": [
       {
@@ -173,7 +176,10 @@
   "dl_sehyun": {
     "order": 2,
     "thread": "namjoon",
-    "req": "ask_sehyun",
+    "req": [
+      "ask_sehyun",
+      "!req:r_inst"
+    ],
     "head": "Choose what he says",
     "opts": [
       {
@@ -194,7 +200,7 @@
           {
             "d": 4,
             "msg": "namjoon",
-            "x": "I don’t. I was in Busan that month."
+            "x": "I don’t. I was in Busan that week."
           }
         ]
       },
@@ -216,11 +222,14 @@
   "dl_photos": {
     "order": 3,
     "thread": "namjoon",
-    "req": "ask_photos",
+    "req": [
+      "ask_photos",
+      "!req:r_family"
+    ],
     "head": "Choose what he says",
     "opts": [
       {
-        "label": "The unit camera was late. I didn't want to lose the light.",
+        "label": "The unit camera was late. I didn’t want to wait.",
         "canon": true,
         "alt": true,
         "then": [
@@ -275,12 +284,12 @@
           {
             "d": 4,
             "msg": "namjoon",
-            "x": "Already? The lab's been trying since eight."
+            "x": "Already? The lab’s been at it since eight this morning."
           },
           {
             "d": 4,
             "msg": "namjoon",
-            "x": "I'm in interviews until five. Can you start with his last evening? Where he was and who he was in touch with."
+            "x": "I’m at the school office, getting his file and setting up Friday’s interviews. Can you start with his last evening? Where he was and who he was in touch with."
           },
           {
             "d": 2,
@@ -289,17 +298,17 @@
         ]
       },
       {
-        "label": "I’ve started looking through Jimin’s phone.",
+        "label": "His brother’s birthday worked. I’m in.",
         "then": [
           {
             "d": 4,
             "msg": "namjoon",
-            "x": "Already? The lab's been trying since eight."
+            "x": "Good. I’ll tell his mother it helped."
           },
           {
             "d": 4,
             "msg": "namjoon",
-            "x": "I'm in interviews until five. Can you start with his last evening? Where he was and who he was in touch with."
+            "x": "I’m at the school office, getting his file and setting up Friday’s interviews. Can you start with his last evening? Where he was and who he was in touch with."
           },
           {
             "d": 2,
@@ -353,7 +362,7 @@
         ]
       },
       {
-        "label": "Taehyung. I want to know what happened between them.",
+        "label": "Taehyung. I want to know what happened between him and Jimin.",
         "lead": "tae",
         "req": [
           "lead_photo_reported",
@@ -431,7 +440,7 @@
         ]
       },
       {
-        "label": "Taehyung. I want to know what happened between them.",
+        "label": "Taehyung. I want to know what happened between him and Jimin.",
         "lead": "tae",
         "req": [
           "lead_photo_reported",
@@ -563,6 +572,12 @@
           {
             "d": 3,
             "msg": "namjoon",
+            "x": "I’ll call his father.",
+            "clock": "2026-02-23T18:45"
+          },
+          {
+            "d": 3,
+            "msg": "namjoon",
             "x": "His father has agreed to a limited extraction of his phone. It’s in the case."
           },
           {
@@ -583,7 +598,8 @@
             "d": 3,
             "msg": "namjoon",
             "x": "Listen to his interview from the 13th again. He talked about the lunch photo and said nothing about last February.",
-            "flag": "lead_mingyu_open"
+            "flag": "lead_mingyu_open",
+            "clock": "2026-02-24T16:00"
           }
         ]
       }
@@ -612,13 +628,14 @@
           {
             "d": 3,
             "msg": "namjoon",
-            "x": "His father has agreed to a limited extraction of his phone. It’s in the case."
+            "x": "His father signed the consent yesterday. The extraction’s in the case."
           },
           {
             "d": 2,
             "device": "jaehyun",
             "x": "Lee Jaehyun’s iPhone: limited extraction added to the case.",
-            "flag": "lead_jae_open"
+            "flag": "lead_jae_open",
+            "clock": "2026-02-24T17:30"
           }
         ]
       },
@@ -651,7 +668,8 @@
             "d": 3,
             "msg": "namjoon",
             "x": "Listen to his interview from the 13th again. He talked about the lunch photo and said nothing about last February.",
-            "flag": "lead_mingyu_open"
+            "flag": "lead_mingyu_open",
+            "clock": "2026-02-24T16:00"
           }
         ]
       }

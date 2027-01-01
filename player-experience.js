@@ -258,7 +258,7 @@
     const i=info(s),p=s?.pace?.[0];
     if(!NS.ivBusy(s)||!i||!p)return "";
     const chars=[...i.draft],draft=chars.slice(0,Math.floor(i.progress*chars.length)).join("");
-    return '<div class="iv-line iv-active '+(i.side==="me"?"iv-officer":"iv-witness")+'"><span class="iv-speaker" data-verbatim>'+esc(NS.ivTranscriptSpeaker(p.line.w))+'</span><p class="iv-text"><span class="iv-live-text" data-verbatim data-iv="'+esc(iv.id)+'" data-typing-key="'+esc(i.key)+'">'+esc(draft)+'</span><span class="iv-caret" aria-hidden="true"></span></p></div>';
+    return '<div class="iv-line iv-active '+(i.side==="me"||p.line.w==="namjoon"?"iv-officer":"iv-witness")+'"><span class="iv-speaker" data-verbatim>'+esc(NS.ivTranscriptSpeaker(p.line.w))+'</span><p class="iv-text"><span class="iv-live-text" data-verbatim data-iv="'+esc(iv.id)+'" data-typing-key="'+esc(i.key)+'">'+esc(draft)+'</span><span class="iv-caret" aria-hidden="true"></span></p></div>';
   };
   setInterval(()=>{
     if(!NS.S)return;
@@ -360,8 +360,9 @@ NS.saveItem=function(k,n){
 
 })();
 
-/* Future messages on the investigator's live phone are not forensic history.
-   Queue them as real deliveries instead of injecting them when the case clock jumps. */
+/* Messages on the investigator's live phone dated after the opening scene.
+   The case clock only moves in story steps, so by the time one of these is due the scene has already moved past it.
+   It belongs in the scrollback at its own time, above the scene that follows, not at the end of that scene. */
 (()=>{
 "use strict";
 const NS=window.NS;
@@ -387,21 +388,15 @@ let lastState;
 NS.releaseLiveHistory=()=>{
  if(!NS.S||!NS.ST||NS.preview.all||!NS.S.introDone)return;
  if(!NS.S.liveHistoryV2)init(false);
- const S=NS.S,now=NS.caseNow(),owner=NS.dev(NS.mainDev()).owner;
- const map=S.liveHistoryV2;
+ const now=NS.caseNow(),map=NS.S.liveHistoryV2;let added=false;
  for(const c of convs()){
-   const actions=[];
    for(const m of (c.msgs||[])){
      const k=key(c,m);
      if(!future(m)||map[k]||m.t>now||m.draft||!NS.okReal(m.req))continue;
-     // Keep the detective from claiming he read a report he has not opened.
-     if(c.id==="c_sjw_nj"&&m.id==="n6"&&!NS.has("view:d_autopsy"))continue;
-     if(c.id==="c_sjw_nj"&&["n7","n8"].includes(m.id)&&!NS.has("heard:a_int_hoseok"))continue;
-     map[k]="queued";
-     actions.push({d:.6,...(m.f===owner?{me:c.live}:{msg:c.live}),id:"hist_"+c.id+"_"+m.id,x:m.x,localeKey:NS.catalog?.key(m,"x"),img:m.img,doc:m.doc,aud:m.aud,sourceKey:k,chatFinal:true});
+     map[k]="historical";added=true;
    }
-   if(actions.length)NS.runActions(actions,"live-history:"+c.id);
  }
+ if(added){NS.save();NS.emit("change");}
 };
 setInterval(()=>{if(NS.S!==lastState){lastState=NS.S;if(NS.S&&!NS.S.liveHistoryV2)init(false);}NS.releaseLiveHistory();},1000);
 NS.on("clock",()=>NS.releaseLiveHistory());

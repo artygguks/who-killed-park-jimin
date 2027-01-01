@@ -305,7 +305,7 @@
         "id": "mot_h2",
         "t": "2026-02-10T18:25",
         "f": "jimin",
-        "x": "can u ask them to move it? who's getting everyone to the house"
+        "x": "can u ask them to move it? second round’s at 6. who’s getting everyone to the house"
       },
       {
         "id": "mot_h3",
@@ -3760,7 +3760,7 @@
         "id": "finished",
         "f": "namjoon",
         "t": "2026-02-11T12:10",
-        "x": "First interviews done. Are you coming up to the conference room?"
+        "x": "We’ve got the conference room until three. Are you coming back up?"
       },
       {
         "id": "fivemin",
@@ -3784,13 +3784,13 @@
         "id": "n7",
         "f": "namjoon",
         "t": "2026-02-13T16:30",
-        "x": "Hoseok asked who gets to read his statement. Twice. Did he ask you that too?"
+        "x": "Hoseok stopped me on his way out. He wanted to know who gets to read his statement. Asked me twice."
       },
       {
         "id": "n8",
         "f": "seokjin",
         "t": "2026-02-13T16:42",
-        "x": "Try him again with the others out of earshot."
+        "x": "Then we see him again. Without the others around."
       },
       {
         "id": "n9",
@@ -4093,7 +4093,7 @@
         "id": "n3",
         "f": "namjoon",
         "t": "2026-02-21T03:12",
-        "x": "The 2025 footage came through. It's in the file. You should see it too."
+        "x": "You still up? Don’t watch that footage on your own."
       },
       {
         "id": "n4",
@@ -4322,7 +4322,7 @@
         "id": "feb_n3",
         "f": "namjoon",
         "t": "2026-02-21T03:12",
-        "x": "The 2025 footage came through. It's in the file. You should see it too."
+        "x": "You still up? Don’t watch that footage on your own."
       },
       {
         "id": "feb_n4",
@@ -4425,7 +4425,8 @@
         "id": "n7",
         "t": "2026-03-16T07:58",
         "f": "reporter",
-        "x": "We're due to publish a story about the February 2025 footage this morning. If you'd like to respond before publication, please let me know."
+        "x": "We're due to publish a story about the February 2025 footage this morning. If you'd like to respond before publication, please let me know.",
+        "req": "ending:canon"
       }
     ],
     "id": "c_x_press"
@@ -5402,7 +5403,7 @@
         "id": "lx_al9",
         "t": "2026-02-13T17:27",
         "f": "mingyu",
-        "x": "i said room, game. which is true"
+        "x": "i said court then my room. which is true"
       },
       {
         "id": "lx_al10",

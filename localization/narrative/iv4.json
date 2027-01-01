@@ -17,19 +17,24 @@
         "fr": "Mingyu, je dois te poser des questions sur le quinze février de l'année dernière."
       },
       "intro/1/x": {
-        "source": "Kim Mingyu keeps his team jacket zipped up. He asks whether his coach will get a copy.",
-        "es": "Kim Mingyu sigue con la chaqueta del equipo cerrada hasta el cuello. Pregunta si su entrenador recibirá una copia.",
-        "fr": "Kim Mingyu garde sa veste de l’équipe fermée jusqu’au cou. Il demande si son entraîneur aura une copie."
+        "source": "Kim Mingyu keeps his team jacket zipped up. He asks both detectives whether his coach will get a copy.",
+        "es": "Kim Mingyu sigue con la chaqueta del equipo cerrada hasta el cuello. Pregunta a los dos inspectores si su entrenador recibirá una copia.",
+        "fr": "Kim Mingyu garde sa veste de l’équipe fermée jusqu’au cou. Il demande aux deux inspecteurs si son entraîneur aura une copie."
       },
       "intro/2/x": {
         "source": "Can you tell me what you’ve got first?",
         "es": "¿Me puede decir primero qué tienen?",
         "fr": "Vous pouvez me dire ce que vous avez, d’abord ?"
       },
+      "intro/3/x": {
+        "source": "We’d rather hear it from you first.",
+        "es": "Preferimos que nos lo cuentes tú primero.",
+        "fr": "On préfère l’entendre de toi d’abord."
+      },
       "steps/0/qs/0/q": {
-        "source": "Who can account for you after basketball practice?",
-        "es": "¿Quién puede confirmar dónde estabas después del entrenamiento de baloncesto?",
-        "fr": "Qui peut confirmer où tu étais après l’entraînement ?"
+        "source": "Start with the tenth of this month. Who can account for you after basketball practice?",
+        "es": "Empecemos por el día diez de este mes. ¿Quién puede confirmar dónde estabas después del entrenamiento?",
+        "fr": "Commençons par le 10 de ce mois. Qui peut confirmer où tu étais après l’entraînement ?"
       },
       "steps/0/qs/0/a/0/x": {
         "source": "My roommate. We finished at eight, I showered and went back. He was there already.",
@@ -77,6 +82,16 @@
         "fr": "Je les entendais en haut. J'arrivais pas à comprendre ce qu'ils disaient. Je suis juste resté là."
       },
       "steps/1/ok/2/x": {
+        "source": "How long were you on those stairs?",
+        "es": "¿Cuánto tiempo estuviste en esas escaleras?",
+        "fr": "Tu es resté combien de temps dans cet escalier ?"
+      },
+      "steps/1/ok/3/x": {
+        "source": "I don’t know. Until they came back down. Then we just left.",
+        "es": "No sé. Hasta que bajaron. Y nos fuimos.",
+        "fr": "Je sais pas. Jusqu’à ce qu’ils redescendent. Après on est partis, c’est tout."
+      },
+      "steps/1/ok/4/x": {
         "source": "I want my dad here. I'm not saying anything else.",
         "es": "Quiero que venga mi padre. No voy a decir nada más.",
         "fr": "Je veux mon père. Je dirai rien de plus."
@@ -122,13 +137,23 @@
         "fr": "On y allait tout le temps. Je sais pas quel jour c’était."
       },
       "steps/1/challenge/denial/2/x": {
+        "source": "That’s... Jimin wrote that. I didn’t write that.",
+        "es": "Eso... Eso lo escribió Jimin. Yo no.",
+        "fr": "C’est... C’est Jimin qui a écrit ça. Pas moi."
+      },
+      "steps/1/challenge/denial/3/x": {
+        "source": "It doesn’t mean it isn’t true. We did watch a movie.",
+        "es": "No quiere decir que sea mentira. Sí que vimos una peli.",
+        "fr": "Ça veut pas dire que c’est faux. On a vraiment regardé un film."
+      },
+      "steps/1/challenge/denial/4/x": {
         "source": "Mingyu keeps looking toward the door.",
         "es": "Mingyu no deja de mirar hacia la puerta.",
         "fr": "Mingyu n’arrête pas de regarder la porte."
       },
       "steps/1/challenge/rounds/0/0/label": {
         "source": "What film were you watching when you left?",
-        "es": "¿Qué película estaban viendo cuando te fuiste?",
+        "es": "¿Qué película estabais viendo cuando te fuiste?",
         "fr": "C’était quel film, celui que vous regardiez quand tu es parti ?"
       },
       "steps/1/challenge/rounds/0/0/lines/0/x": {
@@ -147,14 +172,14 @@
         "fr": "Je sais. Je sais ce que vous demandez."
       },
       "steps/1/challenge/rounds/0/2/label": {
-        "source": "You told me pizza and a movie. Now you're saying you went to the building?",
-        "es": "Me dijiste que comisteis pizza y visteis una película. ¿Ahora dices que fuisteis al edificio?",
-        "fr": "Tu m’as parlé d’une pizza et d’un film. Et là, tu me dis que tu es allé dans le bâtiment ?"
+        "source": "You told me pizza and a movie. That isn’t what happened, is it?",
+        "es": "Me dijiste que comisteis pizza y visteis una película. Eso no es lo que pasó, ¿verdad?",
+        "fr": "Tu m’as parlé d’une pizza et d’un film. Ce n’est pas ce qui s’est passé, hein ?"
       },
       "steps/1/challenge/rounds/0/2/lines/0/x": {
-        "source": "That's not— I didn't say that!",
-        "es": "¡Eso no... Yo no dije eso!",
-        "fr": "C’est pas... J’ai pas dit ça !"
+        "source": "That’s not— Why are you asking me if you already know?",
+        "es": "Eso no... ¿Para qué me pregunta si ya lo sabe?",
+        "fr": "C’est pas... Pourquoi vous me demandez, si vous savez déjà ?"
       },
       "steps/1/challenge/rounds/0/3/label": {
         "source": "Wait for the witness to speak.",
@@ -172,9 +197,9 @@
         "fr": "Tu n’as pas à deviner. Commence par ce que tu es sûr d’avoir fait."
       },
       "steps/1/challenge/rounds/1/0/lines/0/x": {
-        "source": "...We went there together.",
-        "es": "...Fuimos juntos.",
-        "fr": "...On y est allés ensemble."
+        "source": "...We went there together. Me, Jimin and Jae.",
+        "es": "...Fuimos juntos. Jimin, Jae y yo.",
+        "fr": "...On y est allés ensemble. Moi, Jimin et Jae."
       },
       "steps/1/challenge/rounds/1/1/label": {
         "source": "Who went through that door with you?",
@@ -211,30 +236,35 @@
         "es": "¿Volvemos a la noche del día quince?",
         "fr": "On peut revenir sur la soirée du 15 ?"
       },
+      "steps/1/again/0/x": {
+        "source": "We watched a movie. I already said.",
+        "es": "Vimos una peli. Ya se lo dije.",
+        "fr": "On a regardé un film. Je l’ai déjà dit."
+      },
       "outro/0/x": {
         "source": "Mingyu's father arrives. The interview ends.",
         "es": "Llega el padre de Mingyu. Termina la entrevista.",
         "fr": "Le père de Mingyu arrive. L’audition s’arrête là."
       },
       "resumeLabel": {
-        "source": "Your father is here. Are you happy to continue?",
-        "es": "Tu padre ya está aquí. ¿Quieres continuar?",
-        "fr": "Ton père est là. Tu veux bien reprendre ?"
+        "source": "Do you want to carry on?",
+        "es": "¿Quieres continuar?",
+        "fr": "Tu veux continuer ?"
       },
       "pauseNote": {
-        "source": "The recording stops. Mingyu is given privacy to speak with his father.",
-        "es": "Se interrumpe la grabación. Mingyu puede hablar a solas con su padre.",
-        "fr": "L’enregistrement s’arrête. Mingyu peut parler à son père en privé."
+        "source": "The recording stops. Mingyu calls his father.",
+        "es": "Se interrumpe la grabación. Mingyu llama a su padre.",
+        "fr": "L’enregistrement s’arrête. Mingyu appelle son père."
       },
       "resume/0/x": {
-        "source": "Yeah. Dad, can you let me answer it this time?",
-        "es": "Sí. Papá, ¿esta vez me dejas contestar a mí?",
-        "fr": "Oui. Papa, cette fois, tu me laisses répondre ?"
+        "source": "He’s on his way. You can ask me.",
+        "es": "Ya viene. Puede preguntarme.",
+        "fr": "Il arrive. Vous pouvez me poser vos questions."
       },
       "addenda/0/q": {
-        "source": "The kids you coach on Saturdays. Were any of them at the court that Tuesday?",
-        "es": "Los niños que entrenas los sábados. ¿Alguno estaba en la pista ese martes?",
-        "fr": "Les enfants que tu entraînes le samedi étaient au gymnase ce mardi-là ?"
+        "source": "The kids you coach on Saturdays. Were any of them at the court on Tuesday the tenth?",
+        "es": "Los niños que entrenas los sábados. ¿Alguno estaba en la pista el martes día diez?",
+        "fr": "Les enfants que tu entraînes le samedi étaient au gymnase le mardi 10 ?"
       },
       "addenda/0/lines/0/x": {
         "source": "No. They only come on Saturdays. You're not going to start calling their parents, are you?",

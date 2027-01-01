@@ -12,19 +12,19 @@
         "fr": "Salle d’audition 1"
       },
       "intro/0/x": {
-        "source": "Min Yoongi. I want to go back to the party at the house by the sea.",
-        "es": "Min Yoongi. Quiero volver a la fiesta de la casa de la playa.",
-        "fr": "Min Yoongi. J’aimerais revenir sur la soirée dans la maison en bord de mer."
+        "source": "Min Yoongi. I want to go back to the parties at the house by the sea.",
+        "es": "Min Yoongi. Quiero volver a las fiestas de la casa de la playa.",
+        "fr": "Min Yoongi. J’aimerais revenir sur les soirées dans la maison en bord de mer."
       },
       "intro/1/x": {
-        "source": "Min Yoongi came back on his own. No lawyer. He says he doesn't need one.",
-        "es": "Min Yoongi ha vuelto por su cuenta. Viene sin abogado. Dice que no le hace falta.",
-        "fr": "Min Yoongi est revenu de lui-même. Sans avocat. Il dit qu’il n’en a pas besoin."
+        "source": "Min Yoongi came back on his own. No lawyer. He says he doesn’t need one. He looks at Det. Kim Namjoon’s notebook before he sits down.",
+        "es": "Min Yoongi ha vuelto por su cuenta. Viene sin abogado. Dice que no le hace falta. Antes de sentarse mira la libreta del inspector Kim Namjoon.",
+        "fr": "Min Yoongi est revenu de lui-même. Sans avocat. Il dit qu’il n’en a pas besoin. Avant de s’asseoir, il jette un œil au carnet de l’inspecteur Kim Namjoon."
       },
       "intro/2/x": {
-        "source": "Again? I already told you where I was on Tuesday.",
-        "es": "¿Otra vez? Ya le dije dónde estaba el martes.",
-        "fr": "Encore ? Je vous ai déjà dit où j'étais mardi."
+        "source": "You already asked me that. I thought this was about Tuesday.",
+        "es": "Eso ya me lo preguntó. Creía que esto era por lo del martes.",
+        "fr": "Vous m’avez déjà posé la question. Je croyais que c’était pour mardi."
       },
       "steps/0/qs/0/q": {
         "source": "Why did he keep your number after you graduated?",
@@ -35,6 +35,16 @@
         "source": "He wanted something from me. We weren't friends.",
         "es": "Quería algo de mí. No éramos amigos.",
         "fr": "Il avait besoin d'un truc que je pouvais lui fournir. On était pas amis."
+      },
+      "steps/0/qs/0/a/1/x": {
+        "source": "Yesterday you told us he wasn’t really calling you.",
+        "es": "Ayer nos dijo que en realidad no lo llamaba.",
+        "fr": "Hier, vous nous avez dit qu’il ne vous appelait pas vraiment."
+      },
+      "steps/0/qs/0/a/2/x": {
+        "source": "He wasn’t. He was texting.",
+        "es": "No llamaba. Escribía.",
+        "fr": "Il appelait pas. Il écrivait."
       },
       "steps/0/qs/1/q": {
         "source": "What did he do when you turned him down on the seventh?",
@@ -67,9 +77,9 @@
         "fr": "Quelqu’un a-t-il déjà été blessé à ces soirées ?"
       },
       "steps/1/claim/1/x": {
-        "source": "No. Nobody got hurt. It was just a party.",
-        "es": "No. A nadie. Era una fiesta y ya.",
-        "fr": "Non. Personne s'est fait mal. C'était juste une soirée."
+        "source": "No. Nobody got hurt. They were just parties.",
+        "es": "No. A nadie. Eran fiestas y ya.",
+        "fr": "Non. Personne s’est fait mal. C’était juste des soirées."
       },
       "steps/1/ok/0/x": {
         "source": "July. At the house. One of the sophomores. She was on the floor and she couldn't really talk.",
@@ -85,6 +95,16 @@
         "source": "I was the oldest there. I should've called someone. I know that.",
         "es": "Yo era el mayor. Tendría que haber llamado a alguien. Ya lo sé.",
         "fr": "J'étais le plus vieux là-bas. J'aurais dû appeler quelqu'un. Je le sais."
+      },
+      "steps/1/ok/3/x": {
+        "source": "Do you know her name?",
+        "es": "¿Sabe cómo se llama?",
+        "fr": "Vous connaissez son nom ?"
+      },
+      "steps/1/ok/4/x": {
+        "source": "No. I never asked.",
+        "es": "No. Nunca pregunté.",
+        "fr": "Non. J’ai jamais demandé."
       },
       "steps/1/press/0/x": {
         "source": "Nobody?",
@@ -166,6 +186,16 @@
         "es": "A ver, ¿quién va a tener acceso a esta grabación?",
         "fr": "Qui va écouter cet enregistrement exactement ?"
       },
+      "steps/1/challenge/rounds/0/4/label": {
+        "source": "The next morning you asked him if she was okay. Why?",
+        "es": "A la mañana siguiente le preguntó si ella estaba bien. ¿Por qué?",
+        "fr": "Le lendemain matin, vous lui avez demandé si elle allait bien. Pourquoi ?"
+      },
+      "steps/1/challenge/rounds/0/4/lines/0/x": {
+        "source": "You check on people. It doesn’t mean anything.",
+        "es": "Uno pregunta por la gente. No quiere decir nada.",
+        "fr": "On prend des nouvelles des gens. Ça veut rien dire."
+      },
       "steps/1/challenge/rounds/1/0/label": {
         "source": "No assumptions. What was she doing when you saw her?",
         "es": "Sin suposiciones. ¿Qué hacía cuando la vio?",
@@ -182,9 +212,9 @@
         "fr": "Vue à quel moment ? J’ai passé la moitié de la soirée dans la cuisine. Demandez-moi quelque chose qui s’est passé devant moi."
       },
       "steps/1/challenge/rounds/1/1/label": {
-        "source": "Someone made that decision. I need to know who.",
-        "es": "Alguien tomó esa decisión. Necesito saber quién.",
-        "fr": "Quelqu’un a pris cette décision. J’ai besoin de savoir qui."
+        "source": "Nobody took her to hospital. Whose decision was that?",
+        "es": "Nadie la llevó al hospital. ¿Quién lo decidió?",
+        "fr": "Personne ne l’a emmenée à l’hôpital. Qui a décidé ça ?"
       },
       "steps/1/challenge/rounds/1/1/lines/0/x": {
         "source": "...Jimin. But I was there too.",
@@ -212,9 +242,14 @@
         "fr": "Autre soir. Autre histoire. Allez, inspecteur."
       },
       "steps/1/revisit": {
-        "source": "I have another question about the girl in July.",
-        "es": "Tengo otra pregunta sobre la chica de julio.",
-        "fr": "J’ai une autre question sur la fille de la soirée de juillet."
+        "source": "I still have a question about those parties.",
+        "es": "Me queda una pregunta sobre esas fiestas.",
+        "fr": "J’ai encore une question sur ces soirées."
+      },
+      "steps/1/again/0/x": {
+        "source": "Nobody got hurt. You can ask me ten times.",
+        "es": "A nadie le pasó nada. Me lo puede preguntar diez veces.",
+        "fr": "Personne s’est fait mal. Vous pouvez me le demander dix fois."
       },
       "outro/0/x": {
         "source": "Write down that I came in on my own. Not that it'll matter.",
@@ -282,9 +317,9 @@
         "fr": "N’importe quoi. Même son pouce à la con, là. D’habitude il mettait dix secondes à répondre."
       },
       "addenda/1/lines/6/x": {
-        "source": "I thought he'd sent them. I kept checking my dad’s face next to me.",
-        "es": "Creí que había enviado las capturas. Tenía a mi padre al lado y no dejaba de mirarle la cara.",
-        "fr": "J’ai cru qu’il les avait envoyées. J’arrêtais pas de regarder la tête de mon père à table."
+        "source": "I thought he’d sent my dad something. I kept checking his face next to me.",
+        "es": "Creí que le había mandado algo a mi padre. Lo tenía al lado y no dejaba de mirarle la cara.",
+        "fr": "J’ai cru qu’il avait envoyé quelque chose à mon père. J’arrêtais pas de regarder sa tête à table."
       },
       "addenda/2/q": {
         "source": "He kept your messages from the sea house. He sent you one on Sunday night.",

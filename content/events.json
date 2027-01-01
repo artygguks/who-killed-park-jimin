@@ -45,7 +45,8 @@
       {
         "d": 2,
         "me": "namjoon",
-        "x": "I’m in Taehyung’s phone."
+        "x": "I’m in Taehyung’s phone.",
+        "unless": "req:r_alibi"
       },
       {
         "d": 4,
@@ -67,7 +68,8 @@
       {
         "d": 4,
         "me": "namjoon",
-        "x": "Only use what we need for the case. He was a kid."
+        "x": "Only use what we need for the case. He was a kid.",
+        "unless": "req:r_inst"
       }
     ],
     "id": "e_s_in"
@@ -116,7 +118,8 @@
       {
         "d": 25,
         "me": "namjoon",
-        "x": "Did the lab finish with my phone? I need it back."
+        "x": "Did the lab finish with my phone? I need it back.",
+        "unless": "req:r_family"
       },
       {
         "d": 7,
@@ -426,6 +429,20 @@
     "when": "epiA1",
     "do": [
       {
+        "d": 5,
+        "msg": "namjoon",
+        "x": "I told your mother before the press did. Like you asked."
+      },
+      {
+        "d": 5,
+        "sys": "This phone was entered into evidence at 09:40 on 14 March 2026 · bag 2026-HS-0211-07.",
+        "thread": "namjoon"
+      },
+      {
+        "d": 3,
+        "clock": "2026-03-14T13:40"
+      },
+      {
         "d": 4,
         "notify": {
           "app": "news",
@@ -439,16 +456,6 @@
             }
           }
         }
-      },
-      {
-        "d": 5,
-        "msg": "namjoon",
-        "x": "I told your mother before the press did. Like you asked."
-      },
-      {
-        "d": 5,
-        "sys": "This phone was entered into evidence at 09:40 on 14 March 2026 · bag 2026-HS-0211-07.",
-        "thread": "namjoon"
       },
       {
         "d": 8,
@@ -634,7 +641,7 @@
       {
         "d": 2,
         "msg": "namjoon",
-        "x": "Good. Who do you want to look at next?",
+        "x": "Who do you want to look at next?",
         "flag": "ask_next_1"
       }
     ]
@@ -648,7 +655,11 @@
       "!lead_yoongi_open|lead_yoongi_reported",
       "!lead_tae_open|lead_tae_reported",
       "!lead_hoseok_open|lead_hoseok_reported",
-      "!lead_photo_reported|!lead_yoongi_reported|!lead_tae_reported|!lead_hoseok_reported"
+      "!lead_photo_reported|!lead_yoongi_reported|!lead_tae_reported|!lead_hoseok_reported",
+      "lead_yoongi_reported|lead_tae_reported|lead_hoseok_reported",
+      "lead_photo_reported|lead_tae_reported|lead_hoseok_reported",
+      "lead_photo_reported|lead_yoongi_reported|lead_hoseok_reported",
+      "lead_photo_reported|lead_yoongi_reported|lead_tae_reported"
     ],
     "do": [
       {
@@ -668,7 +679,13 @@
       "!lead_yoongi_open|lead_yoongi_reported",
       "!lead_tae_open|lead_tae_reported",
       "!lead_hoseok_open|lead_hoseok_reported",
-      "!lead_photo_reported|!lead_yoongi_reported|!lead_tae_reported|!lead_hoseok_reported"
+      "!lead_photo_reported|!lead_yoongi_reported|!lead_tae_reported|!lead_hoseok_reported",
+      "lead_photo_reported|lead_yoongi_reported",
+      "lead_photo_reported|lead_tae_reported",
+      "lead_photo_reported|lead_hoseok_reported",
+      "lead_yoongi_reported|lead_tae_reported",
+      "lead_yoongi_reported|lead_hoseok_reported",
+      "lead_tae_reported|lead_hoseok_reported"
     ],
     "do": [
       {
@@ -804,7 +821,7 @@
       {
         "d": 2,
         "me": "namjoon",
-        "x": "Jaehyun admits it now. He sat through the whole thing with his father next to him."
+        "x": "So he did have the login. And he said it with his father sitting right there."
       },
       {
         "d": 4,
@@ -827,7 +844,7 @@
       {
         "d": 2,
         "me": "namjoon",
-        "x": "Yoongi told me about July. A sophomore on the floor at the sea house, and Jimin wouldn’t take her to hospital."
+        "x": "A sophomore on the floor at the sea house, and Jimin wouldn’t take her to hospital. He sat on that for a year and a half."
       },
       {
         "d": 4,
@@ -850,7 +867,7 @@
       {
         "d": 2,
         "me": "namjoon",
-        "x": "Taehyung told me why he said he was alone that night. He wanted Jungkook kept out of it."
+        "x": "He told us he was studying on his own. He just wanted Jungkook kept out of it."
       },
       {
         "d": 4,
@@ -873,7 +890,7 @@
       {
         "d": 2,
         "me": "namjoon",
-        "x": "Hoseok finally said it. Jimin would shut him down in front of the others, and Hoseok would be the one to say sorry."
+        "x": "It took him long enough to say it. Jimin would shut him down in front of the others, and he’d be the one saying sorry."
       },
       {
         "d": 4,
@@ -891,6 +908,10 @@
       "view:d_cctv_2025"
     ],
     "do": [
+      {
+        "d": 1,
+        "clock": "2026-02-21T09:10"
+      },
       {
         "d": 2,
         "me": "namjoon",
@@ -910,16 +931,15 @@
     "when": [
       "ask_round2",
       "c:dl_round2",
-      "lead_jae_reported|lead_mingyu_reported",
-      "!lead_jae_open|lead_jae_reported",
-      "!lead_mingyu_open|lead_mingyu_reported",
-      "!lead_jae_reported|!lead_mingyu_reported"
+      "!ask_round2_next",
+      "lead_jae_reported",
+      "!lead_mingyu_open"
     ],
     "do": [
       {
         "d": 3,
         "msg": "namjoon",
-        "x": "That leaves the other one from the footage.",
+        "x": "Back to the footage, then. That leaves Mingyu.",
         "flag": "ask_round2_next"
       }
     ]
@@ -939,6 +959,12 @@
         "x": "I want Mingyu’s phone."
       },
       {
+        "d": 2,
+        "msg": "namjoon",
+        "x": "I’ll call his parents.",
+        "clock": "2026-02-24T18:50"
+      },
+      {
         "d": 4,
         "msg": "namjoon",
         "x": "His mother has signed the consent. It’s in the case."
@@ -947,6 +973,40 @@
         "d": 2,
         "device": "mingyu",
         "x": "Kim Mingyu’s iPhone: limited extraction added to the case."
+      }
+    ]
+  },
+  "e_round2_next_jae": {
+    "id": "e_round2_next_jae",
+    "order": 22.15,
+    "when": [
+      "ask_round2",
+      "c:dl_round2",
+      "!ask_round2_next",
+      "lead_mingyu_reported",
+      "!lead_jae_open"
+    ],
+    "do": [
+      {
+        "d": 3,
+        "msg": "namjoon",
+        "x": "Back to the footage, then. That leaves Jaehyun.",
+        "flag": "ask_round2_next"
+      }
+    ]
+  },
+  "e_sehyun_silence": {
+    "id": "e_sehyun_silence",
+    "order": 5.5,
+    "when": [
+      "req:r_inst",
+      "!c:dl_sehyun",
+      "!ev:e_confront"
+    ],
+    "do": [
+      {
+        "d": 0,
+        "flag": "nj_doubt2"
       }
     ]
   }
