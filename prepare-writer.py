@@ -54,7 +54,7 @@ projection = (root / 'src/reader-release.js').read_text()
 portable = '<script id="private-reader-export">' + projection + '\nwindow.NS.author.readerTemplate=' + json.dumps(release, ensure_ascii=False).replace('<','\\u003c') + ';</script>'
 (root / 'studio.html').write_text(studio_source.replace('</body>', portable + '\n</body>'), encoding='utf-8')
 assert "NS_LOCAL_STUDIO = true" in js
-gh = (root / "writer-github.js").read_text(encoding="utf-8")
+gh = (root / "writer-merge.js").read_text(encoding="utf-8") + "\n" + (root / "writer-github.js").read_text(encoding="utf-8")
 replace("</body>", portable + '\n<script id="writer-inline">' + js + '</script>\n<script id="writer-github">' + gh + '</script>\n</body>')
 
 out = root / "writer-preview"

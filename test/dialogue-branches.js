@@ -12,7 +12,7 @@ function game() {
   const ok = q => [].concat(q || []).every(c => String(c).split('|').some(x => x[0] === '!' ? !flags.has(x.slice(1)) : !x.startsWith('iv:') || flags.has(x)));
   const NS = {
     S: { iv: {}, savedOrder: [], evidenceUsed: {} }, M: {}, apps: { evidence: { act: {}, render() {}, after() {} } },
-    ui: { actions: {}, closeLayer() {}, rerender() {}, sound() {}, toast() {} }, h: { nav: () => '', empty: () => '', av: () => '' },
+    ui: { actions: {}, closeLayer() {}, rerender() {}, sound() {}, toast() {} }, h: { nav: () => '', empty: () => '', av: () => '', portrait: () => '' },
     view: x => x, big: () => '', esc: x => String(x ?? ''), tr: x => x, char: name => ({ name }), ic: {}, save() {},
     rec: (t, id) => t === 'interviews' ? interviews[id] : null, okReal: ok, list: () => Object.values(interviews),
     markEvidenceUsed() {}, flag: k => flags.add(k), has: k => flags.has(k), itemInfo: k => ({ title: k })

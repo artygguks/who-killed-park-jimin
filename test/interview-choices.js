@@ -10,7 +10,7 @@ const NS = {
   S: { iv: {}, savedOrder: [], evidenceUsed: {} }, M: { caseNo: 'QA' },
   apps: { evidence: { act: {}, render() {}, after() {} } },
   ui: { actions: {}, closeLayer() {}, rerender() {}, sound() {}, toast() {} },
-  h: { nav: () => '', empty: () => '', av: () => '' },
+  h: { nav: () => '', empty: () => '', av: () => '', portrait: () => '' },
   view: x => x, big: () => '', esc: x => String(x ?? ''), tr: x => x,
   char: name => ({ name }), ic: {}, save() {},
   rec: (table, id) => table === 'interviews' ? interviews[id] : null,

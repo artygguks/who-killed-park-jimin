@@ -8,7 +8,8 @@
     "known": "introDone",
     "bio": "Son of Seoul’s mayor, Park Geunhee. Charismatic, admired, the centre of every room.",
     "id": "jimin",
-    "avatar": "media/avatar-jimin.webp"
+    "avatar": "media/avatar-jimin.webp",
+    "portrait": "media/portrait-jimin-663a7662.webp"
   },
   "hoseok": {
     "name": "Jung Hoseok",
@@ -18,7 +19,8 @@
     "color": "#f2b84b",
     "known": "saved:m:c_jh:lib|seen:m:c_jh:lib|saved:m:c_jh:here|seen:m:c_jh:here|heard:a_int_hoseok",
     "id": "hoseok",
-    "avatar": "media/avatar-hoseok.webp"
+    "avatar": "media/avatar-hoseok.webp",
+    "portrait": "media/portrait-hoseok-e324dcf4.webp"
   },
   "taehyung": {
     "name": "Kim Taehyung",
@@ -28,7 +30,8 @@
     "color": "#6f8f7a",
     "known": "heard:a_int_tae|saved:m:c_jt:end|seen:m:c_jt:end|saved:m:c_center:down|seen:m:c_center:down",
     "id": "taehyung",
-    "avatar": "media/avatar-taehyung.webp"
+    "avatar": "media/avatar-taehyung.webp",
+    "portrait": "media/portrait-taehyung-88f34a9a.webp"
   },
   "jungkook": {
     "name": "Jeon Jungkook",
@@ -38,7 +41,8 @@
     "color": "#5f7fb8",
     "known": "heard:a_int_jk|saved:m:c_center:post|seen:m:c_center:post",
     "id": "jungkook",
-    "avatar": "media/avatar-jungkook.webp"
+    "avatar": "media/avatar-jungkook.webp",
+    "portrait": "media/portrait-jungkook-c5503909.webp"
   },
   "yoongi": {
     "name": "Min Yoongi",
@@ -48,7 +52,8 @@
     "color": "#8a8f98",
     "known": "heard:a_int_yoongi|saved:m:c_yoongi:favors|seen:m:c_yoongi:favors|saved:m:c_yoongi:wait|seen:m:c_yoongi:wait",
     "id": "yoongi",
-    "avatar": "media/avatar-yoongi.webp"
+    "avatar": "media/avatar-yoongi.webp",
+    "portrait": "media/portrait-yoongi-3bac1d54.webp"
   },
   "sehyun": {
     "name": "Choi Sehyun",
@@ -68,7 +73,8 @@
     "known": "introDone",
     "bio": "Lead detective on Case 2026-HS-0211. Calm, exacting, twelve years in.",
     "id": "seokjin",
-    "avatar": "media/avatar-seokjin.webp"
+    "avatar": "media/avatar-seokjin.webp",
+    "portrait": "media/portrait-seokjin-a0e002de.webp"
   },
   "namjoon": {
     "name": "Kim Namjoon",
@@ -79,7 +85,8 @@
     "known": "introDone",
     "bio": "Detective, Seokjin’s partner for three years. Methodical. Asks the questions nobody else wants asked.",
     "id": "namjoon",
-    "avatar": "media/avatar-namjoon.webp"
+    "avatar": "media/avatar-namjoon.webp",
+    "portrait": "media/portrait-namjoon-75524453.webp"
   },
   "kang": {
     "name": "Kang Minho",

@@ -73,3 +73,27 @@ jobs:
           path: writer-preview
           retention-days: 30
           overwrite: true
+  # The private Writer is built by Render from its own branch. Without this step it keeps showing the old
+  # pictures and texts after every publish. Merge only: never a force push. A failure here is reported
+  # but does not undo or mark as failed the Reader update that has just succeeded.
+  sync-writer:
+    needs: deploy
+    runs-on: ubuntu-latest
+    continue-on-error: true
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          ref: chatgpt/private-writer-hosting
+          fetch-depth: 0
+      - name: Merge the published version into the private Writer branch
+        env:
+          PUBLISHED: ${{ github.sha }}
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git merge --no-edit "$PUBLISHED" || { echo '::warning title=Private Writer not updated::Merge main into chatgpt/private-writer-hosting by hand.'; exit 1; }
+          # The Writer must hold exactly the published story, code and pictures. Only its hosting files may differ.
+          git diff --exit-code --stat "$PUBLISHED" HEAD -- content media src localization || { echo '::warning title=Private Writer not updated::It differs from the published version.'; exit 1; }
+          git push origin HEAD:chatgpt/private-writer-hosting || { echo '::warning title=Private Writer not updated::The branch could not be pushed; merge main into it by hand.'; exit 1; }
