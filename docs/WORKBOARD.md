@@ -56,6 +56,8 @@ Order of work, from the author's priorities: story faithfulness â†’ chronology â
 
 ## Done
 
+- Trilingual audit, January 2027, #204 (contains #203). [Report](audit-2027/AUDIT-REPORT.md), [second reading](audit-2027/SECOND-READING.md), [register](audit-2027/FIELD-REGISTER.tsv).
+
 - #191 Shared Instagram/X avatars: explicit account pairs, shared Writer editing, and conflict protection. Existing Instagram images are the initial reference; IDs, contact pictures and anonymous profiles stay separate.
 
 - #141 Large views retain the #137 display enhancement after Instagram swipes and Evidence filmstrip selections.

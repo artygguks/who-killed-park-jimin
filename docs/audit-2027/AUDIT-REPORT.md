@@ -4,13 +4,17 @@ Branch `claude/trilingual-field-audit`, based on `main` at `36c4e81` and merged 
 
 ## Coverage
 
-6,159 fields: 4,945 story fields and 1,214 interface strings. Every one was read in English, French and Spanish as the Reader shows it, author edits included, by Claude. Status per field: `FIELD-REGISTER.tsv`. Any later change to a text returns it to Pending.
+6,160 fields: 4,945 story fields and 1,215 interface strings. Each was read twice in English, French and Spanish, as the Reader shows it, by two different readers, and every later correction was read again. Claude did the first reading. The second was done by ChatGPT for 2,885 fields and by separate Claude readers for 3,275. ChatGPT has not approved the release. Details per field: `FIELD-REGISTER.tsv`. Findings and decisions: `SECOND-READING.md`.
 
-Independent cross-review is **not complete**. 3,536 fields were read by both of us with the same final text. Still to cross-review: conversations, interviews, documents, deduction, hints, dialogues, events, requests, and the fields edited since.
+A changed text returns to Pending by itself.
 
-What the register does not count: song titles and artists, media credits, account names and addresses (read, never translated), and lettering inside uploaded photographs.
+Not counted as fields: song titles and artists, media credits, account names, addresses, file names, and lettering inside uploaded photographs. A crawl (`test/browser/language-crawl.spec.js`) finishes the game and then opens every app and presses every control on every phone. It also returns each visible string no field accounts for. Those lists were read, and they led to the interface fixes below.
 
 ## Main corrections
+
+- Evidence → Compare showed whole documents in English in the French and Spanish games. Calendar times, message previews ("You:"), document labels in chats, recovered photos and one placeholder had the same problem.
+- Changing a post's date or author in the Writer used to drop its translations. They now stay.
+- 191 uploads were described only as "Instagram photo", and 16 more by one word. Each has a real description in three languages, checked against the picture by another reader.
 
 - A last-step hint said "the other two" when three suspects were meant. A player following it would have been stuck. Fixed in three languages.
 - The epilogue and the ending disagreed about where Seokjin's phone, badge, gun and letter were left.

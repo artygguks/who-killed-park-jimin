@@ -30,7 +30,7 @@ async function crawl(page) {
       for (const im of os.querySelectorAll('img')) if (im.complete && !im.naturalWidth && im.getAttribute('src')) note('broken', im.getAttribute('src').slice(0, 120), where);
     };
     const skip = /^(back|home|restart|import|export|lang|setLang|erase|studio|call|dial|play|seek|speed|audio|wipe|reset|new|signout|extern)/i;
-    // LIST=1 also returns every visible string that no reviewed field accounts for.
+    // The report also lists every visible string that no reviewed field accounts for.
     const known = new Set(), loose = {}; for (const e of NS.catalog.entries().values()) for (const part of String(e[lang] || e.en).split('\n')) known.add(same(part)); for (const k of Object.keys(pack.ui.es)) known.add(same(NS.tr(k)));
     let screens = 0;
     for (const dv of Object.values(NS.ST.devices).filter(d => NS.devAuthorized(d.id))) {
