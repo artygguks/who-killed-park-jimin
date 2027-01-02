@@ -20,10 +20,10 @@
   function savePub(p) { put(LS.pub, Object.keys(p).length ? JSON.stringify(p) : ''); }
 
   /* A picture published a minute ago is on GitHub but not yet inside this Writer's own copy. */
-  var safeUrl = NS.safeUrl;
+  var safeUrl = NS.safeUrl, beside = new Set(window.NS_SEPARATE_MEDIA || []);
   NS.safeUrl = function (u) {
     var url = safeUrl(u);
-    if (!/^media\/writer-[a-z0-9_-]+\.(?:webp|jpe?g|png)$/i.test(url)) return url;
+    if (beside.has(url) || !/^media\/writer-[a-z0-9_-]+\.(?:webp|jpe?g|png)$/i.test(url)) return url;
     var c = conf();
     return 'https://raw.githubusercontent.com/' + c.repo + '/' + encodeURIComponent(c.branch) + '/' + url;
   };
@@ -31,7 +31,7 @@
   /* Ask GitHub which pictures really exist, so the Missing photos panel never reports one that is only newer than this build. */
   function checkMedia() {
     var used = mediaIn(NS.ST, new Set()), here = window.NS_EMBEDDED_MEDIA || {};
-    if (Array.from(used).every(function (p) { return Object.prototype.hasOwnProperty.call(here, p); })) return Promise.resolve();
+    if (Array.from(used).every(function (p) { return beside.has(p) || Object.prototype.hasOwnProperty.call(here, p); })) return Promise.resolve();
     var c = conf();
     return fetch('https://api.github.com/repos/' + c.repo + '/git/trees/' + encodeURIComponent(c.branch) + '?recursive=1').then(function (r) { return r.ok ? r.json() : null; }).then(function (t) {
       if (!t || t.truncated) return;
