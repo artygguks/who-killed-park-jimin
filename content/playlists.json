@@ -4,13 +4,13 @@
     "device": "jimin",
     "title": "library",
     "description": "for getting through senior study",
+    "t": "2025-08-03T17:00",
+    "color": "#7e475a",
+    "collaborators": [],
     "fr": {
       "title": "bibli",
       "description": "pour tenir jusqu’à la fin de l’étude"
     },
-    "t": "2025-08-03T17:00",
-    "color": "#7e475a",
-    "collaborators": [],
     "tracks": [
       {
         "id": "pl_j_practice_t1",
@@ -19,7 +19,9 @@
         "album": "Dangerous Woman",
         "year": 2016,
         "added": "2025-08-03T17:00",
-        "addedBy": "jimin"
+        "addedBy": "jimin",
+        "cover": "media/writer-24aff6b9a06e55d7.jpg",
+        "artistImage": "media/writer-76ae5927bba274b0.jpg"
       },
       {
         "id": "pl_j_practice_t2",
@@ -28,7 +30,8 @@
         "album": "Aquarius",
         "year": 2014,
         "added": "2025-08-03T17:02",
-        "addedBy": "jimin"
+        "addedBy": "jimin",
+        "cover": "media/writer-0055e57d91eb158b.jpg"
       },
       {
         "id": "pl_j_practice_t3",
@@ -37,7 +40,9 @@
         "album": "RENAISSANCE",
         "year": 2022,
         "added": "2025-08-03T17:04",
-        "addedBy": "jimin"
+        "addedBy": "jimin",
+        "cover": "media/writer-dea6ee45aad8420b.jpg",
+        "artistImage": "media/writer-73db0e0ce4205575.jpg"
       },
       {
         "id": "pl_j_practice_t4",
@@ -46,7 +51,8 @@
         "album": "After Hours",
         "year": 2020,
         "added": "2025-08-03T17:07",
-        "addedBy": "jimin"
+        "addedBy": "jimin",
+        "cover": "media/writer-45195ccc46e51679.jpg"
       },
       {
         "id": "pl_j_practice_t5",
@@ -55,7 +61,9 @@
         "album": "Radical Optimism",
         "year": 2024,
         "added": "2025-08-03T17:10",
-        "addedBy": "jimin"
+        "addedBy": "jimin",
+        "cover": "media/writer-a3bd8b98243222c4.jpg",
+        "artistImage": "media/writer-3601bd4b75841939.jpg"
       },
       {
         "id": "pl_j_practice_t6",
@@ -64,7 +72,8 @@
         "album": "PCD",
         "year": 2005,
         "added": "2025-08-03T17:14",
-        "addedBy": "jimin"
+        "addedBy": "jimin",
+        "cover": "media/writer-b02f7504ef680e18.jpg"
       },
       {
         "id": "pl_j_practice_t7",
@@ -73,7 +82,8 @@
         "album": "4",
         "year": 2011,
         "added": "2025-08-12T19:41",
-        "addedBy": "jimin"
+        "addedBy": "jimin",
+        "cover": "media/writer-8b428957e3c2c03e.jpg"
       },
       {
         "id": "pl_j_practice_t8",
@@ -82,7 +92,8 @@
         "album": "Planet Her",
         "year": 2021,
         "added": "2025-09-04T20:08",
-        "addedBy": "jimin"
+        "addedBy": "jimin",
+        "cover": "media/writer-d478312f800b5a72.jpg"
       },
       {
         "id": "pl_j_practice_t9",
@@ -91,7 +102,8 @@
         "album": "Future Nostalgia",
         "year": 2020,
         "added": "2025-10-19T13:22",
-        "addedBy": "jimin"
+        "addedBy": "jimin",
+        "cover": "media/writer-d00734859aa3ae79.jpg"
       },
       {
         "id": "pl_j_practice_t10",
@@ -100,7 +112,8 @@
         "album": "Quantum Baby",
         "year": 2024,
         "added": "2025-11-03T16:47",
-        "addedBy": "jimin"
+        "addedBy": "jimin",
+        "cover": "media/writer-1a2a8d7b19ef68a6.jpg"
       },
       {
         "id": "pl_j_practice_t11",
@@ -109,7 +122,8 @@
         "album": "DAMN.",
         "year": 2017,
         "added": "2025-12-05T18:12",
-        "addedBy": "jimin"
+        "addedBy": "jimin",
+        "cover": "media/writer-5c892c4db81771d8.jpg"
       },
       {
         "id": "pl_j_practice_t12",
@@ -118,22 +132,25 @@
         "album": "Dangerously in Love",
         "year": 2003,
         "added": "2026-01-19T17:56",
-        "addedBy": "jimin"
+        "addedBy": "jimin",
+        "cover": "media/writer-596368c149ec9af4.jpg"
       }
-    ]
+    ],
+    "cover": "media/writer-bee99fcd88ab36f9.jpg"
   },
   "pl_j_commute": {
     "id": "pl_j_commute",
     "device": "jimin",
     "title": "on the way",
     "description": "Jihyun gets one skip per bus ride. one.",
+    "t": "2025-09-10T08:00",
+    "color": "#355f63",
+    "collaborators": [],
     "fr": {
       "title": "dans les transports",
       "description": "Jihyun peut passer UNE chanson par trajet. une."
     },
-    "t": "2025-09-10T08:00",
-    "color": "#355f63",
-    "collaborators": [],
+    "cover": "media/writer-724f3453ac4a9ecf.jpg",
     "tracks": [
       {
         "id": "pl_j_commute_t1",
@@ -142,7 +159,9 @@
         "album": "SOS",
         "year": 2022,
         "added": "2025-09-10T08:00",
-        "addedBy": "jimin"
+        "addedBy": "jimin",
+        "cover": "media/writer-eef6ff3d61fc4c7e.jpg",
+        "artistImage": "media/writer-926204076418c386.jpg"
       },
       {
         "id": "pl_j_commute_t2",
@@ -151,7 +170,8 @@
         "album": "Blonde",
         "year": 2016,
         "added": "2025-09-10T08:02",
-        "addedBy": "jimin"
+        "addedBy": "jimin",
+        "cover": "media/writer-a9b918d91b4c108f.jpg"
       },
       {
         "id": "pl_j_commute_t3",
@@ -160,7 +180,9 @@
         "album": "NewJeans 'OMG' - Single",
         "year": 2023,
         "added": "2025-09-10T08:04",
-        "addedBy": "jimin"
+        "addedBy": "jimin",
+        "cover": "media/writer-994878f5d1434707.jpg",
+        "artistImage": "media/writer-afe06cad185d1be1.jpg"
       },
       {
         "id": "pl_j_commute_t4",
@@ -169,7 +191,8 @@
         "album": "SOS",
         "year": 2022,
         "added": "2025-09-10T08:07",
-        "addedBy": "jimin"
+        "addedBy": "jimin",
+        "cover": "media/writer-eef6ff3d61fc4c7e.jpg"
       },
       {
         "id": "pl_j_commute_t5",
@@ -178,7 +201,8 @@
         "album": "Future Nostalgia",
         "year": 2020,
         "added": "2025-09-10T08:10",
-        "addedBy": "jimin"
+        "addedBy": "jimin",
+        "cover": "media/writer-d00734859aa3ae79.jpg"
       },
       {
         "id": "pl_j_commute_t6",
@@ -187,7 +211,8 @@
         "album": "Get Up",
         "year": 2023,
         "added": "2025-09-17T07:43",
-        "addedBy": "jimin"
+        "addedBy": "jimin",
+        "cover": "media/writer-c0d61613477ef0f5.jpg"
       },
       {
         "id": "pl_j_commute_t7",
@@ -196,7 +221,8 @@
         "album": "Sin Miedo (del Amor y Otros Demonios)",
         "year": 2020,
         "added": "2025-10-06T08:18",
-        "addedBy": "jimin"
+        "addedBy": "jimin",
+        "cover": "media/writer-00d40511ca3c9cde.jpg"
       },
       {
         "id": "pl_j_commute_t8",
@@ -205,7 +231,8 @@
         "album": "Flower Boy",
         "year": 2017,
         "added": "2025-12-11T16:32",
-        "addedBy": "jimin"
+        "addedBy": "jimin",
+        "cover": "media/writer-52eeec61d6cc7353.jpg"
       }
     ]
   },
@@ -562,13 +589,13 @@
     "device": "jimin",
     "title": "on repeat",
     "description": "this was supposed to be temporary",
+    "t": "2025-11-08T22:16",
+    "color": "#744c30",
+    "collaborators": [],
     "fr": {
       "title": "en boucle",
       "description": "à la base c’était provisoire"
     },
-    "t": "2025-11-08T22:16",
-    "color": "#744c30",
-    "collaborators": [],
     "tracks": [
       {
         "id": "pl_j_repeat_t1",
@@ -577,7 +604,8 @@
         "album": "eternal sunshine",
         "year": 2024,
         "added": "2025-11-08T22:16",
-        "addedBy": "jimin"
+        "addedBy": "jimin",
+        "cover": "media/writer-4be500fab0e10e3d.jpg"
       },
       {
         "id": "pl_j_repeat_t2",
@@ -586,7 +614,8 @@
         "album": "THINK LATER",
         "year": 2023,
         "added": "2025-11-09T09:10",
-        "addedBy": "jimin"
+        "addedBy": "jimin",
+        "cover": "media/writer-b48bed94af323c28.jpg"
       },
       {
         "id": "pl_j_repeat_t3",
@@ -595,7 +624,8 @@
         "album": "HIT ME HARD AND SOFT",
         "year": 2024,
         "added": "2025-11-19T22:06",
-        "addedBy": "jimin"
+        "addedBy": "jimin",
+        "cover": "media/writer-619bfe7f71e0eda6.jpg"
       },
       {
         "id": "pl_j_repeat_t4",
@@ -604,7 +634,8 @@
         "album": "Short n' Sweet",
         "year": 2024,
         "added": "2025-12-03T18:41",
-        "addedBy": "jimin"
+        "addedBy": "jimin",
+        "cover": "media/writer-79892309257c018f.jpg"
       },
       {
         "id": "pl_j_repeat_t5",
@@ -613,7 +644,8 @@
         "album": "rosie",
         "year": 2024,
         "added": "2025-12-08T08:16",
-        "addedBy": "jimin"
+        "addedBy": "jimin",
+        "cover": "media/writer-426f01bfd4955f45.jpg"
       },
       {
         "id": "pl_j_repeat_t6",
@@ -622,9 +654,11 @@
         "album": "4",
         "year": 2011,
         "added": "2026-01-05T20:26",
-        "addedBy": "jimin"
+        "addedBy": "jimin",
+        "cover": "media/writer-8b428957e3c2c03e.jpg"
       }
-    ]
+    ],
+    "cover": "media/writer-3f0ba96e7c1ddf79.jpg"
   },
   "pl_t_jazz": {
     "id": "pl_t_jazz",
