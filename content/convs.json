@@ -799,7 +799,7 @@
         "id": "perilla4",
         "f": "jimin",
         "t": "2026-01-31T08:46",
-        "x": "lol i asked for seconds"
+        "x": "lol tell him to save me some"
       },
       {
         "id": "n1",
@@ -898,7 +898,7 @@
         "id": "n1",
         "f": "mayor",
         "t": "2025-12-19T22:41",
-        "x": "Kang called about the council budget. Well done. Send the figures through by Friday."
+        "x": "Kang called about the council budget. Well done. Send the figures through by Monday."
       },
       {
         "id": "n2",
@@ -3364,13 +3364,13 @@
       {
         "id": "n1",
         "f": "minho_r",
-        "t": "2024-09-03T23:40",
+        "t": "2024-09-04T01:02",
         "x": "sehyun. 1am. turn the lamp off please"
       },
       {
         "id": "n2",
         "f": "sehyun",
-        "t": "2024-09-03T23:41",
+        "t": "2024-09-04T01:03",
         "x": "SORRY SORRY nearly done"
       },
       {
@@ -3425,7 +3425,7 @@
         "id": "n6",
         "f": "minho_r",
         "t": "2025-02-08T22:15",
-        "x": "hey you're still awake? want me to put the lamp on"
+        "x": "hey are you awake? want me to put the lamp on"
       },
       {
         "id": "n7",
@@ -4167,7 +4167,7 @@
         "id": "n9",
         "f": "namjoon",
         "t": "2026-03-23T12:52",
-        "x": "Did you get a chance to speak to her afterwards?",
+        "x": "Did you get to talk to her after?",
         "req": "ending:canon|ending:alt"
       }
     ],
@@ -4331,6 +4331,24 @@
         "x": "I'll look in the morning."
       },
       {
+        "id": "door1",
+        "f": "namjoon",
+        "t": "2026-03-05T02:52",
+        "x": "Are you awake?"
+      },
+      {
+        "id": "door2",
+        "f": "namjoon",
+        "t": "2026-03-05T02:53",
+        "x": "I'm outside your door."
+      },
+      {
+        "id": "door3",
+        "f": "namjoon",
+        "t": "2026-03-05T02:54",
+        "x": "Open it, Seokjin."
+      },
+      {
         "id": "n3",
         "f": "namjoon",
         "t": "2026-03-05T03:58",
@@ -4401,7 +4419,7 @@
         "id": "n6",
         "t": "2026-02-12T09:21",
         "f": "reporter",
-        "x": "Understood, thank you."
+        "x": "Will do, thanks."
       },
       {
         "id": "n6b",
@@ -4419,7 +4437,7 @@
         "id": "n6d",
         "t": "2026-02-12T14:32",
         "f": "reporter",
-        "x": "Understood."
+        "x": "Alright. Thanks anyway."
       },
       {
         "id": "n7",
@@ -4989,7 +5007,7 @@
         "id": "n5",
         "t": "2026-02-20T23:44",
         "f": "namjoon",
-        "x": "Received, thank you. I'll review it now."
+        "x": "Got it, thank you. I'll look at it now."
       }
     ],
     "id": "c_sms_nj_lab"

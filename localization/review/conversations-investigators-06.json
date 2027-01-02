@@ -314,7 +314,7 @@
       "es": "dijeron su nombre. en voz alta. en esa sala"
     },
     "n9": {
-      "source": "Did you get a chance to speak to her afterwards?",
+      "source": "Did you get to talk to her after?",
       "fr": "Tu as pu lui parler après ?",
       "es": "¿Pudiste hablar con ella después?"
     }
@@ -432,6 +432,21 @@
       "fr": "Je regarderai demain matin.",
       "es": "Las veré por la mañana."
     },
+    "door1": {
+      "source": "Are you awake?",
+      "fr": "Tu dors ?",
+      "es": "¿Estás despierto?"
+    },
+    "door2": {
+      "source": "I'm outside your door.",
+      "fr": "Je suis devant ta porte.",
+      "es": "Estoy delante de tu puerta."
+    },
+    "door3": {
+      "source": "Open it, Seokjin.",
+      "fr": "Ouvre, Seokjin.",
+      "es": "Abre, Seokjin."
+    },
     "n3": {
       "source": "I need time.",
       "fr": "J'ai besoin de temps.",
@@ -449,8 +464,8 @@
     },
     "n6": {
       "source": "Seokjin?",
-      "fr": "Seokjin?",
-      "es": "Seokjin?"
+      "fr": "Seokjin ?",
+      "es": "¿Seokjin?"
     }
   },
   "c_x_press": {
@@ -480,9 +495,9 @@
       "es": "Atribuya esa información al colegio. No procede de nosotros."
     },
     "n6": {
-      "source": "Understood, thank you.",
-      "fr": "Je comprends, merci.",
-      "es": "Entendido, gracias."
+      "source": "Will do, thanks.",
+      "fr": "D'accord, merci.",
+      "es": "De acuerdo, gracias."
     },
     "n6b": {
       "source": "Off the record, have you seen the thread claiming someone switched the cameras off? Parents are forwarding it to us.",
@@ -495,9 +510,9 @@
       "es": "Tiene el comunicado del colegio. No tengo nada que añadir."
     },
     "n6d": {
-      "source": "Understood.",
-      "fr": "Compris.",
-      "es": "Entendido."
+      "source": "Alright. Thanks anyway.",
+      "fr": "D'accord. Merci quand même.",
+      "es": "Vale. Gracias de todas formas."
     },
     "n7": {
       "source": "We're due to publish a story about the February 2025 footage this morning. If you'd like to respond before publication, please let me know.",
@@ -599,9 +614,9 @@
       "es": "Está en el servidor con el número de expediente de 2025. El original permanece precintado"
     },
     "n5": {
-      "source": "Received, thank you. I'll review it now.",
-      "fr": "Bien reçu, merci. Je vais le consulter.",
-      "es": "Recibido, gracias. Lo revisaré ahora."
+      "source": "Got it, thank you. I'll look at it now.",
+      "fr": "Bien reçu, merci. Je regarde ça tout de suite.",
+      "es": "Recibido, gracias. Lo miro ahora mismo."
     }
   },
   "c_sms_nj_guard": {
