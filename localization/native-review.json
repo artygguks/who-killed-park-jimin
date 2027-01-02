@@ -6,5 +6,125 @@
   "posts/po6_u8/cmts/0/x": {
     "legacy": "on tourne littéralement à chaque fois",
     "display": "on fait tourner à chaque fois je te signale"
+  },
+  "posts/po6_u1/x": {
+    "legacy": "les anses sont en train de mourir",
+    "display": "les anses sont au bout de leur vie"
+  },
+  "posts/po_sy_weekend/x": {
+    "legacy": "enfin un jour de repos",
+    "display": "enfin un jour de libre"
+  },
+  "rposts/rp_first_reports/comments/@first_follow/body": {
+    "legacy": "je suis, merci de garder une trace de tout ça",
+    "display": "je suis le fil, merci pour le suivi"
+  },
+  "rposts/rp_camera_gap/comments/@camera_scope/body": {
+    "legacy": "Non. Le Courier a corrigé ça à 11 h 40. Seulement les caméras de l’accès au toit du bâtiment principal. L’école dit que l’entrée et l’internat fonctionnaient.",
+    "display": "Non. Le Courier a corrigé ça à 11 h 40. Seulement les caméras de l’accès au toit du bâtiment principal. D’après le lycée, celles des entrées fonctionnaient."
+  },
+  "rposts/rp_resignation/comments/@resign_questions/body": {
+    "legacy": "20 caméras et pas une seule question à laquelle il a répondu. incroyable",
+    "display": "20 caméras et il a répondu à aucune question. incroyable"
+  },
+  "rposts/rp_arrest/comments/@arrest_reread/body": {
+    "legacy": "j’ai relu mes anciens commentaires et j’ai vraiment envie d’en supprimer la moitié. j’étais tellement putain de sûr de moi",
+    "display": "j’ai relu mes anciens commentaires et j’ai vraiment envie d’en supprimer la moitié. putain j’étais tellement sûr de moi"
+  },
+  "rposts/rp_arrest/comments/@arrest_right_wrong/body": {
+    "legacy": "Bon. J'avais raison sur le fait que c'était pas un accident et complètement tort sur la personne.",
+    "display": "Bon. J’avais raison, c’était pas un accident. Par contre je me suis complètement planté sur l’identité du coupable."
+  },
+  "rposts/rp_arrest/comments/@arrest_notice/body": {
+    "legacy": "l’école avait mis la panne des caméras sur son site le 3 février. n’importe qui pouvait le lire. j’y repense sans arrêt.",
+    "display": "le lycée avait publié l’avis de panne des caméras sur son propre site le 3 février. n’importe qui pouvait le lire. j’y repense sans arrêt."
+  },
+  "rposts/rp_footage_report/comments/@footage_who/body": {
+    "legacy": "Alors qui a envoyé le signalement ? Quelqu’un connaissait un serveur de sauvegarde dont « peu de gens connaissaient l’existence ».",
+    "display": "Mais qui a envoyé le signalement ? Quelqu’un connaissait un serveur de sauvegarde dont « peu de gens connaissaient l’existence »."
+  },
+  "rposts/rp_footage_report/comments/@footage_accountability/body": {
+    "legacy": "Trois jours. Les gens répétaient qu'il fallait attendre les autorités parce qu'elles en savaient plus que nous. Cet argument passe beaucoup moins bien pour moi maintenant.",
+    "display": "Trois jours. Les gens répétaient qu’il fallait attendre les autorités parce qu’elles en savaient plus que nous. J’ai beaucoup plus de mal avec cet argument maintenant."
+  },
+  "rposts/rp_memorial_plaque/body": {
+    "legacy": "Six mois plus tard. Une plaque en bronze pour Choi Sehyun dans le hall principal, une politique anti-harcèlement de quarante pages, un conseiller pour les boursiers. Le Courier dit aussi que l’enquête sur Park Jimin a été classée en mars. Aucun signe d’acte criminel.",
+    "display": "Six mois plus tard. Une plaque en bronze pour Choi Sehyun dans le hall principal, un protocole de quarante pages contre le harcèlement, un psychologue pour les boursiers. Le Courier indique aussi que l’enquête sur Park Jimin a été classée en mars. Aucun signe d’acte criminel."
+  },
+  "rposts/rp_october_trial/comments/@trial_divided/body": {
+    "legacy": "C'est devenu un énorme sujet de dispute dans ma famille. Mon oncle pense que l'inspecteur devrait même pas passer en procès et ma tante lui parle pratiquement plus.",
+    "display": "Ça a créé une sacrée dispute dans ma famille. Mon oncle pense que l’inspecteur devrait même pas être jugé et ma tante lui parle pratiquement plus."
+  },
+  "rposts/rp_family_letter/comments/@family_letter_scope/body": {
+    "legacy": "Lisez la phrase en entier. L’école « considère qu’il s’agit d’un tragique accident pendant que la police mène son enquête ». C’est le mot de l’école. La seule phrase de la police, où que ce soit, reste « n’écarte aucune piste ».",
+    "display": "Lisez la phrase en entier. Le lycée écrit : « Nous considérons qu'il s'agit d'un accident tragique dans l'attente des conclusions de l'enquête de police. » Ça vient du lycée. La seule chose qu’ait dite la police, c’est qu’elle n’écartait aucune piste."
+  },
+  "rposts/rp_family_letter/comments/@family_letter_defend/body": {
+    "legacy": "Parent ici. Je parcourrais ce mail pour savoir où est mon enfant et quand je peux venir le chercher. Je m'attendrais pas à y trouver le rapport de police.",
+    "display": "Je suis parent. Ce qui m’intéresserait dans ce mail, c’est de savoir où est mon enfant et quand je peux aller le chercher. Je m’attendrais pas à y trouver le rapport de police."
+  },
+  "rposts/rp_facilities_notice/body": {
+    "legacy": "Le Courier cite un avis de l’école. Le voici. Il est daté du 3 février et dit que la panne a été signalée le 1er. J’avais mélangé les dates dans mon post d’hier, donc : la source directe.",
+    "display": "Le Courier cite un avis du lycée. Le voici. Il est daté du 3 février et précise que la panne a été signalée le 1er. Je m’étais emmêlé dans les dates dans mon post d’hier, donc voici la source."
+  },
+  "rposts/rp_weekend_sources/comments/@weekend_lurk/body": {
+    "legacy": "je mets ça en favori. mon groupe c’est le chaos actuellement",
+    "display": "je garde ça en favori. c'est le chaos sur mon groupe en ce moment"
+  },
+  "rposts/rp_weekend_sources/comments/@weekend_politics/body": {
+    "legacy": "Quelqu’un a fini par répondre au fil sur le budget ? Il s’est calmé mais personne n’y a vraiment répondu.",
+    "display": "Quelqu’un a fini par répondre au fil sur le budget ? Le fil est retombé mais personne n’a vraiment répondu."
+  },
+  "rposts/rp_weekend_sources/comments/@weekend_politics_source/body": {
+    "legacy": "Une séance budgétaire le même jour c'est pas un lien. Quelqu'un a trouvé autre chose que la date ?",
+    "display": "Une séance budgétaire le même jour, ça prouve pas qu’il y a un lien. Quelqu’un a trouvé autre chose que la date ?"
+  },
+  "rposts/rp_bamboo_board/comments/@bamboo_named_mod/body": {
+    "legacy": "Supprimé un commentaire qui devinait quel élève a écrit le #1184. Règle 2. Peu importe à quel point ça vous semble évident. — la modération",
+    "display": "On a supprimé un commentaire qui avançait le nom de l’élève ayant écrit le #1184. Règle 2. Peu importe à quel point ça vous semble évident. — la modération"
+  },
+  "rposts/rp_bamboo_board/comments/@bamboo_relief_push/body": {
+    "legacy": "J'ai pas dit que c'était des aveux. Deux posts qui se suivent comme ça, ça me fait me demander si quelqu'un avait peur d'être reconnu.",
+    "display": "J’ai pas dit que c’était des aveux. Deux posts qui se suivent comme ça, je me demande si quelqu’un avait peur d’être reconnu."
+  },
+  "rposts/rp_politics/comments/@politics_council/body": {
+    "legacy": "J'habite à Séoul. Les comptes politiques parlaient déjà tous des audiences budgétaires. Ça veut pas dire qu'il s'est passé quelque chose à cause de ça.",
+    "display": "J’habite à Séoul. Tous les comptes politiques parlaient déjà des auditions budgétaires. Ça veut pas dire qu’il s’est passé quelque chose à cause de ça."
+  },
+  "rposts/rp_2025_student/comments/@y2025_building/body": {
+    "legacy": "Précision importante : c'est écrit « une chute d'un bâtiment ». Aucun bâtiment précisé. Aucune mention d'un toit. Complétez pas les blancs vous-mêmes.",
+    "display": "Précision importante : c'est écrit « une chute d'un bâtiment ». On ne précise pas lequel. Aucune mention d'un toit. N'inventez pas le reste."
+  },
+  "rposts/rp_2025_student/comments/@y2025_bamboo_r/body": {
+    "legacy": "Peut-être. J'ai ajouté le lien à la chronologie mais j'ai indiqué que le rapport n'était pas confirmé.",
+    "display": "Peut-être. J’ai ajouté le lien à la chronologie, en précisant que le rapprochement n’était pas confirmé."
+  },
+  "rposts/rp_2025_student/comments/@y2025_pattern_push3/body": {
+    "legacy": "Je suis parent justement, c’est pour ça que je cherchais. J’aimerais savoir ce qu’a donné leur bilan du suivi psychologique.",
+    "display": "Je suis parent, justement. C’est pour ça que je cherchais. J’aimerais savoir ce qu’a donné leur réexamen du dispositif de soutien psychologique."
+  },
+  "posts/ch_team/x": {
+    "legacy": "premier entraînement depuis. 10 min à débattre de mon pied sur la ligne. ça m'avait manqué",
+    "display": "premier entraînement depuis tout ça. 10 min à se disputer pour savoir si j'avais le pied sur la ligne. ça m'avait manqué"
+  },
+  "posts/ch_assembly_mic/x": {
+    "legacy": "ils ont prononcé son nom au rassemblement ce matin. je crois que j'ai pas lâché la main de minho une seule fois",
+    "display": "ils ont dit son nom pendant la cérémonie aujourd'hui. je crois que j'ai pas lâché la main de minho une seule fois"
+  },
+  "posts/ch6_g05/x": {
+    "legacy": "m. lee a mis la même cravate 9 jours. il en change le 10e et la classe applaudit. apparemment ils ont un contrôle surprise maintenant 😭",
+    "display": "m. lee a porté la même cravate pendant 9 jours. le 10e il en a changé et la classe a applaudi. apparemment ils ont un contrôle surprise maintenant 😭"
+  },
+  "posts/ch6_jh3/cmts/0/x": {
+    "legacy": "jaehyun la liste est COMPLÈTE 😭",
+    "display": "jaehyun y a PLUS DE PLACE 😭"
+  },
+  "posts/ch6_sl1/x": {
+    "legacy": "portraits pour l'album de promo dès lundi !! retirez vos tours de cou avant de vous asseoir svp. je peux pas encore tous les effacer sur photoshop",
+    "display": "portraits pour l'album de promo dès lundi !! enlevez vos tours de cou avant de vous asseoir svp. je peux pas passer encore une fois sur photoshop pour tous les effacer"
+  },
+  "posts/p_sol_crop/x": {
+    "legacy": "la personne qui m'a envoyé une capture d'une capture d'une photo du yearbook SVP envoyez le fichier original",
+    "display": "la personne qui m'a envoyé une capture d'une capture d'une photo de l'album de promo SVP envoie-moi le fichier original"
   }
 }
