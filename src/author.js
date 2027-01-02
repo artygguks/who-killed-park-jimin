@@ -260,7 +260,23 @@
     return out;
   }
   function auditRows(){
-    return NS.list('photos').map(p=>({p,status:A.photoReview(p),where:placements(p),unused:unused(p)})).filter(r=>r.status||r.p.studioReplaced);
+    const rows=NS.list('photos').map(p=>({p,status:A.photoReview(p),where:placements(p),unused:unused(p)})).filter(r=>r.status||r.p.studioReplaced||/^(data:image\/|media\/writer-)/.test(r.p.src||''));
+    for(const table of ['characters','contacts','profiles','convs','devices']){
+      for(const entry of NS.list(table)){
+        const fields=table==='devices'?['wallpaper']:['portrait','avatar','banner'];
+        for(const field of fields){
+          const src=field==='wallpaper'?entry.wallpaper?.img:entry[field];
+          if(typeof src!=='string'||!src||src==='none')continue;
+          const status=A.imageReview(src);
+          if(!status&&!/^(data:image\/|media\/writer-)/.test(src))continue;
+          const dev=table==='devices'?entry.id:entry.device||entry.devices?.[0]||'world';
+          const app=table==='profiles'?entry.app:table==='contacts'||table==='convs'?'messages':table==='devices'?'home':'evidence';
+          const label=entry.handle?'@'+entry.handle:entry.name||entry.label||entry.id;
+          rows.push({p:{id:table+'/'+entry.id+'/'+field,cap:label+' · '+field,device:dev},status,where:[{dev,app,detail:label}],unused:false,direct:{table,id:entry.id,field,src}});
+        }
+      }
+    }
+    return rows;
   }
   A.photoAudit=auditRows;
   function missingView(){
@@ -271,13 +287,13 @@
     const rows=all.filter(r=>(missingState.unused||!r.unused)&&(missingState.done||r.status)&&(!missingState.status||r.status===missingState.status)&&
       r.where.some(w=>(!missingState.dev||w.dev===missingState.dev)&&(!missingState.app||w.app===missingState.app))&&
       (!missingState.q||NS.norm([r.p.id,r.p.cap,r.p.alt,r.p.place,...r.where.map(w=>phoneLabel(w.dev)+' '+appLabel(w.app)+' '+w.detail)].join(' ')).includes(NS.norm(missingState.q))))
-      .sort((a,b)=>Number(b.status==='missing')-Number(a.status==='missing')||String(a.p.device).localeCompare(String(b.p.device))||String(a.p.t).localeCompare(String(b.p.t))).map(({p,status,where,unused})=>{
+      .sort((a,b)=>Number(b.status==='missing')-Number(a.status==='missing')||String(a.p.device).localeCompare(String(b.p.device))||String(a.p.t).localeCompare(String(b.p.t))).map(({p,status,where,unused,direct})=>{
       const cctv=NS.isCctv(p),done=!status;
       const title=p.cap||p.alt||(cctv?'CCTV still':'Photo');
-      return '<div class="st-miss'+(done?' done':'')+'" data-pid="'+esc(p.id)+'" data-review-status="'+esc(status||'done')+'"><img loading="lazy" alt="" src="'+esc(NS.h.photoUrl(p.id))+'"><div class="mi"><b>'+esc(title)+'</b><span class="mm">'+(p.t?esc(NS.fullDate(p.t)+' '+NS.hm(p.t,true))+' · ':'')+esc(p.id)+'</span>'+
+      return '<div class="st-miss'+(done?' done':'')+'" data-pid="'+esc(p.id)+'" data-review-status="'+esc(status||'done')+'"><img loading="lazy" alt="" src="'+esc(direct?NS.safeUrl(direct.src):NS.h.photoUrl(p.id))+'"><div class="mi"><b>'+esc(title)+'</b><span class="mm">'+(p.t?esc(NS.fullDate(p.t)+' '+NS.hm(p.t,true))+' · ':'')+esc(p.id)+'</span>'+
         (p.alt&&p.alt!==title?'<p>'+esc(p.alt)+'</p>':'')+(unused?'<span class="mu">Unused former slot</span>':'')+
         '<span class="mu">'+esc(where.map(w=>phoneLabel(w.dev)+' / '+appLabel(w.app)+' · '+w.detail).join(' | '))+'</span>'+
-        '<div class="st-row"><span class="st-tag '+(done?'pub':status==='missing'?'del':'draft')+'">'+esc(done?'Replaced':A.reviewLabel(status))+'</span><button class="st-btn sm pri" data-miss="photo">'+(done?'Upload another':'Upload photo')+'</button><button class="st-btn sm" data-miss="video">'+(cctv?'Upload CCTV video':'Upload video')+'</button></div></div></div>';
+        '<div class="st-row"><span class="st-tag '+(done?'pub':status==='missing'?'del':'draft')+'">'+esc(done?'Replaced':A.reviewLabel(status))+'</span><button class="st-btn sm pri" data-miss="photo">'+(done?'Upload another':'Upload photo')+'</button>'+(direct?'':'<button class="st-btn sm" data-miss="video">'+(cctv?'Upload CCTV video':'Upload video')+'</button>')+'</div></div></div>';
     }).join('');
     return card('Missing photos & HD review','<p><b>'+missing+' missing · '+review+' need replacement / HD</b> (active photo records). Red = missing, amber = generated image to review. Your uploaded pictures, recovered HD originals, finalized CCTV and intentional documents are not flagged.</p>'+
       '<label class="chk"><input type="checkbox" data-miss-flags'+(A.photoFlags?' checked':'')+'> Highlight flagged pictures directly on the Writer phone</label>'+
@@ -313,7 +329,9 @@
     root.querySelector('[data-miss-done]').onchange=e=>{missingState.done=e.target.checked;api.rerender();};
     root.querySelector('.st-misslist').onclick=async e=>{
       const b=e.target.closest('[data-miss]');if(!b)return;
-      const pid=b.closest('[data-pid]').dataset.pid, p=NS.clone(NS.rec('photos',pid));
+      const pid=b.closest('[data-pid]').dataset.pid, direct=auditRows().find(r=>r.p.id===pid)?.direct;
+      if(direct){const f=await pick('image/*');if(!f||bigFile(f,api))return;try{const url=await A.imageFile(f),r=NS.clone(NS.rec(direct.table,direct.id));if(direct.field==='wallpaper')r.wallpaper={...r.wallpaper,img:url};else r[direct.field]=url;api.save(NS.linkProfileAvatarEdits({[direct.table+'/'+direct.id]:r}));api.toast('Photo added');api.rerender();}catch(err){api.alertBox('Could not read that image. Try JPEG or PNG.');}return;}
+      const p=NS.clone(NS.rec('photos',pid));
       const f=await pick(b.dataset.miss==='video'?'video/*':'image/*');if(!f||bigFile(f,api))return;
       try{
         if(b.dataset.miss==='video'){
