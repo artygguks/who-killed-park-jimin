@@ -239,15 +239,16 @@
   "pl_t_film": {
     "id": "pl_t_film",
     "device": "taehyung",
-    "title": "film rolls",
+    "title": "🤍",
     "description": "stuff I can walk to without counting my steps",
+    "t": "2024-12-01T15:00",
+    "color": "#5b5241",
+    "collaborators": [],
     "fr": {
       "title": "pellicules",
       "description": "pour marcher sans compter mes pas"
     },
-    "t": "2024-12-01T15:00",
-    "color": "#5b5241",
-    "collaborators": [],
+    "cover": "media/writer-9869302adb04a192.jpg",
     "tracks": [
       {
         "id": "pl_t_film_t1",
@@ -256,7 +257,9 @@
         "album": "Kind of Blue",
         "year": 1959,
         "added": "2024-12-01T15:00",
-        "addedBy": "taehyung"
+        "addedBy": "taehyung",
+        "cover": "media/writer-a6719531372216f8.jpg",
+        "artistImage": "media/writer-6e4b982345a623aa.jpg"
       },
       {
         "id": "pl_t_film_t2",
@@ -265,7 +268,9 @@
         "album": "Bewitched",
         "year": 2023,
         "added": "2024-12-01T15:02",
-        "addedBy": "taehyung"
+        "addedBy": "taehyung",
+        "cover": "media/writer-4a495f1a5defccef.jpg",
+        "artistImage": "media/writer-8f1abc9395665912.jpg"
       },
       {
         "id": "pl_t_film_t3",
@@ -274,7 +279,9 @@
         "album": "Blonde",
         "year": 2016,
         "added": "2024-12-01T15:04",
-        "addedBy": "taehyung"
+        "addedBy": "taehyung",
+        "cover": "media/writer-a9b918d91b4c108f.jpg",
+        "artistImage": "media/writer-8c364f970b23b9fb.jpg"
       },
       {
         "id": "pl_t_film_t4",
@@ -283,7 +290,8 @@
         "album": "summer flows 0.02",
         "year": 2020,
         "added": "2024-12-01T15:07",
-        "addedBy": "taehyung"
+        "addedBy": "taehyung",
+        "cover": "media/writer-d1a71b8ce651f4c0.jpg"
       },
       {
         "id": "pl_t_film_t5",
@@ -292,7 +300,8 @@
         "album": "23",
         "year": 2017,
         "added": "2024-12-01T15:10",
-        "addedBy": "taehyung"
+        "addedBy": "taehyung",
+        "cover": "media/writer-268c9765b1461251.jpg"
       },
       {
         "id": "pl_t_film_t6",
@@ -301,7 +310,8 @@
         "album": "Kind of Blue",
         "year": 1959,
         "added": "2024-12-15T16:38",
-        "addedBy": "taehyung"
+        "addedBy": "taehyung",
+        "cover": "media/writer-a6719531372216f8.jpg"
       },
       {
         "id": "pl_t_film_t7",
@@ -310,7 +320,8 @@
         "album": "Chet Baker Sings",
         "year": 1954,
         "added": "2025-02-02T14:12",
-        "addedBy": "taehyung"
+        "addedBy": "taehyung",
+        "cover": "media/writer-b45a07c4a4085a17.jpg"
       },
       {
         "id": "pl_t_film_t8",
@@ -319,7 +330,8 @@
         "album": "wannabewithu",
         "year": 2016,
         "added": "2025-05-17T18:41",
-        "addedBy": "taehyung"
+        "addedBy": "taehyung",
+        "cover": "media/writer-819b6f61dfc4ef22.jpg"
       },
       {
         "id": "pl_t_film_t9",
@@ -328,22 +340,23 @@
         "album": "Everything I Know About Love",
         "year": 2022,
         "added": "2025-11-09T15:24",
-        "addedBy": "taehyung"
+        "addedBy": "taehyung",
+        "cover": "media/writer-d3794440ac74aa2c.jpg"
       }
     ]
   },
   "pl_t_home": {
     "id": "pl_t_home",
     "device": "taehyung",
-    "title": "room",
+    "title": "🩵",
     "description": "quiet enough for the wall between my room and next door",
+    "t": "2025-06-02T22:00",
+    "color": "#4b536b",
+    "collaborators": [],
     "fr": {
       "title": "ma chambre",
       "description": "le mur entre les deux chambres est vraiment pas épais"
     },
-    "t": "2025-06-02T22:00",
-    "color": "#4b536b",
-    "collaborators": [],
     "tracks": [
       {
         "id": "pl_t_home_t1",
@@ -352,7 +365,8 @@
         "album": "Palette",
         "year": 2017,
         "added": "2025-06-02T22:00",
-        "addedBy": "taehyung"
+        "addedBy": "taehyung",
+        "cover": "media/writer-804ece904a8e5175.jpg"
       },
       {
         "id": "pl_t_home_t2",
@@ -361,7 +375,8 @@
         "album": "Let You Break My Heart Again - Single",
         "year": 2021,
         "added": "2025-06-02T22:02",
-        "addedBy": "taehyung"
+        "addedBy": "taehyung",
+        "cover": "media/writer-fce56561153baef6.jpg"
       },
       {
         "id": "pl_t_home_t3",
@@ -370,7 +385,9 @@
         "album": "Immunity",
         "year": 2019,
         "added": "2025-06-02T22:04",
-        "addedBy": "taehyung"
+        "addedBy": "taehyung",
+        "cover": "media/writer-fcc9c03c83322a93.jpg",
+        "artistImage": "media/writer-d5badee9583a71f7.jpg"
       },
       {
         "id": "pl_t_home_t4",
@@ -379,7 +396,8 @@
         "album": "Blonde",
         "year": 2016,
         "added": "2025-06-02T22:07",
-        "addedBy": "taehyung"
+        "addedBy": "taehyung",
+        "cover": "media/writer-a9b918d91b4c108f.jpg"
       },
       {
         "id": "pl_t_home_t5",
@@ -388,7 +406,8 @@
         "album": "Punisher",
         "year": 2020,
         "added": "2025-06-02T22:10",
-        "addedBy": "taehyung"
+        "addedBy": "taehyung",
+        "cover": "media/writer-fdf02fdb7fb1a72f.jpg"
       },
       {
         "id": "pl_t_home_t6",
@@ -397,7 +416,8 @@
         "album": "Punisher",
         "year": 2020,
         "added": "2025-06-07T23:11",
-        "addedBy": "taehyung"
+        "addedBy": "taehyung",
+        "cover": "media/writer-fdf02fdb7fb1a72f.jpg"
       },
       {
         "id": "pl_t_home_t7",
@@ -406,7 +426,8 @@
         "album": "Blonde",
         "year": 2016,
         "added": "2025-07-14T22:43",
-        "addedBy": "taehyung"
+        "addedBy": "taehyung",
+        "cover": "media/writer-a9b918d91b4c108f.jpg"
       },
       {
         "id": "pl_t_home_t8",
@@ -415,7 +436,8 @@
         "album": "Strange Trails",
         "year": 2015,
         "added": "2025-09-20T21:16",
-        "addedBy": "taehyung"
+        "addedBy": "taehyung",
+        "cover": "media/writer-f4d50c5e083b0bf0.jpg"
       },
       {
         "id": "pl_t_home_t9",
@@ -424,7 +446,8 @@
         "album": "Immunity",
         "year": 2019,
         "added": "2025-11-16T22:38",
-        "addedBy": "taehyung"
+        "addedBy": "taehyung",
+        "cover": "media/writer-fcc9c03c83322a93.jpg"
       },
       {
         "id": "pl_t_home_t10",
@@ -433,9 +456,11 @@
         "album": "Typical of Me",
         "year": 2021,
         "added": "2026-01-08T23:09",
-        "addedBy": "taehyung"
+        "addedBy": "taehyung",
+        "cover": "media/writer-9e206cc9ca68575f.jpg"
       }
-    ]
+    ],
+    "cover": "media/writer-0fc2348c72628099.jpg"
   },
   "pl_s_study": {
     "id": "pl_s_study",
@@ -663,15 +688,15 @@
   "pl_t_jazz": {
     "id": "pl_t_jazz",
     "device": "taehyung",
-    "title": "sunday records",
+    "title": "🧡",
     "description": "coffee & records",
+    "t": "2025-01-12T11:25",
+    "color": "#5d4434",
+    "collaborators": [],
     "fr": {
       "title": "disques du dimanche",
       "description": "café et vinyles"
     },
-    "t": "2025-01-12T11:25",
-    "color": "#5d4434",
-    "collaborators": [],
     "tracks": [
       {
         "id": "pl_t_jazz_t1",
@@ -689,7 +714,8 @@
         "album": "Duke Ellington & John Coltrane",
         "year": 1963,
         "added": "2025-01-12T11:31",
-        "addedBy": "taehyung"
+        "addedBy": "taehyung",
+        "cover": "media/writer-7f08dac7a6ce34de.jpg"
       },
       {
         "id": "pl_t_jazz_t3",
@@ -698,7 +724,8 @@
         "album": "Contrasts",
         "year": 1955,
         "added": "2025-01-19T11:09",
-        "addedBy": "taehyung"
+        "addedBy": "taehyung",
+        "cover": "media/writer-0d1785efa03cb883.jpg"
       },
       {
         "id": "pl_t_jazz_t4",
@@ -707,7 +734,8 @@
         "album": "L-O-V-E",
         "year": 1965,
         "added": "2025-02-09T10:42",
-        "addedBy": "taehyung"
+        "addedBy": "taehyung",
+        "cover": "media/writer-14026f23275ef753.jpg"
       },
       {
         "id": "pl_t_jazz_t5",
@@ -716,7 +744,9 @@
         "album": "Come Away with Me",
         "year": 2002,
         "added": "2025-03-16T12:06",
-        "addedBy": "taehyung"
+        "addedBy": "taehyung",
+        "cover": "media/writer-3be8e9afec6d9df9.jpg",
+        "artistImage": "media/writer-134eb11ee42d2f0f.jpg"
       },
       {
         "id": "pl_t_jazz_t6",
@@ -725,7 +755,8 @@
         "album": "Come Away with Me",
         "year": 2002,
         "added": "2025-04-06T10:39",
-        "addedBy": "taehyung"
+        "addedBy": "taehyung",
+        "cover": "media/writer-3be8e9afec6d9df9.jpg"
       },
       {
         "id": "pl_t_jazz_t7",
@@ -734,22 +765,24 @@
         "album": "Ella and Louis Again",
         "year": 1957,
         "added": "2025-12-14T11:13",
-        "addedBy": "taehyung"
+        "addedBy": "taehyung",
+        "cover": "media/writer-667df7646064dac9.jpg"
       }
-    ]
+    ],
+    "cover": "media/writer-3b756bf0fb81c994.jpg"
   },
   "pl_t_walk": {
     "id": "pl_t_walk",
     "device": "taehyung",
-    "title": "walk home",
+    "title": "💛",
     "description": "",
+    "t": "2025-10-12T17:42",
+    "color": "#3d5c4d",
+    "collaborators": [],
     "fr": {
       "title": "sur le chemin du retour",
       "description": ""
     },
-    "t": "2025-10-12T17:42",
-    "color": "#3d5c4d",
-    "collaborators": [],
     "tracks": [
       {
         "id": "pl_t_walk_t1",
@@ -758,7 +791,8 @@
         "album": "0.1 flaws and all.",
         "year": 2023,
         "added": "2025-10-12T17:42",
-        "addedBy": "taehyung"
+        "addedBy": "taehyung",
+        "cover": "media/writer-f57fdb1e695638d7.jpg"
       },
       {
         "id": "pl_t_walk_t2",
@@ -767,7 +801,8 @@
         "album": "Favourite Worst Nightmare",
         "year": 2007,
         "added": "2025-10-19T17:49",
-        "addedBy": "taehyung"
+        "addedBy": "taehyung",
+        "cover": "media/writer-b4975e7424fa5625.jpg"
       },
       {
         "id": "pl_t_walk_t3",
@@ -776,7 +811,8 @@
         "album": "I like it when you sleep, for you are so beautiful yet so unaware of it",
         "year": 2016,
         "added": "2025-11-23T18:22",
-        "addedBy": "taehyung"
+        "addedBy": "taehyung",
+        "cover": "media/writer-c6441f1259af9b8f.jpg"
       },
       {
         "id": "pl_t_walk_t4",
@@ -785,8 +821,10 @@
         "album": "Cigarettes After Sex",
         "year": 2017,
         "added": "2026-01-11T17:03",
-        "addedBy": "taehyung"
+        "addedBy": "taehyung",
+        "cover": "media/writer-727ad8667e3a3aae.jpg"
       }
-    ]
+    ],
+    "cover": "media/writer-53b4cbe013002de2.jpg"
   }
 }
