@@ -53,7 +53,7 @@ for(const [id,rec] of Object.entries(story.audio)){
   }
 }
 assert.equal(Object.keys(original).length,6);
-assert.equal(turns,116); // 102 originals; Yoongi’s recording rewritten at the author’s request (16 → 30 turns), 11 Dec 2026
+assert.equal(turns,116); // 102 originals;  a_int_jk line 5 corrected with the author's approval, 2 Jan 2027; Yoongi’s recording rewritten at the author’s request (16 → 30 turns), 11 Dec 2026
 assert.ok(Object.keys(original).every(id=>story.audio[id]?.kind==='interview'));
 assert.ok(['a_int_jaehyun','a_int_mingyu'].every(id=>story.audio[id]?.kind==='interview'));
 assert.equal(story.audio.a_int_tae.lines[0].x,'How would you describe your friendship with Jimin now?');

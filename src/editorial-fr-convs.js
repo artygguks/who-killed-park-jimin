@@ -37,7 +37,7 @@ window.NS_EDITORIAL_FR_CONVS = {
   "I don't know yet. I'll tell you when I do.": "Je ne sais pas encore. Je te le dirai quand je saurai.",
   "Dahye stood up. at the assembly. then everyone did": "Dahye s'est levée. à la réunion. puis tout le monde s'est levé",
   "they said his name. out loud. in that room": "ils ont dit son nom. à voix haute. dans cette salle",
-  "Did you get a chance to speak to her afterwards?": "Tu as pu lui parler après ?",
+  "Did you get to talk to her after?": "Tu as pu lui parler après ?",
   "it's nearly 3. the porch light is still on for you": "il est presque 3h. j'ai laissé la lumière de l'entrée allumée pour toi",
   "Sorry, love. Pulled an old file. I need to check something I signed.": "Désolé, mon cœur. J'ai ressorti un ancien dossier. Il faut que je vérifie quelque chose que j'ai signé.",
   "is this about busan": "c'est par rapport à busan",

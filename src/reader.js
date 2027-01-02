@@ -77,9 +77,30 @@
   NS.pickLanguage=picker;
   NS.readerStart=done=>{const saved=NS.S.settings.language||NS.lsGet('nsfp_language');if(!NS.S.introDone||!Object.hasOwn(labels,saved)){picker(done);return;}set(saved);done();};
   NS.languageLabel=()=>labels[lang];
-  NS.textBubbles=function(value,row){let text=(row&&NS.catalog?NS.field(row,'x'):translate(value)).trim().replace(/\.{2,}/g,'…');if(!text)return [''];
-    // Protect periods inside handles, URLs, times and initials. Full stops between thoughts become bubble breaks.
-    const chunks=text.replace(/\b(Mr|Mrs|Ms|Dr|Det|Supt|Sr|Sra|Srta|Dra|Mme|Mlle|M)\.(?=\s)/gi,'$1').replace(/\b([A-Z])\.(?=\s+[A-Z])/g,'$1').replace(/\.(?=[”"’']?(?:\s|$))/g,'\u000b').replace(/([?!])\s+(?=[\p{L}¿¡])/gu,'$1\u000b').split(/[\u000b\n]+/).map(p=>p.trim()).filter(p=>p&&!/^[”"’']$/.test(p));return chunks.length?chunks:['…'];};
+  /* One thought per bubble, without its final full stop. A quotation is never cut in two: its marks stay
+     together, and a sentence that ends with the quotation ends after the closing mark. */
+  const abbreviation=/(?:^|[\s«“"(¿¡])(?:Mr|Mrs|Ms|Dr|Det|Supt|Sr|Sra|Srta|Dra|Mme|Mlle|M)$/;
+  NS.splitThoughts=function(text){
+    const parts=[];let part='',depth=0;
+    const push=()=>{let p=part.trim().replace(/\.$/,'').replace(/\.(\s?[”"»])$/,'$1');if(p)parts.push(p);part='';};
+    for(let i=0;i<text.length;i++){
+      const c=text[i];
+      if(c==='\n'&&!depth){push();continue;}
+      if(c==='"')depth=depth?0:1;else if(c==='“'||c==='«')depth++;else if((c==='”'||c==='»')&&depth)depth--;
+      part+=c;
+      if(depth)continue;
+      const quoted=/[”"»]/.test(c),end=quoted?(part.match(/([.?!…])\s?[”"»]$/)||[])[1]:c,rest=text.slice(i+1);
+      if(!/[.?!]/.test(end||'')||!/^\s/.test(rest))continue;
+      if(end==='.'&&!quoted){if(!abbreviation.test(part.slice(0,-1))&&!(/[ap]\. ?m\.$/.test(part)&&/^\s+\p{Ll}/u.test(rest)))push();}
+      else if(/^\s+[\p{Lu}¿¡«“"]/u.test(rest)||!quoted&&/^\s+\p{L}/u.test(rest))push();
+    }
+    push();return parts;
+  };
+  NS.textBubbles=function(value,row){
+    const text=(row&&NS.catalog?NS.field(row,'x'):translate(value)).trim().replace(/\.{2,}/g,'…');
+    if(!text)return [''];
+    const parts=NS.splitThoughts(text);return parts.length?parts:['…'];
+  };
   const observer=new MutationObserver(mutations=>{if(lang==='en')return;for(const m of mutations){if(m.type==='characterData'||m.type==='attributes')display(m.target);else for(const node of m.addedNodes)display(node);}});
   observer.observe(document.body,{subtree:true,childList:true,characterData:true,attributes:true,attributeFilter:['placeholder','aria-label','title','alt']});
   function finishGuide(){if(!guide)return;const done=guide.done;guide.el.remove();guide=null;NS.S.settings.tutorialSeen=true;NS.save(true);done();}

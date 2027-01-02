@@ -390,9 +390,9 @@
         "fr": "J’appelle son père."
       },
       "opts/0/then/1/x": {
-        "source": "His father has agreed to a limited extraction of his phone. It’s in the case.",
-        "es": "Su padre ha aceptado una extracción parcial de su móvil. Ya está en el expediente.",
-        "fr": "Son père a accepté une extraction partielle de son téléphone. Elle est dans le dossier"
+        "source": "His father said yes, but only to a limited extraction. You can open it now.",
+        "es": "Su padre ha dicho que sí, pero solo a una extracción parcial. Ya puedes abrirla.",
+        "fr": "Son père est d’accord, mais seulement pour une extraction partielle. Tu peux l’ouvrir."
       },
       "opts/0/then/2/x": {
         "source": "Lee Jaehyun’s iPhone: limited extraction added to the case.",
@@ -617,9 +617,9 @@
         "es": "Salen a la luz imágenes del caso Hanseong de 2025 tras un aviso anónimo"
       },
       "do/2/x": {
-        "source": "Did you see? Someone tipped off the school board about a backup server. They found footage from the roof last February. Remember how they said the camera was broken?",
-        "es": "¿Lo has visto? Alguien avisó al consejo del colegio de que había un servidor de copias de seguridad. Han encontrado imágenes de la azotea de febrero del año pasado. ¿Te acuerdas de que nos dijeron que la cámara no funcionaba?",
-        "fr": "Tu as vu ? Quelqu’un a parlé d’un serveur de sauvegarde au conseil d’administration du lycée. Ils ont retrouvé des images du toit de février dernier. Tu te souviens, ils disaient que la caméra était en panne ?"
+        "source": "Did you see? Someone told the school board about a backup server. It had the roof footage from the night Sehyun died. Remember how they said the camera was broken?",
+        "es": "¿Lo has visto? Alguien avisó a la junta directiva del colegio de que había un servidor de copias de seguridad. Estaban las imágenes de la azotea de la noche en que murió Sehyun. ¿Te acuerdas de que decían que la cámara no funcionaba?",
+        "fr": "Tu as vu ? Quelqu’un a signalé un serveur de sauvegarde au conseil d’administration du lycée. Il y avait les images du toit, la nuit où Sehyun est mort. Tu te souviens, ils disaient que la caméra était en panne ?"
       },
       "do/3/x": {
         "source": "It wasn’t me.",
@@ -659,9 +659,9 @@
         "fr": "Ton bureau est vide."
       },
       "do/2/x": {
-        "source": "Seokjin.",
-        "es": "Seokjin.",
-        "fr": "Seokjin."
+        "source": "Seokjin?",
+        "es": "¿Seokjin?",
+        "fr": "Seokjin ?"
       },
       "do/3/sys": {
         "source": "This phone was found in his desk drawer that morning, next to a badge, a gun and a resignation letter.",
@@ -786,9 +786,9 @@
     },
     "e_y_alibi": {
       "do/0/x": {
-        "source": "Min Corporation has responded. We've got the seating plan, the event photos and the valet log.",
-        "es": "Min Corporation ha respondido. Tenemos el plano de las mesas, las fotos del evento y el registro del servicio de aparcacoches.",
-        "fr": "Min Corporation a répondu. On a le plan de table, les photos de la soirée et le registre des voituriers."
+        "source": "Min Corporation finally came back to us. Seating plan, event photos, valet log.",
+        "es": "Min Corporation por fin ha contestado. Plano de las mesas, fotos del evento y registro de los aparcacoches.",
+        "fr": "Min Corporation a enfin répondu. Plan de table, photos de la soirée, registre du voiturier."
       },
       "do/1/x": {
         "source": "Table three, beside his father. There’s a photo of him with his phone out at 21:33. Same minute as that first text to Jimin.",
@@ -796,9 +796,9 @@
         "fr": "Table trois, à côté de son père. Sur une photo de 21 h 33, il a son téléphone à la main. À la minute près, c’est son premier message à Jimin."
       },
       "do/2/x": {
-        "source": "No sign of him leaving through the lobby before half past midnight. We can put him at the dinner and still pursue the supply issue.",
-        "es": "Nada indica que saliera por el vestíbulo antes de las doce y media. Podemos confirmar que estuvo en la cena y seguir investigando el origen de la droga.",
-        "fr": "Rien n’indique qu’il soit sorti par le hall avant minuit et demi. On peut confirmer sa présence au dîner et continuer à chercher qui a fourni la drogue."
+        "source": "He doesn’t leave through the lobby until after half past midnight. So he was at that dinner. That leaves the drugs.",
+        "es": "No sale por el vestíbulo hasta pasadas las doce y media. Así que sí estuvo en esa cena. Queda lo de la droga.",
+        "fr": "Il ne sort pas par le hall avant minuit et demi passé. Donc il était bien à ce dîner. Reste la drogue."
       }
     },
     "e_next_1": {
@@ -967,9 +967,9 @@
         "fr": "J’appelle ses parents."
       },
       "do/2/x": {
-        "source": "His mother has signed the consent. It’s in the case.",
-        "es": "Su madre ha firmado el consentimiento. Ya está en el expediente.",
-        "fr": "Sa mère a signé l’accord. Il est dans le dossier"
+        "source": "His mother signed. It’s there when you’re ready.",
+        "es": "Su madre ha firmado. Lo tienes ahí cuando quieras.",
+        "fr": "Sa mère a signé. Tu peux t’y mettre quand tu veux."
       },
       "do/3/x": {
         "source": "Kim Mingyu’s iPhone: limited extraction added to the case.",
@@ -1023,9 +1023,9 @@
         "es": "Le había pedido a Hoseok que se pasara después de las nueve. A las 21:12 Hoseok le escribió preguntándole dónde estaba."
       },
       "success/2/x": {
-        "source": "He left a little after nine. Alone. No outgoing messages after that.",
-        "fr": "Il est parti peu après 21 h. Seul. Aucun message envoyé après ça.",
-        "es": "Se fue poco después de las nueve. Solo. Después de eso no mandó ningún mensaje."
+        "source": "He left a little after nine. Alone. Nothing from his phone after that.",
+        "fr": "Il est parti peu après 21 h. Seul. Plus rien depuis son téléphone après ça.",
+        "es": "Se fue poco después de las nueve. Solo. Después de eso, nada desde su móvil."
       },
       "success/3/x": {
         "source": "Hoseok’s down for Friday. We’ll ask him what time he got there.",
@@ -1137,9 +1137,9 @@
         "es": "Nos dijo que esa noche estaba en la cena de la empresa de su padre. Falta comprobarlo."
       },
       "success/2/x": {
-        "source": "I'll request the seating plan from Min Corporation. They may take a while to respond.",
-        "fr": "Je vais demander le plan de table à Min Corporation. Ils risquent de mettre du temps à répondre.",
-        "es": "Voy a pedirle el plano de las mesas a Min Corporation. Puede que tarden en responder."
+        "source": "I'll ask Min Corporation for the seating plan. Don't expect it tomorrow.",
+        "fr": "Je demande le plan de table à Min Corporation. Ne l'attends pas pour demain.",
+        "es": "Le pido el plano de las mesas a Min Corporation. No lo esperes para mañana."
       }
     },
     "r_alibi": {
@@ -1184,9 +1184,9 @@
         "fr": "Donc aucun des deux n’était sur ce toit"
       },
       "success/3/x": {
-        "source": "Agreed. Keep looking through his phone anyway. We still need to understand his relationship with Jimin.",
-        "es": "De acuerdo. De todas formas, sigue revisando su teléfono. Nos falta entender qué relación tenía con Jimin.",
-        "fr": "D'accord. Continue quand même à examiner son téléphone. Il faut encore comprendre sa relation avec Jimin."
+        "source": "No. Keep going through his phone anyway. I still don't know what happened between him and Jimin.",
+        "es": "No. Pero sigue con su teléfono. Todavía no sé qué pasó entre Jimin y él.",
+        "fr": "Non. Continue quand même avec son téléphone. Je ne sais toujours pas ce qui s'est passé entre Jimin et lui."
       }
     },
     "r_sehyun": {
@@ -1216,9 +1216,9 @@
         "fr": "Son lien avec Jimin"
       },
       "success/1/x": {
-        "source": "What you sent keeps coming back to Choi Sehyun. Do you remember that one?",
-        "es": "Todo lo que me mandas acaba llevando a Choi Sehyun. ¿Te acuerdas de ese caso?",
-        "fr": "Ce que tu m’envoies nous ramène toujours à Choi Sehyun. Tu te souviens de cette affaire ?"
+        "source": "What you sent keeps coming back to Choi Sehyun. You asked Kang about him that first morning. What do you remember about the case?",
+        "es": "Todo lo que me mandas acaba llevando a Choi Sehyun. Le preguntaste a Kang por él la primera mañana. ¿Qué recuerdas del caso?",
+        "fr": "Ce que tu m’envoies nous ramène toujours à Choi Sehyun. Tu en as parlé à Kang dès le premier matin. Tu te souviens de quoi, sur cette affaire ?"
       },
       "success/2/x": {
         "source": "Seventeen. The fifteenth of February last year. Same roof.",
@@ -1345,9 +1345,9 @@
         "es": "Nada de esto figura en el expediente de 2025. Debería estar ahí."
       },
       "success/1/x": {
-        "source": "I asked the school's security contractor to check its archives. They said the footage had been overwritten. I've asked them to check the backups as well.",
-        "fr": "J'ai demandé au prestataire de sécurité du lycée de vérifier ses archives. Ils m'ont dit que les images avaient été écrasées. Je leur ai demandé de vérifier aussi les sauvegardes.",
-        "es": "Le pedí a la empresa de seguridad del colegio que revisara sus archivos. Dicen que las imágenes se sobrescribieron. Les pedí que revisaran también las copias de seguridad."
+        "source": "I asked the school's security contractor for the footage. They say it was overwritten. I told them to check the backups.",
+        "fr": "J'ai demandé les images au prestataire de sécurité du lycée. Ils disent qu'elles ont été écrasées. Je leur ai dit de regarder les sauvegardes.",
+        "es": "Le he pedido las imágenes a la empresa de seguridad del colegio. Dicen que se sobrescribieron. Les he dicho que miren las copias de seguridad."
       },
       "success/3/x": {
         "source": "They've found a backup. Camera 01, east entrance.",
@@ -1355,9 +1355,9 @@
         "es": "Han encontrado una copia de seguridad. Cámara 01, entrada este."
       },
       "success/4/x": {
-        "source": "I've attached the footage analysis. Check it against the statements.",
-        "fr": "J'ai joint l'analyse des images. Compare-la aux dépositions.",
-        "es": "Te adjunto el análisis de las imágenes. Compáralo con las declaraciones."
+        "source": "The analysis is attached. Put it next to the statements.",
+        "fr": "L'analyse est en pièce jointe. Mets-la à côté des dépositions.",
+        "es": "Te adjunto el análisis. Ponlo al lado de las declaraciones."
       },
       "success/5/x": {
         "source": "The archive also sent the access log for the image of Sehyun’s phone.",
@@ -1642,9 +1642,9 @@
         "fr": "À 21 h 33, il dit à Jimin de les envoyer à qui il veut. À 23 h 58, il le supplie de répondre."
       },
       "success/2/x": {
-        "source": "Keep the July messages with the motive. For his whereabouts we need to go by the hotel records.",
-        "es": "Guarda los mensajes de julio con las pruebas del posible móvil. Para saber dónde estaba, tenemos que guiarnos por los registros del hotel.",
-        "fr": "Classe les messages de juillet avec le mobile. Pour savoir où il se trouvait, il faut s’en tenir aux pièces de l’hôtel."
+        "source": "That gives him a motive. For where he was that night, we go by the hotel records.",
+        "es": "Eso le da un móvil. Para saber dónde estuvo esa noche, nos guiamos por los registros del hotel.",
+        "fr": "Ça lui donne un mobile. Pour savoir où il était ce soir-là, on se fie aux registres de l’hôtel."
       }
     },
     "r_jae_night": {

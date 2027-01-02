@@ -46,7 +46,7 @@
         "d": 3,
         "me": "namjoon",
         "id": "t_alone",
-        "x": "He left a little after nine. Alone. No outgoing messages after that."
+        "x": "He left a little after nine. Alone. Nothing from his phone after that."
       },
       {
         "d": 4,
@@ -176,7 +176,7 @@
       {
         "d": 3,
         "msg": "namjoon",
-        "x": "I'll request the seating plan from Min Corporation. They may take a while to respond."
+        "x": "I'll ask Min Corporation for the seating plan. Don't expect it tomorrow."
       }
     ],
     "id": "r_yoongi"
@@ -229,7 +229,7 @@
       {
         "d": 4,
         "msg": "namjoon",
-        "x": "Agreed. Keep looking through his phone anyway. We still need to understand his relationship with Jimin.",
+        "x": "No. Keep going through his phone anyway. I still don't know what happened between him and Jimin.",
         "flag": "alibi_reported"
       }
     ],
@@ -341,7 +341,7 @@
       {
         "d": 2,
         "msg": "namjoon",
-        "x": "What you sent keeps coming back to Choi Sehyun. Do you remember that one?"
+        "x": "What you sent keeps coming back to Choi Sehyun. You asked Kang about him that first morning. What do you remember about the case?"
       },
       {
         "d": 4,
@@ -498,7 +498,7 @@
       {
         "d": 3,
         "msg": "namjoon",
-        "x": "I asked the school's security contractor to check its archives. They said the footage had been overwritten. I've asked them to check the backups as well."
+        "x": "I asked the school's security contractor for the footage. They say it was overwritten. I told them to check the backups."
       },
       {
         "d": 1,
@@ -515,7 +515,7 @@
         "d": 3,
         "msg": "namjoon",
         "doc": "d_cctv_2025",
-        "x": "I've attached the footage analysis. Check it against the statements.",
+        "x": "The analysis is attached. Put it next to the statements.",
         "flag": "footage_delivered"
       },
       {
@@ -937,7 +937,7 @@
       {
         "d": 4,
         "msg": "namjoon",
-        "x": "Keep the July messages with the motive. For his whereabouts we need to go by the hotel records."
+        "x": "That gives him a motive. For where he was that night, we go by the hotel records."
       }
     ]
   },
