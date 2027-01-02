@@ -260,12 +260,12 @@
     "app": "glimpse",
     "by": "pf_courier_g",
     "t": "2026-02-11T12:30",
-    "imgs": [
-      "p_news_courtyard"
-    ],
     "x": "Park Jimin, 17, the son of Mayor Park Geunhee, has been found dead at Hanseong Academy. Police are investigating. Read the report at the link in our bio.",
     "likes": 18400,
-    "id": "po_courier_g"
+    "id": "po_courier_g",
+    "imgs": [
+      "p_studio_myesc62p0lme"
+    ]
   },
   "ch_j1": {
     "app": "chirp",
@@ -415,19 +415,20 @@
     "app": "glimpse",
     "by": "pf_sehyun",
     "t": "2023-03-02T19:00",
-    "imgs": [
-      "p_s_campus"
-    ],
     "x": "I GOT IN!!! full scholarship 🥹",
     "likes": 61,
+    "id": "po_s1",
+    "imgs": [
+      "p_studio_myeswsm6bp38",
+      "p_studio_myeswsm6wpbz"
+    ],
     "cmts": [
       {
         "by": "pf_dahye",
         "x": "OMG COME FIND ME AT LUNCH BUILDING C!!!",
         "t": "2023-03-02T19:10"
       }
-    ],
-    "id": "po_s1"
+    ]
   },
   "po_s2": {
     "app": "glimpse",
@@ -445,35 +446,39 @@
     "app": "glimpse",
     "by": "pf_sehyun",
     "t": "2024-04-21T18:00",
-    "imgs": [
-      "p_s_wall",
-      "p_s_candidate_circuit"
-    ],
     "x": "IT HELD 4.2KG 😭😭😭",
     "likes": 57,
-    "id": "po_s3"
+    "id": "po_s3",
+    "imgs": [
+      "p_studio_myesqw0s96io"
+    ]
   },
   "po_s4": {
     "app": "glimpse",
     "by": "pf_sehyun",
     "t": "2024-08-13T21:00",
-    "imgs": [
-      "p_s_kaist",
-      "p_s_wall"
-    ],
     "x": "day 2 at kaist. swipe for the one i made at school",
     "likes": 66,
-    "id": "po_s4"
+    "id": "po_s4",
+    "imgs": [
+      "p_studio_myespm7ipjxt",
+      "p_studio_myespm7it7rt",
+      "p_studio_myespm7iv0bw",
+      "p_studio_myespm7ig3z0"
+    ]
   },
   "po_s5": {
     "app": "glimpse",
     "by": "pf_sehyun",
     "t": "2024-10-15T17:40",
-    "imgs": [
-      "p_s_sunset"
-    ],
     "x": "how long before you stop feeling like a visitor here",
     "likes": 23,
+    "id": "po_s5",
+    "imgs": [
+      "p_studio_myesh2vs7w90",
+      "p_studio_myesh2vskylo",
+      "p_studio_myesh2vsflml"
+    ],
     "cmts": [
       {
         "by": "pf_dahye",
@@ -490,8 +495,7 @@
         "x": "lol",
         "t": "2024-10-15T18:31"
       }
-    ],
-    "id": "po_s5"
+    ]
   },
   "po_wrapped": {
     "app": "glimpse",
@@ -3068,12 +3072,12 @@
     "app": "glimpse",
     "by": "pf_sehyun",
     "t": "2024-10-12T12:03",
-    "imgs": [
-      "p_s_lunchbox",
-      "p_sehyun_shared_dosirak"
-    ],
     "x": "mom packed way too much AGAIN",
     "likes": 32,
+    "imgs": [
+      "p_studio_myesk9yrbrpz",
+      "p_studio_myesk9yrsikm"
+    ],
     "cmts": [
       {
         "by": "pf_dahye",
@@ -3284,11 +3288,12 @@
     "t": "2024-03-16T21:24",
     "x": "finally got to help mom out today",
     "likes": 31,
+    "cmts": [],
     "imgs": [
-      "p_s_street",
-      "p_roll_family_shop"
-    ],
-    "cmts": []
+      "p_studio_myesskrh916g",
+      "p_studio_myesskrh3hu8",
+      "p_studio_myesskrh8zdf"
+    ]
   },
   "po_mg_after_game": {
     "id": "po_mg_after_game",
