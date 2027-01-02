@@ -66,8 +66,16 @@ if(cmd==='dump'){
 }else if(cmd==='pending'){for(const r of pick(a[0]))if(state(r)==='Pending')console.log(r.key);
 }else if(cmd==='export'){
   const q=s=>String(s??'').replace(/[\t\n]+/g,' ');
-  fs.writeFileSync(path.join(__dirname,'FIELD-REGISTER.tsv'),['phone\tapplication\tspeaker\tstage\trecord\tfield\tEN\tFR\tES\tnarrative\treviewer\treason or question\tcross-review',
-    ...rows.map(r=>{const [t,id,p]=split(r.key),c=context(r),v=reviews[r.key]||{},s=state(r),ok=s!=='Pending';return [c.where,t,c.who,typeof c.stage==='string'?c.stage:JSON.stringify(c.stage),id,p,s,s,s,s,ok?v.by:'',ok?v.note:'',ok&&v.x?'done: '+v.x:'Pending'].map(q).join('\t');})].join('\n')+'\n');
+  // Where the text lives: the story record, and the row that holds its translations.
+  const home={};for(const dir of ['review','narrative'])for(const f of fs.readdirSync(root+'/localization/'+dir).filter(f=>f.endsWith('.json'))){
+    const d=JSON.parse(fs.readFileSync(root+'/localization/'+dir+'/'+f,'utf8'));
+    if(dir==='narrative'){for(const t in d)for(const id in d[t])for(const p in d[t][id])home[t+'/'+id+'/'+p]='narrative/'+f;}
+    else for(const id in d)home['*/'+id]??='review/'+f;
+  }
+  const second=v=>!v.x?'':v.x==='chatgpt'?'ChatGPT':v.x;
+  fs.writeFileSync(path.join(__dirname,'FIELD-REGISTER.tsv'),['field id\tphone\tapplication\tspeaker\tstage\tsource\ttranslations\tfingerprint\tEN\tFR\tES\tnarrative\tfirst reading\tsecond reading\toutcome\treason\toutstanding',
+    ...rows.map(r=>{const [t,id,p]=split(r.key),c=context(r),v=reviews[r.key]||{},ok=state(r)!=='Pending',two=ok&&v.x,w=two?'read twice':ok?'read once':'pending';
+      return [r.key,c.where,t,c.who,typeof c.stage==='string'?c.stage:JSON.stringify(c.stage),t==='ui'?'src/*.js':'content/'+t+'.json',t==='ui'?'localization/ui.json':'localization/'+(home[r.key]||home['*/'+id]||''),print(r),w,w,w,t==='ui'?'not applicable':w,ok?'Claude':'',ok?second(v):'',ok?(v.s==='corrected'?'corrected':v.s==='question'?'author decision':'unchanged'):'',ok?v.note:'',ok&&v.x?'':'needs a second reading'].map(q).join('\t');})].join('\n')+'\n');
 }else{
   const t={};for(const r of rows){const g=split(r.key)[0],s=state(r);t[g]??={fields:0};t[g].fields++;t[g][s]=(t[g][s]||0)+1;if(reviews[r.key]?.x&&s!=='Pending')t[g].crossed=(t[g].crossed||0)+1;}
   console.table(t);console.log('total',rows.length,'pending',rows.filter(r=>state(r)==='Pending').length);

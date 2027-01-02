@@ -54,7 +54,7 @@ Nothing here is canon. Where it disagrees with a line the author wrote, the line
 | **Jaehyun's, Mingyu's parents** | Vitamins, rides, jokes about each other. | maman / mamá only when their own child speaks |
 | **Jiwoo** | 40 · 0% · 0%. All lower case, no full stop, double question marks. The only adult who texts like a student, and only to Namjoon. | tu / tú, no capitals |
 
-Teenagers in Spain call her *mi madre* when they talk about her and *mamá* when they talk to her. Captions say *mi madre*.
+Teenagers in Spain usually say *mi madre* when they talk about her and *mamá* when they talk to her. This is a tendency, not a rule: *mi mamá* or *mi vieja* can suit a voice.
 
 ## Police and school
 

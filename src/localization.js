@@ -76,16 +76,14 @@
         // Old wording remains in the editor and cannot leak to a different record.
         if(!text||stale)continue;
         const map=seen[lang],k=source.trim();
-        // Keyed lookups use the exact record. This is the fallback for plain text: if two records word it
-        // differently, the first wording is still better than showing English.
-        if(!map.has(k))map.set(k,text);
+        map.set(k,map.has(k)&&map.get(k)!==text?null:text);
       }
       fields.set(key,result);
       if(!references.has(row))references.set(row,new Map());
       references.get(row).set(String(field),result);
     }
     for(const lang of ['fr','es']){
-      for(const [k,v] of seen[lang])dictionaries[lang][k]=v;
+      for(const [k,v] of seen[lang])if(v!==null)dictionaries[lang][k]=v;
     }
   }
   function value(entry,lang){
