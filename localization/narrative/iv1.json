@@ -33,7 +33,7 @@
       },
       "steps/0/qs/0/a/0/x": {
         "source": "People DM that account constantly. You can send a picture in the middle of class. Anyone can do it.",
-        "es": "A esa cuenta le mandan mensajes a cada rato. Puedes mandar una foto en plena clase. Cualquiera puede hacerlo.",
+        "es": "A esa cuenta le llegan mensajes todo el rato. Puedes mandar una foto en plena clase. Cualquiera puede hacerlo.",
         "fr": "Les gens envoient des dm à ce compte toute la journée. Tu peux envoyer une photo en plein cours. N'importe qui peut le faire."
       },
       "steps/0/qs/0/a/1/x": {
@@ -78,7 +78,7 @@
       },
       "steps/1/claim/1/x": {
         "source": "It wasn't me. I saw it when it went up.",
-        "es": "Yo no fui. La vi cuando la subieron.",
+        "es": "No fui yo. La vi cuando la subieron.",
         "fr": "C'était pas moi. Je l'ai vue quand elle est sortie."
       },
       "steps/1/ok/0/x": {
@@ -118,7 +118,7 @@
       },
       "steps/1/skip/0/x": {
         "source": "Are we done?",
-        "es": "¿Ya terminamos?",
+        "es": "¿Hemos terminado ya?",
         "fr": "On a fini ?"
       },
       "steps/1/help/0": {
@@ -129,7 +129,7 @@
       "steps/1/help/1": {
         "source": "Jimin's phone, Messages, “center table”, 27 January at 12:34: “putting it on unfiltered lol. caption?” Save it.",
         "es": "En Mensajes del teléfono de Jimin, abre «mesa del centro». El 27 de enero a las 12:34, busca «lo subo a unfiltered jajaja. qué le pongo?» y guárdalo.",
-        "fr": "Dans les messages de Jimin, ouvre « table du milieu ». Le 27 janvier à 12 h 34, retrouve « je le mets sur unfiltered mdr. une légende ? » et enregistre ce message."
+        "fr": "Dans les messages de Jimin, ouvre « table centrale ». Le 27 janvier à 12 h 34, retrouve « je le mets sur unfiltered mdr. une légende ? » et enregistre ce message."
       },
       "steps/1/challenge/denial/0/x": {
         "source": "Okay? It's a screenshot of a chat. That doesn't mean I actually posted it.",
@@ -168,7 +168,7 @@
       },
       "steps/1/challenge/rounds/0/2/label": {
         "source": "You've seen the message. I'm asking what you did next.",
-        "es": "Ya viste el mensaje. Te pregunto qué hiciste después.",
+        "es": "Ya has visto el mensaje. Te pregunto qué hiciste después.",
         "fr": "Tu as vu le message. Je te demande ce que tu as fait ensuite."
       },
       "steps/1/challenge/rounds/0/2/lines/0/x": {
@@ -193,7 +193,7 @@
       },
       "steps/1/challenge/rounds/1/0/lines/0/x": {
         "source": "...Fuck.",
-        "es": "...Mierda.",
+        "es": "...Joder.",
         "fr": "...Putain."
       },
       "steps/1/challenge/rounds/1/1/label": {
@@ -208,7 +208,7 @@
       },
       "steps/1/challenge/rounds/1/2/label": {
         "source": "You've looked at him every time I've asked you something difficult.",
-        "es": "Lo miras cada vez que te hago una pregunta difícil.",
+        "es": "Miras a tu padre cada vez que te hago una pregunta difícil.",
         "fr": "Tu regardes ton père chaque fois que je te pose une question difficile."
       },
       "steps/1/challenge/rounds/1/2/lines/0/x": {
@@ -228,7 +228,7 @@
       },
       "steps/1/challenge/wrong/0/x": {
         "source": "That's not a login screen. That's not even my account. What exactly are you showing me?",
-        "es": "Esa no es la pantalla de inicio de sesión. Ni siquiera es mi cuenta. ¿Qué se supone que me está mostrando?",
+        "es": "Esa no es la pantalla de inicio de sesión. Ni siquiera es mi cuenta. ¿Qué se supone que me está enseñando?",
         "fr": "C’est pas un écran de connexion. C’est même pas mon compte. Vous me montrez quoi exactement ?"
       },
       "steps/1/revisit": {
@@ -238,8 +238,8 @@
       },
       "steps/1/again/0/x": {
         "source": "It still wasn’t me.",
-        "es": "Que yo no fui.",
-        "fr": "C’était toujours pas moi."
+        "es": "Que no fui yo.",
+        "fr": "Je vous dis que c’était pas moi."
       },
       "steps/2/claim/0/x": {
         "source": "And the caption?",
@@ -318,7 +318,7 @@
       },
       "steps/2/challenge/rounds/0/0/lines/0/x": {
         "source": "Nobody decided. It was a group chat, not a fucking business.",
-        "es": "Nadie decidía nada. Era un chat de grupo, no una maldita empresa.",
+        "es": "Nadie decidía nada. Era un chat de grupo, no una puta empresa.",
         "fr": "Personne. C’était un groupe, pas une putain d’entreprise."
       },
       "steps/2/challenge/rounds/0/1/label": {
@@ -328,12 +328,12 @@
       },
       "steps/2/challenge/rounds/0/1/lines/0/x": {
         "source": "We had the same sense of humour. That's literally it.",
-        "es": "Teníamos el mismo sentido del humor. Literalmente eso y ya.",
+        "es": "Teníamos el mismo sentido del humor. Ya está, no hay más.",
         "fr": "On avait le même humour. C’est tout, vraiment."
       },
       "steps/2/challenge/rounds/0/2/label": {
         "source": "You've already changed your story once. Don't make me ask a third time.",
-        "es": "Ya cambiaste de versión una vez. No me hagas preguntártelo por tercera vez.",
+        "es": "Ya has cambiado de versión una vez. No me obligues a preguntártelo por tercera vez.",
         "fr": "Tu as déjà changé de version une fois. Ne m’oblige pas à te le demander une troisième fois."
       },
       "steps/2/challenge/rounds/0/2/lines/0/x": {
@@ -348,7 +348,7 @@
       },
       "steps/2/challenge/rounds/0/3/lines/0/x": {
         "source": "Can you pause that while I talk to my dad?",
-        "es": "¿Puede pausar eso mientras hablo con mi padre?",
+        "es": "¿Puede parar eso mientras hablo con mi padre?",
         "fr": "Vous pouvez mettre sur pause le temps que je parle à mon père ?"
       },
       "steps/2/challenge/rounds/0/3/lines/1/x": {
@@ -374,7 +374,7 @@
       "steps/2/challenge/rounds/1/1/lines/0/x": {
         "source": "Yeah. I did.",
         "es": "Sí. Lo copié.",
-        "fr": "Ouais. Je l’ai fait."
+        "fr": "Ouais. Je l’ai copié."
       },
       "steps/2/challenge/rounds/1/2/label": {
         "source": "So you’re putting it on Jimin.",
@@ -383,7 +383,7 @@
       },
       "steps/2/challenge/rounds/1/2/lines/0/x": {
         "source": "No! Fuck, that's not what I said.",
-        "es": "¡No! Mierda, yo no dije eso.",
+        "es": "¡No! Joder, que yo no he dicho eso.",
         "fr": "Non ! Putain, c’est pas ce que j’ai dit."
       },
       "steps/2/challenge/repair/0/x": {
@@ -403,12 +403,12 @@
       },
       "steps/2/again/0/x": {
         "source": "I told you. I write them.",
-        "es": "Ya se lo dije. Los escribo yo.",
+        "es": "Ya se lo he dicho. Los escribo yo.",
         "fr": "Je vous l’ai dit. C’est moi qui les écris."
       },
       "outro/0/x": {
         "source": "Are we done? My dad has a meeting.",
-        "es": "¿Terminamos? Mi padre tiene una reunión.",
+        "es": "¿Hemos acabado? Mi padre tiene una reunión.",
         "fr": "On a fini ? Mon père a une réunion."
       },
       "resumeLabel": {
@@ -468,7 +468,7 @@
       },
       "addenda/1/lines/5/x": {
         "source": "Until you went to Ms Ahn’s office.",
-        "es": "Hasta que fuiste al despacho de Ahn.",
+        "es": "Hasta que fuiste al despacho de la señora Ahn.",
         "fr": "Jusqu’à ce que tu ailles au bureau de Mme Ahn."
       },
       "addenda/1/lines/6/x": {
@@ -493,12 +493,12 @@
       },
       "addenda/2/lines/2/x": {
         "source": "No. So I went back to the game. Ask the guys, I told you.",
-        "es": "No. Así que volví a la partida. Ya le dije que les preguntara a los chicos.",
+        "es": "No. Así que volví a la partida. Ya le he dicho que les pregunte a los chicos.",
         "fr": "Non. Donc j'ai repris la partie. Demandez aux autres, je vous l'ai dit."
       },
       "addenda/2/lines/3/x": {
         "source": "No. The second one was from her office. I already told you that.",
-        "es": "No. La segunda fue desde el despacho de ella. Ya se lo dije.",
+        "es": "No. La segunda fue desde el despacho de ella. Ya se lo he dicho.",
         "fr": "Non. Le deuxième, c’était depuis le bureau de Mme Ahn. Je vous l’ai déjà dit."
       },
       "addenda/3/q": {
@@ -538,7 +538,7 @@
       },
       "addenda/3/lines/6/x": {
         "source": "I saw Jimin’s name when I flipped back. Every Thursday that autumn, in 2024. I called him from her office.",
-        "es": "Pasé unas páginas hacia atrás y vi el nombre de Jimin. Todos los jueves de ese otoño, en 2024. Lo llamé desde la oficina de ella.",
+        "es": "Pasé unas páginas hacia atrás y vi el nombre de Jimin. Todos los jueves de ese otoño, en 2024. Lo llamé desde el despacho de ella.",
         "fr": "En remontant les pages je suis tombé sur Jimin. Tous les jeudis, à l’automne 2024. Je l’ai appelé du bureau de Mme Ahn."
       },
       "addenda/3/lines/7/x": {
@@ -549,7 +549,7 @@
       "addenda/3/lines/8/x": {
         "source": "You can see her punch it in from the hall. I’ve known it since second year. How do you think I got all those names for the account?",
         "es": "Desde el pasillo se ve cuando lo marca. Me lo sé desde segundo. ¿De dónde cree que saqué todos esos nombres para la cuenta?",
-        "fr": "Depuis le couloir on la voit taper le code. Je le connais depuis la deuxième année. Vous croyez que je les trouvais où, tous ces noms pour le compte ?"
+        "fr": "Depuis le couloir on la voit taper le code. Je le connais depuis la première. Vous croyez que je les trouvais où, tous ces noms pour le compte ?"
       },
       "addenda/3/lines/9/x": {
         "source": "Choi Sehyun is in that book.",
@@ -568,7 +568,7 @@
       },
       "addenda/4/q": {
         "source": "Camera 01 has you going into the Main Building behind Choi Sehyun last February. At 23:19 you wrote “that was insane”.",
-        "es": "La cámara 01 te graba entrando en el edificio principal detrás de Choi Sehyun el pasado febrero. A las 23:19 escribiste «lo de antes ha sido una locura».",
+        "es": "La cámara 01 te graba entrando en el edificio principal detrás de Choi Sehyun en febrero del año pasado. A las 23:19 escribiste «lo de antes ha sido una locura».",
         "fr": "La caméra 01 te filme en train d’entrer dans le bâtiment principal derrière Choi Sehyun, en février dernier. À 23 h 19, tu as écrit « c’était abusé »."
       },
       "addenda/4/lines/0/x": {

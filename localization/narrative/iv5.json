@@ -38,7 +38,7 @@
       },
       "steps/0/qs/0/a/0/x": {
         "source": "At my desk. There’s a dent in one corner. I have to put a book under the page or my pen goes straight through it.",
-        "es": "En mi escritorio. Tiene una hendidura en una esquina. Tengo que poner un libro debajo de la hoja porque si no la atravieso con el bolígrafo.",
+        "es": "En mi escritorio. Está un poco hundido en una esquina. Tengo que poner un libro debajo de la hoja porque si no la atravieso con el boli.",
         "fr": "À mon bureau. Il y a un creux dans un coin. Je dois mettre un livre sous la feuille, sinon mon stylo passe à travers."
       },
       "steps/1/claim/0/x": {
@@ -48,7 +48,7 @@
       },
       "steps/1/claim/1/x": {
         "source": "He got it taken down. I told you that.",
-        "es": "Consiguió que la quitaran. Ya se lo dije.",
+        "es": "Consiguió que la quitaran. Ya se lo he dicho.",
         "fr": "Il l’a fait enlever. Je vous l’ai déjà dit."
       },
       "steps/1/press/0/x": {
@@ -73,12 +73,12 @@
       },
       "steps/1/ok/1/x": {
         "source": "So, “told by Taehyung”. Is that right?",
-        "es": "Entonces, «según Taehyung». ¿Es así?",
+        "es": "Entonces, «según Taehyung». ¿Está bien así?",
         "fr": "Donc, « d’après Taehyung ». C’est bien ça ?"
       },
       "steps/1/ok/2/x": {
         "source": "Yeah. That’s right.",
-        "es": "Sí. Así.",
+        "es": "Sí. Así está bien.",
         "fr": "Oui. C’est ça."
       },
       "steps/1/challenge/wrong/0/x": {
@@ -97,9 +97,9 @@
         "fr": "J’étais pas dans cette conv. Je la découvre. Vous voulez que je vous dise quoi ?"
       },
       "steps/1/challenge/repair/0/x": {
-        "source": "I’ll wait for you to cross out “witnessed the call.” Then I’ll answer.",
-        "es": "Voy a esperar a que tache «presenció la llamada». Después le contesto.",
-        "fr": "Je vais attendre que vous rayiez « a entendu l’appel ». Après, je réponds."
+        "source": "I’ll wait for you to fix the bit about the call. Then I’ll answer.",
+        "es": "Voy a esperar a que corrija lo de la llamada. Después le contesto.",
+        "fr": "Je vais attendre que vous corrigiez le passage sur l’appel. Après, je réponds."
       },
       "steps/1/challenge/rounds/0/0/label": {
         "source": "What did your own screen show?",

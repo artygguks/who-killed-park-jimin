@@ -33,7 +33,7 @@
       },
       "first_follow": {
         "source": "following, thanks for keeping track of this",
-        "fr": "je suis le fil, merci de garder une trace de tout ça",
+        "fr": "je suis le fil, merci pour le suivi",
         "es": "me quedo por aquí, gracias por ir recopilando todo"
       },
       "first_timeline": {
@@ -71,8 +71,8 @@
     },
     "body": {
       "source": "Read the principal's statement and honestly it rubbed me the wrong way. Most of it is about cooperating with police and respecting the family's privacy. There's the line about counselling in Hall A, but these kids have to walk past that courtyard every morning.\n\nDoes anyone here have experience with boarding schools? Is this how they normally handle something like this?",
-      "fr": "J'ai lu le communiqué du proviseur et franchement quelque chose me gêne. Ça parle surtout de coopération avec la police et de respect de la vie privée de la famille. Il y a bien la phrase sur les psychologues au hall A, mais ces gamins vont passer devant cette cour tous les matins.\n\nDes gens ici ont été en internat ? Ça se passe comme ça normalement dans ce genre de situation ?",
-      "es": "He leído el comunicado del director y la verdad es que me ha dejado mal cuerpo. Hablan sobre todo de colaborar con la policía y respetar la privacidad de la familia. Sí, mencionan la atención psicológica en el hall A, pero estos chicos tienen que pasar por ese patio todas las mañanas.\n\n¿Alguien de aquí ha estudiado en un internado? ¿Es así como suelen gestionar algo así?"
+      "fr": "J'ai lu le communiqué du proviseur et franchement quelque chose me gêne. Ça parle surtout de coopération avec la police et de respect de la vie privée de la famille. Il y a bien la phrase sur les psychologues au bâtiment A, mais ces gamins vont passer devant cette cour tous les matins.\n\nDes gens ici ont été en internat ? Ça se passe comme ça normalement dans ce genre de situation ?",
+      "es": "He leído el comunicado del director y la verdad es que me ha dejado mal cuerpo. Hablan sobre todo de colaborar con la policía y respetar la privacidad de la familia. Sí, mencionan la atención psicológica en el edificio A, pero estos chicos tienen que pasar por ese patio todas las mañanas.\n\n¿Alguien de aquí ha estudiado en un internado? ¿Es así como suelen gestionar algo así?"
     },
     "comments": {
       "school_tone": {
@@ -103,7 +103,7 @@
       "statement_everything_r": {
         "source": "It's pretty standard. I doubt Kang even wrote it himself.",
         "fr": "C'est assez banal. Je doute même que Kang l'ait écrit lui-même.",
-        "es": "Es bastante habitual. Dudo hasta que lo haya escrito Kang."
+        "es": "Es bastante habitual. Dudo incluso que lo haya escrito Kang."
       },
       "school_everything_push": {
         "source": "Fair. It just bothered me. How would they know what was going on in his life after half a day?",
@@ -141,7 +141,7 @@
       },
       "camera_scope": {
         "source": "No. The Courier corrected that at 11:40. Only the main building’s roof-access cameras. The school says the ones at the gates were working.",
-        "fr": "Non. Le Courier a corrigé ça à 11 h 40. Seulement les caméras de l'accès au toit du bâtiment principal. D'après le lycée, celles des entrées fonctionnaient.",
+        "fr": "Non. Le Courier a corrigé ça à 11 h 40. Seulement les caméras de l’accès au toit du bâtiment principal. D’après le lycée, celles des entrées fonctionnaient.",
         "es": "No. El Courier lo corrigió a las 11:40. Solo las cámaras del acceso a la azotea del edificio principal. Según el colegio, las de las entradas funcionaban."
       },
       "camera_retract": {
@@ -167,7 +167,7 @@
       "camera_whom": {
         "source": "Where does it say they even ASKED for an earlier one? You're taking the school's word for the whole thing anyway.",
         "fr": "Et où t'as vu qu'ils avaient ne serait-ce que DEMANDÉ une date plus proche ? De toute façon tu prends tout ce que dit le lycée pour argent comptant.",
-        "es": "¿Y dónde pone que siquiera PIDIERON que vinieran antes? De todas formas te estás creyendo todo lo que dice el colegio."
+        "es": "¿Y dónde pone que PIDIERAN siquiera que vinieran antes? De todas formas te estás creyendo todo lo que dice el colegio."
       },
       "camera_convinced": {
         "source": "I thought OP was reaching until I checked my email. They went into detail about which door to use to pick up our children. Nothing about the cameras.",
@@ -240,7 +240,7 @@
     "comments": {
       "resign_questions": {
         "source": "20 cameras and not a single question answered. amazing",
-        "fr": "20 caméras et pas une seule réponse à une question. incroyable",
+        "fr": "20 caméras et il a répondu à aucune question. incroyable",
         "es": "20 cámaras y ni una sola pregunta contestada. increíble"
       },
       "resign_reply": {

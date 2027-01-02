@@ -74,7 +74,7 @@
       "steps/1/ok/0/x": {
         "source": "Jimin said we should go to the main building. I stayed on the stairs. I swear, I didn't go up with them.",
         "es": "Jimin dijo que fuéramos al edificio principal. Yo me quedé en las escaleras. Le juro que no subí con ellos.",
-        "fr": "Jimin a dit qu'on devait aller au bâtiment principal. Je suis resté dans l'escalier. Je vous jure, je suis pas monté avec eux."
+        "fr": "Jimin a dit qu'on devrait aller au bâtiment principal. Je suis resté dans l'escalier. Je vous jure, je suis pas monté avec eux."
       },
       "steps/1/ok/1/x": {
         "source": "I could hear them upstairs. I couldn't make out what they were saying. I just stayed there.",
@@ -103,8 +103,8 @@
       },
       "steps/1/press/1/x": {
         "source": "I don't remember. It was a year ago. Movie, pizza, I left at twelve.",
-        "es": "No me acuerdo. Fue hace un año. Película, pizza, me fui a las doce.",
-        "fr": "Je ne sais plus. C’était il y a un an. Film, pizza, je suis parti à minuit."
+        "es": "No me acuerdo. Fue hace un año. Peli, pizza, me fui a las doce.",
+        "fr": "Je sais plus. C’était il y a un an. Film, pizza, je suis parti à minuit."
       },
       "steps/1/bad": {
         "source": "Mingyu doesn't even look at it. “I left at twelve.”",
@@ -122,9 +122,9 @@
         "fr": "Quelqu’un a vu Jimin, Mingyu et Jaehyun cette nuit-là, et en a parlé à Jimin quelques heures plus tard."
       },
       "steps/1/help/1": {
-        "source": "Taehyung's chat with Jimin (Jimin's phone, Messages → Archived), 16 February 2025: “i saw you”. Save the next message.",
-        "es": "En el teléfono de Jimin, abre Mensajes → Archivados y busca el chat con Taehyung del 16 de febrero de 2025. Guarda el mensaje que viene después de «te vi».",
-        "fr": "Sur le téléphone de Jimin, ouvre Messages → Archivés, puis la conversation avec Taehyung au 16 février 2025. Enregistre le message juste après « je t'ai vu »."
+        "source": "Taehyung's chat with Jimin (Jimin's phone, Messages → Archived), 16 February 2025: “i saw you”. Save Taehyung’s next message, about the main building.",
+        "es": "En el teléfono de Jimin, abre Mensajes → Archivadas y busca el chat con Taehyung del 16 de febrero de 2025. Guarda el siguiente mensaje de Taehyung, el del edificio principal.",
+        "fr": "Sur le téléphone de Jimin, ouvre Messages → Archivé, puis la conversation avec Taehyung au 16 février 2025. Enregistre le message suivant de Taehyung, à propos du bâtiment principal."
       },
       "steps/1/challenge/denial/0/x": {
         "source": "That's... Wait. That was a different night.",
@@ -158,17 +158,17 @@
       },
       "steps/1/challenge/rounds/0/0/lines/0/x": {
         "source": "I don't... I don't know. It's been a year.",
-        "es": "No... No sé. Ya pasó un año.",
+        "es": "No... No sé. Ha pasado un año.",
         "fr": "Je... Je sais pas. Ça fait un an."
       },
       "steps/1/challenge/rounds/0/1/label": {
-        "source": "I'm asking about February fifteenth. Not another night.",
+        "source": "I'm asking about the fifteenth of February. Not another night.",
         "es": "Te estoy preguntando por el quince de febrero. No por otra noche.",
         "fr": "Je te parle du quinze février. Pas d’un autre soir."
       },
       "steps/1/challenge/rounds/0/1/lines/0/x": {
         "source": "I know. I know what you're asking.",
-        "es": "Ya sé. Ya sé qué me está preguntando.",
+        "es": "Ya lo sé. Ya sé lo que me está preguntando.",
         "fr": "Je sais. Je sais ce que vous demandez."
       },
       "steps/1/challenge/rounds/0/2/label": {
@@ -188,7 +188,7 @@
       },
       "steps/1/challenge/rounds/0/3/lines/0/x": {
         "source": "Could you turn the paper so I can read it properly?",
-        "es": "¿Puede darle la vuelta a la hoja para que pueda leer bien?",
+        "es": "¿Puede girar la hoja para que pueda leerla bien?",
         "fr": "Vous pouvez tourner la feuille pour que je puisse la lire ?"
       },
       "steps/1/challenge/rounds/1/0/label": {
@@ -223,7 +223,7 @@
       },
       "steps/1/challenge/repair/0/x": {
         "source": "Can you stop for a second? Please. I know what you're asking.",
-        "es": "¿Puede parar un segundo? Por favor. Ya sé qué me está preguntando.",
+        "es": "¿Puede parar un segundo? Por favor. Ya sé lo que me está preguntando.",
         "fr": "Vous pouvez arrêter deux secondes ? S’il vous plaît. Je sais ce que vous me demandez."
       },
       "steps/1/challenge/wrong/0/x": {
@@ -238,7 +238,7 @@
       },
       "steps/1/again/0/x": {
         "source": "We watched a movie. I already said.",
-        "es": "Vimos una peli. Ya se lo dije.",
+        "es": "Vimos una peli. Ya se lo he dicho.",
         "fr": "On a regardé un film. Je l’ai déjà dit."
       },
       "outro/0/x": {
@@ -272,9 +272,9 @@
         "fr": "Non. Ils viennent que le samedi. Vous allez pas appeler leurs parents quand même ?"
       },
       "addenda/1/q": {
-        "source": "What did he mean when he told you to say you went in there on your own?",
-        "es": "Cuando te dijo que dijeras que habías entrado solo, ¿a qué se refería?",
-        "fr": "Quand il t’a demandé de dire que tu y étais entré seul, de quoi il parlait ?"
+        "source": "What did Jimin mean when he told you to say you went in there on your own?",
+        "es": "Cuando Jimin te dijo que dijeras que habías entrado solo, ¿a qué se refería?",
+        "fr": "Quand Jimin t’a demandé de dire que tu y étais entré seul, de quoi il parlait ?"
       },
       "addenda/1/lines/0/x": {
         "source": "About last year. At the main building. We'd agreed on what to say and then he wanted me to say I was there on my own.",
@@ -288,7 +288,7 @@
       },
       "addenda/1/lines/2/x": {
         "source": "Scouts are coming next month. Coach picks who starts. I'm meant to tell him what we did and ask him to put me in the starting five?",
-        "es": "El mes que viene vienen a vernos los cazatalentos. El entrenador elige a los titulares. ¿Se supone que le cuento lo que hicimos y después le pido que me ponga en el quinteto inicial?",
+        "es": "El mes que viene vienen a vernos los ojeadores. El entrenador elige a los titulares. ¿Se supone que le cuento lo que hicimos y después le pido que me ponga en el quinteto inicial?",
         "fr": "Les recruteurs viennent le mois prochain. C'est le coach qui choisit les titulaires. Je suis censé lui raconter ce qu'on a fait et lui demander de me mettre dans le cinq majeur ?"
       },
       "addenda/1/lines/3/x": {
@@ -297,9 +297,9 @@
         "fr": "Ton colocataire était avec toi toute la soirée ?"
       },
       "addenda/1/lines/4/x": {
-        "source": "He was there when I got back. He went out for food at some point. I was on my headset. I couldn't tell you when he left.",
-        "es": "Estaba cuando volví. En algún momento salió a comprar comida. Yo tenía los cascos puestos. No sabría decirle cuándo salió.",
-        "fr": "Il était là quand je suis rentré. À un moment il est sorti s’acheter à manger. J’avais mon casque. Je sais pas à quelle heure il est parti."
+        "source": "He was there when I got back. He went out at some point. I was on my headset. I couldn't tell you when he left.",
+        "es": "Estaba cuando volví. En algún momento salió. Yo tenía los cascos puestos. No sabría decirle cuándo salió.",
+        "fr": "Il était là quand je suis rentré. À un moment il est sorti. J’avais mon casque. Je sais pas à quelle heure il est parti."
       }
     }
   }

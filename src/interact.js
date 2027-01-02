@@ -473,11 +473,11 @@
         '<b>'+esc(NS.tr(i.title || ''))+'</b><span>'+esc(NS.excerpt(evidenceExcerpt(i),82))+'</span>'+
         '<small>'+esc(NS.tr([dv&&dv.label,i.t && NS.fullDate(i.t)].filter(Boolean).join(' · ')))+'</small></button>';
     }).join('');
-    var library='<div class="bdhead"><b>'+esc(bt('Saved evidence','Pièces enregistrées'))+'</b><button class="bd-action" data-a="bdLibrary">'+esc(bt('Browse all','Tout afficher'))+' · '+keys.length+'</button></div><p class="bdtip">'+esc(bt('Tap a card to inspect it. Browse all to search every exhibit.','Touchez une carte pour la consulter. Recherchez toutes les pièces via Tout afficher.'))+'</p>'+(tray?'<div class="tray">'+tray+'</div>':'<p class="bdtip">'+esc(bt('Save evidence from the phones to add it here.','Enregistrez des pièces depuis les téléphones.'))+'</p>');
+    var library='<div class="bdhead"><b>'+esc(bt('Saved evidence','Preuves enregistrées'))+'</b><button class="bd-action" data-a="bdLibrary">'+esc(bt('Browse all','Tout afficher'))+' · '+keys.length+'</button></div><p class="bdtip">'+esc(bt('Tap a card to inspect it. Browse all to search every exhibit.','Touche une carte pour l’examiner. « Tout afficher » permet de chercher parmi toutes les pièces.'))+'</p>'+(tray?'<div class="tray">'+tray+'</div>':'<p class="bdtip">'+esc(bt('Save evidence from the phones to add it here.','Enregistre des preuves depuis les téléphones pour les ajouter ici.'))+'</p>');
     var tabs='<div class="bd-tabs" role="group" aria-label="'+esc(bt('Board sections','Sections du tableau'))+'">'+['people','timeline'].map(m=>'<button data-a="bdTab" data-mode="'+m+'" aria-pressed="'+(boardMode===m)+'" class="'+(boardMode===m?'active':'')+'">'+esc(m==='people'?bt('Connections','Connexions'):bt('Timeline','Chronologie'))+'</button>').join('')+'</div>';
-    var people='<div class="bdhead"><b>'+esc(bt('People','Personnes'))+'</b><span>'+nL+' '+esc(bt('verified',nL===1?'lien vérifié':'liens vérifiés',nL===1?'vínculo verificado':'vínculos verificados'))+'</span></div><p class="bdtip">'+esc(boardSel?NS.char(boardSel).name+' · '+bt('Select a second person.','Choisissez une deuxième personne.'):bt('Tap two portraits to connect them. Add anyone you have encountered.','Touchez deux portraits pour les relier. Ajoutez les personnes rencontrées.'))+'</p>'+cork+'<button class="bd-add" data-a="bdAdd">'+esc(bt('+ Add / manage people','+ Ajouter / gérer les personnes'))+'</button>'+(made2?'<div class="bdlinks">'+made2+'</div>':'')+(theories?'<div class="bdlinks">'+theories+'</div>':'')+library;
-    var timeline=library+'<div class="bdhead"><b>'+esc(bt('The night of 10 February','La nuit du 10 février'))+'</b><span>'+nS+' / '+Ss.length+' '+esc(NS.tr('pinned'))+'</span></div><p class="bdtip">'+esc(bt('Tap a time to choose evidence, or tap a saved card and choose a time.','Touchez une heure pour choisir une pièce, ou une carte puis une heure.'))+'</p><div class="tline">'+line+'</div>';
-    var html=h.nav({back:'Evidence',title:'Board'})+'<div class="scroll evi board bd-workspace">'+big('Evidence board',bt('Build your own theories and reconstruct the night.','Construisez vos hypothèses et reconstituez la nuit.'))+tabs+(boardMode==='people'?people:timeline)+'</div>';
+    var people='<div class="bdhead"><b>'+esc(bt('People','Personnes'))+'</b><span>'+nL+' '+esc(bt('verified',nL===1?'lien vérifié':'liens vérifiés',nL===1?'vínculo verificado':'vínculos verificados'))+'</span></div><p class="bdtip">'+esc(boardSel?NS.char(boardSel).name+' · '+bt('Select a second person.','Choisis une deuxième personne.'):bt('Tap two portraits to connect them. Add anyone you have encountered.','Touche deux portraits pour les relier. Ajoute toute personne que tu as croisée.'))+'</p>'+cork+'<button class="bd-add" data-a="bdAdd">'+esc(bt('+ Add / manage people','+ Ajouter / gérer les personnes'))+'</button>'+(made2?'<div class="bdlinks">'+made2+'</div>':'')+(theories?'<div class="bdlinks">'+theories+'</div>':'')+library;
+    var timeline=library+'<div class="bdhead"><b>'+esc(bt('The night of 10 February','La nuit du 10 février'))+'</b><span>'+nS+' / '+Ss.length+' '+esc(NS.tr('pinned'))+'</span></div><p class="bdtip">'+esc(bt('Tap a time to choose evidence, or tap a saved card and choose a time.','Touche une heure pour choisir une preuve, ou une carte pour choisir une heure.'))+'</p><div class="tline">'+line+'</div>';
+    var html=h.nav({back:'Evidence',title:'Board'})+'<div class="scroll evi board bd-workspace">'+big('Evidence board',bt('Build your own theories and reconstruct the night.','Élabore tes hypothèses et reconstitue la nuit.'))+tabs+(boardMode==='people'?people:timeline)+'</div>';
     return view(html, { grouped: true, cls: 'evi bdv' });
   }
   function charShort(c) { var n = NS.char(c).name || c; return n.split(' ').slice(1).join(' ') || n; }
@@ -500,7 +500,7 @@
     // for both, without disclosing either label or guessing between rows.
     const x=options.find(s=>s.t===selected.t && (s.accept || []).includes(k)) || selected;
     id=x.id;
-    if ((x.accept || []).indexOf(k) < 0) { ui.sound && ui.sound('err'); ui.toast(bt('This exhibit does not establish that event. Check its time and context.','Cette pièce ne confirme pas cet événement. Vérifiez son heure et son contexte.')); return false; }
+    if ((x.accept || []).indexOf(k) < 0) { ui.sound && ui.sound('err'); ui.toast(bt('This exhibit does not establish that event. Check its time and context.','Cette pièce ne confirme pas cet événement. Vérifie l’heure et le contexte.')); return false; }
     st().board.slots[id] = k; NS.flag('board:' + id); NS.save();
     ui.sound && ui.sound('save'); ui.toast(NS.tr('Pinned') + ' · ' + x.t, NS.ic.check);
     return id;
@@ -511,7 +511,7 @@
     var a = boardSel; boardSel = null;
     ui.rerender();
     var attrs=' data-a2="'+esc(a)+'" data-b2="'+esc(c)+'"';
-    var sh = ui.sheet({ title: charShort(a)+' — '+charShort(c), html:'<p class="bdtip">'+esc(bt('Choose supporting evidence, or record an unverified hypothesis.','Choisissez une pièce justificative ou créez une hypothèse non vérifiée.'))+'</p><button class="bigbtn sec" data-a="bdLinkPick"'+attrs+'>'+esc(bt('Save as hypothesis without evidence','Enregistrer une hypothèse sans pièce'))+'</button>'+pickRows('bdLinkPick',attrs) });
+    var sh = ui.sheet({ title: charShort(a)+' — '+charShort(c), html:'<p class="bdtip">'+esc(bt('Choose supporting evidence, or record an unverified hypothesis.','Choisis une preuve à l’appui, ou note une hypothèse non vérifiée.'))+'</p><button class="bigbtn sec" data-a="bdLinkPick"'+attrs+'>'+esc(bt('Save as hypothesis without evidence','Enregistrer une hypothèse sans pièce'))+'</button>'+pickRows('bdLinkPick',attrs) });
     bindFilter(sh);
   };
   ui.actions.bdLinkPick = function (el) { ui.closeLayer(); tryLink(el.dataset.a2, el.dataset.b2, el.dataset.k); ui.rerender(); };
@@ -537,13 +537,13 @@
     ui.sheet({title:i.title||bt('Saved evidence','Pièce enregistrée'),html:html});
   }
   E.act.bdPreview=function(el){if(boardJustDragged)return;showEvidence(el.dataset.k);};
-  E.act.bdLibrary=function(){var sh=ui.sheet({title:bt('Saved evidence','Pièces enregistrées'),html:pickRows('bdPreviewPick','')});bindFilter(sh);};
+  E.act.bdLibrary=function(){var sh=ui.sheet({title:bt('Saved evidence','Preuves enregistrées'),html:pickRows('bdPreviewPick','')});bindFilter(sh);};
   ui.actions.bdPreviewPick=function(el){ui.closeLayer();showEvidence(el.dataset.k);};
   ui.actions.bdOpenOriginal=function(el){ui.closeLayer();NS.openItem(el.dataset.k);};
   function choosePerson(k,first){
     var available=pins().filter(p=>p.char!==first);
     var html='<div class="grp">'+available.map(p=>'<button class="row" data-a="'+(first?'bdConnectExhibit':'bdChooseSecond')+'" data-k="'+esc(k)+'" data-id="'+esc(p.char)+'" data-first="'+esc(first||'')+'">'+h.portrait(p.char,36)+'<span class="rb"><span class="rt">'+esc(NS.char(p.char).name)+'</span></span></button>').join('')+'</div>';
-    if(!available.length || (!first&&available.length<2))html='<p class="bdtip">'+esc(bt('Add at least two people to the board first.','Ajoutez au moins deux personnes au tableau.'))+'</p>';
+    if(!available.length || (!first&&available.length<2))html='<p class="bdtip">'+esc(bt('Add at least two people to the board first.','Ajoute d’abord au moins deux personnes au tableau.'))+'</p>';
     ui.sheet({title:first?bt('Choose the second person','Choisir la deuxième personne'):bt('Choose the first person','Choisir la première personne'),html:html});
   }
   ui.actions.bdChooseFirst=function(el){if(!NS.isSaved(el.dataset.k))return;ui.closeLayer();choosePerson(el.dataset.k,null);};

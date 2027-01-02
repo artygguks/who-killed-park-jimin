@@ -113,7 +113,7 @@
         if (res.ok) {
           st.length = 1; st.push({ v: 'requests' }); NS.save(); ui.rerender();
           ui.sound('unlock');
-          ui.dialog({ title: 'Lead closed', text: copy('“' + rq.title + '” holds up. Keep an eye on his phone: something is about to come in.', 'La piste « ' + NS.tr(rq.title) + ' » est confirmée. Surveille son téléphone, un message va arriver.', 'Se confirma la pista «' + NS.tr(rq.title) + '». Vigila su teléfono, está por llegar algo.'), buttons: [{ label: 'OK', pri: true }] });
+          ui.dialog({ title: 'Lead closed', text: copy('“' + rq.title + '” holds up. Keep an eye on his phone: something is about to come in.', 'La piste « ' + NS.tr(rq.title) + ' » est confirmée. Surveille son téléphone, un message va arriver.', 'Se confirma la pista «' + NS.tr(rq.title) + '». Vigila su teléfono, está a punto de llegar algo.'), buttons: [{ label: 'OK', pri: true }] });
         } else { st.pop(); NS.save(); ui.rerender(); ui.sound('err'); ui.toast('Not everything holds up yet'); }
       },
       attItem: function (el) { NS.openItem(el.dataset.k); },
@@ -263,7 +263,7 @@
       (images.length && info.text && info.text!==info.title ? '<p>'+esc(info.text)+'</p>':'')+
       '<div class="ex-meta"><b>'+(fr?'Détails':'Details')+'</b>'+meta.filter(pair=>pair[1]).map(([a,b])=>'<div><span>'+a+'</span><span>'+esc(b)+'</span></div>').join('')+'</div>'+
       '<button class="bigbtn" data-a="evOpen" data-k="'+key+'">'+NS.ic.link+' '+(fr?'Voir la source':'Open at source')+'</button>'+
-      '<div class="ex-meta"><label for="ex-note">'+(fr?'Note sur cette preuve':'Note on this item')+'</label><textarea data-verbatim id="ex-note" rows="3" placeholder="'+(fr?'Ajouter une note…':'Add a note…')+'">'+esc(entry.note||'')+'</textarea></div>'+
+      '<div class="ex-meta"><label for="ex-note">'+(fr?'Note sur cette preuve':'Note on this item')+'</label><textarea data-verbatim id="ex-note" rows="3" placeholder="'+NS.copy('Add a note…','Ajouter une note…')+'">'+esc(entry.note||'')+'</textarea></div>'+
       '<button class="bigbtn sec" data-a="compareEx" data-k="'+key+'">'+NS.ic.compare+' '+(fr?'Comparer avec…':'Compare with…')+'</button>'+
       (NS.requestsVisible().length ? '<button class="bigbtn sec" data-a="openReqs">'+NS.ic.flag+' Leads</button>':'')+'</div>',{grouped:true});
   }
@@ -408,7 +408,7 @@
       return ['mail', 'files', 'notes', 'safari', 'calendar', 'phone'].indexOf(info.app) >= 0;
     });
     var html = h.nav({ back: 'Evidence', title: 'Saved' }) + '<div class="scroll evi">' + big(NS.language()==='fr'?'Preuves':'Evidence', NS.language()==='fr'?'Vert : prête · Orange : plus tard · Rouge : non pertinente':'Green: ready · Orange: later · Red: not relevant') +
-      '<div class="seg">' + [['search', NS.language()==='fr'?'Tout':'All'], ['all', NS.language()==='fr'?'Collectées':'Collected'], ['used', (NS.language()==='fr'?'Utilisées':'Used')+' ('+used.length+')']].map(function (s) { return '<button class="' + (seg === s[0] ? 'on' : '') + '" data-a="seg" data-s="' + s[0] + '">' + s[1] + '</button>'; }).join('') + '</div>' +
+      '<div class="seg">' + [['search', NS.language()==='fr'?'Tout':'All'], ['all', NS.language()==='fr'?'Collectées':'Collected'], ['used', NS.copy('Used','Utilisées','Utilizadas')+' ('+used.length+')']].map(function (s) { return '<button class="' + (seg === s[0] ? 'on' : '') + '" data-a="seg" data-s="' + s[0] + '">' + s[1] + '</button>'; }).join('') + '</div>' +
       '<div class="searchf">' + NS.ic.search + '<input placeholder="' + (NS.language()==='fr'?'Rechercher une preuve':'Search saved evidence') + '" data-efilter="1"></div>' +
       collectedRows(filt, seg==='used') + '<div class="ex-nomatch" hidden>' + esc(NS.language()==='fr'?'Aucun résultat':'No results') + '</div></div>';
     return view(html, { grouped: true });
@@ -575,14 +575,14 @@
     var i = NS.itemInfo(k); if (!i) return '<div class="cc">Unavailable</div>';
     var dv = i.dev && NS.dev(i.dev);
     var body = i.text || '';
-    if (i.table === 'docs' || i.table === 'notes' || i.table === 'mails' || i.table === 'web') body = (i.rec.body || '').replace(/[#*=|]/g, '');
-    if (i.table === 'audio') body = (i.rec.lines || []).map(function (l) { return (NS.char(l.who).name || '') + ': ' + l.x; }).join('\n');
+    if (i.table === 'docs' || i.table === 'notes' || i.table === 'mails' || i.table === 'web') body = (NS.field(i.rec, 'body') || '').replace(/[#*=|]/g, '');
+    if (i.table === 'audio') body = (i.rec.lines || []).map(function (l) { return NS.tr(NS.char(l.who).name || '') + ': ' + NS.field(l, 'x'); }).join('\n');
     if (i.table === 'calls') body = i.text;
     return '<div class="cc"><small>' + esc([dv && NS.field(dv,'label'), ui.appName(i.app), i.t ? NS.fullDate(i.t) + ' ' + NS.hm(i.t) : ''].filter(Boolean).join(' · ')) + '</small>' + (i.img ? '<img src="' + h.photoUrl(i.img) + '" alt="">' : '') + '<b style="display:block;margin-bottom:4px">' + esc(i.title || '') + '</b><div class="ctext">' + esc(body) + '</div><button class="att" style="margin-top:8px;background:var(--fill2)" data-a="evOpen" data-k="' + esc(k) + '">' + NS.ic.link + ' Open at source</button></div>';
   }
   function compareView(r) {
     var keys = NS.S.savedOrder.slice().reverse();
-    var html = h.nav({ back: 'Evidence', title: 'Compare' }) + '<div class="scroll evi">' + big('Compare', r.id && r.id2 ? 'Side by side' : 'Pick ' + (r.id ? 'a second' : 'the first') + ' saved item');
+    var html = h.nav({ back: 'Evidence', title: 'Compare' }) + '<div class="scroll evi">' + big('Compare', r.id && r.id2 ? 'Side by side' : (r.id ? NS.copy('Pick a second saved item','Choisis une deuxième preuve','Elige una segunda prueba') : NS.copy('Pick the first saved item','Choisis une première preuve','Elige la primera prueba')));
     if (r.id && r.id2) html += '<div class="cmp">' + cmpCol(r.id) + cmpCol(r.id2) + '</div><div style="display:flex;gap:8px;padding:14px 16px"><button class="bigbtn sec" style="margin:0;flex:1" data-a="cmpSwap">Change second</button><button class="bigbtn sec" style="margin:0;flex:1" data-a="cmpReset">Start over</button></div>';
     else html += (r.id ? '<div class="gh">First item</div><div class="grp">' + itemRow(r.id, { act: 'noop', noLp: true }) + '</div><div class="gh">Choose the second</div>' : '') + '<div class="grp">' + (keys.length ? keys.filter(function (k) { return k !== r.id; }).map(function (k) { return itemRow(k, { act: 'cmpPick', noLp: true }); }).join('') : NS.h.empty('Nothing saved yet')) + '</div>';
     return view(html + '</div>', { grouped: true });
@@ -887,14 +887,14 @@
       var pl = c.key && placeOf(c.key), line, extra = '', btn = '';
       if (c.phone) {
         line = exact ? (copy('Open ' + devName(c.phone) + ': Evidence → Forensic images, then look through its apps.', 'Ouvre ' + devName(c.phone) + ' : Preuves → Copies des téléphones, puis parcours ses applis.', 'Abre ' + devName(c.phone) + ' desde Pruebas → Copias forenses y revisa sus apps.'))
-          : (copy('Have you opened ' + devName(c.phone) + '? (Evidence → Forensic images)', 'As-tu ouvert ' + devName(c.phone) + ' ? (Preuves → Copies des téléphones)', '¿Ya abriste ' + devName(c.phone) + '? (Pruebas → Copias forenses)'));
+          : (copy('Have you opened ' + devName(c.phone) + '? (Evidence → Forensic images)', 'As-tu ouvert ' + devName(c.phone) + ' ? (Preuves → Copies des téléphones)', '¿Has abierto ' + devName(c.phone) + '? (Pruebas → Copias forenses)'));
         btn = exact ? '<button class="bigbtn sec" data-a="hintPhone" data-id="' + esc(c.phone) + '" data-verbatim>' + esc(copy('Open this phone', 'Ouvrir ce téléphone')) + '</button>' : '';
       } else if (!pl) {
         line = copy('What you need isn’t reachable yet. Work on the other leads or reread Namjoon’s latest messages.', 'Ce qu’il te manque n’est pas encore accessible. Avance sur les autres pistes ou relis les nouveaux messages de Namjoon.');
       } else if (!exact) {
         line = pl.recording
-          ? (copy('Have you played a recording all the way through in ' + appName(pl.app) + ' on ' + devName(pl.dev) + '?', 'As-tu écouté jusqu’au bout un enregistrement dans ' + appName(pl.app) + ' sur ' + devName(pl.dev) + ' ?', '¿Viste alguna grabación hasta el final en ' + appName(pl.app) + ' en ' + devName(pl.dev) + '?'))
-          : (copy('Have you checked ' + appName(pl.app) + ' on ' + devName(pl.dev) + '?', 'As-tu regardé dans ' + appName(pl.app) + ' sur ' + devName(pl.dev) + ' ?', '¿Ya revisaste ' + appName(pl.app) + ' en ' + devName(pl.dev) + '?'));
+          ? (copy('Have you played a recording all the way through in ' + appName(pl.app) + ' on ' + devName(pl.dev) + '?', 'As-tu écouté jusqu’au bout un enregistrement dans ' + appName(pl.app) + ' sur ' + devName(pl.dev) + ' ?', '¿Has reproducido hasta el final alguna grabación en ' + appName(pl.app) + ' en ' + devName(pl.dev) + '?'))
+          : (copy('Have you checked ' + appName(pl.app) + ' on ' + devName(pl.dev) + '?', 'As-tu regardé dans ' + appName(pl.app) + ' sur ' + devName(pl.dev) + ' ?', '¿Has mirado en ' + appName(pl.app) + ' en ' + devName(pl.dev) + '?'));
         if (pl.where.length && pl.where.some(function (w) { return /Archiv|Hidden|Caché|Deleted|Supprimé|Voicemail|Messagerie|Recents|récents|récupérés|recovered|Oculto|Eliminadas|Buzón|Recientes|recuperados|busca|search|cherche/.test(w); }))
           extra = (copy('Don’t forget: ', 'Pense à regarder : ', 'No olvides revisar ')) + pl.where.map(function (w) { return /^(search|cherche|busca) /.test(w) ? (copy('a search', 'une recherche')) : w; }).join(' · ');
       } else {

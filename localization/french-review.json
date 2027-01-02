@@ -23,11 +23,6 @@
     "author": "Bien compris.",
     "proposal": "Compris."
   },
-  "c_sjw_chief/n3": {
-    "author": "Qu'est-ce que je peux communiquer au commissaire à ce stade ?",
-    "proposal": "Qu'est-ce que je peux communiquer au directeur à ce stade ?",
-    "reason": "Commissioner désigne le commissaire. Directeur changerait la fonction."
-  },
   "c_sj_mom/mittens1": {
     "author": "Seokjin-ah j'ai retrouvé tes vieilles moufles d'école dans le placard à linge. Je les garde ?",
     "proposal": "Seokjin-ah, j'ai retrouvé tes vieilles moufles d'école dans l'armoire à linge. Je les garde ?",
@@ -235,12 +230,6 @@
     "author": "Mme Choi m'a dit qu'elle t'avait laissé ton petit-déjeuner au frigo et qu'il était encore là à son retour. Tu as mangé ?",
     "proposal": "Mme Choi m'a dit qu'elle t'avait laissé ton petit-déjeuner au frigo et qu'il y était encore à son retour. Tu as mangé ?"
   },
-  "c_jmom/n3": {
-    "author": "Ton père a les audiences budgétaires qui approchent. Essaie de ne pas te disputer avec lui cette semaine.",
-    "proposal": "Ton père a bientôt les séances sur le budget. Essaie de ne pas te disputer avec lui cette semaine.",
-    "display": "Ton père a bientôt les séances sur le budget. Essaie de ne pas te disputer avec lui cette semaine.",
-    "reason": "Native French pass (Claude, 13 Dec 2026): reads as written French, not a translation."
-  },
   "c_jmom/n5": {
     "author": "D'accord. Il y a des fruits dans ton sac, mange-les aujourd'hui ❤️",
     "proposal": "Bon. Je t'ai mis des fruits dans ton sac, mange-les dans la journée ❤️"
@@ -271,18 +260,6 @@
     "author": "j'ai même pas parlé si fort 😭",
     "proposal": "je parlais même pas si fort 😭"
   },
-  "c_center/n13": {
-    "author": "il a ENCORE corrigé lee en maths aujourd'hui au fait",
-    "proposal": "au fait il a ENCORE repris lee en maths aujourd'hui",
-    "display": "au fait il a ENCORE repris lee en maths aujourd'hui",
-    "reason": "Native French pass (Claude, 13 Dec 2026): reads as written French, not a translation."
-  },
-  "c_center/n19": {
-    "author": "il a dû retourner jusqu'à sa chambre comme ça. vous êtes vraiment gênants",
-    "proposal": "il a dû retraverser tout le bâtiment jusqu'à sa chambre comme ça. vous êtes vraiment la honte",
-    "display": "il a dû retraverser tout le bâtiment jusqu'à sa chambre comme ça. vous êtes vraiment la honte",
-    "reason": "Native French pass (Claude, 13 Dec 2026): reads as written French, not a translation."
-  },
   "c_center/n20": {
     "author": "ok seoyoung on t'a entendue",
     "proposal": "ok seoyoung c'est bon on a compris",
@@ -292,12 +269,6 @@
   "c_center/n23": {
     "author": "ramène l'enceinte cette fois putain",
     "proposal": "ramène l'enceinte cette fois bordel"
-  },
-  "c_center/n44": {
-    "author": "maison au bord de mer le 20. 30 personnes MAX. invitez personne avant que j'envoie la liste. hobi a les vans",
-    "proposal": "maison à la mer le 20. 30 personnes MAX. vous invitez personne tant que j'ai pas envoyé la liste. hobi s'occupe des vans",
-    "display": "maison à la mer le 20. 30 personnes MAX. vous invitez personne tant que j'ai pas envoyé la liste. hobi s'occupe des vans",
-    "reason": "Native French pass (Claude, 13 Dec 2026): reads as written French, not a translation."
   },
   "c_center/n45": {
     "author": "PQ C'EST TOUJOURS MOI QUI GÈRE LES VANS 😭",
@@ -402,12 +373,6 @@
     "author": "C'EST PLUS CHER",
     "proposal": "IL COÛTE PLUS CHER"
   },
-  "c_jimin_jaehyun/n16": {
-    "author": "il faisait ça avec moi aussi. laisse-le un peu",
-    "proposal": "il me faisait le même coup avant. laisse-le un peu",
-    "display": "il me faisait le même coup avant. laisse-le un peu",
-    "reason": "Native French pass (Claude, 13 Dec 2026): reads as written French, not a translation."
-  },
   "c_jimin_jaehyun/n19": {
     "author": "j'ai envoyé les photos tu les as reçues",
     "proposal": "je t'ai envoyé les photos tu les as eues ?",
@@ -478,12 +443,6 @@
     "display": "mange un vrai repas mec",
     "reason": "Native French pass (Claude, 13 Dec 2026): reads as written French, not a translation."
   },
-  "c_hy/n1": {
-    "author": "salutt désolé jimin m'a donné ton numéro !! on organise les vans pour la maison le 19. à la gare à 16h, t'as besoin d'une place ?",
-    "proposal": "coucouu désolé c'est jimin qui m'a donné ton numéro !! on organise les vans pour aller à la maison le 19. rdv à la gare à 16h, t'as besoin d'une place ?",
-    "display": "coucouu désolé c'est jimin qui m'a donné ton numéro !! on organise les vans pour aller à la maison le 19. rdv à la gare à 16h, t'as besoin d'une place ?",
-    "reason": "Native French pass (Claude, 13 Dec 2026): reads as written French, not a translation."
-  },
   "c_hy/n3": {
     "author": "omg merci 😭 une personne de moins",
     "proposal": "omg merci 😭 une personne en moins"
@@ -540,12 +499,6 @@
     "author": "D'accord mon chéri. Je garde mon téléphone allumé. Envoie-moi juste un sticker ou quelque chose plus tard",
     "proposal": "D'accord mon cœur. Je garde mon téléphone allumé. Envoie-moi juste un sticker ou quelque chose plus tard"
   },
-  "c_hmom/hl2": {
-    "author": "Il y a des psychologues au bâtiment A jusqu'à 17h. Tu veux aller en voir un ?",
-    "proposal": "Il y a des psychologues dans le hall A jusqu'à 17h. Tu irais en voir un ?",
-    "display": "Il y a des psychologues dans le hall A jusqu'à 17h. Tu irais en voir un ?",
-    "reason": "Native French pass (Claude, 13 Dec 2026): reads as written French, not a translation."
-  },
   "c_hmom/hl4": {
     "author": "Ils disent aussi que les élèves ne doivent pas parler aux journalistes. Quelqu'un t'a abordé ?",
     "proposal": "Ils ont aussi dit que les enfants ne devaient pas parler aux journalistes. Quelqu'un est venu te voir ?",
@@ -557,9 +510,9 @@
   },
   "c_hdance/n1": {
     "author": "La répète de demain est décalée à 7h, studio B",
-    "proposal": "La répèt de demain est passée à 7h, studio B",
-    "display": "La répèt de demain est passée à 7h, studio B",
-    "reason": "Native French pass (Claude, 13 Dec 2026): reads as written French, not a translation."
+    "proposal": "La répèt de demain est passée à 19h, studio B",
+    "display": "La répèt de demain est passée à 19h, studio B",
+    "reason": "Evening rehearsal: Hoseok's practice photo is from 19:40 the next day."
   },
   "c_hdance/n3": {
     "author": "pq je suis encore dans ce gc",
@@ -571,12 +524,6 @@
     "author": "ah oui les tteokbokki. rien dit",
     "proposal": "ah oui les tteokbokki. laissez tomber",
     "display": "ah oui les tteokbokki. laissez tomber",
-    "reason": "Native French pass (Claude, 13 Dec 2026): reads as written French, not a translation."
-  },
-  "c_hdance/n5": {
-    "author": "Répète annulée aujourd'hui. Restez chez vous svp",
-    "proposal": "Répèt annulée aujourd'hui. Restez chez vous svp",
-    "display": "Répèt annulée aujourd'hui. Restez chez vous svp",
     "reason": "Native French pass (Claude, 13 Dec 2026): reads as written French, not a translation."
   },
   "c_s_mom/n9": {
@@ -736,11 +683,6 @@
     "author": "interdiction à vous deux de toucher à mon cahier",
     "proposal": "vous avez plus le droit de toucher à mon cahier ni l'un ni l'autre"
   },
-  "c_sms_bluepaper/n1": {
-    "author": "Bonjour Mme Seo, désolé de vous déranger. Le secrétariat a pris mon formulaire de transfert mais ne veut pas me donner d'exemplaire tamponné.",
-    "proposal": "Bonjour Mme Seo, désolé de vous déranger. L'administration a pris ma demande de changement de lycée mais refuse de me donner une copie tamponnée.",
-    "reason": "Conserver formulaire et exemplaire pour la reprise au masculin dans les deux messages suivants."
-  },
   "c_sms_bluepaper/n4": {
     "author": "Merci encore. Je vais le garder dans l'enveloppe.",
     "proposal": "Merci encore. Je la garderai dans l'enveloppe.",
@@ -760,12 +702,6 @@
   "c_tk/n4": {
     "author": "nonnon tkt 😭",
     "proposal": "nonnn tkt 😭"
-  },
-  "c_tk/n8": {
-    "author": "ils vont pas t'emmerder aussi du coup ??",
-    "proposal": "mais ils vont pas te faire chier toi aussi du coup ??",
-    "display": "mais ils vont pas te faire chier toi aussi du coup ??",
-    "reason": "Native French pass (Claude, 13 Dec 2026): reads as written French, not a translation."
   },
   "c_tk/freethrow1": {
     "author": "j'en ai mis 9 d'affilée aujourd'hui !!!!",
@@ -1119,12 +1055,6 @@
     "display": "tae va te coucher",
     "reason": "Native French pass (Claude, 13 Dec 2026): reads as written French, not a translation."
   },
-  "c_jt/n28": {
-    "author": "jae m'a dit que tu l'avais carrément APPELÉ pour la photo de midi",
-    "proposal": "jae dit que tu l'as carrément APPELÉ pour la photo du midi",
-    "display": "jae dit que tu l'as carrément APPELÉ pour la photo du midi",
-    "reason": "Native French pass (Claude, 13 Dec 2026): reads as written French, not a translation."
-  },
   "c_tk/n6": {
     "author": "non. c'est juste des cons",
     "proposal": "non. c'est juste des connards",
@@ -1238,5 +1168,65 @@
     "proposal": "les petits arrêtent pas de tirer dans le mauvais panier",
     "display": "les petits arrêtent pas de tirer dans le mauvais panier",
     "reason": "Native French pass (Claude, 13 Dec 2026): reads as written French, not a translation."
+  },
+  "c_sjw_chief/n3": {
+    "author": "Qu'est-ce que je peux communiquer au commissaire à ce stade ?",
+    "proposal": "Qu'est-ce que je peux communiquer à la direction à ce stade ?",
+    "display": "Qu'est-ce que je peux communiquer à la direction à ce stade ?",
+    "reason": "FR: The Chief writing this is himself « commissaire Oh Taesik » in French, so he seems to report to himself; the Commissioner is his superior (same slip in the Chief's mail, « une prête à envoyer au commissaire demain à neuf heures »)."
+  },
+  "c_hy/n1": {
+    "author": "salutt désolé jimin m'a donné ton numéro !! on organise les vans pour la maison le 19. à la gare à 16h, t'as besoin d'une place ?",
+    "proposal": "coucouu désolé c'est jimin qui m'a donné ton numéro !! on organise les vans pour aller à la mer le 19. rdv à la gare à 16h, t'as besoin d'une place ?",
+    "display": "coucouu désolé c'est jimin qui m'a donné ton numéro !! on organise les vans pour aller à la mer le 19. rdv à la gare à 16h, t'as besoin d'une place ?",
+    "reason": "FR: « aller à la maison » means go home, so Hoseok seems to be organising vans to take people home rather than to the sea house."
+  },
+  "c_appa/n2": {
+    "author": "Merci, Père. Je les ferai transmettre.",
+    "proposal": "Merci, père. Je les ferai transmettre.",
+    "display": "Merci, père. Je les ferai transmettre.",
+    "reason": "FR: Jimin writes « Oui, père. » with a lower-case p in the other two messages."
+  },
+  "c_center/n44": {
+    "author": "maison au bord de mer le 20. 30 personnes MAX. invitez personne avant que j'envoie la liste. hobi a les vans",
+    "proposal": "maison au bord de la mer le 20. 30 personnes MAX. vous invitez personne tant que j'ai pas envoyé la liste. hobi s'occupe des vans",
+    "display": "maison au bord de la mer le 20. 30 personnes MAX. vous invitez personne tant que j'ai pas envoyé la liste. hobi s'occupe des vans",
+    "reason": "FR: Fixed term for the sea house."
+  },
+  "c_jt/n28": {
+    "author": "jae m'a dit que tu l'avais carrément APPELÉ pour la photo de midi",
+    "proposal": "jae dit que tu l'as carrément APPELÉ pour la photo de midi",
+    "display": "jae dit que tu l'as carrément APPELÉ pour la photo de midi",
+    "reason": "FR: « la photo du midi » is not idiomatic here, and all the other chats say « la photo de midi ».; ES: The call was minutes earlier (12:58, message at 13:00)."
+  },
+  "c_center/n19": {
+    "author": "il a dû retourner jusqu'à sa chambre comme ça. vous êtes vraiment gênants",
+    "proposal": "il a dû rentrer jusqu'à sa chambre comme ça. vous êtes vraiment la honte",
+    "display": "il a dû rentrer jusqu'à sa chambre comme ça. vous êtes vraiment la honte",
+    "reason": "FR: « tout le bâtiment » is not in the English and is wrong in space: the canteen and his residence room are not in the same building."
+  },
+  "c_jimin_jaehyun/n16": {
+    "author": "il faisait ça avec moi aussi. laisse-le un peu",
+    "proposal": "il était pareil avec moi avant. laisse-le un peu",
+    "display": "il était pareil avec moi avant. laisse-le un peu",
+    "reason": "FR: « faire le même coup » accuses Taehyung of pulling a trick; the English only says he used to get like this."
+  },
+  "c_tk/n8": {
+    "author": "ils vont pas t'emmerder aussi du coup ??",
+    "proposal": "mais ils vont pas t'embêter toi aussi du coup ??",
+    "display": "mais ils vont pas t'embêter toi aussi du coup ??",
+    "reason": "FR: Jungkook barely knows Taehyung and says « bother »; the vulgar « faire chier » breaks the polite, careful voice."
+  },
+  "c_x_negatives/n4": {
+    "author": "8 fenêtres. aussi quelqu'un qui dort contre une vitre",
+    "proposal": "8 fenêtres. et aussi quelqu'un qui dort contre une vitre",
+    "display": "8 fenêtres. et aussi quelqu'un qui dort contre une vitre",
+    "reason": "FR: Opening a clause with bare « aussi » is a calque of « also » and would mean « therefore » in French."
+  },
+  "c_sms_bluepaper/n1": {
+    "author": "Bonjour Mme Seo, désolé de vous déranger. Le secrétariat a pris mon formulaire de transfert mais ne veut pas me donner d'exemplaire tamponné.",
+    "proposal": "Bonjour Mme Seo, désolé de vous déranger. Le secrétariat a pris mon formulaire de changement d'établissement mais ne veut pas me donner d'exemplaire tamponné.",
+    "display": "Bonjour Mme Seo, désolé de vous déranger. Le secrétariat a pris mon formulaire de changement d'établissement mais ne veut pas me donner d'exemplaire tamponné.",
+    "reason": "FR: fixed term"
   }
 }
