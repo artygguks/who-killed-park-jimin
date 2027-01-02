@@ -555,17 +555,18 @@
   "p_t_wall": {
     "device": "taehyung",
     "t": "2025-11-02T15:40",
-    "gen": {
-      "s": "library",
-      "time": ""
-    },
     "cap": "roll 11 · library window",
     "place": "Hanseong · Library",
+    "id": "p_t_wall",
+    "studioReplaced": true,
     "albums": [
       "film"
     ],
-    "id": "p_t_wall",
-    "src": "media/roll-library-window-1ad2e141.webp"
+    "src": "media/writer-0400351c29143f3d.jpg",
+    "gen": {
+      "s": "library",
+      "time": ""
+    }
   },
   "p_t_film1": {
     "device": "taehyung",
@@ -4575,5 +4576,17 @@
     "alt": "Stalls and students on the school lawn under a blue sky.",
     "studioReplaced": true,
     "src": "media/writer-28b2fa060b2a7853.jpg"
+  },
+  "p_studio_ch_wrongcar_0": {
+    "id": "p_studio_ch_wrongcar_0",
+    "device": "world",
+    "t": "2026-02-12T11:10",
+    "alt": "A crop of a night photo: a black car next to the front of a bus. Paper antlers stick out from the bus mirror at the top edge. In the bottom-left corner, a small grey shape sits on a railing post.",
+    "studioReplaced": true,
+    "src": "media/writer-2a65f69483297350.webp",
+    "gen": {
+      "s": "fundraiser",
+      "view": "crop"
+    }
   }
 }
