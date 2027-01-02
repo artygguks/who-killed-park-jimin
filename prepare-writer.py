@@ -23,6 +23,14 @@ def replace(old, new):
     s = s.replace(old, new, 1)
 
 assert 'id="local-author-mode"' in s, "studio.html must come from node build.js --studio"
+# The pictures sit beside the page in writer-preview/media and load when they are shown, as on the
+# public site. Packed inside the page they made it 159 MB, downloaded whole at every opening, and it
+# grew with every upload. Only the small set used inside SVG evidence stays embedded.
+roll = re.search(r'const rollMedia = (\{[^\n]*?\}); /\* local rolls \*/', s)
+assert roll, "Missing local photo collection"
+separate = sorted(json.loads(roll.group(1)))
+assert all((root / name).is_file() for name in separate)
+s = s[:roll.start()] + 'const rollMedia = {}; window.NS_SEPARATE_MEDIA = ' + json.dumps(separate) + ';' + s[roll.end():]
 replace("  function putRec(t, id, rec) {", """  ST.inlineApply = function(records) {
     if(!NS.canEdit || !NS.author.local) return;
     if(NS.D().app) NS.ui.saveScroll();
@@ -71,6 +79,8 @@ author_player = player_source.split(cut,1)[0] + "})();\n"
 replace("</body>", '<script id="private-timed-player">' + author_player + '</script>\n</body>')
 (out / "index.html").write_text(s, encoding="utf-8")
 shutil.copytree(root / "media", out / "media", dirs_exist_ok=True, ignore=shutil.ignore_patterns("*.mp3", "*.wav", "*.m4a", "*.ogg"))
+size = (out / "index.html").stat().st_size
+assert size < 40_000_000, "The Writer page is %d MB: pictures must stay in media/, not inside the page" % (size // 1_000_000)
 # Validate all scripts if Node is present.
 if shutil.which("node"):
     with tempfile.TemporaryDirectory() as tmp:

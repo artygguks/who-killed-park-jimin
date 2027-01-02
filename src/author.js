@@ -70,7 +70,25 @@
     }
     return rows;
   }
-  A.exportReader=function() {
+  /* The download has to work on its own, so pictures kept beside the Writer are packed in now.
+     One that cannot be read here (a Writer opened from disk) is linked to the public site instead. */
+  async function portableMedia(story) {
+    const media = Object.assign({}, window.NS_EMBEDDED_MEDIA), used = JSON.stringify(story);
+    const wanted = (window.NS_SEPARATE_MEDIA||[]).filter(p => !/^media\/writer-/.test(p) || used.includes(p));
+    for(let i=0;i<wanted.length;i+=6) await Promise.all(wanted.slice(i,i+6).map(async path => {
+      try {
+        const response = await fetch(path);
+        if(!response.ok) throw Error(response.status);
+        const blob = await response.blob();
+        media[path] = await new Promise((done,fail) => {
+          const reader = new FileReader();
+          reader.onload = () => done(reader.result); reader.onerror = fail; reader.readAsDataURL(blob);
+        });
+      } catch { media[path] = 'https://artygguks.github.io/who-killed-park-jimin/'+path; }
+    }));
+    return media;
+  }
+  A.exportReader=async function() {
     if(!local||!NS.canEdit)return;
     if (!A.readerTemplate || !NS.prepareReleaseStory) {
       NS.ui.toast('Open the packaged Writer to download the portable Reader.');
@@ -80,9 +98,11 @@
     const source = NS.sourceStory();
     NS.syncProfileAvatars(source);
     const rows = encodeStory(NS.prepareReleaseStory(source));
+    if(window.NS_SEPARATE_MEDIA) NS.ui.toast('Packing the pictures into your download…');
+    const media = await portableMedia(source);
     const safeJSON = value => JSON.stringify(value).replace(/</g,'\\u003c');
     const page = A.readerTemplate.replace('@@PORTABLE_ROWS@@', () => safeJSON(rows))
-      .replace('@@PORTABLE_MEDIA@@', () => safeJSON(window.NS_EMBEDDED_MEDIA || {}));
+      .replace('@@PORTABLE_MEDIA@@', () => safeJSON(media));
     const url = URL.createObjectURL(new Blob([page], {type:'text/html;charset=utf-8'}));
     const a=document.createElement('a');a.href=url;a.download='no-signs-of-foul-play.html';document.body.appendChild(a);a.click();a.remove();
     setTimeout(()=>URL.revokeObjectURL(url),60000);
@@ -198,7 +218,7 @@
   A.imageReview=function(src){
     if(typeof src!=='string')return '';
     // Not inside this build is not the same as missing: a picture published since then is on GitHub.
-    if(/^media\//.test(src) && window.NS_EMBEDDED_MEDIA && !Object.prototype.hasOwnProperty.call(window.NS_EMBEDDED_MEDIA,src))
+    if(/^media\//.test(src) && window.NS_EMBEDDED_MEDIA && !Object.prototype.hasOwnProperty.call(window.NS_EMBEDDED_MEDIA,src) && !(window.NS_SEPARATE_MEDIA||[]).includes(src))
       return /^media\/writer-/.test(src) && (!A.publishedMedia||A.publishedMedia.has(src)) ? '' : 'missing';
     if(/^media\/roll-(?!hd-|courtyard-)/.test(src)||/^media\/plate-(?!east-|roof-)/.test(src))return 'review';
     return '';
