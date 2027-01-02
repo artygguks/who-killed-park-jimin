@@ -84,6 +84,24 @@ ok(/cam 01\) working/.test(rec('docs', 'd_inc_report').body) && /Entrance camera
 ok(/handed to Det\. Kim S\./.test(rec('docs', 'd_parking').body) && /was ever entered/.test(rec('docs', 'd_parking').body), 'the answer arrives with the plate log');
 ok(!/signed|only copy/.test(rec('docs', 'd_inc_report').body + rec('docs', 'd_summary_sj').body), 'nothing incriminating before the full extraction');
 
+/* 12. January 2027 audit: docs/audit-2027/CONTINUITY-FINDINGS.md. */
+ok(/Residence Hall B only/.test(rec('docs', 'lx_d_doors').body) && /Hall B and the admin wing/.test(JSON.stringify(rec('requests', 'r_jae_night').success)), 'the reader that clears Taehyung exists');
+ok(!/residence halls were working/.test(rec('web', 'w_courier_cams').body + JSON.stringify(rec('rposts', 'rp_camera_gap'))), 'no working hall cameras that nobody checks');
+ok(/Roof camera out of order that night, according to the school/.test(rec('docs', 'd_file2025').body), 'the 2025 file records the claim the epilogue overturns');
+ok(!/No student interviews/.test(rec('docs', 'd_file2025').body + rec('mails', 'ml_sjw_nj').body), 'the roommate was interviewed');
+ok(rec('posts', 'ch6_g15').cmts.find(c => c.by === 'pf_x_jaehyun').t > rec('audio', 'a_int_jaehyun').t, 'Jaehyun complains after his interview');
+{ const deleted = Object.values(ST.convs).filter(c => c.msgs.some(m => m.delReq === 'fullext' && (m.del || []).includes('jimin'))).map(c => c.id).sort();
+  assert.deepEqual([...deleted], ['c_appa', 'c_center', 'c_jimin_jaehyun', 'c_jimin_mingyu', 'c_jt'], 'update the lab note when another thread is restored'); checks++;
+  ok(/his father/.test(rec('docs', 'd_fullext').body) && /Kim Mingyu and Lee Jaehyun/.test(rec('docs', 'd_fullext').body), 'the lab note lists every restored thread'); }
+for (const [a, b] of [['ct_tae_jae1', 'ct_jae_tae1'], ['ct_tae_jae2', 'ct_jae_tae2'], ['ct_tae_jae3', 'ct_jae_tae3'], ['ct_jm_mg', 'ct_mg_jm'], ['ct_jm_jae', 'ct_jae_jm']]) {
+  const x = rec('calls', a), y = rec('calls', b);
+  ok(x.t === y.t && x.dur === y.dur && x.device === y.who && y.device === x.who, 'both ends of a call agree: ' + a); }
+{ const kept = rec('interviews', 'iv_hoseok').addenda.find(a => a.id === 'kept2025');
+  ok(kept.req.includes('view:d_cctv_2025') && kept.req.includes('iv:iv_hoseok'), 'Hoseok is asked about 2025 only after the footage'); }
+
+ok(/already know the school a little/.test(rec('mails', 'ml_sjw_chief').body) && !/November|2025|reopen/.test(rec('mails', 'ml_sjw_chief').body), 'the Chief has an ordinary reason, and nothing points at Seokjin');
+ok(/courtyard lights go off at nine/.test(rec('docs', 'd_guard2').body), 'why nobody saw the courtyard');
+
 /* 10. Normal Writer releases report outdated translations. Strict reviews enforce them. */
 if (catalog.stale.length) {
   const message = 'Translation review needed for ' + catalog.stale.join(', ');
