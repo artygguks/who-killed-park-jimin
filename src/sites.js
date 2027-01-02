@@ -125,8 +125,8 @@
   const crest=(size)=>'<svg class="hs-crest" viewBox="0 0 40 46" width="'+size+'" height="'+Math.round(size*1.15)+'" aria-hidden="true"><path d="M20 1 38 7v15c0 12-8 19-18 23C10 41 2 34 2 22V7z" fill="#13284b" stroke="#c9a14a" stroke-width="2"/><path d="M13 13v20M27 13v20M13 23h14" stroke="#e9d39a" stroke-width="3" fill="none"/><path d="M9 37c4 3 7 4 11 5 4-1 7-2 11-5" stroke="#c9a14a" stroke-width="1.4" fill="none"/></svg>';
   function schoolTop(site,section,id){
     const g=sites[site],nav=Object.keys(g.sections).filter(k=>items(site,k,id).length);
-    return '<div class="hs-util">'+inert(['Students','Families','Alumni','Admissions'])+'<span class="hs-lang">KOR | <b>ENG</b></span></div>'+
-      '<header class="hs-mast"><button class="hs-name" data-a="siteNav" data-site="school">'+crest(34)+'<span data-verbatim><b>HANSEONG ACADEMY</b><small>'+esc(g.ko)+' · '+T('Since 1921')+'</small></span></button><span class="hs-ic" aria-hidden="true">'+NS.ic.dots+'</span></header>'+
+    return '<div class="hs-util">'+inert(['Students','Families','Alumni','Admissions'])+'<span class="hs-lang">KOR | <b>'+NS.copy('ENG','FRA','ESP')+'</b></span></div>'+
+      '<header class="hs-mast"><button class="hs-name" data-a="siteNav" data-site="school">'+crest(34)+'<span data-verbatim><b>'+NS.copy('HANSEONG ACADEMY','LYCÉE HANSEONG','ACADEMIA HANSEONG')+'</b><small>'+esc(g.ko)+' · '+T('Since 1921')+'</small></span></button><span class="hs-ic" aria-hidden="true">'+NS.ic.dots+'</span></header>'+
       '<nav class="hs-nav">'+navBtn(site,'','Home',!section)+nav.map(k=>navBtn(site,k,k,k===section)).join('')+'</nav>';
   }
   function schoolFoot(){
@@ -167,9 +167,11 @@
   /* ---------------- government pages ---------------- */
   function govPage(site,w,id){
     const g=sites[site];
+    // The navigation action differs from a Report document's noun.
+    const label=x=>x==='Report'&&NS.copy?esc(NS.copy('Report','Signaler','Denunciar')):T(x);
     return '<div class="gv" style="--gv:'+g.color+'"><div class="gv-strip"><i></i>'+T('This is an official government website.')+'</div>'+
       '<header class="gv-mast"><span class="gv-mark" aria-hidden="true"></span><span><b>'+T(g.name)+'</b><small>'+esc(g.ko)+'</small></span><span class="gv-ic" aria-hidden="true">'+NS.ic.search+NS.ic.dots+'</span></header>'+
-      '<nav class="gv-nav">'+inert(g.nav)+'</nav><div class="gv-crumb">'+T('Home')+' › '+T(Object.keys(g.sections)[0])+'</div>'+
+      '<nav class="gv-nav">'+g.nav.map(x=>'<span>'+label(x)+'</span>').join('')+'</nav><div class="gv-crumb">'+T('Home')+' › '+label(Object.keys(g.sections)[0])+'</div>'+
       '<article class="gv-art"'+h.lp('web:'+w.id)+'><h1>'+esc(NS.tr(w.title))+'</h1><div class="gv-body">'+body(w)+'</div>'+
       '<div class="gv-help"><b>'+T('Was this page helpful?')+'</b><span>'+T('Yes')+'</span><span>'+T('No')+'</span></div>'+
       '<p class="gv-upd">'+T('Last updated')+' '+dot(w.t)+' · '+T(g.dept)+'</p></article>'+

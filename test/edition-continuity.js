@@ -8,7 +8,9 @@ const project = require('../src/reader-release');
 const publicStory = project(story);
 const ctx = { window: {}, Date, JSON, Set, Map, setTimeout: () => 0, clearTimeout() {}, setInterval() {}, console };
 for (const name of ['util', 'core', 'locale-data', 'edition-fr']) vm.runInNewContext(fs.readFileSync('src/'+name+'.js','utf8'),ctx);
-const N = ctx.window.NS, fr = ctx.window.NS_LOCALES.fr;
+const N = ctx.window.NS;
+// The French a reader sees: the legacy dictionary, then the field catalogue for the current English.
+const fr = Object.assign(Object.create(null),ctx.window.NS_LOCALES.fr,Object.fromEntries(Object.values(require("../localization/catalog.cjs").compile(Object.fromEntries(Object.keys(require("../content/lib").story).map(t=>[t,story[t]||{}]))).entries).filter(e=>e[1]).map(e=>[e[0],e[1]])));
 N.BASE = publicStory; N.mergeStory(); N.S = N.freshState();
 // Exercise the real document renderer, not just the filing timestamp.
 ctx.document = {addEventListener() {}};

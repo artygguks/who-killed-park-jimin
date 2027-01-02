@@ -187,7 +187,7 @@
     var onImage = NS.S && NS.S.active !== NS.mainDev();
     if (els.tzL) { els.tzL.style.left = onImage ? '118px' : '0'; els.tzL.style.width = onImage ? 'calc(45% - 118px)' : '45%'; }
     var D0 = NS.D(), crumb = D0 && D0.crumb && D0.app === D0.crumb.to ? D0.crumb : null;
-    var left = crumb ? '<button class="sbback" data-a="crumbBack" aria-label="Back to ' + esc(ui.appName(crumb.from)) + '">◀ ' + esc(ui.appName(crumb.from)) + '</button>' : onImage ? '<button class="sbback" data-a="backMain" aria-label="Back to his phone">◀ Evidence</button>' : '<span>' + NS.clockTxt(now) + '</span>';
+    var left = crumb ? '<button class="sbback" data-a="crumbBack" aria-label="' + esc(NS.copy('Back to ','Retour à ','Volver a ') + NS.tr(ui.appName(crumb.from))) + '">◀ ' + esc(ui.appName(crumb.from)) + '</button>' : onImage ? '<button class="sbback" data-a="backMain" aria-label="Back to his phone">◀ Evidence</button>' : '<span>' + NS.clockTxt(now) + '</span>';
     if (els.tzL) { els.tzL.style.left = (onImage || crumb) ? '118px' : '0'; els.tzL.style.width = (onImage || crumb) ? 'calc(45% - 118px)' : '45%'; }
     els.sbar.innerHTML = left + '<span class="r">' +
       '<svg width="19" height="12" viewBox="0 0 19 12"><rect x="0" y="8" width="3.2" height="4" rx=".8" fill="currentColor"/><rect x="5" y="5.5" width="3.2" height="6.5" rx=".8" fill="currentColor"/><rect x="10" y="3" width="3.2" height="9" rx=".8" fill="currentColor"/><rect x="15" y="0" width="3.2" height="12" rx=".8" fill="currentColor" opacity="' + (dv.signal === 'none' ? .3 : 1) + '"/></svg>' +

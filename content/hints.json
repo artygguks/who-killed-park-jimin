@@ -44,7 +44,7 @@
     "until": "in:taehyung",
     "steps": [
       "“The day I stopped being his friend.” Jimin kept their old conversation, even though he hid it.",
-      "On Jimin’s phone: Messages → Archived. Find the last time Taehyung wrote to him.",
+      "On Jimin’s phone: Messages → Archived. Find the day Taehyung told him not to text again.",
       "Taehyung wrote “don’t text me again.” on 16 February 2025. Year-month-day: 2 5 0 2 1 6."
     ],
     "id": "h_tae"
@@ -68,9 +68,9 @@
     "req": "sehyun_stage",
     "until": "req:r_sehyun",
     "steps": [
-      "You’ve heard the name Sehyun. Look him up. Safari searches the web from his phone, or from Jimin’s or Taehyung’s.",
+      "You’ve heard the name Sehyun. Look him up. Safari searches the web from Seokjin’s phone, or from Jimin’s or Taehyung’s.",
       "You need a record of what happened to him, and something tying Jimin to him. Taehyung’s archived chat with Jimin (Jimin’s phone, Messages → Archived) is a good place to look.",
-      "Search “Choi Sehyun” in Safari and save the Courier brief. Save Taehyung’s “i saw you” message about the main building. Attach both."
+      "Search “Choi Sehyun” in Safari and save the Courier brief. Save Taehyung’s message about the main building, just after “i saw you”. Attach both."
     ],
     "id": "h_sehyun"
   },
@@ -125,7 +125,7 @@
     "steps": [
       "Where was his car that night? And what did Jimin start typing at 21:09?",
       "The new Case Files (plate log, guard re-interview), the deleted voice memo on his personal phone, and the unsent draft in Jimin’s chat with Hoseok. The plate is in his own personnel email.",
-      "Save the plate log, Jimin’s unsent draft (long-press the message box in the Hoseok chat) and his note “S.” (he wrote down Jimin’s routine). Attach them."
+      "Save the plate log, Jimin’s unsent draft (long-press the message box in the Hoseok chat) and Seokjin’s note “S.” (he wrote down Jimin’s routine). Attach them."
     ],
     "id": "h_night"
   },
@@ -136,7 +136,7 @@
     "steps": [
       "Open Evidence → Reconstruct the case. Name the person, then attach what you saved for each point.",
       "If a point is rejected, the line under it says what doesn’t hold up yet.",
-      "For the last part: the footage, the registry and the plate log are established. The push itself is a supported inference. Taehyung’s version of the 2025 roof is speculation. The other two are unsupported."
+      "For the last part: the footage, the registry and the plate log are established. The push itself is a supported inference. Taehyung’s version of the 2025 roof is speculation. The other three are unsupported."
     ],
     "id": "h_deduce"
   },
@@ -146,7 +146,7 @@
     "until": "confronted",
     "steps": [
       "Check Messages on Seokjin's work phone for an update.",
-      "It’s late on 4 March. Someone is coming to his door.",
+      "It’s the middle of the night, 5 March. Someone is coming to his door.",
       "Leave the conversation open until the next message arrives. It takes about a minute."
     ],
     "id": "h_wait"
@@ -280,7 +280,7 @@
     ],
     "until": "req:r_hoseok",
     "steps": [
-      "Jimin and Hoseok were texting each other that afternoon. What was happening on the 20th?",
+      "Jimin and Hoseok were texting each other that evening. What was happening on the 20th?",
       "Jimin’s chat with Hoseok, 10 February from 18:24, shows the argument. The same chat and the librarian’s statement place Hoseok after nine.",
       "Save Jimin’s message about the recommendation letter (18:27) and Hoseok’s “im outside ur room” (22:48). Attach both."
     ]

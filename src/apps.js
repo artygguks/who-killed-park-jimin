@@ -423,7 +423,7 @@
     if (m.post) return { cls: 'share', html: NS.sharedPostCard(m, devId) };
     if (m.img) { var p = NS.rec('photos', m.img); return { cls: 'media', html: '<img src="' + h.photoUrl(m.img) + '" alt="' + esc(p && (p.alt || p.cap) || 'Photo') + '" data-a="openPhoto" data-id="' + esc(m.img) + '">' + (m.x ? '' : '') }; }
     if (m.aud) { return { cls: '', html: '<span class="audiomsg" data-a="openAudio" data-id="' + esc(m.aud) + '"><span class="pb">' + NS.ic.play.replace('width="24"', 'width="14"').replace('height="24"', 'height="14"') + '</span><span class="wv">' + waveBars(m.aud, 26) + '</span><span style="font-size:13px">' + NS.dur(P.dur(NS.rec('audio', m.aud))) + '</span></span>' }; }
-    if (m.doc) { var d = NS.rec('docs', m.doc); return { cls: '', html: '<span class="attach" data-a="openDoc" data-id="' + esc(m.doc) + '"><span class="ad">' + NS.ic.doc + '</span><span><b style="display:block;font-size:15px">' + esc(d ? d.title : 'Document') + '</b><span style="font-size:12px;opacity:.7">' + esc(d && d.kind ? d.kind.toUpperCase() : 'PDF') + '</span></span></span>' + (m.x ? '<div style="margin-top:6px">' + esc(m.x) + '</div>' : '') }; }
+    if (m.doc) { var d = NS.rec('docs', m.doc); return { cls: '', html: '<span class="attach" data-a="openDoc" data-id="' + esc(m.doc) + '"><span class="ad">' + NS.ic.doc + '</span><span><b style="display:block;font-size:15px">' + esc(d ? d.title : 'Document') + '</b><span style="font-size:12px;opacity:.7">' + esc(d && d.kind ? String(NS.catalog ? NS.field(d,'kind') : d.kind).toUpperCase() : 'PDF') + '</span></span></span>' + (m.x ? '<div style="margin-top:6px">' + esc(m.x) + '</div>' : '') }; }
     if (m.link) { var w = NS.rec('web', m.link); return { cls: '', html: '<span data-a="openLink" data-id="' + esc(m.link) + '" style="display:block"><b style="display:block">' + esc(w ? w.title : 'Link') + '</b><span style="font-size:13px;opacity:.75">' + esc(w ? (w.url || w.site) : '') + '</span></span>' + (m.x ? '<div style="margin-top:4px">' + esc(m.x) + '</div>' : '') }; }
     var t = m.x || '';
     if (/^(\p{Extended_Pictographic}|‍|️|\s){1,6}$/u.test(t) && t.trim().length <= 8) return { cls: 'emoji', html: esc(t) };
@@ -584,7 +584,7 @@
       if (r.v === 'album') {
         var ps = albumPhotos(devId, r.id);
         if (r.id === 'Hidden' && !hiddenOpen(devId)) return view(h.nav({ back: 'Albums' }) + '<div class="locked"><span class="lk">' + NS.ic.lock + '</span><b>Hidden album is locked</b>This album is protected on the device. The forensic copy can open it once the lab has the passcode.</div>');
-        return view(h.nav({ back: 'Albums', title: photoAlbumLabel(r.id) }) + '<div class="scroll">' + big(photoAlbumLabel(r.id), ps.length + ' item' + (ps.length === 1 ? '' : 's') + (r.id === 'Recently Deleted' ? ' · recovered by extraction' : '')) + grid(ps, r.id) + '</div>', { bottom: r.id !== 'Recently Deleted' });
+        return view(h.nav({ back: 'Albums', title: photoAlbumLabel(r.id) }) + '<div class="scroll">' + big(photoAlbumLabel(r.id), ps.length + ' item' + (ps.length === 1 ? '' : 's') + (r.id === 'Recently Deleted' ? NS.copy(' · recovered by extraction',' · récupéré par extraction',' · recuperado mediante extracción') : '')) + grid(ps, r.id) + '</div>', { bottom: r.id !== 'Recently Deleted' });
       }
       var tab = r.tab || 'library';
       var body;
@@ -828,7 +828,7 @@
 
   /* ======================== Files / documents ======================== */
   NS.docHtml = function (d) {
-    return '<div class="paper"' + h.lp('docs:' + d.id) + '>' + (d.conf ? '<div class="conf">' + esc(d.conf) + '</div>' : '') + '<div class="hd"><span>' + esc(d.org || '') + '</span><span>' + esc(d.ref || '') + '</span></div><h1>' + esc(d.title) + '</h1>' + NS.md(NS.catalog?NS.field(d,'body'):d.body) +
+    return '<div class="paper"' + h.lp('docs:' + d.id) + '>' + (d.conf ? '<div class="conf">' + esc(d.conf) + '</div>' : '') + '<div class="hd"><span>' + esc((NS.catalog?NS.field(d,'org'):d.org) || '') + '</span><span>' + esc((NS.catalog?NS.field(d,'ref'):d.ref) || '') + '</span></div><h1>' + esc((NS.catalog?NS.field(d,'title'):d.title)) + '</h1>' + NS.md(NS.catalog?NS.field(d,'body'):d.body) +
       (d.imgs ? d.imgs.map(function (p) { return '<img src="' + h.photoUrl(p) + '" style="margin:10px 0;border-radius:2px" data-a="openPhotoSheet" data-id="' + esc(p) + '" alt="' + esc((NS.rec('photos', p) || {}).cap || '') + '">'; }).join('') : '') +
       (d.audio ? '<div style="font-family:var(--font)">' + attHtml(d.audio.map(function (x) { return 'a:' + x; })) + '</div>' : '') + '</div>';
   };
@@ -929,7 +929,7 @@
       mon: function (el) { var r = ui.route(); r.m = el.dataset.m; r.d = null; NS.save(); ui.rerender(); },
       evt: function (el) {
         var e = NS.rec('cal', el.dataset.id); NS.viewed('cal', e.id);
-        ui.sheet({ title: 'Event', html: '<div style="padding:4px 4px 10px"' + h.lp('cal:' + e.id) + '><div style="font-size:24px;font-weight:700;line-height:1.2">' + esc(e.title) + '</div>' + (e.place ? '<div style="color:var(--label2);margin-top:4px">' + esc(e.place) + '</div>' : '') + '<div style="margin-top:12px;font-size:15px">' + esc(NS.longDate(e.start)) + '<br>' + esc(e.allDay ? 'All-day' : 'from ' + NS.hm(e.start) + (e.end ? ' to ' + NS.hm(e.end) : '')) + '</div>' + (e.notes ? '<div style="margin-top:14px;padding:12px;border-radius:14px;background:var(--fill2);white-space:pre-wrap;font-size:15px">' + esc(e.notes) + '</div>' : '') + '<button class="bigbtn sec" style="margin:16px 0 0;width:100%" data-a="evSave" data-id="' + esc(e.id) + '">' + (NS.isSaved('cal:' + e.id) ? 'Remove from Evidence' : 'Save to Evidence') + '</button></div>' });
+        ui.sheet({ title: 'Event', html: '<div style="padding:4px 4px 10px"' + h.lp('cal:' + e.id) + '><div style="font-size:24px;font-weight:700;line-height:1.2">' + esc(e.title) + '</div>' + (e.place ? '<div style="color:var(--label2);margin-top:4px">' + esc(e.place) + '</div>' : '') + '<div style="margin-top:12px;font-size:15px">' + esc(NS.longDate(e.start)) + '<br>' + esc(e.allDay ? 'All-day' : NS.copy('from ','de ','de ') + NS.hm(e.start) + (e.end ? NS.copy(' to ',' à ',' a ') + NS.hm(e.end) : '')) + '</div>' + (e.notes ? '<div style="margin-top:14px;padding:12px;border-radius:14px;background:var(--fill2);white-space:pre-wrap;font-size:15px">' + esc(e.notes) + '</div>' : '') + '<button class="bigbtn sec" style="margin:16px 0 0;width:100%" data-a="evSave" data-id="' + esc(e.id) + '">' + (NS.isSaved('cal:' + e.id) ? 'Remove from Evidence' : 'Save to Evidence') + '</button></div>' });
       }
     }
   };
@@ -958,7 +958,7 @@
       }
       if (r.v === 'storage') {
         var counts = [['Messages', NS.convsFor(c.devId).length + ' conversations'], ['Photos', NS.photosFor(c.devId).length + ' items'], ['Notes', items('notes', c.devId).length + ' notes'], ['Mail', items('mails', c.devId).length + ' messages'], ['Voice Memos', items('audio', c.devId).length + ' recordings']];
-        return view(h.nav({ back: 'General', title: 'Storage' }) + '<div class="scroll">' + big('iPhone Storage') + '<div class="grp"><div class="row"><span class="rb"><span class="rt">' + esc(dv.capacity || '256 GB') + '</span><span class="rs">' + esc(dv.used || '214.8 GB used') + '</span></span></div></div><div class="grp">' + counts.map(function (x) { return '<div class="row"><span class="rb"><span class="rt">' + x[0] + '</span></span><span class="rv">' + x[1] + '</span></div>'; }).join('') + '</div></div>', { grouped: true });
+        return view(h.nav({ back: 'General', title: 'Storage' }) + '<div class="scroll">' + big(NS.copy('iPhone Storage','Stockage iPhone','Almacenamiento del iPhone')) + '<div class="grp"><div class="row"><span class="rb"><span class="rt">' + esc(dv.capacity || '256 GB') + '</span><span class="rs">' + esc(dv.used || '214.8 GB used') + '</span></span></div></div><div class="grp">' + counts.map(function (x) { return '<div class="row"><span class="rb"><span class="rt">' + x[0] + '</span></span><span class="rv">' + x[1] + '</span></div>'; }).join('') + '</div></div>', { grouped: true });
       }
       if (r.v === 'general') return view(h.nav({ back: 'Settings', title: 'General' }) + '<div class="scroll">' + big('General') + '<div class="grp">' + rowBtn({ a: 'go', data: ' data-v="about"', title: 'About' }) + rowBtn({ a: 'go', data: ' data-v="storage"', title: 'iPhone Storage' }) + '</div><div class="grp"><div class="row"><span class="rb"><span class="rt">Backup</span><span class="rs">' + esc(dv.backup || 'Imaged by Evidence lab · read-only') + '</span></span></div></div></div>', { grouped: true });
       if (r.v === 'display') {
@@ -1202,10 +1202,15 @@
       b('dms', SI.send, 'Messages', n ? '<i class="sb-badge">' + n + '</i>' : '') + b('search', tab === 'search' ? SI.searchOn : SI.search, 'Search') +
       b('me', '<span class="sb-me">' + (me ? profAv(me.id, 26) : SI.tagged) + '</span>', 'Profile') + '</nav>';
   }
+  // A picture uploaded in the Writer starts with a generic label. Say whose photo it is instead.
+  function photoAlt(id, by) {
+    var photo = NS.rec('photos', id) || {}, name = (NS.rec('profiles', by) || {}).name;
+    return photo.alt && (photo.alt !== 'Instagram photo' || !name) ? NS.field(photo, 'alt') : name ? NS.copy('Photo by ', 'Photo de ', 'Foto de ') + name : '';
+  }
   function igMedia(p) {
     var imgs = p.imgs || [];
     if (!imgs.length) return '';
-    return '<div class="igp-media"><div class="pimgs' + (imgs.length > 1 ? ' multi' : '') + '" data-a="glOpen" data-id="' + esc(p.id) + '">' + imgs.map(function (i) { return '<img loading="lazy" src="' + h.photoUrl(i) + '" alt="' + esc((NS.rec('photos', i) || {}).alt || '') + '">'; }).join('') + '</div>' +
+    return '<div class="igp-media"><div class="pimgs' + (imgs.length > 1 ? ' multi' : '') + '" data-a="glOpen" data-id="' + esc(p.id) + '">' + imgs.map(function (i) { return '<img loading="lazy" src="' + h.photoUrl(i) + '" alt="' + esc(photoAlt(i, p.by)) + '">'; }).join('') + '</div>' +
       (imgs.length > 1 ? '<span class="igp-count">1/' + imgs.length + '</span>' : '') + '</div>' +
       (imgs.length > 1 ? '<div class="pdots2">' + imgs.map(function (x, i) { return '<i class="' + (i ? '' : 'on') + '"></i>'; }).join('') + '</div>' : '');
   }
@@ -1326,7 +1331,7 @@
     var follows = me && !own && (me.following || []).indexOf(pid) >= 0;
     var mutual = me && !own ? NS.list('profiles', function (x) { return x.app === 'glimpse' && x.id !== me.id && x.id !== pid && (me.following || []).indexOf(x.id) >= 0 && (x.following || []).indexOf(pid) >= 0; }) : [];
     function tiles(list) { return list.length ? '<div class="pgrid ig-grid">' + list.map(function (x) { return '<button data-a="glOpen" data-id="' + esc(x.id) + '" style="background-image:url(\'' + h.photoUrl(x.imgs[0]) + '\')"' + h.lp('posts:' + x.id) + ' aria-label="' + esc(NS.excerpt(x.x || 'Post', 60)) + '">' + ((x.imgs || []).length > 1 ? '<span class="multi-ic">❐</span>' : '') + (NS.isSaved('posts:' + x.id) ? '<span class="sv">' + sz(SI.bookmarkOn, 14) + '</span>' : '') + '</button>'; }).join('') + '</div>' : ''; }
-    var body = '<div class="gl-head"><button class="gl-av' + (hasStory ? ' ring' : '') + '" data-a="' + (hasStory ? 'story' : 'noop') + '" data-id="' + esc(pid) + '">' + profAv(pid, 86) + '</button><div class="gl-right"><b class="gl-name">' + esc(p.name || p.handle) + '</b><div class="gl-stats"><div><b>' + posts.length + '</b><span>' + L2('posts', 'publications') + '</span></div><div><b>' + nfmt(p.followers) + '</b><span>' + L2('followers', 'followers') + '</span></div><div><b>' + nfmt(p.followingCount || (p.following || []).length) + '</b><span>' + L2('following', 'suivi(e)s') + '</span></div></div></div></div>' +
+    var body = '<div class="gl-head"><button class="gl-av' + (hasStory ? ' ring' : '') + '" data-a="' + (hasStory ? 'story' : 'noop') + '" data-id="' + esc(pid) + '">' + profAv(pid, 86) + '</button><div class="gl-right"><b class="gl-name">' + esc(p.name || p.handle) + '</b><div class="gl-stats"><div><b>' + posts.length + '</b><span>' + L2('posts', 'publications') + '</span></div><div><b>' + nfmt(p.followers) + '</b><span>' + L2('followers', 'abonnés') + '</span></div><div><b>' + nfmt(p.followingCount || (p.following || []).length) + '</b><span>' + L2('following', 'suivi(e)s') + '</span></div></div></div></div>' +
       (p.bio ? '<div class="gl-bio">' + richText(NS.catalog?NS.field(p,'bio'):p.bio, 'glimpse') + '</div>' : '') +
       (mutual.length ? '<div class="gl-mutual"><span class="mav2">' + mutual.slice(0, 2).map(function (x) { return profAv(x.id, 20); }).join('') + '</span><span data-verbatim>' + (NS.copy('Followed by ','Suivi par ','Le siguen ')) + '<b>' + esc(mutual.slice(0, 2).map(function (x) { return x.handle; }).join(', ')) + '</b>' + (mutual.length > 2 ? (NS.copy(' and ',' et ',' y ') + (mutual.length - 2) + NS.copy(' others',' autres personnes',' más')) : '') + '</span></div>' : '') +
       (own ? '<div class="gl-btns"><button class="gl-b" data-a="ro" data-block="profile">Edit profile</button><button class="gl-b" data-a="ro" data-block="share">Share profile</button><button class="gl-b sq" data-a="ro" aria-label="Suggested people">' + SI.personAdd + '</button></div>'
@@ -1350,7 +1355,7 @@
       var op = !x.group && socialProfileOf(app, other[0]);
       var title = x.name || (op ? op.name : socialName(app, other[0]));
       var unread = isUnread(x, devId);
-      var who = m && m.f === c.dev.owner ? 'You: ' : (x.group && m ? socialName(app, m.f).split(' ')[0] + ': ' : '');
+      var who = m && m.f === c.dev.owner ? NS.copy('You: ','Vous : ','Tú: ') : (x.group && m ? socialName(app, m.f).split(' ')[0] + ': ' : '');
       var av = x.group ? h.avGroup(other, ig ? 56 : 48, x) : (op ? profAv(op.id, ig ? 56 : 48) : h.av(other[0], ig ? 56 : 48));
       if (ig) return '<button class="row dmrow' + (unread ? ' unread' : '') + '" data-a="dm" data-id="' + esc(x.id) + '">' + av +
         '<span class="rb"><span class="rh"><span class="rt">' + esc(title) + '</span></span><span class="rs"><span class="dm-prev">' + esc(who + msgPreview(m)) + '</span><span class="dm-t"> · ' + (m ? vb(agoShort(m.t, now)) : '') + '</span></span></span>' + (unread ? '<i class="dmdot"></i>' : '<span class="dm-cam">' + SI.camera + '</span>') + '</button>';
@@ -1454,7 +1459,7 @@
     var handle = '<span class="tw-h" data-verbatim>@' + esc(profName(p.by)) + '</span>';
     var reply = parent ? '<span class="tw-re">Replying to <span class="mention" data-a="chProf" data-id="' + esc(parent.by) + '">@' + esc(profName(parent.by)) + '</span></span>' : '';
     var text = p.x ? '<span class="tx2" style="display:block">' + richText(NS.catalog?NS.field(p,'x'):p.x, 'chirp') + '</span>' : '';
-    var media = (p.imgs || []).length ? '<img loading="lazy" src="' + h.photoUrl(p.imgs[0]) + '" alt="' + esc((NS.rec('photos', p.imgs[0]) || {}).alt || '') + '" data-a="openPhoto" data-id="' + esc(p.imgs[0]) + '">' : '';
+    var media = (p.imgs || []).length ? '<img loading="lazy" src="' + h.photoUrl(p.imgs[0]) + '" alt="' + esc(photoAlt(p.imgs[0], p.by)) + '" data-a="openPhoto" data-id="' + esc(p.imgs[0]) + '">' : '';
     var quote = q ? (q.gone ? '<span class="quote gone">This post is unavailable.</span>' : '<span class="quote" data-a="chOpen" data-id="' + esc(q.id) + '"><span class="qh">' + profAv(q.by, 20) + '<b>' + esc((NS.rec('profiles', q.by) || {}).name || '') + '</b>' + badge(NS.rec('profiles', q.by)) + ' <span data-verbatim>@' + esc(profName(q.by)) + ' · ' + esc(xWhen(q.t, now)) + '</span></span><span class="qx">' + esc(NS.excerpt(q.x, 180)) + '</span>' + ((q.imgs || []).length ? '<img loading="lazy" src="' + h.photoUrl(q.imgs[0]) + '" alt="">' : '') + '</span>') : '';
     var acts = '<span class="ta"><span>' + sz(SI.comment, 18) + cnt(nReplies) + '</span><span>' + sz(SI.repost, 18) + cnt(p.reposts) + '</span><span>' + sz(SI.heart, 18) + cnt(p.likes) + '</span>' + (opts.isComment ? '' : '<span>' + SI.views + cnt(xViews(p)) + '</span>') + '<span class="ta-r"><span' + (saved ? ' class="saved"' : '') + '>' + sz(saved ? SI.bookmarkOn : SI.bookmark, 18) + '</span><span>' + SI.share + '</span></span></span>';
     var gone = p.deleted ? '<span class="tw-rec">RECOVERED · DELETED BY ACCOUNT</span>' : '';

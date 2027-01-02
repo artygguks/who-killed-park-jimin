@@ -113,7 +113,7 @@
     "char": "yoongi",
     "section": "poi",
     "req": "heard:a_int_yoongi|saved:m:c_yoongi:favors|seen:m:c_yoongi:favors|saved:m:c_yoongi:wait|seen:m:c_yoongi:wait",
-    "rel": "Graduated 2025 · from Jimin’s parties",
+    "rel": "Graduated 2025 · knew Jimin from parties",
     "lines": [
       {
         "k": "Statement",
@@ -300,7 +300,7 @@
         "req": [
           "view:ml_sjw_hr"
         ],
-        "x": "Badge 4417. Emergency contact: Kim M. (mother), 010-4471-2208. On-duty car 12가 3456."
+        "x": "Badge 4417. Emergency contact: Kim M. (mother), 010-4471-2208. Vehicle (on-duty parking): 12가 3456."
       },
       {
         "k": "This phone",

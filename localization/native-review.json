@@ -1,10 +1,298 @@
 {
-  "posts/ch6_g08/x": {
-    "legacy": "daewon a gagné de 2 points. mingyu est en embrouille avec le tableau des scores qui est littéralement une feuille de papier",
-    "display": "daewon a gagné de 2 points. mingyu est en embrouille avec le tableau des scores qui est juste une feuille de papier"
-  },
   "posts/po6_u8/cmts/0/x": {
     "legacy": "on tourne littéralement à chaque fois",
     "display": "on fait tourner à chaque fois je te signale"
+  },
+  "posts/po6_u1/x": {
+    "legacy": "les anses sont en train de mourir",
+    "display": "les anses sont au bout de leur vie"
+  },
+  "posts/po_sy_weekend/x": {
+    "legacy": "enfin un jour de repos",
+    "display": "enfin un jour de libre"
+  },
+  "rposts/rp_first_reports/comments/@first_follow/body": {
+    "legacy": "je suis, merci de garder une trace de tout ça",
+    "display": "je suis le fil, merci pour le suivi"
+  },
+  "rposts/rp_camera_gap/comments/@camera_scope/body": {
+    "legacy": "Non. Le Courier a corrigé ça à 11 h 40. Seulement les caméras de l’accès au toit du bâtiment principal. L’école dit que l’entrée et l’internat fonctionnaient.",
+    "display": "Non. Le Courier a corrigé ça à 11 h 40. Seulement les caméras de l’accès au toit du bâtiment principal. D’après le lycée, celles des entrées fonctionnaient."
+  },
+  "rposts/rp_resignation/comments/@resign_questions/body": {
+    "legacy": "20 caméras et pas une seule question à laquelle il a répondu. incroyable",
+    "display": "20 caméras et il a répondu à aucune question. incroyable"
+  },
+  "rposts/rp_arrest/comments/@arrest_reread/body": {
+    "legacy": "j’ai relu mes anciens commentaires et j’ai vraiment envie d’en supprimer la moitié. j’étais tellement putain de sûr de moi",
+    "display": "j’ai relu mes anciens commentaires et j’ai vraiment envie d’en supprimer la moitié. putain j’étais tellement sûr de moi"
+  },
+  "rposts/rp_arrest/comments/@arrest_right_wrong/body": {
+    "legacy": "Bon. J'avais raison sur le fait que c'était pas un accident et complètement tort sur la personne.",
+    "display": "Bon. J’avais raison, c’était pas un accident. Par contre je me suis complètement planté sur l’identité du coupable."
+  },
+  "rposts/rp_arrest/comments/@arrest_notice/body": {
+    "legacy": "l’école avait mis la panne des caméras sur son site le 3 février. n’importe qui pouvait le lire. j’y repense sans arrêt.",
+    "display": "le lycée avait publié l’avis de panne des caméras sur son propre site le 3 février. n’importe qui pouvait le lire. j’y repense sans arrêt."
+  },
+  "rposts/rp_footage_report/comments/@footage_who/body": {
+    "legacy": "Alors qui a envoyé le signalement ? Quelqu’un connaissait un serveur de sauvegarde dont « peu de gens connaissaient l’existence ».",
+    "display": "Mais qui a envoyé le signalement ? Quelqu’un connaissait un serveur de sauvegarde dont « peu de gens connaissaient l’existence »."
+  },
+  "rposts/rp_footage_report/comments/@footage_accountability/body": {
+    "legacy": "Trois jours. Les gens répétaient qu'il fallait attendre les autorités parce qu'elles en savaient plus que nous. Cet argument passe beaucoup moins bien pour moi maintenant.",
+    "display": "Trois jours. Les gens répétaient qu’il fallait attendre les autorités parce qu’elles en savaient plus que nous. J’ai beaucoup plus de mal avec cet argument maintenant."
+  },
+  "rposts/rp_memorial_plaque/body": {
+    "legacy": "Six mois plus tard. Une plaque en bronze pour Choi Sehyun dans le hall principal, une politique anti-harcèlement de quarante pages, un conseiller pour les boursiers. Le Courier dit aussi que l’enquête sur Park Jimin a été classée en mars. Aucun signe d’acte criminel.",
+    "display": "Six mois plus tard. Une plaque en bronze pour Choi Sehyun dans le hall principal, un protocole de quarante pages contre le harcèlement, un psychologue pour les boursiers. Le Courier indique aussi que l’enquête sur Park Jimin a été classée en mars. Aucun signe d’intervention extérieure."
+  },
+  "rposts/rp_october_trial/comments/@trial_divided/body": {
+    "legacy": "C'est devenu un énorme sujet de dispute dans ma famille. Mon oncle pense que l'inspecteur devrait même pas passer en procès et ma tante lui parle pratiquement plus.",
+    "display": "Ça a créé une sacrée dispute dans ma famille. Mon oncle pense que l’inspecteur devrait même pas être jugé et ma tante lui parle pratiquement plus."
+  },
+  "rposts/rp_family_letter/comments/@family_letter_scope/body": {
+    "legacy": "Lisez la phrase en entier. L’école « considère qu’il s’agit d’un tragique accident pendant que la police mène son enquête ». C’est le mot de l’école. La seule phrase de la police, où que ce soit, reste « n’écarte aucune piste ».",
+    "display": "Lisez la phrase en entier. Le lycée écrit : « Nous considérons qu'il s'agit d'un tragique accident pendant que la police mène son enquête. » Ça vient du lycée. La seule chose qu’ait dite la police, c’est qu’elle n’écartait aucune piste."
+  },
+  "rposts/rp_family_letter/comments/@family_letter_defend/body": {
+    "legacy": "Parent ici. Je parcourrais ce mail pour savoir où est mon enfant et quand je peux venir le chercher. Je m'attendrais pas à y trouver le rapport de police.",
+    "display": "Je suis parent. Ce qui m’intéresserait dans ce mail, c’est de savoir où est mon enfant et quand je peux aller le chercher. Je m’attendrais pas à y trouver le rapport de police."
+  },
+  "rposts/rp_facilities_notice/body": {
+    "legacy": "Le Courier cite un avis de l’école. Le voici. Il est daté du 3 février et dit que la panne a été signalée le 1er. J’avais mélangé les dates dans mon post d’hier, donc : la source directe.",
+    "display": "Le Courier cite un avis du lycée. Le voici. Il est daté du 3 février et précise que la panne a été signalée le 1er. Je m’étais emmêlé dans les dates dans mon post d’hier, donc voici la source."
+  },
+  "rposts/rp_weekend_sources/comments/@weekend_lurk/body": {
+    "legacy": "je mets ça en favori. mon groupe c’est le chaos actuellement",
+    "display": "je garde ça en favori. c'est le chaos sur mon groupe en ce moment"
+  },
+  "rposts/rp_weekend_sources/comments/@weekend_politics/body": {
+    "legacy": "Quelqu’un a fini par répondre au fil sur le budget ? Il s’est calmé mais personne n’y a vraiment répondu.",
+    "display": "Quelqu’un a fini par répondre au fil sur le budget ? Le fil est retombé mais personne n’a vraiment répondu."
+  },
+  "rposts/rp_weekend_sources/comments/@weekend_politics_source/body": {
+    "legacy": "Une séance budgétaire le même jour c'est pas un lien. Quelqu'un a trouvé autre chose que la date ?",
+    "display": "Une séance budgétaire le même jour, ça prouve pas qu’il y a un lien. Quelqu’un a trouvé autre chose que la date ?"
+  },
+  "rposts/rp_bamboo_board/comments/@bamboo_named_mod/body": {
+    "legacy": "Supprimé un commentaire qui devinait quel élève a écrit le #1184. Règle 2. Peu importe à quel point ça vous semble évident. — la modération",
+    "display": "On a supprimé un commentaire qui avançait le nom de l’élève ayant écrit le #1184. Règle 2. Peu importe à quel point ça vous semble évident. — la modération"
+  },
+  "rposts/rp_bamboo_board/comments/@bamboo_relief_push/body": {
+    "legacy": "J'ai pas dit que c'était des aveux. Deux posts qui se suivent comme ça, ça me fait me demander si quelqu'un avait peur d'être reconnu.",
+    "display": "J’ai pas dit que c’était des aveux. Deux posts qui se suivent comme ça, je me demande si quelqu’un avait peur d’être reconnu."
+  },
+  "rposts/rp_politics/comments/@politics_council/body": {
+    "legacy": "J'habite à Séoul. Les comptes politiques parlaient déjà tous des audiences budgétaires. Ça veut pas dire qu'il s'est passé quelque chose à cause de ça.",
+    "display": "J’habite à Séoul. Tous les comptes politiques parlaient déjà des auditions budgétaires. Ça veut pas dire qu’il s’est passé quelque chose à cause de ça."
+  },
+  "rposts/rp_2025_student/comments/@y2025_bamboo_r/body": {
+    "legacy": "Peut-être. J'ai ajouté le lien à la chronologie mais j'ai indiqué que le rapport n'était pas confirmé.",
+    "display": "Peut-être. J’ai ajouté le lien à la chronologie, en précisant que le rapprochement n’était pas confirmé."
+  },
+  "rposts/rp_2025_student/comments/@y2025_pattern_push3/body": {
+    "legacy": "Je suis parent justement, c’est pour ça que je cherchais. J’aimerais savoir ce qu’a donné leur bilan du suivi psychologique.",
+    "display": "Je suis parent, justement. C’est pour ça que je cherchais. J’aimerais savoir ce qu’a donné leur réexamen du dispositif de soutien psychologique."
+  },
+  "posts/ch_assembly_mic/x": {
+    "legacy": "ils ont prononcé son nom au rassemblement ce matin. je crois que j'ai pas lâché la main de minho une seule fois",
+    "display": "ils ont dit son nom pendant la cérémonie aujourd'hui. je crois que j'ai pas lâché la main de minho une seule fois"
+  },
+  "posts/ch6_g05/x": {
+    "legacy": "m. lee a mis la même cravate 9 jours. il en change le 10e et la classe applaudit. apparemment ils ont un contrôle surprise maintenant 😭",
+    "display": "m. lee a porté la même cravate pendant 9 jours. le 10e il en a changé et la classe a applaudi. apparemment ils ont un contrôle surprise maintenant 😭"
+  },
+  "posts/ch6_jh3/cmts/0/x": {
+    "legacy": "jaehyun la liste est COMPLÈTE 😭",
+    "display": "jaehyun y a PLUS DE PLACE 😭"
+  },
+  "posts/ch6_sl1/x": {
+    "legacy": "portraits pour l'album de promo dès lundi !! retirez vos tours de cou avant de vous asseoir svp. je peux pas encore tous les effacer sur photoshop",
+    "display": "portraits pour l'album de promo dès lundi !! enlevez vos tours de cou avant de vous asseoir svp. je peux pas passer encore une fois sur photoshop pour tous les effacer"
+  },
+  "posts/p_sol_crop/x": {
+    "legacy": "la personne qui m'a envoyé une capture d'une capture d'une photo du yearbook SVP envoyez le fichier original",
+    "display": "la personne qui m'a envoyé une capture d'une capture d'une photo de l'album de promo SVP envoie-moi le fichier original"
+  },
+  "rposts/rp_noticeboard/title": {
+    "legacy": "Quelqu’un est passé au hall A aujourd’hui ?",
+    "display": "Quelqu’un est passé au bâtiment A aujourd’hui ?"
+  },
+  "playlists/pl_t_home/description": {
+    "legacy": "le mur entre les deux chambres est vraiment pas épais",
+    "display": "assez calme pour que ça s'entende pas dans la chambre d'à côté"
+  },
+  "notes/n_j_unis/body": {
+    "legacy": "**SNU** commerce — entretien 13/2\nyonsei en secours\nétranger ? papa dit non (image)\n\nce serait bien que quelqu'un me demande ce que je veux vraiment faire",
+    "display": "**SNU** commerce — entretien 13/2\nyonsei plan b\nétranger ? papa dit non (image)\n\nce serait bien que quelqu'un me demande ce que je veux vraiment faire"
+  },
+  "notes/n_h_apps/body": {
+    "legacy": "SNU (mdr)\nKyung Hee — danse\nDankook — secours\n\njimin : « tu te débrouilleras »\n\nchercher les dates limites de candidature",
+    "display": "SNU (mdr)\nKyung Hee — danse\nDankook — plan b\n\njimin : « tu te débrouilleras »\n\nchercher les dates limites de candidature"
+  },
+  "notes/n_s_goals/body": {
+    "legacy": "[x] olympiades régionales\n[x] camp KAIST !!!\n[ ] moyenne 3,9 (3,7 minimum)\n[ ] pont qui tient 10 kg\n[ ] emmener maman quelque part\n[ ] sushis avec hyung. C'EST MOI QUI PAIE",
+    "display": "[x] olympiades régionales\n[x] camp KAIST !!!\n[ ] GPA 3,9 (3,7 minimum)\n[ ] pont qui tient 10 kg\n[ ] emmener maman quelque part\n[ ] sushis avec hyung. C'EST MOI QUI PAIE"
+  },
+  "notes/n_daily_t_camera/body": {
+    "legacy": "[ ] nettoyer l'objectif\n[ ] batterie de secours ?\n[ ] anciens négatifs à scanner\n[ ] bouchon de l'objectif. y penser",
+    "display": "[ ] objectif\n[ ] batterie de secours ?\n[ ] anciens négatifs à scanner\n[ ] bouchon de l'objectif. surtout pas l'oublier"
+  },
+  "notes/n_daily_t_food/body": {
+    "legacy": "riz sauté aux œufs\nmiso\nles pâtes à la tomate de l'autre fois\n\ndosage eau autocuiseur ??",
+    "display": "riz sauté aux œufs\nmiso\nles pâtes à la tomate de l'autre fois\n\ncombien d'eau pour le cuiseur à riz ??"
+  },
+  "photos/p6_u1/gen/text": {
+    "legacy": "VU AU LYCÉE\n\nle même sac de marque depuis septembre alors que c'est un sac en papier. minho on lance une cagnotte ?",
+    "display": "VU AU LYCÉE\n\nle même sac de marque depuis septembre alors que c'est juste le sac du magasin. minho on lance une cagnotte ?"
+  },
+  "photos/p6_u4/gen/text": {
+    "legacy": "BONNE RENTRÉE\n\napparemment seoyoung disait aux nouveaux où ils avaient le droit de s'asseoir pendant l'intégration",
+    "display": "BONNE RENTRÉE\n\napparemment seoyoung disait aux nouveaux où ils pouvaient s'asseoir ou pas pendant l'intégration"
+  },
+  "photos/p6_u6/gen/text": {
+    "legacy": "LES GOSSIPS DE LA KERMESSE\n\nquelqu'un dit que yuna voulait son nom sur toutes les affiches après être venue à une seule répète",
+    "display": "POTINS DE LA KERMESSE\n\nquelqu'un dit que yuna voulait son nom sur toutes les affiches après être venue à une seule répète"
+  },
+  "photos/p6_u8/gen/text": {
+    "legacy": "STUDIO B\n\napparemment hoseok sait déjà qui sera devant avant même les auditions. pourquoi se déplacer si t'es pas dans le gc",
+    "display": "STUDIO B\n\napparemment hoseok sait déjà qui sera devant avant même les auditions. pourquoi se déplacer si t'es pas dans le groupe"
+  },
+  "photos/p_unfiltered_extra_3/gen/text": {
+    "legacy": "LE BILAN DU VENDREDI\n\nquelqu'un a passé la semaine à se vanter d'un date pour finir laissé en vu à la gare",
+    "display": "LE BILAN DU VENDREDI\n\nquelqu'un a passé la semaine à se vanter d'un date pour finir par se prendre un vu à la gare"
+  },
+  "photos/p_unfiltered_extra_5/gen/text": {
+    "legacy": "FUITE CLOSE FRIENDS\n\ntu peux pas poster un selfie en pleurs en traitant tout le monde d'hypocrites puis proposer aux mêmes personnes de sortir samedi",
+    "display": "LEAK CLOSE FRIENDS\n\ntu peux pas poster un selfie en pleurs en traitant tout le monde d'hypocrites puis proposer aux mêmes personnes de sortir samedi"
+  },
+  "photos/p6_u1/alt": {
+    "legacy": "VU AU LYCÉE  le même sac de marque depuis septembre alors que c'est un sac en papier. minho on lance une cagnotte ?",
+    "display": "VU AU LYCÉE  le même sac de marque depuis septembre alors que c'est juste le sac du magasin. minho on lance une cagnotte ?"
+  },
+  "photos/p6_u4/alt": {
+    "legacy": "BONNE RENTRÉE  apparemment seoyoung disait aux nouveaux où ils avaient le droit de s'asseoir pendant l'intégration",
+    "display": "BONNE RENTRÉE  apparemment seoyoung disait aux nouveaux où ils pouvaient s'asseoir ou pas pendant l'intégration"
+  },
+  "photos/p6_u6/alt": {
+    "legacy": "LES GOSSIPS DE LA KERMESSE  quelqu'un dit que yuna voulait son nom sur toutes les affiches après être venue à une seule répète",
+    "display": "POTINS DE LA KERMESSE  quelqu'un dit que yuna voulait son nom sur toutes les affiches après être venue à une seule répète"
+  },
+  "photos/p6_u8/alt": {
+    "legacy": "STUDIO B  apparemment hoseok sait déjà qui sera devant avant même les auditions. pourquoi se déplacer si t'es pas dans le gc",
+    "display": "STUDIO B  apparemment hoseok sait déjà qui sera devant avant même les auditions. pourquoi se déplacer si t'es pas dans le groupe"
+  },
+  "photos/p_unfiltered_extra_3/alt": {
+    "legacy": "LE BILAN DU VENDREDI  quelqu'un a passé la semaine à se vanter d'un date pour finir laissé en vu à la gare",
+    "display": "LE BILAN DU VENDREDI  quelqu'un a passé la semaine à se vanter d'un date pour finir par se prendre un vu à la gare"
+  },
+  "photos/p_unfiltered_extra_5/alt": {
+    "legacy": "FUITE CLOSE FRIENDS  tu peux pas poster un selfie en pleurs en traitant tout le monde d'hypocrites puis proposer aux mêmes personnes de sortir samedi",
+    "display": "LEAK CLOSE FRIENDS  tu peux pas poster un selfie en pleurs en traitant tout le monde d'hypocrites puis proposer aux mêmes personnes de sortir samedi"
+  },
+  "mails/ml_j_wellness/body": {
+    "legacy": "Chers élèves, chers parents, chers personnels,\n\nÀ la suite du décès récent d'un élève, le lycée met en place un programme de soutien entre pairs et élargit les horaires de permanence psychologique.\n\nLa pression scolaire concerne les élèves de tous les milieux. Hanseong reste attaché à offrir un environnement propice à leur bien-être.\n\nKang Minho, proviseur",
+    "display": "Chers élèves, chers parents, chers membres du personnel,\n\nÀ la suite du décès récent d'un élève, le lycée met en place un programme d'entraide entre élèves et élargit les horaires de permanence psychologique.\n\nLa pression scolaire touche tous les élèves, quel que soit leur milieu. Hanseong s'engage à leur offrir un cadre d'apprentissage propice à leur bien-être.\n\nKang Minho, proviseur"
+  },
+  "mails/ml_daily_j_library/body": {
+    "legacy": "Bonjour Jimin,\n\nL'un de vos emprunts arrive bientôt à échéance. Pour le prolonger, connectez-vous au portail étudiant et ouvrez la rubrique Mes emprunts. Le renouvellement est possible si l'ouvrage n'a pas été réservé par un autre lecteur.\n\nBibliothèque Hanseong",
+    "display": "Bonjour Jimin,\n\nLa date de retour d'un de vos emprunts approche. Pour le prolonger, connectez-vous au portail étudiant et ouvrez la rubrique Mes emprunts. Le renouvellement est possible si l'ouvrage n'a pas été réservé par un autre lecteur.\n\nBibliothèque Hanseong"
+  },
+  "mails/ml_daily_nj_training/body": {
+    "legacy": "Chers collègues,\n\nLe guide actualisé de rédaction des rapports a été mis en ligne sur le portail de formation interne. Les éditions précédentes restent consultables dans la rubrique Archives.\n\nService formation",
+    "display": "Chers collègues,\n\nLe guide actualisé de rédaction des rapports a été mis en ligne sur le portail de formation interne. Les éditions précédentes restent consultables dans la rubrique Archives.\n\nService de formation"
+  },
+  "web/w_courier_home/body": {
+    "legacy": "L'actualité de Séoul depuis 1952.\nMairie · Éducation · Transports · Actualités locales",
+    "display": "Information indépendante à Séoul depuis 1952.\nMairie · Éducation · Transports · Actualités locales"
+  },
+  "web/w_hanseong_film/body": {
+    "legacy": "**Projection d'hiver · 6 février, 18h · bâtiment A**\n\nL'option cinéma invite les familles et les élèves à une soirée de courts-métrages.\n\nProgramme : « Windows », de Kim Taehyung (terminale), court-métrage composé de photographies argentiques prises dans les bus, à la bibliothèque et sur le trajet depuis l'entrée ouest au cours d'un trimestre. Deux documentaires d'élèves de première suivront.\n\nEntrée libre.",
+    "display": "**Projection d'hiver · 6 février, 18h · bâtiment A**\n\nL'option cinéma invite les familles et les élèves à une soirée de courts-métrages.\n\nProgramme : « Windows », de Kim Taehyung (terminale), court-métrage composé de photographies argentiques au format 35 mm prises dans les bus, à la bibliothèque et sur le trajet depuis l'entrée ouest au cours d'un trimestre. Deux documentaires d'élèves de première suivront.\n\nEntrée libre."
+  },
+  "mails/ml_nj_chief1/body": {
+    "legacy": "Namjoon,\n\nLe cabinet du maire appelle deux fois par jour. J'ai besoin du rapport final d'ici le vendredi 13 mars.\n\nLimitez le rapport aux constatations pertinentes. La famille a déjà assez souffert.\n\nOh",
+    "display": "Namjoon,\n\nLe cabinet du maire appelle deux fois par jour. J'ai besoin du rapport final d'ici le vendredi 13 mars.\n\nLimite le rapport aux constatations pertinentes. La famille a déjà assez souffert.\n\nOh"
+  },
+  "mails/ml_nj_chief2/body": {
+    "legacy": "Bien reçu. Bon travail.\n\nLe cabinet du maire a été informé. Le dossier est classé à compter d'aujourd'hui.\n\nPrenez quelques jours de congé.\n\nOh",
+    "display": "Bien reçu. Bon travail.\n\nLe cabinet du maire a été informé. Le dossier est classé à compter d'aujourd'hui.\n\nPrends quelques jours de congé.\n\nOh"
+  },
+  "mails/ml_sjw_closed/body": {
+    "legacy": "Bien reçu. Bon travail.\n\nLe cabinet du maire a été informé. Le dossier est classé à compter d'aujourd'hui.\n\nPrenez quelques jours de congé.\n\nOh",
+    "display": "Bien reçu. Bon travail.\n\nLe cabinet du maire a été informé. Le dossier est classé à compter d'aujourd'hui.\n\nPrends quelques jours de congé.\n\nOh"
+  },
+  "notes/n_j_party/body": {
+    "legacy": "20 — maison au bord de mer. 30 MAX\n\n**oui :** mingyu, jaehyun, seoyoung (conseil), hobi (voitures), filles de l'album de promo, gars du club de débat\n**peut-être :** les nouveaux. demander\n**non :** tae\n\nY dit qu'il est « en rupture ». lui reparler.",
+    "display": "20 — maison au bord de la mer. 30 MAX\n\n**oui :** mingyu, jaehyun, seoyoung (conseil), hobi (voitures), filles de l'album de promo, gars du club de débat\n**peut-être :** les nouveaux. demander\n**non :** tae\n\nY dit qu'il est « en rupture ». lui reparler."
+  },
+  "timeline/tl_y_dinner/x": {
+    "legacy": "Les documents du dîner situent Yoongi à la table trois, à Gangnam. Sa voiture lui est ramenée à 00h38.",
+    "display": "Les documents du dîner situent Yoongi à la table trois, à Gangnam. Sa voiture lui est ramenée à 0 h 38."
+  },
+  "board/sl_2100/label": {
+    "legacy": "Le veilleur se souvient d'un homme muni d'une carte de police et d'un élève",
+    "display": "Le veilleur se souvient d'un élève et d'un homme muni d'une carte de police"
+  },
+  "interviews/iv_hoseok/steps/0/qs/1/a/0/x": {
+    "legacy": "À peu près tout le monde. Il a posté de là-bas juste avant 21h. Seoyoung devait aussi lui récupérer un dossier.",
+    "display": "À peu près tout le monde. Il a posté de là-bas juste avant 21 h. Seoyoung devait aussi passer lui prendre un dossier."
+  },
+  "interviews/iv_mingyu/steps/1/ok/0/x": {
+    "legacy": "Jimin a dit qu'on devait aller au bâtiment principal. Je suis resté dans l'escalier. Je vous jure, je suis pas monté avec eux.",
+    "display": "Jimin a dit qu'on devrait aller au bâtiment principal. Je suis resté dans l'escalier. Je vous jure, je suis pas monté avec eux."
+  },
+  "requests/r_duty_copy/brief": {
+    "legacy": "Compare la modification approuvée du planning de service avec les messages concernant la version utilisée au poste de permanence.",
+    "display": "Compare la modification approuvée du planning de service avec les messages concernant la version utilisée au bureau de permanence."
+  },
+  "requests/r_sehyun/success/4/x": {
+    "legacy": "Élève boursier. Premier de sa promotion en maths. Il voulait devenir ingénieur. Il a demandé un transfert six semaines avant sa mort, mais le lycée lui a dit d'attendre la fin de l'année.",
+    "display": "Élève boursier. Premier de son niveau en maths. Il voulait devenir ingénieur. Il a demandé à changer d'établissement six semaines avant sa mort, mais le lycée lui a dit d'attendre la fin de l'année."
+  },
+  "docs/d_stmt_jaehyun/title": {
+    "legacy": "Compte rendu d’audition — Lee Jaehyun",
+    "display": "Synthèse d’audition — Lee Jaehyun"
+  },
+  "docs/d_stmt_mingyu/title": {
+    "legacy": "Compte rendu d’audition — Kim Mingyu",
+    "display": "Synthèse d’audition — Kim Mingyu"
+  },
+  "deduction/main/steps/0/wrong/2/x": {
+    "legacy": "Hoseok dit être allé à la bibliothèque après 21h puis avoir frappé à la porte de Jimin. Ses messages laissent des zones d'ombre, mais n'établissent pas sa présence sur le toit.",
+    "display": "Hoseok dit être allé à la bibliothèque après 21 h puis avoir frappé à la porte de Jimin. Ses messages laissent des zones d'ombre, mais n'établissent pas sa présence sur le toit."
+  },
+  "rposts/rp_photo_correction/comments/@photo_privacy/body": {
+    "legacy": "Ça aurait été bien de mettre une petite note sur l'article lui-même aussi. Les gens partagent encore la première capture.",
+    "display": "Ça aurait été bien de mettre cette note en haut de l'article. Les gens partagent encore la première capture."
+  },
+  "cal/ev_returncopy/notes": {
+    "legacy": "apporter les deux exemplaires de la demande de transfert. demander à mme seo de dater et signer le mien",
+    "display": "apporter les deux exemplaires de la demande de changement d'établissement. demander à mme seo de tamponner et signer le mien"
+  },
+  "mails/ml_sjw_reports/body": {
+    "legacy": "Les deux versions en pièce jointe.\n\nIl faut que l'une soit prête à être transmise au chef demain à neuf heures.",
+    "display": "Les deux versions en pièce jointe.\n\nIl m’en faut une prête à envoyer au commissaire demain à neuf heures."
+  },
+  "rposts/rp_2025_student/comments/@y2025_building/body": {
+    "legacy": "Précision importante : c'est écrit « une chute d'un bâtiment ». Aucun bâtiment précisé. Aucune mention d'un toit. Complétez pas les blancs vous-mêmes.",
+    "display": "Précision importante : c'est écrit « une chute depuis un bâtiment ». On ne précise pas lequel. Aucune mention d'un toit. N'inventez pas le reste."
+  },
+  "rposts/rp_2025_student/body": {
+    "legacy": "J’ai cherché Hanseong sans mettre le nom de Jimin et je suis tombé là-dessus. Courier du 17 février 2025. Choi Sehyun, 17 ans, élève boursier. Ils parlent d’une « chute d’un bâtiment » et précisent que la police n’a rien relevé de suspect.\n\nQuelqu’un a trouvé la suite ? Après ça je tombe que sur des articles de cette semaine.",
+    "display": "J’ai cherché Hanseong sans mettre le nom de Jimin et je suis tombé là-dessus. Courier du 17 février 2025. Choi Sehyun, 17 ans, élève boursier. Ils parlent d’une « chute depuis un bâtiment » et précisent que la police n’a rien relevé de suspect.\n\nQuelqu’un a trouvé la suite ? Après ça je tombe que sur des articles de cette semaine."
+  },
+  "rposts/rp_bamboo_board/comments/@bamboo_0861/body": {
+    "legacy": "faites défiler. le #0861 est daté du 17 fév. 2025 : « il a demandé de l’aide. il a demandé à l’école de le laisser partir. ils ont dit d’attendre. demandez-leur pourquoi. » c’était il y a un an. c’est qui « il » ?",
+    "display": "faites défiler. le #0861 est daté du 17 fév. 2025 : « il a demandé de l’aide. il a demandé au lycée de le laisser partir. ils ont dit d’attendre. demandez-leur pourquoi. » c’était il y a un an. c’est qui « il » ?"
+  },
+  "poi/poi_hoseok/lines/2/x": {
+    "legacy": "Dit être arrivé à la bibliothèque peu après 21h sans trouver Jimin. Lui écrit depuis le couloir devant sa chambre à 22h48. Aucune confirmation indépendante de ses déplacements entre ces deux messages.",
+    "display": "Dit être arrivé à la bibliothèque peu après 21 h sans trouver Jimin. Lui écrit à 22 h 48 depuis le couloir, devant la chambre de Jimin. Aucune confirmation indépendante de ses déplacements entre ces deux messages."
+  },
+  "rposts/rp_bamboo_board/body": {
+    "legacy": "Hanseong a une Bamboo Forest (forum de confessions anonymes). Le post #1184 date du 11 : « y a que moi qui ressens du soulagement ? ça me fait honte »\n\nLe post juste après : « supprime avant que quelqu’un fasse une capture »\n\nLes élèves savent quelque chose. On n’écrit pas ça après un accident.",
+    "display": "Hanseong a une Bamboo Forest (forum de confessions anonymes). Le post #1184 date du 11 : « y a que moi qui ressens du soulagement ? je m'en vante pas »\n\nLe post juste après : « supprime avant que quelqu’un fasse une capture »\n\nLes élèves savent quelque chose. On n’écrit pas ça après un accident."
   }
 }

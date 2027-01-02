@@ -34,14 +34,17 @@ function compile(story,strict=false){
   for(const dir of ['review','narrative'])for(const [table,id,p,r] of fields(dir)){
     const k=table+'/'+id+'/'+p,parts=p.split('/'),field=parts.pop();
     const obj=parts.reduce(resolve,story[table]?.[id]);
+    // Author and time identify a comment that has only a position. A record with its own id is already
+    // identified, so moving its date or owner in the Writer keeps its translations.
+    const moved=parts.some(x=>/^\d+$/.test(x))&&(('by' in r&&obj?.by!==r.by)||('t' in r&&obj?.t!==r.t));
     if(seen.has(k))errors.push('duplicate '+k);
     seen.add(k);
     if(![r.source,r.fr,r.es].every(v=>typeof v==='string'&&v.trim()))errors.push('empty '+k);
-    if(!obj||obj[field]!==r.source||('by' in r&&obj.by!==r.by)||('t' in r&&obj.t!==r.t)){
+    if(!obj||obj[field]!==r.source||moved){
       stale.push(k);
       // A newer English field keeps the previous text in the Writer review list.
       // Deleted children or changed social identities cannot inherit an old edit.
-      if(typeof obj?.[field]==='string' && (!('by' in r)||obj.by===r.by) && (!('t' in r)||obj.t===r.t))
+      if(typeof obj?.[field]==='string' && !moved)
         entries[k]=[r.source,r.fr,r.es];
       continue;
     }

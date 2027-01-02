@@ -69,7 +69,9 @@ for(const id of story.web.w_courier_updates.pressEntries) {
  const p=story.posts[id];assert.ok(p,id);assert.ok(!story.profiles[p.by].private,id);
 }
 for(const w of Object.values(story.web).filter(w=>!w.archive)){
-  assert.ok(frenchStory[w.body],w.id+' French body');
+  // The field catalogue counts when its English is the current body.
+  const row=require('../localization/catalog.cjs').compile(story).entries['web/'+w.id+'/body'];
+  assert.ok(frenchStory[w.body]||(row&&row[0]===w.body&&row[1]),w.id+' French body');
 }
 assert.ok(story.cal.ev_sjw_off);
 for(const owner of ['jimin','taehyung']) for(const app of socials) {
@@ -87,6 +89,9 @@ const storyLines = new Set();
 for (const c of Object.values(story.convs)) for (const m of c.msgs) if (m.x && m.f!=='sys') storyLines.add(m.x);
 for (const p of Object.values(story.posts)) { storyLines.add(p.x); for (const c of (p.cmts||[])) storyLines.add(c.x); }
 for (const a of Object.values(story.audio).filter(a=>a.trackType!=='archive')) for (const l of a.lines||[]) storyLines.add(l.x);
+// Lines translated by field in the localisation catalogue count as translated too.
+const storyTables=Object.fromEntries(Object.keys(require('../content/lib').story).map(t=>[t,story[t]||{}]));
+for(const [en] of Object.values(require('../localization/catalog.cjs').compile(storyTables).entries))writerFrench.add(en);
 for (const lang of ['en','fr']) {
   NS.setLanguage(lang);
   assert.equal(NS.language(),lang);
@@ -118,7 +123,7 @@ for(const [en,fr] of Object.entries({'Swipe up to open':'Balayez vers le haut po
 }
 for(const table of ['web','docs','notes','mails']) for(const r of Object.values(story[table])) {
   if(!r.body||r.archive)continue;
-  assert.ok(frenchStory[r.body],table+'/'+r.id+' complete French text');
+  assert.ok(frenchStory[r.body]||writerFrench.has(r.body),table+'/'+r.id+' complete French text');
 }
 assert.ok(NS.md(story.docs.d_stmt_jk.body).includes('avant d’être supprimée'));
 assert.ok(NS.md(story.docs.d_stmt_hoseok.body).includes('Hoseok s’est rendu à la bibliothèque'));

@@ -68,7 +68,7 @@
       },
       "steps/0/qs/2/a/1/x": {
         "source": "I don't think Jimin jumped. That's what I told him.",
-        "es": "No creo que Jimin haya saltado. Eso le dije.",
+        "es": "No creo que Jimin saltara. Eso le dije.",
         "fr": "Je pense pas que Jimin ait sauté. C’est ce que je lui ai dit."
       },
       "steps/1/claim/0/x": {
@@ -113,7 +113,7 @@
       },
       "steps/1/press/1/x": {
         "source": "That's what I said.",
-        "es": "Eso dije.",
+        "es": "Eso es lo que he dicho.",
         "fr": "C'est ce que j'ai dit."
       },
       "steps/1/bad": {
@@ -123,7 +123,7 @@
       },
       "steps/1/skip/0/x": {
         "source": "Are we finished?",
-        "es": "¿Terminamos?",
+        "es": "¿Hemos terminado?",
         "fr": "On a terminé ?"
       },
       "steps/1/help/0": {
@@ -148,7 +148,7 @@
       },
       "steps/1/challenge/rounds/0/0/label": {
         "source": "Was she able to leave on her own?",
-        "es": "¿Podía irse por su cuenta?",
+        "es": "¿Estaba en condiciones de irse sola?",
         "fr": "Elle était capable de partir toute seule ?"
       },
       "steps/1/challenge/rounds/0/0/lines/0/x": {
@@ -263,7 +263,7 @@
       },
       "pauseNote": {
         "source": "Yoongi takes his jacket to the corridor. The recorder is off.",
-        "es": "Yoongi toma su chaqueta y sale al pasillo. La grabadora está apagada.",
+        "es": "Yoongi coge la chaqueta y sale al pasillo. La grabadora está apagada.",
         "fr": "Yoongi sort dans le couloir avec sa veste. L’enregistreur est coupé."
       },
       "resume/0/x": {
@@ -293,7 +293,7 @@
       },
       "addenda/1/lines/1/x": {
         "source": "I was at my father’s dinner. I sent those from the table. Ask anyone at table three.",
-        "es": "Estaba en la cena de mi padre. Los mandé desde la mesa. Pregúntele a cualquiera de la mesa n.º 3.",
+        "es": "Estaba en la cena de mi padre. Los mandé desde la mesa. Pregúntele a cualquiera de la mesa tres.",
         "fr": "J'étais au dîner de mon père. Je les ai envoyés depuis la table. Demandez à n'importe qui de la table n° 3."
       },
       "addenda/1/lines/2/x": {
@@ -322,9 +322,9 @@
         "fr": "J’ai cru qu’il avait envoyé quelque chose à mon père. J’arrêtais pas de regarder sa tête à table."
       },
       "addenda/2/q": {
-        "source": "He kept your messages from the sea house. He sent you one on Sunday night.",
-        "es": "Guardó sus mensajes de la casa de la playa. El domingo por la noche le mandó uno.",
-        "fr": "Il a gardé vos messages de la maison au bord de la mer. Il vous en a envoyé un dimanche soir."
+        "source": "Jimin kept your messages from the sea house. He sent you one on Sunday night.",
+        "es": "Jimin guardó sus mensajes de la casa de la playa. El domingo por la noche le mandó uno.",
+        "fr": "Jimin a gardé vos messages de la maison au bord de la mer. Il vous en a envoyé un dimanche soir."
       },
       "addenda/2/lines/0/x": {
         "source": "He said he'd deleted them. The next morning. For a year and a half I thought they were gone.",
@@ -343,7 +343,7 @@
       },
       "addenda/2/lines/3/x": {
         "source": "Send them to my dad. Post them somewhere. I didn't know what the fuck he was going to do.",
-        "es": "Mandárselas a mi padre. Subirlas a alguna parte. Yo qué sé qué mierda pensaba hacer.",
+        "es": "Mandárselas a mi padre. Subirlas a alguna parte. Yo qué sé qué coño iba a hacer.",
         "fr": "Les envoyer à mon père. Les poster quelque part. J'avais aucune putain d'idée de ce qu'il allait faire."
       },
       "addenda/2/lines/4/x": {
@@ -367,8 +367,8 @@
         "fr": "J'ai une place à la fac. Vous savez qui est mon père. Si les gens voient cette merde, je suis foutu. Mon père sera mêlé à ça aussi."
       },
       "addenda/3/lines/2/x": {
-        "source": "If he sent them to your father, what would you lose?",
-        "es": "Si le mandaba las capturas a su padre, ¿qué podía perder?",
+        "source": "If he’d sent them to your father, what would you have lost?",
+        "es": "Si le hubiera mandado las capturas a su padre, ¿qué habría perdido usted?",
         "fr": "Qu’est-ce que vous risquiez de perdre s’il envoyait les captures à votre père ?"
       },
       "addenda/3/lines/3/x": {

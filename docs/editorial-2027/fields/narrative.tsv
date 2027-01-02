@@ -1,0 +1,763 @@
+table	record_id	field_path	catalog	phone_or_scope	speaker	date	en_review	fr_review	es_review	narrative_review	reviewer	cross_review	en_fingerprint	fr_fingerprint	es_fingerprint	change_reason	outstanding
+board	ln_library	label	localization/narrative/clues.json	shared / resolve availability			pending	pending	pending	pending		pending	e71746c3	5eabeedc	f33f02d0		Context and runtime review pending
+board	ln_caption	label	localization/narrative/clues.json	shared / resolve availability			pending	pending	pending	pending		pending	7f321f65	6c1c77b4	e2a0bb61		Context and runtime review pending
+board	ln_posted	label	localization/narrative/clues.json	shared / resolve availability			pending	pending	pending	pending		pending	a060e339	a8d90a39	25df37ee		Context and runtime review pending
+board	ln_shot	label	localization/narrative/clues.json	shared / resolve availability			pending	pending	pending	pending		pending	b4c67b5e	a5c6b398	ad66e091		Context and runtime review pending
+board	ln_calc	label	localization/narrative/clues.json	shared / resolve availability			pending	pending	pending	pending		pending	83234bb9	390b033e	853631af		Context and runtime review pending
+board	ln_takedown	label	localization/narrative/clues.json	shared / resolve availability			pending	pending	pending	pending		pending	28fa8be2	c8c9d964	009b9007		Context and runtime review pending
+board	ln_supply	label	localization/narrative/clues.json	shared / resolve availability			pending	pending	pending	pending		pending	d93dba4b	8b40a0af	254b2586		Context and runtime review pending
+board	ln_hospital	label	localization/narrative/clues.json	shared / resolve availability			pending	pending	pending	pending		pending	510f0152	cfa11474	926955b7		Context and runtime review pending
+board	ln_saw	label	localization/narrative/clues.json	shared / resolve availability			pending	pending	pending	pending		pending	f7298606	ac6af8c6	8a5ab09d		Context and runtime review pending
+board	ln_mocked	label	localization/narrative/clues.json	shared / resolve availability			pending	pending	pending	pending		pending	f5f8e141	a3aff1a3	2c45bafa		Context and runtime review pending
+board	ln_2025	label	localization/narrative/clues.json	shared / resolve availability			pending	pending	pending	pending		pending	ca75d083	e67dd22d	785b687f		Context and runtime review pending
+board	ln_brother	label	localization/narrative/clues.json	shared / resolve availability			pending	pending	pending	pending		pending	1a50e8c3	580923a6	697d8dfc		Context and runtime review pending
+board	ln_thatnight	label	localization/narrative/clues.json	shared / resolve availability			pending	pending	pending	pending		pending	7cd091a6	a631f942	7f984c31		Context and runtime review pending
+board	sl_1941	label	localization/narrative/clues.json	shared / resolve availability		19:41	pending	pending	pending	pending		pending	891e846a	3d012095	9164bc4e		Context and runtime review pending
+board	sl_2047	label	localization/narrative/clues.json	shared / resolve availability		20:47	pending	pending	pending	pending		pending	fdb0f4fb	f90b3b8b	6f1bcc62		Context and runtime review pending
+board	sl_2058a	label	localization/narrative/clues.json	shared / resolve availability		20:58	pending	pending	pending	pending		pending	8f36914d	15c92a9e	5370944e		Context and runtime review pending
+board	sl_2058b	label	localization/narrative/clues.json	shared / resolve availability		20:58	pending	pending	pending	pending		pending	247f957e	ee106957	897b6405		Context and runtime review pending
+board	sl_2100	label	localization/narrative/clues.json	shared / resolve availability		≈ 21:00	pending	pending	pending	pending		pending	06fa5076	b31a353c	3f7f394f		Context and runtime review pending
+board	sl_2106	label	localization/narrative/clues.json	shared / resolve availability		21:06	pending	pending	pending	pending		pending	990d0cfc	09c73972	b89475e7		Context and runtime review pending
+board	sl_2109	label	localization/narrative/clues.json	shared / resolve availability		21:09	pending	pending	pending	pending		pending	6a4ddde5	60ec77a2	8885816a		Context and runtime review pending
+board	sl_2112	label	localization/narrative/clues.json	shared / resolve availability		21:12	pending	pending	pending	pending		pending	eaa863c2	d3a31bcd	91f4769c		Context and runtime review pending
+board	sl_2147	label	localization/narrative/clues.json	shared / resolve availability		21:47	pending	pending	pending	pending		pending	b0a0d79c	b2874ba1	74103e4e		Context and runtime review pending
+board	sl_2152	label	localization/narrative/clues.json	shared / resolve availability		21:52	pending	pending	pending	pending		pending	cf6724e6	ed0749d4	567fe351		Context and runtime review pending
+board	sl_2248	label	localization/narrative/clues.json	shared / resolve availability		22:48	pending	pending	pending	pending		pending	feb732b3	dbb7947b	86aba966		Context and runtime review pending
+timeline	tl_od	x	localization/narrative/clues.json	shared / resolve availability		2024-07-20T03:00	pending	pending	pending	pending		pending	657dfecb	1e2daaef	e34700a9		Context and runtime review pending
+timeline	tl_tr1	x	localization/narrative/clues.json	shared / resolve availability		2025-01-04T21:45	pending	pending	pending	pending		pending	85d19c8a	44c1430d	aadb112c		Context and runtime review pending
+timeline	tl_tr2	x	localization/narrative/clues.json	shared / resolve availability		2025-02-01T16:55	pending	pending	pending	pending		pending	3e291cde	d0b3d791	caf5ee4f		Context and runtime review pending
+timeline	tl_call	x	localization/narrative/clues.json	shared / resolve availability		2025-02-12T23:52	pending	pending	pending	pending		pending	f0800a99	9854ddc4	7cb4deca		Context and runtime review pending
+timeline	tl_s1	x	localization/narrative/clues.json	shared / resolve availability		2025-02-15T22:52	pending	pending	pending	pending		pending	1d629123	3bddfe5e	278c4eac		Context and runtime review pending
+timeline	tl_s2	x	localization/narrative/clues.json	shared / resolve availability		2025-02-15T22:57	pending	pending	pending	pending		pending	51124c21	f4493a72	9429f690		Context and runtime review pending
+timeline	tl_s3	x	localization/narrative/clues.json	shared / resolve availability		2025-02-15T23:15	pending	pending	pending	pending		pending	86aa3a23	57f60020	7e2a8f5e		Context and runtime review pending
+timeline	tl_s4	x	localization/narrative/clues.json	shared / resolve availability		2025-02-15T23:23	pending	pending	pending	pending		pending	7983e622	6dd63eca	4cb13294		Context and runtime review pending
+timeline	tl_s5	x	localization/narrative/clues.json	shared / resolve availability		2025-02-18T17:00	pending	pending	pending	pending		pending	bf6c067e	9a8c594e	8e6e8053		Context and runtime review pending
+timeline	tl_tae	x	localization/narrative/clues.json	shared / resolve availability		2025-02-16T09:40	pending	pending	pending	pending		pending	a3c58689	e82a1ca6	8bae2301		Context and runtime review pending
+timeline	tl_chief	x	localization/narrative/clues.json	shared / resolve availability		2025-11-17T08:02	pending	pending	pending	pending		pending	c018f1e1	e91ab37b	663af65b		Context and runtime review pending
+timeline	tl_note	x	localization/narrative/clues.json	shared / resolve availability		2025-11-03T14:20	pending	pending	pending	pending		pending	7bd43c3e	038762db	6446e9c4		Context and runtime review pending
+timeline	tl_jk	x	localization/narrative/clues.json	shared / resolve availability		2026-01-27T12:35	pending	pending	pending	pending		pending	6359f6db	61663ec3	c90bd311		Context and runtime review pending
+timeline	tl_cam	x	localization/narrative/clues.json	shared / resolve availability		2026-02-03T09:14	pending	pending	pending	pending		pending	df58518f	7af3ddef	49d97481		Context and runtime review pending
+timeline	tl_car_in	x	localization/narrative/clues.json	shared / resolve availability		2026-02-10T19:41	pending	pending	pending	pending		pending	0c8b3dcb	75978f6f	338515aa		Context and runtime review pending
+timeline	tl_lib	x	localization/narrative/clues.json	shared / resolve availability		2026-02-10T20:47	pending	pending	pending	pending		pending	0495652b	218a23ff	af9360bd		Context and runtime review pending
+timeline	tl_post	x	localization/narrative/clues.json	shared / resolve availability		2026-02-10T20:58	pending	pending	pending	pending		pending	06147c94	acdf1627	0623283d		Context and runtime review pending
+timeline	tl_tod	x	localization/narrative/clues.json	shared / resolve availability		2026-02-10T21:00	pending	pending	pending	pending		pending	63d56260	54bf6848	b5643602		Context and runtime review pending
+timeline	tl_badge	x	localization/narrative/clues.json	shared / resolve availability		2026-02-10T21:08	pending	pending	pending	pending		pending	a7c4502e	a053ec95	ed772363		Context and runtime review pending
+timeline	tl_draft	x	localization/narrative/clues.json	shared / resolve availability		2026-02-10T21:09	pending	pending	pending	pending		pending	f2ca8223	43ab917f	6207f838		Context and runtime review pending
+timeline	tl_hos	x	localization/narrative/clues.json	shared / resolve availability		2026-02-10T21:12	pending	pending	pending	pending		pending	7b2a0c15	3959c511	c02362ee		Context and runtime review pending
+timeline	tl_car_out	x	localization/narrative/clues.json	shared / resolve availability		2026-02-10T21:47	pending	pending	pending	pending		pending	f2fe58ca	0463265c	2d29b91c		Context and runtime review pending
+timeline	tl_done	x	localization/narrative/clues.json	shared / resolve availability		2026-02-11T03:10	pending	pending	pending	pending		pending	2d21da55	0490be15	58c211a0		Context and runtime review pending
+timeline	tl_found	x	localization/narrative/clues.json	shared / resolve availability		2026-02-11T05:20	pending	pending	pending	pending		pending	321467bd	3f704639	44f69781		Context and runtime review pending
+timeline	tl_arrive	x	localization/narrative/clues.json	shared / resolve availability		2026-02-11T05:47	pending	pending	pending	pending		pending	0b488f64	8907280a	40abf1a2		Context and runtime review pending
+timeline	tl_dahye	x	localization/narrative/clues.json	shared / resolve availability		2025-02-15T22:31	pending	pending	pending	pending		pending	52909edc	b7370b7d	90fc0fc6		Context and runtime review pending
+timeline	tl_y_july	x	localization/narrative/clues.json	shared / resolve availability		2024-07-19T23:46	pending	pending	pending	pending		pending	59fcfe69	c52e85c5	46dd1459		Context and runtime review pending
+timeline	tl_y_press	x	localization/narrative/clues.json	shared / resolve availability		2026-02-08T22:20	pending	pending	pending	pending		pending	e897be4e	a8824420	213582b7		Context and runtime review pending
+timeline	tl_y_text	x	localization/narrative/clues.json	shared / resolve availability		2026-02-10T21:33	pending	pending	pending	pending		pending	8c711f28	8bbfe968	7dd18146		Context and runtime review pending
+timeline	tl_y_dinner	x	localization/narrative/clues.json	shared / resolve availability		2026-02-10T19:10	pending	pending	pending	pending		pending	751ff59f	a03ae8e7	7b2c23a1		Context and runtime review pending
+timeline	lx_tl_jae_calls	x	localization/narrative/clues.json	shared / resolve availability		2026-02-10T21:19	pending	pending	pending	pending		pending	6af7a1c5	25048483	fbef1429		Context and runtime review pending
+timeline	lx_tl_jae_admin	x	localization/narrative/clues.json	shared / resolve availability		2026-02-10T21:11	pending	pending	pending	pending		pending	92c3143e	5ac09f5c	d58a9563		Context and runtime review pending
+timeline	lx_tl_father	x	localization/narrative/clues.json	shared / resolve availability		2026-02-10T18:22	pending	pending	pending	pending		pending	e0c0aeca	2cc2f212	95eec4d6		Context and runtime review pending
+hints	h_pass	steps/0	localization/narrative/clues.json	shared / resolve availability			pending	pending	pending	pending		pending	d69dbb10	41ea12d6	7894ac4d		Context and runtime review pending
+hints	h_pass	steps/1	localization/narrative/clues.json	shared / resolve availability			pending	pending	pending	pending		pending	19691556	b95fedda	805ed223		Context and runtime review pending
+hints	h_pass	steps/2	localization/narrative/clues.json	shared / resolve availability			pending	pending	pending	pending		pending	bc9b0479	fb14d41c	1855acc3		Context and runtime review pending
+hints	h_last	steps/0	localization/narrative/clues.json	shared / resolve availability			pending	pending	pending	pending		pending	42a11254	1d175887	010f4ca3		Context and runtime review pending
+hints	h_last	steps/1	localization/narrative/clues.json	shared / resolve availability			pending	pending	pending	pending		pending	1eb15b4d	79f0dc26	3365300b		Context and runtime review pending
+hints	h_last	steps/2	localization/narrative/clues.json	shared / resolve availability			pending	pending	pending	pending		pending	0340108d	808bc88c	7e7498df		Context and runtime review pending
+hints	h_photo	steps/0	localization/narrative/clues.json	shared / resolve availability			pending	pending	pending	pending		pending	29ac6094	08f079bb	5ae62bed		Context and runtime review pending
+hints	h_photo	steps/1	localization/narrative/clues.json	shared / resolve availability			pending	pending	pending	pending		pending	5c369460	8f01f575	a178f1e3		Context and runtime review pending
+hints	h_photo	steps/2	localization/narrative/clues.json	shared / resolve availability			pending	pending	pending	pending		pending	9f6a2475	b00649c9	20d3a76f		Context and runtime review pending
+hints	h_tae	steps/0	localization/narrative/clues.json	shared / resolve availability			pending	pending	pending	pending		pending	2fc8aabf	70acb34c	b9fbce6c		Context and runtime review pending
+hints	h_tae	steps/1	localization/narrative/clues.json	shared / resolve availability			pending	pending	pending	pending		pending	5e0c94dd	34068e57	e334e0a9		Context and runtime review pending
+hints	h_tae	steps/2	localization/narrative/clues.json	shared / resolve availability			pending	pending	pending	pending		pending	acf1f5d7	dd645648	0a0838f3		Context and runtime review pending
+hints	h_alibi	steps/0	localization/narrative/clues.json	shared / resolve availability			pending	pending	pending	pending		pending	994f17c5	b7182e0f	74c77898		Context and runtime review pending
+hints	h_alibi	steps/1	localization/narrative/clues.json	shared / resolve availability			pending	pending	pending	pending		pending	44cc8e0a	f005e2df	d3212b10		Context and runtime review pending
+hints	h_alibi	steps/2	localization/narrative/clues.json	shared / resolve availability			pending	pending	pending	pending		pending	508c97f1	2b22a96d	fbe18bea		Context and runtime review pending
+hints	h_sehyun	steps/0	localization/narrative/clues.json	shared / resolve availability			pending	pending	pending	pending		pending	51e90dff	e86fb48f	a8210a6a		Context and runtime review pending
+hints	h_sehyun	steps/1	localization/narrative/clues.json	shared / resolve availability			pending	pending	pending	pending		pending	1223ff62	dcd821fe	62a78ddc		Context and runtime review pending
+hints	h_sehyun	steps/2	localization/narrative/clues.json	shared / resolve availability			pending	pending	pending	pending		pending	84277356	c747afd1	c027efdd		Context and runtime review pending
+hints	h_inst	steps/0	localization/narrative/clues.json	shared / resolve availability			pending	pending	pending	pending		pending	f0db6792	ab455c2a	b4032186		Context and runtime review pending
+hints	h_inst	steps/1	localization/narrative/clues.json	shared / resolve availability			pending	pending	pending	pending		pending	f205b18a	823e5639	6e27c745		Context and runtime review pending
+hints	h_inst	steps/2	localization/narrative/clues.json	shared / resolve availability			pending	pending	pending	pending		pending	7d6bd46e	d8324c57	eb8d3686		Context and runtime review pending
+hints	h_social	steps/0	localization/narrative/clues.json	shared / resolve availability			pending	pending	pending	pending		pending	bcc1a2e8	c21bffc6	02ed17c8		Context and runtime review pending
+hints	h_social	steps/1	localization/narrative/clues.json	shared / resolve availability			pending	pending	pending	pending		pending	d3278e17	76c60e2d	18e16a3c		Context and runtime review pending
+hints	h_social	steps/2	localization/narrative/clues.json	shared / resolve availability			pending	pending	pending	pending		pending	c89e1177	0700abb8	b3fbde81		Context and runtime review pending
+hints	h_contra	steps/0	localization/narrative/clues.json	shared / resolve availability			pending	pending	pending	pending		pending	d92be57e	a2da0e9e	a4eb899c		Context and runtime review pending
+hints	h_contra	steps/1	localization/narrative/clues.json	shared / resolve availability			pending	pending	pending	pending		pending	8590bdf1	06c40b9a	d1eabe45		Context and runtime review pending
+hints	h_contra	steps/2	localization/narrative/clues.json	shared / resolve availability			pending	pending	pending	pending		pending	06bbb726	85804d50	8d741cbe		Context and runtime review pending
+hints	h_family	steps/0	localization/narrative/clues.json	shared / resolve availability			pending	pending	pending	pending		pending	a531362a	e4313cb0	d74c3a61		Context and runtime review pending
+hints	h_family	steps/1	localization/narrative/clues.json	shared / resolve availability			pending	pending	pending	pending		pending	2fd3b99f	2dfbdf58	90b83eb9		Context and runtime review pending
+hints	h_family	steps/2	localization/narrative/clues.json	shared / resolve availability			pending	pending	pending	pending		pending	1e793548	79036613	19c13a5c		Context and runtime review pending
+hints	h_night	steps/0	localization/narrative/clues.json	shared / resolve availability			pending	pending	pending	pending		pending	41a61b39	b7787118	75ddcbd4		Context and runtime review pending
+hints	h_night	steps/1	localization/narrative/clues.json	shared / resolve availability			pending	pending	pending	pending		pending	e0512e18	9ab1df25	8162ff7b		Context and runtime review pending
+hints	h_night	steps/2	localization/narrative/clues.json	shared / resolve availability			pending	pending	pending	pending		pending	a4b21f73	7e951db6	51d2b498		Context and runtime review pending
+hints	h_deduce	steps/0	localization/narrative/clues.json	shared / resolve availability			pending	pending	pending	pending		pending	1bb58bd0	9c323355	a340a91f		Context and runtime review pending
+hints	h_deduce	steps/1	localization/narrative/clues.json	shared / resolve availability			pending	pending	pending	pending		pending	1912c99f	e568bb5a	d6f3c084		Context and runtime review pending
+hints	h_deduce	steps/2	localization/narrative/clues.json	shared / resolve availability			pending	pending	pending	pending		pending	bd288621	9bd208f8	d6e55720		Context and runtime review pending
+hints	h_wait	steps/0	localization/narrative/clues.json	shared / resolve availability			pending	pending	pending	pending		pending	5798c70f	d45e7999	bfa37426		Context and runtime review pending
+hints	h_wait	steps/1	localization/narrative/clues.json	shared / resolve availability			pending	pending	pending	pending		pending	3692e36a	d1cd73c3	f99eec69		Context and runtime review pending
+hints	h_wait	steps/2	localization/narrative/clues.json	shared / resolve availability			pending	pending	pending	pending		pending	5ff8fcfe	4bf62053	9ed36c59		Context and runtime review pending
+hints	h_reports	steps/0	localization/narrative/clues.json	shared / resolve availability			pending	pending	pending	pending		pending	db034e15	3876343b	3ddf965d		Context and runtime review pending
+hints	h_reports	steps/1	localization/narrative/clues.json	shared / resolve availability			pending	pending	pending	pending		pending	4640d5e1	6054fec2	eca0bd55		Context and runtime review pending
+hints	h_reports	steps/2	localization/narrative/clues.json	shared / resolve availability			pending	pending	pending	pending		pending	51b8a061	c534287f	fb537887		Context and runtime review pending
+hints	h_final	steps/0	localization/narrative/clues.json	shared / resolve availability			pending	pending	pending	pending		pending	4939b3cd	d9cf37c9	58735edf		Context and runtime review pending
+hints	h_final	steps/1	localization/narrative/clues.json	shared / resolve availability			pending	pending	pending	pending		pending	5d06f62a	f888deb9	96a38459		Context and runtime review pending
+hints	h_final	steps/2	localization/narrative/clues.json	shared / resolve availability			pending	pending	pending	pending		pending	f2b14e87	b4026bfd	2c08ddae		Context and runtime review pending
+hints	h_report_jimin	steps/0	localization/narrative/clues.json	shared / resolve availability			pending	pending	pending	pending		pending	0d4fea69	000315b4	904c8629		Context and runtime review pending
+hints	h_report_jimin	steps/1	localization/narrative/clues.json	shared / resolve availability			pending	pending	pending	pending		pending	165e3461	1e86e8cd	2c41edfd		Context and runtime review pending
+hints	h_y_motive	steps/0	localization/narrative/clues.json	shared / resolve availability			pending	pending	pending	pending		pending	b858f315	c4a191bb	e17ee095		Context and runtime review pending
+hints	h_y_motive	steps/1	localization/narrative/clues.json	shared / resolve availability			pending	pending	pending	pending		pending	37c3a6ef	ec08013e	6c0a3615		Context and runtime review pending
+hints	h_y_motive	steps/2	localization/narrative/clues.json	shared / resolve availability			pending	pending	pending	pending		pending	8999e031	f5b92290	7e456396		Context and runtime review pending
+hints	h_jae_night	steps/0	localization/narrative/clues.json	shared / resolve availability			pending	pending	pending	pending		pending	a1a77889	c04e44f7	99d3249f		Context and runtime review pending
+hints	h_jae_night	steps/1	localization/narrative/clues.json	shared / resolve availability			pending	pending	pending	pending		pending	7dd12f0b	00674c7b	52b88506		Context and runtime review pending
+hints	h_jae_night	steps/2	localization/narrative/clues.json	shared / resolve availability			pending	pending	pending	pending		pending	4a0d3ca7	f35bc93a	af7cc7f2		Context and runtime review pending
+hints	h_yoongi	steps/0	localization/narrative/clues.json	shared / resolve availability			pending	pending	pending	pending		pending	50749e79	0cad1e4d	d0a222c3		Context and runtime review pending
+hints	h_yoongi	steps/1	localization/narrative/clues.json	shared / resolve availability			pending	pending	pending	pending		pending	378f9587	1ca884e7	873b3a3d		Context and runtime review pending
+hints	h_hoseok	steps/0	localization/narrative/clues.json	shared / resolve availability			pending	pending	pending	pending		pending	f0c97932	15d2bef3	7dc80d90		Context and runtime review pending
+hints	h_hoseok	steps/1	localization/narrative/clues.json	shared / resolve availability			pending	pending	pending	pending		pending	1251d085	5c098d92	e3ab8e7c		Context and runtime review pending
+hints	h_hoseok	steps/2	localization/narrative/clues.json	shared / resolve availability			pending	pending	pending	pending		pending	c286f189	5224d398	7d0b6046		Context and runtime review pending
+hints	h_choose_0	steps/0	localization/narrative/clues.json	shared / resolve availability			pending	pending	pending	pending		pending	1bc6b776	54b60735	bf737d85		Context and runtime review pending
+hints	h_choose_1	steps/0	localization/narrative/clues.json	shared / resolve availability			pending	pending	pending	pending		pending	1bc6b776	54b60735	bf737d85		Context and runtime review pending
+hints	h_choose_2	steps/0	localization/narrative/clues.json	shared / resolve availability			pending	pending	pending	pending		pending	1bc6b776	54b60735	bf737d85		Context and runtime review pending
+hints	h_choose_3	steps/0	localization/narrative/clues.json	shared / resolve availability			pending	pending	pending	pending		pending	1bc6b776	54b60735	bf737d85		Context and runtime review pending
+hints	h_choose_r2_0	steps/0	localization/narrative/clues.json	shared / resolve availability			pending	pending	pending	pending		pending	1bc6b776	54b60735	bf737d85		Context and runtime review pending
+hints	h_choose_r2_1	steps/0	localization/narrative/clues.json	shared / resolve availability			pending	pending	pending	pending		pending	1bc6b776	54b60735	bf737d85		Context and runtime review pending
+hints	h_mingyu	steps/0	localization/narrative/clues.json	shared / resolve availability			pending	pending	pending	pending		pending	6f436c0a	51215840	d0e6ab1d		Context and runtime review pending
+hints	h_mingyu	steps/1	localization/narrative/clues.json	shared / resolve availability			pending	pending	pending	pending		pending	03a416b6	d1d06c42	f78ac2b7		Context and runtime review pending
+hints	h_mingyu	steps/2	localization/narrative/clues.json	shared / resolve availability			pending	pending	pending	pending		pending	b947519a	8b8715df	b8ce3b0a		Context and runtime review pending
+poi	poi_hoseok	rel	localization/narrative/clues.json	hoseok	hoseok		pending	pending	pending	pending		pending	417be111	e1fa202a	ff897257		Context and runtime review pending
+poi	poi_hoseok	lines/0/k	localization/narrative/clues.json	hoseok	hoseok		pending	pending	pending	pending		pending	bafc0abd	4debab7b	786a1158		Context and runtime review pending
+poi	poi_hoseok	lines/0/x	localization/narrative/clues.json	hoseok	hoseok		pending	pending	pending	pending		pending	95053f0f	bfc76d8f	a1dce42f		Context and runtime review pending
+poi	poi_hoseok	lines/1/k	localization/narrative/clues.json	hoseok	hoseok		pending	pending	pending	pending		pending	4ed43cb6	32b38289	0ae4a0a4		Context and runtime review pending
+poi	poi_hoseok	lines/1/x	localization/narrative/clues.json	hoseok	hoseok		pending	pending	pending	pending		pending	cadb90bd	04c034f0	803cb849		Context and runtime review pending
+poi	poi_hoseok	lines/2/k	localization/narrative/clues.json	hoseok	hoseok		pending	pending	pending	pending		pending	0608db1a	a464751b	113c89fb		Context and runtime review pending
+poi	poi_hoseok	lines/2/x	localization/narrative/clues.json	hoseok	hoseok		pending	pending	pending	pending		pending	ed452845	e0f16011	d2daa742		Context and runtime review pending
+poi	poi_hoseok	lines/3/k	localization/narrative/clues.json	hoseok	hoseok		pending	pending	pending	pending		pending	2a5d636f	1f22ed2b	9956e5fa		Context and runtime review pending
+poi	poi_hoseok	lines/3/x	localization/narrative/clues.json	hoseok	hoseok		pending	pending	pending	pending		pending	ec3c9fdf	e7a2b9ef	e0c5bdeb		Context and runtime review pending
+poi	poi_hoseok	lines/4/k	localization/narrative/clues.json	hoseok	hoseok		pending	pending	pending	pending		pending	e034b470	718b4bda	125c2f32		Context and runtime review pending
+poi	poi_hoseok	lines/4/x	localization/narrative/clues.json	hoseok	hoseok		pending	pending	pending	pending		pending	0de67d32	e09b07f1	62e81774		Context and runtime review pending
+poi	poi_taehyung	rel	localization/narrative/clues.json	taehyung	taehyung		pending	pending	pending	pending		pending	486ec1b0	0824aa11	ddf9d2e1		Context and runtime review pending
+poi	poi_taehyung	lines/0/k	localization/narrative/clues.json	taehyung	taehyung		pending	pending	pending	pending		pending	4ed43cb6	32b38289	0ae4a0a4		Context and runtime review pending
+poi	poi_taehyung	lines/0/x	localization/narrative/clues.json	taehyung	taehyung		pending	pending	pending	pending		pending	d13435fa	90b3bec6	2e7cbe39		Context and runtime review pending
+poi	poi_taehyung	lines/1/k	localization/narrative/clues.json	taehyung	taehyung		pending	pending	pending	pending		pending	9008a457	3e0ba797	f4265238		Context and runtime review pending
+poi	poi_taehyung	lines/1/x	localization/narrative/clues.json	taehyung	taehyung		pending	pending	pending	pending		pending	44dbe544	f790c13f	ef1b6a09		Context and runtime review pending
+poi	poi_taehyung	lines/2/k	localization/narrative/clues.json	taehyung	taehyung		pending	pending	pending	pending		pending	0a08112a	60ec218d	67c23f91		Context and runtime review pending
+poi	poi_taehyung	lines/2/x	localization/narrative/clues.json	taehyung	taehyung		pending	pending	pending	pending		pending	0a0bd7e5	01f5ab0c	31ec06f7		Context and runtime review pending
+poi	poi_taehyung	lines/3/k	localization/narrative/clues.json	taehyung	taehyung		pending	pending	pending	pending		pending	0608db1a	a464751b	113c89fb		Context and runtime review pending
+poi	poi_taehyung	lines/3/x	localization/narrative/clues.json	taehyung	taehyung		pending	pending	pending	pending		pending	99165417	8d957e37	0616946d		Context and runtime review pending
+poi	poi_jungkook	rel	localization/narrative/clues.json	jungkook	jungkook		pending	pending	pending	pending		pending	314becb4	1f11d948	1e7244e3		Context and runtime review pending
+poi	poi_jungkook	lines/0/k	localization/narrative/clues.json	jungkook	jungkook		pending	pending	pending	pending		pending	4ed43cb6	32b38289	0ae4a0a4		Context and runtime review pending
+poi	poi_jungkook	lines/0/x	localization/narrative/clues.json	jungkook	jungkook		pending	pending	pending	pending		pending	e1dbeb77	ede7346f	73c44004		Context and runtime review pending
+poi	poi_jungkook	lines/1/k	localization/narrative/clues.json	jungkook	jungkook		pending	pending	pending	pending		pending	0608db1a	a464751b	113c89fb		Context and runtime review pending
+poi	poi_jungkook	lines/1/x	localization/narrative/clues.json	jungkook	jungkook		pending	pending	pending	pending		pending	6aa69c7c	b093091b	e743c120		Context and runtime review pending
+poi	poi_yoongi	rel	localization/narrative/clues.json	yoongi	yoongi		pending	pending	pending	pending		pending	16609e4d	b153ecde	9be842d4		Context and runtime review pending
+poi	poi_yoongi	lines/0/k	localization/narrative/clues.json	yoongi	yoongi		pending	pending	pending	pending		pending	4ed43cb6	32b38289	0ae4a0a4		Context and runtime review pending
+poi	poi_yoongi	lines/0/x	localization/narrative/clues.json	yoongi	yoongi		pending	pending	pending	pending		pending	69a92e90	33b664e0	b2893f24		Context and runtime review pending
+poi	poi_yoongi	lines/1/k	localization/narrative/clues.json	yoongi	yoongi		pending	pending	pending	pending		pending	c9632dbe	93a8b119	a4c6425d		Context and runtime review pending
+poi	poi_yoongi	lines/1/x	localization/narrative/clues.json	yoongi	yoongi		pending	pending	pending	pending		pending	27d66357	a4fc9df6	7741b237		Context and runtime review pending
+poi	poi_yoongi	lines/2/k	localization/narrative/clues.json	yoongi	yoongi		pending	pending	pending	pending		pending	6a30c35d	d53e9106	897136d5		Context and runtime review pending
+poi	poi_yoongi	lines/2/x	localization/narrative/clues.json	yoongi	yoongi		pending	pending	pending	pending		pending	12bf6e3b	5f76fc0d	0b5a9e12		Context and runtime review pending
+poi	poi_yoongi	lines/3/k	localization/narrative/clues.json	yoongi	yoongi		pending	pending	pending	pending		pending	98ee5d36	501d5d65	0249b84c		Context and runtime review pending
+poi	poi_yoongi	lines/3/x	localization/narrative/clues.json	yoongi	yoongi		pending	pending	pending	pending		pending	7ca69173	831f8243	e2cac37a		Context and runtime review pending
+poi	poi_yoongi	lines/4/k	localization/narrative/clues.json	yoongi	yoongi		pending	pending	pending	pending		pending	0608db1a	a464751b	113c89fb		Context and runtime review pending
+poi	poi_yoongi	lines/4/x	localization/narrative/clues.json	yoongi	yoongi		pending	pending	pending	pending		pending	0154a141	b34a8b83	36b6eede		Context and runtime review pending
+poi	poi_yoongi	lines/5/k	localization/narrative/clues.json	yoongi	yoongi		pending	pending	pending	pending		pending	0608db1a	a464751b	113c89fb		Context and runtime review pending
+poi	poi_yoongi	lines/5/x	localization/narrative/clues.json	yoongi	yoongi		pending	pending	pending	pending		pending	33f7cf10	5dc32f5e	7dcc1e19		Context and runtime review pending
+poi	poi_yoongi	lines/6/k	localization/narrative/clues.json	yoongi	yoongi		pending	pending	pending	pending		pending	e034b470	718b4bda	125c2f32		Context and runtime review pending
+poi	poi_yoongi	lines/6/x	localization/narrative/clues.json	yoongi	yoongi		pending	pending	pending	pending		pending	25217d67	cbc0f643	7987a934		Context and runtime review pending
+poi	poi_kang	rel	localization/narrative/clues.json	kang	kang		pending	pending	pending	pending		pending	afdb1e28	910373cc	4b1cd8b7		Context and runtime review pending
+poi	poi_kang	lines/0/k	localization/narrative/clues.json	kang	kang		pending	pending	pending	pending		pending	3a65cea7	7a8e5343	e127c1ab		Context and runtime review pending
+poi	poi_kang	lines/0/x	localization/narrative/clues.json	kang	kang		pending	pending	pending	pending		pending	61fd07dc	378c00d0	42832a0c		Context and runtime review pending
+poi	poi_kang	lines/1/k	localization/narrative/clues.json	kang	kang		pending	pending	pending	pending		pending	45962ded	32d5d2ee	3fd30c5e		Context and runtime review pending
+poi	poi_kang	lines/1/x	localization/narrative/clues.json	kang	kang		pending	pending	pending	pending		pending	10f6825c	62fdbbdc	2ae7c0f9		Context and runtime review pending
+poi	poi_kang	lines/2/k	localization/narrative/clues.json	kang	kang		pending	pending	pending	pending		pending	41293f26	41293f26	41293f26		Context and runtime review pending
+poi	poi_kang	lines/2/x	localization/narrative/clues.json	kang	kang		pending	pending	pending	pending		pending	fdf5b100	5c66df9c	153d2f4a		Context and runtime review pending
+poi	poi_mingyu	rel	localization/narrative/clues.json	mingyu	mingyu		pending	pending	pending	pending		pending	30f1f80a	2d0acf89	7b0c0781		Context and runtime review pending
+poi	poi_mingyu	lines/0/k	localization/narrative/clues.json	mingyu	mingyu		pending	pending	pending	pending		pending	41293f26	41293f26	41293f26		Context and runtime review pending
+poi	poi_mingyu	lines/0/x	localization/narrative/clues.json	mingyu	mingyu		pending	pending	pending	pending		pending	8370b4ce	60128e35	4ef9e55f		Context and runtime review pending
+poi	poi_mingyu	lines/1/k	localization/narrative/clues.json	mingyu	mingyu		pending	pending	pending	pending		pending	40293d93	40293d93	40293d93		Context and runtime review pending
+poi	poi_mingyu	lines/1/x	localization/narrative/clues.json	mingyu	mingyu		pending	pending	pending	pending		pending	1640ee1e	2b7ce00e	11272613		Context and runtime review pending
+poi	poi_mingyu	lines/2/k	localization/narrative/clues.json	mingyu	mingyu		pending	pending	pending	pending		pending	e034b470	718b4bda	125c2f32		Context and runtime review pending
+poi	poi_mingyu	lines/2/x	localization/narrative/clues.json	mingyu	mingyu		pending	pending	pending	pending		pending	a168c58d	df3d37b3	b3a630ba		Context and runtime review pending
+poi	poi_jaehyun	rel	localization/narrative/clues.json	jaehyun	jaehyun		pending	pending	pending	pending		pending	30f1f80a	2d0acf89	7b0c0781		Context and runtime review pending
+poi	poi_jaehyun	lines/0/k	localization/narrative/clues.json	jaehyun	jaehyun		pending	pending	pending	pending		pending	41293f26	41293f26	41293f26		Context and runtime review pending
+poi	poi_jaehyun	lines/0/x	localization/narrative/clues.json	jaehyun	jaehyun		pending	pending	pending	pending		pending	ae451d89	763189f8	c1383c2c		Context and runtime review pending
+poi	poi_jaehyun	lines/1/k	localization/narrative/clues.json	jaehyun	jaehyun		pending	pending	pending	pending		pending	40293d93	40293d93	40293d93		Context and runtime review pending
+poi	poi_jaehyun	lines/1/x	localization/narrative/clues.json	jaehyun	jaehyun		pending	pending	pending	pending		pending	1640ee1e	2b7ce00e	11272613		Context and runtime review pending
+poi	poi_jaehyun	lines/2/k	localization/narrative/clues.json	jaehyun	jaehyun		pending	pending	pending	pending		pending	e034b470	718b4bda	125c2f32		Context and runtime review pending
+poi	poi_jaehyun	lines/2/x	localization/narrative/clues.json	jaehyun	jaehyun		pending	pending	pending	pending		pending	d32125ac	ff33528a	7f1f8b58		Context and runtime review pending
+poi	poi_jaehyun	lines/3/k	localization/narrative/clues.json	jaehyun	jaehyun		pending	pending	pending	pending		pending	98ee5d36	501d5d65	0249b84c		Context and runtime review pending
+poi	poi_jaehyun	lines/3/x	localization/narrative/clues.json	jaehyun	jaehyun		pending	pending	pending	pending		pending	007ff374	4586df1b	7ab5f7e7		Context and runtime review pending
+poi	poi_jaehyun	lines/4/k	localization/narrative/clues.json	jaehyun	jaehyun		pending	pending	pending	pending		pending	98ee5d36	501d5d65	0249b84c		Context and runtime review pending
+poi	poi_jaehyun	lines/4/x	localization/narrative/clues.json	jaehyun	jaehyun		pending	pending	pending	pending		pending	53eb7549	898fe83b	032f738b		Context and runtime review pending
+poi	inv_seokjin	rel	localization/narrative/clues.json	seokjin	seokjin		pending	pending	pending	pending		pending	be27b308	94af4695	2ea4277c		Context and runtime review pending
+poi	inv_seokjin	lines/0/k	localization/narrative/clues.json	seokjin	seokjin		pending	pending	pending	pending		pending	832fae10	d91591a5	b8429241		Context and runtime review pending
+poi	inv_seokjin	lines/0/x	localization/narrative/clues.json	seokjin	seokjin		pending	pending	pending	pending		pending	1ffeaa0f	349d5c04	2a929dc2		Context and runtime review pending
+poi	inv_seokjin	lines/1/k	localization/narrative/clues.json	seokjin	seokjin		pending	pending	pending	pending		pending	21308c43	21308c43	6e5a8cad		Context and runtime review pending
+poi	inv_seokjin	lines/1/x	localization/narrative/clues.json	seokjin	seokjin		pending	pending	pending	pending		pending	71766d91	5d1c0923	641a135c		Context and runtime review pending
+poi	inv_seokjin	lines/2/k	localization/narrative/clues.json	seokjin	seokjin		pending	pending	pending	pending		pending	3902f681	9e3e4a0d	078d8b62		Context and runtime review pending
+poi	inv_seokjin	lines/2/x	localization/narrative/clues.json	seokjin	seokjin		pending	pending	pending	pending		pending	090fab47	5de1dda9	25103f2b		Context and runtime review pending
+poi	inv_namjoon	rel	localization/narrative/clues.json	namjoon	namjoon		pending	pending	pending	pending		pending	62dfbd0f	d1e8b5dd	85e2effe		Context and runtime review pending
+poi	inv_namjoon	lines/0/k	localization/narrative/clues.json	namjoon	namjoon		pending	pending	pending	pending		pending	832fae10	d91591a5	b8429241		Context and runtime review pending
+poi	inv_namjoon	lines/0/x	localization/narrative/clues.json	namjoon	namjoon		pending	pending	pending	pending		pending	ac48d180	2298e941	652013f2		Context and runtime review pending
+poi	inv_namjoon	lines/1/k	localization/narrative/clues.json	namjoon	namjoon		pending	pending	pending	pending		pending	41293f26	41293f26	41293f26		Context and runtime review pending
+poi	inv_namjoon	lines/1/x	localization/narrative/clues.json	namjoon	namjoon		pending	pending	pending	pending		pending	b6026bda	df2eaf26	60ef494f		Context and runtime review pending
+deduction	main	title	localization/narrative/clues.json	shared / resolve availability			pending	pending	pending	pending		pending	df9a6872	16582703	7094b4ac		Context and runtime review pending
+deduction	main	cta	localization/narrative/clues.json	shared / resolve availability			pending	pending	pending	pending		pending	df9a6872	16582703	7094b4ac		Context and runtime review pending
+deduction	main	intro	localization/narrative/clues.json	shared / resolve availability			pending	pending	pending	pending		pending	6f890f3d	a7ce1508	f69c3269		Context and runtime review pending
+deduction	main	steps/0/q	localization/narrative/clues.json	shared / resolve availability			pending	pending	pending	pending		pending	621698a0	1e21f76d	73d71e2f		Context and runtime review pending
+deduction	main	steps/0/help	localization/narrative/clues.json	shared / resolve availability			pending	pending	pending	pending		pending	39989af0	288306df	1048d66d		Context and runtime review pending
+deduction	main	steps/0/ph	localization/narrative/clues.json	shared / resolve availability			pending	pending	pending	pending		pending	9010932f	e9062b71	1c7d4645		Context and runtime review pending
+deduction	main	steps/0/right	localization/narrative/clues.json	shared / resolve availability			pending	pending	pending	pending		pending	b06f4492	1ae68680	8e4f88ee		Context and runtime review pending
+deduction	main	steps/0/wrongDefault	localization/narrative/clues.json	shared / resolve availability			pending	pending	pending	pending		pending	86f1a06b	927c6a00	99c94d76		Context and runtime review pending
+deduction	main	steps/0/wrong/0/x	localization/narrative/clues.json	shared / resolve availability			pending	pending	pending	pending		pending	30e30ad4	37019935	c4bf3df3		Context and runtime review pending
+deduction	main	steps/0/wrong/1/x	localization/narrative/clues.json	shared / resolve availability			pending	pending	pending	pending		pending	381b9e20	385b7840	3e2e4ca5		Context and runtime review pending
+deduction	main	steps/0/wrong/2/x	localization/narrative/clues.json	shared / resolve availability			pending	pending	pending	pending		pending	70e704c9	67075f2b	b78f5ac3		Context and runtime review pending
+deduction	main	steps/0/wrong/3/x	localization/narrative/clues.json	shared / resolve availability			pending	pending	pending	pending		pending	8e46b452	e6cee4f2	1b2a0a4d		Context and runtime review pending
+deduction	main	steps/0/wrong/4/x	localization/narrative/clues.json	shared / resolve availability			pending	pending	pending	pending		pending	c1bf9dee	f0bcb9cc	b6c5124a		Context and runtime review pending
+deduction	main	steps/0/wrong/5/x	localization/narrative/clues.json	shared / resolve availability			pending	pending	pending	pending		pending	d76643b5	2991cac8	87f9208b		Context and runtime review pending
+deduction	main	steps/0/wrong/6/x	localization/narrative/clues.json	shared / resolve availability			pending	pending	pending	pending		pending	17e4badc	40f0762c	eb70aef5		Context and runtime review pending
+deduction	main	steps/0/wrong/7/x	localization/narrative/clues.json	shared / resolve availability			pending	pending	pending	pending		pending	e1d2d3bd	cc317851	13a0d4e7		Context and runtime review pending
+deduction	main	steps/1/q	localization/narrative/clues.json	shared / resolve availability			pending	pending	pending	pending		pending	76dc8e63	73a296c9	05055fa2		Context and runtime review pending
+deduction	main	steps/1/opts/0	localization/narrative/clues.json	shared / resolve availability			pending	pending	pending	pending		pending	04a9eff8	72470cfd	e1d6b09f		Context and runtime review pending
+deduction	main	steps/1/opts/1	localization/narrative/clues.json	shared / resolve availability			pending	pending	pending	pending		pending	ad61843c	c985597f	8468e93a		Context and runtime review pending
+deduction	main	steps/1/opts/2	localization/narrative/clues.json	shared / resolve availability			pending	pending	pending	pending		pending	ae86410d	aea5c987	56360a1f		Context and runtime review pending
+deduction	main	steps/1/opts/3	localization/narrative/clues.json	shared / resolve availability			pending	pending	pending	pending		pending	b29a5c33	37b02fec	cc971d29		Context and runtime review pending
+deduction	main	steps/1/why/0	localization/narrative/clues.json	shared / resolve availability			pending	pending	pending	pending		pending	6f2a7b2d	d57145ef	c306d6f5		Context and runtime review pending
+deduction	main	steps/1/why/2	localization/narrative/clues.json	shared / resolve availability			pending	pending	pending	pending		pending	2eb467c6	5c7b117e	7fa39aa0		Context and runtime review pending
+deduction	main	steps/1/why/3	localization/narrative/clues.json	shared / resolve availability			pending	pending	pending	pending		pending	bcb804b2	c5edcd9a	e7f4d5d6		Context and runtime review pending
+deduction	main	steps/1/right	localization/narrative/clues.json	shared / resolve availability			pending	pending	pending	pending		pending	e981313a	2c1991b2	8402e889		Context and runtime review pending
+deduction	main	steps/2/q	localization/narrative/clues.json	shared / resolve availability			pending	pending	pending	pending		pending	50d99212	f6757aa0	17c3bc5b		Context and runtime review pending
+deduction	main	steps/2/opts/0	localization/narrative/clues.json	shared / resolve availability			pending	pending	pending	pending		pending	118689d0	e21b27a8	e2cc1a8b		Context and runtime review pending
+deduction	main	steps/2/opts/1	localization/narrative/clues.json	shared / resolve availability			pending	pending	pending	pending		pending	c9f2eb66	abb745d4	41b39be3		Context and runtime review pending
+deduction	main	steps/2/opts/2	localization/narrative/clues.json	shared / resolve availability			pending	pending	pending	pending		pending	223c35c5	da8fc3d7	a01ba352		Context and runtime review pending
+deduction	main	steps/2/opts/3	localization/narrative/clues.json	shared / resolve availability			pending	pending	pending	pending		pending	e7f70781	d51c6b3c	66159316		Context and runtime review pending
+deduction	main	steps/2/why/0	localization/narrative/clues.json	shared / resolve availability			pending	pending	pending	pending		pending	563c02ac	e2f84931	4230dfdb		Context and runtime review pending
+deduction	main	steps/2/why/2	localization/narrative/clues.json	shared / resolve availability			pending	pending	pending	pending		pending	02aca065	aa808c43	62eafe18		Context and runtime review pending
+deduction	main	steps/2/why/3	localization/narrative/clues.json	shared / resolve availability			pending	pending	pending	pending		pending	66571be8	1613232c	48546e32		Context and runtime review pending
+deduction	main	steps/2/right	localization/narrative/clues.json	shared / resolve availability			pending	pending	pending	pending		pending	e981313a	2c1991b2	8402e889		Context and runtime review pending
+deduction	main	steps/3/q	localization/narrative/clues.json	shared / resolve availability			pending	pending	pending	pending		pending	ca5531a4	4e18d9cc	5c4bff07		Context and runtime review pending
+deduction	main	steps/3/help	localization/narrative/clues.json	shared / resolve availability			pending	pending	pending	pending		pending	c9979fd0	edc88a7b	3cc567cd		Context and runtime review pending
+deduction	main	steps/3/weak	localization/narrative/clues.json	shared / resolve availability			pending	pending	pending	pending		pending	674c203b	85b7a170	5e4e4480		Context and runtime review pending
+deduction	main	steps/3/right	localization/narrative/clues.json	shared / resolve availability			pending	pending	pending	pending		pending	49269bb9	d94c2d2c	e88410c1		Context and runtime review pending
+deduction	main	steps/4/q	localization/narrative/clues.json	shared / resolve availability			pending	pending	pending	pending		pending	6f1c635f	5c01578a	a5b29228		Context and runtime review pending
+deduction	main	steps/4/help	localization/narrative/clues.json	shared / resolve availability			pending	pending	pending	pending		pending	4fa1d3ae	16c53140	38d422ef		Context and runtime review pending
+deduction	main	steps/4/weak	localization/narrative/clues.json	shared / resolve availability			pending	pending	pending	pending		pending	df1b1042	d4e7a743	ace33505		Context and runtime review pending
+deduction	main	steps/4/right	localization/narrative/clues.json	shared / resolve availability			pending	pending	pending	pending		pending	ba077658	75429995	01fe5f78		Context and runtime review pending
+deduction	main	steps/5/q	localization/narrative/clues.json	shared / resolve availability			pending	pending	pending	pending		pending	39cb86e9	7a9348eb	8a33f28f		Context and runtime review pending
+deduction	main	steps/5/help	localization/narrative/clues.json	shared / resolve availability			pending	pending	pending	pending		pending	90105cf0	05700b8b	7d4580f0		Context and runtime review pending
+deduction	main	steps/5/weak	localization/narrative/clues.json	shared / resolve availability			pending	pending	pending	pending		pending	a8be3655	6c481192	1f29420f		Context and runtime review pending
+deduction	main	steps/5/right	localization/narrative/clues.json	shared / resolve availability			pending	pending	pending	pending		pending	af691078	7ce6bf96	07e3b402		Context and runtime review pending
+deduction	main	steps/6/q	localization/narrative/clues.json	shared / resolve availability			pending	pending	pending	pending		pending	63f1aad6	c58d35fc	b0c312e3		Context and runtime review pending
+deduction	main	steps/6/help	localization/narrative/clues.json	shared / resolve availability			pending	pending	pending	pending		pending	4cfbd8ad	8b46d3f0	fe86e863		Context and runtime review pending
+deduction	main	steps/6/weak	localization/narrative/clues.json	shared / resolve availability			pending	pending	pending	pending		pending	4058ed29	46b15f98	db983363		Context and runtime review pending
+deduction	main	steps/6/right	localization/narrative/clues.json	shared / resolve availability			pending	pending	pending	pending		pending	090e9748	c4927de6	05dd142d		Context and runtime review pending
+deduction	main	steps/7/q	localization/narrative/clues.json	shared / resolve availability			pending	pending	pending	pending		pending	f89f3327	e80ad478	64f9d1fb		Context and runtime review pending
+deduction	main	steps/7/help	localization/narrative/clues.json	shared / resolve availability			pending	pending	pending	pending		pending	96bb1baf	d2eb1d04	fc666a38		Context and runtime review pending
+deduction	main	steps/7/opts/0	localization/narrative/clues.json	shared / resolve availability			pending	pending	pending	pending		pending	bd796d2d	da324a9a	6c8c9566		Context and runtime review pending
+deduction	main	steps/7/opts/1	localization/narrative/clues.json	shared / resolve availability			pending	pending	pending	pending		pending	de647b74	feeba028	509b5bfb		Context and runtime review pending
+deduction	main	steps/7/opts/2	localization/narrative/clues.json	shared / resolve availability			pending	pending	pending	pending		pending	9ebdfc8c	6360c2cd	290241cc		Context and runtime review pending
+deduction	main	steps/7/opts/3	localization/narrative/clues.json	shared / resolve availability			pending	pending	pending	pending		pending	3f4e39d0	eb28bb77	58cae9c8		Context and runtime review pending
+deduction	main	steps/7/items/0/x	localization/narrative/clues.json	shared / resolve availability			pending	pending	pending	pending		pending	f4c0fca1	83ea2343	bba02ab3		Context and runtime review pending
+deduction	main	steps/7/items/1/x	localization/narrative/clues.json	shared / resolve availability			pending	pending	pending	pending		pending	715583e3	9a0cb983	7a9ddad2		Context and runtime review pending
+deduction	main	steps/7/items/2/x	localization/narrative/clues.json	shared / resolve availability			pending	pending	pending	pending		pending	e04d769a	0a448040	c17c4a46		Context and runtime review pending
+deduction	main	steps/7/items/3/x	localization/narrative/clues.json	shared / resolve availability			pending	pending	pending	pending		pending	754642f2	f8398451	b6087817		Context and runtime review pending
+deduction	main	steps/7/items/4/x	localization/narrative/clues.json	shared / resolve availability			pending	pending	pending	pending		pending	46c05eb6	000a3114	7380ef19		Context and runtime review pending
+deduction	main	steps/7/items/5/x	localization/narrative/clues.json	shared / resolve availability			pending	pending	pending	pending		pending	18d753e9	ef024041	cab55e8f		Context and runtime review pending
+deduction	main	steps/7/items/6/x	localization/narrative/clues.json	shared / resolve availability			pending	pending	pending	pending		pending	a56df6c4	439aa5d4	878cfa58		Context and runtime review pending
+deduction	main	steps/7/items/7/x	localization/narrative/clues.json	shared / resolve availability			pending	pending	pending	pending		pending	3631acb3	9bebd87c	6ee8e62f		Context and runtime review pending
+deduction	main	steps/7/right	localization/narrative/clues.json	shared / resolve availability			pending	pending	pending	pending		pending	f12117f3	3612d2d9	d6cb34e7		Context and runtime review pending
+deduction	main	success/1/x	localization/narrative/clues.json	shared / resolve availability			pending	pending	pending	pending		pending	83b90662	6179d8b5	fcefae98		Context and runtime review pending
+deduction	main	success/2/x	localization/narrative/clues.json	shared / resolve availability			pending	pending	pending	pending		pending	130ee75e	57f08061	e82963f3		Context and runtime review pending
+deduction	main	success/3/x	localization/narrative/clues.json	shared / resolve availability			pending	pending	pending	pending		pending	a046ee29	e80b2203	a0ee0634		Context and runtime review pending
+deduction	main	success/5/x	localization/narrative/clues.json	shared / resolve availability			pending	pending	pending	pending		pending	0075dd65	eddb734e	6c181497		Context and runtime review pending
+deduction	main	success/6/x	localization/narrative/clues.json	shared / resolve availability			pending	pending	pending	pending		pending	c8ffe911	e559f6a7	c9ae5837		Context and runtime review pending
+endings	canon	title	localization/narrative/ending.json	shared / resolve availability			pending	pending	pending	pending		pending	80613805	32c5b8cd	c200176d		Context and runtime review pending
+endings	canon	sub	localization/narrative/ending.json	shared / resolve availability			pending	pending	pending	pending		pending	b24ee58b	74522475	47faf795		Context and runtime review pending
+endings	canon	body	localization/narrative/ending.json	shared / resolve availability			pending	pending	pending	pending		pending	e8cb23d3	2ce3c10d	a4fddf90		Context and runtime review pending
+endings	alt	title	localization/narrative/ending.json	shared / resolve availability			pending	pending	pending	pending		pending	6a723c94	3adcae60	f22c311d		Context and runtime review pending
+endings	alt	sub	localization/narrative/ending.json	shared / resolve availability			pending	pending	pending	pending		pending	16e3f9f5	63b06ceb	d9327c5b		Context and runtime review pending
+endings	alt	body	localization/narrative/ending.json	shared / resolve availability			pending	pending	pending	pending		pending	44bf81ee	524cb2f3	741795f2		Context and runtime review pending
+characters	jimin	name	localization/narrative/people.json	shared / resolve availability			pending	pending	pending	pending		pending	44600e2a	44600e2a	44600e2a		Context and runtime review pending
+characters	jimin	full	localization/narrative/people.json	shared / resolve availability			pending	pending	pending	pending		pending	44600e2a	44600e2a	44600e2a		Context and runtime review pending
+characters	jimin	role	localization/narrative/people.json	shared / resolve availability			pending	pending	pending	pending		pending	ce10cfa0	6aa50d4c	39ef567e		Context and runtime review pending
+characters	jimin	bio	localization/narrative/people.json	shared / resolve availability			pending	pending	pending	pending		pending	8d24deb4	b86f0c36	b7f73c84		Context and runtime review pending
+characters	hoseok	name	localization/narrative/people.json	shared / resolve availability			pending	pending	pending	pending		pending	91bb8e3e	91bb8e3e	91bb8e3e		Context and runtime review pending
+characters	hoseok	full	localization/narrative/people.json	shared / resolve availability			pending	pending	pending	pending		pending	91bb8e3e	91bb8e3e	91bb8e3e		Context and runtime review pending
+characters	hoseok	role	localization/narrative/people.json	shared / resolve availability			pending	pending	pending	pending		pending	8156d659	c54ec3a7	c97c7249		Context and runtime review pending
+characters	taehyung	name	localization/narrative/people.json	shared / resolve availability			pending	pending	pending	pending		pending	45599f27	45599f27	45599f27		Context and runtime review pending
+characters	taehyung	full	localization/narrative/people.json	shared / resolve availability			pending	pending	pending	pending		pending	45599f27	45599f27	45599f27		Context and runtime review pending
+characters	taehyung	role	localization/narrative/people.json	shared / resolve availability			pending	pending	pending	pending		pending	68a7c957	b476fb7a	8b13f925		Context and runtime review pending
+characters	jungkook	name	localization/narrative/people.json	shared / resolve availability			pending	pending	pending	pending		pending	0d7e9c1d	0d7e9c1d	0d7e9c1d		Context and runtime review pending
+characters	jungkook	full	localization/narrative/people.json	shared / resolve availability			pending	pending	pending	pending		pending	0d7e9c1d	0d7e9c1d	0d7e9c1d		Context and runtime review pending
+characters	jungkook	role	localization/narrative/people.json	shared / resolve availability			pending	pending	pending	pending		pending	f429c3be	23c85905	1d5a1d88		Context and runtime review pending
+characters	yoongi	name	localization/narrative/people.json	shared / resolve availability			pending	pending	pending	pending		pending	fdeeec38	fdeeec38	fdeeec38		Context and runtime review pending
+characters	yoongi	full	localization/narrative/people.json	shared / resolve availability			pending	pending	pending	pending		pending	fdeeec38	fdeeec38	fdeeec38		Context and runtime review pending
+characters	yoongi	role	localization/narrative/people.json	shared / resolve availability			pending	pending	pending	pending		pending	f2c96ca0	e8e4b642	976a45cf		Context and runtime review pending
+characters	sehyun	name	localization/narrative/people.json	shared / resolve availability			pending	pending	pending	pending		pending	94e7a942	94e7a942	94e7a942		Context and runtime review pending
+characters	sehyun	full	localization/narrative/people.json	shared / resolve availability			pending	pending	pending	pending		pending	94e7a942	94e7a942	94e7a942		Context and runtime review pending
+characters	sehyun	role	localization/narrative/people.json	shared / resolve availability			pending	pending	pending	pending		pending	a6c9f2ef	07a6ee76	d7099b1c		Context and runtime review pending
+characters	seokjin	name	localization/narrative/people.json	shared / resolve availability			pending	pending	pending	pending		pending	84f0ed37	84f0ed37	84f0ed37		Context and runtime review pending
+characters	seokjin	full	localization/narrative/people.json	shared / resolve availability			pending	pending	pending	pending		pending	4466b4a0	048a08b1	701114ba		Context and runtime review pending
+characters	seokjin	role	localization/narrative/people.json	shared / resolve availability			pending	pending	pending	pending		pending	976f08eb	2f26d9b0	09df3425		Context and runtime review pending
+characters	seokjin	bio	localization/narrative/people.json	shared / resolve availability			pending	pending	pending	pending		pending	f295075a	6ee2f72b	f5d415fa		Context and runtime review pending
+characters	namjoon	name	localization/narrative/people.json	shared / resolve availability			pending	pending	pending	pending		pending	e82aca2e	e82aca2e	e82aca2e		Context and runtime review pending
+characters	namjoon	full	localization/narrative/people.json	shared / resolve availability			pending	pending	pending	pending		pending	25a6af1d	6a79bb68	f43d91cf		Context and runtime review pending
+characters	namjoon	role	localization/narrative/people.json	shared / resolve availability			pending	pending	pending	pending		pending	62dfbd0f	d1e8b5dd	85e2effe		Context and runtime review pending
+characters	namjoon	bio	localization/narrative/people.json	shared / resolve availability			pending	pending	pending	pending		pending	1c27e2a3	ceed6eb1	5a3717bb		Context and runtime review pending
+characters	kang	name	localization/narrative/people.json	shared / resolve availability			pending	pending	pending	pending		pending	d3d5fa47	d3d5fa47	d3d5fa47		Context and runtime review pending
+characters	kang	full	localization/narrative/people.json	shared / resolve availability			pending	pending	pending	pending		pending	10b2b109	5d17f738	c836cee1		Context and runtime review pending
+characters	kang	role	localization/narrative/people.json	shared / resolve availability			pending	pending	pending	pending		pending	afdb1e28	910373cc	4b1cd8b7		Context and runtime review pending
+characters	mayor	name	localization/narrative/people.json	shared / resolve availability			pending	pending	pending	pending		pending	e22ff5e2	e22ff5e2	e22ff5e2		Context and runtime review pending
+characters	mayor	full	localization/narrative/people.json	shared / resolve availability			pending	pending	pending	pending		pending	0208f40e	e69b215e	88d0aec2		Context and runtime review pending
+characters	mayor	role	localization/narrative/people.json	shared / resolve availability			pending	pending	pending	pending		pending	06cae320	59baa388	607304bf		Context and runtime review pending
+characters	jmom	name	localization/narrative/people.json	shared / resolve availability			pending	pending	pending	pending		pending	22437ce7	22437ce7	22437ce7		Context and runtime review pending
+characters	jmom	full	localization/narrative/people.json	shared / resolve availability			pending	pending	pending	pending		pending	22437ce7	22437ce7	22437ce7		Context and runtime review pending
+characters	jmom	role	localization/narrative/people.json	shared / resolve availability			pending	pending	pending	pending		pending	b06cd26b	15ea6e5e	3c5cb8ac		Context and runtime review pending
+characters	jihyun	name	localization/narrative/people.json	shared / resolve availability			pending	pending	pending	pending		pending	1e876c36	1e876c36	1e876c36		Context and runtime review pending
+characters	jihyun	full	localization/narrative/people.json	shared / resolve availability			pending	pending	pending	pending		pending	1e876c36	1e876c36	1e876c36		Context and runtime review pending
+characters	jihyun	role	localization/narrative/people.json	shared / resolve availability			pending	pending	pending	pending		pending	a35a6db5	ffc27e86	ebb012d0		Context and runtime review pending
+characters	mingyu	name	localization/narrative/people.json	shared / resolve availability			pending	pending	pending	pending		pending	c7fe021b	c7fe021b	c7fe021b		Context and runtime review pending
+characters	mingyu	full	localization/narrative/people.json	shared / resolve availability			pending	pending	pending	pending		pending	c7fe021b	c7fe021b	c7fe021b		Context and runtime review pending
+characters	mingyu	role	localization/narrative/people.json	shared / resolve availability			pending	pending	pending	pending		pending	394db6b3	5c1521d4	63125e41		Context and runtime review pending
+characters	jaehyun	name	localization/narrative/people.json	shared / resolve availability			pending	pending	pending	pending		pending	9d6e20f9	9d6e20f9	9d6e20f9		Context and runtime review pending
+characters	jaehyun	full	localization/narrative/people.json	shared / resolve availability			pending	pending	pending	pending		pending	9d6e20f9	9d6e20f9	9d6e20f9		Context and runtime review pending
+characters	jaehyun	role	localization/narrative/people.json	shared / resolve availability			pending	pending	pending	pending		pending	1c3a452d	d389a1a1	2ebaa002		Context and runtime review pending
+characters	seoyoung	name	localization/narrative/people.json	shared / resolve availability			pending	pending	pending	pending		pending	4b28f653	558fdefe	4b28f653		Context and runtime review pending
+characters	seoyoung	full	localization/narrative/people.json	shared / resolve availability			pending	pending	pending	pending		pending	4b28f653	558fdefe	4b28f653		Context and runtime review pending
+characters	seoyoung	role	localization/narrative/people.json	shared / resolve availability			pending	pending	pending	pending		pending	822c3989	091105b5	04cf15f4		Context and runtime review pending
+characters	minho_r	name	localization/narrative/people.json	shared / resolve availability			pending	pending	pending	pending		pending	5ea62e0c	5ea62e0c	5ea62e0c		Context and runtime review pending
+characters	minho_r	full	localization/narrative/people.json	shared / resolve availability			pending	pending	pending	pending		pending	5ea62e0c	5ea62e0c	5ea62e0c		Context and runtime review pending
+characters	minho_r	role	localization/narrative/people.json	shared / resolve availability			pending	pending	pending	pending		pending	ca6471b4	28644c30	40b06377		Context and runtime review pending
+characters	dahye	name	localization/narrative/people.json	shared / resolve availability			pending	pending	pending	pending		pending	29edf997	29edf997	29edf997		Context and runtime review pending
+characters	dahye	full	localization/narrative/people.json	shared / resolve availability			pending	pending	pending	pending		pending	29edf997	29edf997	29edf997		Context and runtime review pending
+characters	dahye	role	localization/narrative/people.json	shared / resolve availability			pending	pending	pending	pending		pending	45964f79	0f213b38	6afbb1b6		Context and runtime review pending
+characters	mira	name	localization/narrative/people.json	shared / resolve availability			pending	pending	pending	pending		pending	9df13737	9df13737	9df13737		Context and runtime review pending
+characters	mira	full	localization/narrative/people.json	shared / resolve availability			pending	pending	pending	pending		pending	9df13737	9df13737	9df13737		Context and runtime review pending
+characters	mira	role	localization/narrative/people.json	shared / resolve availability			pending	pending	pending	pending		pending	13b97d3a	cc40c8d9	08eda5d8		Context and runtime review pending
+characters	chief	name	localization/narrative/people.json	shared / resolve availability			pending	pending	pending	pending		pending	cb56b2c1	cb56b2c1	cb56b2c1		Context and runtime review pending
+characters	chief	full	localization/narrative/people.json	shared / resolve availability			pending	pending	pending	pending		pending	aba66c86	fce85eab	cd7bfe21		Context and runtime review pending
+characters	chief	role	localization/narrative/people.json	shared / resolve availability			pending	pending	pending	pending		pending	30fe71df	6d6a3df4	e1d0ceb7		Context and runtime review pending
+characters	detpark	name	localization/narrative/people.json	shared / resolve availability			pending	pending	pending	pending		pending	38ac67bf	38ac67bf	38ac67bf		Context and runtime review pending
+characters	detpark	full	localization/narrative/people.json	shared / resolve availability			pending	pending	pending	pending		pending	7fc75d78	39603fa2	f86f8f6d		Context and runtime review pending
+characters	detpark	role	localization/narrative/people.json	shared / resolve availability			pending	pending	pending	pending		pending	5a37be9c	6e17b01e	2d6952da		Context and runtime review pending
+characters	guard	name	localization/narrative/people.json	shared / resolve availability			pending	pending	pending	pending		pending	4c4048f4	4c4048f4	4c4048f4		Context and runtime review pending
+characters	guard	full	localization/narrative/people.json	shared / resolve availability			pending	pending	pending	pending		pending	4c4048f4	4c4048f4	4c4048f4		Context and runtime review pending
+characters	guard	role	localization/narrative/people.json	shared / resolve availability			pending	pending	pending	pending		pending	1117fb1c	0a0b11a4	affd86de		Context and runtime review pending
+characters	librarian	name	localization/narrative/people.json	shared / resolve availability			pending	pending	pending	pending		pending	e249f311	e249f311	e249f311		Context and runtime review pending
+characters	librarian	full	localization/narrative/people.json	shared / resolve availability			pending	pending	pending	pending		pending	e249f311	e249f311	e249f311		Context and runtime review pending
+characters	librarian	role	localization/narrative/people.json	shared / resolve availability			pending	pending	pending	pending		pending	94b508ae	77787ecf	71885571		Context and runtime review pending
+characters	counselor	name	localization/narrative/people.json	shared / resolve availability			pending	pending	pending	pending		pending	30b799f5	30b799f5	30b799f5		Context and runtime review pending
+characters	counselor	full	localization/narrative/people.json	shared / resolve availability			pending	pending	pending	pending		pending	30b799f5	30b799f5	30b799f5		Context and runtime review pending
+characters	counselor	role	localization/narrative/people.json	shared / resolve availability			pending	pending	pending	pending		pending	af4d5977	e8a1c7d3	c44d2ede		Context and runtime review pending
+characters	hmom	name	localization/narrative/people.json	shared / resolve availability			pending	pending	pending	pending		pending	4ba37e28	50450cb5	a879fc79		Context and runtime review pending
+characters	hmom	full	localization/narrative/people.json	shared / resolve availability			pending	pending	pending	pending		pending	03505cf9	5b04f718	9699a642		Context and runtime review pending
+characters	tmom	name	localization/narrative/people.json	shared / resolve availability			pending	pending	pending	pending		pending	4ba37e28	50450cb5	a879fc79		Context and runtime review pending
+characters	tmom	full	localization/narrative/people.json	shared / resolve availability			pending	pending	pending	pending		pending	4b182fe1	7f72ba08	702c49aa		Context and runtime review pending
+characters	jiwoo	name	localization/narrative/people.json	shared / resolve availability			pending	pending	pending	pending		pending	f60ec66a	7f72c2fd	33a19ae1		Context and runtime review pending
+characters	jiwoo	full	localization/narrative/people.json	shared / resolve availability			pending	pending	pending	pending		pending	e43cbd7a	e43cbd7a	e43cbd7a		Context and runtime review pending
+characters	jiwoo	role	localization/narrative/people.json	shared / resolve availability			pending	pending	pending	pending		pending	f60ec66a	7f72c2fd	33a19ae1		Context and runtime review pending
+characters	lab	name	localization/narrative/people.json	shared / resolve availability			pending	pending	pending	pending		pending	36af2d63	4e303013	70c3e5ae		Context and runtime review pending
+characters	lab	full	localization/narrative/people.json	shared / resolve availability			pending	pending	pending	pending		pending	36af2d63	4e303013	70c3e5ae		Context and runtime review pending
+characters	school	name	localization/narrative/people.json	shared / resolve availability			pending	pending	pending	pending		pending	15b80c20	f1f3e127	d056826f		Context and runtime review pending
+characters	school	full	localization/narrative/people.json	shared / resolve availability			pending	pending	pending	pending		pending	15b80c20	f1f3e127	d056826f		Context and runtime review pending
+characters	unknown	name	localization/narrative/people.json	shared / resolve availability			pending	pending	pending	pending		pending	cc200e59	784516a3	2669ca33		Context and runtime review pending
+characters	sfx	name	localization/narrative/people.json	shared / resolve availability			pending	pending	pending	pending		pending	b3ca9a34	42c0d21b	1a175ebb		Context and runtime review pending
+characters	nari	name	localization/narrative/people.json	shared / resolve availability			pending	pending	pending	pending		pending	31d526c6	31d526c6	31d526c6		Context and runtime review pending
+characters	nari	role	localization/narrative/people.json	shared / resolve availability			pending	pending	pending	pending		pending	e56f6598	3c29bc11	a240b700		Context and runtime review pending
+characters	yuna	name	localization/narrative/people.json	shared / resolve availability			pending	pending	pending	pending		pending	c0627877	c0627877	c0627877		Context and runtime review pending
+characters	yuna	role	localization/narrative/people.json	shared / resolve availability			pending	pending	pending	pending		pending	bf46ca40	d09da566	d5ee244c		Context and runtime review pending
+characters	eunji	name	localization/narrative/people.json	shared / resolve availability			pending	pending	pending	pending		pending	11a341b2	11a341b2	11a341b2		Context and runtime review pending
+characters	eunji	role	localization/narrative/people.json	shared / resolve availability			pending	pending	pending	pending		pending	0188c8f6	1bf8aeab	18081a54		Context and runtime review pending
+characters	sol	name	localization/narrative/people.json	shared / resolve availability			pending	pending	pending	pending		pending	bbdd9d5e	bbdd9d5e	bbdd9d5e		Context and runtime review pending
+characters	sol	role	localization/narrative/people.json	shared / resolve availability			pending	pending	pending	pending		pending	3da4714f	54f9dada	23323e23		Context and runtime review pending
+characters	reporter	name	localization/narrative/people.json	shared / resolve availability			pending	pending	pending	pending		pending	782d339e	782d339e	782d339e		Context and runtime review pending
+characters	reporter	role	localization/narrative/people.json	shared / resolve availability			pending	pending	pending	pending		pending	9c461e43	5bfa6730	1823d026		Context and runtime review pending
+characters	bora	name	localization/narrative/people.json	shared / resolve availability			pending	pending	pending	pending		pending	d0f9403f	d0f9403f	d0f9403f		Context and runtime review pending
+characters	bora	role	localization/narrative/people.json	shared / resolve availability			pending	pending	pending	pending		pending	a80a599d	d75d6b24	0af9a554		Context and runtime review pending
+characters	jh_dad	name	localization/narrative/people.json	shared / resolve availability			pending	pending	pending	pending		pending	4c542756	dc5dd25d	5c5e9bdd		Context and runtime review pending
+characters	jh_dad	full	localization/narrative/people.json	shared / resolve availability			pending	pending	pending	pending		pending	c14d1b2b	f5dae47a	6311ea56		Context and runtime review pending
+characters	jh_mom	name	localization/narrative/people.json	shared / resolve availability			pending	pending	pending	pending		pending	4ba37e28	50450cb5	a879fc79		Context and runtime review pending
+characters	jh_mom	full	localization/narrative/people.json	shared / resolve availability			pending	pending	pending	pending		pending	826d1e82	41cfc8a9	7076819f		Context and runtime review pending
+characters	mg_mom	name	localization/narrative/people.json	shared / resolve availability			pending	pending	pending	pending		pending	4ba37e28	50450cb5	a879fc79		Context and runtime review pending
+characters	mg_mom	full	localization/narrative/people.json	shared / resolve availability			pending	pending	pending	pending		pending	3e4406e5	4d598c7c	980a088e		Context and runtime review pending
+characters	mg_dad	name	localization/narrative/people.json	shared / resolve availability			pending	pending	pending	pending		pending	4c542756	dc5dd25d	5c5e9bdd		Context and runtime review pending
+characters	mg_dad	full	localization/narrative/people.json	shared / resolve availability			pending	pending	pending	pending		pending	16bd8168	1da95f09	9d693085		Context and runtime review pending
+characters	coach_yoon	name	localization/narrative/people.json	shared / resolve availability			pending	pending	pending	pending		pending	e2cf6c6e	e2cf6c6e	7d59a778		Context and runtime review pending
+characters	coach_yoon	role	localization/narrative/people.json	shared / resolve availability			pending	pending	pending	pending		pending	4db9f203	4d6d4f41	39f41632		Context and runtime review pending
+characters	dowon	name	localization/narrative/people.json	shared / resolve availability			pending	pending	pending	pending		pending	fa209780	fa209780	fa209780		Context and runtime review pending
+characters	dowon	role	localization/narrative/people.json	shared / resolve availability			pending	pending	pending	pending		pending	2412583a	0d925728	1452ba7a		Context and runtime review pending
+meta	main	title	localization/narrative/start.json	shared / resolve availability			pending	pending	pending	pending		pending	a83c3489	926f45f1	31857d51		Context and runtime review pending
+meta	main	caseNo	localization/narrative/start.json	shared / resolve availability			pending	pending	pending	pending		pending	cc127038	d91deb2a	2774dca2		Context and runtime review pending
+meta	main	caseTitle	localization/narrative/start.json	shared / resolve availability			pending	pending	pending	pending		pending	314509f8	e85b2f43	a070691b		Context and runtime review pending
+meta	main	caseLine	localization/narrative/start.json	shared / resolve availability			pending	pending	pending	pending		pending	b2a3b9bd	29aa4060	133b5e8f		Context and runtime review pending
+meta	main	briefTitle	localization/narrative/start.json	shared / resolve availability			pending	pending	pending	pending		pending	d3627821	0896ef96	a85260fc		Context and runtime review pending
+meta	main	briefCta	localization/narrative/start.json	shared / resolve availability			pending	pending	pending	pending		pending	a71c7b0e	af708598	e49667c4		Context and runtime review pending
+meta	main	warnIntro	localization/narrative/start.json	shared / resolve availability			pending	pending	pending	pending		pending	ee47c26c	3c684a46	5c081b38		Context and runtime review pending
+meta	main	fictionNote	localization/narrative/start.json	shared / resolve availability			pending	pending	pending	pending		pending	292efed4	0168ddaf	f0ee9a6d		Context and runtime review pending
+meta	main	supportNote	localization/narrative/start.json	shared / resolve availability			pending	pending	pending	pending		pending	1e8717d6	5946e037	76c5e9ab		Context and runtime review pending
+meta	main	credits	localization/narrative/start.json	shared / resolve availability			pending	pending	pending	pending		pending	c756e260	453b8d62	d3686e8c		Context and runtime review pending
+meta	main	phases/0	localization/narrative/start.json	shared / resolve availability			pending	pending	pending	pending		pending	a90665a7	5fa61618	243f7d0d		Context and runtime review pending
+meta	main	phases/1	localization/narrative/start.json	shared / resolve availability			pending	pending	pending	pending		pending	dd458466	4844eb9a	e14fd3c6		Context and runtime review pending
+meta	main	phases/2	localization/narrative/start.json	shared / resolve availability			pending	pending	pending	pending		pending	dd458466	4844eb9a	e14fd3c6		Context and runtime review pending
+meta	main	phases/3	localization/narrative/start.json	shared / resolve availability			pending	pending	pending	pending		pending	dd458466	4844eb9a	e14fd3c6		Context and runtime review pending
+meta	main	phases/4	localization/narrative/start.json	shared / resolve availability			pending	pending	pending	pending		pending	9875c3ab	18c2d465	c5f3e568		Context and runtime review pending
+meta	main	phases/5	localization/narrative/start.json	shared / resolve availability			pending	pending	pending	pending		pending	9875c3ab	18c2d465	c5f3e568		Context and runtime review pending
+meta	main	phases/6	localization/narrative/start.json	shared / resolve availability			pending	pending	pending	pending		pending	5f4ef598	8824d8d1	28f843d6		Context and runtime review pending
+meta	main	phases/7	localization/narrative/start.json	shared / resolve availability			pending	pending	pending	pending		pending	5f4ef598	8824d8d1	28f843d6		Context and runtime review pending
+meta	main	phases/8	localization/narrative/start.json	shared / resolve availability			pending	pending	pending	pending		pending	5f4ef598	8824d8d1	28f843d6		Context and runtime review pending
+meta	main	phases/9	localization/narrative/start.json	shared / resolve availability			pending	pending	pending	pending		pending	bbd7d28b	c5ba6e95	db68b195		Context and runtime review pending
+meta	main	phases/10	localization/narrative/start.json	shared / resolve availability			pending	pending	pending	pending		pending	1f427146	905de3b1	0b0e2dee		Context and runtime review pending
+meta	main	warnings/0	localization/narrative/start.json	shared / resolve availability			pending	pending	pending	pending		pending	863fe0c8	17459b0b	b13d3c99		Context and runtime review pending
+meta	main	warnings/1	localization/narrative/start.json	shared / resolve availability			pending	pending	pending	pending		pending	f91aec5b	95931011	905f66f6		Context and runtime review pending
+meta	main	warnings/2	localization/narrative/start.json	shared / resolve availability			pending	pending	pending	pending		pending	5f673918	4a1c3235	c4ad00e5		Context and runtime review pending
+meta	main	warnings/3	localization/narrative/start.json	shared / resolve availability			pending	pending	pending	pending		pending	fd69d223	180eda3f	221a569f		Context and runtime review pending
+meta	main	warnings/4	localization/narrative/start.json	shared / resolve availability			pending	pending	pending	pending		pending	82cd0e72	6a6cbc9c	783c7092		Context and runtime review pending
+meta	main	warnings/5	localization/narrative/start.json	shared / resolve availability			pending	pending	pending	pending		pending	3ffd8ea5	d04f66f6	7bd899ff		Context and runtime review pending
+meta	main	threads/0/label	localization/narrative/start.json	shared / resolve availability			pending	pending	pending	pending		pending	4466b4a0	048a08b1	701114ba		Context and runtime review pending
+meta	main	threads/0/role	localization/narrative/start.json	shared / resolve availability			pending	pending	pending	pending		pending	be27b308	94af4695	2ea4277c		Context and runtime review pending
+meta	main	threads/0/intro	localization/narrative/start.json	shared / resolve availability			pending	pending	pending	pending		pending	046b0aae	0ccdb770	51e6827c		Context and runtime review pending
+meta	main	threads/1/label	localization/narrative/start.json	shared / resolve availability			pending	pending	pending	pending		pending	25a6af1d	6a79bb68	f43d91cf		Context and runtime review pending
+meta	main	threads/1/role	localization/narrative/start.json	shared / resolve availability			pending	pending	pending	pending		pending	114ac4b0	1fcdf1e6	de789280		Context and runtime review pending
+meta	main	threads/1/intro	localization/narrative/start.json	shared / resolve availability			pending	pending	pending	pending		pending	81ea481e	378168ce	945a778e		Context and runtime review pending
+meta	main	brief/0/x	localization/narrative/start.json	shared / resolve availability			pending	pending	pending	pending		pending	53d5ac13	5ee3509b	a0f09665		Context and runtime review pending
+meta	main	brief/1/x	localization/narrative/start.json	shared / resolve availability			pending	pending	pending	pending		pending	5573ffdf	3ef13b61	487db95f		Context and runtime review pending
+meta	main	brief/2/x	localization/narrative/start.json	shared / resolve availability			pending	pending	pending	pending		pending	9e3dce50	9b15cc57	98464056		Context and runtime review pending
+meta	main	brief/3/x	localization/narrative/start.json	shared / resolve availability			pending	pending	pending	pending		pending	b4d5d68e	f3f26685	8837a9c5		Context and runtime review pending
+dialogues	dl_final	opts/0/label	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	e5d1151d	9df25d28	43667eaf		Context and runtime review pending
+dialogues	dl_final	opts/0/then/1/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	d4e804c5	a7a4379c	05a8be9a		Context and runtime review pending
+dialogues	dl_final	opts/1/label	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	c239d0ca	47800f87	1c662c0b		Context and runtime review pending
+dialogues	dl_final	opts/1/then/0/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	e9738f18	d124765b	40f443ad		Context and runtime review pending
+dialogues	dl_final	opts/1/then/1/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	1dfa2b44	4dba6029	c059c131		Context and runtime review pending
+dialogues	dl_final	opts/1/then/2/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	ea5768b3	ba56e3b8	e276be42		Context and runtime review pending
+dialogues	dl_final	opts/1/then/3/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	d4e804c5	a7a4379c	05a8be9a		Context and runtime review pending
+dialogues	dl_final	head	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	ebd94654	a5d846f3	06b33d56		Context and runtime review pending
+dialogues	dl_start	head	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	75043c3b	2cb736db	4b3ff583		Context and runtime review pending
+dialogues	dl_start	opts/0/label	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	370e5029	40785690	8ead7ca4		Context and runtime review pending
+dialogues	dl_start	opts/0/then/0/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	dc9375e7	b262c10a	3c85291f		Context and runtime review pending
+dialogues	dl_start	opts/1/label	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	3015035f	5fede8a7	4384ec4c		Context and runtime review pending
+dialogues	dl_start	opts/1/then/0/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	a23e4f53	4453eb37	a490234f		Context and runtime review pending
+dialogues	dl_start	opts/1/then/1/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	7a21665f	436b3a43	b6f56617		Context and runtime review pending
+dialogues	dl_start	opts/1/then/2/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	80dc1e53	ce0a49f3	a38aa791		Context and runtime review pending
+dialogues	dl_start	opts/2/label	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	c5eed77b	e407c36a	4a0c0e1f		Context and runtime review pending
+dialogues	dl_start	opts/2/then/0/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	3a992f75	2d48566b	b2e79c9e		Context and runtime review pending
+dialogues	dl_leads	head	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	75043c3b	2cb736db	4b3ff583		Context and runtime review pending
+dialogues	dl_leads	opts/0/label	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	e1150054	7f4d2e37	c91ca487		Context and runtime review pending
+dialogues	dl_leads	opts/0/then/0/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	092447fa	f5356bb8	e4176ed6		Context and runtime review pending
+dialogues	dl_leads	opts/1/label	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	f9b616e4	85f1400e	a5ab774a		Context and runtime review pending
+dialogues	dl_leads	opts/1/then/0/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	418f39c9	c7b40069	e7fa3353		Context and runtime review pending
+dialogues	dl_sehyun	head	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	75043c3b	2cb736db	4b3ff583		Context and runtime review pending
+dialogues	dl_sehyun	opts/0/label	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	d7719c50	76ce4dd7	a87d267a		Context and runtime review pending
+dialogues	dl_sehyun	opts/0/then/0/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	dcdb67ec	bfda7f94	00c6c2fe		Context and runtime review pending
+dialogues	dl_sehyun	opts/1/label	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	839a6ebf	ee0fa3b0	b694b530		Context and runtime review pending
+dialogues	dl_sehyun	opts/1/then/0/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	913da585	45303a51	1837a74e		Context and runtime review pending
+dialogues	dl_sehyun	opts/2/label	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	e5d1151d	9df25d28	43667eaf		Context and runtime review pending
+dialogues	dl_sehyun	opts/2/then/0/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	d4e804c5	a7a4379c	05a8be9a		Context and runtime review pending
+dialogues	dl_photos	head	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	75043c3b	2cb736db	4b3ff583		Context and runtime review pending
+dialogues	dl_photos	opts/0/label	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	024dfe71	0723d5d4	5f9a74dd		Context and runtime review pending
+dialogues	dl_photos	opts/0/then/0/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	a08f5b5e	13ca016e	bbe90fa8		Context and runtime review pending
+dialogues	dl_photos	opts/1/label	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	43586286	ce268b5c	c704dd57		Context and runtime review pending
+dialogues	dl_photos	opts/1/then/0/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	29050d43	e615a6a2	af43fac0		Context and runtime review pending
+dialogues	dl_photos	opts/2/label	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	e5d1151d	9df25d28	43667eaf		Context and runtime review pending
+dialogues	dl_photos	opts/2/then/0/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	149f9983	3b8f3e89	3d4c1d9f		Context and runtime review pending
+dialogues	dl_report_jimin	head	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	d0f6feb2	6af69818	4f1b89ba		Context and runtime review pending
+dialogues	dl_report_jimin	opts/0/label	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	76c8a41f	4c107296	19b76d1a		Context and runtime review pending
+dialogues	dl_report_jimin	opts/0/then/0/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	58396a07	933d3aea	14f23afa		Context and runtime review pending
+dialogues	dl_report_jimin	opts/0/then/1/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	2c32b415	0b11a8dd	44fe44ef		Context and runtime review pending
+dialogues	dl_report_jimin	opts/1/label	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	97e72a8e	5af552b0	f2a8e40b		Context and runtime review pending
+dialogues	dl_report_jimin	opts/1/then/0/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	5f6acbd7	67834570	db7b1656		Context and runtime review pending
+dialogues	dl_report_jimin	opts/1/then/1/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	2c32b415	0b11a8dd	44fe44ef		Context and runtime review pending
+dialogues	dl_next_1	head	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	cc157d02	c28c03b6	1364f642		Context and runtime review pending
+dialogues	dl_next_1	opts/0/label	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	1a7b5de5	291e5fb7	a4946c5b		Context and runtime review pending
+dialogues	dl_next_1	opts/0/then/0/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	092447fa	f5356bb8	e4176ed6		Context and runtime review pending
+dialogues	dl_next_1	opts/1/label	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	b6da5eb2	b6da5eb2	b6da5eb2		Context and runtime review pending
+dialogues	dl_next_1	opts/1/then/0/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	418f39c9	c7b40069	e7fa3353		Context and runtime review pending
+dialogues	dl_next_1	opts/2/label	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	d95a91e6	597f7876	3b75af89		Context and runtime review pending
+dialogues	dl_next_1	opts/2/then/0/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	43563b91	a130a5e7	a6fae227		Context and runtime review pending
+dialogues	dl_next_1	opts/3/label	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	9a6d1b8c	05590a82	3740e0c4		Context and runtime review pending
+dialogues	dl_next_1	opts/3/then/0/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	9421dc83	c321dd62	4c541dce		Context and runtime review pending
+dialogues	dl_next_2	head	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	cc157d02	c28c03b6	1364f642		Context and runtime review pending
+dialogues	dl_next_2	opts/0/label	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	1a7b5de5	291e5fb7	a4946c5b		Context and runtime review pending
+dialogues	dl_next_2	opts/0/then/0/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	092447fa	f5356bb8	e4176ed6		Context and runtime review pending
+dialogues	dl_next_2	opts/1/label	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	b6da5eb2	b6da5eb2	b6da5eb2		Context and runtime review pending
+dialogues	dl_next_2	opts/1/then/0/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	418f39c9	c7b40069	e7fa3353		Context and runtime review pending
+dialogues	dl_next_2	opts/2/label	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	d95a91e6	597f7876	3b75af89		Context and runtime review pending
+dialogues	dl_next_2	opts/2/then/0/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	43563b91	a130a5e7	a6fae227		Context and runtime review pending
+dialogues	dl_next_2	opts/3/label	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	9a6d1b8c	05590a82	3740e0c4		Context and runtime review pending
+dialogues	dl_next_2	opts/3/then/0/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	9421dc83	c321dd62	4c541dce		Context and runtime review pending
+dialogues	dl_next_3	head	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	bdcbff36	b3f32a1a	ca55d064		Context and runtime review pending
+dialogues	dl_next_3	opts/0/label	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	46804df9	03c242b6	c22c4aea		Context and runtime review pending
+dialogues	dl_next_3	opts/0/then/0/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	092447fa	f5356bb8	e4176ed6		Context and runtime review pending
+dialogues	dl_next_3	opts/1/label	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	f33ccf66	532cbd87	22bfbb37		Context and runtime review pending
+dialogues	dl_next_3	opts/1/then/0/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	418f39c9	c7b40069	e7fa3353		Context and runtime review pending
+dialogues	dl_next_3	opts/2/label	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	a3d91d0c	d5e0e475	59f61aa5		Context and runtime review pending
+dialogues	dl_next_3	opts/2/then/0/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	43563b91	a130a5e7	a6fae227		Context and runtime review pending
+dialogues	dl_next_3	opts/3/label	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	3b5e3044	b0dcc579	991d05a9		Context and runtime review pending
+dialogues	dl_next_3	opts/3/then/0/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	9421dc83	c321dd62	4c541dce		Context and runtime review pending
+dialogues	dl_round2	head	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	cc157d02	c28c03b6	1364f642		Context and runtime review pending
+dialogues	dl_round2	opts/0/label	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	bab35b36	b1e0773f	9956b9df		Context and runtime review pending
+dialogues	dl_round2	opts/1/label	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	43816061	723dcce7	572927dd		Context and runtime review pending
+dialogues	dl_round2	opts/0/then/0/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	cedc3e75	175244ec	51c59ce5		Context and runtime review pending
+dialogues	dl_round2	opts/0/then/1/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	01f29eed	e3c3c349	17b531df		Context and runtime review pending
+dialogues	dl_round2	opts/0/then/2/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	a114a013	12e1d156	f009feca		Context and runtime review pending
+dialogues	dl_round2	opts/1/then/0/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	067a421b	a20a906b	8b8df653		Context and runtime review pending
+dialogues	dl_round2_next	head	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	bdcbff36	b3f32a1a	ca55d064		Context and runtime review pending
+dialogues	dl_round2_next	opts/0/label	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	5fd5bde3	32faa298	237bdfc8		Context and runtime review pending
+dialogues	dl_round2_next	opts/1/label	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	5fd5bde3	32faa298	237bdfc8		Context and runtime review pending
+dialogues	dl_round2_next	opts/1/then/0/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	676bb23a	f281449d	43310f09		Context and runtime review pending
+dialogues	dl_round2_next	opts/2/label	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	dd01b020	0e924481	bdd68791		Context and runtime review pending
+dialogues	dl_round2_next	opts/2/then/0/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	067a421b	a20a906b	8b8df653		Context and runtime review pending
+dialogues	dl_round2_next	opts/0/then/0/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	7a62add0	763525a1	0264b5f4		Context and runtime review pending
+dialogues	dl_round2_next	opts/0/then/1/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	a114a013	12e1d156	f009feca		Context and runtime review pending
+events	e_start	do/0/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	f9a69d0d	2a1ee9f4	530cd48c		Context and runtime review pending
+events	e_start	do/1/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	51c9b585	c20f1f46	878eba66		Context and runtime review pending
+events	e_start	do/2/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	b099c304	3fdd7b38	c9ed8c69		Context and runtime review pending
+events	e_t_in	do/0/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	91d77b5e	fa2e5094	471ea301		Context and runtime review pending
+events	e_t_in	do/1/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	d1e30cd4	5f84f709	f67bfea0		Context and runtime review pending
+events	e_s_in	do/0/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	192e52c6	3d67da5f	786d93fe		Context and runtime review pending
+events	e_s_in	do/1/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	fcbae369	bd87731d	e2b49099		Context and runtime review pending
+events	e_nj_file	do/1/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	f8715d3f	52160d8b	3947d0ac		Context and runtime review pending
+events	e_nj_file	do/2/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	8f0f59ec	192a017a	cc11add8		Context and runtime review pending
+events	e_nj_file	do/3/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	b3d87d94	dc416868	ffd6c1b3		Context and runtime review pending
+events	e_nj_file	do/4/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	3986742f	23a62101	f8836c0f		Context and runtime review pending
+events	e_nj_file	do/5/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	449b22a2	e9991e19	4ead85bc		Context and runtime review pending
+events	e_sj_in	do/0/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	d97eab55	7f96c4ff	4998183f		Context and runtime review pending
+events	e_sj_in	do/1/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	27b6abb8	c7e3d03f	fd15dd72		Context and runtime review pending
+events	e_fullext	do/2/notify/title	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	f800be44	221ff0f1	74f2d219		Context and runtime review pending
+events	e_fullext	do/2/notify/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	cdfb396d	8a8e3ec7	f44a21dd		Context and runtime review pending
+events	e_fullext	do/3/notify/title	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	f800be44	221ff0f1	74f2d219		Context and runtime review pending
+events	e_fullext	do/3/notify/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	2c0f7563	f3d17105	76dd6dc4		Context and runtime review pending
+events	e_fullext	do/4/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	512024b6	ed5ee91b	9abc44cf		Context and runtime review pending
+events	e_fullext	do/5/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	e981313a	2c1991b2	8402e889		Context and runtime review pending
+events	e_confront	do/1/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	953718b0	fa76993a	183cbaba		Context and runtime review pending
+events	e_confront	do/2/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	26a2a323	0213c49c	4c0261bb		Context and runtime review pending
+events	e_confront	do/3/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	6ef6d4c4	350f29c8	eff34775		Context and runtime review pending
+events	e_confront	do/5/notify/title	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	e82aca2e	e82aca2e	e82aca2e		Context and runtime review pending
+events	e_confront	do/5/notify/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	dc24d54b	4c5fa7cd	3f89678e		Context and runtime review pending
+events	e_confront	do/6/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	28b1f7b2	6a3d6b7c	0411d087		Context and runtime review pending
+events	e_final_ask	do/1/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	4cfdfe86	565b3642	2846dc89		Context and runtime review pending
+events	e_final_ask	do/2/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	651d0209	75950947	581954f1		Context and runtime review pending
+events	e_epi1	do/1/notify/title	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	76773c97	76773c97	76773c97		Context and runtime review pending
+events	e_epi1	do/1/notify/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	ded2c722	c4387a2c	de3347c8		Context and runtime review pending
+events	e_epi1	do/2/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	fe06cb78	cf2364c3	0e36f50a		Context and runtime review pending
+events	e_epi1	do/3/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	65c3669c	ef5f9981	82fa3e80		Context and runtime review pending
+events	e_epi1	do/5/notify/title	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	76773c97	76773c97	76773c97		Context and runtime review pending
+events	e_epi1	do/5/notify/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	12094013	02762bdb	90ed4f8f		Context and runtime review pending
+events	e_epi1	do/7/notify/title	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	15b80c20	f1f3e127	d056826f		Context and runtime review pending
+events	e_epi1	do/7/notify/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	6b2a6b54	eaa0c897	e8f051c1		Context and runtime review pending
+events	e_epi1	do/9/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	0c822854	60b3296c	685d427d		Context and runtime review pending
+events	e_epi2	do/1/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	fa1fc356	fcd3e5e8	a3679242		Context and runtime review pending
+events	e_epi2	do/2/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	a41dd221	f8b8a329	eaf31d3a		Context and runtime review pending
+events	e_epi2	do/3/sys	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	59343a60	f7309538	faab0083		Context and runtime review pending
+events	e_epi2	do/5/notify/title	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	76773c97	76773c97	76773c97		Context and runtime review pending
+events	e_epi2	do/5/notify/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	1230766d	127179a1	93b89699		Context and runtime review pending
+events	e_epi2	do/6/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	94f0cacd	04ae6b94	d97e78ee		Context and runtime review pending
+events	e_epi2	do/7/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	d19a43b1	14b63eef	d57f504d		Context and runtime review pending
+events	e_epi2	do/9/title	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	4b4cb94d	892c5d41	be895c98		Context and runtime review pending
+events	e_epi2	do/9/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	2c0cb387	b7deea7c	f68975cc		Context and runtime review pending
+events	e_epiA1	do/0/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	44573ab5	74e8803d	23604e0a		Context and runtime review pending
+events	e_epiA1	do/1/sys	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	640ea8db	85e682cb	4fc7f02b		Context and runtime review pending
+events	e_epiA1	do/3/notify/title	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	76773c97	76773c97	76773c97		Context and runtime review pending
+events	e_epiA1	do/3/notify/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	44e1a1d2	f6e2fb89	3fe2c757		Context and runtime review pending
+events	e_epiA1	do/5/notify/title	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	76773c97	76773c97	76773c97		Context and runtime review pending
+events	e_epiA1	do/5/notify/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	ded2c722	c4387a2c	de3347c8		Context and runtime review pending
+events	e_epiA1	do/7/notify/title	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	76773c97	76773c97	76773c97		Context and runtime review pending
+events	e_epiA1	do/7/notify/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	4bda3628	93c2a2f4	04689a68		Context and runtime review pending
+events	e_epiA1	do/9/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	2c0cb387	b7deea7c	f68975cc		Context and runtime review pending
+events	e_epiA1	do/9/title	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	4b4cb94d	892c5d41	be895c98		Context and runtime review pending
+events	e_doubt1	do/0/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	56ab661a	a6546f6a	f23deb27		Context and runtime review pending
+events	e_doubt2	do/0/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	fe8c69e3	9671f490	682a74ac		Context and runtime review pending
+events	e_doubt3	do/0/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	1723dcbe	4896b1f1	a763100d		Context and runtime review pending
+events	e_return_jimin	do/1/notify/title	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	6b4da599	4718d765	4fc6232e		Context and runtime review pending
+events	e_return_jimin	do/1/notify/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	8bef7f08	36e85894	8c2092a2		Context and runtime review pending
+events	e_y_alibi	do/0/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	fe61772f	cf893780	f4dab2c9		Context and runtime review pending
+events	e_y_alibi	do/1/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	0dc63157	54023eae	ef7ae0bb		Context and runtime review pending
+events	e_y_alibi	do/2/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	5d571abf	d5a81095	a7311901		Context and runtime review pending
+events	e_next_1	do/0/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	d198aefa	008b631b	90066c0f		Context and runtime review pending
+events	e_next_2	do/0/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	17589040	45d50436	575d5db4		Context and runtime review pending
+events	e_next_3	do/0/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	b5d4ac06	eafa8b0d	ae235a76		Context and runtime review pending
+events	e_sehyun_stage	do/0/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	b00d1f16	c47258da	4dd19c00		Context and runtime review pending
+events	e_sehyun_stage	do/1/notify/title	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	f800be44	221ff0f1	74f2d219		Context and runtime review pending
+events	e_sehyun_stage	do/1/notify/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	e8941203	521a0474	3f135019		Context and runtime review pending
+events	e_sehyun_stage	do/2/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	b4e30749	88624cdc	d2a5f451		Context and runtime review pending
+events	e_tae_phone	do/0/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	90612b5a	0e0e26da	f7d91858		Context and runtime review pending
+events	e_tae_phone	do/1/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	e175acc6	b7742b7d	651ca51b		Context and runtime review pending
+events	e_tae_phone	do/3/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	e04a2f9d	7ec99c58	f42150ed		Context and runtime review pending
+events	e_tae_phone	do/4/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	93cdd1d7	1b5d323e	b67c683c		Context and runtime review pending
+events	e_tae_phone	do/5/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	3507bbc6	8b3c6899	2f6d2141		Context and runtime review pending
+events	e_hoseok_backup	do/0/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	12829ba9	a6782f57	d88d45b0		Context and runtime review pending
+events	e_hoseok_backup	do/2/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	f0a9f6bf	8bfaeda8	d2853800		Context and runtime review pending
+events	e_hoseok_backup	do/3/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	2438661f	7d8966db	7c7f6135		Context and runtime review pending
+events	e_done_photo	do/0/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	4c0ef9eb	770497e4	83b437e9		Context and runtime review pending
+events	e_done_photo	do/1/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	2a22422e	1a15a3b8	c520d4f3		Context and runtime review pending
+events	e_done_yoongi	do/0/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	08f3e3b5	5cdcaaf2	f4f84c23		Context and runtime review pending
+events	e_done_yoongi	do/1/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	942e0c85	055ca1b5	9300a434		Context and runtime review pending
+events	e_done_tae	do/0/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	b0da9091	7f563161	874124f5		Context and runtime review pending
+events	e_done_tae	do/1/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	d5981f0c	7fb22f0b	dc9599c8		Context and runtime review pending
+events	e_done_hoseok	do/0/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	2a5e1d3c	7bcbce22	c8eacd12		Context and runtime review pending
+events	e_done_hoseok	do/1/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	9f8f5994	7e9e7384	449b40c5		Context and runtime review pending
+events	e_footage_three	do/1/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	d9bbbf4e	ecac309e	535f58aa		Context and runtime review pending
+events	e_footage_three	do/2/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	3d40f735	038dc191	fc78fb44		Context and runtime review pending
+events	e_round2_next	do/0/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	c1281112	702dd531	a8041a18		Context and runtime review pending
+events	e_mingyu_phone	do/0/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	2f2e2b61	5b774285	01e6f9e0		Context and runtime review pending
+events	e_mingyu_phone	do/1/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	b4e38c8a	4e7ae7f1	5025080b		Context and runtime review pending
+events	e_mingyu_phone	do/2/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	a493943f	d63bbb36	a58d5336		Context and runtime review pending
+events	e_mingyu_phone	do/3/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	6b11ce0d	7a631548	bdd3d484		Context and runtime review pending
+events	e_round2_next_jae	do/0/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	0b3a2791	c1ae42e8	e7df6b4b		Context and runtime review pending
+requests	r_last	title	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	b903615d	fafb8b43	47feccd7		Context and runtime review pending
+requests	r_last	ask	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	cdaa72dd	6007bc51	909c8ce4		Context and runtime review pending
+requests	r_last	brief	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	625db9e6	5343fba1	8d760eb8		Context and runtime review pending
+requests	r_last	groups/0/label	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	9f3e19bc	c791100a	f55b7d86		Context and runtime review pending
+requests	r_last	groups/1/label	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	82c0bf42	3423876f	48947b17		Context and runtime review pending
+requests	r_last	success/0/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	980d4140	b84f8a2a	05267068		Context and runtime review pending
+requests	r_last	success/1/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	5c9cb036	ed60c273	30ec5379		Context and runtime review pending
+requests	r_last	success/2/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	8bd4300d	6727eaea	75e9fbd5		Context and runtime review pending
+requests	r_last	success/3/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	2717893a	3f8b88bb	a637865d		Context and runtime review pending
+requests	r_last	success/5/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	00639dde	b5af0250	cc0c1368		Context and runtime review pending
+requests	r_last	success/6/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	d5db508c	ad583a89	9a1fc520		Context and runtime review pending
+requests	r_last	success/7/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	5e516756	c6bf6221	7b0ab64a		Context and runtime review pending
+requests	r_last	success/8/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	27df03bd	bc152ae2	f242e656		Context and runtime review pending
+requests	r_photo	title	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	92ca919e	eaee02a4	8c87c3f4		Context and runtime review pending
+requests	r_photo	ask	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	fb661e0c	0009c34e	c17e2317		Context and runtime review pending
+requests	r_photo	brief	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	0f253a17	29dc5286	5b6a2114		Context and runtime review pending
+requests	r_photo	groups/0/label	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	2cc5c797	93320ea3	36d74b68		Context and runtime review pending
+requests	r_photo	groups/1/label	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	cccd167b	7625f28d	a9d96c12		Context and runtime review pending
+requests	r_photo	groups/2/label	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	fa182206	452ae95f	ea4ca07b		Context and runtime review pending
+requests	r_photo	success/0/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	be642d8a	9a1fa2d4	8c385375		Context and runtime review pending
+requests	r_photo	success/1/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	d7cc2afc	55715908	c2ded5b5		Context and runtime review pending
+requests	r_photo	success/2/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	762e8e8a	cae07820	490e69db		Context and runtime review pending
+requests	r_yoongi	title	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	d6b71cb5	3b189b0f	63079e50		Context and runtime review pending
+requests	r_yoongi	ask	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	cf7879a6	79897ea1	821cb328		Context and runtime review pending
+requests	r_yoongi	brief	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	5e8a3b32	22aa3d12	43c3736e		Context and runtime review pending
+requests	r_yoongi	groups/0/label	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	16681722	b35239ed	cc129b0b		Context and runtime review pending
+requests	r_yoongi	groups/1/label	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	a5ec05a2	4053e3d3	d0919b2f		Context and runtime review pending
+requests	r_yoongi	success/0/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	3b791cd9	3177a9d7	8b8db701		Context and runtime review pending
+requests	r_yoongi	success/1/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	5fbcb9e3	c43302d5	60fb3add		Context and runtime review pending
+requests	r_yoongi	success/2/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	fcaa9a25	0c66e022	f8e4539e		Context and runtime review pending
+requests	r_alibi	title	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	2a201900	84e3bbf9	6d3cc953		Context and runtime review pending
+requests	r_alibi	ask	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	35d2a081	5412dc6e	d2d9ea3e		Context and runtime review pending
+requests	r_alibi	brief	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	ccc58a5e	8372bfb3	a5bf5a91		Context and runtime review pending
+requests	r_alibi	groups/0/label	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	38e183e4	550983ce	d6412ebb		Context and runtime review pending
+requests	r_alibi	groups/1/label	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	56a69377	57b541a7	3538b941		Context and runtime review pending
+requests	r_alibi	success/0/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	c80d050a	1a3c2ac1	0c941ab4		Context and runtime review pending
+requests	r_alibi	success/1/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	15cfa6d5	b3828183	8453ec72		Context and runtime review pending
+requests	r_alibi	success/2/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	fc5a944b	7bdc80c7	044523b3		Context and runtime review pending
+requests	r_alibi	success/3/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	665dc406	e3097b08	22b9211f		Context and runtime review pending
+requests	r_sehyun	title	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	94e7a942	94e7a942	94e7a942		Context and runtime review pending
+requests	r_sehyun	ask	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	47089b4c	c2196c3b	4184cd35		Context and runtime review pending
+requests	r_sehyun	brief	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	35596f7b	fd0321c8	157d64c1		Context and runtime review pending
+requests	r_sehyun	groups/0/label	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	831e0614	55596fa2	496aa8b8		Context and runtime review pending
+requests	r_sehyun	groups/1/label	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	a1039a9f	bcbe3563	8032a1d1		Context and runtime review pending
+requests	r_sehyun	success/1/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	d4416152	2e7cc717	76a09b9d		Context and runtime review pending
+requests	r_sehyun	success/2/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	31c40956	5b1616ed	ce45f1f7		Context and runtime review pending
+requests	r_sehyun	success/3/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	e67cb436	07893040	1c858f95		Context and runtime review pending
+requests	r_sehyun	success/4/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	62cedf07	5c6b8a79	d120de3e		Context and runtime review pending
+requests	r_sehyun	success/5/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	1dcab195	c2f09c5e	d9964bfe		Context and runtime review pending
+requests	r_sehyun	success/6/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	4500a98a	e6a26584	63d63614		Context and runtime review pending
+requests	r_sehyun	success/7/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	aacb50b5	8760cde6	fc04d701		Context and runtime review pending
+requests	r_sehyun	success/8/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	4c3e287c	7d700a28	c9fff3d1		Context and runtime review pending
+requests	r_sehyun	success/9/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	55a7d38a	e1ae05d0	e39c9062		Context and runtime review pending
+requests	r_inst	title	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	9825d56d	e769deff	57c14918		Context and runtime review pending
+requests	r_inst	ask	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	ae4cdd7e	46fc7fb4	ef551b85		Context and runtime review pending
+requests	r_inst	brief	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	e3e3a9e2	0c09d50f	184f51b7		Context and runtime review pending
+requests	r_inst	groups/0/label	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	6a5d4418	e187ba17	7dd5e200		Context and runtime review pending
+requests	r_inst	groups/1/label	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	52dfbd8b	37a2afb9	be98705f		Context and runtime review pending
+requests	r_inst	success/0/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	3bb22b4e	956e2541	4df6ae10		Context and runtime review pending
+requests	r_inst	success/1/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	46ca6743	ff443f6d	d637e24d		Context and runtime review pending
+requests	r_inst	success/2/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	d68701c2	cfb36d08	aed21057		Context and runtime review pending
+requests	r_inst	success/3/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	431158fc	90a28c6a	e9bc0cac		Context and runtime review pending
+requests	r_inst	success/4/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	0a823d14	0647d94a	ae089127		Context and runtime review pending
+requests	r_social	title	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	46d07408	a4d67202	b6989bc8		Context and runtime review pending
+requests	r_social	ask	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	000e592f	31dec7ee	d1d6ebde		Context and runtime review pending
+requests	r_social	brief	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	ceeea3c9	58cbb3fb	ee62b684		Context and runtime review pending
+requests	r_social	groups/0/label	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	31aa1271	51aed498	c4195f4c		Context and runtime review pending
+requests	r_social	groups/1/label	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	8eff69c9	2b3774c5	bb97a43c		Context and runtime review pending
+requests	r_social	success/0/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	dec85c23	fc1f4647	4147d467		Context and runtime review pending
+requests	r_social	success/1/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	14f86aa0	1169c886	a32e26d7		Context and runtime review pending
+requests	r_social	success/3/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	1050f575	d39e4be2	25acc63a		Context and runtime review pending
+requests	r_social	success/4/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	e149c88f	55925936	965628c1		Context and runtime review pending
+requests	r_social	success/5/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	212006b6	bb34426b	f606d6f0		Context and runtime review pending
+requests	r_social	success/6/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	b3c4c641	f5f11ed0	eb4e993e		Context and runtime review pending
+requests	r_social	success/7/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	589a5494	9108f87f	30325797		Context and runtime review pending
+requests	r_social	success/8/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	876376ff	96d237c9	6712345f		Context and runtime review pending
+requests	r_contra	title	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	afa1d7cd	692b1b57	edd37ae1		Context and runtime review pending
+requests	r_contra	ask	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	d625349f	95b1e50c	e1bcbadd		Context and runtime review pending
+requests	r_contra	brief	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	b58e71b6	252c3aaf	017f37ec		Context and runtime review pending
+requests	r_contra	groups/0/label	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	4803a578	08e91212	65c07fb5		Context and runtime review pending
+requests	r_contra	groups/1/label	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	1d296375	729fdeb9	3f2016e5		Context and runtime review pending
+requests	r_contra	success/1/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	b8411c88	12126aff	a492ea0e		Context and runtime review pending
+requests	r_contra	success/2/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	36650f59	bb515a13	a7de8f06		Context and runtime review pending
+requests	r_contra	success/3/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	67f9f485	c62f1486	e31ca20b		Context and runtime review pending
+requests	r_contra	success/4/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	ca7c4a56	b06df7bf	01e686d4		Context and runtime review pending
+requests	r_contra	success/5/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	21d336df	ad333d39	8f70cef6		Context and runtime review pending
+requests	r_contra	success/6/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	a514a629	14367afb	e4364bac		Context and runtime review pending
+requests	r_contra	success/8/title	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	f800be44	221ff0f1	74f2d219		Context and runtime review pending
+requests	r_contra	success/8/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	b58308a8	c6c0e25d	794f0eb7		Context and runtime review pending
+requests	r_contra	success/9/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	8a411215	3c511845	68a0997c		Context and runtime review pending
+requests	r_contra	pairFeedback	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	2a992206	90a7643c	def2f2b7		Context and runtime review pending
+requests	r_family	title	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	3f5fa097	dec67867	3bda75e2		Context and runtime review pending
+requests	r_family	ask	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	ef875358	ac30a4b0	eeccc9b5		Context and runtime review pending
+requests	r_family	brief	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	abf66a54	878f351b	1e482f16		Context and runtime review pending
+requests	r_family	groups/0/label	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	5f82a890	1587829f	04d40034		Context and runtime review pending
+requests	r_family	groups/1/label	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	ccaa508f	5fe97a92	f1a9673a		Context and runtime review pending
+requests	r_family	pairFeedback	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	25a24d9e	73f6b978	0453969e		Context and runtime review pending
+requests	r_family	success/2/notify/title	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	f800be44	221ff0f1	74f2d219		Context and runtime review pending
+requests	r_family	success/2/notify/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	b0efe349	40e98681	10f4a3d9		Context and runtime review pending
+requests	r_family	success/4/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	ddc42d2e	d854622b	92936103		Context and runtime review pending
+requests	r_night	title	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	75870b28	39399c5f	64c00a98		Context and runtime review pending
+requests	r_night	ask	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	fef89d42	5efbdf72	76bbc4d1		Context and runtime review pending
+requests	r_night	brief	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	6b879410	aff74f64	885e90ed		Context and runtime review pending
+requests	r_night	groups/0/label	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	48c2b3dd	6aa291f8	616b1bae		Context and runtime review pending
+requests	r_night	groups/1/label	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	b9f875dd	c6cb7cf4	50701921		Context and runtime review pending
+requests	r_night	groups/2/label	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	1aadc081	6f1854c9	c0bb5828		Context and runtime review pending
+requests	r_photo_date	title	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	01e1ebb0	ff8ba0e9	5b8e3390		Context and runtime review pending
+requests	r_photo_date	ask	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	8b7171b6	2a2f4ddb	c9b30629		Context and runtime review pending
+requests	r_photo_date	brief	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	8731c668	3ee6a030	ef12e3d0		Context and runtime review pending
+requests	r_photo_date	groups/0/label	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	41008103	1446d214	c60c76d8		Context and runtime review pending
+requests	r_photo_date	groups/1/label	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	13a96427	50a13b22	67b1ab1a		Context and runtime review pending
+requests	r_photo_date	success/0/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	c17e4b20	05091cea	0ef5b267		Context and runtime review pending
+requests	r_photo_date	success/1/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	acd55c8b	cb650a27	2bb34141		Context and runtime review pending
+requests	r_photo_date	success/2/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	50ff38a8	6c8c25ab	b6449c04		Context and runtime review pending
+requests	r_duty_copy	title	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	7bb35ed8	f6c3f67c	d608252c		Context and runtime review pending
+requests	r_duty_copy	ask	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	c48753dc	27bf2dbc	536589e9		Context and runtime review pending
+requests	r_duty_copy	brief	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	fe6fd9ec	65270da3	3cc5edcf		Context and runtime review pending
+requests	r_duty_copy	groups/0/label	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	28bd4383	985725f2	1742c87a		Context and runtime review pending
+requests	r_duty_copy	groups/1/label	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	28f0712a	a5df5ab0	61a0389e		Context and runtime review pending
+requests	r_y_motive	title	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	d50fbeab	7c049eae	54f92896		Context and runtime review pending
+requests	r_y_motive	ask	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	a168aabd	c0984292	eb527ed4		Context and runtime review pending
+requests	r_y_motive	brief	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	260d2a7c	190dc0bc	6f059717		Context and runtime review pending
+requests	r_y_motive	groups/0/label	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	c6c1cf76	42464abc	eeba31c4		Context and runtime review pending
+requests	r_y_motive	groups/1/label	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	7ee65876	3d96be42	0acc1b93		Context and runtime review pending
+requests	r_y_motive	success/0/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	82b7d79a	3d346b76	4a247baf		Context and runtime review pending
+requests	r_y_motive	success/1/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	e1b11681	1d91cc8e	3e2adc25		Context and runtime review pending
+requests	r_y_motive	success/2/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	8aeb8504	3f0f4812	c383e998		Context and runtime review pending
+requests	r_jae_night	title	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	742024c4	abdbb294	caf9e525		Context and runtime review pending
+requests	r_jae_night	ask	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	05b0658e	aa0169d3	853ea4e0		Context and runtime review pending
+requests	r_jae_night	brief	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	00d82c06	f09b9989	c0562154		Context and runtime review pending
+requests	r_jae_night	groups/0/label	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	8aa5f836	bd10fadf	9d6c1066		Context and runtime review pending
+requests	r_jae_night	groups/1/label	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	60fb8fb1	9b282867	37d73dd9		Context and runtime review pending
+requests	r_jae_night	success/0/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	4a26bac6	61bc5bbc	6014ad10		Context and runtime review pending
+requests	r_jae_night	success/1/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	a1bbcde5	9835281e	fbfc57b2		Context and runtime review pending
+requests	r_jae_night	success/2/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	bf4e24ee	00438832	c52ff91d		Context and runtime review pending
+requests	r_jae_night	success/3/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	80a26a20	8bc05493	27491980		Context and runtime review pending
+requests	r_jae_night	success/4/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	e3c589de	5a4d625f	e747e252		Context and runtime review pending
+requests	r_jae_night	success/5/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	94c2a893	2d122b14	40d35339		Context and runtime review pending
+requests	r_jae_night	success/6/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	3c271f98	7dd18aa1	b6ecd367		Context and runtime review pending
+requests	r_jae_night	success/7/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	1af3349c	9a7cd610	0c864483		Context and runtime review pending
+requests	r_jae_night	success/8/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	90790fba	9f719b26	2e32cb11		Context and runtime review pending
+requests	r_hoseok	title	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	75d5a3cd	f80acc21	cd8ee12d		Context and runtime review pending
+requests	r_hoseok	ask	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	2d47358e	0faa335a	b60edfd9		Context and runtime review pending
+requests	r_hoseok	brief	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	f0acae35	c793fe2c	4f9607cc		Context and runtime review pending
+requests	r_hoseok	groups/0/label	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	b50ecff8	10d34564	9350b637		Context and runtime review pending
+requests	r_hoseok	groups/1/label	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	e90b709c	3d61fc20	097b5a2d		Context and runtime review pending
+requests	r_hoseok	success/0/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	9fd69af0	ca1843cd	c0906f5c		Context and runtime review pending
+requests	r_hoseok	success/1/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	0f7176c3	ba2075e0	7f0b47fc		Context and runtime review pending
+requests	r_hoseok	success/2/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	f8154a0a	bd2fb124	3f0b6956		Context and runtime review pending
+requests	r_hoseok	success/3/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	7dee8693	9b1c6388	7cf06a71		Context and runtime review pending
+requests	r_mingyu	title	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	4d1b21dc	cfb068b3	37964973		Context and runtime review pending
+requests	r_mingyu	ask	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	6ac5cbbe	b044adf8	65683ff3		Context and runtime review pending
+requests	r_mingyu	brief	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	bb1e688c	18f56870	5217c182		Context and runtime review pending
+requests	r_mingyu	groups/0/label	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	36c0f5e7	17958dde	f3a7cb02		Context and runtime review pending
+requests	r_mingyu	groups/1/label	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	2fe6bd64	d2edc500	b14fb9b9		Context and runtime review pending
+requests	r_mingyu	success/0/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	ac7c29cb	17f9a040	2015ccde		Context and runtime review pending
+requests	r_mingyu	success/1/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	aacc4da2	6b808e4e	b8fb7a14		Context and runtime review pending
+requests	r_mingyu	success/2/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	f13079f6	21972a35	5f08c6eb		Context and runtime review pending
+requests	r_mingyu	success/3/x	localization/narrative/talk.json	shared / resolve availability			pending	pending	pending	pending		pending	0d3f0f4a	701da9a3	657d264c		Context and runtime review pending

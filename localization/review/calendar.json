@@ -37,7 +37,7 @@
     "notes": {
       "source": "Tues & Thurs. Until 9.",
       "fr": "Mardi et jeudi. Jusqu'à 21h.",
-      "es": "Martes y jueves. Hasta las 9."
+      "es": "Martes y jueves. Hasta las 21:00."
     }
   },
   "ev_j_prep": {
@@ -144,7 +144,7 @@
     "title": {
       "source": "library w/ jimin (after 9)",
       "fr": "biblio avec jimin (après 21h)",
-      "es": "biblioteca con jimin (después de las 9)"
+      "es": "biblioteca con jimin (después de las 21:00)"
     },
     "place": {
       "source": "Library",
@@ -182,7 +182,7 @@
     "title": {
       "source": "counselling? (nobody wrote back)",
       "fr": "rdv psy ? (pas de réponse)",
-      "es": "orientación? (no han contestado)"
+      "es": "cita con la orientadora? (nadie contesta)"
     }
   },
   "ev_s_olymp": {
@@ -292,13 +292,13 @@
     },
     "place": {
       "source": "Hall A",
-      "fr": "Hall A",
-      "es": "Hall A"
+      "fr": "Bâtiment A",
+      "es": "Edificio A"
     },
     "notes": {
       "source": "Return both brass keys (Hall A) once we’re done with Jeon J. Revised rota goes in the folder.",
       "fr": "Rendre les deux clés en laiton (bâtiment A) une fois l'audition de Jeon J. terminée. Ranger le planning corrigé dans le dossier.",
-      "es": "Devolver las dos llaves de latón (hall A) cuando acabemos con Jeon J. Guardar el cuadrante actualizado en la carpeta."
+      "es": "Devolver las dos llaves de latón (edificio A) cuando acabemos con Jeon J. Guardar el cuadrante actualizado en la carpeta."
     }
   },
   "ev_slip": {
@@ -310,7 +310,7 @@
     "notes": {
       "source": "2F senior study. leave folder at desk if she isn't here by 9. hobi coming after",
       "fr": "salle d'étude des terminales 2e. laisser le dossier à l'accueil si elle est pas là à 21h. hobi vient après",
-      "es": "sala de estudio de último curso, segunda planta. dejar carpeta en mostrador si no está a las 9. hobi viene después"
+      "es": "sala de estudio de último curso, segunda planta. dejar carpeta en mostrador si no está a las 21:00. hobi viene después"
     }
   },
   "ev_speaker": {
@@ -322,7 +322,7 @@
     "notes": {
       "source": "yuna wants it clean by friday. leave by 8:45. jimin at the library after 9",
       "fr": "yuna veut que ce soit propre d'ici vendredi. partir avant 20h45. jimin à la biblio après 21h",
-      "es": "yuna quiere que salga limpio para el viernes. salir antes de las 20:45. jimin en la biblioteca después de las 9"
+      "es": "yuna quiere que salga limpio para el viernes. salir antes de las 20:45. jimin en la biblioteca después de las 21:00"
     }
   },
   "ev_film_collect": {
@@ -334,7 +334,7 @@
     "notes": {
       "source": "desk closes 5. envelope under my name, receipt under jungkook's. same roll",
       "fr": "accueil ferme à 17h. enveloppe à mon nom, reçu au nom de jungkook. même pellicule",
-      "es": "mostrador cierra a las 5. sobre a mi nombre, recibo a nombre de jungkook. mismo carrete"
+      "es": "mostrador cierra a las 17:00. sobre a mi nombre, recibo a nombre de jungkook. mismo carrete"
     }
   },
   "ev_tae_study": {
@@ -357,7 +357,7 @@
     },
     "notes": {
       "source": "bring both copies of transfer form. ask ms seo to stamp and sign mine",
-      "fr": "apporter les deux exemplaires de la demande de transfert. demander à mme seo de tamponner et signer le mien",
+      "fr": "apporter les deux exemplaires de la demande de changement d'établissement. demander à mme seo de tamponner et signer le mien",
       "es": "llevar ambas copias de la solicitud de traslado. pedir a la sra. seo que selle y firme la mía"
     }
   },
@@ -394,7 +394,7 @@
     "notes": {
       "source": "8 now. call Jiwoo if I'm still at work. Don't make her set the table twice again.",
       "fr": "20 h finalement. Appeler Jiwoo si je suis encore au travail. Éviter qu'elle mette encore deux fois la table.",
-      "es": "A las 8 al final. Llamar a Jiwoo si sigo en el trabajo. Que no tenga que poner la mesa dos veces otra vez."
+      "es": "A las 20:00 al final. Llamar a Jiwoo si sigo en el trabajo. Que no tenga que poner la mesa dos veces otra vez."
     }
   },
   "ev_sjw_mom": {
@@ -445,8 +445,8 @@
     },
     "place": {
       "source": "Hall A",
-      "fr": "Hall A",
-      "es": "Hall A"
+      "fr": "Bâtiment A",
+      "es": "Edificio A"
     }
   },
   "ev_life_sehyun": {
@@ -502,8 +502,8 @@
   "ev_w_jh_fair": {
     "title": {
       "source": "Winter fundraiser — photos",
-      "fr": "Collecte d'hiver — photos",
-      "es": "Recaudación de invierno — fotos"
+      "fr": "Kermesse d'hiver — photos",
+      "es": "Fiesta benéfica de invierno — fotos"
     },
     "place": {
       "source": "West gym",
@@ -550,7 +550,7 @@
   "ev_w_jh_due": {
     "title": {
       "source": "Yearbook: winter pages due",
-      "fr": "Album : rendre les pages hiver",
+      "fr": "Album de promo : rendre les pages de l’hiver",
       "es": "Anuario: entregar páginas de invierno"
     }
   },
@@ -558,7 +558,7 @@
     "title": {
       "source": "sea house 🌊",
       "fr": "maison au bord de la mer 🌊",
-      "es": "casa junto al mar 🌊"
+      "es": "casa de la playa 🌊"
     }
   },
   "ev_w_mg_away": {
@@ -613,14 +613,14 @@
     "title": {
       "source": "calc quiz (mr lee)",
       "fr": "interro maths (m lee)",
-      "es": "control de mates (profe lee)"
+      "es": "control de cálculo (profe lee)"
     }
   },
   "ev_w_mg_sea": {
     "title": {
       "source": "sea house 🌊",
       "fr": "maison au bord de la mer 🌊",
-      "es": "casa junto al mar 🌊"
+      "es": "casa de la playa 🌊"
     }
   },
   "ev_w_mg_home": {
