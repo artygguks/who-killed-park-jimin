@@ -106,8 +106,8 @@
       },
       "alt": {
         "source": "A handwritten note on a router: Wi-Fi SEAGLASS_2F, password seaglass1013.",
-        "es": "Nota adhesiva con los datos del wifi. Red SEAGLASS_2F, contraseña seaglass1013.",
-        "fr": "Sur un Post-it, on lit « Wi-Fi SEAGLASS_2F, mdp : seaglass1013 »."
+        "es": "Nota escrita a mano sobre un router con los datos del wifi. Red SEAGLASS_2F, contraseña seaglass1013.",
+        "fr": "Un mot écrit à la main sur une box internet : « Wi-Fi SEAGLASS_2F, mdp : seaglass1013 »."
       }
     },
     "p_seahouse": {
@@ -1348,8 +1348,8 @@
     "p_fund_mitten": {
       "alt": {
         "source": "A close crop of the Courier’s fundraiser photo: a railing post with a grey knitted mitten on it, cat ears on the cuff.",
-        "es": "Detalle de la foto de la fiesta benéfica publicada en el Courier. Se ve una manopla gris de punto con orejas de gato en el puño, sobre un poste de la baranda.",
-        "fr": "Un gros plan de la photo du Courier : un poteau de rambarde avec une moufle grise tricotée, des oreilles de chat sur le poignet."
+        "es": "Detalle de la foto de la fiesta benéfica publicada en el Courier. Se ve una manopla gris de punto con orejas de gato en el puño, sobre un poste de la barandilla.",
+        "fr": "Un gros plan de la photo de la kermesse parue dans le Courier : un poteau de rambarde avec une moufle grise tricotée, des oreilles de chat sur le poignet."
       }
     },
     "p_po_grit": {
@@ -1361,7 +1361,7 @@
     },
     "p_po_wrapped": {
       "alt": {
-        "source": "A sliced gimbap roll on a chopping board, the two end pieces set aside.",
+        "source": "A sliced kimbap roll on a chopping board, the two end pieces set aside.",
         "es": "Un rollo de kimbap en rodajas en una tabla de cortar, con los dos extremos apartados.",
         "fr": "Un rouleau de kimbap en tranches sur une planche, les deux bouts mis de côté."
       }
@@ -1774,9 +1774,9 @@
     },
     "p_studio_mxb2gswy1xfn": {
       "alt": {
-        "source": "Two friends laughing under red light, blurred by movement.",
-        "fr": "Deux amis qui rient sous une lumière rouge, flous à cause du mouvement.",
-        "es": "Dos amigos riéndose bajo una luz roja, movidos."
+        "source": "Two friends under red light, one laughing, one drinking, blurred by movement.",
+        "fr": "Deux amis sous une lumière rouge, l’un rit, l’autre boit, flous à cause du mouvement.",
+        "es": "Dos amigos bajo una luz roja, uno se ríe y otro bebe, movidos."
       }
     },
     "p_studio_mxb2r7popboq": {
@@ -1786,9 +1786,9 @@
         "fr": "première neige"
       },
       "alt": {
-        "source": "Someone in a beanie, mask and green coat, holding a snowball.",
-        "fr": "Quelqu’un en bonnet, masque et manteau vert, une boule de neige à la main.",
-        "es": "Alguien con gorro, mascarilla y abrigo verde, con una bola de nieve."
+        "source": "Someone in a beanie, mask and green coat, holding an iced drink.",
+        "fr": "Quelqu’un en bonnet, masque et manteau vert, une boisson glacée à la main.",
+        "es": "Alguien con gorro, mascarilla y abrigo verde, con una bebida fría en la mano."
       }
     },
     "p_studio_mxb2r7pod1ge": {
@@ -1821,9 +1821,9 @@
     },
     "p_studio_mxb2r7poh9jg": {
       "alt": {
-        "source": "Someone standing in falling snow on a busy street, arms raised.",
-        "fr": "Quelqu’un sous la neige dans une rue animée, les bras levés.",
-        "es": "Alguien bajo la nieve en una calle concurrida, con los brazos en alto."
+        "source": "Someone standing in falling snow on a busy street, hands on their head.",
+        "fr": "Quelqu’un sous la neige dans une rue animée, les mains sur la tête.",
+        "es": "Alguien bajo la nieve en una calle concurrida, con las manos en la cabeza."
       }
     },
     "p_studio_mxb2wbsq2bvi": {
@@ -1943,15 +1943,15 @@
         "fr": "16"
       },
       "alt": {
-        "source": "Hands lighting candles on a white birthday cake, sweets around it.",
-        "fr": "Des mains allument les bougies d’un gâteau d’anniversaire blanc, entouré de douceurs.",
-        "es": "Varias manos encienden las velas de una tarta blanca rodeada de dulces."
+        "source": "A hand lighting candles on a white birthday cake, sweets around it.",
+        "fr": "Une main allume les bougies d’un gâteau d’anniversaire blanc, entouré de douceurs.",
+        "es": "Una mano enciende las velas de una tarta blanca rodeada de dulces."
       }
     },
     "p_studio_mxiuuhqo71e3": {
       "alt": {
         "source": "Number 16 balloons above a candlelit birthday cake and cupcakes.",
-        "fr": "Des ballons 16 au-dessus d’un gâteau d’anniversaire et de cupcakes, à la bougie.",
+        "fr": "Des ballons 16 au-dessus d’un gâteau d’anniversaire éclairé aux bougies et de cupcakes.",
         "es": "Globos con el 16 sobre una tarta de cumpleaños con velas y cupcakes."
       }
     },
@@ -1999,7 +1999,7 @@
     },
     "p_studio_mxivhb92dv3p": {
       "alt": {
-        "source": "Noodle soup and gimbap by a window overlooking the sea.",
+        "source": "Noodle soup and kimbap by a window overlooking the sea.",
         "fr": "Une soupe de nouilles et du kimbap près d’une fenêtre donnant sur la mer.",
         "es": "Sopa de fideos y kimbap junto a una ventana con vistas al mar."
       }
@@ -2055,9 +2055,9 @@
     },
     "p_studio_mxivhb92kfly": {
       "alt": {
-        "source": "A boy standing on a rocky shore, looking down at his hands.",
-        "fr": "Un garçon debout sur un rivage rocheux, les yeux baissés vers ses mains.",
-        "es": "Un chico de pie en una orilla rocosa, mirándose las manos."
+        "source": "A boy standing on a rocky shore, looking down at his phone.",
+        "fr": "Un garçon debout sur un rivage rocheux, les yeux baissés vers son téléphone.",
+        "es": "Un chico de pie en una orilla rocosa, mirando el móvil."
       }
     },
     "p_studio_mxivhb92yjhp": {
@@ -2169,7 +2169,7 @@
       "alt": {
         "source": "Five dancers in caps sitting together in a studio mirror selfie, faces hidden.",
         "fr": "Cinq danseurs en casquette assis ensemble, selfie dans le miroir du studio, visages cachés.",
-        "es": "Cinco bailarines con gorra, sentados en un selfi en el espejo, con la cara tapada."
+        "es": "Cinco bailarines con gorra, sentados juntos, selfi en el espejo del estudio, con la cara tapada."
       }
     },
     "p_studio_mxj0gn95r0vm": {
@@ -2231,7 +2231,7 @@
     "p_studio_mxj0pr6syf06": {
       "alt": {
         "source": "Friends eating takeaway under a lit bridge by the river at night.",
-        "fr": "Des amis mangent à emporter sous un pont éclairé au bord du fleuve, la nuit.",
+        "fr": "Des amis mangent des plats à emporter sous un pont éclairé au bord du fleuve, la nuit.",
         "es": "Amigos con comida para llevar bajo un puente iluminado junto al río, de noche."
       }
     },
@@ -2258,9 +2258,9 @@
     },
     "p_studio_mxj0qwjtdbx5": {
       "alt": {
-        "source": "Bags, trainers and a paper cup on a dark studio floor.",
-        "fr": "Des sacs, des baskets et un gobelet sur le sol sombre d’un studio.",
-        "es": "Bolsas, zapatillas y un vaso de papel en el suelo oscuro de un estudio."
+        "source": "A bag, trainers and a paper cup on a dark studio floor.",
+        "fr": "Un sac, des baskets et un gobelet sur le sol sombre d’un studio.",
+        "es": "Una bolsa, zapatillas y un vaso de papel en el suelo oscuro de un estudio."
       }
     },
     "p_studio_mxj0wcwjtzcj": {
@@ -2349,8 +2349,8 @@
     },
     "p_studio_mxj4j1j2apje": {
       "alt": {
-        "source": "Two friends walking arm in arm at night, seen from behind.",
-        "fr": "Deux amis marchent bras dessus bras dessous, la nuit, de dos.",
+        "source": "Two friends walking at night, arms around each other, seen from behind.",
+        "fr": "Deux amis marchent en se tenant par les épaules, la nuit, de dos.",
         "es": "Dos amigos caminan abrazados por la noche, de espaldas."
       }
     },

@@ -9,6 +9,8 @@
    node docs/audit-2027/register.cjs mark <reviewer> <decisions.json> <table> [id,id...]
        decisions.json: {"<key>": {"s":"corrected|question|cross","note":"why"}}; the rest are "unchanged"
    node docs/audit-2027/register.cjs cross <reviewer> <table> [id,id...]
+   node docs/audit-2027/register.cjs single [table]              fields without a recorded second reading of the current text
+   node docs/audit-2027/register.cjs second <read.json>          record a second reading, tied to the fingerprint that was read
    node docs/audit-2027/register.cjs export                       writes FIELD-REGISTER.tsv */
 const fs=require('node:fs'),path=require('node:path'),vm=require('node:vm'),crypto=require('node:crypto');
 const root=path.resolve(__dirname,'../..'),file=path.join(__dirname,'field-reviews.json');
@@ -54,6 +56,13 @@ if(cmd==='dump'){
 }else if(cmd==='cross'){
   let n=0;for(const r of pick(a[1],a[2])){const v=reviews[r.key];if(v&&v.h===print(r)&&v.by!==a[0]){v.x=a[0];n++;}}
   save();console.log('cross-reviewed',n);
+}else if(cmd==='hashes'){console.log(JSON.stringify(Object.fromEntries(rows.map(r=>[r.key,print(r)]))));
+}else if(cmd==='second'){
+  // {"<key>":{"h":"<fingerprint that was read>","by":"<who read which language>"}}: counts only if that exact text is still shown.
+  const read=JSON.parse(fs.readFileSync(a[0],'utf8'));let n=0,moved=0;
+  for(const r of rows){const d=read[r.key],v=reviews[r.key];if(!d)continue;if(d.h!==print(r)||!v||v.h!==d.h){moved++;continue;}v.x=d.by;n++;}
+  save();console.log('second pass recorded',n,'changed since it was read',moved);
+}else if(cmd==='single'){for(const r of pick(a[0])){const v=reviews[r.key];if(!(v&&v.h===print(r)&&v.x))console.log(r.key);}
 }else if(cmd==='pending'){for(const r of pick(a[0]))if(state(r)==='Pending')console.log(r.key);
 }else if(cmd==='export'){
   const q=s=>String(s??'').replace(/[\t\n]+/g,' ');

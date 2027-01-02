@@ -87,10 +87,6 @@
     "legacy": "J'habite à Séoul. Les comptes politiques parlaient déjà tous des audiences budgétaires. Ça veut pas dire qu'il s'est passé quelque chose à cause de ça.",
     "display": "J’habite à Séoul. Tous les comptes politiques parlaient déjà des auditions budgétaires. Ça veut pas dire qu’il s’est passé quelque chose à cause de ça."
   },
-  "rposts/rp_2025_student/comments/@y2025_building/body": {
-    "legacy": "Précision importante : c'est écrit « une chute d'un bâtiment ». Aucun bâtiment précisé. Aucune mention d'un toit. Complétez pas les blancs vous-mêmes.",
-    "display": "Précision importante : c'est écrit « une chute d'un bâtiment ». On ne précise pas lequel. Aucune mention d'un toit. N'inventez pas le reste."
-  },
   "rposts/rp_2025_student/comments/@y2025_bamboo_r/body": {
     "legacy": "Peut-être. J'ai ajouté le lien à la chronologie mais j'ai indiqué que le rapport n'était pas confirmé.",
     "display": "Peut-être. J’ai ajouté le lien à la chronologie, en précisant que le rapprochement n’était pas confirmé."
@@ -275,12 +271,24 @@
     "legacy": "Ça aurait été bien de mettre une petite note sur l'article lui-même aussi. Les gens partagent encore la première capture.",
     "display": "Ça aurait été bien de mettre cette note en haut de l'article. Les gens partagent encore la première capture."
   },
-  "mails/ml_sjw_reports/body": {
-    "legacy": "Les deux versions en pièce jointe.\n\nIl faut que l'une soit prête à être transmise au chef demain à neuf heures.",
-    "display": "Les deux versions en pièce jointe.\n\nIl m’en faut une prête à envoyer à la direction demain à neuf heures."
-  },
   "cal/ev_returncopy/notes": {
     "legacy": "apporter les deux exemplaires de la demande de transfert. demander à mme seo de dater et signer le mien",
     "display": "apporter les deux exemplaires de la demande de changement d'établissement. demander à mme seo de tamponner et signer le mien"
+  },
+  "mails/ml_sjw_reports/body": {
+    "legacy": "Les deux versions en pièce jointe.\n\nIl faut que l'une soit prête à être transmise au chef demain à neuf heures.",
+    "display": "Les deux versions en pièce jointe.\n\nIl m’en faut une prête à envoyer au commissaire demain à neuf heures."
+  },
+  "rposts/rp_2025_student/comments/@y2025_building/body": {
+    "legacy": "Précision importante : c'est écrit « une chute d'un bâtiment ». Aucun bâtiment précisé. Aucune mention d'un toit. Complétez pas les blancs vous-mêmes.",
+    "display": "Précision importante : c'est écrit « une chute depuis un bâtiment ». On ne précise pas lequel. Aucune mention d'un toit. N'inventez pas le reste."
+  },
+  "rposts/rp_2025_student/body": {
+    "legacy": "J’ai cherché Hanseong sans mettre le nom de Jimin et je suis tombé là-dessus. Courier du 17 février 2025. Choi Sehyun, 17 ans, élève boursier. Ils parlent d’une « chute d’un bâtiment » et précisent que la police n’a rien relevé de suspect.\n\nQuelqu’un a trouvé la suite ? Après ça je tombe que sur des articles de cette semaine.",
+    "display": "J’ai cherché Hanseong sans mettre le nom de Jimin et je suis tombé là-dessus. Courier du 17 février 2025. Choi Sehyun, 17 ans, élève boursier. Ils parlent d’une « chute depuis un bâtiment » et précisent que la police n’a rien relevé de suspect.\n\nQuelqu’un a trouvé la suite ? Après ça je tombe que sur des articles de cette semaine."
+  },
+  "rposts/rp_bamboo_board/comments/@bamboo_0861/body": {
+    "legacy": "faites défiler. le #0861 est daté du 17 fév. 2025 : « il a demandé de l’aide. il a demandé à l’école de le laisser partir. ils ont dit d’attendre. demandez-leur pourquoi. » c’était il y a un an. c’est qui « il » ?",
+    "display": "faites défiler. le #0861 est daté du 17 fév. 2025 : « il a demandé de l’aide. il a demandé au lycée de le laisser partir. ils ont dit d’attendre. demandez-leur pourquoi. » c’était il y a un an. c’est qui « il » ?"
   }
 }
