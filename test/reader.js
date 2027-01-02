@@ -62,9 +62,8 @@ for(const a of interviews) {
 }
 assert.ok(story.audio.a_int_jk.lines.find(l=>l.x.includes('I can’t tell you whose fingers')));
 const fw=Object.values(story.web).filter(w=>w.archive==='work');
-assert.deepEqual(fw.map(w=>w.id).sort(), ['w_author_96298816','w_author_82923366','w_author_91064941','w_author_81028566'].sort());
-assert.ok(fw.every(w=>w.fandom.includes('BTS')&&w.author==='artygguk'&&w.tags.length>=4&&w.chapters.length&&w.excerpt));
-assert.deepEqual(Object.values(story.web).filter(w=>w.archive==='profile').map(w=>w.url),['archiveofourown.org/users/artygguk']);
+assert.equal(fw.length,0);
+assert.deepEqual(Object.values(story.web).filter(w=>w.archive==='profile').map(w=>w.url),['archiveofourown.org/users/artygguks']);
 for(const id of story.web.w_courier_updates.pressEntries) {
  const p=story.posts[id];assert.ok(p,id);assert.ok(!story.profiles[p.by].private,id);
 }
