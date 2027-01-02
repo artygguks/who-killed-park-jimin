@@ -263,10 +263,6 @@
     "legacy": "Hoseok dit être allé à la bibliothèque après 21h puis avoir frappé à la porte de Jimin. Ses messages laissent des zones d'ombre, mais n'établissent pas sa présence sur le toit.",
     "display": "Hoseok dit être allé à la bibliothèque après 21 h puis avoir frappé à la porte de Jimin. Ses messages laissent des zones d'ombre, mais n'établissent pas sa présence sur le toit."
   },
-  "poi/poi_hoseok/lines/2/x": {
-    "legacy": "Dit être arrivé à la bibliothèque peu après 21h sans trouver Jimin. Lui écrit depuis le couloir devant sa chambre à 22h48. Aucune confirmation indépendante de ses déplacements entre ces deux messages.",
-    "display": "Dit être arrivé à la bibliothèque peu après 21 h sans trouver Jimin. Lui écrit depuis le couloir devant sa chambre à 22 h 48. Aucune confirmation indépendante de ses déplacements entre ces deux messages."
-  },
   "rposts/rp_photo_correction/comments/@photo_privacy/body": {
     "legacy": "Ça aurait été bien de mettre une petite note sur l'article lui-même aussi. Les gens partagent encore la première capture.",
     "display": "Ça aurait été bien de mettre cette note en haut de l'article. Les gens partagent encore la première capture."
@@ -290,5 +286,13 @@
   "rposts/rp_bamboo_board/comments/@bamboo_0861/body": {
     "legacy": "faites défiler. le #0861 est daté du 17 fév. 2025 : « il a demandé de l’aide. il a demandé à l’école de le laisser partir. ils ont dit d’attendre. demandez-leur pourquoi. » c’était il y a un an. c’est qui « il » ?",
     "display": "faites défiler. le #0861 est daté du 17 fév. 2025 : « il a demandé de l’aide. il a demandé au lycée de le laisser partir. ils ont dit d’attendre. demandez-leur pourquoi. » c’était il y a un an. c’est qui « il » ?"
+  },
+  "poi/poi_hoseok/lines/2/x": {
+    "legacy": "Dit être arrivé à la bibliothèque peu après 21h sans trouver Jimin. Lui écrit depuis le couloir devant sa chambre à 22h48. Aucune confirmation indépendante de ses déplacements entre ces deux messages.",
+    "display": "Dit être arrivé à la bibliothèque peu après 21 h sans trouver Jimin. Lui écrit à 22 h 48 depuis le couloir, devant la chambre de Jimin. Aucune confirmation indépendante de ses déplacements entre ces deux messages."
+  },
+  "rposts/rp_bamboo_board/body": {
+    "legacy": "Hanseong a une Bamboo Forest (forum de confessions anonymes). Le post #1184 date du 11 : « y a que moi qui ressens du soulagement ? ça me fait honte »\n\nLe post juste après : « supprime avant que quelqu’un fasse une capture »\n\nLes élèves savent quelque chose. On n’écrit pas ça après un accident.",
+    "display": "Hanseong a une Bamboo Forest (forum de confessions anonymes). Le post #1184 date du 11 : « y a que moi qui ressens du soulagement ? je m'en vante pas »\n\nLe post juste après : « supprime avant que quelqu’un fasse une capture »\n\nLes élèves savent quelque chose. On n’écrit pas ça après un accident."
   }
 }

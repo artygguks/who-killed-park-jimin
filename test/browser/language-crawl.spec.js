@@ -22,13 +22,16 @@ async function crawl(page) {
       while (w.nextNode()) {
         const n = w.currentNode, p = n.parentElement; if (!p || p.closest('script,style,#studio,[lang="en"],.arc-work,.arc')) continue;
         const t = same(n.data); if (t.length < 3) continue;
+        if (!known.has(t) && /\p{L}{3}/u.test(t) && !loose[t]) loose[t] = where;
         if (raw.test(t)) note('raw', t, where);
         if (english.has(t)) note('english', t, where + ' ' + english.get(t)); else if (words.test(t) && !/^[“«"]/.test(t) && (t.match(new RegExp(words, 'gi')) || []).length > 1) note('maybe', t, where);
       }
-      for (const el of os.querySelectorAll('[aria-label],[placeholder],[title],img[alt]')) for (const a of ['aria-label', 'placeholder', 'title', 'alt']) { const t = same(el.getAttribute(a) || ''); if (t && english.has(t)) note('english-' + a, t, where + ' ' + english.get(t)); if (raw.test(t)) note('raw-' + a, t, where); }
+      for (const el of os.querySelectorAll('[aria-label],[placeholder],[title],img[alt]')) for (const a of ['aria-label', 'placeholder', 'title', 'alt']) { const t = same(el.getAttribute(a) || ''); if (t && !known.has(t) && /\p{L}{3}/u.test(t) && !loose[t]) loose[t] = a + ' ' + where; if (t && english.has(t)) note('english-' + a, t, where + ' ' + english.get(t)); if (raw.test(t)) note('raw-' + a, t, where); }
       for (const im of os.querySelectorAll('img')) if (im.complete && !im.naturalWidth && im.getAttribute('src')) note('broken', im.getAttribute('src').slice(0, 120), where);
     };
     const skip = /^(back|home|restart|import|export|lang|setLang|erase|studio|call|dial|play|seek|speed|audio|wipe|reset|new|signout|extern)/i;
+    // LIST=1 also returns every visible string that no reviewed field accounts for.
+    const known = new Set(), loose = {}; for (const e of NS.catalog.entries().values()) for (const part of String(e[lang] || e.en).split('\n')) known.add(same(part)); for (const k of Object.keys(pack.ui.es)) known.add(same(NS.tr(k)));
     let screens = 0;
     for (const dv of Object.values(NS.ST.devices).filter(d => NS.devAuthorized(d.id))) {
       await new Promise(r => { ui.switchDevice(dv.id, r); setTimeout(r, 900); }); NS.D().unlocked = true; ui.renderAll(); await wait(60); look(dv.id + '/home');
@@ -54,7 +57,7 @@ async function crawl(page) {
         }
       }
     }
-    return { screens, found: Object.values(out) };
+    return { screens, found: Object.values(out), loose };
   });
 }
 (async () => {

@@ -423,7 +423,7 @@
     if (m.post) return { cls: 'share', html: NS.sharedPostCard(m, devId) };
     if (m.img) { var p = NS.rec('photos', m.img); return { cls: 'media', html: '<img src="' + h.photoUrl(m.img) + '" alt="' + esc(p && (p.alt || p.cap) || 'Photo') + '" data-a="openPhoto" data-id="' + esc(m.img) + '">' + (m.x ? '' : '') }; }
     if (m.aud) { return { cls: '', html: '<span class="audiomsg" data-a="openAudio" data-id="' + esc(m.aud) + '"><span class="pb">' + NS.ic.play.replace('width="24"', 'width="14"').replace('height="24"', 'height="14"') + '</span><span class="wv">' + waveBars(m.aud, 26) + '</span><span style="font-size:13px">' + NS.dur(P.dur(NS.rec('audio', m.aud))) + '</span></span>' }; }
-    if (m.doc) { var d = NS.rec('docs', m.doc); return { cls: '', html: '<span class="attach" data-a="openDoc" data-id="' + esc(m.doc) + '"><span class="ad">' + NS.ic.doc + '</span><span><b style="display:block;font-size:15px">' + esc(d ? d.title : 'Document') + '</b><span style="font-size:12px;opacity:.7">' + esc(d && d.kind ? d.kind.toUpperCase() : 'PDF') + '</span></span></span>' + (m.x ? '<div style="margin-top:6px">' + esc(m.x) + '</div>' : '') }; }
+    if (m.doc) { var d = NS.rec('docs', m.doc); return { cls: '', html: '<span class="attach" data-a="openDoc" data-id="' + esc(m.doc) + '"><span class="ad">' + NS.ic.doc + '</span><span><b style="display:block;font-size:15px">' + esc(d ? d.title : 'Document') + '</b><span style="font-size:12px;opacity:.7">' + esc(d && d.kind ? String(NS.catalog ? NS.field(d,'kind') : d.kind).toUpperCase() : 'PDF') + '</span></span></span>' + (m.x ? '<div style="margin-top:6px">' + esc(m.x) + '</div>' : '') }; }
     if (m.link) { var w = NS.rec('web', m.link); return { cls: '', html: '<span data-a="openLink" data-id="' + esc(m.link) + '" style="display:block"><b style="display:block">' + esc(w ? w.title : 'Link') + '</b><span style="font-size:13px;opacity:.75">' + esc(w ? (w.url || w.site) : '') + '</span></span>' + (m.x ? '<div style="margin-top:4px">' + esc(m.x) + '</div>' : '') }; }
     var t = m.x || '';
     if (/^(\p{Extended_Pictographic}|‍|️|\s){1,6}$/u.test(t) && t.trim().length <= 8) return { cls: 'emoji', html: esc(t) };
@@ -584,7 +584,7 @@
       if (r.v === 'album') {
         var ps = albumPhotos(devId, r.id);
         if (r.id === 'Hidden' && !hiddenOpen(devId)) return view(h.nav({ back: 'Albums' }) + '<div class="locked"><span class="lk">' + NS.ic.lock + '</span><b>Hidden album is locked</b>This album is protected on the device. The forensic copy can open it once the lab has the passcode.</div>');
-        return view(h.nav({ back: 'Albums', title: photoAlbumLabel(r.id) }) + '<div class="scroll">' + big(photoAlbumLabel(r.id), ps.length + ' item' + (ps.length === 1 ? '' : 's') + (r.id === 'Recently Deleted' ? ' · recovered by extraction' : '')) + grid(ps, r.id) + '</div>', { bottom: r.id !== 'Recently Deleted' });
+        return view(h.nav({ back: 'Albums', title: photoAlbumLabel(r.id) }) + '<div class="scroll">' + big(photoAlbumLabel(r.id), ps.length + ' item' + (ps.length === 1 ? '' : 's') + (r.id === 'Recently Deleted' ? NS.copy(' · recovered by extraction',' · récupéré par extraction',' · recuperado mediante extracción') : '')) + grid(ps, r.id) + '</div>', { bottom: r.id !== 'Recently Deleted' });
       }
       var tab = r.tab || 'library';
       var body;
@@ -929,7 +929,7 @@
       mon: function (el) { var r = ui.route(); r.m = el.dataset.m; r.d = null; NS.save(); ui.rerender(); },
       evt: function (el) {
         var e = NS.rec('cal', el.dataset.id); NS.viewed('cal', e.id);
-        ui.sheet({ title: 'Event', html: '<div style="padding:4px 4px 10px"' + h.lp('cal:' + e.id) + '><div style="font-size:24px;font-weight:700;line-height:1.2">' + esc(e.title) + '</div>' + (e.place ? '<div style="color:var(--label2);margin-top:4px">' + esc(e.place) + '</div>' : '') + '<div style="margin-top:12px;font-size:15px">' + esc(NS.longDate(e.start)) + '<br>' + esc(e.allDay ? 'All-day' : 'from ' + NS.hm(e.start) + (e.end ? ' to ' + NS.hm(e.end) : '')) + '</div>' + (e.notes ? '<div style="margin-top:14px;padding:12px;border-radius:14px;background:var(--fill2);white-space:pre-wrap;font-size:15px">' + esc(e.notes) + '</div>' : '') + '<button class="bigbtn sec" style="margin:16px 0 0;width:100%" data-a="evSave" data-id="' + esc(e.id) + '">' + (NS.isSaved('cal:' + e.id) ? 'Remove from Evidence' : 'Save to Evidence') + '</button></div>' });
+        ui.sheet({ title: 'Event', html: '<div style="padding:4px 4px 10px"' + h.lp('cal:' + e.id) + '><div style="font-size:24px;font-weight:700;line-height:1.2">' + esc(e.title) + '</div>' + (e.place ? '<div style="color:var(--label2);margin-top:4px">' + esc(e.place) + '</div>' : '') + '<div style="margin-top:12px;font-size:15px">' + esc(NS.longDate(e.start)) + '<br>' + esc(e.allDay ? 'All-day' : NS.copy('from ','de ','de ') + NS.hm(e.start) + (e.end ? NS.copy(' to ',' à ',' a ') + NS.hm(e.end) : '')) + '</div>' + (e.notes ? '<div style="margin-top:14px;padding:12px;border-radius:14px;background:var(--fill2);white-space:pre-wrap;font-size:15px">' + esc(e.notes) + '</div>' : '') + '<button class="bigbtn sec" style="margin:16px 0 0;width:100%" data-a="evSave" data-id="' + esc(e.id) + '">' + (NS.isSaved('cal:' + e.id) ? 'Remove from Evidence' : 'Save to Evidence') + '</button></div>' });
       }
     }
   };
@@ -1355,7 +1355,7 @@
       var op = !x.group && socialProfileOf(app, other[0]);
       var title = x.name || (op ? op.name : socialName(app, other[0]));
       var unread = isUnread(x, devId);
-      var who = m && m.f === c.dev.owner ? 'You: ' : (x.group && m ? socialName(app, m.f).split(' ')[0] + ': ' : '');
+      var who = m && m.f === c.dev.owner ? NS.copy('You: ','Vous : ','Tú: ') : (x.group && m ? socialName(app, m.f).split(' ')[0] + ': ' : '');
       var av = x.group ? h.avGroup(other, ig ? 56 : 48, x) : (op ? profAv(op.id, ig ? 56 : 48) : h.av(other[0], ig ? 56 : 48));
       if (ig) return '<button class="row dmrow' + (unread ? ' unread' : '') + '" data-a="dm" data-id="' + esc(x.id) + '">' + av +
         '<span class="rb"><span class="rh"><span class="rt">' + esc(title) + '</span></span><span class="rs"><span class="dm-prev">' + esc(who + msgPreview(m)) + '</span><span class="dm-t"> · ' + (m ? vb(agoShort(m.t, now)) : '') + '</span></span></span>' + (unread ? '<i class="dmdot"></i>' : '<span class="dm-cam">' + SI.camera + '</span>') + '</button>';
