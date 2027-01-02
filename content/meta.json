@@ -1417,6 +1417,60 @@
         "source": "https://commons.wikimedia.org/wiki/File:Homemade_Dosirak.jpg"
       }
     ],
+    "clockStages": [
+      {
+        "until": "req:r_last",
+        "max": "2026-02-11T17:30"
+      },
+      {
+        "until": "c:dl_leads",
+        "max": "2026-02-13T23:45"
+      },
+      {
+        "until": "ev:e_tae_phone|dev:taehyung|sehyun_stage",
+        "max": "2026-02-14T14:30"
+      },
+      {
+        "until": "req:r_sehyun",
+        "max": "2026-02-14T22:30"
+      },
+      {
+        "until": "file2025_requested|phase:5",
+        "max": "2026-02-18T15:00"
+      },
+      {
+        "until": "phase:5",
+        "max": "2026-02-19T23:30"
+      },
+      {
+        "until": "footage_delivered",
+        "max": "2026-02-21T02:30"
+      },
+      {
+        "until": "req:r_contra",
+        "max": "2026-03-03T17:00"
+      },
+      {
+        "until": "req:r_family",
+        "max": "2026-03-04T00:30"
+      },
+      {
+        "until": "fullext",
+        "max": "2026-03-04T12:45"
+      },
+      {
+        "until": "deduced",
+        "max": "2026-03-04T23:30"
+      },
+      {
+        "until": "askwhich",
+        "max": "2026-03-13T23:35"
+      },
+      {
+        "until": "ending:canon|ending:alt",
+        "max": "2026-03-13T23:55"
+      }
+    ],
     "localizedEdits": {
       "audio/a_vm_appa/lines/0/x": {
         "fr": {
@@ -1497,61 +1551,17 @@
           "source": "🧡",
           "value": "🧡"
         }
+      },
+      "profiles/pf_sehyun/bio": {
+        "fr": {
+          "source": "hanseong / robotics 🏗️",
+          "value": "hanseong / robotique 🏗️"
+        },
+        "es": {
+          "source": "hanseong / robotics 🏗️",
+          "value": "hanseong / robótica 🏗️"
+        }
       }
-    },
-    "clockStages": [
-      {
-        "until": "req:r_last",
-        "max": "2026-02-11T17:30"
-      },
-      {
-        "until": "c:dl_leads",
-        "max": "2026-02-13T23:45"
-      },
-      {
-        "until": "ev:e_tae_phone|dev:taehyung|sehyun_stage",
-        "max": "2026-02-14T14:30"
-      },
-      {
-        "until": "req:r_sehyun",
-        "max": "2026-02-14T22:30"
-      },
-      {
-        "until": "file2025_requested|phase:5",
-        "max": "2026-02-18T15:00"
-      },
-      {
-        "until": "phase:5",
-        "max": "2026-02-19T23:30"
-      },
-      {
-        "until": "footage_delivered",
-        "max": "2026-02-21T02:30"
-      },
-      {
-        "until": "req:r_contra",
-        "max": "2026-03-03T17:00"
-      },
-      {
-        "until": "req:r_family",
-        "max": "2026-03-04T00:30"
-      },
-      {
-        "until": "fullext",
-        "max": "2026-03-04T12:45"
-      },
-      {
-        "until": "deduced",
-        "max": "2026-03-04T23:30"
-      },
-      {
-        "until": "askwhich",
-        "max": "2026-03-13T23:35"
-      },
-      {
-        "until": "ending:canon|ending:alt",
-        "max": "2026-03-13T23:55"
-      }
-    ]
+    }
   }
 }
