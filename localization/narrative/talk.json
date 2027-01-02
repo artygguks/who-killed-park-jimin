@@ -18,12 +18,12 @@
       },
       "opts/1/then/0/x": {
         "source": "You mean that.",
-        "es": "¿Lo dices en serio?",
+        "es": "Lo dices en serio.",
         "fr": "Tu le penses vraiment."
       },
       "opts/1/then/1/x": {
         "source": "I’ll be at my desk at nine. I’d rather it was you than anyone else.",
-        "es": "Estaré en mi escritorio a las nueve. Prefiero que seas tú.",
+        "es": "A las nueve estaré en mi mesa. Prefiero que seas tú.",
         "fr": "Je serai à mon bureau à neuf heures. Je préfère que ce soit toi."
       },
       "opts/1/then/2/x": {
@@ -70,7 +70,7 @@
       },
       "opts/1/then/1/x": {
         "source": "It’s in his calendar.",
-        "es": "Lo vi en su calendario.",
+        "es": "Está en su calendario.",
         "fr": "C’est dans son agenda."
       },
       "opts/1/then/2/x": {
@@ -162,7 +162,7 @@
       "opts/0/label": {
         "source": "The unit camera was late. I didn’t want to wait.",
         "es": "La cámara de la unidad tardaba en llegar. No quise esperar.",
-        "fr": "L’appareil du service tardait à arriver. Je ne voulais pas attendre."
+        "fr": "L’appareil du service était toujours pas là. J’avais pas envie d’attendre."
       },
       "opts/0/then/0/x": {
         "source": "That’s what I told the Chief.",
