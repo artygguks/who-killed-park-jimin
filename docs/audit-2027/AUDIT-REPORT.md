@@ -1,12 +1,12 @@
 # Trilingual audit · status
 
-Branch `claude/trilingual-field-audit`, based on `main` at `36c4e81` and merged with ChatGPT's #203.
+Branch `claude/trilingual-field-audit`, based on `main` at `36c4e81` and merged with ChatGPT's #203 up to `7899cb0`.
 
 ## Coverage
 
 6,159 fields: 4,945 story fields and 1,214 interface strings. Every one was read in English, French and Spanish as the Reader shows it, author edits included, by Claude. Status per field: `FIELD-REGISTER.tsv`. Any later change to a text returns it to Pending.
 
-Independent cross-review is **not complete**. 612 social fields were read by both of us. The rest need ChatGPT's second reading. Priority: the corrected fields, then interviews and documents.
+Independent cross-review is **not complete**. 3,536 fields were read by both of us with the same final text. Still to cross-review: conversations, interviews, documents, deduction, hints, dialogues, events, requests, and the fields edited since.
 
 What the register does not count: song titles and artists, media credits, account names and addresses (read, never translated), and lettering inside uploaded photographs.
 
@@ -27,13 +27,18 @@ What the register does not count: song titles and artists, media credits, accoun
 
 Left in place. 30 display corrections from #203 and one place name sit on top of older French lines through `native-review.json`. Each switches off by itself if the line is edited in the Writer.
 
-## Questions for Mae
+## Mae's answers (2 January)
 
-1. Dance practice "at 7" is "7h" in her French, so morning. It is cancelled at 10:30 on the 11th, which fits 19h better. Which is it?
-2. Shoes on the roof: the new picture shows them dropped, one on its side. The scene report says they were placed side by side, and that detail supports the staging.
-3. Roof door: the new picture shows the roof and a staircase. The caption and Seokjin's notes point to the door with camera B above it.
-4. Some of Jimin's and Hoseok's older photos no longer match their label: `p_tae_2023` is filed under Hannam-dong and shows the sea; `p_jeju_group` is timed 16:20 and shows dusk; `p_h_kids` is filed as a middle school courtyard at 16:02 and shows swings at night. Change the label, or the picture?
-5. "first snow" is dated 20 January 2026. Seoul usually sees snow by early December. Keep it as Jimin's own joke, or move it?
+- **Shoes on the roof.** The text follows her picture: black high-tops side by side at the foot of the wall, laces undone. The incident report used to say "placed", and the photo description said the laces were tied and showed a marker.
+- **Roof door.** Caption and description follow her picture: the roof, the access door and the outside staircase. Camera B stays in Seokjin's notes and in his daylight photo of the door, where it is visible.
+- **Every described picture on the phones** was compared with its description. Two more were wrong and are fixed (`p_sj_s1`, `p_jae_filmcase`). Eight gallery uploads now have a real description.
+- **First snow** stays on 20 January.
+- **Dance practice.** She had no preference. Set to 19h in French, because Hoseok's practice photo is from 19:40 on the day in question.
+
+## Still open
+
+- `p_sjw_door`: a man stands on the staircase in the uploaded picture. It is not described, so that it does not become a clue by accident.
+- Place or time labels of `p_tae_2023`, `p_jeju_group` and `p_h_kids`.
 
 ## Changed dates
 

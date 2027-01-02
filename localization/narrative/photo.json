@@ -393,7 +393,7 @@
       },
       "alt": {
         "source": "A screenshot of white text on black: “if anyone asks: we were in my room. movie. pizza. mingyu left at 12. same story. no extras.”",
-        "es": "Captura de texto blanco sobre fondo negro. «por si preguntan estábamos en mi cuarto. peli. pizza. mingyu se fue a las 12. todos lo mismo. ni una palabra más».",
+        "es": "Captura de texto blanco sobre fondo negro. «por si preguntan estábamos en mi cuarto. peli. pizza. mingyu se fue a medianoche. misma versión. nada más».",
         "fr": "Capture d’écran, texte blanc sur fond noir. « si on nous demande on était dans ma chambre. film. pizza. mingyu est parti à minuit. même version. on rajoute rien. »"
       }
     },
@@ -830,16 +830,16 @@
         "fr": "Académie Hanseong · Toit du bâtiment principal"
       },
       "alt": {
-        "source": "A pair of dark sneakers placed side by side at the foot of the roof wall, laces tied. Evidence marker 3.",
-        "es": "Dos zapatillas oscuras, una al lado de la otra, al pie del muro de la azotea. Cordones atados. Marcador 3.",
-        "fr": "Une paire de baskets foncées posées côte à côte au pied du mur du toit, lacets noués. Repère n° 3."
+        "source": "A pair of worn black high-top sneakers, side by side at the foot of the roof wall, laces undone.",
+        "es": "Unas zapatillas altas negras, gastadas, una al lado de la otra al pie del muro de la azotea. Cordones sueltos.",
+        "fr": "Une paire de baskets montantes noires, usées, côte à côte au pied du mur du toit, lacets défaits."
       }
     },
     "p_sjw_door": {
       "cap": {
-        "source": "Scene 4 · roof access door (unlocked) · camera B",
-        "es": "Escena 4 · puerta de acceso a la azotea sin cerrar con llave · cámara B",
-        "fr": "Scène 4 · porte d'accès au toit (non verrouillée) · caméra B"
+        "source": "Scene 4 · roof, access door and outside stairs (door unlocked)",
+        "es": "Escena 4 · azotea, puerta de acceso y escalera exterior (puerta sin cerrar con llave)",
+        "fr": "Scène 4 · toit, porte d'accès et escalier extérieur (porte non verrouillée)"
       },
       "place": {
         "source": "Hanseong Academy · Main Building, 6F",
@@ -847,9 +847,9 @@
         "fr": "Académie Hanseong · bâtiment principal, 6e étage"
       },
       "alt": {
-        "source": "The roof access door with a camera above it whose status light is off.",
-        "es": "Puerta de acceso a la azotea. El indicador de la cámara situada encima está apagado.",
-        "fr": "Au-dessus de la porte d’accès au toit, le voyant de la caméra est éteint."
+        "source": "The roof at night, lit tower blocks beyond the railing. On the right, the access door, behind a metal outside staircase.",
+        "es": "La azotea de noche, con edificios iluminados detrás de la barandilla. A la derecha, la puerta de acceso, detrás de una escalera exterior metálica.",
+        "fr": "Le toit de nuit, les immeubles éclairés derrière la rambarde. À droite, la porte d’accès, derrière un escalier extérieur en métal."
       }
     },
     "p_sjw_wall": {
@@ -893,9 +893,9 @@
         "fr": "Favoris"
       },
       "alt": {
-        "source": "A teenage boy crouching beside a small child holding a paper crown.",
-        "es": "Un adolescente agachado junto a un niño que sostiene una corona de papel.",
-        "fr": "Un adolescent est accroupi à côté d’un petit garçon qui tient une couronne en papier."
+        "source": "A teenage boy and a small child sitting on the floor, seen from behind, in front of a birthday cake. The child holds his paper crown on his head.",
+        "es": "Un adolescente y un niño pequeño sentados en el suelo, de espaldas, frente a una tarta de cumpleaños. El niño se sujeta la corona de papel en la cabeza.",
+        "fr": "Un adolescent et un petit garçon assis par terre, de dos, devant un gâteau d’anniversaire. Le petit tient sa couronne en papier sur sa tête."
       }
     },
     "p_sj_s2": {
@@ -1048,7 +1048,7 @@
     "p_nj_letter": {
       "cap": {
         "source": "left on his desk, under the badge",
-        "es": "lo dejó en su escritorio, debajo de la placa",
+        "es": "dejada en su escritorio, debajo de la placa",
         "fr": "laissée sur son bureau, sous son insigne"
       },
       "place": {
@@ -1412,7 +1412,7 @@
       "alt": {
         "source": "SPOTTED  same designer bag since september and it's a shopping bag. minho do you need us to start a collection",
         "es": "VISTO  desde septiembre con el mismo bolso de marca y resulta que es la bolsa de la tienda. minho hacemos una colecta o qué",
-        "fr": "APERÇU  le même sac de luxe depuis septembre et c’est le sac en papier de la boutique. minho on ouvre une cagnotte ?"
+        "fr": "VU AU LYCÉE  le même sac de marque depuis septembre alors que c'est juste le sac du magasin. minho on lance une cagnotte ?"
       }
     },
     "p6_u2": {
@@ -1433,7 +1433,7 @@
       "alt": {
         "source": "WELCOME BACK  seoyoung was apparently telling the first years where they were and weren't allowed to sit at orientation",
         "es": "BIENVENIDOS  parece que en la reunión de bienvenida seoyoung les iba diciendo a los de primero dónde podían sentarse y dónde no",
-        "fr": "BONNE RENTRÉE  paraît qu’à la réunion d’accueil seoyoung expliquait aux secondes où ils avaient le droit de s’asseoir ou pas"
+        "fr": "BONNE RENTRÉE  apparemment seoyoung disait aux nouveaux où ils pouvaient s'asseoir ou pas pendant l'intégration"
       }
     },
     "p6_u5": {
@@ -1447,7 +1447,7 @@
       "alt": {
         "source": "FUNDRAISER TEA  someone said yuna was asking to be credited on every poster after showing up to one rehearsal",
         "es": "SALSEO DE LA FIESTA  nos dicen que yuna quería que pusieran su nombre en todos los carteles después de ir a un solo ensayo",
-        "fr": "POTINS DE LA SOIRÉE  on nous dit que yuna aurait demandé son nom sur toutes les affiches après être venue à une seule répétition"
+        "fr": "POTINS DE LA KERMESSE  quelqu'un dit que yuna voulait son nom sur toutes les affiches après être venue à une seule répète"
       }
     },
     "p6_u7": {
@@ -1461,7 +1461,7 @@
       "alt": {
         "source": "STUDIO B  word is hoseok already knows who's getting front row before auditions even start. why bother showing up if you're not in the gc",
         "es": "ESTUDIO B  dicen que hoseok ya sabe quién va en primera fila y todavía no han empezado las audiciones. si no estás en el grupo para qué vas a ir",
-        "fr": "STUDIO B  paraît que hoseok sait déjà qui sera au premier rang alors que les auditions ont même pas commencé. si t’es pas dans le groupe ça sert à quoi de venir"
+        "fr": "STUDIO B  apparemment hoseok sait déjà qui sera devant avant même les auditions. pourquoi se déplacer si t'es pas dans le groupe"
       }
     },
     "p6_cl1": {
@@ -1604,9 +1604,9 @@
         "fr": "pellicule à finir"
       },
       "alt": {
-        "source": "A roll of photographic film.",
-        "es": "Un rollo de película fotográfica.",
-        "fr": "Une pellicule photo."
+        "source": "An open camera bag with cameras and a yellow film canister.",
+        "es": "Una bolsa abierta con cámaras y un bote amarillo de carrete.",
+        "fr": "Une sacoche ouverte avec des appareils photo et une boîte de pellicule jaune."
       },
       "albums/0": {
         "source": "Recents",
@@ -2435,7 +2435,7 @@
       "alt": {
         "source": "Taehyung with glasses, eyes closed, leaning against a post.",
         "es": "Taehyung con gafas, apoyado en un poste con los ojos cerrados.",
-        "fr": "Taehyung en lunettes, les yeux fermés, appuyé contre un poteau."
+        "fr": "Taehyung avec des lunettes, les yeux fermés, appuyé contre un poteau."
       }
     },
     "p_ta_preview_read": {
@@ -2554,7 +2554,7 @@
       "alt": {
         "source": "FRIDAY ROUNDUP  someone spent the whole week bragging about a date and got left on read at the station",
         "es": "RESUMEN DEL VIERNES  toda la semana presumiendo de que tenía una cita para acabar en visto en la estación",
-        "fr": "RÉCAP DU VENDREDI  une semaine à se vanter d’avoir un date pour finir en vu à la gare"
+        "fr": "LE BILAN DU VENDREDI  quelqu'un a passé la semaine à se vanter d'un date pour finir par se prendre un vu à la gare"
       }
     },
     "p_unfiltered_extra_4": {
@@ -2568,7 +2568,7 @@
       "alt": {
         "source": "CLOSE FRIENDS LEAK  you can't post a crying selfie calling everyone fake and then ask the same people to go out on saturday",
         "es": "FILTRACIÓN DE MEJORES AMIGOS  no puedes subir un selfi llorando diciendo que todos son unos falsos y después pedirles a los mismos que salgan contigo el sábado",
-        "fr": "FUITE AMIS PROCHES  tu peux pas poster un selfie en pleurs en disant que tout le monde est faux et proposer aux mêmes gens de sortir samedi"
+        "fr": "LEAK CLOSE FRIENDS  tu peux pas poster un selfie en pleurs en traitant tout le monde d'hypocrites puis proposer aux mêmes personnes de sortir samedi"
       }
     },
     "p_unfiltered_extra_6": {
@@ -2587,9 +2587,9 @@
     },
     "p_gallery_jimin_library_extra": {
       "alt": {
-        "source": "Instagram photo",
-        "es": "Foto de Instagram",
-        "fr": "Photo Instagram"
+        "source": "Someone in a green knitted jumper, earphones in, holding a small cup of coffee.",
+        "es": "Alguien con un jersey verde de punto, auriculares y un vasito de café en la mano.",
+        "fr": "Quelqu’un en pull vert tricoté, des écouteurs, un petit gobelet de café à la main."
       },
       "albums/0": {
         "source": "Recents",
@@ -2599,9 +2599,9 @@
     },
     "p_gallery_jimin_birthday_extra": {
       "alt": {
-        "source": "Instagram photo",
-        "es": "Foto de Instagram",
-        "fr": "Photo Instagram"
+        "source": "Two friends laughing under red light, blurred by movement.",
+        "es": "Dos amigos riéndose bajo una luz roja, movidos.",
+        "fr": "Deux amis qui rient sous une lumière rouge, flous à cause du mouvement."
       },
       "albums/0": {
         "source": "Recents",
@@ -2611,9 +2611,9 @@
     },
     "p_gallery_hoseok_tteok": {
       "alt": {
-        "source": "Instagram photo",
-        "es": "Foto de Instagram",
-        "fr": "Photo Instagram"
+        "source": "Five cups of tteokbokki held together.",
+        "es": "Cinco vasos de tteokbokki juntos.",
+        "fr": "Cinq gobelets de tteokbokki réunis."
       },
       "albums/0": {
         "source": "Recents",
@@ -2623,9 +2623,9 @@
     },
     "p_gallery_hoseok_food": {
       "alt": {
-        "source": "Instagram photo",
-        "es": "Foto de Instagram",
-        "fr": "Photo Instagram"
+        "source": "Kimbap and a corn dog on a tray, with an iced drink.",
+        "es": "Kimbap y un corn dog en una bandeja, con una bebida fría.",
+        "fr": "Des kimbap et un corn dog sur un plateau, avec une boisson glacée."
       },
       "albums/0": {
         "source": "Recents",
@@ -2635,9 +2635,9 @@
     },
     "p_gallery_jaehyun_night": {
       "alt": {
-        "source": "Instagram photo",
-        "es": "Foto de Instagram",
-        "fr": "Photo Instagram"
+        "source": "Blurry city lights at night, seen from the passenger seat.",
+        "es": "Luces borrosas de la ciudad de noche, vistas desde el asiento del copiloto.",
+        "fr": "Les lumières floues de la ville, la nuit, depuis le siège passager."
       },
       "albums/0": {
         "source": "Recents",
@@ -2647,9 +2647,9 @@
     },
     "p_gallery_jaehyun_window": {
       "alt": {
-        "source": "Instagram photo",
-        "es": "Foto de Instagram",
-        "fr": "Photo Instagram"
+        "source": "Evening sun on a staircase beside tall windows.",
+        "es": "El sol de la tarde en una escalera junto a unos ventanales.",
+        "fr": "Le soleil du soir sur un escalier, près de grandes fenêtres."
       },
       "albums/0": {
         "source": "Recents",
@@ -2659,9 +2659,9 @@
     },
     "p_gallery_jaehyun_fit": {
       "alt": {
-        "source": "Instagram photo",
-        "es": "Foto de Instagram",
-        "fr": "Photo Instagram"
+        "source": "Jaehyun sitting on wide steps, reading a magazine.",
+        "es": "Jaehyun sentado en unos escalones anchos, leyendo una revista.",
+        "fr": "Jaehyun assis sur de larges marches, en train de lire un magazine."
       },
       "albums/0": {
         "source": "Recents",
@@ -2671,9 +2671,9 @@
     },
     "p_gallery_jaehyun_cafe": {
       "alt": {
-        "source": "Instagram photo",
-        "es": "Foto de Instagram",
-        "fr": "Photo Instagram"
+        "source": "An iced matcha, a notebook, a small camera and sunglasses on a café table.",
+        "es": "Un matcha con hielo, una libreta, una cámara pequeña y unas gafas de sol en la mesa de una cafetería.",
+        "fr": "Un matcha glacé, un carnet, un petit appareil photo et des lunettes de soleil sur une table de café."
       },
       "albums/0": {
         "source": "Recents",
@@ -2684,7 +2684,7 @@
     "p_j_y_shot1": {
       "alt": {
         "source": "Screenshot of Jimin’s chat with “Y.”, 19 July 2024. Three messages from Y., 23:41–23:44: “she's not waking up properly” · “it's what i brought. it's mine” · “if anyone asks i was never here tonight”.",
-        "es": "Captura del chat de Jimin con «Y.» del 19 de julio de 2024. Tres mensajes de Y. entre las 23:41 y las 23:44: «no se despierta bien» · «es lo que traje yo. es mío» · «si preguntan yo no estuve aquí esta noche».",
+        "es": "Captura del chat de Jimin con «Y.» del 19 de julio de 2024. Tres mensajes de Y. entre las 23:41 y las 23:44: «no termina de despertarse» · «es lo que traje yo. es mío» · «si preguntan yo no estuve aquí esta noche».",
         "fr": "Capture de la conversation de Jimin avec « Y. », 19 juillet 2024. Trois messages de Y., 23 h 41–23 h 44 : « elle se réveille pas vraiment » · « c’est moi qui l’ai apporté. c’est à moi » · « si on vous demande j’étais pas là ce soir »."
       }
     },
@@ -2762,7 +2762,7 @@
       "alt": {
         "source": "A screenshot of an almost full phone storage screen.",
         "es": "Captura de la pantalla de almacenamiento de un teléfono casi lleno.",
-        "fr": "Une capture de l’écran de stockage, presque plein."
+        "fr": "Capture de l’écran de stockage d’un téléphone presque saturé."
       },
       "albums/0": {
         "source": "Recents",

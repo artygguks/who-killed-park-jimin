@@ -130,5 +130,109 @@
   "rposts/rp_noticeboard/title": {
     "legacy": "Quelqu’un est passé au hall A aujourd’hui ?",
     "display": "Quelqu’un est passé au bâtiment A aujourd’hui ?"
+  },
+  "playlists/pl_t_home/description": {
+    "legacy": "le mur entre les deux chambres est vraiment pas épais",
+    "display": "assez calme pour que ça s'entende pas dans la chambre d'à côté"
+  },
+  "notes/n_j_unis/body": {
+    "legacy": "**SNU** commerce — entretien 13/2\nyonsei en secours\nétranger ? papa dit non (image)\n\nce serait bien que quelqu'un me demande ce que je veux vraiment faire",
+    "display": "**SNU** commerce — entretien 13/2\nyonsei plan b\nétranger ? papa dit non (image)\n\nce serait bien que quelqu'un me demande ce que je veux vraiment faire"
+  },
+  "notes/n_h_apps/body": {
+    "legacy": "SNU (mdr)\nKyung Hee — danse\nDankook — secours\n\njimin : « tu te débrouilleras »\n\nchercher les dates limites de candidature",
+    "display": "SNU (mdr)\nKyung Hee — danse\nDankook — plan b\n\njimin : « tu te débrouilleras »\n\nchercher les dates limites de candidature"
+  },
+  "notes/n_s_goals/body": {
+    "legacy": "[x] olympiades régionales\n[x] camp KAIST !!!\n[ ] moyenne 3,9 (3,7 minimum)\n[ ] pont qui tient 10 kg\n[ ] emmener maman quelque part\n[ ] sushis avec hyung. C'EST MOI QUI PAIE",
+    "display": "[x] olympiades régionales\n[x] camp KAIST !!!\n[ ] GPA 3,9 (3,7 minimum)\n[ ] pont qui tient 10 kg\n[ ] emmener maman quelque part\n[ ] sushis avec hyung. C'EST MOI QUI PAIE"
+  },
+  "notes/n_daily_t_camera/body": {
+    "legacy": "[ ] nettoyer l'objectif\n[ ] batterie de secours ?\n[ ] anciens négatifs à scanner\n[ ] bouchon de l'objectif. y penser",
+    "display": "[ ] objectif\n[ ] batterie de secours ?\n[ ] anciens négatifs à scanner\n[ ] bouchon de l'objectif. surtout pas l'oublier"
+  },
+  "notes/n_daily_t_food/body": {
+    "legacy": "riz sauté aux œufs\nmiso\nles pâtes à la tomate de l'autre fois\n\ndosage eau autocuiseur ??",
+    "display": "riz sauté aux œufs\nmiso\nles pâtes à la tomate de l'autre fois\n\ncombien d'eau pour le cuiseur à riz ??"
+  },
+  "cal/ev_returncopy/notes": {
+    "legacy": "apporter les deux exemplaires de la demande de transfert. demander à mme seo de dater et signer le mien",
+    "display": "apporter les deux exemplaires de la demande de transfert. demander à mme seo de tamponner et signer le mien"
+  },
+  "photos/p6_u1/gen/text": {
+    "legacy": "VU AU LYCÉE\n\nle même sac de marque depuis septembre alors que c'est un sac en papier. minho on lance une cagnotte ?",
+    "display": "VU AU LYCÉE\n\nle même sac de marque depuis septembre alors que c'est juste le sac du magasin. minho on lance une cagnotte ?"
+  },
+  "photos/p6_u4/gen/text": {
+    "legacy": "BONNE RENTRÉE\n\napparemment seoyoung disait aux nouveaux où ils avaient le droit de s'asseoir pendant l'intégration",
+    "display": "BONNE RENTRÉE\n\napparemment seoyoung disait aux nouveaux où ils pouvaient s'asseoir ou pas pendant l'intégration"
+  },
+  "photos/p6_u6/gen/text": {
+    "legacy": "LES GOSSIPS DE LA KERMESSE\n\nquelqu'un dit que yuna voulait son nom sur toutes les affiches après être venue à une seule répète",
+    "display": "POTINS DE LA KERMESSE\n\nquelqu'un dit que yuna voulait son nom sur toutes les affiches après être venue à une seule répète"
+  },
+  "photos/p6_u8/gen/text": {
+    "legacy": "STUDIO B\n\napparemment hoseok sait déjà qui sera devant avant même les auditions. pourquoi se déplacer si t'es pas dans le gc",
+    "display": "STUDIO B\n\napparemment hoseok sait déjà qui sera devant avant même les auditions. pourquoi se déplacer si t'es pas dans le groupe"
+  },
+  "photos/p_unfiltered_extra_3/gen/text": {
+    "legacy": "LE BILAN DU VENDREDI\n\nquelqu'un a passé la semaine à se vanter d'un date pour finir laissé en vu à la gare",
+    "display": "LE BILAN DU VENDREDI\n\nquelqu'un a passé la semaine à se vanter d'un date pour finir par se prendre un vu à la gare"
+  },
+  "photos/p_unfiltered_extra_5/gen/text": {
+    "legacy": "FUITE CLOSE FRIENDS\n\ntu peux pas poster un selfie en pleurs en traitant tout le monde d'hypocrites puis proposer aux mêmes personnes de sortir samedi",
+    "display": "LEAK CLOSE FRIENDS\n\ntu peux pas poster un selfie en pleurs en traitant tout le monde d'hypocrites puis proposer aux mêmes personnes de sortir samedi"
+  },
+  "photos/p6_u1/alt": {
+    "legacy": "VU AU LYCÉE  le même sac de marque depuis septembre alors que c'est un sac en papier. minho on lance une cagnotte ?",
+    "display": "VU AU LYCÉE  le même sac de marque depuis septembre alors que c'est juste le sac du magasin. minho on lance une cagnotte ?"
+  },
+  "photos/p6_u4/alt": {
+    "legacy": "BONNE RENTRÉE  apparemment seoyoung disait aux nouveaux où ils avaient le droit de s'asseoir pendant l'intégration",
+    "display": "BONNE RENTRÉE  apparemment seoyoung disait aux nouveaux où ils pouvaient s'asseoir ou pas pendant l'intégration"
+  },
+  "photos/p6_u6/alt": {
+    "legacy": "LES GOSSIPS DE LA KERMESSE  quelqu'un dit que yuna voulait son nom sur toutes les affiches après être venue à une seule répète",
+    "display": "POTINS DE LA KERMESSE  quelqu'un dit que yuna voulait son nom sur toutes les affiches après être venue à une seule répète"
+  },
+  "photos/p6_u8/alt": {
+    "legacy": "STUDIO B  apparemment hoseok sait déjà qui sera devant avant même les auditions. pourquoi se déplacer si t'es pas dans le gc",
+    "display": "STUDIO B  apparemment hoseok sait déjà qui sera devant avant même les auditions. pourquoi se déplacer si t'es pas dans le groupe"
+  },
+  "photos/p_unfiltered_extra_3/alt": {
+    "legacy": "LE BILAN DU VENDREDI  quelqu'un a passé la semaine à se vanter d'un date pour finir laissé en vu à la gare",
+    "display": "LE BILAN DU VENDREDI  quelqu'un a passé la semaine à se vanter d'un date pour finir par se prendre un vu à la gare"
+  },
+  "photos/p_unfiltered_extra_5/alt": {
+    "legacy": "FUITE CLOSE FRIENDS  tu peux pas poster un selfie en pleurs en traitant tout le monde d'hypocrites puis proposer aux mêmes personnes de sortir samedi",
+    "display": "LEAK CLOSE FRIENDS  tu peux pas poster un selfie en pleurs en traitant tout le monde d'hypocrites puis proposer aux mêmes personnes de sortir samedi"
+  },
+  "mails/ml_j_wellness/body": {
+    "legacy": "Chers élèves, chers parents, chers personnels,\n\nÀ la suite du décès récent d'un élève, le lycée met en place un programme de soutien entre pairs et élargit les horaires de permanence psychologique.\n\nLa pression scolaire concerne les élèves de tous les milieux. Hanseong reste attaché à offrir un environnement propice à leur bien-être.\n\nKang Minho, proviseur",
+    "display": "Chers élèves, chers parents, chers membres du personnel,\n\nÀ la suite du décès récent d'un élève, le lycée met en place un programme d'entraide entre élèves et élargit les horaires de permanence psychologique.\n\nLa pression scolaire touche tous les élèves, quel que soit leur milieu. Hanseong s'engage à leur offrir un cadre d'apprentissage propice à leur bien-être.\n\nKang Minho, proviseur"
+  },
+  "mails/ml_sjw_reports/body": {
+    "legacy": "Les deux versions en pièce jointe.\n\nIl faut que l'une soit prête à être transmise au chef demain à neuf heures.",
+    "display": "Les deux versions en pièce jointe.\n\nIl m’en faut une prête à envoyer au commissaire demain à neuf heures."
+  },
+  "mails/ml_daily_j_library/body": {
+    "legacy": "Bonjour Jimin,\n\nL'un de vos emprunts arrive bientôt à échéance. Pour le prolonger, connectez-vous au portail étudiant et ouvrez la rubrique Mes emprunts. Le renouvellement est possible si l'ouvrage n'a pas été réservé par un autre lecteur.\n\nBibliothèque Hanseong",
+    "display": "Bonjour Jimin,\n\nLa date de retour d'un de vos emprunts approche. Pour le prolonger, connectez-vous au portail étudiant et ouvrez la rubrique Mes emprunts. Le renouvellement est possible si l'ouvrage n'a pas été réservé par un autre lecteur.\n\nBibliothèque Hanseong"
+  },
+  "mails/ml_daily_nj_training/body": {
+    "legacy": "Chers collègues,\n\nLe guide actualisé de rédaction des rapports a été mis en ligne sur le portail de formation interne. Les éditions précédentes restent consultables dans la rubrique Archives.\n\nService formation",
+    "display": "Chers collègues,\n\nLe guide actualisé de rédaction des rapports a été mis en ligne sur le portail de formation interne. Les éditions précédentes restent consultables dans la rubrique Archives.\n\nService de formation"
+  },
+  "web/w_courier_home/body": {
+    "legacy": "L'actualité de Séoul depuis 1952.\nMairie · Éducation · Transports · Actualités locales",
+    "display": "Information indépendante à Séoul depuis 1952.\nMairie · Éducation · Transports · Actualités locales"
+  },
+  "web/w_sorae/body": {
+    "legacy": "**Horaires**\nDéjeuner 11h30–14h30 | Dîner 17h30–22h\nFermé le lundi.\n\n**Réservations**\nSalons privés de 4 à 10 couverts. Réservation par téléphone. Pour le samedi soir, nous vous conseillons de réserver au moins une semaine à l'avance.\n\nUn anniversaire ? Prévenez-nous à la réservation si vous apportez un gâteau. Nous pourrons le conserver au frais jusqu'à votre arrivée.",
+    "display": "**Horaires**\nDéjeuner 11h30–14h30 | Dîner 17h30–22h\nFermé le lundi.\n\n**Réservations**\nSalons privés de 4 à 10 couverts. Réservation par téléphone. Pour le samedi soir, nous vous conseillons de réserver au moins une semaine à l'avance.\n\nUn anniversaire ? Prévenez-nous à la réservation si vous apportez un gâteau. Nous pourrons le conserver au frais jusqu'à ce que votre table soit prête."
+  },
+  "web/w_hanseong_film/body": {
+    "legacy": "**Projection d'hiver · 6 février, 18h · bâtiment A**\n\nL'option cinéma invite les familles et les élèves à une soirée de courts-métrages.\n\nProgramme : « Windows », de Kim Taehyung (terminale), court-métrage composé de photographies argentiques prises dans les bus, à la bibliothèque et sur le trajet depuis l'entrée ouest au cours d'un trimestre. Deux documentaires d'élèves de première suivront.\n\nEntrée libre.",
+    "display": "**Projection d'hiver · 6 février, 18h · bâtiment A**\n\nL'option cinéma invite les familles et les élèves à une soirée de courts-métrages.\n\nProgramme : « Windows », de Kim Taehyung (terminale), court-métrage composé de photographies argentiques au format 35 mm prises dans les bus, à la bibliothèque et sur le trajet depuis l'entrée ouest au cours d'un trimestre. Deux documentaires d'élèves de première suivront.\n\nEntrée libre."
   }
 }

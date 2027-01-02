@@ -209,7 +209,7 @@
     "n_tae_letter": {
       "lock/hint": {
         "source": "the night it happened",
-        "es": "la noche que pasó",
+        "es": "la noche en que pasó",
         "fr": "la nuit où c’est arrivé"
       },
       "lock/help/0": {
@@ -254,7 +254,7 @@
       "lock/help/1": {
         "source": "Case Files, admin wing door log: the counselling corridor opened with code 4471.",
         "es": "En el Expediente, consulta el registro de accesos del ala administrativa. Para acceder al pasillo del despacho de la orientadora se usó el código 4471.",
-        "fr": "Pièces du dossier, journal des portes de l’aile administrative : le couloir de la psychologue s’est ouvert avec le code 4471."
+        "fr": "Pièces du dossier, journal des portes de l’aile administrative : la porte du couloir de la psychologue a été ouverte avec le code 4471."
       }
     }
   }

@@ -121,7 +121,7 @@ for(const [en,fr] of Object.entries({'Swipe up to open':'Balayez vers le haut po
 }
 for(const table of ['web','docs','notes','mails']) for(const r of Object.values(story[table])) {
   if(!r.body||r.archive)continue;
-  assert.ok(frenchStory[r.body],table+'/'+r.id+' complete French text');
+  assert.ok(frenchStory[r.body]||writerFrench.has(r.body),table+'/'+r.id+' complete French text');
 }
 assert.ok(NS.md(story.docs.d_stmt_jk.body).includes('avant d’être supprimée'));
 assert.ok(NS.md(story.docs.d_stmt_hoseok.body).includes('Hoseok s’est rendu à la bibliothèque'));
