@@ -465,10 +465,10 @@
   "pl_s_study": {
     "id": "pl_s_study",
     "device": "sehyun",
-    "title": "study",
+    "title": "study 📚",
     "description": "for working in the library",
     "fr": {
-      "title": "study",
+      "title": "study 📚",
       "description": "pour travailler à la bibliothèque"
     },
     "t": "2024-09-04T20:00",
@@ -549,16 +549,16 @@
       }
     ],
     "es": {
-      "title": "study"
+      "title": "study 📚"
     }
   },
   "pl_s_bus": {
     "id": "pl_s_bus",
     "device": "sehyun",
-    "title": "7016",
+    "title": "bus 🚌",
     "description": "last three are for the bit after the tunnel",
     "fr": {
-      "title": "7016",
+      "title": "bus 🚌",
       "description": "les trois dernières c’est pour après le tunnel"
     },
     "t": "2024-10-12T08:00",
@@ -612,7 +612,7 @@
       }
     ],
     "es": {
-      "title": "7016"
+      "title": "bus 🚌"
     }
   },
   "pl_j_repeat": {
