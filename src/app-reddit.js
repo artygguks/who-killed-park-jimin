@@ -200,7 +200,7 @@
       if (sort === 'top') rows.sort((a, b) => (b.score || 0) - (a.score || 0) || a.t.localeCompare(b.t));
       return rows.map(row => {
         const replies = renderRows(row.id), key = itemKey(post, row);
-        const body = row.removed ? text('[removed by moderators]', '[supprimé par la modération]') : field(row, 'body');
+        const body = row.removed ? text('[removed by moderators]', '[supprimé par la modération]', '[eliminado por los moderadores]') : field(row, 'body');
         const collapsed = route.collapsed?.includes(row.id);
         return `<div class="rd-comment" data-comment="${esc(row.id)}"${row.removed ? '' : NS.h.lp(key)}>
           <div class="rd-comment-head">${metadata(row, post)}<button class="rd-collapse" data-a="rdCollapse" data-id="${esc(row.id)}" aria-expanded="${!collapsed}" aria-controls="rd-reply-${esc(row.id)}" aria-label="${esc(collapsed ? text('Expand comment', 'Développer le commentaire') : text('Collapse comment', 'Replier le commentaire'))}">${icon(collapsed ? 'plus' : 'minus')}</button></div>
@@ -447,7 +447,7 @@
         const key = el.dataset.k, item = NS.itemInfo(key);
         if (!item) return;
         const saved = NS.isSaved(key);
-        const label = saved ? text('Remove from Evidence', 'Retirer des preuves') : text('Save to Evidence', 'Enregistrer dans les preuves');
+        const label = saved ? text('Remove from Evidence', 'Retirer des preuves') : text('Save to Evidence', 'Ajouter aux preuves');
         ui.sheet({ title: text('Options', 'Options'), html: `<div class="rd-sheet-actions"><button data-a="rdSave" data-k="${esc(key)}" aria-pressed="${saved}">${saved ? NS.ic.bookmarkFill : NS.ic.bookmark}${esc(label)}</button></div>` });
       },
       rdSave(el) {

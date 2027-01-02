@@ -113,7 +113,7 @@
         if (res.ok) {
           st.length = 1; st.push({ v: 'requests' }); NS.save(); ui.rerender();
           ui.sound('unlock');
-          ui.dialog({ title: 'Lead closed', text: copy('“' + rq.title + '” holds up. Keep an eye on his phone: something is about to come in.', 'La piste « ' + NS.tr(rq.title) + ' » est confirmée. Surveille son téléphone, un message va arriver.', 'Se confirma la pista «' + NS.tr(rq.title) + '». Vigila su teléfono, está por llegar algo.'), buttons: [{ label: 'OK', pri: true }] });
+          ui.dialog({ title: 'Lead closed', text: copy('“' + rq.title + '” holds up. Keep an eye on his phone: something is about to come in.', 'La piste « ' + NS.tr(rq.title) + ' » est confirmée. Surveille son téléphone, un message va arriver.', 'Se confirma la pista «' + NS.tr(rq.title) + '». Vigila su teléfono, está a punto de llegar algo.'), buttons: [{ label: 'OK', pri: true }] });
         } else { st.pop(); NS.save(); ui.rerender(); ui.sound('err'); ui.toast('Not everything holds up yet'); }
       },
       attItem: function (el) { NS.openItem(el.dataset.k); },
@@ -887,14 +887,14 @@
       var pl = c.key && placeOf(c.key), line, extra = '', btn = '';
       if (c.phone) {
         line = exact ? (copy('Open ' + devName(c.phone) + ': Evidence → Forensic images, then look through its apps.', 'Ouvre ' + devName(c.phone) + ' : Preuves → Copies des téléphones, puis parcours ses applis.', 'Abre ' + devName(c.phone) + ' desde Pruebas → Copias forenses y revisa sus apps.'))
-          : (copy('Have you opened ' + devName(c.phone) + '? (Evidence → Forensic images)', 'As-tu ouvert ' + devName(c.phone) + ' ? (Preuves → Copies des téléphones)', '¿Ya abriste ' + devName(c.phone) + '? (Pruebas → Copias forenses)'));
+          : (copy('Have you opened ' + devName(c.phone) + '? (Evidence → Forensic images)', 'As-tu ouvert ' + devName(c.phone) + ' ? (Preuves → Copies des téléphones)', '¿Has abierto ' + devName(c.phone) + '? (Pruebas → Copias forenses)'));
         btn = exact ? '<button class="bigbtn sec" data-a="hintPhone" data-id="' + esc(c.phone) + '" data-verbatim>' + esc(copy('Open this phone', 'Ouvrir ce téléphone')) + '</button>' : '';
       } else if (!pl) {
         line = copy('What you need isn’t reachable yet. Work on the other leads or reread Namjoon’s latest messages.', 'Ce qu’il te manque n’est pas encore accessible. Avance sur les autres pistes ou relis les nouveaux messages de Namjoon.');
       } else if (!exact) {
         line = pl.recording
-          ? (copy('Have you played a recording all the way through in ' + appName(pl.app) + ' on ' + devName(pl.dev) + '?', 'As-tu écouté jusqu’au bout un enregistrement dans ' + appName(pl.app) + ' sur ' + devName(pl.dev) + ' ?', '¿Viste alguna grabación hasta el final en ' + appName(pl.app) + ' en ' + devName(pl.dev) + '?'))
-          : (copy('Have you checked ' + appName(pl.app) + ' on ' + devName(pl.dev) + '?', 'As-tu regardé dans ' + appName(pl.app) + ' sur ' + devName(pl.dev) + ' ?', '¿Ya revisaste ' + appName(pl.app) + ' en ' + devName(pl.dev) + '?'));
+          ? (copy('Have you played a recording all the way through in ' + appName(pl.app) + ' on ' + devName(pl.dev) + '?', 'As-tu écouté jusqu’au bout un enregistrement dans ' + appName(pl.app) + ' sur ' + devName(pl.dev) + ' ?', '¿Has reproducido hasta el final alguna grabación en ' + appName(pl.app) + ' en ' + devName(pl.dev) + '?'))
+          : (copy('Have you checked ' + appName(pl.app) + ' on ' + devName(pl.dev) + '?', 'As-tu regardé dans ' + appName(pl.app) + ' sur ' + devName(pl.dev) + ' ?', '¿Has mirado en ' + appName(pl.app) + ' en ' + devName(pl.dev) + '?'));
         if (pl.where.length && pl.where.some(function (w) { return /Archiv|Hidden|Caché|Deleted|Supprimé|Voicemail|Messagerie|Recents|récents|récupérés|recovered|Oculto|Eliminadas|Buzón|Recientes|recuperados|busca|search|cherche/.test(w); }))
           extra = (copy('Don’t forget: ', 'Pense à regarder : ', 'No olvides revisar ')) + pl.where.map(function (w) { return /^(search|cherche|busca) /.test(w) ? (copy('a search', 'une recherche')) : w; }).join(' · ');
       } else {

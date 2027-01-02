@@ -22,7 +22,11 @@ vm.runInNewContext(fs.readFileSync(root+'/src/localization.js','utf8'),{window:{
 refresh();
 const show=(e,l)=>e.stale.includes(l)||!e[l]?'⚠ EN: '+e.en:e[l];
 const rows=[...NS.catalog.entries().values()].map(e=>({key:e.key,en:e.en,fr:show(e,'fr'),es:show(e,'es')}));
-for(const key of new Set([...Object.keys(ui.fr||{}),...Object.keys(ui.es||{})]))rows.push({key:'ui/'+key,en:key,fr:ui.fr?.[key]??'⚠ missing',es:ui.es?.[key]??'⚠ missing'});
+// Most French interface text still lives in the older dictionaries, so resolve it the way src/reader.js does.
+const win={};vm.createContext(win);win.window=win;
+for(const f of ['locale-data','edition-fr','editorial-fr-convs','editorial-fr-documents','editorial-fr-social','editorial-fr-web','editorial-fr'])vm.runInContext(fs.readFileSync(root+'/src/'+f+'.js','utf8'),win);
+const fields=NS.catalog.dictionary('fr'),legacy=win.NS_LOCALES.fr,frenchUI=k=>fields[k]??story.meta.main.frenchEdits?.[k]??legacy[k];
+for(const key of new Set([...Object.keys(ui.fr||{}),...Object.keys(ui.es||{})]))rows.push({key:'ui/'+key,en:key,fr:frenchUI(key)??'⚠ missing',es:ui.es?.[key]??'⚠ missing'});
 const print=r=>crypto.createHash('sha1').update([r.en,r.fr,r.es].join('\0')).digest('hex').slice(0,10);
 const reviews=fs.existsSync(file)?JSON.parse(fs.readFileSync(file,'utf8')):{};
 const names={unchanged:'Reviewed — unchanged',corrected:'Reviewed — corrected',question:'Requires author decision',cross:'Requires cross-review'};

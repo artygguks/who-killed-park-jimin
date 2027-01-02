@@ -26,6 +26,8 @@
       const added=k.match(/^(.+) has been added to the case\.$/);
       if(added)return literal(added[1])+' '+literal('has been added to the case.');
       const count=k.match(/^(\d+) (items?|devices?|members?|comments?|messages?|notifications?|more notifications?|leads?|photos?|recordings?|contacts?|unread messages?|results?|open|pinned)$/);
+      const agree=lang==='fr'&&k.match(/^(\d+) (open|found)$/);
+      if(agree)return agree[1]+' '+({open:'ouverte',found:'résultat'})[agree[2]]+(Number(agree[1])>1?'s':'');
       if(count&&lang==='es')return count[1]+' '+(count[2]==='open'&&count[1]==='1'?'abierta':literal(count[2]));
     }
     if(k.startsWith('Replying to @'))return literal('Replying to')+' '+k.slice(12);
@@ -65,7 +67,7 @@
     el.innerHTML = '<div class="reader-inner" data-verbatim><h1 id="save-conflict-title"></h1><p></p>' +
       '<button class="guide-next" data-save-reload></button><button class="guide-link" data-save-stay></button></div>';
     el.querySelector('h1').textContent = NS.copy('Another tab saved this investigation','La sauvegarde a changé dans un autre onglet');
-    el.querySelector('p').textContent = NS.copy('Changes in this tab are no longer being saved. Reload the latest save, or keep this tab open to export your copy in Settings.','Les changements dans cet onglet ne sont plus enregistrés. Rechargez la dernière sauvegarde ou gardez cet onglet ouvert pour exporter une copie dans Réglages.');
+    el.querySelector('p').textContent = NS.copy('Changes in this tab are no longer being saved. Reload the latest save, or keep this tab open to export your copy in Settings.','Les changements dans cet onglet ne sont plus enregistrés. Recharge la dernière sauvegarde, ou garde cet onglet ouvert pour exporter ta copie dans Réglages.');
     const reload = el.querySelector('[data-save-reload]'), stay = el.querySelector('[data-save-stay]');
     reload.textContent = NS.copy('Reload latest save','Charger la dernière sauvegarde');
     stay.textContent = NS.copy('Keep this tab open','Garder cet onglet ouvert');

@@ -105,7 +105,9 @@
       const entry=fields.get(key);
       return entry&&entry.en===source?value(entry,lang):NS.tr(source);
     },
-    dictionary:lang=>Object.assign(Object.create(null),pack.ui[lang],dictionaries[lang]),
+    // Story text has its own keyed lookup (field), so a control label wins here: otherwise a web page titled
+    // "History" or a one-word reply "online" would rename the Safari and Reddit controls.
+    dictionary:lang=>Object.assign(Object.create(null),dictionaries[lang],pack.ui[lang]),
     canonical:(q,lang,normalize)=>pack.aliases[lang]?.[normalize(q)]
   };
   NS.on('story',refresh);
