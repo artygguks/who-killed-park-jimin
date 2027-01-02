@@ -239,9 +239,9 @@ function openTranslations(){
   const panel=document.createElement('div');
   panel.id='wi-dialog';
   panel.setAttribute('data-verbatim','');
-  panel.innerHTML=`<section role="dialog" aria-modal="true" aria-label="Translations">
-    <header><b>Translations</b><button type="button" data-close aria-label="Close">×</button></header>
-    <div class="wi-fields"><label>Find a field<input type="search" data-find placeholder="Text, phone or record ID"></label>
+  panel.innerHTML=`<section role="dialog" aria-modal="true" aria-label="Full Story and translations">
+    <header><b>Full Story · EN / FR / ES</b><button type="button" data-close aria-label="Close">×</button></header>
+    <div class="wi-fields"><label>Find a field<input type="search" data-find placeholder="Text, character, event or record ID"></label>
     <label>Show<select data-filter><option value="">All fields</option><option value="stale">Needs review</option></select></label>
     <label>Record<select data-key></select></label>
     <div class="wi-info" data-path></div>
@@ -260,20 +260,29 @@ function openTranslations(){
     q('[data-save]').disabled=!entry;
     status.textContent=entry?.stale.length?'New or changed text. Review '+entry.stale.join(', ')+' before publishing.':'';
   }
+  let page=0;
+  const paging=document.createElement('div');
+  const prev=document.createElement('button'), next=document.createElement('button'), summary=document.createElement('span');
+  prev.type=next.type='button';prev.textContent='Previous';next.textContent='Next';
+  paging.append(prev,summary,next);menu.after(paging);
   function list(){
-    const term=NS.norm(search.value), options=[];
-    let count=0;
+    const term=NS.norm(search.value), matches=[];
     for(const r of NS.catalog.entries().values()){
       if(filter.value&&!r.stale.length)continue;
-      if(term&&!NS.norm([r.key,r.en,r.fr,r.es].join(' ')).includes(term))continue;
-      if(++count<=150)options.push(new Option((r.stale.length?'⚠ ':'')+r.key+' · '+r.en.slice(0,55),r.key));
+      if(term&&!term.split(/\s+/).every(word=>NS.norm([r.key,r.en,r.fr,r.es].join(' ')).includes(word)))continue;
+      matches.push(r);
     }
-    menu.replaceChildren(...options);show();
-    if(count>150)status.textContent+=' Showing 150 of '+count+'. Narrow your search to see more.';
+    const size=150;
+    page=Math.max(0,Math.min(page,Math.ceil(matches.length/size)-1));
+    menu.replaceChildren(...matches.slice(page*size,(page+1)*size).map(r=>new Option((r.stale.length?'⚠ ':'')+r.key+' · '+r.en.slice(0,100),r.key)));
+    summary.textContent=matches.length?' '+(page*size+1)+'–'+Math.min((page+1)*size,matches.length)+' of '+matches.length+' ':' No matches ';
+    prev.disabled=page===0;next.disabled=(page+1)*size>=matches.length;
+    show();
   }
-  search.oninput=filter.onchange=list;menu.onchange=show;
+  prev.onclick=()=>{page--;list();};next.onclick=()=>{page++;list();};
+  search.oninput=filter.onchange=()=>{page=0;list();};menu.onchange=show;
   for(const field of fields)field.oninput=()=>{
-    changed.add(field.lang);search.disabled=filter.disabled=menu.disabled=true;
+    changed.add(field.lang);search.disabled=filter.disabled=menu.disabled=prev.disabled=next.disabled=true;
     if(changed.has('en'))status.textContent='Other languages keep their wording and are marked for review unless you edit them here.';
   };
   panel.querySelectorAll('[data-close]').forEach(b=>b.onclick=()=>panel.remove());
@@ -549,10 +558,10 @@ function toggle(){editing=!editing;update();if(editing){NS.preview.all=true;docu
 const init=ST.init;ST.init=function(){
   init.apply(this,arguments);if(bar||!NS.canEdit)return;
   bar=document.createElement('div');bar.id='wi-bar';bar.classList.add('wi-collapsed');
-  bar.innerHTML='<button data-wi-grip aria-expanded="false" aria-label="Writer tools, tap to open or drag to move">✎ Writer ▾</button><select data-phone aria-label="Choose phone"></select><button data-studio>Studio</button><button data-photo-review title="Red = missing; amber = replace / HD">Photo review</button><button data-mode>Edit on phone</button><button data-undo>Undo</button><button data-redo>Redo</button><button data-screen>Edit screen</button><button data-add-story hidden>Add story</button>';
+  bar.innerHTML='<button data-wi-grip aria-expanded="false" aria-label="Writer tools, tap to open or drag to move">✎ Writer ▾</button><select data-phone aria-label="Choose phone"></select><button data-studio>Studio</button><button data-full-story>Full Story</button><button data-photo-review title="Red = missing; amber = replace / HD">Photo review</button><button data-mode>Edit on phone</button><button data-undo>Undo</button><button data-redo>Redo</button><button data-screen>Edit screen</button><button data-add-story hidden>Add story</button>';
   if(NS.catalog){
     const button=document.createElement('button');
-    button.dataset.translations='';button.textContent='Translations';button.onclick=openTranslations;
+    button.dataset.translations='';button.textContent='Full Story / Translations';button.onclick=openTranslations;
     bar.querySelector('[data-screen]').after(button);
   }
   document.body.append(bar);
@@ -561,6 +570,7 @@ const init=ST.init;ST.init=function(){
   const syncPhones=()=>{phones.replaceChildren(...NS.list('devices').sort((a,b)=>(a.order||0)-(b.order||0)).map(d=>new Option(d.short||d.label,d.id)));phones.value=NS.S.active;bar.querySelector('[data-add-story]').hidden=NS.D().app!=='glimpse';};
   syncPhones();NS.on('view',syncPhones);
   phones.onchange=()=>{NS.preview.all=true;document.body.classList.add('st-phone');NS.ui.switchDevice(phones.value,()=>{syncPhones();NS.ui.fit();});};
+  bar.querySelector('[data-full-story]').onclick=openTranslations;
   bar.querySelector('[data-studio]').onclick=()=>{if(document.body.classList.contains('st-phone'))ST.open();else{document.body.classList.add('st-phone');NS.ui.fit();}};
   bar.querySelector('[data-mode]').onclick=toggle;
   bar.querySelector('[data-photo-review]').onclick=()=>ST.openPhotoReview();
