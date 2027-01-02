@@ -159,7 +159,7 @@
       "gen/text": {
         "source": "if anyone asks:\n\nwe were in my room.\nmovie. pizza.\nmingyu left at 12.\n\nsame story. no extras.",
         "fr": "si on nous demande\n\non était dans ma chambre.\nfilm. pizza.\nmingyu est parti à minuit.\n\nmême version. on rajoute rien.",
-        "es": "por si preguntan\n\nestábamos en mi cuarto.\npeli. pizza.\nmingyu se fue a las 12.\n\ntodos lo mismo. ni una palabra más."
+        "es": "por si preguntan\n\nestábamos en mi cuarto.\npeli. pizza.\nmingyu se fue a medianoche.\n\nmisma versión. nada más."
       }
     },
     "p_t_problem": {
@@ -182,7 +182,7 @@
     "p_s_cert": {
       "gen/text": {
         "source": "First Prize, Senior Division · Seoul Region · 2023",
-        "fr": "Premier Prix, Division senior · Région de Séoul · 2023",
+        "fr": "Premier prix, catégorie senior · Région de Séoul · 2023",
         "es": "Primer premio, categoría superior · Seúl · 2023"
       },
       "gen/title": {
@@ -254,7 +254,7 @@
     "p6_u1": {
       "gen/text": {
         "source": "SPOTTED\n\nsame designer bag since september and it's a shopping bag. minho do you need us to start a collection",
-        "fr": "APERÇU\n\nle même sac de luxe depuis septembre et c’est le sac du magasin. minho tu veux qu’on lance une cagnotte",
+        "fr": "VU AU LYCÉE\n\nle même sac de marque depuis septembre alors que c'est juste le sac du magasin. minho on lance une cagnotte ?",
         "es": "VISTO\n\ndesde septiembre con el mismo bolso de marca y resulta que es la bolsa de la tienda. minho hacemos una colecta o qué"
       }
     },
@@ -275,7 +275,7 @@
     "p6_u4": {
       "gen/text": {
         "source": "WELCOME BACK\n\nseoyoung was apparently telling the first years where they were and weren't allowed to sit at orientation",
-        "fr": "BONNE RENTRÉE\n\napparemment à la journée d’accueil seoyoung disait aux secondes où ils avaient le droit de s’asseoir ou pas",
+        "fr": "BONNE RENTRÉE\n\napparemment seoyoung disait aux nouveaux où ils pouvaient s'asseoir ou pas pendant l'intégration",
         "es": "BIENVENIDOS\n\nparece que en la reunión de bienvenida seoyoung les iba diciendo a los de primero dónde podían sentarse y dónde no"
       }
     },
@@ -289,7 +289,7 @@
     "p6_u6": {
       "gen/text": {
         "source": "FUNDRAISER TEA\n\nsomeone said yuna was asking to be credited on every poster after showing up to one rehearsal",
-        "fr": "LES POTINS DU GALA\n\non nous dit que yuna aurait réclamé son nom sur toutes les affiches après être venue à UNE répète",
+        "fr": "POTINS DE LA KERMESSE\n\nquelqu'un dit que yuna voulait son nom sur toutes les affiches après être venue à une seule répète",
         "es": "SALSEO DEL EVENTO\n\nnos dicen que yuna quería que pusieran su nombre en todos los carteles después de ir a un solo ensayo"
       }
     },
@@ -303,7 +303,7 @@
     "p6_u8": {
       "gen/text": {
         "source": "STUDIO B\n\nword is hoseok already knows who's getting front row before auditions even start. why bother showing up if you're not in the gc",
-        "fr": "STUDIO B\n\nil paraît que hoseok sait déjà qui sera au premier rang avant même les auditions. ça sert à quoi de venir si t’es pas dans le groupe",
+        "fr": "STUDIO B\n\napparemment hoseok sait déjà qui sera devant avant même les auditions. pourquoi se déplacer si t'es pas dans le groupe",
         "es": "ESTUDIO B\n\ndicen que hoseok ya sabe quién va en primera fila y todavía no han empezado las audiciones. si no estás en el grupo para qué vas a ir"
       }
     },
@@ -359,7 +359,7 @@
     "p_unfiltered_extra_3": {
       "gen/text": {
         "source": "FRIDAY ROUNDUP\n\nsomeone spent the whole week bragging about a date and got left on read at the station",
-        "fr": "RÉCAP DU VENDREDI\n\nça se vante d’avoir un date toute la semaine et ça finit en vu à la gare",
+        "fr": "LE BILAN DU VENDREDI\n\nquelqu'un a passé la semaine à se vanter d'un date pour finir par se prendre un vu à la gare",
         "es": "RESUMEN DEL VIERNES\n\ntoda la semana presumiendo de que tenía una cita para acabar en visto en la estación"
       }
     },
@@ -373,7 +373,7 @@
     "p_unfiltered_extra_5": {
       "gen/text": {
         "source": "CLOSE FRIENDS LEAK\n\nyou can't post a crying selfie calling everyone fake and then ask the same people to go out on saturday",
-        "fr": "FUITE DES AMIS PROCHES\n\ntu peux pas poster un selfie en larmes en disant que tout le monde est faux et demander aux mêmes gens s’ils sortent samedi",
+        "fr": "LEAK CLOSE FRIENDS\n\ntu peux pas poster un selfie en pleurs en traitant tout le monde d'hypocrites puis proposer aux mêmes personnes de sortir samedi",
         "es": "FILTRACIÓN DE MEJORES AMIGOS\n\nno puedes subir un selfi llorando diciendo que todos son unos falsos y después pedirles a los mismos que salgan contigo el sábado"
       }
     },
@@ -534,7 +534,7 @@
       "gen/lines/0/x": {
         "source": "she's not waking up properly",
         "fr": "elle se réveille pas vraiment",
-        "es": "no se despierta bien"
+        "es": "no termina de despertarse"
       },
       "gen/lines/1/x": {
         "source": "it's what i brought. it's mine",
