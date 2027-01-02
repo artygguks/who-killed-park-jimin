@@ -825,8 +825,8 @@ convs	c_ty	16	pending	pending	pending		localization/review/conversations-taehyun
 convs	c_i_borrow	16	pending	pending	pending		localization/review/conversations-taehyung-04.json
 convs	c_sms_contactsheet	7	pending	pending	pending		localization/review/conversations-taehyung-04.json
 convs	c_x_negatives	7	pending	pending	pending		localization/review/conversations-taehyung-04.json
-convs	c_jaehyun_mingyu	55	pending	pending	pending		localization/review/conversations-witnesses-07.json
-convs	c_w_jh_sol	18	pending	pending	pending		localization/review/conversations-witnesses-07.json
+convs	c_jaehyun_mingyu	55	pending	partial	partial	wm28=fr+es wm29=fr+es lx_al8=fr wm34=fr	localization/review/conversations-witnesses-07.json
+convs	c_w_jh_sol	18	pending	partial	pending	n9=fr ed_cuts=fr ed_cuts2=fr	localization/review/conversations-witnesses-07.json
 convs	c_w_mg_seoyoung	13	pending	pending	pending		localization/review/conversations-witnesses-07.json
 convs	c_w_mg_hobi	10	pending	pending	pending		localization/review/conversations-witnesses-07.json
 convs	c_w_jh_seoyoung	8	pending	pending	pending		localization/review/conversations-witnesses-07.json
@@ -1299,7 +1299,7 @@ posts	ch_gossip_fix	1	pending	pending	pending		localization/review/twitter-02.js
 posts	ch6_g01	4	pending	pending	pending		localization/review/twitter-02.json
 posts	ch6_g02	3	pending	pending	pending		localization/review/twitter-02.json
 posts	ch6_g03	4	pending	pending	pending		localization/review/twitter-02.json
-posts	ch6_g04	4	pending	pending	pending		localization/review/twitter-02.json
+posts	ch6_g04	4	pending	pending	partial	cmts/0/x=es	localization/review/twitter-02.json
 posts	ch6_g05	3	pending	pending	pending		localization/review/twitter-02.json
 posts	ch6_g06	3	pending	pending	pending		localization/review/twitter-02.json
 posts	ch6_g07	4	pending	pending	pending		localization/review/twitter-02.json
@@ -1309,28 +1309,28 @@ posts	ch6_g10	3	pending	pending	pending		localization/review/twitter-02.json
 posts	ch6_g11	4	pending	pending	pending		localization/review/twitter-02.json
 posts	ch6_g12	3	pending	pending	pending		localization/review/twitter-02.json
 posts	ch6_g13	3	pending	pending	pending		localization/review/twitter-02.json
-posts	ch6_g14	3	pending	pending	pending		localization/review/twitter-02.json
+posts	ch6_g14	3	pending	partial	pending	x=fr	localization/review/twitter-02.json
 posts	ch6_g15	3	pending	pending	pending		localization/review/twitter-02.json
-posts	ch6_g16	3	pending	pending	pending		localization/review/twitter-02.json
+posts	ch6_g16	3	pending	pending	partial	x=es	localization/review/twitter-02.json
 posts	ch6_hs1	1	pending	pending	pending		localization/review/twitter-02.json
 posts	ch6_hs2	2	pending	pending	pending		localization/review/twitter-02.json
 posts	ch6_hs3	1	pending	pending	pending		localization/review/twitter-02.json
 posts	ch6_jh1	1	pending	pending	pending		localization/review/twitter-02.json
-posts	ch6_jh2	1	pending	pending	pending		localization/review/twitter-02.json
-posts	ch6_jh3	2	pending	pending	pending		localization/review/twitter-02.json
+posts	ch6_jh2	1	pending	partial	pending	x=fr	localization/review/twitter-02.json
+posts	ch6_jh3	2	pending	pending	partial	x=es	localization/review/twitter-02.json
 posts	ch6_mg1	1	pending	pending	pending		localization/review/twitter-02.json
 posts	ch6_mg2	1	pending	pending	pending		localization/review/twitter-02.json
 posts	ch6_mg3	2	pending	pending	pending		localization/review/twitter-03.json
 posts	ch6_sy1	1	pending	pending	pending		localization/review/twitter-03.json
-posts	ch6_sy2	1	pending	pending	pending		localization/review/twitter-03.json
+posts	ch6_sy2	1	pending	partial	pending	x=fr	localization/review/twitter-03.json
 posts	ch6_yn1	1	pending	pending	pending		localization/review/twitter-03.json
 posts	ch6_yn2	2	pending	pending	pending		localization/review/twitter-03.json
 posts	ch6_yn3	1	pending	pending	pending		localization/review/twitter-03.json
-posts	ch6_nr1	1	pending	pending	pending		localization/review/twitter-03.json
+posts	ch6_nr1	1	pending	partial	partial	x=fr+es	localization/review/twitter-03.json
 posts	ch6_nr2	1	pending	pending	pending		localization/review/twitter-03.json
 posts	ch6_nr3	1	pending	pending	pending		localization/review/twitter-03.json
 posts	ch6_sl1	1	pending	pending	pending		localization/review/twitter-03.json
-posts	ch6_sl2	2	pending	pending	pending		localization/review/twitter-03.json
+posts	ch6_sl2	2	pending	pending	partial	x=es	localization/review/twitter-03.json
 posts	ch6_sl3	1	pending	pending	pending		localization/review/twitter-03.json
 posts	ch6_tc1	1	pending	pending	pending		localization/review/twitter-03.json
 posts	ch6_tc2	1	pending	pending	pending		localization/review/twitter-03.json
