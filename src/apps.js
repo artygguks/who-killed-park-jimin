@@ -1328,7 +1328,18 @@
     after: function (v, r, c) {
       if (r.v === 'post' && directPost(NS.rec('posts', r.id), c.devId)) NS.viewed('posts', r.id);
       if (r.v === 'dm') afterConv(v, { v: 'conv', id: r.id, hl: r.hl }, c);
-      var pm = v.querySelector('.igp-media .pimgs.multi'); if (pm) pm.addEventListener('scroll', function () { var i = Math.round(pm.scrollLeft / pm.clientWidth); var cEl = pm.parentNode.querySelector('.igp-count'); if (cEl) cEl.textContent = (i + 1) + '/' + pm.children.length; var dots = pm.parentNode.nextElementSibling; if (dots && dots.classList.contains('pdots2')) Array.prototype.forEach.call(dots.children, function (d, j) { d.classList.toggle('on', j === i); }); }, { passive: true });
+      $('.igp-media .pimgs.multi', v).forEach(function (pm) {
+        function syncSlide() {
+          if (!pm.clientWidth || !pm.children.length) return;
+          var i = Math.max(0, Math.min(pm.children.length - 1, Math.round(pm.scrollLeft / pm.clientWidth)));
+          var cEl = pm.parentNode.querySelector('.igp-count');
+          if (cEl) cEl.textContent = (i + 1) + '/' + pm.children.length;
+          var dots = pm.parentNode.nextElementSibling;
+          if (dots && dots.classList.contains('pdots2')) Array.prototype.forEach.call(dots.children, function (d, j) { d.classList.toggle('on', j === i); });
+        }
+        pm.addEventListener('scroll', syncSlide, { passive: true });
+        syncSlide();
+      });
       var f = v.querySelector('[data-pfilter]');
       if (f) {
         var accts = v.querySelector('.ig-accts'), ex = v.querySelector('.ig-explore');
