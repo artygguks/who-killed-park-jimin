@@ -23,12 +23,12 @@ Independent pass for the author's brief of 2 January 2027. Claude: continuity. C
 | C13 | Low | `docs/d_inc_report` | Jimin's phone opens the whole case, and no record says where it was found. | `e_start`, `d_fullext` | "Mobile phone in blazer pocket, locked." |
 | C14 | Low | `cal/ev_tae_study` | "Two triangles" for a calculus problem. | `p_t_problem`, `c_tk` | Removed. |
 
-## 2. Questions for the author
+## 2. Author's decisions (2 January 2027)
 
-| # | Question | Why it matters | Recommendation |
+| # | Question | Decision | Records |
 |---|---|---|---|
-| Q1 | The Chief gives Jimin's case to Seokjin, who wrote to him three months earlier naming Jimin and asking to reopen Sehyun's case ("You're too close to this"). Nobody remarks on it. | The biggest unexplained decision in the story. | One short mail from the Chief on Seokjin's **personal** phone, 11 Feb: he remembers November, he wants it quiet, and he takes Seokjin's word. Seen only once that phone opens, so nothing is revealed early. |
-| Q2 | Jimin falls into the main courtyard at about 21:20. The guard is at his desk in that building, students are walking home, Hoseok wanders the campus until 22:48. Nobody hears or sees anything until 05:20. | Attentive readers will ask. | One exchange in the guard's second statement: the courtyard lights go out at nine and his desk faces the other side. |
+| Q1 | Why does the Chief give the case to Seokjin, who asked him in November to reopen Sehyun's? | He already knows the school a little. His job with Namjoon is to establish whether it was suicide. Said plainly on the first morning. **It must not make Seokjin look suspicious**, in any language. | `mails/ml_sjw_chief` |
+| Q2 | How does nobody notice the fall until 05:20? | The guard's desk faces the other side and the courtyard lights go off at nine. He heard nothing. | `docs/d_guard2` |
 
 ## 3. Checked and kept
 

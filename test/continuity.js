@@ -99,6 +99,9 @@ for (const [a, b] of [['ct_tae_jae1', 'ct_jae_tae1'], ['ct_tae_jae2', 'ct_jae_ta
 { const kept = rec('interviews', 'iv_hoseok').addenda.find(a => a.id === 'kept2025');
   ok(kept.req.includes('view:d_cctv_2025') && kept.req.includes('iv:iv_hoseok'), 'Hoseok is asked about 2025 only after the footage'); }
 
+ok(/already know the school a little/.test(rec('mails', 'ml_sjw_chief').body) && !/November|2025|reopen/.test(rec('mails', 'ml_sjw_chief').body), 'the Chief has an ordinary reason, and nothing points at Seokjin');
+ok(/courtyard lights go off at nine/.test(rec('docs', 'd_guard2').body), 'why nobody saw the courtyard');
+
 /* 10. Normal Writer releases report outdated translations. Strict reviews enforce them. */
 if (catalog.stale.length) {
   const message = 'Translation review needed for ' + catalog.stale.join(', ');

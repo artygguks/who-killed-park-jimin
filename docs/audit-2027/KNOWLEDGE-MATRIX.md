@@ -25,7 +25,7 @@ Built from the records, not from summaries. "Reader" is the first point at which
 | A badge and a student at the desk | the guard, Seokjin | 10 Feb, 21:08 | no | Seokjin: "one of our team", left out of the statement | 4 Mar 11:30 | full extraction |
 | Camera 01 worked on the 10th | the school, Seokjin | 11 Feb, 09:20 | no | "nothing relevant" | 4 Mar | `d_inc_report`, then `d_parking` |
 | Roof-access cameras were down | the school, the council | 1–3 Feb | 12 Feb | | 11 Feb | 11 Feb |
-| Seokjin asked to reopen the 2025 case | Seokjin, the Chief, Mira (that he "tried") | 14–17 Nov 2025 | no | the Chief never mentions it (Q1) | 4 Mar | his personal phone |
+| Seokjin asked to reopen the 2025 case | Seokjin, the Chief, Mira (that he "tried") | 14–17 Nov 2025 | no | the Chief never mentions it; he only says Seokjin knows the school a little | 4 Mar | his personal phone |
 | Who sent the tip | nobody says | | | Namjoon: "It wasn't me". His phone: he looked up how to tip the Courier on 13 March at 23:12, and the tip went to the school board instead | | his phone, after the ending. Deliberately open: do not clarify in any language |
 
 ## Suspects
