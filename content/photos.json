@@ -1102,7 +1102,7 @@
     ],
     "alt": "Grainy CCTV still: three figures entering the Main Building, timestamp 2025-02-15 22:57:14.",
     "id": "p_sj_cctv",
-    "src": "media/writer-cctv-three-arrive-1990a01625e7.png"
+    "src": "media/writer-cctv-02-d56474361755.jpg"
   },
   "p_nj_wall": {
     "device": "namjoon",
@@ -1208,7 +1208,7 @@
     "cap": "cam 01 · 22:52",
     "alt": "CCTV still, 22:52: a single figure entering the Main Building.",
     "id": "p_cctv1",
-    "src": "media/writer-cctv-sehyun-arrives-fa70f0f7624a.png",
+    "src": "media/writer-cctv-01-2b845c2a45d5.jpg",
     "req": [
       "phase:6",
       "footage_delivered"
@@ -1222,16 +1222,16 @@
       "ts": "2025-02-15 22:57:14",
       "figs": 3,
       "boxes": [
-        "K.M.?",
         "P.J.?",
-        "L.J.?"
+        "L.J.?",
+        "K.M.?"
       ],
       "label": "ENHANCED · probable IDs"
     },
     "cap": "cam 01 · 22:57 (enhanced)",
     "alt": "CCTV still, 22:57: three figures entering, boxed and labelled with probable initials.",
     "id": "p_cctv2",
-    "src": "media/writer-cctv-identification-copy-eecc8b173e9b.png",
+    "src": "media/writer-cctv-marked-7a1638ba77fe.png",
     "req": [
       "phase:6",
       "footage_delivered"
@@ -1249,7 +1249,7 @@
     "cap": "cam 01 · 23:15",
     "alt": "CCTV still, 23:15: three figures leaving.",
     "id": "p_cctv3",
-    "src": "media/writer-cctv-three-leave-97beaeb84fe2.png",
+    "src": "media/writer-cctv-04-f81081f0c443.jpg",
     "req": [
       "phase:6",
       "footage_delivered"
@@ -1296,7 +1296,7 @@
     "cap": "A still from the roof camera footage, released Monday",
     "alt": "Grainy roof-camera still: four figures near a wall at night.",
     "id": "p_news_roof",
-    "src": "media/writer-cctv-rooftop-009d44cf7bd1.png"
+    "src": "media/writer-cctv-03-2d39188ee443.jpg"
   },
   "p_real_jimin": {
     "device": "world",
