@@ -66,7 +66,7 @@ async function checkPublishing() {
   N.author = {local:true, async store(value){return value;}, async load(){return {};}, async snapshot(){}}; N.safeUrl = u=>u;
   const items = new Map([['wkpj.writer.githubToken','mock-token']]);
   context.localStorage = {getItem:k=>items.get(k),setItem:(k,v)=>items.set(k,v),removeItem:k=>items.delete(k)};
-  context.document = {addEventListener(){},querySelector(){return null;}};
+  const clicks=[]; context.document = {addEventListener(t,f){if(t==='click')clicks.push(f);},querySelector(){return null;}};
   context.setTimeout=()=>0; context.clearTimeout=()=>{};
   context.TextEncoder = TextEncoder; context.TextDecoder = TextDecoder; context.atob = atob;
   context.crypto = require('node:crypto').webcrypto;
@@ -111,6 +111,18 @@ async function checkPublishing() {
   assert.equal(Object.keys(N.DRAFT).length,0);
   assert.equal(remote[x].bio,'Edited independently');
   assert.equal(remote[x].handle,source[x].handle);
+  // Picking a version of a linked picture must publish, and to both accounts.
+  const pick=choice=>{const b={dataset:{c:0,f:0,ghPick:choice},closest:()=>null};clicks.forEach(f=>f({target:{closest:q=>q==='[data-gh-pick]'?b:null}}));};
+  for(const choice of ['mine','theirs']){
+    N.mergeStory(); edit(ig,{avatar:'data:image/png;base64,'+(choice==='mine'?'abd=':'abe=')}); await N.author.store(N.DRAFT);
+    remote=structuredClone(remote); remote[ig].avatar='changed-on-github-'+choice;
+    outcome=await N.github.publish();
+    assert.equal(outcome.open.length,1,choice); assert.equal(Object.keys(N.DRAFT).length,2,choice);
+    pick(choice); outcome=await N.github.publish();
+    assert.equal(outcome.conflicts.length,0,choice+' publishes'); assert.equal(Object.keys(N.DRAFT).length,0,choice);
+    assert.equal(remote[ig].avatar,remote[x].avatar,choice);
+    if(choice==='mine') assert.match(remote[ig].avatar,/^media\/writer-/); else assert.equal(remote[ig].avatar,'changed-on-github-theirs');
+  }
   console.log('PASS mocked GitHub publication: linked conflicts block both drafts; successful publish writes one shared image path.');
 }
 checkPublishing().catch(err=>{console.error(err);process.exitCode=1;});

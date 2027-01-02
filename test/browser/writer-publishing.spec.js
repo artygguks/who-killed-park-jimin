@@ -5,7 +5,7 @@ const assert = require('node:assert/strict'), fs = require('node:fs'), crypto = 
 const { chromium, webkit } = require(process.env.PLAYWRIGHT || 'playwright');
 const engine = process.env.BROWSER === 'webkit' ? webkit : chromium;
 const url = process.env.WRITER_URL || 'http://127.0.0.1:13050/';
-const PROFILE = 'pf_seoyoung', POST = 'po_sy_weekend', OTHER = 'pf_mingyu';
+const PROFILE = 'pf_seoyoung', POST = 'po_sy_weekend', OTHER = 'pf_mingyu', PARTNER = 'pf_x_seoyoung';
 const small = 'media/writer-57278a1758a7d4c0.jpg', root = __dirname + '/../../';
 
 (async () => {
@@ -134,6 +134,28 @@ const small = 'media/writer-57278a1758a7d4c0.jpg', root = __dirname + '/../../';
       if (process.env.SHOT) await page.screenshot({ path: process.env.SHOT + viewport.width + '.png' });
       await page.locator('#gh [data-gh-pick=mine]').click(); await page.evaluate(() => document.querySelector('#gh').remove());
       r = await publish(); assert.deepEqual(r.done, ['profiles/' + PROFILE]); assert.equal(tail(bytes(table('profiles')[PROFILE].avatar)), tail(a4));
+
+      // Instagram and X share one picture (#191). Edit both as the Writer does, while GitHub changes only Instagram:
+      // either answer must publish, to both accounts, and leave no draft behind.
+      assert.equal(table('profiles')[PARTNER].avatar, table('profiles')[PROFILE].avatar, 'the X account follows the chosen picture');
+      for (const pick of ['mine', 'theirs']) {
+        const a5 = jpeg(); await upload('Social profiles', PROFILE, a5);
+        await page.evaluate(id => { const o = NS.profileAvatarPartner(id), live = NS.PUB['profiles/' + o] || NS.BASE.profiles[o]; NS.DRAFT['profiles/' + o] = { ...NS.clone(live), avatar: NS.DRAFT['profiles/' + id].avatar }; return NS.author.store(NS.DRAFT); }, PROFILE);
+        const other = pick === 'mine' ? 'media/taehyung.webp' : 'media/jungkook.webp';
+        editRemote('profiles', PROFILE, x => { x.avatar = other; });
+        r = await publish(); assert.deepEqual(r.open.map(o => o.key), ['profiles/' + PROFILE]);
+        assert.deepEqual(Object.keys(await drafts()).sort(), ['profiles/' + PROFILE, 'profiles/' + PARTNER].sort(), 'nothing is lost while it waits');
+        await page.evaluate(() => { const d = document.createElement('div'); d.id = 'gh'; d.innerHTML = NS.github.card(); document.body.append(d); });
+        await page.locator('#gh [data-gh-pick=' + pick + ']').evaluate(b => b.click()); await page.evaluate(() => document.querySelector('#gh').remove());
+        r = await publish(); assert.deepEqual(r.conflicts, [], pick); assert.deepEqual(await drafts(), {}, pick);
+        const both = [PROFILE, PARTNER].map(id => table('profiles')[id].avatar); assert.equal(both[0], both[1], pick);
+        if (pick === 'mine') assert.equal(tail(bytes(both[0])), tail(a5)); else assert.equal(both[0], other);
+      }
+      // One account edited alone, the other changed by someone else: ask, never overwrite.
+      const a6 = jpeg(); await upload('Social profiles', PROFILE, a6);
+      editRemote('profiles', PARTNER, x => { x.avatar = 'media/taehyung.webp'; });
+      r = await publish(); assert.equal(r.conflicts.length, 1); assert.equal(table('profiles')[PARTNER].avatar, 'media/taehyung.webp');
+      assert.match((await drafts())['profiles/' + PROFILE].avatar, /^data:image\/jpeg/);
 
       // Location data is removed from a phone photo without touching the image itself.
       const gps = Buffer.concat([Buffer.from([0xff, 0xd8, 0xff, 0xe1, 0, 16]), Buffer.from('Exif\0\0II*\0\x08\0\0\0', 'latin1'), original.subarray(2)]);

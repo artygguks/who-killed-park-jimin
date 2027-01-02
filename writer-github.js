@@ -179,10 +179,12 @@
   }
   /* The author's answers to real conflicts. An answer only counts for the GitHub value it was given about. */
   var answers = {};
-  function answerFor(k) {
+  function answerFor(k, avatars) {
     return function (path, theirs, mine) {
       var a = answers[k + '\n' + path];
-      return a && same(a.theirs, theirs) && same(a.mine, mine) ? a.choice : null;
+      if (!a || !same(a.theirs, theirs) || !same(a.mine, mine)) return null;
+      if (path === 'avatar') avatars[k] = { value: a.choice === 'mine' ? mine : theirs };
+      return a.choice;
     };
   }
   function restoreImages(value, originals) {
@@ -203,7 +205,7 @@
     var c = conf(), keys = Object.keys(drafts);
     var byTable = {}; keys.forEach(function (k) { var t = split(k)[0]; (byTable[t] = byTable[t] || []).push(k); });
     return headTree().then(function (h) {
-      var entries = [], done = [], conflicts = [], open = [], images = {}, published = {}, left = {}, merged = [], written = [], needed = new Set();
+      var entries = [], done = [], conflicts = [], open = [], images = {}, published = {}, left = {}, merged = [], written = [], needed = new Set(), chosen = {}, startedFrom = {};
       return Object.keys(byTable).reduce(function (chain, t) {
         return chain.then(function () {
           var path = 'content/' + t + '.json';
@@ -221,7 +223,8 @@
                     base = origin.base;
                     if (base && base !== MERGE.UNKNOWN && !base.id) base = Object.assign({}, base, { id: id });
                     if (remote && !remote.id) remote = Object.assign({}, remote, { id: id });
-                    var r = MERGE.merge(base, mine, remote, answerFor(k), origin.history);
+                    var r = MERGE.merge(base, mine, remote, answerFor(k, chosen), origin.history);
+                    if (base && base !== MERGE.UNKNOWN) startedFrom[k] = { avatar: base.avatar };
                     published[k] = asDraft(r.publish);
                     if (!same(r.publish, remote)) {
                       if (r.publish === undefined) delete obj[id]; else obj[id] = r.publish;
@@ -245,18 +248,28 @@
                   if (!obj[a] || !obj[b] || obj[a].app !== 'glimpse' || obj[b].app !== 'chirp' ||
                       obj[a].char !== obj[b].char || obj[a].avatar === obj[b].avatar ||
                       (!drafts[ak] && !drafts[bk])) continue;
-                  const originalA = beforeProfiles[a], originalB = beforeProfiles[b];
-                  // A pre-sync, one-sided upload can safely be mirrored if the
-                  // repository started with equal pictures and the other record
-                  // has no draft. Keep all remote fields other than its avatar.
-                  if (originalA && originalB && same(originalA.avatar, originalB.avatar) &&
-                      !!drafts[ak] !== !!drafts[bk]) {
-                    const source = drafts[ak] ? a : b, target = drafts[ak] ? b : a;
-                    const key = 'profiles/'+target;
-                    obj[target] = {...obj[target]};
-                    if (obj[source].avatar === undefined) delete obj[target].avatar;
-                    else obj[target].avatar = obj[source].avatar;
-                    published[key] = obj[target]; written.push(key);
+                  const sides = [[a,ak,b],[b,bk,a]];
+                  const waiting = open.some(o => (o.key === ak || o.key === bk) && o.fields.some(f => f.path === 'avatar'));
+                  // 1. The author chose a picture for a conflict: that answer is for both accounts.
+                  const picks = sides.filter(([,key]) => chosen[key]).map(([,key]) => chosen[key]);
+                  let shared = picks.length && picks.every(p => same(p.value, picks[0].value)) ? picks[0] : null;
+                  // 2. Only one account has a draft, and the other still shows the picture this
+                  // draft started from: nobody else changed it, so it follows.
+                  if (!picks.length && !!drafts[ak] !== !!drafts[bk]) {
+                    const [id,key,other] = drafts[ak] ? sides[0] : sides[1], was = beforeProfiles[other];
+                    if (was && (same(beforeProfiles[id]?.avatar, was.avatar) || startedFrom[key] && same(startedFrom[key].avatar, was.avatar)))
+                      shared = { value: obj[id].avatar };
+                  }
+                  if (!waiting && shared) {
+                    // Every field except the picture keeps its own merged value.
+                    for (const [id,key] of sides) {
+                      obj[id] = {...obj[id]};
+                      if (shared.value === undefined) delete obj[id].avatar; else obj[id].avatar = shared.value;
+                      published[key] = obj[id];
+                      const pos = written.indexOf(key), differs = !same(obj[id], beforeProfiles[id]);
+                      if (differs && pos < 0) written.push(key);
+                      if (!differs && pos >= 0) written.splice(pos,1);
+                    }
                     continue;
                   }
                   // Both pictures changed differently, or a conflict was only
