@@ -49,12 +49,12 @@
         .map(([tag,n])=>btn('arcTag',tag,NS.tr(tag)+' ('+n+')','arc-tag')).join(' ')+'</div></aside>';
   }
   function authorCard() {
-    return '<article class="arc-author-card"><small>Archive of Our Own</small><h2>moonlitpages</h2><p>'+esc(NS.copy('No published works','Aucune œuvre publiée','No hay obras publicadas'))+'</p></article>';
+    return '<article class="arc-author-card"><small>Archive of Our Own</small><h2>artygguks</h2><p>'+esc(NS.copy('No published works','Aucune œuvre publiée','No hay obras publicadas'))+'</p></article>';
   }
   function archiveView(r,id){const all=workList(id);const w=r.v==='page'?NS.rec('web',r.id):null;const prefix=archiveTop();let content, url='archiveofourown.org';
     if(w && w.archive==='profile'){
       url=w.url;
-      content=authorCard()+'<h2>'+NS.copy('Works by moonlitpages','Œuvres de moonlitpages','Obras de moonlitpages')+'</h2>'+h.empty(NS.copy('No works found','Aucune œuvre trouvée','No se han encontrado obras'))+btn('arcHome','','Browse works','arc-tool');
+      content=authorCard()+'<h2>'+NS.copy('Works by artygguks','Œuvres de artygguks','Obras de artygguks')+'</h2>'+h.empty(NS.copy('No works found','Aucune œuvre trouvée','No se han encontrado obras'))+btn('arcHome','','Browse works','arc-tool');
     }else if(w&&w.archive==='work'){
       const ch=Math.max(1,Math.min(w.chapters.length,Number(r.chapter)||1)),part=w.chapters[ch-1];url=w.url+(w.chapters.length>1?'/chapters/'+ch:'');
       const marked=state(id).bookmarks.includes(w.id);
@@ -63,7 +63,7 @@
     }else if(r.v==='arcTags'){const ts=Array.from(new Set(all.flatMap(w=>[w.fandom,...w.tags]))).sort();content='<h2>Browse tags</h2><div class="arc-tags">'+ts.map(t=>btn('arcTag',t,t,'arc-tag')).join(' ')+'</div>';}
     else{let list=all;const q=norm(r.q);if(r.v==='arcMarks')list=list.filter(w=>state(id).bookmarks.includes(w.id));if(r.tag)list=list.filter(w=>[w.fandom,...w.tags].includes(r.tag));if(r.author)list=list.filter(w=>w.author===r.author);
       if(q)list=list.filter(w=>{const vals=[w.title,w.summary,w.author,w.fandom,...w.tags,...(w.kw||[])];return q.split(' ').every(t=>norm(vals.flatMap(v=>[v,NS.tr(v)]).join(' ')).includes(t));});list.sort(r.sort==='kudos'?(a,b)=>b.kudos-a.kudos:(a,b)=>b.t.localeCompare(a.t));
-      content=(w&&w.archive==='home'?authorCard():'')+'<h2>'+esc(r.tag||r.author||(r.v==='arcMarks'?'Bookmarks':'Works'))+'</h2><form class="arc-search"><input name="q" aria-label="Search works" placeholder="Search works" value="'+esc(r.q||'')+'"><select aria-label="Sort works" name="sort"><option value="date">Date updated</option><option value="kudos"'+(r.sort==='kudos'?' selected':'')+'>Kudos</option></select><button type="submit">Search</button></form>'+((!r.q&&!r.tag&&r.v!=='arcMarks')?popularTags(all):'')+'<div class="arc-count">'+list.length+' <span>works</span></div>'+ ((q && 'moonlitpages'.includes(q) ? authorCard() : '')+list.map(workCard).join('')||h.empty(r.v==='arcMarks'?'No bookmarks yet':'No works found'));}
+      content=(w&&w.archive==='home'?authorCard():'')+'<h2>'+esc(r.tag||r.author||(r.v==='arcMarks'?'Bookmarks':'Works'))+'</h2><form class="arc-search"><input name="q" aria-label="Search works" placeholder="Search works" value="'+esc(r.q||'')+'"><select aria-label="Sort works" name="sort"><option value="date">Date updated</option><option value="kudos"'+(r.sort==='kudos'?' selected':'')+'>Kudos</option></select><button type="submit">Search</button></form>'+((!r.q&&!r.tag&&r.v!=='arcMarks')?popularTags(all):'')+'<div class="arc-count">'+list.length+' <span>works</span></div>'+ ((q && 'artygguks'.includes(q) ? authorCard() : '')+list.map(workCard).join('')||h.empty(r.v==='arcMarks'?'No bookmarks yet':'No works found'));}
     return NS.view('<div class="scroll notop"><section class="archive">'+prefix+'<main>'+content+'</main></section></div>'+address(url,w&&w.id));}
   function pressPosts(w,id) {
     return (w.pressEntries || []).map(key=>NS.rec('posts',key)).filter(p=>{
