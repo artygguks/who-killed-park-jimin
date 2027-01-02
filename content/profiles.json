@@ -267,6 +267,8 @@
     "name": "Dahye",
     "bio": "robotics club 🤖 ask me about the little one",
     "followers": 300,
+    "id": "pf_dahye",
+    "followingCount": 173,
     "following": [
       "pf_sehyun",
       "pf_i_minho",
@@ -276,9 +278,7 @@
       "pf_i_nari",
       "pf_i_bora"
     ],
-    "id": "pf_dahye",
-    "avatar": "media/roll-river-winter-a54492aa.webp",
-    "followingCount": 173
+    "avatar": "media/writer-6b62245574e306ae.jpg"
   },
   "pf_i_nari": {
     "app": "glimpse",
@@ -577,8 +577,8 @@
     "following": [],
     "char": "dahye",
     "id": "pf_x_dahye",
-    "avatar": "media/roll-river-winter-a54492aa.webp",
-    "banner": "media/roll-bridge-rail-2c5dfe92.webp"
+    "banner": "media/roll-bridge-rail-2c5dfe92.webp",
+    "avatar": "media/writer-6b62245574e306ae.jpg"
   },
   "pf_x_minho": {
     "app": "chirp",
@@ -589,7 +589,7 @@
     "following": [],
     "char": "minho_r",
     "id": "pf_x_minho",
-    "avatar": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%20120%22%3E%3Crect%20width%3D%22120%22%20height%3D%22120%22%20fill%3D%22%2343574f%22%2F%3E%3Ctext%20x%3D%2260%22%20y%3D%2265%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-weight%3D%22700%22%20font-size%3D%2239%22%20fill%3D%22%23ffffff%22%3Em.%3C%2Ftext%3E%3C%2Fsvg%3E"
+    "avatar": "media/writer-a420b2092853f427.jpg"
   },
   "pf_tae_ch": {
     "app": "chirp",
@@ -683,6 +683,9 @@
     "handle": "minh0_lee",
     "bio": "",
     "followers": 87,
+    "char": "minho_r",
+    "id": "pf_i_minho",
+    "followingCount": 101,
     "following": [
       "pf_sehyun",
       "pf_dahye",
@@ -690,9 +693,6 @@
       "pf_i_school",
       "pf_i_bora"
     ],
-    "char": "minho_r",
-    "id": "pf_i_minho",
-    "avatar": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20120%20120%22%3E%3Crect%20width%3D%22120%22%20height%3D%22120%22%20fill%3D%22%2343574f%22%2F%3E%3Ctext%20x%3D%2260%22%20y%3D%2265%22%20text-anchor%3D%22middle%22%20dominant-baseline%3D%22middle%22%20font-family%3D%22Arial%2Csans-serif%22%20font-weight%3D%22700%22%20font-size%3D%2239%22%20fill%3D%22%23ffffff%22%3Em.%3C%2Ftext%3E%3C%2Fsvg%3E",
-    "followingCount": 101
+    "avatar": "media/writer-a420b2092853f427.jpg"
   }
 }
