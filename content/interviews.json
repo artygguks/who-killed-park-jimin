@@ -394,6 +394,46 @@
             "x": "No. It was just me. Can you put down that I went looking for him, though?"
           }
         ]
+      },
+      {
+        "id": "kept2025",
+        "req": [
+          "heard:a_int_hoseok",
+          "iv:iv_hoseok",
+          "view:d_cctv_2025"
+        ],
+        "sources": [
+          [
+            "m:c_center:deletethat",
+            "m:c_center:roof1",
+            "m:c_center:roof2",
+            "m:c_center:insane"
+          ],
+          [
+            "m:c_ht:n7",
+            "m:c_ht:n8",
+            "docs:d_cctv_2025"
+          ]
+        ],
+        "q": "The others deleted the messages from that night last February. You kept yours. Why?",
+        "lines": [
+          {
+            "w": "hoseok",
+            "x": "I wasn't there. I just saw the chat. And then I saw the ambulances."
+          },
+          {
+            "w": "me",
+            "x": "Did you ask him about it?"
+          },
+          {
+            "w": "hoseok",
+            "x": "No. I thought if I deleted it, that meant I knew what it was."
+          },
+          {
+            "w": "hoseok",
+            "x": "Tae asked me the next day. I said I didn't know what he was talking about."
+          }
+        ]
       }
     ]
   },

@@ -180,9 +180,9 @@
   },
   "ev_s_counsel": {
     "title": {
-      "source": "counselling (cancelled)",
-      "fr": "rdv psy (annulé)",
-      "es": "cita orientación (cancelada)"
+      "source": "counselling? (nobody wrote back)",
+      "fr": "rdv psy ? (pas de réponse)",
+      "es": "orientación? (no han contestado)"
     }
   },
   "ev_s_olymp": {
@@ -344,9 +344,9 @@
       "es": "Ejercicios · escribir a JK"
     },
     "notes": {
-      "source": "in our own rooms. jk will send the page when he's back. two triangles. check my answer again",
-      "fr": "chacun dans sa chambre. jk enverra la page en rentrant. deux triangles. revérifier ma réponse",
-      "es": "cada uno en su habitación. jk mandará la página cuando vuelva. dos triángulos. revisar mi respuesta"
+      "source": "in our own rooms. jk will send the page when he's back. check my answer again",
+      "fr": "chacun dans sa chambre. jk m'envoie la page quand il rentre. revoir mon résultat",
+      "es": "cada uno en su habitación. jk mandará la página cuando vuelva. revisar mi respuesta"
     }
   },
   "ev_returncopy": {

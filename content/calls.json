@@ -293,5 +293,82 @@
     "who": "jimin",
     "t": "2026-02-10T21:19",
     "dir": "out"
+  },
+  "ct_tae_jae1": {
+    "id": "ct_tae_jae1",
+    "device": "taehyung",
+    "who": "jaehyun",
+    "t": "2026-01-27T12:55",
+    "dir": "out",
+    "dur": 96
+  },
+  "ct_jae_tae1": {
+    "id": "ct_jae_tae1",
+    "device": "jaehyun",
+    "who": "taehyung",
+    "t": "2026-01-27T12:55",
+    "dir": "in",
+    "dur": 96
+  },
+  "ct_tae_jae2": {
+    "id": "ct_tae_jae2",
+    "device": "taehyung",
+    "who": "jaehyun",
+    "t": "2026-01-27T13:07",
+    "dir": "out"
+  },
+  "ct_jae_tae2": {
+    "id": "ct_jae_tae2",
+    "device": "jaehyun",
+    "who": "taehyung",
+    "t": "2026-01-27T13:07",
+    "dir": "missed"
+  },
+  "ct_tae_jae3": {
+    "id": "ct_tae_jae3",
+    "device": "taehyung",
+    "who": "jaehyun",
+    "t": "2026-01-27T13:10",
+    "dir": "out",
+    "dur": 40
+  },
+  "ct_jae_tae3": {
+    "id": "ct_jae_tae3",
+    "device": "jaehyun",
+    "who": "taehyung",
+    "t": "2026-01-27T13:10",
+    "dir": "in",
+    "dur": 40
+  },
+  "ct_jm_mg": {
+    "id": "ct_jm_mg",
+    "device": "jimin",
+    "who": "mingyu",
+    "t": "2026-02-11T08:18",
+    "dir": "missed",
+    "count": 2,
+    "fresh": true
+  },
+  "ct_mg_jm": {
+    "id": "ct_mg_jm",
+    "device": "mingyu",
+    "who": "jimin",
+    "t": "2026-02-11T08:18",
+    "dir": "out"
+  },
+  "ct_jm_jae": {
+    "id": "ct_jm_jae",
+    "device": "jimin",
+    "who": "jaehyun",
+    "t": "2026-02-11T09:12",
+    "dir": "missed",
+    "fresh": true
+  },
+  "ct_jae_jm": {
+    "id": "ct_jae_jm",
+    "device": "jaehyun",
+    "who": "jimin",
+    "t": "2026-02-11T09:12",
+    "dir": "out"
   }
 }
