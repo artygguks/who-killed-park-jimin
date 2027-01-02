@@ -51,11 +51,11 @@ Done on 2 January 2027 at Mae's request, because ChatGPT could not finish its pa
 - The two "mum" / "mom" spellings: Taehyung repeats Jungkook's word.
 - Mae's own words: "Seokjin?", "table centrale", "Seoyoung", and the captions "me + hobi" and "Jeju sunset with hobi".
 
-## Questions for Mae (nothing is blocked by them)
+## Mae's answers (2 January, 15:40)
 
-1. Hoseok's snack post (10 February, 21:00) has two gallery photos and says "convenience store".
-2. `p_gallery_jimin_library_extra` looks outdoors, dated 20:57 that night, one minute before the library photo.
-3. "me + hobi" is on a photo of horses, and "Jeju sunset with hobi" on two photos without a sunset or Hobi.
-4. The comments under `po_glasses` are about glasses, and those under `po_shelf` about a frog. Neither is in the pictures.
-5. Ms Ahn's door code is 4471, and Kim Mira's number also contains 4471. A careful player could take it for a clue.
-6. On 13 December an agent changed Jimin's handle from her "prkjmn" to "parkjimin.13".
+1. Hoseok's post of 10 February is a photo dump. The caption now covers the gallery and the food, and still says he is on his way to feed Jimin.
+2. `p_gallery_jimin_library_extra` stays.
+3. The captions "me + hobi" and "Jeju sunset with hobi" stay.
+4. Every post with pictures (108) was compared with its caption and comments. Rewritten: `po_glasses` (also moved from October to 20 January, the first snow, because its pictures show snow; nothing in the case uses it), `po_shelf` (the frog is now a drawing inside one of the books, so the joke and `c_i_pencil` still work), `po_t2`. `po6_u1` said "since september" on 3 September; it now says "since last year".
+5. Left to Claude. Ms Ahn's code stays 4471, which is a clue. Kim Mira's number is now 010-3926-2208 everywhere.
+6. Jimin's Instagram is `prkjmn` again, also in the screenshots and hints that name it. His X account was not changed.
