@@ -21,7 +21,7 @@ No music. No added effects. Leave a natural pause between a question and its ans
 | 2 | Jeon Jungkook | 6개월이요. 급식실 일 때문에 온 거예요? | Six months. Am I here because of the lunch thing? | Six mois. Je suis là à cause du truc à la cantine ? |
 | 3 | Kim Namjoon | 사진 얘기도 할 수 있어요. 먼저, 지민 학생은 얼마나 알았어요? | We can talk about the picture. First, how well did you know Jimin? | On va en parler. D’abord, toi et Jimin, vous vous connaissiez bien ? |
 | 4 | Jeon Jungkook | 다들 누군지는 알았죠. 몇 과목 같이 들었어요. 걔는 제 이름도 몰랐을걸요. | Everyone knew who he was. I was in some of his classes. I don't think he knew my name. | Tout le monde savait qui c’était. J’avais quelques cours avec lui. Je crois pas qu’il connaissait mon prénom. |
-| 5 | Kim Namjoon | 어떻게 다른데요? 보통 어디 앉았어요? | Different how? Where did you usually sit? | Comment ça ? Tu mangeais où, d’habitude ? |
+| 5 | Kim Namjoon | 그래요. 보통 어디 앉았어요? | All right. Where did you usually sit? | D’accord. Tu mangeais où, d’habitude ? |
 | 6 | Jeon Jungkook | C동 애들은 같이 먹어요. 금방 알게 돼요. 다른 테이블에 한 번 앉았는데 남의 집에 들어온 기분이었어요. | Building C kids sit together. You find that out really fast. I tried another table once. It was like I'd sat down in someone's house. | Les élèves du bâtiment C mangent ensemble. On le comprend très vite. J’ai essayé une autre table une fois. C’était comme si je m’étais assis chez quelqu’un. |
 | 7 | Kim Seokjin | 누가 그걸 분명하게 알려 줬죠? | Who made that clear to you? | Qui te l’a fait comprendre ? |
 | 8 | Jeon Jungkook | 지민이랑 그 친구들이요. 사진은 1월 27일이에요. 밥 먹고 있었어요. 진짜 밥만 먹었는데. | Jimin and his friends. The picture was January twenty-seventh. I was eating. Literally just eating. | Jimin et ses potes. La photo c’était le 27 janvier. Je mangeais. Je faisais littéralement que manger. |

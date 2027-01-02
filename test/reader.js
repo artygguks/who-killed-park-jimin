@@ -123,6 +123,22 @@ for(const table of ['web','docs','notes','mails']) for(const r of Object.values(
 assert.ok(NS.md(story.docs.d_stmt_jk.body).includes('avant d’être supprimée'));
 assert.ok(NS.md(story.docs.d_stmt_hoseok.body).includes('Hoseok s’est rendu à la bibliothèque'));
 assert.ok(NS.tr(story.requests.r_alibi.ask).includes('entre 21 h et 22 h'));
+// A quotation is never split over two bubbles, and a title keeps its full stop.
+const thoughts=s=>[...NS.splitThoughts(s)];
+assert.deepEqual(thoughts('He told us Jimin “got what he deserved.” Listen to it again.'),['He told us Jimin “got what he deserved”','Listen to it again']);
+assert.deepEqual(thoughts('He said: “You’ll find it. It’s the day I stopped being his friend.”'),['He said: “You’ll find it. It’s the day I stopped being his friend”']);
+assert.deepEqual(thoughts('Il a dit « Vous trouverez. C’est le jour. » Écoute encore.'),['Il a dit « Vous trouverez. C’est le jour »','Écoute encore']);
+assert.deepEqual(thoughts('M. Seo te verra jeudi. Sois à l’heure.'),['M. Seo te verra jeudi','Sois à l’heure']);
+assert.deepEqual(thoughts('just signed in at building C. i was early'),['just signed in at building C','i was early']);
+{
+  const rows=Object.values(story.convs).flatMap(c=>c.msgs).map(m=>m.x);
+  const live=v=>{if(Array.isArray(v))v.forEach(live);else if(v&&typeof v==='object'){if((v.me||v.msg)&&v.x)rows.push(v.x);Object.values(v).forEach(live);}};
+  for(const t of ['events','requests','dialogues','deduction'])live(story[t]);
+  const spoken=rows.filter(Boolean), lines=spoken.concat(spoken.map(x=>frenchStory[x]).filter(Boolean));
+  const count=(s,c)=>s.split(c).length;
+  for(const line of lines)for(const b of thoughts(line))
+    assert.ok(count(b,'“')===count(b,'”')&&count(b,'«')===count(b,'»')&&count(b,'"')%2===1,'Split quotation: '+b);
+}
 assert.equal(NS.textBubbles('are you home?').join(' '),'t’es rentré ?');
 assert.equal(NS.textBubbles('The true one.').join(' '),'Le vrai');
 NS.setLanguage('es');assert.equal(NS.language(),'fr');
