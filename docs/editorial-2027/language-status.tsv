@@ -600,11 +600,11 @@ notes	n_j_eco	3	pending	pending	pending		localization/narrative/start.json
 notes	n_tae_letter	3	pending	pending	pending		localization/narrative/start.json
 notes	n_s_quiet	3	pending	pending	pending		localization/narrative/start.json
 notes	lx_n_jh_ahn	3	pending	pending	pending		localization/narrative/start.json
-dialogues	dl_final	8	pending	pending	pending		localization/narrative/talk.json
-dialogues	dl_start	9	pending	pending	pending		localization/narrative/talk.json
+dialogues	dl_final	8	pending	pending	partial	opts/1/then/0/x=es opts/1/then/1/x=es	localization/narrative/talk.json
+dialogues	dl_start	9	pending	pending	partial	opts/1/then/1/x=es	localization/narrative/talk.json
 dialogues	dl_leads	5	pending	pending	pending		localization/narrative/talk.json
 dialogues	dl_sehyun	7	pending	pending	pending		localization/narrative/talk.json
-dialogues	dl_photos	7	pending	pending	pending		localization/narrative/talk.json
+dialogues	dl_photos	7	pending	partial	pending	opts/0/label=fr	localization/narrative/talk.json
 dialogues	dl_report_jimin	7	pending	pending	pending		localization/narrative/talk.json
 dialogues	dl_next_1	9	pending	pending	pending		localization/narrative/talk.json
 dialogues	dl_next_2	9	pending	pending	pending		localization/narrative/talk.json
