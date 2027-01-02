@@ -1,0 +1,34 @@
+# Full three-language review, in progress
+
+Baseline main: 36c4e81a58747959f82bbba93c5e1dbdfc2abb01. Production remains on the last verified release until the complete audit is reviewed.
+
+## Inventory
+
+- 4787 catalogue story fields, covering every current row emitted by localization/catalog.cjs. All matched current English and the social identity/timestamp checks at the baseline.
+- 1208 unique interface dictionary keys (1203 ES entries, 625 FR entries). Legacy UI overlays and dynamically generated strings still need inspection.
+- 82 invariant social names and handles reviewed without edits. All characters with both IG and X accounts already use the same avatar reference; image pixels have not been independently reviewed.
+- 642 catalogue fields received a contextual first-language review in social feeds, bios, comments, Reddit threads and community rules. 65 of those have proposed changes. English sources unchanged. The narrative and independent cross-review columns remain pending.
+- 4145 catalogue fields still awaiting this first-language pass. Additional noncatalogued text, names, UI overlays, embedded image text, runtime output and full Writer coverage are not yet inventoried. Do not equate catalogue coverage with full-game coverage.
+
+## Review method
+
+Individual field paths and language statuses are under fields/. Each row references the baseline tree and a short FNV-1a change indicator for each currently resolved text; compare exact strings against the baseline or the reviewed commit when reconciling later changes. For social fields the reviewer read English, French and Spanish including current field-specific Writer values and older French overlays, plus post/comment order and profile identity. Some photos were replaced by the author; verify the image-caption relationship in the actual Reader. For non-social rows, no editorial review is claimed. Phone/scope is taken from source metadata when present; shared records require mapping to actual device availability. Narrative facts, gate completeness and rendered output require Claude's independent review and browser testing.
+
+Legacy French values remain intact. Necessary display corrections are exact-value guarded in localization/native-review.json, so a newer author edit still wins. No IDs, chronology, photos, accounts, underlying English, or raw author overrides are changed.
+
+## Open cross-review findings
+
+- rp_camera_gap/camera_scope: English and ES say the entrance cameras were working; legacy FR added the residence hall. Proposed display wording follows the English only. Check both versions against the Courier corrections.
+- p_sh_demo: ES originally says the speaker removes her own shoes. The joke concerns the other subject completing a lap. Proposed ES uses le quito. Check the original robotics context.
+- rp_family_letter: ensure all quoted FR phrasing matches the official letter, including the title and subsequent comment. The proposed longer quotation uses the actual letter's wording.
+- rp_facilities_notice: FR and ES debate the nuance of closed versus locked; compare with the current exact school notice. Do not turn speculation into fact.
+- Maintain unresolved Namjoon tip, camera attribution, and the 14 prior story corrections. No new canon choices.
+
+## Research notes
+
+Public examples are observations of informal register, not source dialogue. Prior research already recorded in localization/README.md. Supplementary examples:
+- English online replies: https://www.reddit.com/r/TeenagersButBetter/comments/1lrglfi (4 July 2025). Fragmented responses, capital emphasis, terse reactions, repeated jokes; preserve individual voice and reply timing.
+- French public discussion: https://www.reddit.com/r/suisjeletroudeballe/comments/1q8zce2/ (January 2026). Mix of full paragraphs and conversational contractions, dry disagreement and mdr; distinguish public discussion from short friend messages.
+- Spanish discussion: https://www.reddit.com/r/RedditPregunta/comments/1l17o6m/ (June 2025). Varied laughter, irregular punctuation and spontaneous register; this is a mixed regional community, so do not import Latin American lexical choices into this game's established Spain register. Established Spanish usage sources in localization/README.md remain relevant.
+
+Research on public posts is supplementary evidence, not proof of any speaker's age or private messaging habits. No verbatim external dialogue inserted. Further platform-specific research and cross-platform consistency still pending.
