@@ -35,10 +35,8 @@ Left in place. 30 display corrections from #203 and one place name sit on top of
 - **First snow** stays on 20 January.
 - **Dance practice.** She had no preference. Set to 19h in French, because Hoseok's practice photo is from 19:40 on the day in question.
 
-## Still open
-
-- `p_sjw_door`: a man stands on the staircase in the uploaded picture. It is not described, so that it does not become a clue by accident.
-- Place or time labels of `p_tae_2023`, `p_jeju_group` and `p_h_kids`.
+- **Man on the roof stairs.** He is a police officer, and the description says so.
+- **Three older photos.** Places follow the pictures: "By the sea" (`p_tae_2023`, and the same photo on Taehyung's phone, `p_t_2023`) and "Seoul, playground" (`p_h_kids`). No date or time changed. `p_jeju_group` already had the right place.
 
 ## Changed dates
 
