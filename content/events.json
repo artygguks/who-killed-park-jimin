@@ -1009,5 +1009,45 @@
         "flag": "nj_doubt2"
       }
     ]
+  },
+  "e_s_recovered": {
+    "order": 4.5,
+    "when": [
+      "read:c_s_jimin",
+      "!registry_out"
+    ],
+    "do": [
+      {
+        "d": 18,
+        "msg": "namjoon",
+        "x": "I read what you recovered from Sehyun’s phone."
+      },
+      {
+        "d": 5,
+        "msg": "namjoon",
+        "x": "Jimin never says it. He even points that out."
+      },
+      {
+        "d": 7,
+        "me": "namjoon",
+        "x": "He didn’t have to."
+      },
+      {
+        "d": 6,
+        "msg": "namjoon",
+        "x": "It goes in as harassment. It doesn’t tell us what happened that night."
+      },
+      {
+        "d": 6,
+        "me": "namjoon",
+        "x": "Put all of it in. His replies too."
+      },
+      {
+        "d": 5,
+        "msg": "namjoon",
+        "x": "I will."
+      }
+    ],
+    "id": "e_s_recovered"
   }
 }
