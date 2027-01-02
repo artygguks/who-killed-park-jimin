@@ -167,9 +167,11 @@
   /* ---------------- government pages ---------------- */
   function govPage(site,w,id){
     const g=sites[site];
+    // The navigation action differs from a Report document's noun.
+    const label=x=>x==='Report'&&NS.copy?esc(NS.copy('Report','Signaler','Denunciar')):T(x);
     return '<div class="gv" style="--gv:'+g.color+'"><div class="gv-strip"><i></i>'+T('This is an official government website.')+'</div>'+
       '<header class="gv-mast"><span class="gv-mark" aria-hidden="true"></span><span><b>'+T(g.name)+'</b><small>'+esc(g.ko)+'</small></span><span class="gv-ic" aria-hidden="true">'+NS.ic.search+NS.ic.dots+'</span></header>'+
-      '<nav class="gv-nav">'+inert(g.nav)+'</nav><div class="gv-crumb">'+T('Home')+' › '+T(Object.keys(g.sections)[0])+'</div>'+
+      '<nav class="gv-nav">'+g.nav.map(x=>'<span>'+label(x)+'</span>').join('')+'</nav><div class="gv-crumb">'+T('Home')+' › '+label(Object.keys(g.sections)[0])+'</div>'+
       '<article class="gv-art"'+h.lp('web:'+w.id)+'><h1>'+esc(NS.tr(w.title))+'</h1><div class="gv-body">'+body(w)+'</div>'+
       '<div class="gv-help"><b>'+T('Was this page helpful?')+'</b><span>'+T('Yes')+'</span><span>'+T('No')+'</span></div>'+
       '<p class="gv-upd">'+T('Last updated')+' '+dot(w.t)+' · '+T(g.dept)+'</p></article>'+
