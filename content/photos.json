@@ -1486,8 +1486,8 @@
       "view": "wide"
     },
     "cap": "Families arrive for the winter fundraiser outside the west gym, Friday 12 December.",
-    "alt": "Evening outside the west gym: string lights, a school bus with paper antlers tied to its mirror, a black car parked beside it, and a railing in the foreground with a grey knitted mitten on one post, bottom left. A banner over the doors reads 12.12.",
-    "src": "media/roll-gym-arrivals-b518cb44.webp"
+    "alt": "Evening outside the west gym: string lights, a school bus with paper antlers tied to its mirror, a black car parked beside it, and a railing in the foreground with a knitted mitten with a cat pattern left on one post, bottom left. A banner over the doors reads 12.12.",
+    "src": "media/fundraiser-wide-mitten-v2.webp"
   },
   "p_fund_crop": {
     "id": "p_fund_crop",
@@ -1497,8 +1497,8 @@
       "s": "fundraiser",
       "view": "crop"
     },
-    "alt": "A crop of a night photo: a black car next to the front of a bus. Paper antlers stick out from the bus mirror at the top edge. In the bottom-left corner, a small grey shape sits on a railing post.",
-    "src": "media/roll-bus-crop-7d783bd3.webp"
+    "alt": "A crop of a night photo: a black car next to the front of a bus. Paper antlers stick out from the bus mirror at the top edge. In the bottom-left corner, a small grey, cream and black shape lies on a railing post.",
+    "src": "media/fundraiser-car-mitten-v2.webp"
   },
   "p_fund_mitten": {
     "id": "p_fund_mitten",
@@ -1509,8 +1509,8 @@
       "view": "mitten",
       "circle": true
     },
-    "alt": "A close crop of the Courier’s fundraiser photo: a railing post with a grey knitted mitten on it, cat ears on the cuff.",
-    "src": "media/plate-mitten-e252dfb4.webp"
+    "alt": "A close crop of the Courier’s fundraiser photo: a grey knitted mitten with cream and black cats, left on a railing post.",
+    "src": "media/fundraiser-mitten-close-v2.webp"
   },
   "p_po_grit": {
     "id": "p_po_grit",
@@ -4581,7 +4581,7 @@
     "id": "p_studio_ch_wrongcar_0",
     "device": "world",
     "t": "2026-02-12T11:10",
-    "alt": "A crop of a night photo: a black car next to the front of a bus. Paper antlers stick out from the bus mirror at the top edge. In the bottom-left corner, a small grey shape sits on a railing post.",
+    "alt": "A blurry night photo: a black car with its headlights on, a yellow school bus to the left and a crowd outside a lit building. In the bottom-left corner, something grey and knitted hangs over a metal railing.",
     "studioReplaced": true,
     "src": "media/writer-2a65f69483297350.webp",
     "gen": {

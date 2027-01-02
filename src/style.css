@@ -910,7 +910,7 @@ mark.find{background:#ffd60a}
 .chirp .tw .quote .qh{display:flex;align-items:center;gap:5px;font-size:13.5px;margin-bottom:2px}
 .chirp .tw .quote .qh span{color:var(--label2)}
 .chirp .tw .quote .qh .av{width:18px;height:18px;font-size:8px}
-.chirp .tw .quote img{max-height:170px;margin:6px 0 0}
+.chirp .tw .quote img{max-height:none;margin:6px 0 0}
 .chirp .tw .quote.gone{color:var(--label2);background:var(--fill2);cursor:default}
 .x-sub{padding:12px 14px 8px;font-weight:700;font-size:15px;border-bottom:.5px solid var(--sep)}
 .x-empty{padding:26px;text-align:center;color:var(--label2);font-size:14px}
