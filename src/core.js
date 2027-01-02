@@ -1103,6 +1103,7 @@
           devs.forEach(function (dv) {
             if (!S.flags['in:' + dv]) return;
             if (!NS.visible(c, dv)) return;
+            if (c.deletedOn && c.recoverReq && c.recoverReq[dv] && f(c.recoverReq[dv])) changed = true;  /* the player recovers it */
             if (c.folder && c.folder[dv] === 'deleted' && c.recoverReq && c.recoverReq[dv] && !okR(c.recoverReq[dv])) return;
             if (c.withheld && c.withheld[dv] !== undefined && !okR(c.withheld[dv])) return;
             if (f('read:' + c.id)) changed = true;

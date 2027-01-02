@@ -326,6 +326,39 @@
     });
   }
   NS.convsFor = convsFor;
+  /* A conversation with a deletion date waits in Recently Deleted until the player recovers it, then it goes back to Messages. */
+  function folderOf(c, devId) { var fd = c.folder && c.folder[devId]; return fd === 'deleted' && c.deletedOn ? '' : fd; }
+  function recoverableFor(devId) {
+    return NS.list('convs', function (c) { return (c.devices || []).indexOf(devId) >= 0 && c.deletedOn && NS.visible(c, devId) && c.folder && c.folder[devId] === 'deleted' && !NS.ok(c.recoverReq[devId]); });
+  }
+  /* A recovered conversation is read from its first message, not from its last. */
+  function fromTheStart() {
+    [0, 80, 250].forEach(function (d) { setTimeout(function () { var chats = document.querySelectorAll('.chatv .chat'), ch = chats[chats.length - 1], s = ch && ch.closest('.scroll'); if (s) s.scrollTop = 0; }, d); });
+  }
+  function recoverConv(id) {
+    var devId = NS.S.active, conv = recoverableFor(devId).filter(function (c) { return c.id === id; })[0]; if (!conv) return;
+    var n = conv.msgs.length;
+    ui.dialog({
+      systemAlert: true,
+      title: NS.copy('Recover this conversation?', 'Récupérer cette conversation ?', '¿Recuperar esta conversación?'),
+      text: NS.copy(n + ' messages were deleted from this phone on ', n + ' messages ont été supprimés de ce téléphone le ', 'Se eliminaron ' + n + ' mensajes de este teléfono el ') + NS.fullDate(conv.deletedOn) + NS.copy('. They will go back to Messages. Some of them may be hard to read.', '. Ils seront replacés dans Messages. Certains peuvent être difficiles à lire.', '. Volverán a Mensajes. Algunos pueden ser difíciles de leer.'),
+      buttons: [
+        { label: NS.copy('Cancel', 'Annuler', 'Cancelar') },
+        { label: NS.copy('Recover', 'Récupérer', 'Recuperar'), pri: true, fn: function () {
+          ui.dialog({ systemAlert: true, title: NS.copy('Recovering messages…', 'Récupération des messages…', 'Recuperando mensajes…'), text: '0 / ' + n, buttons: [] });
+          var i = 0, still = function () { return NS.S.active === devId && document.querySelector('.dlg.ios-alert p'); };
+          var timer = setInterval(function () {
+            var line = still(); if (!line) return clearInterval(timer);
+            i = Math.min(n, i + Math.ceil(n / 12)); line.textContent = i + ' / ' + n;
+            if (i < n) return;
+            clearInterval(timer);
+            setTimeout(function () { if (!still()) return; ui.closeLayer(); NS.flag(conv.recoverReq[devId]); ui.replace({ v: 'conv', id: conv.id }); fromTheStart(); }, 450);
+          }, 110);
+          return false;
+        } }
+      ]
+    });
+  }
   NS.on('thread', function (th) { if (!NS.S || NS.S.active !== NS.mainDev()) return; var D = NS.D(); if (D.app !== 'messages') return; var r = ui.route(); if (!r || r.v === 'root' || r.v === 'folder' || (r.v === 'conv' && (NS.rec('convs', r.id) || {}).live === th)) ui.rerender(); });
   NS.on('change', function () { if (!NS.S || NS.S.active !== NS.mainDev()) return; var D = NS.D(); if (D.app !== 'messages') return; var r = ui.route(); if (r && r.v === 'conv' && (NS.rec('convs', r.id) || {}).live) ui.rerender(); });
   function withheldFor(devId) {
@@ -389,6 +422,7 @@
           : (fr ? 'Tu ne peux pas contacter cette personne pour le moment. Poursuis ton enquête.' : 'You can’t message this person right now. Keep investigating.'));
       },
       choose: function (el) { NS.choose(el.dataset.d, +el.dataset.i); ui.rerender(); },
+      recover: function (el) { recoverConv(el.dataset.id); },
       withheld: function () { ui.dialog({ title: 'Restricted record', text: 'This conversation is encrypted. Evidence Lab can release it once the contact has been identified.', buttons: [{ label: 'OK', pri: true }] }); },
       openPhoto: function (el) { ui.openPhoto(el.dataset.id, { list: el.dataset.list ? el.dataset.list.split(',') : null }); },
       openAudio: function (el) { ui.openAudioSheet(el.dataset.id); },
@@ -401,20 +435,25 @@
   function convList(r, c, folder) {
     var devId = c.devId;
     var all = convsFor(devId);
-    var list = all.filter(function (x) { var fd = x.folder && x.folder[devId]; return folder ? fd === folder : !fd; });
+    var list = all.filter(function (x) { var fd = folderOf(x, devId); return folder ? fd === folder : !fd; });
+    var lost = recoverableFor(devId);
     list.sort(function (a, b) { var pa = a.pin && a.pin[devId] ? 1 : 0, pb = b.pin && b.pin[devId] ? 1 : 0; if (pa !== pb) return pb - pa; var la = lastMsg(a, devId), lb = lastMsg(b, devId); return (lb ? lb.t : '') > (la ? la.t : '') ? 1 : -1; });
     var arch = all.filter(function (x) { return x.folder && x.folder[devId] === 'archived'; }).length;
-    var del = all.filter(function (x) { return x.folder && x.folder[devId] === 'deleted'; }).length;
+    var del = all.filter(function (x) { return folderOf(x, devId) === 'deleted'; }).length + lost.length;
     var title = folder === 'archived' ? 'Archived' : folder === 'deleted' ? 'Recently Deleted' : 'Messages';
     var html = h.nav({ back: folder ? 'Messages' : undefined, left: folder ? undefined : '<button class="nb glass" data-a="ro" data-block="edit">Edit</button>', title: title, right: folder ? '' : h.icbtn(NS.ic.compose, 'ro', ' data-block="compose"', 'Compose') }) +
-      '<div class="scroll">' + big(title, folder === 'deleted' ? 'Recovered by forensic extraction. Items here were deleted on the device.' : folder === 'archived' ? 'Conversations hidden from the main list.' : '') +
+      '<div class="scroll">' + big(title, folder === 'deleted' ? (lost.length ? NS.copy('Conversations stay here for 30 days after they are deleted. Tap one to recover it.', 'Les conversations restent ici 30 jours après leur suppression. Touche une conversation pour la récupérer.', 'Las conversaciones se guardan aquí 30 días después de eliminarlas. Toca una para recuperarla.') : 'Recovered by forensic extraction. Items here were deleted on the device.') : folder === 'archived' ? 'Conversations hidden from the main list.' : '') +
       '<div class="searchf">' + NS.ic.search + '<input placeholder="Search" data-filter="1" aria-label="Search conversations"></div><div class="grp clist">' +
       (list.length ? list.map(function (x) {
         var m = lastMsg(x, devId), un = isUnread(x, devId), title2 = NS.convTitle(x, devId);
         var other = (x.members || []).filter(function (m2) { return m2 !== c.dev.owner; });
         return '<button class="row" data-a="conv" data-id="' + esc(x.id) + '" data-q="' + esc(NS.norm(title2 + ' ' + NS.tr(title2) + ' ' + msgsFor(x, devId).map(function(y){return (y.x || '')+' '+NS.field(y,'x');}).join(' '))) + '">' + (un ? '<span class="udot"></span>' : '<span style="width:6px"></span>') + (x.group ? h.avGroup(other, 52, x) : h.av(other[0], 52)) +
           '<span class="rb"><span class="rh"><span class="rt">' + esc(title2) + '</span><span>' + esc(m ? NS.rel(m.t, c.now) : '') + NS.ic.chev + '</span></span><span class="rs">' + esc(m && m.f === c.dev.owner ? (x.group ? NS.tr('You') + ': ' : '') : (x.group && m ? NS.contactName(devId, m.f).split(' ')[0] + ': ' : '')) + esc(msgPreview(m)) + '</span></span></button>';
-      }).join('') : h.empty(folder ? 'Nothing here' : 'No Messages')) + (!folder ? withheldFor(devId).map(function (x) { return '<button class="row" data-a="withheld"><span style="width:6px"></span><span class="av" style="width:52px;height:52px;background:var(--fill)">' + NS.ic.lock + '</span><span class="rb"><span class="rh"><span class="rt" style="color:var(--label2)">Restricted contact</span><span>' + NS.ic.lock + '</span></span><span class="rs">Encrypted conversation · waiting for lab release.</span></span></button>'; }).join('') : '') + '</div>' +
+      }).join('') : folder === 'deleted' && lost.length ? '' : h.empty(folder ? 'Nothing here' : 'No Messages')) +
+      (folder === 'deleted' ? lost.map(function (x) {
+        var who = x.members.filter(function (m2) { return m2 !== c.dev.owner; })[0], left = 30 - Math.max(1, Math.round((NS.pd(c.now) - NS.pd(x.deletedOn)) / 864e5)), name = NS.convTitle(x, devId);
+        return '<button class="row" data-a="recover" data-id="' + esc(x.id) + '" data-q="' + esc(NS.norm(name)) + '"><span style="width:6px"></span>' + h.av(who, 52) + '<span class="rb"><span class="rh"><span class="rt">' + esc(name) + '</span><span>' + left + NS.copy(' days', ' jours', ' días') + NS.ic.chev + '</span></span><span class="rs">' + x.msgs.length + ' ' + NS.copy('messages', 'messages', 'mensajes') + '</span></span></button>';
+      }).join('') : '') + (!folder ? withheldFor(devId).map(function (x) { return '<button class="row" data-a="withheld"><span style="width:6px"></span><span class="av" style="width:52px;height:52px;background:var(--fill)">' + NS.ic.lock + '</span><span class="rb"><span class="rh"><span class="rt" style="color:var(--label2)">Restricted contact</span><span>' + NS.ic.lock + '</span></span><span class="rs">Encrypted conversation · waiting for lab release.</span></span></button>'; }).join('') : '') + '</div>' +
       (!folder && (arch || del) ? '<div class="grp" style="margin-top:12px">' + (arch ? rowBtn({ a: 'folder', data: ' data-id="archived"', lead: iconSq(NS.ic.inbox, '#8e8e93'), title: 'Archived', val: String(arch) }) : '') + (del ? rowBtn({ a: 'folder', data: ' data-id="deleted"', lead: iconSq(NS.ic.trash, '#ff9500'), title: 'Recently Deleted', val: String(del) }) : '') + '</div>' : '') +
       '</div>';
     return view(html);
@@ -451,6 +490,7 @@
     var others = (conv.members || []).filter(function (m) { return m !== owner; });
     var title = NS.convTitle(conv, devId);
     var out = [], prevT = null, prevF = null;
+    if (conv.deletedOn) out.push('<div class="sys" style="margin-top:38px">' + NS.copy('Recovered from Recently Deleted', 'Récupérée dans Supprimés récemment', 'Recuperada de Eliminadas recientemente') + '</div>');
     ms.forEach(function (m, i) {
       if (m.f === 'sys') { out.push('<div class="sys">' + esc(m.x) + '</div>'); prevF = null; return; }
       var gap = !prevT || (NS.pd(m.t) - NS.pd(prevT)) > 3600e3;
@@ -487,7 +527,7 @@
   }
   function afterConv(v, r, c) {
     if (r.v === 'conv') {
-      var conv = NS.rec('convs', r.id); if (!conv || !(conv.devices || []).includes(c.devId) || !NS.visible(conv,c.devId) || (conv.withheld && !NS.ok(conv.withheld[c.devId]))) return;
+      var conv = NS.rec('convs', r.id); if (!conv || !(conv.devices || []).includes(c.devId) || !NS.visible(conv,c.devId) || convsFor(c.devId, conv.app).indexOf(conv) < 0) return;
       var D = c.D; if (!D.seen[conv.id]) { D.seen[conv.id] = 1; NS.save(); }
       NS.flag('read:' + conv.id);
       if (conv.live && c.devId === NS.mainDev() && NS.S.unread[conv.live]) { NS.S.unread[conv.live] = 0; NS.save(); }
