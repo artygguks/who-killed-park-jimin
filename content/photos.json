@@ -37,7 +37,7 @@
     "t": "2023-08-05T16:20",
     "cap": "me + hobi",
     "place": "Jeju, Hyeopjae",
-    "alt": "Two boys on a beach. One stands at the centre of the frame; the other is half out of shot.",
+    "alt": "Two boys walking along a beach at dusk, seen from behind. One is in dark clothes, the other in a light blue shirt at the edge of the frame.",
     "id": "p_jeju_group",
     "studioReplaced": true,
     "albums": [
@@ -57,7 +57,7 @@
     "t": "2023-05-20T20:10",
     "cap": "tae + me",
     "place": "Seoul, Hannam-dong",
-    "alt": "Two fourteen-year-olds laughing on a balcony at night.",
+    "alt": "Two boys at a railing by the sea at dusk, seen from behind. One turns to talk to the other.",
     "id": "p_tae_2023",
     "studioReplaced": true,
     "albums": [
@@ -109,7 +109,7 @@
     "t": "2024-07-19T23:40",
     "cap": "",
     "place": "Gangneung, the sea house",
-    "alt": "A dark room full of coloured lights and silhouettes.",
+    "alt": "A dark room lit in blue, a crowd of blurred figures with their arms up.",
     "id": "p_seahouse_party",
     "studioReplaced": true,
     "albums": [
@@ -160,7 +160,7 @@
     "t": "2024-10-13T21:04",
     "cap": "16 with everyone",
     "place": "Seoul, Sorae (private room)",
-    "alt": "A birthday table. Jimin in the centre; Hoseok at the far edge, slightly out of focus.",
+    "alt": "A dark private room, a group crowded around a table lit by candles.",
     "id": "p_bday16_grp",
     "studioReplaced": true,
     "src": "media/writer-bffae68c37bc053f.jpg",
@@ -364,7 +364,7 @@
     "cap": "",
     "place": "Hanseong Academy",
     "id": "p_coffee",
-    "alt": "An iced coffee on a desk next to a laptop.",
+    "alt": "An iced latte on a desk, next to a laptop and an open Korean textbook.",
     "studioReplaced": true,
     "src": "media/writer-d56e60f0cab36284.jpg",
     "gen": {
@@ -437,7 +437,7 @@
     "cap": "han river",
     "place": "Seoul, Ttukseom",
     "id": "p_h_wall",
-    "alt": "The Han River in autumn, trees turning along the bank.",
+    "alt": "Autumn trees, red and gold, along the water, with tower blocks behind them.",
     "studioReplaced": true,
     "src": "media/writer-60c0c512b8770dc8.jpg",
     "gen": {
@@ -450,7 +450,7 @@
     "t": "2020-05-12T16:02",
     "cap": "day one 🥹",
     "place": "Seoul, middle school courtyard",
-    "alt": "Two twelve-year-olds sitting on a bench, shoulders touching.",
+    "alt": "Two boys on a pair of swings at night, seen from behind.",
     "id": "p_h_kids",
     "studioReplaced": true,
     "albums": [
@@ -490,7 +490,7 @@
     "place": "Seoul, Sorae",
     "deleted": true,
     "delReq": "always",
-    "alt": "A birthday table. Jimin in the middle; Hoseok blurred at the far edge, clapping.",
+    "alt": "A birthday cake with lit candles in a dark room, friends leaning in with their phones out.",
     "id": "p_h_16",
     "studioReplaced": true,
     "albums": [
@@ -542,7 +542,7 @@
     "t": "2026-02-10T20:55",
     "cap": "snacks for the library",
     "place": "Hanseong · Hall C convenience store",
-    "alt": "Two triangle kimbap and a banana milk on a convenience store counter.",
+    "alt": "Three triangle kimbap and a banana milk on a convenience store counter.",
     "id": "p_h_snacks",
     "studioReplaced": true,
     "src": "media/writer-bd3e5bbd9e228282.jpg",
@@ -660,7 +660,7 @@
     "t": "2023-05-20T20:10",
     "cap": "old",
     "place": "Seoul, Hannam-dong",
-    "alt": "The same balcony photo that is on Jimin’s phone.",
+    "alt": "The same photo that is on Jimin’s phone: two boys at a railing by the sea.",
     "id": "p_t_2023",
     "studioReplaced": true,
     "src": "media/writer-3d39e8d0513f13dd.jpg",
@@ -1355,7 +1355,7 @@
   },
   "p_real_lunch": {
     "t": "2026-02-04T00:00",
-    "alt": "Rice, seaweed soup and small side dishes in a divided metal lunch tray.",
+    "alt": "Rice, seaweed soup, kimchi and side dishes in a divided metal lunch tray.",
     "id": "p_real_lunch",
     "studioReplaced": true,
     "device": [
@@ -1422,7 +1422,7 @@
   },
   "p_real_film": {
     "t": "2025-01-02T00:00",
-    "alt": "A strip of brown film extending from a yellow 35 mm canister.",
+    "alt": "A film camera on a white sheet, surrounded by rolls of 35 mm film.",
     "id": "p_real_film",
     "studioReplaced": true,
     "device": [
@@ -1862,7 +1862,7 @@
     "cap": "Jeju sunset with hobi",
     "place": "Jeju, Hyeopjae",
     "id": "p_studio_po_j_jeju_0",
-    "alt": "A red and orange sunset above low buildings on Jeju.",
+    "alt": "A street of shop signs at night, one person walking away.",
     "studioReplaced": true,
     "albums": [
       "Favorites",
@@ -1880,7 +1880,7 @@
     "t": "2023-08-05T16:20",
     "cap": "me + hobi",
     "place": "Jeju, Hyeopjae",
-    "alt": "Two boys on a beach. One stands at the centre of the frame; the other is half out of shot.",
+    "alt": "Horses grazing on a green hillside at sunset.",
     "id": "p_studio_po_j_jeju_1",
     "studioReplaced": true,
     "albums": [
@@ -1900,7 +1900,7 @@
     "device": "world",
     "t": "2023-08-06T12:00",
     "cap": "Jeju sunset with hobi",
-    "alt": "A red and orange sunset above low buildings on Jeju.",
+    "alt": "A boy sitting on the rocks above the sea, seen from behind.",
     "studioReplaced": true,
     "src": "media/writer-eae038b9e0c06382.jpg"
   },
@@ -2062,7 +2062,7 @@
     "device": "world",
     "t": "2026-02-02T18:06",
     "cap": "",
-    "alt": "Jimin looks toward the camera in a sleeveless basketball jersey.",
+    "alt": "Jimin in an indoor court, in profile, holding a basketball.",
     "studioReplaced": true,
     "src": "media/writer-0681beb9dc59aee3.jpg"
   },
@@ -2089,7 +2089,7 @@
     "device": "world",
     "t": "2026-02-06T18:11",
     "cap": "",
-    "alt": "A box of home-made food open on a desk in a residence room.",
+    "alt": "A table of home-cooked food: gimbap, stew, purple rice and side dishes.",
     "studioReplaced": true,
     "src": "media/writer-b511f673d461d27e.jpg"
   },
@@ -2432,7 +2432,7 @@
     "device": "world",
     "t": "2023-08-05T20:20",
     "cap": "",
-    "alt": "Jimin and Hoseok on Hyeopjae beach at sunset, a casual holiday snapshot.",
+    "alt": "Hoseok leaning back against a railing by the sea, under a palm tree.",
     "studioReplaced": true,
     "src": "media/writer-55c59c08f0b9ba23.jpg"
   },
@@ -2639,7 +2639,7 @@
     "device": "world",
     "t": "2026-02-01T14:16",
     "cap": "",
-    "alt": "A strip of brown film extending from a yellow 35 mm canister.",
+    "alt": "A camera with its back open and two rolls of film beside it.",
     "studioReplaced": true,
     "src": "media/writer-0effa173f1f0d076.jpg"
   },
@@ -2648,7 +2648,7 @@
     "device": "world",
     "t": "2026-01-31T16:30",
     "cap": "",
-    "alt": "A casual mirror selfie of Jaehyun with black hair in a stylish everyday outfit.",
+    "alt": "Jaehyun crouching in the street to stroke a cat.",
     "studioReplaced": true,
     "src": "media/writer-b742fc2348b5a73f.png"
   },
@@ -2774,7 +2774,7 @@
     "device": "world",
     "t": "2025-11-16T22:04",
     "cap": "",
-    "alt": "A slightly blurry candid phone photo of Seoul at night, streetlights from the passenger seat.",
+    "alt": "Blurry city lights at night, seen from the passenger seat.",
     "studioReplaced": true,
     "src": "media/writer-6e4267468fd7a5cb.jpg"
   },
@@ -3151,7 +3151,7 @@
     "t": "2026-02-10T21:33",
     "place": "Gangnam · Min Corporation dinner",
     "cap": "Event photographer, frame 0412 · 21:33",
-    "alt": "Event photographer’s frame, 21:33, Min Corporation dinner in a Gangnam hotel ballroom. Table three, white cloth, place cards. Min Yoongi (black hair, dark suit, no tie) sits beside his father with his phone held low under the table edge, looking down at it. Other guests mid-conversation; a waiter blurred in the foreground. Warm ballroom light, slight motion blur.",
+    "alt": "Event photographer’s frame, 21:33, Min Corporation dinner in a Gangnam hotel ballroom. Table three, white cloth, a table number and flowers. Min Yoongi (black hair, dark suit) sits beside his father, looking down. Other guests mid-conversation; a waiter blurred in the foreground. Warm ballroom light.",
     "req": "yoongi_alibi_delivered",
     "studioReplaced": true,
     "src": "media/writer-65ec396440421d0f.webp"
@@ -3483,7 +3483,7 @@
     "device": "world",
     "t": "2025-07-14T21:06",
     "cap": "",
-    "alt": "A messy-haired mirror selfie.",
+    "alt": "Taehyung crossing a street with a snack in his mouth, a red bus behind him.",
     "studioReplaced": true,
     "src": "media/writer-9da386b33a181a10.jpg"
   },
@@ -3663,7 +3663,7 @@
     "device": "world",
     "t": "2026-02-07T20:14",
     "cap": "",
-    "alt": "Black-haired Taehyung wearing glasses and a scarf.",
+    "alt": "Someone in a blue jacket and a mask holding a box of snacks up to the camera in a shop aisle.",
     "studioReplaced": true,
     "src": "media/writer-ec2c086d79bb38cc.jpg"
   },
@@ -3726,7 +3726,7 @@
     "device": "world",
     "t": "2026-02-08T15:22",
     "cap": "",
-    "alt": "Seoul",
+    "alt": "Cherry blossom over a lake, tower blocks on the far side.",
     "studioReplaced": true,
     "src": "media/writer-a3b5734d3f5e6f2d.jpg"
   },
@@ -3735,7 +3735,7 @@
     "device": "world",
     "t": "2026-02-08T15:22",
     "cap": "",
-    "alt": "Taehyung with glasses, eyes closed, leaning against a post.",
+    "alt": "A train crossing a bridge above a stream, between cherry trees in bloom.",
     "studioReplaced": true,
     "src": "media/writer-4a1f0dc8bf1e483c.jpg"
   },
@@ -4347,7 +4347,7 @@
     "device": "world",
     "t": "2026-01-11T14:32",
     "cap": "",
-    "alt": "A Line 2 train approaches along the tracks at Guro Digital Complex.",
+    "alt": "The city going past the door window of a subway train.",
     "studioReplaced": true,
     "src": "media/writer-29667ee913ee7bd0.jpg"
   },
@@ -4419,7 +4419,7 @@
     "device": "world",
     "t": "2025-09-02T18:00",
     "cap": "",
-    "alt": "Hanseong Academy",
+    "alt": "A school courtyard with benches and a small round garden.",
     "studioReplaced": true,
     "src": "media/writer-34eca2647ef7c882.jpg"
   },
@@ -4428,7 +4428,7 @@
     "device": "world",
     "t": "2026-09-14T10:16",
     "cap": "",
-    "alt": "A memorial plaque on a corridor wall, a jar of loose flowers on the floor beneath it.",
+    "alt": "An empty school lobby, a staircase at the back.",
     "studioReplaced": true,
     "src": "media/writer-b24622ffa6091544.jpg"
   },
@@ -4437,7 +4437,7 @@
     "device": "world",
     "t": "2026-02-11T13:08",
     "cap": "",
-    "alt": "The doors of Hall A propped open, a member of staff waiting inside.",
+    "alt": "A glass-roofed hall with rows of tables and a few students sitting together.",
     "studioReplaced": true,
     "src": "media/writer-db53a39aebcd1d59.jpg"
   },
@@ -4446,7 +4446,7 @@
     "device": "world",
     "t": "2026-09-14T10:16",
     "cap": "",
-    "alt": "A memorial plaque on a corridor wall, a jar of loose flowers on the floor beneath it.",
+    "alt": "The school’s main hall, several floors high, in daylight.",
     "studioReplaced": true,
     "src": "media/writer-1aa8a2000f1caf8b.jpg"
   },
@@ -4455,7 +4455,7 @@
     "device": "world",
     "t": "2026-01-20T08:10",
     "cap": "",
-    "alt": "The path beside Hall A, cleared, with snow banked on both sides.",
+    "alt": "A bench and trees covered in snow outside a school building.",
     "studioReplaced": true,
     "src": "media/writer-b8dd9880406ffb6a.jpg"
   },
@@ -4464,7 +4464,7 @@
     "device": "world",
     "t": "2026-02-11T12:52",
     "cap": "",
-    "alt": "A small cluster of white chrysanthemums against dark earth.",
+    "alt": "Small bunches of white and yellow flowers on a florist’s stand.",
     "studioReplaced": true,
     "src": "media/writer-dd2b703fda080e63.jpg"
   },
@@ -4473,7 +4473,7 @@
     "device": "world",
     "t": "2026-02-10T16:45",
     "cap": "",
-    "alt": "A row of dark book spines standing shoulder to shoulder.",
+    "alt": "A bright library with curved shelves and a green floor.",
     "studioReplaced": true,
     "src": "media/writer-62a3be2218a6d1ab.jpg"
   },
@@ -4482,7 +4482,7 @@
     "device": "world",
     "t": "2025-10-01T09:10",
     "cap": "",
-    "alt": "A row of dark book spines standing shoulder to shoulder.",
+    "alt": "Shelves packed with books, a plant in front of them.",
     "studioReplaced": true,
     "src": "media/writer-a8857e9b9e38fe6b.jpg"
   },
@@ -4491,7 +4491,7 @@
     "device": "world",
     "t": "2025-10-01T09:10",
     "cap": "",
-    "alt": "Two shelves packed tight with Korean schoolbooks.",
+    "alt": "Four illustrated bookmarks on an open book.",
     "studioReplaced": true,
     "src": "media/writer-103a0d0a0c12e67f.jpg"
   },
@@ -4518,7 +4518,7 @@
     "device": "world",
     "t": "2025-12-13T10:20",
     "cap": "",
-    "alt": "A close crop of the Courier’s fundraiser photo: a railing post with a grey knitted mitten on it, cat ears on the cuff, circled in red.",
+    "alt": "A pair of grey and white knitted mittens with a cat pattern.",
     "studioReplaced": true,
     "src": "media/writer-a82a32b2fbaa28f8.jpg"
   },
@@ -4572,7 +4572,7 @@
     "device": "world",
     "t": "2025-09-08T12:00",
     "cap": "",
-    "alt": "Jimin laughing, with a pen in his hand and a black cap turned backwards.",
+    "alt": "Stalls and students on the school lawn under a blue sky.",
     "studioReplaced": true,
     "src": "media/writer-28b2fa060b2a7853.jpg"
   }

@@ -226,7 +226,8 @@ function postPhotosEditor(post,status,setBusy,selectedIndex){
         if(!row.url)return row.id;
         let id;do{id=NS.uid('p_studio');}while(used.has(id)||rec('photos',id));used.add(id);
         const old=row.id?rec('photos',row.id):null;
-        records['photos/'+id]={id,device:'world',t:fresh.t,cap:old?.cap||'',alt:old?.alt||'Instagram photo',src:row.url,studioReplaced:true};
+        // The old description belongs to the old picture, so a new one starts with the generic label.
+        records['photos/'+id]={id,device:'world',t:fresh.t,cap:old?.cap||'',alt:'Instagram photo',src:row.url,studioReplaced:true};
         return id;
       });
       return true;

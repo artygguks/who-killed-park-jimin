@@ -1202,10 +1202,15 @@
       b('dms', SI.send, 'Messages', n ? '<i class="sb-badge">' + n + '</i>' : '') + b('search', tab === 'search' ? SI.searchOn : SI.search, 'Search') +
       b('me', '<span class="sb-me">' + (me ? profAv(me.id, 26) : SI.tagged) + '</span>', 'Profile') + '</nav>';
   }
+  // A picture uploaded in the Writer starts with a generic label. Say whose photo it is instead.
+  function photoAlt(id, by) {
+    var photo = NS.rec('photos', id) || {}, name = (NS.rec('profiles', by) || {}).name;
+    return photo.alt && (photo.alt !== 'Instagram photo' || !name) ? NS.field(photo, 'alt') : name ? NS.copy('Photo by ', 'Photo de ', 'Foto de ') + name : '';
+  }
   function igMedia(p) {
     var imgs = p.imgs || [];
     if (!imgs.length) return '';
-    return '<div class="igp-media"><div class="pimgs' + (imgs.length > 1 ? ' multi' : '') + '" data-a="glOpen" data-id="' + esc(p.id) + '">' + imgs.map(function (i) { return '<img loading="lazy" src="' + h.photoUrl(i) + '" alt="' + esc((NS.rec('photos', i) || {}).alt || '') + '">'; }).join('') + '</div>' +
+    return '<div class="igp-media"><div class="pimgs' + (imgs.length > 1 ? ' multi' : '') + '" data-a="glOpen" data-id="' + esc(p.id) + '">' + imgs.map(function (i) { return '<img loading="lazy" src="' + h.photoUrl(i) + '" alt="' + esc(photoAlt(i, p.by)) + '">'; }).join('') + '</div>' +
       (imgs.length > 1 ? '<span class="igp-count">1/' + imgs.length + '</span>' : '') + '</div>' +
       (imgs.length > 1 ? '<div class="pdots2">' + imgs.map(function (x, i) { return '<i class="' + (i ? '' : 'on') + '"></i>'; }).join('') + '</div>' : '');
   }
@@ -1454,7 +1459,7 @@
     var handle = '<span class="tw-h" data-verbatim>@' + esc(profName(p.by)) + '</span>';
     var reply = parent ? '<span class="tw-re">Replying to <span class="mention" data-a="chProf" data-id="' + esc(parent.by) + '">@' + esc(profName(parent.by)) + '</span></span>' : '';
     var text = p.x ? '<span class="tx2" style="display:block">' + richText(NS.catalog?NS.field(p,'x'):p.x, 'chirp') + '</span>' : '';
-    var media = (p.imgs || []).length ? '<img loading="lazy" src="' + h.photoUrl(p.imgs[0]) + '" alt="' + esc((NS.rec('photos', p.imgs[0]) || {}).alt || '') + '" data-a="openPhoto" data-id="' + esc(p.imgs[0]) + '">' : '';
+    var media = (p.imgs || []).length ? '<img loading="lazy" src="' + h.photoUrl(p.imgs[0]) + '" alt="' + esc(photoAlt(p.imgs[0], p.by)) + '" data-a="openPhoto" data-id="' + esc(p.imgs[0]) + '">' : '';
     var quote = q ? (q.gone ? '<span class="quote gone">This post is unavailable.</span>' : '<span class="quote" data-a="chOpen" data-id="' + esc(q.id) + '"><span class="qh">' + profAv(q.by, 20) + '<b>' + esc((NS.rec('profiles', q.by) || {}).name || '') + '</b>' + badge(NS.rec('profiles', q.by)) + ' <span data-verbatim>@' + esc(profName(q.by)) + ' · ' + esc(xWhen(q.t, now)) + '</span></span><span class="qx">' + esc(NS.excerpt(q.x, 180)) + '</span>' + ((q.imgs || []).length ? '<img loading="lazy" src="' + h.photoUrl(q.imgs[0]) + '" alt="">' : '') + '</span>') : '';
     var acts = '<span class="ta"><span>' + sz(SI.comment, 18) + cnt(nReplies) + '</span><span>' + sz(SI.repost, 18) + cnt(p.reposts) + '</span><span>' + sz(SI.heart, 18) + cnt(p.likes) + '</span>' + (opts.isComment ? '' : '<span>' + SI.views + cnt(xViews(p)) + '</span>') + '<span class="ta-r"><span' + (saved ? ' class="saved"' : '') + '>' + sz(saved ? SI.bookmarkOn : SI.bookmark, 18) + '</span><span>' + SI.share + '</span></span></span>';
     var gone = p.deleted ? '<span class="tw-rec">RECOVERED · DELETED BY ACCOUNT</span>' : '';
