@@ -232,6 +232,7 @@ input[type=range].sl::-webkit-slider-thumb{-webkit-appearance:none;width:26px;he
 
 /* avatars */
 .av{border-radius:50%;clip-path:circle(50%);aspect-ratio:1;flex:none;display:inline-flex;align-items:center;justify-content:center;color:#fff;font-weight:600;overflow:hidden;background:linear-gradient(#a5aab4,#878c96);position:relative}
+.av>svg[data-drawn]{display:block;width:100%;height:100%}
 .av img{display:block;width:100%;height:100%;object-fit:cover;border-radius:inherit}
 .av.grp2{background:var(--fill2,#9ca1a9)}
 .av.grp2 > .av{position:absolute;border:1.5px solid var(--bg)}

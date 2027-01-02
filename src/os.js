@@ -11,6 +11,24 @@
 
   /* ---------------- helpers for apps ---------------- */
   var h = NS.h = {};
+  /* Pictures drawn as SVG (initials, logos) go straight into the page. As image files the browser decoded
+     them again at every redraw, so they blinked in and out. Only plain shapes and text are let through. */
+  var drawn = {}, SHAPES = /^(svg|g|rect|circle|ellipse|path|line|polygon|text|tspan)$/, ATTRS = /^(viewbox|x|y|x1|y1|x2|y2|cx|cy|r|rx|ry|d|points|width|height|fill|stroke|stroke-width|stroke-linecap|stroke-linejoin|opacity|transform|text-anchor|dominant-baseline|font-family|font-weight|font-size|letter-spacing|xmlns)$/i;
+  h.avImg = function (src) {
+    var plain = '<img src="' + esc(src) + '" alt="" decoding="sync">';
+    if (!/^data:image\/svg\+xml/i.test(src)) return plain;
+    if (drawn[src] !== undefined) return drawn[src] || plain;
+    drawn[src] = '';
+    try {
+      var cut = src.indexOf(','), raw = src.slice(cut + 1);
+      var root = new DOMParser().parseFromString(/;base64/i.test(src.slice(0, cut)) ? atob(raw) : decodeURIComponent(raw), 'image/svg+xml').documentElement;
+      var ok = [root].concat([].slice.call(root.querySelectorAll('*'))).every(function (n) {
+        return SHAPES.test(n.nodeName) && [].slice.call(n.attributes).every(function (a) { return ATTRS.test(a.name) && !/url\(|javascript:/i.test(a.value); });
+      });
+      if (ok && root.nodeName === 'svg') { root.setAttribute('aria-hidden', 'true'); root.setAttribute('data-drawn', ''); drawn[src] = new XMLSerializer().serializeToString(root); }
+    } catch (e) {}
+    return drawn[src] || plain;
+  };
   h.av = function (who, size, cls, contact) {
     size = size || 40;
     var c = NS.rec('characters', who);
@@ -21,7 +39,7 @@
     var col = (c && c.color) || '#8e939c';
     /* a contact can carry its own picture on this phone, or 'none' for initials only */
     var img = saved && saved.avatar === 'none' ? '' : NS.safeUrl(saved && saved.avatar || c && c.avatar);
-    var inner = img ? '<img src="' + esc(img) + '" alt="">' : esc(c && c.emoji ? c.emoji : NS.initials(name));
+    var inner = img ? h.avImg(img) : esc(c && c.emoji ? c.emoji : NS.initials(name));
     return '<span class="av ' + (cls || '') + '" style="width:' + size + 'px;height:' + size + 'px;font-size:' + Math.round(size * .38) + 'px;background:' + (img ? '#222' : 'linear-gradient(' + col + ',' + shade(col) + ')') + '">' + inner + '</span>';
   };
   /* Official case-file portrait: board, dossiers, interviews and phone selection.
