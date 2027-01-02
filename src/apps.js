@@ -1072,7 +1072,7 @@
     var me = myProfile(app, devId); var fol = me ? (me.following || []).concat([me.id]) : [];
     return NS.list('posts', function (p) { return p.app === app && !p.story && fol.indexOf(p.by) >= 0 && postVisible(p, devId, me && p.by === me.id) && !p.archived && !p.replyTo; }).sort(byTd);
   }
-  function profAv(pid, size) { var p = NS.rec('profiles', pid); if (p && p.avatar === 'none') return '<span class="av" style="width:' + size + 'px;height:' + size + 'px;font-size:' + Math.round(size * .38) + 'px;background:linear-gradient(#a7acb4,#7d828a)">' + esc(NS.initials(p.name || p.handle)) + '</span>'; var src = p && NS.safeUrl(p.avatar); return src ? '<span class="av" style="width:' + size + 'px;height:' + size + 'px"><img alt="" src="' + esc(src) + '"></span>' : h.av(p ? (p.char || p.name) : pid, size, '', { avatar: '' }); }
+  function profAv(pid, size) { var p = NS.rec('profiles', pid); if (p && p.avatar === 'none') return '<span class="av" style="width:' + size + 'px;height:' + size + 'px;font-size:' + Math.round(size * .38) + 'px;background:linear-gradient(#a7acb4,#7d828a)">' + esc(NS.initials(p.name || p.handle)) + '</span>'; var src = p && NS.safeUrl(p.avatar); return src ? '<span class="av" style="width:' + size + 'px;height:' + size + 'px">' + h.avImg(src) + '</span>' : h.av(p ? (p.char || p.name) : pid, size, '', { avatar: '' }); }
   function socialComments(p, devId) { return (p.cmts || []).filter(function (cm) { return NS.ok(cm.req) && (NS.preview.all || !cm.t || cm.t <= sNow(devId)); }); }
   function directPost(p, devId) { var me = p && myProfile(p.app, devId); return p && postVisible(p, devId, me && p.by === me.id); }
   function profName(pid) { var p = NS.rec('profiles', pid); return p ? p.handle : pid; }
