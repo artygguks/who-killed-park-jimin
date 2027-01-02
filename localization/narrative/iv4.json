@@ -104,7 +104,7 @@
       "steps/1/press/1/x": {
         "source": "I don't remember. It was a year ago. Movie, pizza, I left at twelve.",
         "es": "No me acuerdo. Fue hace un año. Película, pizza, me fui a las doce.",
-        "fr": "Je ne sais plus. C’était il y a un an. Film, pizza, je suis parti à minuit."
+        "fr": "Je sais plus. C’était il y a un an. Film, pizza, je suis parti à minuit."
       },
       "steps/1/bad": {
         "source": "Mingyu doesn't even look at it. “I left at twelve.”",
@@ -158,7 +158,7 @@
       },
       "steps/1/challenge/rounds/0/0/lines/0/x": {
         "source": "I don't... I don't know. It's been a year.",
-        "es": "No... No sé. Ya pasó un año.",
+        "es": "No... No sé. Ha pasado un año.",
         "fr": "Je... Je sais pas. Ça fait un an."
       },
       "steps/1/challenge/rounds/0/1/label": {
@@ -168,7 +168,7 @@
       },
       "steps/1/challenge/rounds/0/1/lines/0/x": {
         "source": "I know. I know what you're asking.",
-        "es": "Ya sé. Ya sé qué me está preguntando.",
+        "es": "Ya lo sé. Ya sé lo que me está preguntando.",
         "fr": "Je sais. Je sais ce que vous demandez."
       },
       "steps/1/challenge/rounds/0/2/label": {
@@ -223,7 +223,7 @@
       },
       "steps/1/challenge/repair/0/x": {
         "source": "Can you stop for a second? Please. I know what you're asking.",
-        "es": "¿Puede parar un segundo? Por favor. Ya sé qué me está preguntando.",
+        "es": "¿Puede parar un segundo? Por favor. Ya sé lo que me está preguntando.",
         "fr": "Vous pouvez arrêter deux secondes ? S’il vous plaît. Je sais ce que vous me demandez."
       },
       "steps/1/challenge/wrong/0/x": {
@@ -238,7 +238,7 @@
       },
       "steps/1/again/0/x": {
         "source": "We watched a movie. I already said.",
-        "es": "Vimos una peli. Ya se lo dije.",
+        "es": "Vimos una peli. Ya se lo he dicho.",
         "fr": "On a regardé un film. Je l’ai déjà dit."
       },
       "outro/0/x": {

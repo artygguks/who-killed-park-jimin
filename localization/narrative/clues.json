@@ -445,7 +445,7 @@
       },
       "steps/1": {
         "source": "The group chat “center table 🍽” on Jimin’s phone has all of it: who posted, who wrote the caption, who got it taken down.",
-        "fr": "Sur le téléphone de Jimin, le groupe de la table du milieu 🍽 permet de retrouver la personne qui a posté la photo, celle qui a écrit la légende et celle qui a demandé son retrait.",
+        "fr": "Sur le téléphone de Jimin, le groupe « table centrale 🍽 » permet de retrouver la personne qui a posté la photo, celle qui a écrit la légende et celle qui a demandé son retrait.",
         "es": "En el móvil de Jimin, el chat «mesa del centro 🍽» lo tiene todo: quién publicó la foto, quién escribió el texto y quién consiguió que la retiraran."
       },
       "steps/2": {
@@ -508,7 +508,7 @@
     "h_inst": {
       "steps/0": {
         "source": "Did he ask anyone for help? People write that down in emails.",
-        "es": "¿Le pidió ayuda a alguien? Es habitual que quede constancia por correo.",
+        "es": "¿Le pidió ayuda a alguien? Esas cosas suelen quedar por escrito en un correo.",
         "fr": "À qui a-t-il demandé de l’aide ? Cherche une trace écrite dans ses mails."
       },
       "steps/1": {
@@ -548,12 +548,12 @@
       "steps/1": {
         "source": "On 15 February he told Namjoon about Sehyun’s transfer request. Compare that with the 2025 file and the archive access log in Case Files. And check when his note about the roof was created.",
         "es": "El 15 de febrero le habló a Namjoon de la solicitud de traslado de Sehyun. Contrasta el mensaje con el expediente de 2025 y el registro de accesos al archivo en el Expediente. Mira también cuándo creó la nota sobre la azotea.",
-        "fr": "Le 15 février, il a parlé à Namjoon de la demande de transfert de Sehyun. Compare avec le dossier de 2025 et son journal de consultation. Vérifie aussi la date de sa note sur le toit."
+        "fr": "Le 15 février, il a parlé à Namjoon de la demande de transfert de Sehyun. Compare avec le dossier de 2025 et le journal d’accès aux archives. Vérifie aussi la date de sa note sur le toit."
       },
       "steps/2": {
         "source": "Long-press his message about the transfer request in Messages → Namjoon to save it, save the access log from Case Files, and attach both.",
         "es": "En Mensajes → Namjoon, mantén pulsado el mensaje sobre el traslado para guardarlo. Guarda el registro de accesos del Expediente y adjunta los dos.",
-        "fr": "Dans Messages, garde son message à Namjoon sur le transfert. Dans le dossier de l’enquête, garde le journal d’accès. Joins les deux."
+        "fr": "Dans Messages, garde son message à Namjoon sur le transfert. Dans Pièces du dossier, garde le journal d’accès. Joins les deux."
       }
     },
     "h_family": {
@@ -602,9 +602,9 @@
         "fr": "Si une réponse est refusée, la ligne en dessous indique ce qu’il reste à établir."
       },
       "steps/2": {
-        "source": "For the last part: the footage, the registry and the plate log are established. The push itself is a supported inference. Taehyung’s version of the 2025 roof is speculation. The other two are unsupported.",
-        "es": "En la última parte, las imágenes, el registro familiar y el de matrículas son hechos comprobados. El empujón se deduce de las pruebas. Lo que cuenta Taehyung de la azotea en 2025 es una conjetura. Las otras dos afirmaciones carecen de fundamento.",
-        "fr": "Dans la dernière partie, la vidéo, le registre familial et le relevé des plaques sont établis. La poussée est une déduction étayée. La version de Taehyung de la scène de 2025 relève de la spéculation. Les deux autres affirmations sont sans preuve."
+        "source": "For the last part: the footage, the registry and the plate log are established. The push itself is a supported inference. Taehyung’s version of the 2025 roof is speculation. The other three are unsupported.",
+        "es": "En la última parte, las imágenes, el registro familiar y el de matrículas son hechos comprobados. El empujón es una deducción. Lo que cuenta Taehyung de la azotea en 2025 es una conjetura. Las otras tres afirmaciones no tienen fundamento.",
+        "fr": "Dans la dernière partie, la vidéo, le registre familial et le relevé des plaques sont des faits établis. La poussée est une déduction. La version de Taehyung sur le toit en 2025 est une hypothèse. Les trois autres affirmations n’ont aucun élément à l’appui."
       }
     },
     "h_wait": {
@@ -1263,7 +1263,7 @@
       "steps/0/wrong/4/x": {
         "source": "Kang protected the school’s reputation. Nothing places him on campus that night.",
         "es": "Kang protegió la reputación del colegio. Nada lo sitúa en el campus esa noche.",
-        "fr": "Kang a protégé la réputation de l'école. Rien ne le place sur le campus cette nuit-là."
+        "fr": "Kang a protégé la réputation du lycée. Rien ne le place sur le campus ce soir-là."
       },
       "steps/0/wrong/5/x": {
         "source": "Namjoon is the one pulling every record. Nothing places him at Hanseong on the tenth.",
@@ -1338,7 +1338,7 @@
       "steps/2/opts/1": {
         "source": "Revenge for his brother, after the system refused to act on the evidence he had gathered.",
         "es": "Para vengar a su hermano después de que las autoridades se negaran a actuar a pesar de las pruebas que había reunido.",
-        "fr": "Venger son frère après le refus de la police de donner suite aux preuves qu’il avait réunies."
+        "fr": "Pour venger son frère, après le refus de la police de donner suite aux preuves qu’il avait réunies."
       },
       "steps/2/opts/2": {
         "source": "To protect his own career from an old mistake.",
@@ -1418,12 +1418,12 @@
       "steps/5/help": {
         "source": "Something that shows what Jimin did to Sehyun, or what the system refused to do about it.",
         "es": "Algo que demuestre qué le hizo Jimin a Sehyun o qué se negaron a hacer las autoridades al respecto.",
-        "fr": "Quelque chose qui montre ce que Jimin a fait à Sehyun, ou ce que le système a refusé de faire à ce sujet."
+        "fr": "Quelque chose qui montre ce que Jimin a fait à Sehyun, ou ce que les autorités ont refusé de faire."
       },
       "steps/5/weak": {
         "source": "That doesn’t show why he would do it.",
-        "es": "Eso no explica por qué lo haría.",
-        "fr": "Ça ne montre pas pourquoi il le ferait."
+        "es": "Eso no explica por qué lo habría hecho.",
+        "fr": "Ça ne montre pas pourquoi il l’aurait fait."
       },
       "steps/5/right": {
         "source": "Motive shown.",
@@ -1547,8 +1547,8 @@
       },
       "success/6/x": {
         "source": "Take all the time you need. I’m not going anywhere.",
-        "es": "Tómate el tiempo que necesites. No me voy a ir.",
-        "fr": "Prends le temps qu’il te faut. Je bouge pas."
+        "es": "Tómate todo el tiempo que necesites. No me voy a ninguna parte.",
+        "fr": "Prends tout le temps qu’il te faudra. Je ne bouge pas."
       }
     }
   }

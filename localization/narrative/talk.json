@@ -203,8 +203,8 @@
       },
       "opts/0/then/0/x": {
         "source": "Already? The lab’s been at it since eight this morning.",
-        "es": "¿Ya? El laboratorio lleva con él desde esta mañana.",
-        "fr": "Déjà ? Le labo est dessus depuis ce matin."
+        "es": "¿Ya? El laboratorio lleva con él desde las ocho de la mañana.",
+        "fr": "Déjà ? Le labo est dessus depuis huit heures ce matin."
       },
       "opts/0/then/1/x": {
         "source": "I’m at the school office, getting his file and setting up Friday’s interviews. Can you start with his last evening? Where he was and who he was in touch with.",
@@ -423,7 +423,7 @@
       },
       "opts/1/then/0/x": {
         "source": "His phone’s already in the case. Start with where he was that Tuesday night.",
-        "fr": "Son téléphone est déjà au dossier. Commence par ce qu’il faisait ce mardi soir-là.",
+        "fr": "Son téléphone est déjà au dossier. Commence par l’endroit où il était, ce mardi soir-là.",
         "es": "Su móvil ya está en el expediente. Empieza por dónde estaba aquel martes por la noche."
       },
       "opts/2/label": {
@@ -547,12 +547,12 @@
       },
       "do/3/notify/x": {
         "source": "Det. Kim Namjoon added 3 documents to Case Files: lab note, night guard re-interview, east visitor lot plate log.",
-        "es": "El inspector Kim Namjoon añadió tres documentos al expediente. Nota del laboratorio, segunda entrevista al vigilante nocturno y registro de matrículas del aparcamiento de visitantes de la zona este.",
+        "es": "El inspector Kim Namjoon ha añadido tres documentos al expediente: nota del laboratorio, segunda entrevista al vigilante nocturno y registro de matrículas del aparcamiento de visitantes de la zona este.",
         "fr": "L'inspecteur Kim Namjoon a versé trois documents au dossier : note du labo, seconde audition du gardien de nuit et relevé des plaques du parking visiteurs, secteur est."
       },
       "do/4/x": {
         "source": "You re-interviewed the guard. Without me.",
-        "es": "Volviste a interrogar al vigilante. Sin mí.",
+        "es": "Has vuelto a interrogar al vigilante. Sin mí.",
         "fr": "Tu as réentendu le gardien. Sans moi."
       },
       "do/5/x": {
@@ -569,7 +569,7 @@
       },
       "do/2/x": {
         "source": "What did you tell him?",
-        "es": "¿Qué le dijiste?",
+        "es": "¿Qué le has dicho?",
         "fr": "Tu lui as dit quoi ?"
       },
       "do/3/x": {
@@ -737,7 +737,7 @@
       },
       "do/7/notify/x": {
         "source": "Trial of former detective to open next month",
-        "es": "El juicio del exdetective comenzará el próximo mes",
+        "es": "El juicio del exinspector comenzará el próximo mes",
         "fr": "Le procès de l'ancien inspecteur s'ouvrira le mois prochain"
       },
       "do/9/x": {
@@ -836,7 +836,7 @@
       "do/1/notify/x": {
         "source": "The lab has opened the Hidden album on Park Jimin’s iPhone.",
         "fr": "Le labo a ouvert l'album Caché sur l'iPhone de Park Jimin.",
-        "es": "El laboratorio desbloqueó el álbum Oculto del iPhone de Park Jimin."
+        "es": "El laboratorio ha desbloqueado el álbum Oculto del iPhone de Park Jimin."
       },
       "do/2/x": {
         "source": "The lab got into his Hidden album. Whatever he kept there, he kept from everyone.",
@@ -868,7 +868,7 @@
       "do/5/x": {
         "source": "Kim Taehyung’s iPhone has been added to the case. No passcode given.",
         "fr": "L’iPhone de Kim Taehyung a été versé au dossier. Aucun code communiqué.",
-        "es": "Se ha incorporado al expediente el iPhone de Kim Taehyung. No se facilitó el código."
+        "es": "Se ha incorporado al expediente el iPhone de Kim Taehyung. No se ha facilitado el código."
       }
     },
     "e_hoseok_backup": {
@@ -1232,7 +1232,7 @@
       },
       "success/4/x": {
         "source": "Scholarship student. Top of his year in maths. He wanted to be an engineer. He requested a transfer six weeks before he died, but the school told him to wait until the end of the year.",
-        "es": "Becado. El mejor de su curso en matemáticas. Quería ser ingeniero. Pidió el traslado seis semanas antes de morir, pero en el colegio le dijeron que esperara a que terminara el año escolar.",
+        "es": "Becado. El mejor de su curso en matemáticas. Quería ser ingeniero. Pidió el traslado seis semanas antes de morir, pero en el colegio le dijeron que esperara a que acabara el curso.",
         "fr": "Élève boursier. Premier de sa promotion en maths. Il voulait devenir ingénieur. Il a demandé un transfert six semaines avant sa mort, mais le lycée lui a dit d'attendre la fin de l'année."
       },
       "success/5/x": {
@@ -1393,7 +1393,7 @@
       },
       "brief": {
         "source": "Go back over what you’ve found: what was written, what was kept, and when.\n\nShow **something that was known before any record of it**, and **a record that shows it couldn’t have been known then**.",
-        "es": "Repasa lo que encontraste. Qué se puso por escrito, qué se conservó y cuándo.\n\nBusca **un dato que alguien conocía antes de que quedara registrado** y **un documento que demuestre que aún no podía saberlo**.",
+        "es": "Repasa lo que has encontrado: qué se puso por escrito, qué se conservó y cuándo.\n\nBusca **un dato que alguien conocía antes de que quedara registrado** y **un documento que demuestre que aún no podía saberlo**.",
         "fr": "Reprends ce que tu as trouvé : ce qui a été écrit, ce qui a été gardé, et à quelle date.\n\nRetrouve **un détail connu avant qu’aucune pièce n’en fasse état** et **une pièce datée qui montre qu’on ne pouvait pas encore le savoir**."
       },
       "groups/0/label": {
@@ -1414,7 +1414,7 @@
       "success/2/x": {
         "source": "And your scene photos from the first morning. The ones you took on your personal phone before the unit camera arrived.",
         "es": "Y las fotos que sacaste en la escena esa primera mañana. Las del teléfono personal, antes de que llegara la cámara de la unidad.",
-        "fr": "Et tes photos de la scène le premier matin. Celles que t’as prises avec ton téléphone perso avant l’arrivée de l’appareil de l’équipe"
+        "fr": "Et tes photos de la scène le premier matin. Celles que t’as prises avec ton téléphone perso avant l’arrivée de l’appareil du service"
       },
       "success/3/x": {
         "source": "Policy says they get imaged into the file. The lab is picking your phone up tonight.",
@@ -1443,18 +1443,18 @@
       },
       "success/8/x": {
         "source": "Forensic image added to 2026-HS-0211 by Det. Kim Namjoon: Kim Seokjin · personal iPhone.",
-        "es": "El inspector Kim Namjoon incorporó una copia forense al expediente 2026-HS-0211 · iPhone personal de Kim Seokjin.",
+        "es": "El inspector Kim Namjoon ha incorporado una copia forense al expediente 2026-HS-0211 · iPhone personal de Kim Seokjin.",
         "fr": "L’inspecteur Kim Namjoon a versé au dossier 2026-HS-0211 une copie de l’iPhone personnel de Kim Seokjin."
       },
       "success/9/x": {
         "source": "Why did you take the first photos on your own phone?",
         "es": "¿Por qué sacaste las primeras fotos con tu teléfono personal?",
-        "fr": "Pourquoi as-tu pris les premières photos avec ton téléphone perso ?"
+        "fr": "Pourquoi tu as pris les premières photos avec ton téléphone perso ?"
       },
       "pairFeedback": {
         "source": "Those records concern different claims. Choose a statement, then attach the dated source that tests that particular statement.",
         "es": "Esos documentos se refieren a afirmaciones distintas. Elige una declaración y adjunta la fuente fechada que permita comprobar esa afirmación concreta.",
-        "fr": "Ces pièces portent sur deux affirmations différentes. Choisissez une déclaration, puis joignez la source datée qui permet de la vérifier."
+        "fr": "Ces pièces portent sur deux affirmations différentes. Choisis une déclaration, puis joins la source datée qui permet de la vérifier."
       }
     },
     "r_family": {
@@ -1518,7 +1518,7 @@
       "brief": {
         "source": "Separate three things: evidence of the visitor’s arrival, an account placing a student with him, and a record that names Jimin’s routine. The guard can describe an encounter. He cannot identify both faces.",
         "es": "Distingue tres cosas. Una prueba de la llegada del visitante, un testimonio que lo sitúe junto a un alumno y un registro de la rutina de Jimin. El vigilante puede describir el encuentro, pero no identificar ambas caras.",
-        "fr": "Distinguez l’arrivée du visiteur, le témoignage qui place un élève à ses côtés et la pièce qui décrit les habitudes de Jimin. Le gardien peut raconter leur rencontre. Il ne peut pas identifier les deux visages."
+        "fr": "Distingue l’arrivée du visiteur, le témoignage qui place un élève à ses côtés et la pièce qui décrit les habitudes de Jimin. Le gardien peut raconter leur rencontre. Il ne peut pas identifier les deux visages."
       },
       "groups/0/label": {
         "source": "Seokjin at Hanseong that evening",
@@ -1696,12 +1696,12 @@
       "success/4/x": {
         "source": "She told Kang the next morning that someone had been in her office. He asked her to keep it to herself while we were there.",
         "fr": "Elle a signalé à Kang dès le lendemain matin que quelqu’un était entré dans son bureau. Il lui a demandé de garder ça pour elle pendant qu’on était sur place.",
-        "es": "A la mañana siguiente le dijo a Kang que alguien había entrado en su oficina. Él le pidió que no se lo contara a nadie mientras estuviéramos allí."
+        "es": "A la mañana siguiente le dijo a Kang que alguien había entrado en su despacho. Él le pidió que no se lo contara a nadie mientras estuviéramos allí."
       },
       "success/5/x": {
         "source": "He lied to us twice.",
         "fr": "Il nous a menti deux fois.",
-        "es": "Nos mintió dos veces."
+        "es": "Nos ha mentido dos veces."
       },
       "success/6/x": {
         "source": "If that was Jaehyun, he was across campus from 21:11 to 21:34. All we have so far is the code.",
@@ -1746,13 +1746,13 @@
         "es": "Dónde estuvo Hoseok después de las nueve"
       },
       "success/0/x": {
-        "source": "They’d been arguing since six. Jimin wanted him to give up his audition on the 20th and drive everyone to the party. Hoseok had decided to keep it.",
-        "fr": "Ils se disputaient depuis 18 h. Jimin voulait qu’il laisse tomber son audition du 20 pour conduire tout le monde à la soirée. Hoseok avait décidé de la garder.",
-        "es": "Llevaban discutiendo desde las seis. Jimin quería que renunciara a su prueba del día 20 para llevar a todos a la fiesta. Hoseok había decidido no hacerlo."
+        "source": "They argued over text around half six. Jimin wanted him to give up his audition on the 20th and get everyone to the party. Hoseok had decided to go.",
+        "fr": "Ils se sont disputés par message vers 18 h 30. Jimin voulait qu’il laisse tomber son audition du 20 pour emmener tout le monde à la soirée. Hoseok avait décidé d’y aller quand même.",
+        "es": "Discutieron por mensaje sobre las seis y media. Jimin quería que renunciara a su prueba del día 20 para llevar a todos a la fiesta. Hoseok había decidido presentarse."
       },
       "success/1/x": {
         "source": "He reached the library at 21:12 and the librarian saw him leave a few minutes later. Then one text at 21:40, and nothing until he’s outside Jimin’s door at 22:48.",
-        "fr": "Il arrive à la bibliothèque à 21 h 12, et la bibliothécaire le voit repartir quelques minutes plus tard. Ensuite, un SMS à 21 h 40, et plus rien jusqu’à 22 h 48, devant la porte de Jimin.",
+        "fr": "Il arrive à la bibliothèque à 21 h 12, et la bibliothécaire le voit repartir quelques minutes plus tard. Ensuite, un message à 21 h 40, et plus rien jusqu’à 22 h 48, devant la porte de Jimin.",
         "es": "Llega a la biblioteca a las 21:12 y la bibliotecaria lo ve irse unos minutos después. Luego, un mensaje a las 21:40, y nada más hasta las 22:48, delante de la puerta de Jimin."
       },
       "success/2/x": {
