@@ -87,6 +87,9 @@ const storyLines = new Set();
 for (const c of Object.values(story.convs)) for (const m of c.msgs) if (m.x && m.f!=='sys') storyLines.add(m.x);
 for (const p of Object.values(story.posts)) { storyLines.add(p.x); for (const c of (p.cmts||[])) storyLines.add(c.x); }
 for (const a of Object.values(story.audio).filter(a=>a.trackType!=='archive')) for (const l of a.lines||[]) storyLines.add(l.x);
+// Lines translated by field in the localisation catalogue count as translated too.
+const storyTables=Object.fromEntries(Object.keys(require('../content/lib').story).map(t=>[t,story[t]||{}]));
+for(const [en] of Object.values(require('../localization/catalog.cjs').compile(storyTables).entries))writerFrench.add(en);
 for (const lang of ['en','fr']) {
   NS.setLanguage(lang);
   assert.equal(NS.language(),lang);

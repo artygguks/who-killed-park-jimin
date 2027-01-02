@@ -50,7 +50,9 @@ const strings=[r.title,r.ask,r.brief,...r.groups.map(g=>g.label),...r.success.ma
   ...ST.interviews.iv_yoongi.addenda.flatMap(a=>[a.q,...a.lines.map(l=>l.x)]),
   ...ST.poi.poi_yoongi.lines.map(l=>l.x),...ST.hints.h_y_motive.steps,
   ...['c_yoongi','c_hy','c_jh','c_ty'].flatMap(c=>ST.convs[c].msgs.filter(m=>m.id.startsWith('y_')&&m.x).map(m=>m.x))];
-for(const s of strings) assert.ok(fr[s],'Untranslated: '+s.slice(0,80));
+// A line can be translated in the localisation catalogue (by field) or in the older dictionary (by text).
+const catalogued=new Map(Object.values(require('../localization/catalog.cjs').compile(ST).entries).map(([en,french])=>[en,french]));
+for(const s of strings) assert.ok(fr[s]||catalogued.get(s),'Untranslated: '+s.slice(0,80));
 // 6. Sehyun's surname: Choi everywhere the player can read; the planned change only in the registry.
 const blob=JSON.stringify(ST);
 assert.ok(!/Kim Sehyun|김세현/.test(blob),'old surname remains in the story');
