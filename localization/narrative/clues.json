@@ -164,7 +164,7 @@
     "sl_2248": {
       "label": {
         "source": "Hoseok knocks on Jimin's door",
-        "es": "Hoseok toca a la puerta de Jimin",
+        "es": "Hoseok llama a la puerta de Jimin",
         "fr": "Hoseok frappe à la porte de Jimin"
       }
     }
@@ -195,7 +195,7 @@
       "x": {
         "source": "Sehyun calls his older brother for fourteen minutes. Later, he asks: “3 days right?”",
         "es": "Sehyun habla catorce minutos por teléfono con su hermano mayor. Más tarde pregunta «3 días verdad?».",
-        "fr": "Sehyun appelle son frère aîné. L’appel dure quatorze minutes. Un peu plus tard, il lui écrit « 3 jours hein ? »."
+        "fr": "Sehyun appelle son frère aîné. L’appel dure quatorze minutes. Un peu plus tard, il lui écrit « 3 jours c'est ça ? »."
       }
     },
     "tl_s1": {
@@ -243,8 +243,8 @@
     "tl_chief": {
       "x": {
         "source": "The Chief refuses to reopen the 2025 case: “Bullying isn’t murder.”",
-        "es": "El jefe se niega a reabrir el caso de 2025. «El acoso escolar no es un asesinato».",
-        "fr": "Le chef refuse de rouvrir l’enquête de 2025 : « Le harcèlement, ce n’est pas un meurtre. »"
+        "es": "El jefe se niega a reabrir el caso de 2025. «El acoso no es asesinato».",
+        "fr": "Le chef refuse de rouvrir l’enquête de 2025 : « Le harcèlement n'est pas un meurtre. »"
       }
     },
     "tl_note": {
@@ -278,8 +278,8 @@
     "tl_lib": {
       "x": {
         "source": "Jimin to Hoseok: “library till 9. still coming by after?”",
-        "es": "Jimin a Hoseok: «estoy en la biblioteca hasta las 9 de la noche. sigues pasando luego?».",
-        "fr": "Jimin à Hoseok : « je suis à la bibliothèque jusqu'à 21h. tu passes toujours après ? »"
+        "es": "Jimin a Hoseok: «estoy en la biblio hasta las 9. sigues pasándote luego?».",
+        "fr": "Jimin à Hoseok : « je suis à la bibli jusqu'à 21h. tu passes toujours après ? »"
       }
     },
     "tl_post": {
@@ -397,7 +397,7 @@
     "lx_tl_father": {
       "x": {
         "source": "Jimin asks his father to call about “last February”. The mayor calls at 18:20. Two minutes later he writes, “Deal with it quietly.”",
-        "es": "Jimin le pide a su padre que lo llame por lo de «febrero del año pasado». El alcalde llama a las 18:20. Dos minutos después le escribe «Resuélvelo con discreción».",
+        "es": "Jimin le pide a su padre que lo llame por lo de «febrero pasado». El alcalde llama a las 18:20. Dos minutos después le escribe «Resuélvelo con discreción».",
         "fr": "Jimin demande à son père de le rappeler au sujet de « février dernier ». Le maire l’appelle à 18 h 20. Deux minutes plus tard, il lui écrit « Règle ça discrètement. »"
       }
     }
@@ -458,7 +458,7 @@
       "steps/0": {
         "source": "“The day I stopped being his friend.” Jimin kept their old conversation, even though he hid it.",
         "es": "«El día en que dejé de ser su amigo». Jimin ocultó la conversación que tuvieron entonces, pero la conservó.",
-        "fr": "« Le jour où j’ai cessé d’être son ami. » Jimin a gardé leur ancienne conversation, même s’il l’a cachée."
+        "fr": "« Le jour où j’ai arrêté d’être son ami. » Jimin a gardé leur ancienne conversation, même s’il l’a cachée."
       },
       "steps/1": {
         "source": "On Jimin’s phone: Messages → Archived. Find the last time Taehyung wrote to him.",
@@ -491,7 +491,7 @@
     "h_sehyun": {
       "steps/0": {
         "source": "You’ve heard the name Sehyun. Look him up. Safari searches the web from his phone, or from Jimin’s or Taehyung’s.",
-        "es": "Ya oíste el nombre de Sehyun. Búscalo en Safari, en su teléfono o en el de Jimin o Taehyung.",
+        "es": "Ya has oído el nombre de Sehyun. Búscalo en Safari, en su teléfono o en el de Jimin o Taehyung.",
         "fr": "Tu as entendu le nom de Sehyun. Cherche-le dans Safari, sur le téléphone de Jimin, celui de Taehyung ou celui que tu tiens."
       },
       "steps/1": {
@@ -542,7 +542,7 @@
     "h_contra": {
       "steps/0": {
         "source": "Go back through what you’ve found: messages, notes, and when each one was written. Did anyone know something before a record did?",
-        "es": "Repasa lo que encontraste, tanto los mensajes como las notas. Fíjate en cuándo se escribió cada cosa. ¿Alguien sabía algo antes de que quedara registrado?",
+        "es": "Repasa lo que has encontrado, tanto los mensajes como las notas. Fíjate en cuándo se escribió cada cosa. ¿Alguien sabía algo antes de que quedara registrado?",
         "fr": "Relis ce que tu as trouvé : messages, notes, et la date de chacun. Quelqu’un savait-il quelque chose avant que le dossier ne le consigne ?"
       },
       "steps/1": {
@@ -593,7 +593,7 @@
     "h_deduce": {
       "steps/0": {
         "source": "Open Evidence → Reconstruct the case. Name the person, then attach what you saved for each point.",
-        "es": "Abre Pruebas → Reconstruir el caso. Escribe el nombre de la persona y adjunta lo que guardaste para cada punto.",
+        "es": "Abre Pruebas → Reconstruir el caso. Escribe el nombre de la persona y adjunta lo que has guardado para cada punto.",
         "fr": "Dans Preuves, ouvre la reconstitution. Désigne la personne, puis joins des éléments à chaque point."
       },
       "steps/1": {
@@ -615,7 +615,7 @@
       },
       "steps/1": {
         "source": "It’s late on 4 March. Someone is coming to his door.",
-        "es": "Es tarde, el 4 de marzo. Alguien está por llamar a su puerta.",
+        "es": "Es tarde, el 4 de marzo. Alguien está a punto de llamar a su puerta.",
         "fr": "Nous sommes tard dans la nuit du 4 mars. Quelqu’un vient frapper à sa porte."
       },
       "steps/2": {
@@ -683,7 +683,7 @@
       },
       "steps/2": {
         "source": "Save Jimin’s note “Y / 20th”, or the July screenshot once the lab opens his Hidden album, and one of Yoongi’s messages on the 10th (“i'm done…”). Attach them to the lead.",
-        "fr": "Enregistre la note de Jimin « Y / le 20 », ou la capture de juillet une fois que le labo aura ouvert son album Caché, et un des messages de Yoongi du 10 (« c’est fini… »). Joins-les à la piste.",
+        "fr": "Enregistre la note de Jimin « Y / le 20 », ou la capture de juillet une fois que le labo aura ouvert son album Caché, et un des messages de Yoongi du 10 (« j'arrête… »). Joins-les à la piste.",
         "es": "Guarda la nota «Y / 20» de Jimin, o la captura de julio cuando el laboratorio abra su álbum Oculto, y uno de los mensajes de Yoongi del día 10 («se acabó…»). Adjúntalos a la pista."
       }
     },
@@ -817,7 +817,7 @@
       },
       "lines/1/x": {
         "source": "“He was always good to me.” Won’t discuss the students who were afraid of Jimin.",
-        "es": "«Siempre se portó bien conmigo». No quiere hablar de los alumnos que le tenían miedo a Jimin.",
+        "es": "«Conmigo siempre se portó bien». No quiere hablar de los alumnos que le tenían miedo a Jimin.",
         "fr": "« Avec moi il a toujours été gentil. » Refuse de parler des élèves qui avaient peur de Jimin."
       },
       "lines/2/k": {
@@ -938,7 +938,7 @@
       },
       "lines/0/x": {
         "source": "Knew Jimin “from parties”; says they were barely in touch. On the sea house: “What people brought isn’t my business.”",
-        "es": "Conocía a Jimin «de las fiestas». Afirma que apenas tenían contacto. Sobre la casa de la playa, declara «Lo que llevaran los demás no era asunto mío».",
+        "es": "Conocía a Jimin «de las fiestas». Afirma que apenas tenían contacto. Sobre la casa de la playa, declara: «Lo que llevara la gente no es asunto mío».",
         "fr": "Connaissait Jimin « des soirées » ; dit qu'ils n'étaient presque plus en contact. À propos de la maison au bord de la mer : « Ce que les gens apportaient, ça me regarde pas. »"
       },
       "lines/1/k": {
@@ -1026,7 +1026,7 @@
       "lines/1/x": {
         "source": "Called the death “a scandal”, then corrected himself to “a tragedy”.",
         "es": "Calificó la muerte de «escándalo» y luego se corrigió. «Una tragedia».",
-        "fr": "A parlé d’un « scandale » avant de se reprendre et de parler d’une « tragédie »."
+        "fr": "A parlé d’un « scandale » avant de se reprendre et de parler d’un « drame »."
       },
       "lines/2/k": {
         "source": "2025",
@@ -1212,7 +1212,7 @@
       },
       "intro": {
         "source": "Say what happened and back every point with what you saved. Only what holds up counts.",
-        "es": "Explica qué pasó y respalda cada punto con las pruebas que guardaste. Solo cuenta lo que puedas demostrar.",
+        "es": "Explica qué pasó y respalda cada punto con las pruebas que has guardado. Solo cuenta lo que puedas demostrar.",
         "fr": "Explique ce qui s’est passé en reliant chaque affirmation à une pièce que tu as enregistrée."
       },
       "steps/0/q": {
@@ -1237,7 +1237,7 @@
       },
       "steps/0/wrongDefault": {
         "source": "Nothing you’ve saved places that person at Hanseong on the night of the 10th.",
-        "es": "Nada de lo que guardaste sitúa a esa persona en Hanseong la noche del día 10.",
+        "es": "Nada de lo que has guardado sitúa a esa persona en Hanseong la noche del día 10.",
         "fr": "Aucun des éléments que tu as enregistrés ne situe cette personne à Hanseong dans la nuit du 10 février."
       },
       "steps/0/wrong/0/x": {
@@ -1252,7 +1252,7 @@
       },
       "steps/0/wrong/2/x": {
         "source": "Hoseok says he went to the library after nine and knocked on Jimin’s door later. His messages leave gaps, but they do not establish that he was on the roof.",
-        "es": "Hoseok dice que fue a la biblioteca después de las nueve y más tarde tocó a la puerta de Jimin. Hay intervalos sin mensajes, pero eso no demuestra que estuviera en la azotea.",
+        "es": "Hoseok dice que fue a la biblioteca después de las nueve y más tarde llamó a la puerta de Jimin. Hay intervalos sin mensajes, pero eso no demuestra que estuviera en la azotea.",
         "fr": "Hoseok dit être allé à la bibliothèque après 21h puis avoir frappé à la porte de Jimin. Ses messages laissent des zones d'ombre, mais n'établissent pas sa présence sur le toit."
       },
       "steps/0/wrong/3/x": {
