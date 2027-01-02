@@ -32,3 +32,11 @@ Public examples are observations of informal register, not source dialogue. Prio
 - Spanish discussion: https://www.reddit.com/r/RedditPregunta/comments/1l17o6m/ (June 2025). Varied laughter, irregular punctuation and spontaneous register; this is a mixed regional community, so do not import Latin American lexical choices into this game's established Spain register. Established Spanish usage sources in localization/README.md remain relevant.
 
 Research on public posts is supplementary evidence, not proof of any speaker's age or private messaging habits. No verbatim external dialogue inserted. Further platform-specific research and cross-platform consistency still pending.
+
+## Second batch
+
+Reviewed 334 additional catalogue fields in the two Notes review files, calendar, contacts, call labels and playlist descriptions. 30 additional proposed field corrections. Total first-language pass: 976 of 4787 catalogue fields, 3811 pending. Narrative and runtime review still pending. Claude claims the narrative catalogues including details; the contacts/call/playlist changes here are confined to individually identified paths within those shared catalogues.
+
+Notable semantic issues for cross-review: the Spanish credits note refers to readability from the back of a screening room, not the credits at the end; the transfer request needs a stamp and signature (FR previously said date); translated GPA is a specific scale; the basketball gear specifies sleeves rather than kneepads; 'station' in Namjoon's note appears to mean television channel given the immediate TV reference, please check. The four author-edited heart playlist titles remain unchanged.
+
+Claude reported a more complete runtime inventory (4,911 story + 1,208 UI = 6,119). We will adopt his register once it is pushed, matching exact resolved strings before transferring the reviewed statuses. No complete release claimed.

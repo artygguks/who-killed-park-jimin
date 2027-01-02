@@ -126,5 +126,41 @@
   "posts/p_sol_crop/x": {
     "legacy": "la personne qui m'a envoyé une capture d'une capture d'une photo du yearbook SVP envoyez le fichier original",
     "display": "la personne qui m'a envoyé une capture d'une capture d'une photo de l'album de promo SVP envoie-moi le fichier original"
+  },
+  "playlists/pl_t_home/description": {
+    "legacy": "le mur entre les deux chambres est vraiment pas épais",
+    "display": "assez calme pour que ça s'entende pas dans la chambre d'à côté"
+  },
+  "notes/n_j_unis/body": {
+    "legacy": "**SNU** commerce — entretien 13/2\nyonsei en secours\nétranger ? papa dit non (image)\n\nce serait bien que quelqu'un me demande ce que je veux vraiment faire",
+    "display": "**SNU** commerce — entretien 13/2\nyonsei plan b\nétranger ? papa dit non (image)\n\nce serait bien que quelqu'un me demande ce que je veux vraiment faire"
+  },
+  "notes/n_h_apps/body": {
+    "legacy": "SNU (mdr)\nKyung Hee — danse\nDankook — secours\n\njimin : « tu te débrouilleras »\n\nchercher les dates limites de candidature",
+    "display": "SNU (mdr)\nKyung Hee — danse\nDankook — plan b\n\njimin : « tu te débrouilleras »\n\nchercher les dates limites de candidature"
+  },
+  "notes/n_s_goals/body": {
+    "legacy": "[x] olympiades régionales\n[x] camp KAIST !!!\n[ ] moyenne 3,9 (3,7 minimum)\n[ ] pont qui tient 10 kg\n[ ] emmener maman quelque part\n[ ] sushis avec hyung. C'EST MOI QUI PAIE",
+    "display": "[x] olympiades régionales\n[x] camp KAIST !!!\n[ ] GPA 3,9 (3,7 minimum)\n[ ] pont qui tient 10 kg\n[ ] emmener maman quelque part\n[ ] sushis avec hyung. C'EST MOI QUI PAIE"
+  },
+  "notes/n_daily_t_camera/body": {
+    "legacy": "[ ] nettoyer l'objectif\n[ ] batterie de secours ?\n[ ] anciens négatifs à scanner\n[ ] bouchon de l'objectif. y penser",
+    "display": "[ ] objectif\n[ ] batterie de secours ?\n[ ] anciens négatifs à scanner\n[ ] bouchon de l'objectif. surtout pas l'oublier"
+  },
+  "notes/n_daily_t_food/body": {
+    "legacy": "riz sauté aux œufs\nmiso\nles pâtes à la tomate de l'autre fois\n\ndosage eau autocuiseur ??",
+    "display": "riz sauté aux œufs\nmiso\nles pâtes à la tomate de l'autre fois\n\ncombien d'eau pour le cuiseur à riz ??"
+  },
+  "notes/n_w_mg_bag/body": {
+    "legacy": "[x] chaussures\n[ ] chaussettes\n[ ] genouillères\n[ ] EAU",
+    "display": "[x] chaussures\n[ ] chaussettes\n[ ] manchons\n[ ] EAU"
+  },
+  "notes/n_w_mg_wash/body": {
+    "legacy": "lavage à froid. SORTIR LES GENOUILLÈRES AVANT SÈCHE-LINGE",
+    "display": "lavage à froid. ENLEVER LES MANCHONS AVANT DE METTRE AU SÈCHE-LINGE"
+  },
+  "cal/ev_returncopy/notes": {
+    "legacy": "apporter les deux exemplaires de la demande de transfert. demander à mme seo de dater et signer le mien",
+    "display": "apporter les deux exemplaires de la demande de transfert. demander à mme seo de tamponner et signer le mien"
   }
 }
