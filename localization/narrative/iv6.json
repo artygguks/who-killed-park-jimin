@@ -74,7 +74,7 @@
       "steps/1/ok/0/x": {
         "source": "I can give you the date we wrote to him. If you need the name of someone who sat down with them, I’ll have to get back to you.",
         "es": "Puedo darle la fecha en que le escribimos. Si busca el nombre de alguien que se sentara con ellos, tendré que consultarlo y avisarle.",
-        "fr": "Je peux vous donner la date du courrier qu’on lui a adressé. Si vous cherchez le nom de quelqu’un qui les aurait reçus, il faudra que je revienne vers vous."
+        "fr": "Je peux vous donner la date du courrier que nous lui avons adressé. Si vous cherchez le nom de quelqu’un qui les aurait reçus, il faudra que je revienne vers vous."
       },
       "steps/1/challenge/wrong/0/x": {
         "source": "I can answer for the school register. Is that an entry from it?",
@@ -102,9 +102,9 @@
         "fr": "En effet. Nous avions près d’un millier d’élèves cette année-là."
       },
       "steps/1/challenge/rounds/0/1/label": {
-        "source": "Which field gives the meeting date?",
-        "es": "¿En qué casilla figura la fecha de la reunión?",
-        "fr": "Dans quelle case figure la date de l’entretien ?"
+        "source": "Does it say when you met the family?",
+        "es": "¿Y consta cuándo se reunieron con la familia?",
+        "fr": "Est-ce qu’on y voit quand vous avez reçu la famille ?"
       },
       "steps/1/challenge/rounds/0/1/lines/0/x": {
         "source": "There’s a field for the date of the response.",
@@ -169,7 +169,7 @@
       "steps/1/again/0/x": {
         "source": "‘Handled’ would normally mean that somebody did.",
         "es": "«Atendido» significa, en principio, que alguien lo hizo.",
-        "fr": "« Traité » signifie en principe que quelqu’un l’a fait."
+        "fr": "« Traité » signifie en principe que quelqu’un l’a reçu."
       },
       "resumeLabel": {
         "source": "Shall we return to the entry?",

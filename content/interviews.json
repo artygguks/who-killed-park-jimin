@@ -271,7 +271,7 @@
                 ]
               },
               {
-                "label": "Forget what the others thought. What happened between you two afterward?",
+                "label": "Forget what the others thought. What happened between you two afterwards?",
                 "resolve": true,
                 "lines": [
                   {
@@ -1539,7 +1539,7 @@
             "photos:p_j_y_shot1"
           ]
         ],
-        "q": "He kept your messages from the sea house. He sent you one on Sunday night.",
+        "q": "Jimin kept your messages from the sea house. He sent you one on Sunday night.",
         "lines": [
           {
             "w": "yoongi",
@@ -1591,7 +1591,7 @@
           },
           {
             "w": "me",
-            "x": "If he sent them to your father, what would you lose?"
+            "x": "If he’d sent them to your father, what would you have lost?"
           },
           {
             "w": "yoongi",
@@ -2059,7 +2059,7 @@
         ],
         "help": [
           "Someone saw Jimin, Mingyu and Jaehyun that night, and wrote to Jimin about it a few hours later.",
-          "Taehyung's chat with Jimin (Jimin's phone, Messages → Archived), 16 February 2025: “i saw you”. Save the next message."
+          "Taehyung's chat with Jimin (Jimin's phone, Messages → Archived), 16 February 2025: “i saw you”. Save Taehyung’s next message, about the main building."
         ],
         "challenge": {
           "denial": [
@@ -2113,7 +2113,7 @@
                 }
               },
               {
-                "label": "I'm asking about February fifteenth. Not another night.",
+                "label": "I'm asking about the fifteenth of February. Not another night.",
                 "resolve": false,
                 "lines": [
                   {
@@ -2265,7 +2265,7 @@
             "notes:n_mg_motive"
           ]
         ],
-        "q": "What did he mean when he told you to say you went in there on your own?",
+        "q": "What did Jimin mean when he told you to say you went in there on your own?",
         "lines": [
           {
             "w": "mingyu",
@@ -2285,7 +2285,7 @@
           },
           {
             "w": "mingyu",
-            "x": "He was there when I got back. He went out for food at some point. I was on my headset. I couldn't tell you when he left."
+            "x": "He was there when I got back. He went out at some point. I was on my headset. I couldn't tell you when he left."
           }
         ]
       }
@@ -2411,7 +2411,7 @@
           "repair": [
             {
               "w": "jungkook",
-              "x": "I’ll wait for you to cross out “witnessed the call.” Then I’ll answer.",
+              "x": "I’ll wait for you to fix the bit about the call. Then I’ll answer.",
               "beat": "hesitate"
             }
           ],
@@ -2681,7 +2681,7 @@
                 }
               },
               {
-                "label": "Which field gives the meeting date?",
+                "label": "Does it say when you met the family?",
                 "lines": [
                   {
                     "w": "kang",

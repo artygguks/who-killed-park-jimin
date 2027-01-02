@@ -69,7 +69,9 @@ for(const id of story.web.w_courier_updates.pressEntries) {
  const p=story.posts[id];assert.ok(p,id);assert.ok(!story.profiles[p.by].private,id);
 }
 for(const w of Object.values(story.web).filter(w=>!w.archive)){
-  assert.ok(frenchStory[w.body],w.id+' French body');
+  // The field catalogue counts when its English is the current body.
+  const row=require('../localization/catalog.cjs').compile(story).entries['web/'+w.id+'/body'];
+  assert.ok(frenchStory[w.body]||(row&&row[0]===w.body&&row[1]),w.id+' French body');
 }
 assert.ok(story.cal.ev_sjw_off);
 for(const owner of ['jimin','taehyung']) for(const app of socials) {

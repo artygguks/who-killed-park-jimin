@@ -263,7 +263,7 @@
       (images.length && info.text && info.text!==info.title ? '<p>'+esc(info.text)+'</p>':'')+
       '<div class="ex-meta"><b>'+(fr?'Détails':'Details')+'</b>'+meta.filter(pair=>pair[1]).map(([a,b])=>'<div><span>'+a+'</span><span>'+esc(b)+'</span></div>').join('')+'</div>'+
       '<button class="bigbtn" data-a="evOpen" data-k="'+key+'">'+NS.ic.link+' '+(fr?'Voir la source':'Open at source')+'</button>'+
-      '<div class="ex-meta"><label for="ex-note">'+(fr?'Note sur cette preuve':'Note on this item')+'</label><textarea data-verbatim id="ex-note" rows="3" placeholder="'+(fr?'Ajouter une note…':'Add a note…')+'">'+esc(entry.note||'')+'</textarea></div>'+
+      '<div class="ex-meta"><label for="ex-note">'+(fr?'Note sur cette preuve':'Note on this item')+'</label><textarea data-verbatim id="ex-note" rows="3" placeholder="'+NS.copy('Add a note…','Ajouter une note…')+'">'+esc(entry.note||'')+'</textarea></div>'+
       '<button class="bigbtn sec" data-a="compareEx" data-k="'+key+'">'+NS.ic.compare+' '+(fr?'Comparer avec…':'Compare with…')+'</button>'+
       (NS.requestsVisible().length ? '<button class="bigbtn sec" data-a="openReqs">'+NS.ic.flag+' Leads</button>':'')+'</div>',{grouped:true});
   }
@@ -575,8 +575,8 @@
     var i = NS.itemInfo(k); if (!i) return '<div class="cc">Unavailable</div>';
     var dv = i.dev && NS.dev(i.dev);
     var body = i.text || '';
-    if (i.table === 'docs' || i.table === 'notes' || i.table === 'mails' || i.table === 'web') body = (i.rec.body || '').replace(/[#*=|]/g, '');
-    if (i.table === 'audio') body = (i.rec.lines || []).map(function (l) { return (NS.char(l.who).name || '') + ': ' + l.x; }).join('\n');
+    if (i.table === 'docs' || i.table === 'notes' || i.table === 'mails' || i.table === 'web') body = (NS.field(i.rec, 'body') || '').replace(/[#*=|]/g, '');
+    if (i.table === 'audio') body = (i.rec.lines || []).map(function (l) { return (NS.char(l.who).name || '') + ': ' + NS.field(l, 'x'); }).join('\n');
     if (i.table === 'calls') body = i.text;
     return '<div class="cc"><small>' + esc([dv && NS.field(dv,'label'), ui.appName(i.app), i.t ? NS.fullDate(i.t) + ' ' + NS.hm(i.t) : ''].filter(Boolean).join(' · ')) + '</small>' + (i.img ? '<img src="' + h.photoUrl(i.img) + '" alt="">' : '') + '<b style="display:block;margin-bottom:4px">' + esc(i.title || '') + '</b><div class="ctext">' + esc(body) + '</div><button class="att" style="margin-top:8px;background:var(--fill2)" data-a="evOpen" data-k="' + esc(k) + '">' + NS.ic.link + ' Open at source</button></div>';
   }

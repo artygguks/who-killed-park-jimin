@@ -84,7 +84,7 @@
     },
     "cap": "house wifi for the guests",
     "place": "Gangneung, the sea house",
-    "alt": "A sticky note: Wi-Fi SEAGLASS_2F, password seaglass1013.",
+    "alt": "A handwritten note on a router: Wi-Fi SEAGLASS_2F, password seaglass1013.",
     "id": "p_wifi"
   },
   "p_seahouse": {
@@ -291,7 +291,7 @@
     },
     "cap": "",
     "place": "Hanseong Academy · Dining hall",
-    "alt": "A boy eating alone at a corner table, head down.",
+    "alt": "A boy eating alone at a long table, head down.",
     "deleted": true,
     "delReq": "fullext",
     "id": "p_jk_lunch",
@@ -541,7 +541,7 @@
     "device": "hoseok",
     "t": "2026-02-10T20:55",
     "cap": "snacks for the library",
-    "place": "Hanseong · Hall C convenience store",
+    "place": "Hanseong · Building C convenience store",
     "alt": "Three triangle kimbap and a banana milk on a convenience store counter.",
     "id": "p_h_snacks",
     "studioReplaced": true,
@@ -1322,7 +1322,7 @@
     "device": "world",
     "t": "2026-01-13T00:00",
     "src": "media/hoseok.webp",
-    "alt": "Hoseok in a dark jersey and cap, holding a V beside his eye.",
+    "alt": "Hoseok in a dark jersey and black beanie, making a V with each hand.",
     "id": "p_real_hoseok"
   },
   "p_real_jungkook": {
@@ -1459,7 +1459,7 @@
     "device": "world",
     "t": "2026-07-20T00:00",
     "src": "media/roll-summer-sand-93129d14.webp",
-    "alt": "People scattered across pale sand at Hamdeok Beach.",
+    "alt": "People paddling and swimming off the pale sand of Hamdeok Beach.",
     "id": "p_real_beach"
   },
   "p_real_snow": {
@@ -1496,7 +1496,7 @@
       "s": "fundraiser",
       "view": "crop"
     },
-    "alt": "A dark, grainy crop of a night photo: a black car next to the front of a bus. Paper antlers stick out from the bus mirror at the top edge. In the bottom-left corner, a small grey shape sits on a railing post.",
+    "alt": "A crop of a night photo: a black car next to the front of a bus. Paper antlers stick out from the bus mirror at the top edge. In the bottom-left corner, a small grey shape sits on a railing post.",
     "src": "media/roll-bus-crop-7d783bd3.webp"
   },
   "p_fund_mitten": {
@@ -1508,7 +1508,7 @@
       "view": "mitten",
       "circle": true
     },
-    "alt": "A close crop of the Courier’s fundraiser photo: a railing post with a grey knitted mitten on it, cat ears on the cuff, circled in red.",
+    "alt": "A close crop of the Courier’s fundraiser photo: a railing post with a grey knitted mitten on it, cat ears on the cuff.",
     "src": "media/plate-mitten-e252dfb4.webp"
   },
   "p_po_grit": {
@@ -1522,7 +1522,7 @@
     "id": "p_po_wrapped",
     "device": "world",
     "t": "2024-10-08T07:01",
-    "alt": "Gimbap rolls on a chopping board, the two end pieces set aside.",
+    "alt": "A sliced gimbap roll on a chopping board, the two end pieces set aside.",
     "src": "media/roll-ends-7dd00f75.webp"
   },
   "p_po_dinner": {
@@ -1775,7 +1775,7 @@
     "id": "p6_sy_fund",
     "device": "world",
     "t": "2025-12-12T20:30",
-    "alt": "Students in Santa hats behind a raffle table in a school gym, tired but smiling.",
+    "alt": "Students in Santa hats behind a raffle table in a school gym, one with her head on the table.",
     "src": "media/roll-raffle-table-1ee2a433.webp"
   },
   "p6_sol_roll": {
@@ -1909,7 +1909,7 @@
     "device": "world",
     "t": "2023-08-06T12:00",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "Three boys in caps and dark T-shirts under a cloudy sky by the sea.",
     "studioReplaced": true,
     "src": "media/writer-cb26b600d752dd72.jpg"
   },
@@ -1918,7 +1918,7 @@
     "device": "world",
     "t": "2023-08-06T12:00",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "A street of lit shop signs at night, one person walking.",
     "studioReplaced": true,
     "src": "media/writer-bfde995c65cda6fd.png"
   },
@@ -1927,7 +1927,7 @@
     "device": "world",
     "t": "2023-08-06T12:00",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "A bicycle beside a field of yellow flowers, sea and mountain behind.",
     "studioReplaced": true,
     "src": "media/writer-9e6e7545f368deb9.jpg"
   },
@@ -1936,7 +1936,7 @@
     "device": "world",
     "t": "2023-08-06T12:00",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "A tree-lined path edged with yellow flowers.",
     "studioReplaced": true,
     "src": "media/writer-fe1bbe53e8f7cb46.png"
   },
@@ -1945,7 +1945,7 @@
     "device": "world",
     "t": "2023-08-06T12:00",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "Four hands clinking bottles of flavoured milk.",
     "studioReplaced": true,
     "src": "media/writer-93be91a7ec944ef0.jpg"
   },
@@ -1954,7 +1954,7 @@
     "device": "world",
     "t": "2025-09-04T19:00",
     "cap": "first council meeting as president",
-    "alt": "Instagram photo",
+    "alt": "Jimin in a dark suit, going down metal stairs.",
     "studioReplaced": true,
     "src": "media/writer-c7c4063065887cf4.jpg"
   },
@@ -1963,7 +1963,7 @@
     "device": "world",
     "t": "2025-09-04T19:00",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "Three students working on laptops at a table by a large window.",
     "studioReplaced": true,
     "src": "media/writer-290946c86f3f3827.jpg"
   },
@@ -1972,7 +1972,7 @@
     "device": "world",
     "t": "2025-09-04T19:00",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "Someone in a dark suit standing at a lectern, face out of frame.",
     "studioReplaced": true,
     "src": "media/writer-18f9c779e658228b.jpg"
   },
@@ -1981,7 +1981,7 @@
     "device": "world",
     "t": "2025-10-13T21:30",
     "cap": "17",
-    "alt": "Instagram photo",
+    "alt": "Silver 17 balloons and a cake with lit candles in the dark.",
     "studioReplaced": true,
     "src": "media/writer-96c4c8aa6b66559b.jpg"
   },
@@ -1990,7 +1990,7 @@
     "device": "world",
     "t": "2025-10-13T21:30",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "Dinner at night with flowers, a small cake and a gift bag.",
     "studioReplaced": true,
     "src": "media/writer-52cf6da7243eae80.jpg"
   },
@@ -1999,7 +1999,7 @@
     "device": "world",
     "t": "2025-10-13T21:30",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "Two friends laughing under red light, blurred by movement.",
     "studioReplaced": true,
     "src": "media/writer-310303fadafa347c.jpg"
   },
@@ -2008,7 +2008,7 @@
     "device": "world",
     "t": "2026-01-20T07:45",
     "cap": "first snow",
-    "alt": "Instagram photo",
+    "alt": "Someone in a beanie, mask and green coat, holding a snowball.",
     "studioReplaced": true,
     "src": "media/writer-e59f05c43fe3073a.jpg"
   },
@@ -2017,7 +2017,7 @@
     "device": "world",
     "t": "2026-01-20T07:45",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "Three friends in black padded jackets walking down a snowy street.",
     "studioReplaced": true,
     "src": "media/writer-2017cb9fe85602da.jpg"
   },
@@ -2026,7 +2026,7 @@
     "device": "world",
     "t": "2026-01-20T07:45",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "Snowballs in gloved hands, against a dark coat.",
     "studioReplaced": true,
     "src": "media/writer-0c5a9495fe202d39.jpg"
   },
@@ -2035,7 +2035,7 @@
     "device": "world",
     "t": "2026-01-20T07:45",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "Someone in a dark hood photographing a tiny snowman.",
     "studioReplaced": true,
     "src": "media/writer-c93a28d1eedb00f3.png"
   },
@@ -2044,7 +2044,7 @@
     "device": "world",
     "t": "2026-01-20T07:45",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "Someone hidden behind the big snowman they are holding, at night.",
     "studioReplaced": true,
     "src": "media/writer-9f61288b14adde5f.jpg"
   },
@@ -2053,7 +2053,7 @@
     "device": "world",
     "t": "2026-01-20T07:45",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "Someone standing in falling snow on a busy street, arms raised.",
     "studioReplaced": true,
     "src": "media/writer-f50ca614edc921cd.png"
   },
@@ -2071,7 +2071,7 @@
     "device": "world",
     "t": "2026-02-02T18:06",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "Players’ basketball shoes in a circle on an indoor court.",
     "studioReplaced": true,
     "src": "media/writer-a858057a2517036b.jpg"
   },
@@ -2080,7 +2080,7 @@
     "device": "world",
     "t": "2026-02-02T18:06",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "An empty indoor basketball court, lights on.",
     "studioReplaced": true,
     "src": "media/writer-dbbfd1a1996bee96.jpg"
   },
@@ -2098,7 +2098,7 @@
     "device": "world",
     "t": "2026-02-10T20:58",
     "cap": "one more chapter and i'm going home",
-    "alt": "Instagram photo",
+    "alt": "A laptop and open notes in a library, bookshelves behind.",
     "studioReplaced": true,
     "src": "media/writer-f4b0bd54aa530c47.jpg"
   },
@@ -2107,7 +2107,7 @@
     "device": "world",
     "t": "2026-02-10T20:58",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "Someone in a green knitted jumper, earphones in, holding a small coffee.",
     "studioReplaced": true,
     "src": "media/writer-542886416d24cf13.jpg"
   },
@@ -2198,7 +2198,7 @@
     "device": "world",
     "t": "2024-10-13T21:10",
     "cap": "16",
-    "alt": "Instagram photo",
+    "alt": "Hands lighting candles on a white birthday cake, sweets around it.",
     "studioReplaced": true,
     "src": "media/writer-4d4fd8d72ff5ff7a.jpg"
   },
@@ -2207,7 +2207,7 @@
     "device": "world",
     "t": "2024-10-13T21:10",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "Number 16 balloons above a candlelit birthday cake and cupcakes.",
     "studioReplaced": true,
     "src": "media/writer-33db22a4463d319d.jpg"
   },
@@ -2216,7 +2216,7 @@
     "device": "world",
     "t": "2024-10-13T21:10",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "Jimin in black, leaning back with a glass in his hand.",
     "studioReplaced": true,
     "src": "media/writer-d81c3fc34ea67531.jpg"
   },
@@ -2225,7 +2225,7 @@
     "device": "world",
     "t": "2024-10-13T21:10",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "Sparklers, candles and mirror balls on a party table.",
     "studioReplaced": true,
     "src": "media/writer-97d0914dc2a99acb.png"
   },
@@ -2234,7 +2234,7 @@
     "device": "world",
     "t": "2024-10-13T21:10",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "Bottles, glasses and cups under pink light after a party.",
     "studioReplaced": true,
     "src": "media/writer-d378f25624e6825a.jpg"
   },
@@ -2243,7 +2243,7 @@
     "device": "world",
     "t": "2024-10-13T21:10",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "Empty bottles and a mirror ball among pink confetti.",
     "studioReplaced": true,
     "src": "media/writer-93746d42e954a07b.jpg"
   },
@@ -2252,7 +2252,7 @@
     "device": "world",
     "t": "2023-08-05T19:55",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "A table grill with meat, stew, lettuce and many side dishes.",
     "studioReplaced": true,
     "src": "media/writer-4bc64a722d5cdef9.jpg"
   },
@@ -2261,7 +2261,7 @@
     "device": "world",
     "t": "2023-08-05T19:55",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "Two people lying over rocks at the edge of the water.",
     "studioReplaced": true,
     "src": "media/writer-0573561c84578502.jpg"
   },
@@ -2270,7 +2270,7 @@
     "device": "world",
     "t": "2023-08-05T19:55",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "Noodle soup and gimbap by a window overlooking the sea.",
     "studioReplaced": true,
     "src": "media/writer-193ff58cf1f8501a.jpg"
   },
@@ -2279,7 +2279,7 @@
     "device": "world",
     "t": "2023-08-05T19:55",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "A laughing boy sitting against a pillar of a wooden pavilion.",
     "studioReplaced": true,
     "src": "media/writer-ad9c264daa3c2b13.jpg"
   },
@@ -2288,7 +2288,7 @@
     "device": "world",
     "t": "2023-08-05T19:55",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "Someone leaning their head on a tree, opposite a Charlie Brown statue.",
     "studioReplaced": true,
     "src": "media/writer-4d647a96bfffb93e.png"
   },
@@ -2297,7 +2297,7 @@
     "device": "world",
     "t": "2023-08-05T19:55",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "Two people in dark hooded coats on a misty hillside.",
     "studioReplaced": true,
     "src": "media/writer-f1b8bc6d06996a7e.jpg"
   },
@@ -2306,7 +2306,7 @@
     "device": "world",
     "t": "2023-08-05T19:55",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "A boy in a dark hoodie sitting on a grassy slope.",
     "studioReplaced": true,
     "src": "media/writer-bb0b7874f3df6fcb.jpg"
   },
@@ -2315,7 +2315,7 @@
     "device": "world",
     "t": "2023-08-05T19:55",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "A boy in a dark hoodie on the grass, hand over his face.",
     "studioReplaced": true,
     "src": "media/writer-197c8caf52770e7f.jpg"
   },
@@ -2324,7 +2324,7 @@
     "device": "world",
     "t": "2023-08-05T19:55",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "A path between pine trees, towards a restaurant hung with lanterns.",
     "studioReplaced": true,
     "src": "media/writer-88b47a1f1fa8b3ce.png"
   },
@@ -2333,7 +2333,7 @@
     "device": "world",
     "t": "2023-08-05T19:55",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "A “LOVE JEJU” mural on a wall beside a shop.",
     "studioReplaced": true,
     "src": "media/writer-258212e91c737d7f.png"
   },
@@ -2342,7 +2342,7 @@
     "device": "world",
     "t": "2023-08-05T19:55",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "A boy standing on a rocky shore, looking down at his hands.",
     "studioReplaced": true,
     "src": "media/writer-edb9c8cf6f6342b8.jpg"
   },
@@ -2351,7 +2351,7 @@
     "device": "world",
     "t": "2023-08-05T19:55",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "Two people on bikes by the sea, one waving an arm.",
     "studioReplaced": true,
     "src": "media/writer-a3b6bd320e95926e.jpg"
   },
@@ -2360,7 +2360,7 @@
     "device": "world",
     "t": "2023-08-05T19:55",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "A stone mermaid statue on a white beach under a blue sky.",
     "studioReplaced": true,
     "src": "media/writer-7d178da30376242b.jpg"
   },
@@ -2369,7 +2369,7 @@
     "device": "world",
     "t": "2023-08-05T19:55",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "A wooden signpost by a rocky shore in the evening.",
     "studioReplaced": true,
     "src": "media/writer-bb41a3834cf0ee46.jpg"
   },
@@ -2378,7 +2378,7 @@
     "device": "world",
     "t": "2023-08-05T19:55",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "Baskets of tangerines for sale outside a shop.",
     "studioReplaced": true,
     "src": "media/writer-6f17fd49aa83bdb7.png"
   },
@@ -2387,7 +2387,7 @@
     "device": "world",
     "t": "2023-08-05T19:55",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "A wooden walkway through trees towards a mountain in the clouds.",
     "studioReplaced": true,
     "src": "media/writer-27e5560cbb941351.png"
   },
@@ -2396,7 +2396,7 @@
     "device": "world",
     "t": "2023-08-05T19:55",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "Two hands holding up tangerine-shaped desserts in front of the sea.",
     "studioReplaced": true,
     "src": "media/writer-c0eb8b3b8173549e.jpg"
   },
@@ -2405,7 +2405,7 @@
     "device": "world",
     "t": "2023-08-05T19:55",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "A pot of noodles with crab on a table by the sea.",
     "studioReplaced": true,
     "src": "media/writer-215d4a942de544cf.jpg"
   },
@@ -2414,7 +2414,7 @@
     "device": "world",
     "t": "2023-08-05T19:55",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "Blue sea and black rocks seen through pine trees.",
     "studioReplaced": true,
     "src": "media/writer-3ed436348de17ea4.png"
   },
@@ -2423,7 +2423,7 @@
     "device": "world",
     "t": "2023-08-05T19:55",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "A yellow statue sipping a drink on a green bench by the sea.",
     "studioReplaced": true,
     "src": "media/writer-35dd388361b4e3f0.jpg"
   },
@@ -2441,7 +2441,7 @@
     "device": "world",
     "t": "2025-10-18T18:05",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "Someone standing among golden ginkgo trees, fallen leaves covering the ground.",
     "studioReplaced": true,
     "src": "media/writer-ddf3e0c4dede2ea3.png"
   },
@@ -2450,7 +2450,7 @@
     "device": "world",
     "t": "2025-10-18T18:05",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "Sunset over a wide river, towers opposite, people sitting on the bank.",
     "studioReplaced": true,
     "src": "media/writer-0b29369797088531.jpg"
   },
@@ -2459,7 +2459,7 @@
     "device": "world",
     "t": "2025-10-18T18:05",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "Stone steps through a wood of red and orange autumn leaves.",
     "studioReplaced": true,
     "src": "media/writer-f7c9d6f326550788.png"
   },
@@ -2468,7 +2468,7 @@
     "device": "world",
     "t": "2025-10-18T18:05",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "Instant noodles, chicken and banana milk by the river at sunset.",
     "studioReplaced": true,
     "src": "media/writer-1047a5ecbcba5c83.jpg"
   },
@@ -2477,7 +2477,7 @@
     "device": "world",
     "t": "2025-12-05T23:00",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "Masked dancers in mid-movement during a rehearsal.",
     "studioReplaced": true,
     "src": "media/writer-31062281a4f5bb57.jpg"
   },
@@ -2486,7 +2486,7 @@
     "device": "world",
     "t": "2025-12-05T23:00",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "Five dancers in caps sitting together in a studio mirror selfie, faces hidden.",
     "studioReplaced": true,
     "src": "media/writer-435eef6546f76dde.jpg"
   },
@@ -2495,7 +2495,7 @@
     "device": "world",
     "t": "2025-12-05T23:00",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "Dancers lying exhausted across a wooden studio floor.",
     "studioReplaced": true,
     "src": "media/writer-228ab4a78e011c63.jpg"
   },
@@ -2504,7 +2504,7 @@
     "device": "world",
     "t": "2025-12-05T23:00",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "Hoseok sitting on the studio floor for a mirror selfie, in a white vest.",
     "studioReplaced": true,
     "src": "media/writer-f0ceddb26fdca4ff.jpg"
   },
@@ -2513,7 +2513,7 @@
     "device": "world",
     "t": "2025-12-05T23:00",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "Hoseok sitting on the studio floor, tying his red and white trainers.",
     "studioReplaced": true,
     "src": "media/writer-f1b2bdae3b84d23f.jpg"
   },
@@ -2522,7 +2522,7 @@
     "device": "world",
     "t": "2026-01-13T19:18",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "Hoseok shouting and brandishing a leek in front of a hedge.",
     "studioReplaced": true,
     "src": "media/writer-93062338772fd02d.jpg"
   },
@@ -2531,7 +2531,7 @@
     "device": "world",
     "t": "2026-01-13T19:18",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "Hoseok in a white jacket, looking down, a leek in one hand.",
     "studioReplaced": true,
     "src": "media/writer-456645bfd327023f.jpg"
   },
@@ -2540,7 +2540,7 @@
     "device": "world",
     "t": "2026-01-13T19:18",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "Hoseok from behind, arms spread, holding up a leek.",
     "studioReplaced": true,
     "src": "media/writer-c076f8b3b712e5a8.jpg"
   },
@@ -2549,7 +2549,7 @@
     "device": "world",
     "t": "2026-01-24T15:00",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "A smiling boy in a dark beanie on a narrow street at night.",
     "studioReplaced": true,
     "src": "media/writer-2ece6bcd5f1f50d0.jpg"
   },
@@ -2558,7 +2558,7 @@
     "device": "world",
     "t": "2026-01-24T15:00",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "Friends lounging on the ground by the water at night, lights opposite.",
     "studioReplaced": true,
     "src": "media/writer-68537e83ccf8288f.jpg"
   },
@@ -2567,7 +2567,7 @@
     "device": "world",
     "t": "2026-01-24T15:00",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "Friends eating takeaway under a lit bridge by the river at night.",
     "studioReplaced": true,
     "src": "media/writer-9b9342ee4c242731.jpg"
   },
@@ -2576,7 +2576,7 @@
     "device": "world",
     "t": "2026-01-24T15:00",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "Someone cycling away along a riverside path at night, seen from behind.",
     "studioReplaced": true,
     "src": "media/writer-ad3816ee9a820f55.jpg"
   },
@@ -2585,7 +2585,7 @@
     "device": "world",
     "t": "2026-01-24T15:00",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "Someone cycling at night with both legs stuck out, seen from behind.",
     "studioReplaced": true,
     "src": "media/writer-68d0ada131d8f0f7.jpg"
   },
@@ -2594,7 +2594,7 @@
     "device": "world",
     "t": "2026-02-06T20:05",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "Someone in black asleep on a ledge, a drink in hand.",
     "studioReplaced": true,
     "src": "media/writer-1531f90924920057.jpg"
   },
@@ -2603,7 +2603,7 @@
     "device": "world",
     "t": "2026-02-06T20:05",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "Bags, trainers and a paper cup on a dark studio floor.",
     "studioReplaced": true,
     "src": "media/writer-c9a0fc429e8f0732.jpg"
   },
@@ -2612,7 +2612,7 @@
     "device": "world",
     "t": "2026-02-10T21:00",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "Two people in black leaning towards each other in front of a large blue painting.",
     "studioReplaced": true,
     "src": "media/writer-610bb57eef558649.jpg"
   },
@@ -2621,7 +2621,7 @@
     "device": "world",
     "t": "2026-02-10T21:00",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "Kimbap and a corn dog on a tray, with an iced drink.",
     "studioReplaced": true,
     "src": "media/writer-9bb9f41cfde2afe1.jpg"
   },
@@ -2630,7 +2630,7 @@
     "device": "world",
     "t": "2026-02-10T21:00",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "Two people sitting in a gallery, facing a painting, seen from behind.",
     "studioReplaced": true,
     "src": "media/writer-4741ac56cda32f30.jpg"
   },
@@ -2657,7 +2657,7 @@
     "device": "world",
     "t": "2026-01-31T16:30",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "A hand pointing at a bowl of noodles on a restaurant table.",
     "studioReplaced": true,
     "src": "media/writer-5ec57d8939fd70f6.jpg"
   },
@@ -2666,7 +2666,7 @@
     "device": "world",
     "t": "2026-01-20T18:10",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "Jaehyun sitting on wide steps, reading a magazine.",
     "studioReplaced": true,
     "src": "media/writer-6b1f3c13d6579d66.jpg"
   },
@@ -2675,7 +2675,7 @@
     "device": "world",
     "t": "2026-01-20T18:10",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "Jaehyun in front of shelves of vinyl records, seen from behind.",
     "studioReplaced": true,
     "src": "media/writer-8dcfaba584bddd9f.jpg"
   },
@@ -2684,7 +2684,7 @@
     "device": "world",
     "t": "2026-01-16T23:15",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "A sloping street criss-crossed by cables at sunset.",
     "studioReplaced": true,
     "src": "media/writer-7221affc6b1cd0de.jpg"
   },
@@ -2693,7 +2693,7 @@
     "device": "world",
     "t": "2026-01-16T23:15",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "Evening sun on a staircase beside tall windows.",
     "studioReplaced": true,
     "src": "media/writer-2eb30df6eeb8d0eb.jpg"
   },
@@ -2702,7 +2702,7 @@
     "device": "world",
     "t": "2025-12-28T15:15",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "Iced matcha, a notebook, a camera and headphones on a café table.",
     "studioReplaced": true,
     "src": "media/writer-7d5d33be3684809d.jpg"
   },
@@ -2711,7 +2711,7 @@
     "device": "world",
     "t": "2025-12-28T15:15",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "A hand holding an iced matcha above the pavement, seen from above.",
     "studioReplaced": true,
     "src": "media/writer-2a131d44bc529d89.jpg"
   },
@@ -2720,7 +2720,7 @@
     "device": "world",
     "t": "2025-12-12T19:30",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "Two friends walking arm in arm at night, seen from behind.",
     "studioReplaced": true,
     "src": "media/writer-fdeec5af5137e597.jpg"
   },
@@ -2729,7 +2729,7 @@
     "device": "world",
     "t": "2025-12-12T19:30",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "A bicycle’s handlebars and basket on a riverside path at night.",
     "studioReplaced": true,
     "src": "media/writer-5e0f87b6e46c004f.jpg"
   },
@@ -2738,7 +2738,7 @@
     "device": "world",
     "t": "2025-12-12T19:30",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "Four friends jumping and messing about in a car park at night.",
     "studioReplaced": true,
     "src": "media/writer-400a5aa992914739.jpg"
   },
@@ -2747,7 +2747,7 @@
     "device": "world",
     "t": "2025-12-12T19:30",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "Lit wooden steps above the city at dusk, mountains behind.",
     "studioReplaced": true,
     "src": "media/writer-d98600aee75c64db.jpg"
   },
@@ -2756,7 +2756,7 @@
     "device": "world",
     "t": "2025-12-12T19:30",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "Several hands clinking small glasses over a restaurant table.",
     "studioReplaced": true,
     "src": "media/writer-5f944c47bf9370c5.jpg"
   },
@@ -2765,7 +2765,7 @@
     "device": "world",
     "t": "2025-12-12T19:30",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "Meat on a tabletop grill, surrounded by side dishes and reaching hands.",
     "studioReplaced": true,
     "src": "media/writer-8ff66f9782d7a5a0.jpg"
   },
@@ -2895,7 +2895,7 @@
     "device": "world",
     "t": "2025-12-06T18:20",
     "src": "media/roll-rehearsal-score-31230beb.webp",
-    "alt": "Sheet music and a violin during rehearsal, face out of frame."
+    "alt": "Sheet music and a violin on a chair during rehearsal."
   },
   "p_feed_dahye_robot": {
     "id": "p_feed_dahye_robot",
@@ -2916,7 +2916,7 @@
     "device": "world",
     "t": "2026-01-24T15:00",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "Five cups of tteokbokki held together.",
     "studioReplaced": true,
     "src": "media/writer-hoseok-20260124-tteokbokki.webp"
   },
@@ -3346,14 +3346,14 @@
     "device": "world",
     "t": "2025-09-02T18:00",
     "src": "media/roll-school-door-c2648914.webp",
-    "alt": "Hanseong Academy"
+    "alt": "The corner of a concrete school building beside green trees."
   },
   "p_roll_river_memory": {
     "id": "p_roll_river_memory",
     "device": "world",
     "t": "2026-02-15T11:32",
     "src": "media/roll-river-memory-37e634b6.webp",
-    "alt": "Han River"
+    "alt": "Someone in black facing the Han River under a grey sky, from behind."
   },
   "p_roll_sol_film": {
     "id": "p_roll_sol_film",
@@ -3367,105 +3367,105 @@
     "device": "world",
     "t": "2024-12-20T21:00",
     "src": "media/roll-bus-crossing-e7bfa58f.webp",
-    "alt": "Han River"
+    "alt": "The Han River at dusk through the window of a bus."
   },
   "p_roll_last_cookies": {
     "id": "p_roll_last_cookies",
     "device": "world",
     "t": "2025-12-12T18:30",
     "src": "media/roll-last-cookies-849f8891.webp",
-    "alt": "Winter fundraiser"
+    "alt": "Gloved hands bagging biscuits at the winter fundraiser bake sale."
   },
   "p_roll_kids_session": {
     "id": "p_roll_kids_session",
     "device": "world",
     "t": "2026-02-07T10:18",
     "src": "media/roll-kids-session-92b878df.webp",
-    "alt": "Basketball"
+    "alt": "Children in red and yellow bibs playing basketball in a gym."
   },
   "p_roll_window_print": {
     "id": "p_roll_window_print",
     "device": "world",
     "t": "2026-02-07T17:15",
     "src": "media/roll-window-print-287a9ea0.webp",
-    "alt": "Seoul"
+    "alt": "Someone in a dark coat reflected in a train window."
   },
   "p_roll_last_train": {
     "id": "p_roll_last_train",
     "device": "world",
     "t": "2026-01-20T08:02",
     "src": "media/roll-last-train-9f196154.webp",
-    "alt": "Seoul"
+    "alt": "A crowd in padded coats beside a train on a snowy platform."
   },
   "p_roll_family_shop": {
     "id": "p_roll_family_shop",
     "device": "world",
     "t": "2024-03-16T21:00",
     "src": "media/roll-family-shop-e7dde68b.webp",
-    "alt": "Kimbap"
+    "alt": "A hand reaching for trays of wrapped kimbap."
   },
   "p_roll_after_game": {
     "id": "p_roll_after_game",
     "device": "world",
     "t": "2026-01-14T20:50",
     "src": "media/roll-after-game-5f747780.webp",
-    "alt": "Basketball"
+    "alt": "Friends playing basketball on an outdoor court at night."
   },
   "p_roll_court_coffee": {
     "id": "p_roll_court_coffee",
     "device": "world",
     "t": "2026-01-14T20:50",
     "src": "media/roll-court-coffee-b467c1a4.webp",
-    "alt": "Iced coffee"
+    "alt": "Two iced coffees on a wet purple table."
   },
   "p_roll_court_milk": {
     "id": "p_roll_court_milk",
     "device": "world",
     "t": "2026-01-14T20:50",
     "src": "media/roll-court-milk-b2b544e9.webp",
-    "alt": "Banana milk"
+    "alt": "A hand holding banana milk by a basketball court at night."
   },
   "p_roll_river_roll": {
     "id": "p_roll_river_roll",
     "device": "world",
     "t": "2024-12-08T17:40",
     "src": "media/roll-river-roll-d14cc65f.webp",
-    "alt": "Kimbap"
+    "alt": "Kimbap in foil on a table by the river at night."
   },
   "p_roll_after_practice": {
     "id": "p_roll_after_practice",
     "device": "world",
     "t": "2026-01-12T21:00",
     "src": "media/roll-after-practice-847bbd28.webp",
-    "alt": "Studio B"
+    "alt": "Dancers resting on the floor of Studio B."
   },
   "p_roll_second_milk": {
     "id": "p_roll_second_milk",
     "device": "world",
     "t": "2026-01-12T21:00",
     "src": "media/roll-second-milk-b7ff3ce0.webp",
-    "alt": "Banana milk"
+    "alt": "Two hands holding bottles of banana milk in a dance studio."
   },
   "p_roll_cleared_shelf": {
     "id": "p_roll_cleared_shelf",
     "device": "world",
     "t": "2025-01-12T21:30",
     "src": "media/roll-cleared-shelf-08b1de5f.webp",
-    "alt": "Books"
+    "alt": "A bedroom bookcase at night, packed with stacked books."
   },
   "p_roll_dorm_tin": {
     "id": "p_roll_dorm_tin",
     "device": "world",
     "t": "2025-01-12T21:30",
     "src": "media/roll-dorm-tin-c3257d37.webp",
-    "alt": "Kimbap"
+    "alt": "An open plastic box of kimbap in front of bookshelves."
   },
   "p_studio_myd8ktbn2ogc": {
     "id": "p_studio_myd8ktbn2ogc",
     "device": "world",
     "t": "2025-01-02T16:30",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "One person sitting on a bench on an empty station platform.",
     "studioReplaced": true,
     "src": "media/writer-c9c60525245b2d54.jpg"
   },
@@ -3474,7 +3474,7 @@
     "device": "world",
     "t": "2025-01-02T16:30",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "Tiled hanok roofs above the city, Namsan tower in the distance.",
     "studioReplaced": true,
     "src": "media/writer-9fdc3daeafeb7b96.jpg"
   },
@@ -3492,7 +3492,7 @@
     "device": "world",
     "t": "2025-07-14T21:06",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "Taehyung in profile on the street, a snack in his mouth.",
     "studioReplaced": true,
     "src": "media/writer-642029feb2377894.jpg"
   },
@@ -3501,7 +3501,7 @@
     "device": "world",
     "t": "2025-07-14T21:06",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "Silhouettes of people by the river at sunset, a bridge behind.",
     "studioReplaced": true,
     "src": "media/writer-2e38c9e7dd7716ae.jpg"
   },
@@ -3510,7 +3510,7 @@
     "device": "world",
     "t": "2025-10-08T19:03",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "Someone in a dark jacket climbing stairs in the snow at night.",
     "studioReplaced": true,
     "src": "media/writer-7c8c68c4b031c8cd.jpg"
   },
@@ -3519,7 +3519,7 @@
     "device": "world",
     "t": "2025-10-08T19:03",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "Two people at the foot of outdoor steps beside a busy road at night.",
     "studioReplaced": true,
     "src": "media/writer-ebd90f0e530c2fd9.jpg"
   },
@@ -3528,7 +3528,7 @@
     "device": "world",
     "t": "2025-10-08T19:03",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "A streetlamp, tangled wires and a yellow sign in the snow at night.",
     "studioReplaced": true,
     "src": "media/writer-ab96d77defe38b6a.jpg"
   },
@@ -3537,7 +3537,7 @@
     "device": "world",
     "t": "2025-10-08T19:03",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "Someone in a cap holding a fish cake skewer beside two paper cups.",
     "studioReplaced": true,
     "src": "media/writer-036fe8b712ed1b4a.jpg"
   },
@@ -3546,7 +3546,7 @@
     "device": "world",
     "t": "2025-10-18T09:44",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "People and an escalator in front of an enormous curved wall of books.",
     "studioReplaced": true,
     "src": "media/writer-a39275e03a33d4be.jpg"
   },
@@ -3555,7 +3555,7 @@
     "device": "world",
     "t": "2025-10-18T09:44",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "Cherry blossom over a lake, tower blocks on the far side.",
     "studioReplaced": true,
     "src": "media/writer-a3b5734d3f5e6f2d.jpg"
   },
@@ -3564,7 +3564,7 @@
     "device": "world",
     "t": "2025-10-18T09:44",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "A rainy crossing at night, city lights reflected on the road.",
     "studioReplaced": true,
     "src": "media/writer-5fc0021dba117dad.jpg"
   },
@@ -3573,7 +3573,7 @@
     "device": "world",
     "t": "2025-10-21T20:00",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "Sunlight on a crossing under a railway bridge, road signs in front.",
     "studioReplaced": true,
     "src": "media/writer-b7c5ca8fe4e2b37e.jpg"
   },
@@ -3582,7 +3582,7 @@
     "device": "world",
     "t": "2025-10-21T20:00",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "A blue bus and a tree-lined pavement in golden light.",
     "studioReplaced": true,
     "src": "media/writer-c6da798d5e70b9be.jpg"
   },
@@ -3591,7 +3591,7 @@
     "device": "world",
     "t": "2026-02-05T21:00",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "A boy in a dark coat looking through crates of vinyl records.",
     "studioReplaced": true,
     "src": "media/writer-ce9a99625af2097c.jpg"
   },
@@ -3600,7 +3600,7 @@
     "device": "world",
     "t": "2026-02-05T21:00",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "A cup of tea on books and magazines piled on a chair.",
     "studioReplaced": true,
     "src": "media/writer-24b6916aae107a95.jpg"
   },
@@ -3609,7 +3609,7 @@
     "device": "world",
     "t": "2026-02-05T21:00",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "Someone in a navy sweatshirt covering their face at a table with drinks.",
     "studioReplaced": true,
     "src": "media/writer-1161ed0a2520ce2a.jpg"
   },
@@ -3618,7 +3618,7 @@
     "device": "world",
     "t": "2026-02-05T21:00",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "A sunny record shop, its racks full of vinyl.",
     "studioReplaced": true,
     "src": "media/writer-d31fd55f9bb9e042.jpg"
   },
@@ -3627,7 +3627,7 @@
     "device": "world",
     "t": "2026-02-05T21:00",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "A small dog on a bed, a red cap held over its eyes.",
     "studioReplaced": true,
     "src": "media/writer-344587166600b264.jpg"
   },
@@ -3636,7 +3636,7 @@
     "device": "world",
     "t": "2026-02-05T21:00",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "A cluttered desk by a window: an open book, a lamp, plants.",
     "studioReplaced": true,
     "src": "media/writer-1904e59fb9602d87.jpg"
   },
@@ -3645,7 +3645,7 @@
     "device": "world",
     "t": "2026-02-05T21:00",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "Taehyung holding a small black and tan dog against his face.",
     "studioReplaced": true,
     "src": "media/writer-379353b17fb125a4.jpg"
   },
@@ -3654,7 +3654,7 @@
     "device": "world",
     "t": "2026-02-05T21:00",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "Headphones, books, photos and a roll of film on a wooden floor.",
     "studioReplaced": true,
     "src": "media/writer-6a744eec73a808a5.jpg"
   },
@@ -3672,7 +3672,7 @@
     "device": "world",
     "t": "2026-02-07T20:14",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "Taehyung laughing in profile, in a brown cardigan, by a glass building.",
     "studioReplaced": true,
     "src": "media/writer-46294aba7de14a90.jpg"
   },
@@ -3681,7 +3681,7 @@
     "device": "world",
     "t": "2026-02-07T20:14",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "Someone under bare trees by the water, against the light.",
     "studioReplaced": true,
     "src": "media/writer-fd2c7be9f43892cd.jpg"
   },
@@ -3690,7 +3690,7 @@
     "device": "world",
     "t": "2026-02-07T20:14",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "Someone in a long coat taking a photo by a waterside wall.",
     "studioReplaced": true,
     "src": "media/writer-e95b2916a8366789.jpg"
   },
@@ -3699,7 +3699,7 @@
     "device": "world",
     "t": "2026-02-07T20:14",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "A green lit sign among street cables at dusk.",
     "studioReplaced": true,
     "src": "media/writer-e0d124b73a83383d.jpg"
   },
@@ -3708,7 +3708,7 @@
     "device": "world",
     "t": "2026-02-07T20:14",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "A white cat yawning on a stack of newspapers.",
     "studioReplaced": true,
     "src": "media/writer-473d52863f506bd7.jpg"
   },
@@ -3717,7 +3717,7 @@
     "device": "world",
     "t": "2026-02-07T20:14",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "A round street mirror on a pole against an evening sky.",
     "studioReplaced": true,
     "src": "media/writer-0ab852cda825d0e3.jpg"
   },
@@ -3744,7 +3744,7 @@
     "device": "world",
     "t": "2026-02-08T15:22",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "A boy sitting by railway tracks, holding a pale dog.",
     "studioReplaced": true,
     "src": "media/writer-48c9f721facb6e5f.jpg"
   },
@@ -3753,7 +3753,7 @@
     "device": "world",
     "t": "2026-02-08T15:22",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "A boy by the railway tracks, head thrown back, a pale dog in his arms.",
     "studioReplaced": true,
     "src": "media/writer-6b563f6f079200e0.jpg"
   },
@@ -3762,7 +3762,7 @@
     "device": "world",
     "t": "2026-02-08T15:22",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "A white dog by the tracks beside someone’s outstretched leg.",
     "studioReplaced": true,
     "src": "media/writer-a9711f3e22483aa1.jpg"
   },
@@ -3771,7 +3771,7 @@
     "device": "world",
     "t": "2026-02-08T15:22",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "Stacks of books, records and film posters in a cluttered room.",
     "studioReplaced": true,
     "src": "media/writer-29590824c688dd3e.jpg"
   },
@@ -3780,7 +3780,7 @@
     "device": "world",
     "t": "2026-02-08T15:22",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "Three friends on a carpet, one playing guitar, seen from above.",
     "studioReplaced": true,
     "src": "media/writer-d0f8d016f199bd90.jpg"
   },
@@ -3789,7 +3789,7 @@
     "device": "world",
     "t": "2026-02-08T15:22",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "Taehyung making a V in front of a lake and green hills.",
     "studioReplaced": true,
     "src": "media/writer-b5c6182280249b57.jpg"
   },
@@ -3798,7 +3798,7 @@
     "device": "world",
     "t": "2024-10-08T07:01",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "Gimbap being made on a kitchen counter, sliced vegetables in containers.",
     "studioReplaced": true,
     "src": "media/writer-dd2ab9391e2997c8.jpg"
   },
@@ -3807,7 +3807,7 @@
     "device": "world",
     "t": "2024-10-08T07:01",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "A hand holding up the cut end of a gimbap roll.",
     "studioReplaced": true,
     "src": "media/writer-899e04e7b9793e64.jpg"
   },
@@ -3816,7 +3816,7 @@
     "device": "world",
     "t": "2024-10-08T07:01",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "A black lunchbox packed with gimbap and noodles.",
     "studioReplaced": true,
     "src": "media/writer-1c48d214deced962.jpg"
   },
@@ -3825,7 +3825,7 @@
     "device": "world",
     "t": "2024-11-15T16:00",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "Hotteok browning on a griddle, a gloved hand pressing one flat.",
     "studioReplaced": true,
     "src": "media/writer-c14c6d3d7461fac8.jpg"
   },
@@ -3834,7 +3834,7 @@
     "device": "world",
     "t": "2024-11-15T16:00",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "A brown sugar hotteok cut open on a white plate.",
     "studioReplaced": true,
     "src": "media/writer-f3a0ce0e2db209b1.jpg"
   },
@@ -3843,7 +3843,7 @@
     "device": "world",
     "t": "2024-11-15T16:00",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "A torn cheese hotteok, melted cheese spilling out, on a slate.",
     "studioReplaced": true,
     "src": "media/writer-a791a01f43bedb73.jpg"
   },
@@ -3852,7 +3852,7 @@
     "device": "world",
     "t": "2025-01-17T12:00",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "A library desk in front of full bookshelves.",
     "studioReplaced": true,
     "src": "media/writer-b85ea17022a71def.jpg"
   },
@@ -3861,7 +3861,7 @@
     "device": "world",
     "t": "2025-01-17T12:00",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "A cardboard box of lost things: a cap, books, a jar, cables.",
     "studioReplaced": true,
     "src": "media/writer-c2261dcebc15d533.jpg"
   },
@@ -3870,7 +3870,7 @@
     "device": "world",
     "t": "2026-01-14T08:31",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "A girl asleep on her arms over open books at a desk.",
     "studioReplaced": true,
     "src": "media/writer-a6844c65fe839908.jpg"
   },
@@ -3879,7 +3879,7 @@
     "device": "world",
     "t": "2026-01-14T08:31",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "A hand holding an iced coffee and a page of printed text.",
     "studioReplaced": true,
     "src": "media/writer-dd01b041426c3096.jpg"
   },
@@ -3888,7 +3888,7 @@
     "device": "world",
     "t": "2026-01-14T08:31",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "Handwritten notes, pens, a laptop and a tablet covering a desk.",
     "studioReplaced": true,
     "src": "media/writer-c8cdf6f0355e5f56.jpg"
   },
@@ -3897,7 +3897,7 @@
     "device": "world",
     "t": "2025-12-13T19:20",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "A girl crouching in front of bookshop shelves, reading a comic.",
     "studioReplaced": true,
     "src": "media/writer-9e6c1ab21cb0b85c.jpg"
   },
@@ -3906,7 +3906,7 @@
     "device": "world",
     "t": "2025-12-13T19:20",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "Friends on an escalator seen from above, one making a V.",
     "studioReplaced": true,
     "src": "media/writer-d85fb20b6dc9d62d.jpg"
   },
@@ -3915,7 +3915,7 @@
     "device": "world",
     "t": "2025-12-13T19:20",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "Two iced matchas and photo booth strips on a photo booth shelf.",
     "studioReplaced": true,
     "src": "media/writer-16e83e4dd80e5943.jpg"
   },
@@ -3924,7 +3924,7 @@
     "device": "world",
     "t": "2025-12-13T19:20",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "A finger choosing a filter on a photo booth screen.",
     "studioReplaced": true,
     "src": "media/writer-54cd1c632cbba26d.jpg"
   },
@@ -3933,7 +3933,7 @@
     "device": "world",
     "t": "2025-12-13T19:20",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "Two people in a convex mirror, fingers hiding their faces.",
     "studioReplaced": true,
     "src": "media/writer-b0215d4a12f8ab76.jpg"
   },
@@ -3942,7 +3942,7 @@
     "device": "world",
     "t": "2025-12-12T23:10",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "A hall of dressed tables, snowflakes projected on the walls.",
     "studioReplaced": true,
     "src": "media/writer-2b9ab88d6e81fc74.jpg"
   },
@@ -3951,7 +3951,7 @@
     "device": "world",
     "t": "2025-12-12T23:10",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "Hands holding bags of decorated biscuits in a circle.",
     "studioReplaced": true,
     "src": "media/writer-957fc4f811bd3179.jpg"
   },
@@ -3960,7 +3960,7 @@
     "device": "world",
     "t": "2025-12-12T23:10",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "Wrapped presents, gift bags and a plush Christmas tree on a table.",
     "studioReplaced": true,
     "src": "media/writer-18c1f422ab7ba9e9.jpg"
   },
@@ -3969,7 +3969,7 @@
     "device": "world",
     "t": "2025-09-05T12:20",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "A boy in a white roll-neck writing at a white table.",
     "studioReplaced": true,
     "src": "media/writer-3cb479faf81e9842.jpg"
   },
@@ -3978,7 +3978,7 @@
     "device": "world",
     "t": "2026-07-20T17:13",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "Someone in a cap making a V at the sea at night, from behind.",
     "studioReplaced": true,
     "src": "media/writer-106c46ea6aa40eb5.jpg"
   },
@@ -3987,7 +3987,7 @@
     "device": "world",
     "t": "2026-07-20T17:13",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "Three people in the waves, an island on the horizon.",
     "studioReplaced": true,
     "src": "media/writer-783592f47515c2c8.jpg"
   },
@@ -3996,7 +3996,7 @@
     "device": "world",
     "t": "2026-07-20T17:13",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "A quiet seafront road at dusk, beach on the right.",
     "studioReplaced": true,
     "src": "media/writer-aafb4baac9e28a98.jpg"
   },
@@ -4005,7 +4005,7 @@
     "device": "world",
     "t": "2026-07-20T17:13",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "Someone leaning on a wooden fence, facing the sea, from behind.",
     "studioReplaced": true,
     "src": "media/writer-ee0f04129c175d0f.jpg"
   },
@@ -4014,7 +4014,7 @@
     "device": "world",
     "t": "2025-09-20T18:00",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "Two cameras, film and a pile of prints on a cloth.",
     "studioReplaced": true,
     "src": "media/writer-8179d0af92c35b67.jpg"
   },
@@ -4023,7 +4023,7 @@
     "device": "world",
     "t": "2025-09-20T18:00",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "A hand holding a contact sheet up to the window light.",
     "studioReplaced": true,
     "src": "media/writer-cb7316986f97f987.jpg"
   },
@@ -4032,7 +4032,7 @@
     "device": "world",
     "t": "2025-09-20T18:00",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "Strips of colour film: a bridge, a basketball court, portraits.",
     "studioReplaced": true,
     "src": "media/writer-97f332d3786422f7.jpg"
   },
@@ -4041,7 +4041,7 @@
     "device": "world",
     "t": "2026-02-07T12:16",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "Someone walking down a tree-lined path, throwing a ball in the air.",
     "studioReplaced": true,
     "src": "media/writer-41dd479ef2bcd7da.jpg"
   },
@@ -4050,7 +4050,7 @@
     "device": "world",
     "t": "2026-02-07T12:16",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "Two children playing basketball, one going up to shoot.",
     "studioReplaced": true,
     "src": "media/writer-c9a243c67bf5f7ed.jpg"
   },
@@ -4059,7 +4059,7 @@
     "device": "world",
     "t": "2026-02-02T17:25",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "Someone from behind in a black jersey and cap marked JIMIN.",
     "studioReplaced": true,
     "src": "media/writer-5dc524dfeef7f010.jpg"
   },
@@ -4068,7 +4068,7 @@
     "device": "world",
     "t": "2026-02-02T17:25",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "A boy with a towel on his head, holding a basketball among players.",
     "studioReplaced": true,
     "src": "media/writer-1828044ffee28995.jpg"
   },
@@ -4077,7 +4077,7 @@
     "device": "world",
     "t": "2026-02-02T17:25",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "Two basketballs, a backpack and trainers on a green court.",
     "studioReplaced": true,
     "src": "media/writer-416e59a022879942.jpg"
   },
@@ -4086,7 +4086,7 @@
     "device": "world",
     "t": "2026-01-14T20:50",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "Three friends face down on a table of food, holding up phones.",
     "studioReplaced": true,
     "src": "media/writer-dd3292fc813ad201.jpg"
   },
@@ -4095,7 +4095,7 @@
     "device": "world",
     "t": "2026-01-14T20:50",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "A basketball between backpacks and a player’s legs in red shorts.",
     "studioReplaced": true,
     "src": "media/writer-bdad9b8cfa98bfba.jpg"
   },
@@ -4104,7 +4104,7 @@
     "device": "world",
     "t": "2026-01-14T20:50",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "Two hands clinking bottles of strawberry and banana milk.",
     "studioReplaced": true,
     "src": "media/writer-8bb1bdd46d3f9745.jpg"
   },
@@ -4113,7 +4113,7 @@
     "device": "world",
     "t": "2026-01-09T18:51",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "A basketball stuck behind the hoop, a hand pointing at it.",
     "studioReplaced": true,
     "src": "media/writer-458e7a88f0af8cba.jpg"
   },
@@ -4122,7 +4122,7 @@
     "device": "world",
     "t": "2026-01-09T18:51",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "A player with a basketball wiping his face with his jersey.",
     "studioReplaced": true,
     "src": "media/writer-9c23c9821285b373.jpg"
   },
@@ -4131,7 +4131,7 @@
     "device": "world",
     "t": "2025-11-21T21:00",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "A basketball team in black, huddled on court with fists raised.",
     "studioReplaced": true,
     "src": "media/writer-6855f19d2f7be525.jpg"
   },
@@ -4140,7 +4140,7 @@
     "device": "world",
     "t": "2025-11-21T21:00",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "Friends’ shoes in a circle on the grass at night.",
     "studioReplaced": true,
     "src": "media/writer-b7c53152537fac82.jpg"
   },
@@ -4149,7 +4149,7 @@
     "device": "world",
     "t": "2025-11-21T21:00",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "Five masked friends reflected in a convex shop mirror.",
     "studioReplaced": true,
     "src": "media/writer-8b1d52eadb7261fe.jpg"
   },
@@ -4158,7 +4158,7 @@
     "device": "world",
     "t": "2026-01-12T21:00",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "One girl taking a mirror photo, another stretching on the studio floor.",
     "studioReplaced": true,
     "src": "media/writer-3dbfb444b53883b5.jpg"
   },
@@ -4167,7 +4167,7 @@
     "device": "world",
     "t": "2026-01-12T21:00",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "A hand making a V in an empty studio, tilted photo.",
     "studioReplaced": true,
     "src": "media/writer-0e20b6b628eeabf5.jpg"
   },
@@ -4176,7 +4176,7 @@
     "device": "world",
     "t": "2026-01-12T21:00",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "Bags with plush keyrings and water bottles against a studio wall.",
     "studioReplaced": true,
     "src": "media/writer-5c96840bc937eb70.jpg"
   },
@@ -4185,7 +4185,7 @@
     "device": "world",
     "t": "2026-01-12T18:10",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "A bottle of banana milk in soft window light.",
     "studioReplaced": true,
     "src": "media/writer-2ceb60bc5871db19.jpg"
   },
@@ -4194,7 +4194,7 @@
     "device": "world",
     "t": "2026-01-12T18:10",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "Yuna crouching and making a V in a studio mirror selfie.",
     "studioReplaced": true,
     "src": "media/writer-ab5f5390a7595cbc.jpg"
   },
@@ -4203,7 +4203,7 @@
     "device": "world",
     "t": "2025-12-05T23:20",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "A long-haired girl beside a lit stage, seen from behind.",
     "studioReplaced": true,
     "src": "media/writer-254df9387af3ffbe.jpg"
   },
@@ -4212,7 +4212,7 @@
     "device": "world",
     "t": "2025-12-05T23:20",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "Five dancers in matching black T-shirts in a blurry mirror selfie.",
     "studioReplaced": true,
     "src": "media/writer-55989125d4e97392.jpg"
   },
@@ -4221,7 +4221,7 @@
     "device": "world",
     "t": "2025-12-05T23:20",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "Someone on stage making a V, a bright blue-white spotlight behind them.",
     "studioReplaced": true,
     "src": "media/writer-e4ac12e9ad13bf3c.jpg"
   },
@@ -4230,7 +4230,7 @@
     "device": "world",
     "t": "2025-12-05T23:20",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "Five dancers sitting on a barre, reflected in the studio mirror.",
     "studioReplaced": true,
     "src": "media/writer-0ba2b7e508b46662.jpg"
   },
@@ -4239,7 +4239,7 @@
     "device": "world",
     "t": "2025-12-05T23:20",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "A girl doing the splits between two walls while a friend watches.",
     "studioReplaced": true,
     "src": "media/writer-df8ec77275d8f762.jpg"
   },
@@ -4248,7 +4248,7 @@
     "device": "world",
     "t": "2025-12-05T23:20",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "A dancer in black lying flat on a wooden studio floor.",
     "studioReplaced": true,
     "src": "media/writer-421ef4c392628ecc.jpg"
   },
@@ -4257,7 +4257,7 @@
     "device": "world",
     "t": "2026-06-24T15:55",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "Two bowls of bingsu on a tray, one strawberry, one mango.",
     "studioReplaced": true,
     "src": "media/writer-5b4a92d87b16aba3.jpg"
   },
@@ -4266,7 +4266,7 @@
     "device": "world",
     "t": "2026-02-12T07:12",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "A sunlit café with empty tables and a big window.",
     "studioReplaced": true,
     "src": "media/writer-5c65ce62355662e0.jpg"
   },
@@ -4275,7 +4275,7 @@
     "device": "world",
     "t": "2026-01-07T16:04",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "A bowl of tteokbokki topped with sprouts, tongs resting in it.",
     "studioReplaced": true,
     "src": "media/writer-d832ee067904aa64.jpg"
   },
@@ -4284,7 +4284,7 @@
     "device": "world",
     "t": "2026-01-21T19:10",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "A hand reaching into falling snow at night.",
     "studioReplaced": true,
     "src": "media/writer-5dd6e4d9ae92b556.jpg"
   },
@@ -4293,7 +4293,7 @@
     "device": "world",
     "t": "2026-01-21T19:10",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "Someone’s snow-covered trainers, seen from above.",
     "studioReplaced": true,
     "src": "media/writer-27b0e99c8dcdec6e.jpg"
   },
@@ -4302,7 +4302,7 @@
     "device": "world",
     "t": "2026-01-21T19:10",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "A train at a snowy platform at night, one person in the distance.",
     "studioReplaced": true,
     "src": "media/writer-21257856f9d00d5d.jpg"
   },
@@ -4311,7 +4311,7 @@
     "device": "world",
     "t": "2026-01-21T19:10",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "A hand reaching into falling snow at night.",
     "studioReplaced": true,
     "src": "media/writer-5dd6e4d9ae92b556.jpg"
   },
@@ -4320,7 +4320,7 @@
     "device": "world",
     "t": "2026-01-21T19:10",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "Two small snowmen with cat ears on a wall.",
     "studioReplaced": true,
     "src": "media/writer-4f8d7a980e5f82c2.jpg"
   },
@@ -4329,7 +4329,7 @@
     "device": "world",
     "t": "2026-01-21T19:10",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "Two pairs of black shoes facing each other in the snow.",
     "studioReplaced": true,
     "src": "media/writer-428c576e98dd1e94.jpg"
   },
@@ -4338,7 +4338,7 @@
     "device": "world",
     "t": "2026-01-21T19:10",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "A train passing a snowy platform at night.",
     "studioReplaced": true,
     "src": "media/writer-3f2afea37b58b97d.jpg"
   },
@@ -4356,7 +4356,7 @@
     "device": "world",
     "t": "2026-01-11T14:32",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "An empty station platform under a pink sunset.",
     "studioReplaced": true,
     "src": "media/writer-0dbd21223aa2412b.jpg"
   },
@@ -4365,7 +4365,7 @@
     "device": "world",
     "t": "2026-01-11T14:32",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "An orange sunset behind the city, through the doors of a train.",
     "studioReplaced": true,
     "src": "media/writer-96787e3c516d8e83.jpg"
   },
@@ -4374,7 +4374,7 @@
     "device": "world",
     "t": "2025-11-06T20:19",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "Someone in a blue jacket and mask holding up snacks in a shop aisle.",
     "studioReplaced": true,
     "src": "media/writer-9ba9a630d40ccdf8.jpg"
   },
@@ -4383,7 +4383,7 @@
     "device": "world",
     "t": "2025-11-06T20:19",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "Two tubs of instant noodles and a box of fried chicken at night.",
     "studioReplaced": true,
     "src": "media/writer-b548512db0e02f86.jpg"
   },
@@ -4392,7 +4392,7 @@
     "device": "world",
     "t": "2025-11-06T20:19",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "Bicycle handlebars and two people’s shadows on the ground at night.",
     "studioReplaced": true,
     "src": "media/writer-dc7736e5a241553a.jpg"
   },
@@ -4401,7 +4401,7 @@
     "device": "world",
     "t": "2025-09-05T17:44",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "A small child in a rubber ring on a pebble beach.",
     "studioReplaced": true,
     "src": "media/writer-9d7f425c18c32859.jpg"
   },
@@ -4410,7 +4410,7 @@
     "device": "world",
     "t": "2025-09-05T17:44",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "An old photo of a small child in red, making a V.",
     "studioReplaced": true,
     "src": "media/writer-bb6b02b538c54066.jpg"
   },
@@ -4500,7 +4500,7 @@
     "device": "world",
     "t": "2026-01-21T16:40",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "Small amber pieces of rosin in an open hand, a violin behind.",
     "studioReplaced": true,
     "src": "media/writer-15918131aef5fca0.jpg"
   },
@@ -4509,7 +4509,7 @@
     "device": "world",
     "t": "2026-01-21T16:40",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "A violin and an electric guitar held side by side, pedals on the floor.",
     "studioReplaced": true,
     "src": "media/writer-7585064714147ddc.jpg"
   },
@@ -4527,7 +4527,7 @@
     "device": "world",
     "t": "2025-12-06T20:00",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "A girl with long hair playing the violin by a window, from behind.",
     "studioReplaced": true,
     "src": "media/writer-abb0433d8eed8265.jpg"
   },
@@ -4536,7 +4536,7 @@
     "device": "world",
     "t": "2025-12-06T20:00",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "A violin and sheet music, seen from a seat in the orchestra.",
     "studioReplaced": true,
     "src": "media/writer-593c82b6a5b67e1b.jpg"
   },
@@ -4545,7 +4545,7 @@
     "device": "world",
     "t": "2025-12-06T20:00",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "A black instrument case on the ground beside someone’s feet.",
     "studioReplaced": true,
     "src": "media/writer-88049a3c70b30901.jpg"
   },
@@ -4554,7 +4554,7 @@
     "device": "world",
     "t": "2025-12-12T18:30",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "Wrapped Christmas biscuits and cakes on a wooden display stand.",
     "studioReplaced": true,
     "src": "media/writer-87e6e19fd786fb1c.jpg"
   },
@@ -4563,7 +4563,7 @@
     "device": "world",
     "t": "2025-12-12T18:30",
     "cap": "",
-    "alt": "Instagram photo",
+    "alt": "Bags of iced Christmas biscuits tied with red and green ribbons.",
     "studioReplaced": true,
     "src": "media/writer-1f71b19d693fb55f.jpg"
   },

@@ -401,7 +401,7 @@
       },
       "opts/1/then/0/x": {
         "source": "Listen to his interview from the 13th again. He talked about the lunch photo and said nothing about last February.",
-        "es": "Vuelve a escuchar su entrevista del día 13. Habló de la foto del comedor y no dijo nada del pasado febrero.",
+        "es": "Vuelve a escuchar su entrevista del día 13. Habló de la foto del comedor y no dijo nada de febrero del año pasado.",
         "fr": "Réécoute son audition du 13. Il a parlé de la photo de la cantine et n’a rien dit sur février dernier."
       }
     },
@@ -433,7 +433,7 @@
       },
       "opts/2/then/0/x": {
         "source": "Listen to his interview from the 13th again. He talked about the lunch photo and said nothing about last February.",
-        "es": "Vuelve a escuchar su entrevista del día 13. Habló de la foto del comedor y no dijo nada del pasado febrero.",
+        "es": "Vuelve a escuchar su entrevista del día 13. Habló de la foto del comedor y no dijo nada de febrero del año pasado.",
         "fr": "Réécoute son audition du 13. Il a parlé de la photo de la cantine et n’a rien dit sur février dernier."
       },
       "opts/0/then/0/x": {
@@ -552,7 +552,7 @@
       },
       "do/4/x": {
         "source": "You re-interviewed the guard. Without me.",
-        "es": "Has vuelto a interrogar al vigilante. Sin mí.",
+        "es": "Has vuelto a entrevistar al vigilante. Sin mí.",
         "fr": "Tu as réentendu le gardien. Sans moi."
       },
       "do/5/x": {
@@ -695,7 +695,7 @@
       },
       "do/9/x": {
         "source": "Det. Kim Namjoon’s phone is open. See the same month from the other side.",
-        "es": "Ya puedes acceder al teléfono del inspector Kim Namjoon. Redescubre ese mismo mes desde su punto de vista.",
+        "es": "Ya puedes acceder al teléfono del inspector Kim Namjoon. Mira ese mismo mes desde el otro lado.",
         "fr": "Le téléphone de l'inspecteur Kim Namjoon est accessible. Redécouvre ce même mois de son point de vue."
       }
     },
@@ -742,7 +742,7 @@
       },
       "do/9/x": {
         "source": "Det. Kim Namjoon’s phone is open. See the same month from the other side.",
-        "es": "Ya puedes acceder al teléfono del inspector Kim Namjoon. Redescubre ese mismo mes desde su punto de vista.",
+        "es": "Ya puedes acceder al teléfono del inspector Kim Namjoon. Mira ese mismo mes desde el otro lado.",
         "fr": "Le téléphone de l'inspecteur Kim Namjoon est accessible. Redécouvre ce même mois de son point de vue."
       },
       "do/9/title": {
@@ -824,9 +824,9 @@
     },
     "e_sehyun_stage": {
       "do/0/x": {
-        "source": "That’s everyone we spoke to that first week. Every one of them had a reason to be angry with him. None of it puts anyone on that roof.",
-        "fr": "Ça fait tous ceux qu’on a entendus la première semaine. Chacun avait une raison d’en vouloir à Jimin. Rien ne place qui que ce soit sur ce toit.",
-        "es": "Ya están todos los que entrevistamos la primera semana. Todos tenían motivos para estar enfadados con él. Nada sitúa a ninguno en esa azotea."
+        "source": "That’s everyone on the list for now. Every one of them had a reason to be angry with him. None of it puts anyone on that roof.",
+        "fr": "On a fait le tour de la liste pour l’instant. Chacun avait une raison d’en vouloir à Jimin. Rien ne place qui que ce soit sur ce toit.",
+        "es": "Con esto ya está toda la lista, por ahora. Todos tenían motivos para estar enfadados con él. Nada sitúa a ninguno en esa azotea."
       },
       "do/1/notify/title": {
         "source": "Evidence",
@@ -841,7 +841,7 @@
       "do/2/x": {
         "source": "The lab got into his Hidden album. Whatever he kept there, he kept from everyone.",
         "fr": "Le labo a ouvert son album Caché. Ce qu’il gardait là, il le cachait à tout le monde.",
-        "es": "El laboratorio ha abierto su álbum Oculto. Lo que guardaba ahí, lo escondía de todo el mundo."
+        "es": "El laboratorio ha abierto su álbum Oculto. Lo que guardaba ahí se lo ocultaba a todo el mundo."
       }
     },
     "e_tae_phone": {
@@ -891,7 +891,7 @@
     "e_done_photo": {
       "do/0/x": {
         "source": "So he did have the login. And he said it with his father sitting right there.",
-        "fr": "Donc il avait bien accès au compte. Et il l’a reconnu devant son père.",
+        "fr": "Donc il avait bien les identifiants. Et il l’a reconnu devant son père.",
         "es": "Así que sí tenía acceso a la cuenta. Y lo ha reconocido con su padre delante."
       },
       "do/1/x": {
@@ -1024,7 +1024,7 @@
       },
       "success/2/x": {
         "source": "He left a little after nine. Alone. Nothing from his phone after that.",
-        "fr": "Il est parti peu après 21 h. Seul. Plus rien depuis son téléphone après ça.",
+        "fr": "Il est parti peu après 21 h. Seul. Après ça, plus rien sur son téléphone.",
         "es": "Se fue poco después de las nueve. Solo. Después de eso, nada desde su móvil."
       },
       "success/3/x": {
@@ -1096,7 +1096,7 @@
       },
       "success/2/x": {
         "source": "Jaehyun told us he didn’t have the login. Listen to his interview again before we put that to him.",
-        "fr": "Jaehyun nous a dit qu’il n’avait pas accès au compte. Réécoute son audition avant qu’on le confronte à ça.",
+        "fr": "Jaehyun nous a dit qu’il n’avait pas les identifiants. Réécoute son audition avant qu’on le confronte à ça.",
         "es": "Jaehyun nos dijo que no tenía acceso a la cuenta. Vuelve a escuchar su entrevista antes de que se lo planteemos."
       }
     },
@@ -1113,7 +1113,7 @@
       },
       "brief": {
         "source": "Yoongi says he knew Jimin “from parties” and that what people brought wasn’t his business. Find **what he supplied** and **their exchange on 7 February**.",
-        "fr": "Yoongi dit qu’il connaissait Jimin « des soirées » et que ce que les gens apportaient n’était pas ses affaires. Trouve **ce qu’il fournissait** et **leur échange du 7 février**.",
+        "fr": "Yoongi dit qu’il connaissait Jimin « en soirée » et que ce que les gens apportaient n’était pas ses affaires. Trouve **ce qu’il fournissait** et **leur échange du 7 février**.",
         "es": "Yoongi dice que conocía a Jimin «de las fiestas» y que lo que llevaran los demás no era asunto suyo. Averigua **qué le suministraba** y busca **los mensajes que intercambiaron el 7 de febrero**."
       },
       "groups/0/label": {
@@ -1144,7 +1144,7 @@
     },
     "r_alibi": {
       "title": {
-        "source": "The night of February 10",
+        "source": "The night of 10 February",
         "fr": "La nuit du 10 février",
         "es": "La noche del 10 de febrero"
       },
@@ -1233,7 +1233,7 @@
       "success/4/x": {
         "source": "Scholarship student. Top of his year in maths. He wanted to be an engineer. He requested a transfer six weeks before he died, but the school told him to wait until the end of the year.",
         "es": "Becado. El mejor de su curso en matemáticas. Quería ser ingeniero. Pidió el traslado seis semanas antes de morir, pero en el colegio le dijeron que esperara a que acabara el curso.",
-        "fr": "Élève boursier. Premier de sa promotion en maths. Il voulait devenir ingénieur. Il a demandé un transfert six semaines avant sa mort, mais le lycée lui a dit d'attendre la fin de l'année."
+        "fr": "Élève boursier. Premier de son niveau en maths. Il voulait devenir ingénieur. Il a demandé à changer d'établissement six semaines avant sa mort, mais le lycée lui a dit d'attendre la fin de l'année."
       },
       "success/5/x": {
         "source": "It was closed in three days.",
@@ -1289,7 +1289,7 @@
       },
       "success/0/x": {
         "source": "He wrote to the counselling office in December and got an automatic reply. In January he asked for a transfer, and they told him to wait.",
-        "fr": "Il a écrit au service de soutien psychologique en décembre et n’a eu qu’une réponse automatique. En janvier, il a demandé un transfert. On lui a dit d’attendre.",
+        "fr": "Il a écrit au service d’accompagnement psychologique en décembre et n’a eu qu’une réponse automatique. En janvier, il a demandé à changer d’établissement. On lui a dit d’attendre.",
         "es": "En diciembre escribió a orientación y solo recibió una respuesta automática. En enero pidió el traslado y le dijeron que esperara."
       },
       "success/1/x": {
@@ -1495,7 +1495,7 @@
       },
       "success/2/notify/x": {
         "source": "Family records for CSH-2025-0215 released at the request of Det. Kim Namjoon. A family relation certificate was added to Case Files.",
-        "es": "A petición del inspector Kim Namjoon, se han facilitado los datos familiares del caso CSH-2025-0215. Se ha incorporado al expediente un certificado de parentesco.",
+        "es": "A petición del inspector Kim Namjoon, se han facilitado los datos familiares del caso CSH-2025-0215. Se ha incorporado al expediente un certificado de relaciones familiares.",
         "fr": "Documents d'état civil liés à CSH-2025-0215 communiqués à la demande de l'inspecteur Kim Namjoon. Un certificat de liens familiaux a été ajouté aux pièces du dossier."
       },
       "success/4/x": {
@@ -1506,7 +1506,7 @@
     },
     "r_night": {
       "title": {
-        "source": "February 10",
+        "source": "10 February",
         "es": "10 de febrero",
         "fr": "10 février"
       },
@@ -1592,7 +1592,7 @@
       "brief": {
         "source": "Compare the approved change to the duty rota with the messages about which version the duty desk was using.",
         "es": "Compara el cambio aprobado en el cuadrante de servicio con los mensajes sobre la versión que usaban en el puesto de guardia.",
-        "fr": "Compare la modification approuvée du planning de service avec les messages concernant la version utilisée au poste de permanence."
+        "fr": "Compare la modification approuvée du planning de service avec les messages concernant la version utilisée au bureau de permanence."
       },
       "groups/0/label": {
         "source": "The approved change to the rota",
@@ -1639,12 +1639,12 @@
       "success/1/x": {
         "source": "At 21:33 he tells Jimin to send them to whoever he likes. By 23:58 he’s asking Jimin to answer him.",
         "es": "A las 21:33 le dice a Jimin que se las mande a quien quiera. A las 23:58 le está pidiendo que le conteste.",
-        "fr": "À 21 h 33, il dit à Jimin de les envoyer à qui il veut. À 23 h 58, il le supplie de répondre."
+        "fr": "À 21 h 33, il dit à Jimin de les envoyer à qui il veut. À 23 h 58, il lui demande de répondre."
       },
       "success/2/x": {
-        "source": "That gives him a motive. For where he was that night, we go by the hotel records.",
-        "es": "Eso le da un móvil. Para saber dónde estuvo esa noche, nos guiamos por los registros del hotel.",
-        "fr": "Ça lui donne un mobile. Pour savoir où il était ce soir-là, on se fie aux registres de l’hôtel."
+        "source": "That gives him a motive. It doesn’t tell us where he was that night.",
+        "es": "Eso le da un móvil. No nos dice dónde estuvo esa noche.",
+        "fr": "Ça lui donne un mobile. Ça ne nous dit pas où il était ce soir-là."
       }
     },
     "r_jae_night": {
@@ -1655,8 +1655,8 @@
       },
       "ask": {
         "source": "Whether Lee Jaehyun was really in his game on Tuesday night, and how he tried to cover it.",
-        "fr": "Si Lee Jaehyun jouait vraiment mardi soir, et comment il a tenté de le cacher.",
-        "es": "Si Lee Jaehyun estaba jugando de verdad el martes por la noche y cómo intentó encubrir lo que hizo."
+        "fr": "Lee Jaehyun jouait-il vraiment mardi soir ? Comment a-t-il tenté de donner le change ?",
+        "es": "Si Lee Jaehyun estaba jugando de verdad el martes por la noche y cómo intentó ocultarlo."
       },
       "brief": {
         "source": "Jaehyun told us he was gaming in his room until two. Find evidence that **he left the game** and that **he tried to cover where he went**.",
@@ -1732,7 +1732,7 @@
       },
       "brief": {
         "source": "Hoseok says he went to the library to meet Jimin and never found him. Show **what they were arguing about that day** and **where Hoseok was after nine**.",
-        "fr": "Hoseok dit être allé à la bibliothèque retrouver Jimin sans jamais le trouver. Montre **à quel sujet ils se disputaient ce jour-là** et **où était Hoseok après 21 h**.",
+        "fr": "Hoseok dit être allé rejoindre Jimin à la bibliothèque, mais ne pas l'y avoir trouvé. Montre **à quel sujet ils se disputaient ce jour-là** et **où était Hoseok après 21 h**.",
         "es": "Hoseok dice que fue a la biblioteca a ver a Jimin y que nunca lo encontró. Demuestra **por qué discutían ese día** y **dónde estuvo Hoseok después de las nueve**."
       },
       "groups/0/label": {
@@ -1748,7 +1748,7 @@
       "success/0/x": {
         "source": "They argued over text around half six. Jimin wanted him to give up his audition on the 20th and get everyone to the party. Hoseok had decided to go to the audition anyway.",
         "fr": "Ils se sont disputés par message vers 18 h 30. Jimin voulait qu’il laisse tomber son audition du 20 pour emmener tout le monde à la soirée. Hoseok avait décidé de passer l’audition quand même.",
-        "es": "Discutieron por mensaje sobre las seis y media. Jimin quería que renunciara a su prueba del día 20 para llevar a todos a la fiesta. Hoseok había decidido presentarse a la prueba de todas formas."
+        "es": "Discutieron por mensaje sobre las seis y media. Jimin quería que renunciara a su audición del día 20 y se encargara de llevar a todos a la fiesta. Hoseok había decidido ir a la audición de todas formas."
       },
       "success/1/x": {
         "source": "He reached the library at 21:12 and the librarian saw him leave a few minutes later. Then one text at 21:40, and nothing until he’s outside Jimin’s door at 22:48.",
@@ -1775,7 +1775,7 @@
       "ask": {
         "source": "On the afternoon Jimin died, he and Mingyu argued about last February. What did Jimin want, and where was Mingyu that night?",
         "fr": "L’après-midi de sa mort, Jimin s’est disputé avec Mingyu à propos de février dernier. Que voulait Jimin, et où était Mingyu ce soir-là ?",
-        "es": "La tarde en que murió, Jimin discutió con Mingyu por lo del pasado febrero. ¿Qué quería Jimin y dónde estuvo Mingyu esa noche?"
+        "es": "La tarde en que murió, Jimin discutió con Mingyu por lo de febrero del año pasado. ¿Qué quería Jimin y dónde estuvo Mingyu esa noche?"
       },
       "brief": {
         "source": "Mingyu says he spent Tuesday evening in his room. Show **what Jimin was asking him to do** and **where Mingyu was after nine**.",
@@ -1795,7 +1795,7 @@
       "success/0/x": {
         "source": "Jimin wanted Mingyu to say he went into that building alone last February. Mingyu told him he wouldn’t take it for the three of them.",
         "fr": "Jimin voulait que Mingyu dise qu’il était entré seul dans ce bâtiment en février dernier. Mingyu lui a répondu qu’il ne porterait pas ça pour eux trois.",
-        "es": "Jimin quería que Mingyu dijera que entró solo en ese edificio el pasado febrero. Mingyu le contestó que no iba a cargar con eso por los tres."
+        "es": "Jimin quería que Mingyu dijera que entró solo en ese edificio en febrero del año pasado. Mingyu le contestó que no iba a cargar con eso por los tres."
       },
       "success/1/x": {
         "source": "Their squad chat has him in a game with Dowon and Jaehyun from nine to about a quarter to ten. He’s the one who noticed Jaehyun had gone.",

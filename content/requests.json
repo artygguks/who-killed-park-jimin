@@ -188,7 +188,7 @@
       "in:taehyung",
       "heard:a_int_tae"
     ],
-    "title": "The night of February 10",
+    "title": "The night of 10 February",
     "ask": "Taehyung hated him and doesn’t hide it. Where were he and Jungkook between nine and ten?",
     "brief": "Taehyung is the most openly hostile witness. Show **what he was doing between 9 and 10 p.m.** on the 10th, and **where Jungkook was**.",
     "groups": [
@@ -786,7 +786,7 @@
   "r_night": {
     "order": 10,
     "req": "fullext",
-    "title": "February 10",
+    "title": "10 February",
     "ask": "Put him at Hanseong that night, with Jimin, and show he knew where Jimin would be.",
     "brief": "Separate three things: evidence of the visitor’s arrival, an account placing a student with him, and a record that names Jimin’s routine. The guard can describe an encounter. He cannot identify both faces.",
     "groups": [
@@ -937,7 +937,7 @@
       {
         "d": 4,
         "msg": "namjoon",
-        "x": "That gives him a motive. For where he was that night, we go by the hotel records."
+        "x": "That gives him a motive. It doesn’t tell us where he was that night."
       }
     ]
   },

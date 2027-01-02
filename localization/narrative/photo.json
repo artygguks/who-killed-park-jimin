@@ -90,7 +90,7 @@
       "alt": {
         "source": "Two boys at a railing by the sea at dusk, seen from behind. One turns to talk to the other.",
         "es": "Dos chicos junto a una barandilla frente al mar al anochecer, de espaldas. Uno se vuelve para hablar con el otro.",
-        "fr": "Deux garçons accoudés à une rambarde face à la mer, au crépuscule, de dos. L’un se tourne vers l’autre pour lui parler."
+        "fr": "Deux garçons devant une rambarde, face à la mer, au crépuscule, de dos. L’un se tourne vers l’autre pour lui parler."
       }
     },
     "p_wifi": {
@@ -105,9 +105,9 @@
         "fr": "Gangneung, maison au bord de la mer"
       },
       "alt": {
-        "source": "A sticky note: Wi-Fi SEAGLASS_2F, password seaglass1013.",
+        "source": "A handwritten note on a router: Wi-Fi SEAGLASS_2F, password seaglass1013.",
         "es": "Nota adhesiva con los datos del wifi. Red SEAGLASS_2F, contraseña seaglass1013.",
-        "fr": "Sur un Post-it, on lit « Wi-Fi SEAGLASS_2F, mot de passe seaglass1013 »."
+        "fr": "Sur un Post-it, on lit « Wi-Fi SEAGLASS_2F, mdp : seaglass1013 »."
       }
     },
     "p_seahouse": {
@@ -296,9 +296,9 @@
         "fr": "Académie Hanseong · réfectoire"
       },
       "alt": {
-        "source": "A boy eating alone at a corner table, head down.",
-        "es": "Un chico come solo en una mesa de la esquina, con la cabeza baja.",
-        "fr": "Un garçon mange seul, la tête baissée, à une table dans un coin."
+        "source": "A boy eating alone at a long table, head down.",
+        "es": "Un chico come solo en una mesa larga, con la cabeza baja.",
+        "fr": "Un garçon mange seul, la tête baissée, à une longue table."
       }
     },
     "p_jk_shot": {
@@ -393,7 +393,7 @@
       },
       "alt": {
         "source": "A screenshot of white text on black: “if anyone asks: we were in my room. movie. pizza. mingyu left at 12. same story. no extras.”",
-        "es": "Captura de texto blanco sobre fondo negro. «por si preguntan estábamos en mi cuarto. peli. pizza. mingyu se fue a medianoche. misma versión. nada más».",
+        "es": "Captura de texto blanco sobre fondo negro. «por si preguntan estábamos en mi cuarto. peli. pizza. mingyu se fue a las doce. misma versión. nada más».",
         "fr": "Capture d’écran, texte blanc sur fond noir. « si on nous demande on était dans ma chambre. film. pizza. mingyu est parti à minuit. même version. on rajoute rien. »"
       }
     },
@@ -516,7 +516,7 @@
         "fr": "de quoi grignoter à la bibli"
       },
       "place": {
-        "source": "Hanseong · Hall C convenience store",
+        "source": "Hanseong · Building C convenience store",
         "es": "Hanseong · tienda del edificio C",
         "fr": "Hanseong · supérette du bâtiment C"
       },
@@ -1102,7 +1102,7 @@
       "cap": {
         "source": "cam 01 · 22:57 (enhanced)",
         "es": "cámara 01 · 22:57 (imagen mejorada)",
-        "fr": "caméra 01 · 22 h 57 (image améliorée)"
+        "fr": "Caméra 01 · 22 h 57 (image améliorée)"
       },
       "alt": {
         "source": "CCTV still, 22:57: three figures entering, boxed and labelled with probable initials.",
@@ -1155,7 +1155,7 @@
       "alt": {
         "source": "Grainy roof-camera still: four figures near a wall at night.",
         "es": "Fotograma con mucho grano de la cámara de la azotea. Cuatro figuras junto a un muro de noche.",
-        "fr": "Image granuleuse prise de nuit. Quatre silhouettes près d’un mur."
+        "fr": "Image granuleuse de la caméra du toit, de nuit. Quatre silhouettes près d’un mur."
       }
     },
     "p_real_jimin": {
@@ -1181,9 +1181,9 @@
     },
     "p_real_hoseok": {
       "alt": {
-        "source": "Hoseok in a dark jersey and cap, holding a V beside his eye.",
-        "es": "Hoseok, con camiseta oscura y gorra, hace una V junto al ojo.",
-        "fr": "Hoseok, en maillot sombre et casquette, fait un V avec les doigts près de son œil."
+        "source": "Hoseok in a dark jersey and black beanie, making a V with each hand.",
+        "es": "Hoseok, con camiseta oscura y gorro negro, hace una V con cada mano.",
+        "fr": "Hoseok, en maillot sombre et bonnet noir, fait un V de chaque main."
       }
     },
     "p_real_jungkook": {
@@ -1307,9 +1307,9 @@
     },
     "p_real_beach": {
       "alt": {
-        "source": "People scattered across pale sand at Hamdeok Beach.",
-        "es": "Personas dispersas por la arena clara de la playa de Hamdeok.",
-        "fr": "Quelques personnes sur le sable clair de la plage de Hamdeok."
+        "source": "People paddling and swimming off the pale sand of Hamdeok Beach.",
+        "es": "Bañistas junto a la arena clara de la playa de Hamdeok.",
+        "fr": "Des baigneurs devant le sable clair de la plage de Hamdeok."
       }
     },
     "p_real_snow": {
@@ -1340,16 +1340,16 @@
     },
     "p_fund_crop": {
       "alt": {
-        "source": "A dark, grainy crop of a night photo: a black car next to the front of a bus. Paper antlers stick out from the bus mirror at the top edge. In the bottom-left corner, a small grey shape sits on a railing post.",
-        "es": "Recorte oscuro y granulado de una foto nocturna. Un coche negro junto a la parte delantera de un autobús. En el borde superior asoman unos cuernos de papel sujetos al retrovisor del autobús. Abajo a la izquierda se distingue una pequeña forma gris en un poste de la barandilla.",
-        "fr": "Un recadrage sombre et granuleux d’une photo de nuit : une voiture noire à côté de l’avant d’un bus. Des bois de renne en papier dépassent du rétroviseur, en haut du cadre. Dans le coin inférieur gauche, une petite forme grise posée sur un poteau de rambarde."
+        "source": "A crop of a night photo: a black car next to the front of a bus. Paper antlers stick out from the bus mirror at the top edge. In the bottom-left corner, a small grey shape sits on a railing post.",
+        "es": "Recorte de una foto nocturna. Un coche negro junto a la parte delantera de un autobús. En el borde superior asoman unos cuernos de papel sujetos al retrovisor del autobús. Abajo a la izquierda se distingue una pequeña forma gris en un poste de la barandilla.",
+        "fr": "Un recadrage d’une photo de nuit : une voiture noire à côté de l’avant d’un bus. Des bois de renne en papier dépassent du rétroviseur, en haut du cadre. Dans le coin inférieur gauche, une petite forme grise posée sur un poteau de rambarde."
       }
     },
     "p_fund_mitten": {
       "alt": {
-        "source": "A close crop of the Courier’s fundraiser photo: a railing post with a grey knitted mitten on it, cat ears on the cuff, circled in red.",
-        "es": "Detalle de la foto de la fiesta benéfica publicada en el Courier. Un círculo rojo señala una manopla gris de punto con orejas de gato en el puño, sobre un poste de la baranda.",
-        "fr": "Un gros plan de la photo du Courier : un poteau de rambarde avec une moufle grise tricotée, des oreilles de chat sur le poignet, entourée en rouge."
+        "source": "A close crop of the Courier’s fundraiser photo: a railing post with a grey knitted mitten on it, cat ears on the cuff.",
+        "es": "Detalle de la foto de la fiesta benéfica publicada en el Courier. Se ve una manopla gris de punto con orejas de gato en el puño, sobre un poste de la baranda.",
+        "fr": "Un gros plan de la photo du Courier : un poteau de rambarde avec une moufle grise tricotée, des oreilles de chat sur le poignet."
       }
     },
     "p_po_grit": {
@@ -1361,9 +1361,9 @@
     },
     "p_po_wrapped": {
       "alt": {
-        "source": "Gimbap rolls on a chopping board, the two end pieces set aside.",
-        "es": "Rollos de kimbap en una tabla de cortar, con los dos extremos apartados.",
-        "fr": "Des rouleaux de gimbap sur une planche, les deux bouts mis de côté."
+        "source": "A sliced gimbap roll on a chopping board, the two end pieces set aside.",
+        "es": "Un rollo de kimbap en rodajas en una tabla de cortar, con los dos extremos apartados.",
+        "fr": "Un rouleau de kimbap en tranches sur une planche, les deux bouts mis de côté."
       }
     },
     "p_po_dinner": {
@@ -1536,9 +1536,9 @@
     },
     "p6_sy_fund": {
       "alt": {
-        "source": "Students in Santa hats behind a raffle table in a school gym, tired but smiling.",
-        "es": "Alumnos con gorros de Navidad detrás de una mesa de rifas en el gimnasio. Sonríen, cansados.",
-        "fr": "Des élèves en bonnet de Père Noël derrière une table de tombola dans un gymnase, fatigués mais souriants."
+        "source": "Students in Santa hats behind a raffle table in a school gym, one with her head on the table.",
+        "es": "Alumnos con gorros de Navidad detrás de una mesa de rifas en el gimnasio. Una tiene la cabeza apoyada en la mesa.",
+        "fr": "Des élèves en bonnet de Père Noël derrière une table de tombola dans un gymnase, l’une la tête posée sur la table."
       }
     },
     "p6_sol_roll": {
@@ -1694,37 +1694,37 @@
     },
     "p_studio_mxb1vne0bj14": {
       "alt": {
-        "source": "Instagram photo",
-        "es": "Foto de Instagram",
-        "fr": "Photo Instagram"
+        "source": "Three boys in caps and dark T-shirts under a cloudy sky by the sea.",
+        "fr": "Trois garçons en casquette et t-shirt sombre sous un ciel nuageux, à la mer.",
+        "es": "Tres chicos con gorra y camiseta oscura bajo un cielo nublado, junto al mar."
       }
     },
     "p_studio_mxb1vne0g7pb": {
       "alt": {
-        "source": "Instagram photo",
-        "es": "Foto de Instagram",
-        "fr": "Photo Instagram"
+        "source": "A street of lit shop signs at night, one person walking.",
+        "fr": "Une rue aux enseignes allumées, la nuit, une personne qui marche.",
+        "es": "Una calle con letreros encendidos de noche y una persona caminando."
       }
     },
     "p_studio_mxb1vne0aw2w": {
       "alt": {
-        "source": "Instagram photo",
-        "es": "Foto de Instagram",
-        "fr": "Photo Instagram"
+        "source": "A bicycle beside a field of yellow flowers, sea and mountain behind.",
+        "fr": "Un vélo près d’un champ de fleurs jaunes, la mer et une montagne derrière.",
+        "es": "Una bici junto a un campo de flores amarillas, con mar y montaña detrás."
       }
     },
     "p_studio_mxb1vne04z6h": {
       "alt": {
-        "source": "Instagram photo",
-        "es": "Foto de Instagram",
-        "fr": "Photo Instagram"
+        "source": "A tree-lined path edged with yellow flowers.",
+        "fr": "Un chemin sous les arbres, bordé de fleurs jaunes.",
+        "es": "Un camino entre árboles, bordeado de flores amarillas."
       }
     },
     "p_studio_mxb1vne16oxb": {
       "alt": {
-        "source": "Instagram photo",
-        "es": "Foto de Instagram",
-        "fr": "Photo Instagram"
+        "source": "Four hands clinking bottles of flavoured milk.",
+        "fr": "Quatre mains trinquent avec des bouteilles de lait aromatisé.",
+        "es": "Cuatro manos brindan con botellas de leche de sabores."
       }
     },
     "p_studio_mxb29ohrmf00": {
@@ -1734,23 +1734,23 @@
         "fr": "première réunion du conseil en tant que président"
       },
       "alt": {
-        "source": "Instagram photo",
-        "es": "Foto de Instagram",
-        "fr": "Photo Instagram"
+        "source": "Jimin in a dark suit, going down metal stairs.",
+        "fr": "Jimin en costume sombre, descendant un escalier métallique.",
+        "es": "Jimin con traje oscuro, bajando una escalera metálica."
       }
     },
     "p_studio_mxb29ohs48ob": {
       "alt": {
-        "source": "Instagram photo",
-        "es": "Foto de Instagram",
-        "fr": "Photo Instagram"
+        "source": "Three students working on laptops at a table by a large window.",
+        "fr": "Trois élèves travaillent sur leurs ordinateurs à une table, près d’une grande fenêtre.",
+        "es": "Tres alumnos trabajan con portátiles en una mesa junto a un ventanal."
       }
     },
     "p_studio_mxb29ohs618b": {
       "alt": {
-        "source": "Instagram photo",
-        "es": "Foto de Instagram",
-        "fr": "Photo Instagram"
+        "source": "Someone in a dark suit standing at a lectern, face out of frame.",
+        "fr": "Quelqu’un en costume sombre derrière un pupitre, visage hors cadre.",
+        "es": "Alguien con traje oscuro ante un atril, sin que se le vea la cara."
       }
     },
     "p_studio_mxb2gswyp511": {
@@ -1760,23 +1760,23 @@
         "fr": "17"
       },
       "alt": {
-        "source": "Instagram photo",
-        "es": "Foto de Instagram",
-        "fr": "Photo Instagram"
+        "source": "Silver 17 balloons and a cake with lit candles in the dark.",
+        "fr": "Des ballons argentés 17 et un gâteau aux bougies allumées, dans le noir.",
+        "es": "Globos plateados con el 17 y una tarta con velas encendidas a oscuras."
       }
     },
     "p_studio_mxb2gswy0ap9": {
       "alt": {
-        "source": "Instagram photo",
-        "es": "Foto de Instagram",
-        "fr": "Photo Instagram"
+        "source": "Dinner at night with flowers, a small cake and a gift bag.",
+        "fr": "Un dîner de nuit avec des fleurs, un petit gâteau et un sac cadeau.",
+        "es": "Una cena de noche con flores, una tarta pequeña y una bolsa de regalo."
       }
     },
     "p_studio_mxb2gswy1xfn": {
       "alt": {
-        "source": "Instagram photo",
-        "es": "Foto de Instagram",
-        "fr": "Photo Instagram"
+        "source": "Two friends laughing under red light, blurred by movement.",
+        "fr": "Deux amis qui rient sous une lumière rouge, flous à cause du mouvement.",
+        "es": "Dos amigos riéndose bajo una luz roja, movidos."
       }
     },
     "p_studio_mxb2r7popboq": {
@@ -1786,44 +1786,44 @@
         "fr": "première neige"
       },
       "alt": {
-        "source": "Instagram photo",
-        "es": "Foto de Instagram",
-        "fr": "Photo Instagram"
+        "source": "Someone in a beanie, mask and green coat, holding a snowball.",
+        "fr": "Quelqu’un en bonnet, masque et manteau vert, une boule de neige à la main.",
+        "es": "Alguien con gorro, mascarilla y abrigo verde, con una bola de nieve."
       }
     },
     "p_studio_mxb2r7pod1ge": {
       "alt": {
-        "source": "Instagram photo",
-        "es": "Foto de Instagram",
-        "fr": "Photo Instagram"
+        "source": "Three friends in black padded jackets walking down a snowy street.",
+        "fr": "Trois amis en doudoune noire marchent dans une rue enneigée.",
+        "es": "Tres amigos con plumíferos negros caminando por una calle nevada."
       }
     },
     "p_studio_mxb2r7po83fy": {
       "alt": {
-        "source": "Instagram photo",
-        "es": "Foto de Instagram",
-        "fr": "Photo Instagram"
+        "source": "Snowballs in gloved hands, against a dark coat.",
+        "fr": "Des boules de neige dans des mains gantées, contre un manteau sombre.",
+        "es": "Bolas de nieve en unas manos con guantes, contra un abrigo oscuro."
       }
     },
     "p_studio_mxb2r7potzba": {
       "alt": {
-        "source": "Instagram photo",
-        "es": "Foto de Instagram",
-        "fr": "Photo Instagram"
+        "source": "Someone in a dark hood photographing a tiny snowman.",
+        "fr": "Quelqu’un en capuche sombre photographie un minuscule bonhomme de neige.",
+        "es": "Alguien con capucha oscura fotografía un muñeco de nieve diminuto."
       }
     },
     "p_studio_mxb2r7povkif": {
       "alt": {
-        "source": "Instagram photo",
-        "es": "Foto de Instagram",
-        "fr": "Photo Instagram"
+        "source": "Someone hidden behind the big snowman they are holding, at night.",
+        "fr": "Quelqu’un caché derrière le gros bonhomme de neige qu’il porte, la nuit.",
+        "es": "Alguien escondido detrás del gran muñeco de nieve que sostiene, de noche."
       }
     },
     "p_studio_mxb2r7poh9jg": {
       "alt": {
-        "source": "Instagram photo",
-        "es": "Foto de Instagram",
-        "fr": "Photo Instagram"
+        "source": "Someone standing in falling snow on a busy street, arms raised.",
+        "fr": "Quelqu’un sous la neige dans une rue animée, les bras levés.",
+        "es": "Alguien bajo la nieve en una calle concurrida, con los brazos en alto."
       }
     },
     "p_studio_mxb2wbsq2bvi": {
@@ -1835,16 +1835,16 @@
     },
     "p_studio_mxb2wbsspnvc": {
       "alt": {
-        "source": "Instagram photo",
-        "es": "Foto de Instagram",
-        "fr": "Photo Instagram"
+        "source": "Players’ basketball shoes in a circle on an indoor court.",
+        "fr": "Les baskets des joueurs en cercle sur un parquet de gymnase.",
+        "es": "Las zapatillas de varios jugadores en círculo en una cancha cubierta."
       }
     },
     "p_studio_mxb2wbssrv5t": {
       "alt": {
-        "source": "Instagram photo",
-        "es": "Foto de Instagram",
-        "fr": "Photo Instagram"
+        "source": "An empty indoor basketball court, lights on.",
+        "fr": "Un terrain de basket couvert, vide, lumières allumées.",
+        "es": "Una cancha de baloncesto cubierta, vacía y con las luces encendidas."
       }
     },
     "p_studio_mxb2z2b00mrd": {
@@ -1861,16 +1861,16 @@
         "fr": "encore un chapitre et je rentre"
       },
       "alt": {
-        "source": "Instagram photo",
-        "es": "Foto de Instagram",
-        "fr": "Photo Instagram"
+        "source": "A laptop and open notes in a library, bookshelves behind.",
+        "fr": "Un ordinateur portable et des notes dans une bibliothèque, des étagères derrière.",
+        "es": "Un portátil y unos apuntes en una biblioteca, con estanterías detrás."
       }
     },
     "p_studio_mxb37oxy4gaj": {
       "alt": {
-        "source": "Instagram photo",
-        "es": "Foto de Instagram",
-        "fr": "Photo Instagram"
+        "source": "Someone in a green knitted jumper, earphones in, holding a small coffee.",
+        "fr": "Quelqu’un en pull vert tricoté, des écouteurs, un petit café à la main.",
+        "es": "Alguien con jersey verde de punto, auriculares y un café pequeño en la mano."
       }
     },
     "p_ig_h_jeju": {
@@ -1943,184 +1943,184 @@
         "fr": "16"
       },
       "alt": {
-        "source": "Instagram photo",
-        "es": "Foto de Instagram",
-        "fr": "Photo Instagram"
+        "source": "Hands lighting candles on a white birthday cake, sweets around it.",
+        "fr": "Des mains allument les bougies d’un gâteau d’anniversaire blanc, entouré de douceurs.",
+        "es": "Varias manos encienden las velas de una tarta blanca rodeada de dulces."
       }
     },
     "p_studio_mxiuuhqo71e3": {
       "alt": {
-        "source": "Instagram photo",
-        "es": "Foto de Instagram",
-        "fr": "Photo Instagram"
+        "source": "Number 16 balloons above a candlelit birthday cake and cupcakes.",
+        "fr": "Des ballons 16 au-dessus d’un gâteau d’anniversaire et de cupcakes, à la bougie.",
+        "es": "Globos con el 16 sobre una tarta de cumpleaños con velas y cupcakes."
       }
     },
     "p_studio_mxiuuhqohm0m": {
       "alt": {
-        "source": "Instagram photo",
-        "es": "Foto de Instagram",
-        "fr": "Photo Instagram"
+        "source": "Jimin in black, leaning back with a glass in his hand.",
+        "fr": "Jimin en noir, penché en arrière, un verre à la main.",
+        "es": "Jimin de negro, recostado, con una copa en la mano."
       }
     },
     "p_studio_mxiuuhqozu34": {
       "alt": {
-        "source": "Instagram photo",
-        "es": "Foto de Instagram",
-        "fr": "Photo Instagram"
+        "source": "Sparklers, candles and mirror balls on a party table.",
+        "fr": "Des cierges magiques, des bougies et des boules à facettes sur une table.",
+        "es": "Bengalas, velas y bolas de espejos en una mesa de fiesta."
       }
     },
     "p_studio_mxiuuhqoehwa": {
       "alt": {
-        "source": "Instagram photo",
-        "es": "Foto de Instagram",
-        "fr": "Photo Instagram"
+        "source": "Bottles, glasses and cups under pink light after a party.",
+        "fr": "Des bouteilles, des verres et des gobelets sous une lumière rose, après une fête.",
+        "es": "Botellas, copas y vasos bajo una luz rosa después de una fiesta."
       }
     },
     "p_studio_mxiuuhqoumrk": {
       "alt": {
-        "source": "Instagram photo",
-        "es": "Foto de Instagram",
-        "fr": "Photo Instagram"
+        "source": "Empty bottles and a mirror ball among pink confetti.",
+        "fr": "Des bouteilles vides et une boule à facettes parmi des confettis roses.",
+        "es": "Botellas vacías y una bola de espejos entre confeti rosa."
       }
     },
     "p_studio_mxivhb917y45": {
       "alt": {
-        "source": "Instagram photo",
-        "es": "Foto de Instagram",
-        "fr": "Photo Instagram"
+        "source": "A table grill with meat, stew, lettuce and many side dishes.",
+        "fr": "Un gril de table avec viande, ragoût, salade et de nombreux accompagnements.",
+        "es": "Una parrilla de mesa con carne, estofado, lechuga y muchas guarniciones."
       }
     },
     "p_studio_mxivhb92b54l": {
       "alt": {
-        "source": "Instagram photo",
-        "es": "Foto de Instagram",
-        "fr": "Photo Instagram"
+        "source": "Two people lying over rocks at the edge of the water.",
+        "fr": "Deux personnes allongées sur des rochers au bord de l’eau.",
+        "es": "Dos personas tumbadas sobre unas rocas al borde del agua."
       }
     },
     "p_studio_mxivhb92dv3p": {
       "alt": {
-        "source": "Instagram photo",
-        "es": "Foto de Instagram",
-        "fr": "Photo Instagram"
+        "source": "Noodle soup and gimbap by a window overlooking the sea.",
+        "fr": "Une soupe de nouilles et du kimbap près d’une fenêtre donnant sur la mer.",
+        "es": "Sopa de fideos y kimbap junto a una ventana con vistas al mar."
       }
     },
     "p_studio_mxivhb92cuwj": {
       "alt": {
-        "source": "Instagram photo",
-        "es": "Foto de Instagram",
-        "fr": "Photo Instagram"
+        "source": "A laughing boy sitting against a pillar of a wooden pavilion.",
+        "fr": "Un garçon rit, assis contre un pilier d’un pavillon en bois.",
+        "es": "Un chico se ríe sentado contra una columna de un pabellón de madera."
       }
     },
     "p_studio_mxivhb92oc8j": {
       "alt": {
-        "source": "Instagram photo",
-        "es": "Foto de Instagram",
-        "fr": "Photo Instagram"
+        "source": "Someone leaning their head on a tree, opposite a Charlie Brown statue.",
+        "fr": "Quelqu’un la tête contre un arbre, face à une statue de Charlie Brown.",
+        "es": "Alguien con la cabeza apoyada en un árbol, frente a una estatua de Charlie Brown."
       }
     },
     "p_studio_mxivhb9218al": {
       "alt": {
-        "source": "Instagram photo",
-        "es": "Foto de Instagram",
-        "fr": "Photo Instagram"
+        "source": "Two people in dark hooded coats on a misty hillside.",
+        "fr": "Deux personnes en manteau sombre à capuche sur une colline brumeuse.",
+        "es": "Dos personas con abrigos oscuros con capucha en una ladera con niebla."
       }
     },
     "p_studio_mxivhb92458q": {
       "alt": {
-        "source": "Instagram photo",
-        "es": "Foto de Instagram",
-        "fr": "Photo Instagram"
+        "source": "A boy in a dark hoodie sitting on a grassy slope.",
+        "fr": "Un garçon en sweat à capuche sombre assis sur une pente herbeuse.",
+        "es": "Un chico con sudadera oscura sentado en una ladera de hierba."
       }
     },
     "p_studio_mxivhb92n6m4": {
       "alt": {
-        "source": "Instagram photo",
-        "es": "Foto de Instagram",
-        "fr": "Photo Instagram"
+        "source": "A boy in a dark hoodie on the grass, hand over his face.",
+        "fr": "Un garçon en sweat sombre assis dans l’herbe, une main sur le visage.",
+        "es": "Un chico con sudadera oscura en la hierba, con la mano en la cara."
       }
     },
     "p_studio_mxivhb920bnf": {
       "alt": {
-        "source": "Instagram photo",
-        "es": "Foto de Instagram",
-        "fr": "Photo Instagram"
+        "source": "A path between pine trees, towards a restaurant hung with lanterns.",
+        "fr": "Une allée entre les pins vers un restaurant décoré de lanternes.",
+        "es": "Un camino entre pinos hacia un restaurante adornado con farolillos."
       }
     },
     "p_studio_mxivhb92b7mj": {
       "alt": {
-        "source": "Instagram photo",
-        "es": "Foto de Instagram",
-        "fr": "Photo Instagram"
+        "source": "A “LOVE JEJU” mural on a wall beside a shop.",
+        "fr": "Une fresque « LOVE JEJU » sur un mur, à côté d’une boutique.",
+        "es": "Un mural de «LOVE JEJU» en una pared, junto a una tienda."
       }
     },
     "p_studio_mxivhb92kfly": {
       "alt": {
-        "source": "Instagram photo",
-        "es": "Foto de Instagram",
-        "fr": "Photo Instagram"
+        "source": "A boy standing on a rocky shore, looking down at his hands.",
+        "fr": "Un garçon debout sur un rivage rocheux, les yeux baissés vers ses mains.",
+        "es": "Un chico de pie en una orilla rocosa, mirándose las manos."
       }
     },
     "p_studio_mxivhb92yjhp": {
       "alt": {
-        "source": "Instagram photo",
-        "es": "Foto de Instagram",
-        "fr": "Photo Instagram"
+        "source": "Two people on bikes by the sea, one waving an arm.",
+        "fr": "Deux personnes à vélo au bord de la mer, l’une lève le bras.",
+        "es": "Dos personas en bici junto al mar, una con el brazo en alto."
       }
     },
     "p_studio_mxivhb92n6dd": {
       "alt": {
-        "source": "Instagram photo",
-        "es": "Foto de Instagram",
-        "fr": "Photo Instagram"
+        "source": "A stone mermaid statue on a white beach under a blue sky.",
+        "fr": "Une statue de sirène en pierre sur une plage blanche, sous un ciel bleu.",
+        "es": "Una estatua de piedra de una sirena en una playa blanca bajo un cielo azul."
       }
     },
     "p_studio_mxivhb92qqaq": {
       "alt": {
-        "source": "Instagram photo",
-        "es": "Foto de Instagram",
-        "fr": "Photo Instagram"
+        "source": "A wooden signpost by a rocky shore in the evening.",
+        "fr": "Un poteau en bois avec des pancartes près d’un rivage rocheux, le soir.",
+        "es": "Un poste de madera con letreros junto a una orilla rocosa al atardecer."
       }
     },
     "p_studio_mxivhb92ugk2": {
       "alt": {
-        "source": "Instagram photo",
-        "es": "Foto de Instagram",
-        "fr": "Photo Instagram"
+        "source": "Baskets of tangerines for sale outside a shop.",
+        "fr": "Des paniers de mandarines en vente devant un magasin.",
+        "es": "Cestas de mandarinas a la venta delante de una tienda."
       }
     },
     "p_studio_mxivhb92li41": {
       "alt": {
-        "source": "Instagram photo",
-        "es": "Foto de Instagram",
-        "fr": "Photo Instagram"
+        "source": "A wooden walkway through trees towards a mountain in the clouds.",
+        "fr": "Une passerelle en bois à travers les arbres, vers une montagne dans les nuages.",
+        "es": "Una pasarela de madera entre árboles hacia una montaña con nubes."
       }
     },
     "p_studio_mxivhb92k8f0": {
       "alt": {
-        "source": "Instagram photo",
-        "es": "Foto de Instagram",
-        "fr": "Photo Instagram"
+        "source": "Two hands holding up tangerine-shaped desserts in front of the sea.",
+        "fr": "Deux mains tiennent des desserts en forme de mandarine devant la mer.",
+        "es": "Dos manos sostienen unos postres con forma de mandarina frente al mar."
       }
     },
     "p_studio_mxivhb92owr8": {
       "alt": {
-        "source": "Instagram photo",
-        "es": "Foto de Instagram",
-        "fr": "Photo Instagram"
+        "source": "A pot of noodles with crab on a table by the sea.",
+        "fr": "Une marmite de nouilles au crabe sur une table au bord de la mer.",
+        "es": "Una olla de fideos con cangrejo en una mesa frente al mar."
       }
     },
     "p_studio_mxivhb927og5": {
       "alt": {
-        "source": "Instagram photo",
-        "es": "Foto de Instagram",
-        "fr": "Photo Instagram"
+        "source": "Blue sea and black rocks seen through pine trees.",
+        "fr": "La mer bleue et des rochers noirs à travers les pins.",
+        "es": "El mar azul y unas rocas negras entre los pinos."
       }
     },
     "p_studio_mxivhb92vguq": {
       "alt": {
-        "source": "Instagram photo",
-        "es": "Foto de Instagram",
-        "fr": "Photo Instagram"
+        "source": "A yellow statue sipping a drink on a green bench by the sea.",
+        "fr": "Une statue jaune boit à la paille sur un banc vert, face à la mer.",
+        "es": "Una estatua amarilla con una bebida en un banco verde, junto al mar."
       }
     },
     "p_studio_mxj01utce8r7": {
@@ -2132,156 +2132,156 @@
     },
     "p_studio_mxj05cvlvd0u": {
       "alt": {
-        "source": "Instagram photo",
-        "es": "Foto de Instagram",
-        "fr": "Photo Instagram"
+        "source": "Someone standing among golden ginkgo trees, fallen leaves covering the ground.",
+        "fr": "Quelqu’un debout parmi des ginkgos dorés, le sol couvert de feuilles mortes.",
+        "es": "Alguien de pie entre ginkgos dorados, con el suelo cubierto de hojas."
       }
     },
     "p_studio_mxj05cvlu2x1": {
       "alt": {
-        "source": "Instagram photo",
-        "es": "Foto de Instagram",
-        "fr": "Photo Instagram"
+        "source": "Sunset over a wide river, towers opposite, people sitting on the bank.",
+        "fr": "Coucher de soleil sur un large fleuve, des tours en face, des gens assis.",
+        "es": "Atardecer sobre un río ancho, con torres enfrente y gente en la orilla."
       }
     },
     "p_studio_mxj05cvldukh": {
       "alt": {
-        "source": "Instagram photo",
-        "es": "Foto de Instagram",
-        "fr": "Photo Instagram"
+        "source": "Stone steps through a wood of red and orange autumn leaves.",
+        "fr": "Un escalier en pierre à travers un bois aux feuilles rouges et orange.",
+        "es": "Escalones de piedra en un bosque de hojas rojas y naranjas."
       }
     },
     "p_studio_mxj08ejdtc41": {
       "alt": {
-        "source": "Instagram photo",
-        "es": "Foto de Instagram",
-        "fr": "Photo Instagram"
+        "source": "Instant noodles, chicken and banana milk by the river at sunset.",
+        "fr": "Nouilles instantanées, poulet et lait à la banane face au fleuve, au soleil couchant.",
+        "es": "Fideos instantáneos, pollo y leche de plátano junto al río al atardecer."
       }
     },
     "p_studio_mxj0gn956p4v": {
       "alt": {
-        "source": "Instagram photo",
-        "es": "Foto de Instagram",
-        "fr": "Photo Instagram"
+        "source": "Masked dancers in mid-movement during a rehearsal.",
+        "fr": "Des danseurs masqués en plein mouvement pendant une répétition.",
+        "es": "Bailarines con mascarilla en pleno movimiento durante un ensayo."
       }
     },
     "p_studio_mxj0gn95c5kp": {
       "alt": {
-        "source": "Instagram photo",
-        "es": "Foto de Instagram",
-        "fr": "Photo Instagram"
+        "source": "Five dancers in caps sitting together in a studio mirror selfie, faces hidden.",
+        "fr": "Cinq danseurs en casquette assis ensemble, selfie dans le miroir du studio, visages cachés.",
+        "es": "Cinco bailarines con gorra, sentados en un selfi en el espejo, con la cara tapada."
       }
     },
     "p_studio_mxj0gn95r0vm": {
       "alt": {
-        "source": "Instagram photo",
-        "es": "Foto de Instagram",
-        "fr": "Photo Instagram"
+        "source": "Dancers lying exhausted across a wooden studio floor.",
+        "fr": "Des danseurs épuisés, allongés sur le parquet d’un studio.",
+        "es": "Bailarines agotados tumbados en el suelo de madera de un estudio."
       }
     },
     "p_studio_mxj0gn95ft5b": {
       "alt": {
-        "source": "Instagram photo",
-        "es": "Foto de Instagram",
-        "fr": "Photo Instagram"
+        "source": "Hoseok sitting on the studio floor for a mirror selfie, in a white vest.",
+        "fr": "Hoseok en débardeur blanc, assis par terre dans le studio, selfie dans le miroir.",
+        "es": "Hoseok con camiseta blanca de tirantes en el suelo del estudio, selfi en el espejo."
       }
     },
     "p_studio_mxj0gn95a4dw": {
       "alt": {
-        "source": "Instagram photo",
-        "es": "Foto de Instagram",
-        "fr": "Photo Instagram"
+        "source": "Hoseok sitting on the studio floor, tying his red and white trainers.",
+        "fr": "Hoseok, assis par terre dans le studio, lace ses baskets rouges et blanches.",
+        "es": "Hoseok sentado en el suelo del estudio, atándose las zapatillas rojas y blancas."
       }
     },
     "p_studio_mxj0j8t5ctk3": {
       "alt": {
-        "source": "Instagram photo",
-        "es": "Foto de Instagram",
-        "fr": "Photo Instagram"
+        "source": "Hoseok shouting and brandishing a leek in front of a hedge.",
+        "fr": "Hoseok crie en brandissant un poireau devant une haie.",
+        "es": "Hoseok grita y blande un puerro delante de un seto."
       }
     },
     "p_studio_mxj0j8t5m7ft": {
       "alt": {
-        "source": "Instagram photo",
-        "es": "Foto de Instagram",
-        "fr": "Photo Instagram"
+        "source": "Hoseok in a white jacket, looking down, a leek in one hand.",
+        "fr": "Hoseok en veste blanche, les yeux baissés, un poireau à la main.",
+        "es": "Hoseok con chaqueta blanca, mirando hacia abajo y con un puerro en la mano."
       }
     },
     "p_studio_mxj0j8t5swv1": {
       "alt": {
-        "source": "Instagram photo",
-        "es": "Foto de Instagram",
-        "fr": "Photo Instagram"
+        "source": "Hoseok from behind, arms spread, holding up a leek.",
+        "fr": "Hoseok de dos, les bras écartés, un poireau levé.",
+        "es": "Hoseok de espaldas, con los brazos abiertos y un puerro en alto."
       }
     },
     "p_studio_mxj0pr6s0tp0": {
       "alt": {
-        "source": "Instagram photo",
-        "es": "Foto de Instagram",
-        "fr": "Photo Instagram"
+        "source": "A smiling boy in a dark beanie on a narrow street at night.",
+        "fr": "Un garçon souriant en bonnet sombre dans une rue étroite, la nuit.",
+        "es": "Un chico sonriente con gorro oscuro en una calle estrecha de noche."
       }
     },
     "p_studio_mxj0pr6sd2m6": {
       "alt": {
-        "source": "Instagram photo",
-        "es": "Foto de Instagram",
-        "fr": "Photo Instagram"
+        "source": "Friends lounging on the ground by the water at night, lights opposite.",
+        "fr": "Des amis allongés par terre au bord de l’eau, la nuit, des lumières en face.",
+        "es": "Amigos tumbados en el suelo junto al agua de noche, con luces enfrente."
       }
     },
     "p_studio_mxj0pr6syf06": {
       "alt": {
-        "source": "Instagram photo",
-        "es": "Foto de Instagram",
-        "fr": "Photo Instagram"
+        "source": "Friends eating takeaway under a lit bridge by the river at night.",
+        "fr": "Des amis mangent à emporter sous un pont éclairé au bord du fleuve, la nuit.",
+        "es": "Amigos con comida para llevar bajo un puente iluminado junto al río, de noche."
       }
     },
     "p_studio_mxj0pr6s6vcd": {
       "alt": {
-        "source": "Instagram photo",
-        "es": "Foto de Instagram",
-        "fr": "Photo Instagram"
+        "source": "Someone cycling away along a riverside path at night, seen from behind.",
+        "fr": "Quelqu’un à vélo sur une piste au bord de l’eau, la nuit, de dos.",
+        "es": "Alguien en bici por un camino junto al río de noche, de espaldas."
       }
     },
     "p_studio_mxj0pr6slh7y": {
       "alt": {
-        "source": "Instagram photo",
-        "es": "Foto de Instagram",
-        "fr": "Photo Instagram"
+        "source": "Someone cycling at night with both legs stuck out, seen from behind.",
+        "fr": "Quelqu’un à vélo la nuit, les deux jambes écartées, de dos.",
+        "es": "Alguien en bici de noche con las dos piernas abiertas en el aire, de espaldas."
       }
     },
     "p_studio_mxj0qwjtytm1": {
       "alt": {
-        "source": "Instagram photo",
-        "es": "Foto de Instagram",
-        "fr": "Photo Instagram"
+        "source": "Someone in black asleep on a ledge, a drink in hand.",
+        "fr": "Quelqu’un en noir endormi sur un rebord, une boisson à la main.",
+        "es": "Alguien de negro dormido en un saliente, con una bebida en la mano."
       }
     },
     "p_studio_mxj0qwjtdbx5": {
       "alt": {
-        "source": "Instagram photo",
-        "es": "Foto de Instagram",
-        "fr": "Photo Instagram"
+        "source": "Bags, trainers and a paper cup on a dark studio floor.",
+        "fr": "Des sacs, des baskets et un gobelet sur le sol sombre d’un studio.",
+        "es": "Bolsas, zapatillas y un vaso de papel en el suelo oscuro de un estudio."
       }
     },
     "p_studio_mxj0wcwjtzcj": {
       "alt": {
-        "source": "Instagram photo",
-        "es": "Foto de Instagram",
-        "fr": "Photo Instagram"
+        "source": "Two people in black leaning towards each other in front of a large blue painting.",
+        "fr": "Deux personnes en noir penchées l’une vers l’autre devant un grand tableau bleu.",
+        "es": "Dos personas de negro inclinadas la una hacia la otra ante un gran cuadro azul."
       }
     },
     "p_studio_mxj0wcwjyhpq": {
       "alt": {
-        "source": "Instagram photo",
-        "es": "Foto de Instagram",
-        "fr": "Photo Instagram"
+        "source": "Kimbap and a corn dog on a tray, with an iced drink.",
+        "fr": "Des kimbap et un corn dog sur un plateau, avec une boisson glacée.",
+        "es": "Kimbap y un corn dog en una bandeja, con una bebida fría."
       }
     },
     "p_studio_mxj0wcwjg8q2": {
       "alt": {
-        "source": "Instagram photo",
-        "es": "Foto de Instagram",
-        "fr": "Photo Instagram"
+        "source": "Two people sitting in a gallery, facing a painting, seen from behind.",
+        "fr": "Deux personnes assises dans une galerie face à un tableau, de dos.",
+        "es": "Dos personas sentadas en una galería frente a un cuadro, de espaldas."
       }
     },
     "p_studio_mxj3y1fsrtdv": {
@@ -2300,93 +2300,93 @@
     },
     "p_studio_mxj45cmfigw0": {
       "alt": {
-        "source": "Instagram photo",
-        "es": "Foto de Instagram",
-        "fr": "Photo Instagram"
+        "source": "A hand pointing at a bowl of noodles on a restaurant table.",
+        "fr": "Une main montre du doigt un bol de nouilles sur une table de restaurant.",
+        "es": "Una mano señala un bol de fideos en la mesa de un restaurante."
       }
     },
     "p_studio_mxj489rt4ki6": {
       "alt": {
-        "source": "Instagram photo",
-        "es": "Foto de Instagram",
-        "fr": "Photo Instagram"
+        "source": "Jaehyun sitting on wide steps, reading a magazine.",
+        "fr": "Jaehyun assis sur de larges marches, en train de lire un magazine.",
+        "es": "Jaehyun sentado en unos escalones anchos, leyendo una revista."
       }
     },
     "p_studio_mxj489rtibbw": {
       "alt": {
-        "source": "Instagram photo",
-        "es": "Foto de Instagram",
-        "fr": "Photo Instagram"
+        "source": "Jaehyun in front of shelves of vinyl records, seen from behind.",
+        "fr": "Jaehyun devant des étagères de vinyles, de dos.",
+        "es": "Jaehyun frente a unas estanterías de vinilos, de espaldas."
       }
     },
     "p_studio_mxj49u7np3ol": {
       "alt": {
-        "source": "Instagram photo",
-        "es": "Foto de Instagram",
-        "fr": "Photo Instagram"
+        "source": "A sloping street criss-crossed by cables at sunset.",
+        "fr": "Une rue en pente traversée de câbles, au coucher du soleil.",
+        "es": "Una calle en cuesta cruzada por cables al atardecer."
       }
     },
     "p_studio_mxj4aty128n3": {
       "alt": {
-        "source": "Instagram photo",
-        "es": "Foto de Instagram",
-        "fr": "Photo Instagram"
+        "source": "Evening sun on a staircase beside tall windows.",
+        "fr": "Le soleil du soir sur un escalier, près de grandes fenêtres.",
+        "es": "El sol de la tarde en una escalera junto a unos ventanales."
       }
     },
     "p_studio_mxj4dp7eeyug": {
       "alt": {
-        "source": "Instagram photo",
-        "es": "Foto de Instagram",
-        "fr": "Photo Instagram"
+        "source": "Iced matcha, a notebook, a camera and headphones on a café table.",
+        "fr": "Un matcha glacé, un carnet, un appareil photo et un casque sur une table.",
+        "es": "Un matcha con hielo, una libreta, una cámara y unos auriculares en una mesa."
       }
     },
     "p_studio_mxj4dp7fok5l": {
       "alt": {
-        "source": "Instagram photo",
-        "es": "Foto de Instagram",
-        "fr": "Photo Instagram"
+        "source": "A hand holding an iced matcha above the pavement, seen from above.",
+        "fr": "Une main tient un matcha glacé au-dessus du trottoir, vue de haut.",
+        "es": "Una mano sostiene un matcha con hielo sobre la acera, vista desde arriba."
       }
     },
     "p_studio_mxj4j1j2apje": {
       "alt": {
-        "source": "Instagram photo",
-        "es": "Foto de Instagram",
-        "fr": "Photo Instagram"
+        "source": "Two friends walking arm in arm at night, seen from behind.",
+        "fr": "Deux amis marchent bras dessus bras dessous, la nuit, de dos.",
+        "es": "Dos amigos caminan abrazados por la noche, de espaldas."
       }
     },
     "p_studio_mxj4j1j3fnm2": {
       "alt": {
-        "source": "Instagram photo",
-        "es": "Foto de Instagram",
-        "fr": "Photo Instagram"
+        "source": "A bicycle’s handlebars and basket on a riverside path at night.",
+        "fr": "Le guidon et le panier d’un vélo au bord de l’eau, la nuit.",
+        "es": "El manillar y la cesta de una bici junto al río, de noche."
       }
     },
     "p_studio_mxj4j1j3rw0t": {
       "alt": {
-        "source": "Instagram photo",
-        "es": "Foto de Instagram",
-        "fr": "Photo Instagram"
+        "source": "Four friends jumping and messing about in a car park at night.",
+        "fr": "Quatre amis sautent et font les idiots sur un parking, la nuit.",
+        "es": "Cuatro amigos saltando y haciendo el tonto en un aparcamiento de noche."
       }
     },
     "p_studio_mxj4j1j31trh": {
       "alt": {
-        "source": "Instagram photo",
-        "es": "Foto de Instagram",
-        "fr": "Photo Instagram"
+        "source": "Lit wooden steps above the city at dusk, mountains behind.",
+        "fr": "Un escalier en bois éclairé au-dessus de la ville au crépuscule, des montagnes derrière.",
+        "es": "Escalera de madera iluminada sobre la ciudad al anochecer, con montañas detrás."
       }
     },
     "p_studio_mxj4j1j3szw9": {
       "alt": {
-        "source": "Instagram photo",
-        "es": "Foto de Instagram",
-        "fr": "Photo Instagram"
+        "source": "Several hands clinking small glasses over a restaurant table.",
+        "fr": "Plusieurs mains trinquent avec de petits verres au-dessus d’une table de restaurant.",
+        "es": "Varias manos brindan con vasitos sobre la mesa de un restaurante."
       }
     },
     "p_studio_mxj4j1j38ooi": {
       "alt": {
-        "source": "Instagram photo",
-        "es": "Foto de Instagram",
-        "fr": "Photo Instagram"
+        "source": "Meat on a tabletop grill, surrounded by side dishes and reaching hands.",
+        "fr": "De la viande sur un gril de table, entourée d’accompagnements et de mains.",
+        "es": "Carne en una parrilla de mesa, rodeada de guarniciones y manos."
       }
     },
     "p_studio_mxj4m128z5i7": {
@@ -2510,9 +2510,9 @@
     },
     "p_feed_nari_music": {
       "alt": {
-        "source": "Sheet music and a violin during rehearsal, face out of frame.",
-        "es": "Partitura y violín durante un ensayo. La cara queda fuera del encuadre.",
-        "fr": "Partition et violon pendant une répétition. Visage hors cadre."
+        "source": "Sheet music and a violin on a chair during rehearsal.",
+        "es": "Partitura y violín en una silla durante un ensayo.",
+        "fr": "Partition et violon sur une chaise pendant une répétition."
       }
     },
     "p_feed_dahye_robot": {
@@ -2531,9 +2531,9 @@
     },
     "p_hoseok_jan24_tteokbokki": {
       "alt": {
-        "source": "Instagram photo",
-        "es": "Foto de Instagram",
-        "fr": "Photo Instagram"
+        "source": "Five cups of tteokbokki held together.",
+        "fr": "Cinq gobelets de tteokbokki réunis.",
+        "es": "Cinco vasos de tteokbokki juntos."
       }
     },
     "p_unfiltered_extra_1": {
@@ -2692,7 +2692,7 @@
       "alt": {
         "source": "Seating plan for table three at the Min Corporation dinner, 10 February 2026. Min Yoongi is seated next to his father. A handwritten note: “arr. 19:10 — dep. 00:38 (valet)”.",
         "es": "Plano de la mesa n.º 3 en la cena de Min Corporation del 10 de febrero de 2026. Min Yoongi está al lado de su padre. Nota manuscrita: «llegada 19:10 — salida 00:38 (servicio de aparcacoches)».",
-        "fr": "Plan de la table n° 3 au dîner de Min Corporation, 10 février 2026. Min Yoongi est assis à côté de son père. Note manuscrite : « arr. 19 h 10 — dép. 0 h 38 (voiturier) »."
+        "fr": "Plan de la table n° 3 au dîner de Min Corporation, 10 février 2026. Min Yoongi est assis à côté de son père. Note manuscrite : « arr. 19 h 10 — dép. 00 h 38 (voiturier) »."
       }
     },
     "p_y_frame": {
@@ -2831,7 +2831,7 @@
     "p_mg_card": {
       "alt": {
         "source": "A child’s drawing for “Coach Gyu”.",
-        "es": "Dibujo de un niño para el «entrenador Gyu».",
+        "es": "Dibujo infantil para el «entrenador Gyu».",
         "fr": "Un dessin d’enfant pour « Coach Gyu »."
       },
       "albums/0": {
@@ -2871,16 +2871,16 @@
     },
     "p_roll_school_door": {
       "alt": {
-        "source": "Hanseong Academy",
-        "es": "Academia Hanseong",
-        "fr": "Académie Hanseong"
+        "source": "The corner of a concrete school building beside green trees.",
+        "es": "La esquina de un edificio escolar de hormigón, junto a unos árboles.",
+        "fr": "L’angle d’un bâtiment scolaire en béton, près d’arbres verts."
       }
     },
     "p_roll_river_memory": {
       "alt": {
-        "source": "Han River",
-        "es": "Río Han",
-        "fr": "Fleuve Han"
+        "source": "Someone in black facing the Han River under a grey sky, from behind.",
+        "es": "Alguien de negro frente al río Han bajo un cielo gris, de espaldas.",
+        "fr": "Quelqu’un en noir face au fleuve Han sous un ciel gris, de dos."
       }
     },
     "p_roll_sol_film": {
@@ -2892,100 +2892,100 @@
     },
     "p_roll_bus_crossing": {
       "alt": {
-        "source": "Han River",
-        "es": "Río Han",
-        "fr": "Fleuve Han"
+        "source": "The Han River at dusk through the window of a bus.",
+        "es": "El río Han al anochecer desde la ventana de un autobús.",
+        "fr": "Le fleuve Han au crépuscule, à travers la vitre d’un bus."
       }
     },
     "p_roll_last_cookies": {
       "alt": {
-        "source": "Winter fundraiser",
-        "es": "Fiesta benéfica de invierno",
-        "fr": "Kermesse d’hiver"
+        "source": "Gloved hands bagging biscuits at the winter fundraiser bake sale.",
+        "es": "Unas manos con guantes envuelven galletas en la fiesta benéfica de invierno.",
+        "fr": "Des mains gantées emballent des biscuits à la kermesse d’hiver."
       }
     },
     "p_roll_kids_session": {
       "alt": {
-        "source": "Basketball",
-        "es": "Baloncesto",
-        "fr": "Basket"
+        "source": "Children in red and yellow bibs playing basketball in a gym.",
+        "es": "Niños con petos rojos y amarillos juegan al baloncesto en un gimnasio.",
+        "fr": "Des enfants en chasubles rouges et jaunes jouent au basket dans un gymnase."
       }
     },
     "p_roll_window_print": {
       "alt": {
-        "source": "Seoul",
-        "es": "Seúl",
-        "fr": "Séoul"
+        "source": "Someone in a dark coat reflected in a train window.",
+        "es": "El reflejo de alguien con abrigo oscuro en la ventana de un tren.",
+        "fr": "Le reflet de quelqu’un en manteau sombre dans la vitre d’un train."
       }
     },
     "p_roll_last_train": {
       "alt": {
-        "source": "Seoul",
-        "es": "Seúl",
-        "fr": "Séoul"
+        "source": "A crowd in padded coats beside a train on a snowy platform.",
+        "es": "Gente con plumíferos junto a un tren en un andén nevado.",
+        "fr": "Une foule en doudoune près d’un train, sur un quai enneigé."
       }
     },
     "p_roll_family_shop": {
       "alt": {
-        "source": "Kimbap",
-        "es": "Kimbap",
-        "fr": "Kimbap"
+        "source": "A hand reaching for trays of wrapped kimbap.",
+        "es": "Una mano sobre unas bandejas de kimbap envueltas.",
+        "fr": "Une main se tend vers des barquettes de kimbap emballées."
       }
     },
     "p_roll_after_game": {
       "alt": {
-        "source": "Basketball",
-        "es": "Baloncesto",
-        "fr": "Basket"
+        "source": "Friends playing basketball on an outdoor court at night.",
+        "es": "Amigos jugando al baloncesto en una cancha al aire libre, de noche.",
+        "fr": "Des amis jouent au basket sur un terrain extérieur, la nuit."
       }
     },
     "p_roll_court_coffee": {
       "alt": {
-        "source": "Iced coffee",
-        "es": "Café con hielo",
-        "fr": "Café glacé"
+        "source": "Two iced coffees on a wet purple table.",
+        "es": "Dos cafés con hielo en una mesa morada mojada.",
+        "fr": "Deux cafés glacés sur une table violette mouillée."
       }
     },
     "p_roll_court_milk": {
       "alt": {
-        "source": "Banana milk",
-        "es": "Leche con sabor a plátano",
-        "fr": "Lait à la banane"
+        "source": "A hand holding banana milk by a basketball court at night.",
+        "es": "Una mano sostiene una leche de plátano junto a una cancha, de noche.",
+        "fr": "Une main tient un lait à la banane près d’un terrain de basket, la nuit."
       }
     },
     "p_roll_river_roll": {
       "alt": {
-        "source": "Kimbap",
-        "es": "Kimbap",
-        "fr": "Kimbap"
+        "source": "Kimbap in foil on a table by the river at night.",
+        "es": "Kimbap en papel de aluminio en una mesa junto al río, de noche.",
+        "fr": "Du kimbap dans de l’aluminium sur une table au bord du fleuve, la nuit."
       }
     },
     "p_roll_after_practice": {
       "alt": {
-        "source": "Studio B",
-        "es": "Estudio B",
-        "fr": "Studio B"
+        "source": "Dancers resting on the floor of Studio B.",
+        "es": "Bailarines descansando en el suelo del estudio B.",
+        "fr": "Des danseurs se reposent par terre dans le studio B."
       }
     },
     "p_roll_second_milk": {
       "alt": {
-        "source": "Banana milk",
-        "es": "Leche con sabor a plátano",
-        "fr": "Lait à la banane"
+        "source": "Two hands holding bottles of banana milk in a dance studio.",
+        "es": "Dos manos con botellas de leche de plátano en un estudio de baile.",
+        "fr": "Deux mains tiennent des bouteilles de lait à la banane dans un studio de danse."
       }
     },
     "p_roll_cleared_shelf": {
       "alt": {
-        "source": "Books",
-        "es": "Libros",
-        "fr": "Livres"
+        "source": "A bedroom bookcase at night, packed with stacked books.",
+        "es": "Una estantería de dormitorio de noche, repleta de libros apilados.",
+        "fr": "Une bibliothèque de chambre la nuit, remplie de livres empilés."
       }
     },
     "p_roll_dorm_tin": {
       "alt": {
-        "source": "Kimbap",
-        "es": "Kimbap",
-        "fr": "Kimbap"
+        "source": "An open plastic box of kimbap in front of bookshelves.",
+        "es": "Una fiambrera de plástico abierta con kimbap, delante de unos estantes.",
+        "fr": "Une boîte en plastique ouverte, remplie de kimbap, devant des étagères."
       }
     }
   }

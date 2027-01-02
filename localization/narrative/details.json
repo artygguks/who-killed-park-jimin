@@ -159,7 +159,7 @@
       "gen/text": {
         "source": "if anyone asks:\n\nwe were in my room.\nmovie. pizza.\nmingyu left at 12.\n\nsame story. no extras.",
         "fr": "si on nous demande\n\non était dans ma chambre.\nfilm. pizza.\nmingyu est parti à minuit.\n\nmême version. on rajoute rien.",
-        "es": "por si preguntan\n\nestábamos en mi cuarto.\npeli. pizza.\nmingyu se fue a medianoche.\n\nmisma versión. nada más."
+        "es": "por si preguntan\n\nestábamos en mi cuarto.\npeli. pizza.\nmingyu se fue a las doce.\n\nmisma versión. nada más."
       }
     },
     "p_t_problem": {
@@ -435,14 +435,14 @@
       },
       "gen/hand": {
         "source": "from Ara",
-        "fr": "de la part d’Ara",
+        "fr": "de Ara",
         "es": "de Ara"
       }
     },
     "p_jae_plan": {
       "gen/text": {
         "source": "fair (2) — raffle + stage\ncouncil (retake!!)\nbasketball (??)\ndance — TBC w/ hobi",
-        "fr": "kermesse (2) — tombola + scène\nconseil (à refaire !!)\nbasket (??)\ndanse — à confirmer avec hobi",
+        "fr": "marché (2) — tombola + scène\nconseil (à refaire !!)\nbasket (??)\ndanse — à voir avec hobi",
         "es": "fiesta (2) — rifa + escenario\nconsejo (repetir!!)\nbaloncesto (??)\nbaile — confirmar con hobi"
       },
       "gen/title": {
@@ -511,7 +511,7 @@
       },
       "meta/extra/0/1": {
         "source": "Taken before the unit camera arrived",
-        "fr": "Prise avant l’arrivée de l’appareil de l’unité",
+        "fr": "Prise avant l’arrivée de l’appareil du service",
         "es": "Tomada antes de que llegara la cámara de la unidad"
       },
       "meta/cam": {
@@ -597,7 +597,7 @@
     "p_news_roof": {
       "gen/label": {
         "source": "released by the school board",
-        "fr": "rendues publiques par le conseil d’administration de l’école",
+        "fr": "rendue publique par le conseil d’administration de l’école",
         "es": "publicado por la junta directiva del colegio"
       }
     },

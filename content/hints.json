@@ -44,7 +44,7 @@
     "until": "in:taehyung",
     "steps": [
       "“The day I stopped being his friend.” Jimin kept their old conversation, even though he hid it.",
-      "On Jimin’s phone: Messages → Archived. Find the last time Taehyung wrote to him.",
+      "On Jimin’s phone: Messages → Archived. Find the day Taehyung told him not to text again.",
       "Taehyung wrote “don’t text me again.” on 16 February 2025. Year-month-day: 2 5 0 2 1 6."
     ],
     "id": "h_tae"
@@ -68,9 +68,9 @@
     "req": "sehyun_stage",
     "until": "req:r_sehyun",
     "steps": [
-      "You’ve heard the name Sehyun. Look him up. Safari searches the web from his phone, or from Jimin’s or Taehyung’s.",
+      "You’ve heard the name Sehyun. Look him up. Safari searches the web from Seokjin’s phone, or from Jimin’s or Taehyung’s.",
       "You need a record of what happened to him, and something tying Jimin to him. Taehyung’s archived chat with Jimin (Jimin’s phone, Messages → Archived) is a good place to look.",
-      "Search “Choi Sehyun” in Safari and save the Courier brief. Save Taehyung’s “i saw you” message about the main building. Attach both."
+      "Search “Choi Sehyun” in Safari and save the Courier brief. Save Taehyung’s message about the main building, just after “i saw you”. Attach both."
     ],
     "id": "h_sehyun"
   },
@@ -146,7 +146,7 @@
     "until": "confronted",
     "steps": [
       "Check Messages on Seokjin's work phone for an update.",
-      "It’s late on 4 March. Someone is coming to his door.",
+      "It’s the middle of the night, 5 March. Someone is coming to his door.",
       "Leave the conversation open until the next message arrives. It takes about a minute."
     ],
     "id": "h_wait"
@@ -280,7 +280,7 @@
     ],
     "until": "req:r_hoseok",
     "steps": [
-      "Jimin and Hoseok were texting each other that afternoon. What was happening on the 20th?",
+      "Jimin and Hoseok were texting each other that evening. What was happening on the 20th?",
       "Jimin’s chat with Hoseok, 10 February from 18:24, shows the argument. The same chat and the librarian’s statement place Hoseok after nine.",
       "Save Jimin’s message about the recommendation letter (18:27) and Hoseok’s “im outside ur room” (22:48). Attach both."
     ]
