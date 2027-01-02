@@ -273,7 +273,7 @@ window.NS_EDITORIAL_FR_CONVS = {
   "can we talk on the phone": "on peut s'appeler",
   "they said no. mid-semester. i have to wait until the end of the year": "ils ont refusé. on est en plein semestre. faut attendre la fin de l'année",
   "please don't. it'll make it worse": "stp fais pas ça. ça va empirer",
-  "sorry about tonight. i'm ok. 3 days right?": "désolé pour ce soir. ça va. 3 jours hein ?",
+  "sorry about tonight. i'm ok. 3 days right?": "désolé pour ce soir. ça va. 3 jours c'est ça ?",
   "3 days. This case wraps Friday and I'm coming Saturday. We'll go to the principal together. I promise.": "3 jours. Je boucle cette affaire vendredi et je viens samedi. On ira voir le proviseur ensemble. Je te le promets.",
   "The case ran over. Sunday instead? I'm sorry.": "L'affaire prend plus de temps que prévu. Dimanche plutôt ? Je suis désolé.",
   "which setting did you use on the toaster": "t'as mis le grille-pain sur combien",
